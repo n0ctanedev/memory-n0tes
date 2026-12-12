@@ -10,7 +10,7 @@
 <!-- origin (150,420), 60 SVG units per Cartesian unit -->
 <circle cx="150" cy="420" r="84.85" stroke="var(--n0ct-secondary)" stroke-width="3" fill="none" stroke-dasharray="8 6"/>
 <ellipse cx="150" cy="420" rx="169.7" ry="84.85" stroke="var(--n0ct-accent)" stroke-width="3" fill="none" stroke-dasharray="8 6"/>
-<path d="M30 180 Q90 360 150 420 Q210 360 270 180 Q330 0 390 -360" stroke="var(--n0ct-primary)" stroke-width="4" fill="none"/>
+<path d="M30 180 Q90 420 150 420 Q210 420 270 180" stroke="var(--n0ct-primary)" stroke-width="4" fill="none"/>
 <path d="M270 180L210 360L270 360Z" fill="var(--n0ct-warning)" opacity=".16"/>
 <path d="M270 180L210 360L270 360Z" fill="none" stroke="var(--n0ct-warning)" stroke-width="3"/>
 <g fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)" stroke-width="2">
