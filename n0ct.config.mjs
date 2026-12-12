@@ -95,6 +95,8 @@ const config = {
   title: 'Memory N0tes',
   description: 'Compact Class XII notes: Odisha Elements Mathematics and NCERT Physics, Chemistry and Biology.',
   favicon: '/favicon.svg',
+  // Keep the Starlight-N0ct v2 navbar share action enabled.
+  shareButton: true,
 
   sidebar: {
     topicDisplay: 'dropdown',
@@ -261,8 +263,10 @@ const config = {
       },
     },
     pwa: {
+      installButton: true,
       appleTouchIcon: 'pwa-192.png',
       notifications: {
+        enabled: true,
         blog: { enabled: true, sender: 'Blog Updates' },
         announcements: { enabled: true, sender: 'Chapter Updates' },
         push: { endpoint: 'https://memory-n0tes-push.n0ctanedev.workers.dev' },
