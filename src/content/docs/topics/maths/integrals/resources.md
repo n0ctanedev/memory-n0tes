@@ -18,35 +18,56 @@ sidebar:
 
 The CHSE Board bank uses independently worded, syllabus-mapped questions and does not claim the workbook variants as PYQs or future-paper predictions.
 
-## JEE Main
+## JEE Main — 20 question entries
 
-- [Official JEE Main 2027 syllabus page](https://jeemain.nta.nic.in/document/syllabus-2027/) — Unit 7, Integral Calculus. The current scope includes standard integrals, substitution, parts, partial fractions, definite-integral properties/evaluation, and areas under or between simple curves.
-- [Official JEE Main 2027 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf).
-- [Official NTA JEE Main 2026 · 02 April · Shift 2 question paper](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf) — primary source for the three retained Integrals PYQs:
-  - **Q17 · MCQ:** evaluate the long-interval integral of $\sin^4x+\cos^4x$.
-  - **Q19 · MCQ:** recover an antiderivative from a partial-fraction integrand and a given function value; then combine logarithmic coefficients.
-  - **Q24 · numerical response:** area between a hyperbola and a line, followed by a logarithmic expression. The original geometry is redrawn as an original, labelled SVG for legibility.
-- **JEE Main 2024 · 06 April · Shift 2 · Q25 · numerical response:** integrate a sum of two greatest-integer functions over $[0,3]$. The NTA final answer key is on page 6 of the official Session 2 final-key PDF; the question-text locator reproduces the original paper statement and records 23 as the official answer.
-- [NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) — official notices, syllabi, papers and keys.
+The Main bank contains **20 distinct paper questions**. There are no publisher-sample or original-practice fillers. Five January-session entries are retained from third-party paper records because NTA did not publish the full original shift papers; the question page labels them as third-party records rather than official-paper-verified PYQs. The remaining entries have paper locators and answer-key cross-checks.
 
-### JEE Main bank composition
+| Paper identity | Source / verification record |
+|---|---|
+| 2026 · 02 Apr · Shift 2 · Q17 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-02-shift-2/q17) |
+| 2026 · 02 Apr · Shift 2 · Q19 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-02-shift-2/q19) |
+| 2026 · 02 Apr · Shift 2 · Q24 · numerical | [Question locator and answer verification](https://dronacharya.ai/exams/jee-main/2026/2-april/shift-2/maths/q24) |
+| 2026 · 04 Apr · Shift 1 · Q17 | [Full-shift question and NTA final key](https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-1/q17) |
+| 2026 · 28 Jan · Shift 1 · Q66 · third-party paper record | [Maths paper archive](https://rankrizz.com/jee-main/2026/question-paper/28-jan-2026-shift-1/maths). NTA did not publicly release the full shift paper. |
+| 2026 · 24 Jan · Shift 2 · integral equation · third-party paper record | [Shift-wise paper/worked record](https://www.molsynapse.com/maths/jee-main/2026/24-jan-shift-2/); a canonical question number was not available. |
+| 2026 · 21 Jan · Shift 1 · Maths Q05 / paper Q55 · third-party paper record | [Shift-wise paper/worked record](https://www.molsynapse.com/maths/jee-main/2026/21-jan-shift-1/). |
+| 2025 · 08 Apr · Shift 2 · Q19 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-08-shift-2/q19) |
+| 2025 · 07 Apr · Shift 1 · Q18 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-1/q18) |
+| 2025 · 04 Apr · Shift 2 · Q18 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q18) |
+| 2025 · 03 Apr · Shift 2 · Q18 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-03-shift-2/q18) |
+| 2025 · 29 Jan · Shift 1 · paper Q59 / Maths Q09 · third-party scan | [Shift paper and question record](https://www.molsynapse.com/maths/jee-main/2025/29-jan-shift-1/). NTA did not publish this shift's full paper. |
+| 2025 · 28 Jan · Shift 1 · Q20 · third-party scan | [Question-level paper record](https://dronacharya.ai/exams/jee-main/2025/28-january/shift-1/maths/q20). |
+| 2024 · 06 Apr · Shift 2 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-06-shift-2/q25) |
+| 2024 · 05 Apr · Shift 1 · Q10 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-05-shift-1/q10) |
+| 2024 · 04 Apr · Shift 2 · Q64 | [Paper scan and key cross-check](https://srichaitanya.net/wp-content/uploads/2024/04/2024_Jee-Main_04-Apr-2024_Shift-02.pdf#page=22) |
+| 2024 · 01 Feb · Shift 1 · Q10 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/feb-01-shift-1/q10) |
+| 2024 · 04 Apr · Shift 1 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-04-shift-1/q25) |
+| 2024 · 05 Apr · Shift 2 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-05-shift-2/q25) |
+| 2024 · 31 Jan · Shift 1 · Q27 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/jan-31-shift-1/q27) |
 
-The current sheet contains **four verified PYQs**: three from the official 2026 paper and the 2024 greatest-integer numerical question. It adds **four original practice items**: a reflection property combined with a rational integral, substitution followed by partial fractions, definite integration by parts, and a weighted reflection/King's-property problem. Numeric-answer PYQs remain numeric-response questions; they are not converted into MCQs.
+NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
-## JEE Advanced
+## JEE Advanced — 20 question stems
 
-- [Official JEE Advanced archive](https://jeeadv.ac.in/archive.html) — official papers and answer keys.
-- [Official JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) — Paper 1, Q57, indefinite integral of $\sin^2x$ and statements about periodicity.
-- [Official JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) — Paper 2, Q52, repeated composition of $f(x)=x/(1+x^n)^{1/n}$ and an indefinite integral.
-- [Official JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Paper 1, **Q48**, the integral involving $\sec^2x/(\sec x+\tan x)^{9/2}$. The earlier resource entry mislabelled this as Q45; the official paper locator is Q48.
-- [Official JEE Advanced 2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf#page=8) — page 8, Q16–Q17 share a weighted-integral stem with $f(x)=\sin^2x$ and $g(x)=\sqrt{\pi x/2-x^2}$. The new SVG redraws the semicircular weight function; both paper questions are numeric response.
-- [Official JEE Advanced 2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) — Paper 2, Q15–Q16 shared stem. The first asks for the number of intersections of two exponential-trigonometric curves; the second asks for the numerical expression derived from the area between them. A new scaled-gap SVG explains the alternating lobes; the solution integrates the true, exponentially weighted gap.
-- [JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) — the 2027 syllabus was still marked “Coming soon” when this bank was prepared.
-- [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest published syllabus used provisionally until the 2027 syllabus is released.
+The Advanced bank contains **20 distinct official-paper question stems**. Shared-stem subparts (2026 Paper 2 Q15–Q16, 2024 Paper 2 Q16–Q17 and 2021 Paper 2 Q11–Q12) each count once. No publisher-sample items or independently authored quota fillers are used; the retained papers provide the minimum. All relevant graph/geometry questions are preserved with palette-aware SVG redraws.
 
-### JEE Advanced bank composition
+| Paper | Questions retained |
+|---|---|
+| [2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) | Q4; Q15–Q16 (shared exponential/trigonometric stem); Q18 (common ellipse area) |
+| [2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) | Q11 (limiting integral expansion) |
+| [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q16 (reciprocal-symmetry integral) |
+| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q13 (piecewise-linear graph/integral); Q16–Q17 (shared weighted-area stem) |
+| [2023 Paper 1](https://jeeadv.ac.in/past_qps/2023_1_English.pdf) | Q3 (cubic/region-area split); Q4 (squeeze theorem) |
+| [2023 Paper 2](https://jeeadv.ac.in/past_qps/2023_2_English.pdf) | Q8 (integral with variable upper limit) |
+| [2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf) | Q9 (parameter in a definite integral) |
+| [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q3 (inverse-function area identity); Q18 (Riemann sum) |
+| [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q3 (integral constraints/limits); Q11–Q12 (shared weighted-integral stem); Q19 (greatest-integer integral) |
+| [2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf) | Q12 (inequalities for definite integrals) |
+| [2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) | Q48 (indefinite integral) |
+| [2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) | Q57 (periodicity of an antiderivative) |
+| [2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) | Q52 (repeated composition and integration) |
 
-The sheet contains **seven verified paper questions/sub-questions**: three historical PYQs (2007 Paper 1 Q57, 2007 Paper 2 Q52 and 2012 Paper 1 Q48), two linked numeric questions from 2024 Paper 2 (Q16–Q17), and two linked numeric questions from 2026 Paper 2 (Q15–Q16). It adds **three original higher-level practice items**: a symmetric rational definite integral, an improper rational integral, and a graph-based signed/unsigned-area problem. Shared stems and numeric-response formats are preserved.
+The official [JEE Advanced past-paper archive](https://jeeadv.ac.in/archive.html) is the source of truth for paper identity and format. The 2027 syllabus page was still marked “Coming soon” when checked; use the [2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) provisionally and recheck when the 2027 syllabus is published.
 
 ## Approved Hindi / English revision videos
 
