@@ -102,3 +102,11 @@ Use a table with whichever columns fit: **Rule/element**, **When to use**, **How
 ## Resources — optional
 
 Use resources.md for a small, curated set of useful external references: textbooks, official syllabus/papers, Hindi videos, question-bank references and supplementary learning material. Avoid link dumps. Actual notes and questions must remain useful without opening external links.
+
+## Chapter diagrams and theme-aware assets
+
+- Keep chapter illustrations and graphs as SVG files in the chapter's `assets/` directory. Do not add PNG, JPEG, WebP or other raster figures to subject content.
+- In MDX pages, import each diagram as a raw string (for example, `import diagram from './assets/diagram.svg?raw';`) and render it with `<ThemeSvg svg={diagram} />`.
+- Do not use Markdown image syntax or `<img src={...}>` for chapter SVGs. Those create a separate image document, so the page's selected `--n0ct-*` palette variables cannot flow into the SVG.
+- Use the `--n0ct-*` palette tokens for SVG fills, strokes and text. Avoid hard-coded theme colors. Give every SVG an accessible `<title>`, `<desc>` and `aria-labelledby`; keep IDs unique within the source and every fragment reference valid. `ThemeSvg` namespaces IDs when it inlines the SVG.
+- Public PWA PNG icons are a deliberate compatibility exception; they are app-install/notification assets, not chapter illustrations.
