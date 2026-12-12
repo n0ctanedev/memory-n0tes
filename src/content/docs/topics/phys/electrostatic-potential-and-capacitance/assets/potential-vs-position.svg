@@ -11,7 +11,7 @@
     .tick{stroke:var(--n0ct-text-muted);stroke-width:2}
     .label{font:600 23px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
     .small{font:500 18px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
-    .point{fill:var(--n0ct-warning);stroke:var(--n0ct-text-primary)1c8;stroke-width:3}
+    .point{fill:var(--n0ct-warning);stroke:var(--n0ct-text-primary);stroke-width:3}
   </style>
 </defs>
 <rect width="900" height="540" rx="22" fill="var(--n0ct-base)"/>
