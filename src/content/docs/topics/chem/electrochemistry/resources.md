@@ -1,0 +1,47 @@
+---
+title: "Electrochemistry — Resources"
+description: "Official CHSE syllabus and question bank, NCERT, NTA and JEE Advanced syllabi, verified PYQ locators and revision videos."
+sidebar:
+  label: "Resources"
+  order: 10
+---
+
+# Electrochemistry — Resources
+
+## CHSE Odisha syllabus and question sources
+
+- [Regular CHSE Odisha Chemistry syllabus, Class XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — Class XII Unit II, Electrochemistry: 12 periods and 9 marks. Its scope includes redox, cell EMF, standard electrode potentials, Nernst equation, Gibbs-energy / EMF relationship, conductance, conductivity, molar conductivity, dilution effects, Kohlrausch's law, electrolysis and Faraday's laws (elementary idea), dry / galvanic / electrolytic cells, lead accumulator, fuel cells and corrosion.
+- [CHSE Odisha Chemistry Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — official topic-wise Unit II questions on salt bridges, cell EMF, electrode potential, Nernst equation, Gibbs energy, conductivity, molar conductivity, Kohlrausch's law, Faraday electrolysis, batteries, fuel cells and corrosion. This is a question bank, not an annual examination paper.
+- [Government of Odisha Class XII Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — supplementary CHSE-pattern source; check the current syllabus before selecting any older-pattern item.
+- [Sikhya Jyoti CHSE question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for annual papers and question-paper notices.
+- [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — Chapter 2, Electrochemistry; theory, worked examples and standard derivations.
+
+The Boards Questions page contains 30 independently worded **Probable** questions mapped to the current CHSE scope and to the topic coverage of the official CHSE Chemistry Question Bank 2023 (Unit II) and Government of Odisha 2022 workbook. No question is labelled a CHSE annual-paper PYQ without a verified original paper and authoritative answer record.
+
+## Entrance-exam syllabi and question papers
+
+- [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Electrochemistry unit, including cells, standard potentials, Nernst, Gibbs-energy relation, conductivity, Kohlrausch's law, electrolysis and batteries.
+- [JEE Main official papers and notices](https://jeemain.nta.nic.in/documents/) — official question papers, notices and final answer keys.
+- [NTA JEE Main 2026 final answer key](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf) — final-key source checked for the 2026 question adaptations in the JEE Main page.
+- [JEE Main 2026 Electrochemistry question locator](https://paperyodha.com/pyq/jee-main/topics/chemistry/electrochemistry?year=2026) — locates 8 April Shift 2 Q56 (Fe electrode-potential combination) and 6 April Shift 1 Q58 (Kohlrausch / BaSO₄ solubility). The paper locator is secondary; the official NTA key is the answer authority.
+- [JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) — check for the next syllabus release.
+- [JEE Advanced 2026 information brochure and syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete official syllabus used provisionally for Advanced coverage; it includes electrochemical work, Faraday's laws, conductance, batteries, fuel cells and corrosion.
+- [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official question papers and solutions.
+- [JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) — Paper 1 Q41: charge required for complete electrolysis of aqueous NaCl.
+- [JEE Advanced 2009 Paper 2](https://jeeadv.ac.in/past_qps/2009_2.pdf) — Paper 2 Q5: selection of metals oxidised by nitrate using standard reduction potentials.
+- [NEET UG 2026 syllabus (NTA)](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest published syllabus used for the NEET bank. Its Electrochemistry unit includes cell types, electrode potentials, Nernst, conductance, Kohlrausch, batteries and fuel cells; corrosion is not listed.
+- [NEET UG official documents](https://neet.nta.nic.in/documents/) — examination papers and answer keys.
+- [NEET Electrochemistry question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry) — locators for NEET 2026 Re-NEET 21 June Q67/Q70 and NEET 2025 Q69. These entries identify answers as cross-checked to NTA's final answer keys.
+
+## Revision videos
+
+- [Electrochemistry quick revision](https://www.youtube.com/watch?v=LSl11rFEdXc) — 30 min (maintainer-supplied).
+- [Electrochemistry chapter one-shot](https://www.youtube.com/watch?v=d4464t6ssCw) — 60 min (maintainer-supplied).
+- [Electrochemistry extended one-shot](https://www.youtube.com/watch?v=8RAhIFtABhU) — 150 min (maintainer-supplied).
+
+## Diagram and question-bank audit
+
+- The assets directory contains an original galvanic-cell schematic with a salt bridge and electron-flow direction.
+- An original qualitative graph shows conductivity and molar conductivity trends on dilution; it is illustrative, not a reproduced examination-paper figure.
+- JEE Main includes verified 2026 PYQs with dates / shifts and locators. JEE Advanced includes official 2007 Paper 1 Q41 and 2009 Paper 2 Q5. NEET includes PYQs matched to NTA final-key locators for 2026 Re-NEET and 2025.
+- Remaining entrance questions are labelled Practice and are not represented as PYQs.
