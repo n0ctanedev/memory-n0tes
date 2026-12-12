@@ -6,6 +6,9 @@ sidebar:
   order: 7
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import vapourPressureDeviationsSvg from './assets/vapour-pressure-deviations.svg?raw';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
@@ -260,7 +263,9 @@ Stronger unlike interactions reduce the escaping tendency of molecules, producin
 <Quiz id="chem-solutions-neet-practice-10" title="Read vapour-pressure deviation graph" autoNumber={true} autoSubmit={true}>
 **Original practice · graph interpretation.**
 
-![Positive and negative deviations from Raoult’s law](./assets/vapour-pressure-deviations.svg)Which plotted curve represents a solution with stronger A–B interactions than A–A and B–B interactions?
+<ThemeSvg svg={vapourPressureDeviationsSvg} />
+
+Which plotted curve represents a solution with stronger A–B interactions than A–A and B–B interactions?
 
 - [ ] Curve above the ideal line
 - [x] Curve below the ideal line
