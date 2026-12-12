@@ -24,6 +24,7 @@ The bank is source-led rather than quota-led. It preserves verified historical q
 Put $t=\sec x+\tan x$. Evaluate $\int \frac{\sec^2 x}{t^{9/2}}\,dx$.
 
 - [ ] $-t^{-11/2}(1/11- t^2/7)+C$
+\begin{aligned}
 - [ ] $t^{-11/2}(1/11-t^2/7)+C$
 - [x] $-t^{-11/2}(1/11+t^2/7)+C$
 - [ ] $t^{-11/2}(1/11+t^2/7)+C$
@@ -58,6 +59,7 @@ An antiderivative is $F(x)=x/2-\sin2x/4+C$. Hence $F(x+\pi)=F(x)+\pi/2$, so I is
 **Verified PYQ · JEE Advanced 2007 · Paper 2 · Q52**
 
 For $n\ge2$, define
+\end{aligned}
 $
 f(x)=\frac{x}{(1+x^n)^{1/n}},
 $
@@ -65,6 +67,7 @@ and let $g$ be the composition of $f$ with itself $n$ times. Evaluate
 $
 \int x^{n-2}g(x)\,dx.
 $
+\begin{aligned}
 
 - [x] $\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
 - [ ] $\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C$
@@ -74,6 +77,7 @@ $
 ---
 
 Define $f_k(x)=x/(1+kx^n)^{1/n}$. Direct composition gives
+\end{aligned}
 $
 f\bigl(f_k(x)\bigr)
 =\frac{x}{(1+(k+1)x^n)^{1/n}},
@@ -91,16 +95,19 @@ $
 &=\boxed{\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C},
 \end{aligned}
 $
+\begin{aligned}
 where $u=1+nx^n$.
 </Quiz>
 
 **Shared stem · Verified PYQ · JEE Advanced 2026 · Paper 2 · Q15–Q16**
 
 Consider the curves
+\end{aligned}
 $
 C_1:\ y=e^{-x},\qquad
 C_2:\ y=e^{-x}(\sin x+\cos x),
 $
+\begin{aligned}
 for $0\le x\le10\pi$. Let $\alpha_1,\alpha_2,\ldots,\alpha_n$ be the $x$-coordinates of their intersections, arranged in increasing order.
 
 **Q15 — Numeric response:** Find $n$.
@@ -111,6 +118,7 @@ for $0\le x\le10\pi$. Let $\alpha_1,\alpha_2,\ldots,\alpha_n$ be the $x$-coordin
 **Accepted answer: 11**
 
 At an intersection,
+\end{aligned}
 $
 e^{-x}=e^{-x}(\sin x+\cos x)
 \quad\Longleftrightarrow\quad
@@ -124,6 +132,7 @@ and
 $
 x=\frac\pi2+2k\pi,\quad k=0,\ldots,4.
 $
+\begin{aligned}
 There are $6+5=\boxed{11}$ distinct intersections.
 </details>
 
@@ -132,9 +141,11 @@ There are $6+5=\boxed{11}$ distinct intersections.
 **Q16 — Numeric response · JEE Advanced 2026 · Paper 2**
 
 For the same two curves, let $\beta$ be the area enclosed between them and the vertical lines $x=\alpha_1$ and $x=\alpha_4$. Find
+\end{aligned}
 $
 -\frac1\pi\ln\left(\beta-2e^{-\pi/2}\right).
 $
+\begin{aligned}
 
 <ThemeSvg svg={exponentialTrigonometricGapSvg} />
 
@@ -144,6 +155,7 @@ $
 **Accepted numerical response: 2.5**
 
 From the ordered intersections,
+\end{aligned}
 $
 \alpha_1=0,\quad \alpha_2=\frac\pi2,\quad
 \alpha_3=2\pi,\quad \alpha_4=\frac{5\pi}{2}.
@@ -156,9 +168,11 @@ A primitive is
 $
 F(x)=e^{-x}(1-\cos x),
 $
+\begin{aligned}
 because $F'(x)=e^{-x}(\sin x+\cos x-1)$.
 
 The sign is positive on $(0,\pi/2)$, negative on $(\pi/2,2\pi)$ and positive on $(2\pi,5\pi/2)$. Therefore the enclosed area is the sum of the three absolute lobe areas:
+\end{aligned}
 $
 \begin{aligned}
 \beta
@@ -174,6 +188,7 @@ $
 =-\frac1\pi\ln(e^{-5\pi/2})
 =\boxed{2.5}.
 $
+\begin{aligned}
 The graph shows the scaled gap $e^x(C_2-C_1)$ for legibility; the area calculation correctly uses the actual gap, including $e^{-x}$.
 </details>
 
@@ -182,17 +197,21 @@ The graph shows the scaled gap $e^x(C_2-C_1)$ for legibility; the area calculati
 **Verified PYQ · JEE Advanced 2024 · Paper 2 · Q16–Q17**
 
 For $0\le x\le\pi/2$, define
+\end{aligned}
 $
 f(x)=\sin^2x,\qquad
 g(x)=\sqrt{\frac{\pi x}{2}-x^2}.
 $
+\begin{aligned}
 
 <ThemeSvg svg={semicircleWeightedIntegralSvg} />
 
 **Q16 — Numeric response:** Evaluate
+\end{aligned}
 $
 2\int_0^{\pi/2}f(x)g(x)\,dx-\int_0^{\pi/2}g(x)\,dx.
 $
+\begin{aligned}
 
 <details>
 <summary>Answer and worked solution</summary>
@@ -200,6 +219,7 @@ $
 **Accepted answer: 0**
 
 Complete the square:
+\end{aligned}
 $
 g(x)=\sqrt{\left(\frac\pi4\right)^2-\left(x-\frac\pi4\right)^2}.
 $
@@ -223,22 +243,27 @@ $
 2I-\frac{\pi^3}{32}
 =\boxed0.
 $
+\begin{aligned}
 </details>
 
 **Q17 — Numeric response:** Find
+\end{aligned}
 $
 \frac{16}{\pi^3}\int_0^{\pi/2}f(x)g(x)\,dx.
 $
+\begin{aligned}
 
 <details>
 <summary>Answer and worked solution</summary>
 
 Using the same value $I=\pi^3/64$ from Q16,
+\end{aligned}
 $
 \frac{16}{\pi^3}I
 =\frac{16}{\pi^3}\cdot\frac{\pi^3}{64}
 =\boxed{\frac14}.
 $
+\begin{aligned}
 </details>
 
 ## Original higher-level practice
@@ -247,9 +272,11 @@ $
 **Original practice — not a PYQ.**
 
 Evaluate
+\end{aligned}
 $
 I=\int_0^1\frac{x^2+1}{x^4+x^2+1}\,dx.
 $
+\begin{aligned}
 
 - [ ] $\dfrac{\pi}{3\sqrt3}$
 - [x] $\dfrac{\pi}{2\sqrt3}$
@@ -259,6 +286,7 @@ $
 ---
 
 Use the derivative of
+\end{aligned}
 $
 \theta(x)=\tan^{-1}\left(\frac{x^2-1}{\sqrt3\,x}\right).
 $
@@ -274,14 +302,17 @@ I&=\frac1{\sqrt3}[\theta(x)]_0^1\\
 &=\boxed{\frac{\pi}{2\sqrt3}}.
 \end{aligned}
 $
+\begin{aligned}
 </Quiz>
 
 **Original practice — numeric response · improper rational integral**
 
 Evaluate
+\end{aligned}
 $
 I=\int_0^\infty\frac{x}{x^4+x^2+1}\,dx.
 $
+\begin{aligned}
 
 <details>
 <summary>Answer and worked solution</summary>
@@ -289,6 +320,7 @@ $
 **Exact answer: $\pi/(3\sqrt3)$**
 
 Put $u=x^2$, so $du=2x\,dx$:
+\end{aligned}
 $
 \begin{aligned}
 I&=\frac12\int_0^\infty\frac{du}{u^2+u+1}\\
@@ -298,16 +330,19 @@ I&=\frac12\int_0^\infty\frac{du}{u^2+u+1}\\
 &=\boxed{\frac{\pi}{3\sqrt3}}.
 \end{aligned}
 $
+\begin{aligned}
 </details>
 
 <Quiz id="math-integrals-adv-practice-graph-signed-area" title="Graph-based signed and unsigned area">
 **Original graphical practice — not a PYQ.**
 
 A continuous piecewise-linear function $f$ is shown. Define
+\end{aligned}
 $
 I=\int_{-2}^{3}f(x)\,dx,\qquad
 J=\int_{-2}^{3}|f(x)|\,dx.
 $
+\begin{aligned}
 Find $J^2-I^2$.
 
 <figure>
@@ -323,6 +358,7 @@ Find $J^2-I^2$.
 ---
 
 The positive triangular area is $A_+=\frac12(4)(2)=4$. The negative triangular area has magnitude $A_-=\frac12(1)(1)=1/2$. Thus
+\end{aligned}
 $
 I=A_+-A_-=\frac72,\qquad
 J=A_++A_-=\frac92.
