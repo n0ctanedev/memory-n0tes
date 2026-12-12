@@ -39,13 +39,14 @@ The current sheet contains **four verified PYQs**: three from the official 2026 
 - [Official JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) — Paper 1, Q57, indefinite integral of $\sin^2x$ and statements about periodicity.
 - [Official JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) — Paper 2, Q52, repeated composition of $f(x)=x/(1+x^n)^{1/n}$ and an indefinite integral.
 - [Official JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Paper 1, **Q48**, the integral involving $\sec^2x/(\sec x+\tan x)^{9/2}$. The earlier resource entry mislabelled this as Q45; the official paper locator is Q48.
+- [Official JEE Advanced 2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf#page=8) — page 8, Q16–Q17 share a weighted-integral stem with $f(x)=\sin^2x$ and $g(x)=\sqrt{\pi x/2-x^2}$. The new SVG redraws the semicircular weight function; both paper questions are numeric response.
 - [Official JEE Advanced 2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) — Paper 2, Q15–Q16 shared stem. The first asks for the number of intersections of two exponential-trigonometric curves; the second asks for the numerical expression derived from the area between them. A new scaled-gap SVG explains the alternating lobes; the solution integrates the true, exponentially weighted gap.
 - [JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) — the 2027 syllabus was still marked “Coming soon” when this bank was prepared.
 - [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest published syllabus used provisionally until the 2027 syllabus is released.
 
 ### JEE Advanced bank composition
 
-The sheet contains **five paper questions/sub-questions**: three verified historical PYQs (2007 Paper 1 Q57, 2007 Paper 2 Q52 and 2012 Paper 1 Q48) plus the two linked 2026 Paper 2 questions (Q15–Q16). It adds **three original higher-level practice items**: a symmetric rational definite integral, an improper rational integral, and a graph-based signed/unsigned-area problem. Numeric questions remain numeric-response items.
+The sheet contains **seven verified paper questions/sub-questions**: three historical PYQs (2007 Paper 1 Q57, 2007 Paper 2 Q52 and 2012 Paper 1 Q48), two linked numeric questions from 2024 Paper 2 (Q16–Q17), and two linked numeric questions from 2026 Paper 2 (Q15–Q16). It adds **three original higher-level practice items**: a symmetric rational definite integral, an improper rational integral, and a graph-based signed/unsigned-area problem. Shared stems and numeric-response formats are preserved.
 
 ## Approved Hindi / English revision videos
 
