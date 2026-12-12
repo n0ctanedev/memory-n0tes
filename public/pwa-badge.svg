@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title desc">
+  <title id="title">Memory N0tes notification badge</title>
+  <desc id="desc">A white geometric letter N on a transparent background.</desc>
+  <path d="M15 57V15h10l22 27V15h10v42H47L25 30v27z" fill="var(--n0ct-text-primary, #FFFFFF)"/>
+</svg>
