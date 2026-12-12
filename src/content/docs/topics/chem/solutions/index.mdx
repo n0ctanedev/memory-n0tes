@@ -27,6 +27,7 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import idealVapourPressureCompositionSvg from './assets/ideal-vapour-pressure-composition.svg?raw';
 import vapourPressureDeviationsSvg from './assets/vapour-pressure-deviations.svg?raw';
 
@@ -261,7 +262,7 @@ $
 
 For an ideal binary solution, total vapour pressure varies linearly with liquid-phase mole fraction.
 
-<div class="theme-adaptive-svg" set:html={idealVapourPressureCompositionSvg} />
+<ThemeSvg svg={idealVapourPressureCompositionSvg} />
 
 **Vapour composition**
 
@@ -353,7 +354,7 @@ Does not obey Raoult's law over the entire composition range.
 Positive: weaker A–B → higher vapour pressure  |  Negative: stronger A–B → lower vapour pressure
 ~~~
 
-<div class="theme-adaptive-svg" set:html={vapourPressureDeviationsSvg} />
+<ThemeSvg svg={vapourPressureDeviationsSvg} />
 
 ~~~mermaid
 mindmap

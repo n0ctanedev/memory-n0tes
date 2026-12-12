@@ -1,0 +1,9 @@
+---
+interface Props {
+  svg: string;
+}
+
+const { svg } = Astro.props;
+---
+
+<div class="theme-adaptive-svg" set:html={svg} />

@@ -27,6 +27,7 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import fieldLinesSvg from './assets/field-lines.svg?raw';
 import gaussianSurfacesSvg from './assets/gaussian-surfaces.svg?raw';
 
@@ -200,7 +201,7 @@ The force is in the field direction for a positive charge and opposite to the fi
 
 ## Electric field lines
 
-<div class="theme-adaptive-svg" set:html={fieldLinesSvg} />
+<ThemeSvg svg={fieldLinesSvg} />
 
 An electric field line is a curve whose tangent at each point gives the direction of the electric field there.
 
@@ -296,7 +297,7 @@ $
 
 The Gaussian surface is an imaginary closed surface chosen to exploit symmetry. Gauss's law is always valid, but it gives a simple field calculation only when the symmetry makes the field magnitude and direction sufficiently uniform over useful parts of the surface.
 
-<div class="theme-adaptive-svg" set:html={gaussianSurfacesSvg} />
+<ThemeSvg svg={gaussianSurfacesSvg} />
 
 ### Infinitely long straight line of charge
 

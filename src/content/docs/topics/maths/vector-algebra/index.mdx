@@ -28,6 +28,7 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import vectorParallelogramSvg from './assets/vector-parallelogram.svg?raw';
 import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
 
@@ -211,7 +212,7 @@ $
 
 Geometrically, use the triangle (head-to-tail) rule or the parallelogram rule. The diagonal from the common initial point represents $\vec a+\vec b$.
 
-<div class="theme-adaptive-svg" set:html={vectorParallelogramSvg} />
+<ThemeSvg svg={vectorParallelogramSvg} />
 
 Vector addition is commutative and associative:
 
@@ -334,7 +335,7 @@ $
 
 Its direction is given by the right-hand rule: curl the fingers from $\vec a$ toward $\vec b$ through the smaller angle; the thumb gives the direction of $\vec a\times\vec b$.
 
-<div class="theme-adaptive-svg" set:html={vectorCrossProductSvg} />
+<ThemeSvg svg={vectorCrossProductSvg} />
 
 ### Component and determinant forms
 

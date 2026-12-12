@@ -26,6 +26,7 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import concentrationTimeOrdersSvg from './assets/concentration-time-orders.svg?raw';
 import activationEnergyCatalysisSvg from './assets/activation-energy-catalysis.svg?raw';
 
@@ -260,7 +261,7 @@ First-order half-life is independent of the initial concentration. Equal time in
 
 ### Comparing zero and first order
 
-<div class="theme-adaptive-svg" set:html={concentrationTimeOrdersSvg} />
+<ThemeSvg svg={concentrationTimeOrdersSvg} />
 
 | Feature | Zero order | First order |
 |---|---|---|
@@ -332,7 +333,7 @@ Use kelvin for both temperatures and consistent energy units for $E_a$ and $R$. 
 
 Activation energy is the minimum additional energy that reactant molecules must acquire to reach the activated state along a reaction pathway. The energy profile shows the energy barrier between reactants and the transition state.
 
-<div class="theme-adaptive-svg" set:html={activationEnergyCatalysisSvg} />
+<ThemeSvg svg={activationEnergyCatalysisSvg} />
 
 A catalyst provides a different pathway with a lower activation-energy barrier. It does not change the initial/final energy difference for the reaction or the equilibrium constant. It accelerates forward and reverse reactions through the alternative mechanism.
 

@@ -28,6 +28,7 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import galvanicCellSvg from './assets/galvanic-cell.svg?raw';
 import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
 
@@ -127,7 +128,7 @@ $
 - Electrons travel through the external wire from zinc to copper.
 - The salt bridge completes the internal ionic circuit and prevents charge build-up in the half-cells.
 
-<div class="theme-adaptive-svg" set:html={galvanicCellSvg} />
+<ThemeSvg svg={galvanicCellSvg} />
 
 ### Salt bridge
 
@@ -295,7 +296,7 @@ $
 
 Here $\alpha$ is the degree of dissociation and $\Lambda_m^\circ$ the limiting molar conductivity.
 
-<div class="theme-adaptive-svg" set:html={conductivityDilutionSvg} />
+<ThemeSvg svg={conductivityDilutionSvg} />
 
 ## Kohlrausch's law
 

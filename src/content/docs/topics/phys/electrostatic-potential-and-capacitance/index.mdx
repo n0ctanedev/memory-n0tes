@@ -27,6 +27,7 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import capacitorDielectricSvg from './assets/capacitor-dielectric.svg?raw';
 import potentialVsPositionSvg from './assets/potential-vs-position.svg?raw';
 
@@ -271,7 +272,7 @@ $
 
 ### Dielectric slab filling part of the gap
 
-<div class="theme-adaptive-svg" set:html={capacitorDielectricSvg} />
+<ThemeSvg svg={capacitorDielectricSvg} />
 
 A dielectric slab of thickness $d_1$ and relative permittivity $K$ fills the full plate area; the remaining air gap is $d_2$, with $d=d_1+d_2$. The two regions act as capacitors in series:
 
