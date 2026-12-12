@@ -1,6 +1,6 @@
 # 4. Question banks
 
-Question-bank minimums are hard completion requirements, not suggestions or targets. They apply independently to every applicable chapter page.
+Question counts are hard minimums only for the project's two fixed practice-page types. Entrance banks are curated by source quality, exam relevance and coverage, not by a numeric quota.
 
 ## Mandatory minimums
 
@@ -8,13 +8,10 @@ Question-bank minimums are hard completion requirements, not suggestions or targ
 |---|---:|
 | General MCQ | 25 |
 | Boards Questions | 30 |
-| JEE Main | 20 |
-| JEE Advanced | 20 |
-| NEET | 20 |
 
-The counts apply to each page separately. JEE Main and JEE Advanced must each contain at least 20 questions; they cannot share a combined total. NEET has its own minimum wherever the chapter is in the current NEET syllabus. Never create NEET Mathematics or JEE Biology pages.
+There is **no minimum or target count** for JEE Main, JEE Advanced or NEET banks. A small set of authenticated PYQs plus a few excellent practice problems can be more useful than twenty repetitive examples. Do not pad an entrance bank to make it look complete. If a syllabus area lacks strong questions, record the coverage gap in the chapter resources instead of manufacturing filler.
 
-A minimum is a floor, not a maximum. A chapter may need more questions to cover its syllabus properly. A chapter page below its applicable minimum is incomplete and must not be presented or merged as a finished question bank.
+Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics paper; Mathematics entrance banks are JEE Main and JEE Advanced only.
 
 ### What counts as one question
 
@@ -71,20 +68,50 @@ General MCQ may use any reliable, checkable source; it does not share the same s
 
 ## JEE Main, JEE Advanced and NEET
 
-Use existing exam-page filenames and native Starlight Quiz.
+Use the existing exam-page filenames and the native Starlight Quiz for choice-based questions. Create a page only when the chapter belongs to that exam's current syllabus.
 
-- Each applicable exam page must contain at least **20 distinct questions on that exam**. JEE Main, JEE Advanced and NEET are separate banks with separate minimums.
-- Cover the full current exam-syllabus scope for the chapter. Include a progressive difficulty range and variety of actual exam formats: single-correct, multiple-correct, numerical/integer, matching or other formats only when that format is supported by the cited paper and the installed Quiz component.
-- Prefer verified PYQs first. Supplement with source-grounded probable/practice questions from reputable, chapter-relevant question banks and standard references to achieve coverage and the minimum.
-- Mention the **year** for every PYQ. Preserve the exam identity and paper/session/shift distinction where relevant. Verify each PYQ against the original paper and official final key or an authoritative official answer record.
-- Label non-PYQ material clearly as **Probable** or **Practice**. A coaching worksheet or chapter-wise collection is not an official PYQ merely because it resembles an exam question.
-- Follow the latest applicable NTA/JEE Advanced syllabus and notices. Historical or out-of-syllabus questions need a clear label and must not be represented as current-syllabus questions.
-- Give every question a complete worked explanation. For multi-correct and numerical formats, explain the accepted answer/response precisely.
-- Keep pages concise at the item level: question, choices/answer format, compact PYQ year label or practice label, and explanation. Avoid long introductions and repetitive source boilerplate.
-- Keep the native Quiz and QuizResults components as the source of truth. Where the current exam has a verified fixed marking scheme, the existing ExamScoreSummary may appear immediately below QuizResults; it must derive total, answered and correct counts from native quiz progress/results, never from a duplicated question model.
-- Do not add a custom question model, duplicate answer key or parallel quiz interface. Do not show a paper-wide raw score for JEE Advanced when its section/question marking rules vary; retain native correctness results instead.
-- Never add a fake year or label non-PYQs as PYQs.
-- If fewer than 20 suitable PYQs exist in the chosen source set, use verified PYQs plus reputable source-grounded probable/practice items. Do not fabricate provenance or repeat the same problem to hit 20.
+### Source hierarchy and authentication
+
+- Start with the current official syllabus and information bulletin. Record the syllabus year and any provisional boundary when the new syllabus is not yet published.
+- Prefer original official question papers and official final answer keys. Inspect the paper page/figure itself; do not authenticate a question using OCR, a coaching answer page or a search-result snippet alone.
+- Reputable chapter-wise PYQ indexes and coaching solutions are **discovery/cross-check sources**, not proof of PYQ identity. Follow their locators back to an official paper whenever possible.
+- Record exact exam, year, paper, date, shift, question number and response type only when verified. When one element cannot be confirmed, do not invent it; keep the item out of the authenticated-PYQ set or label the uncertainty clearly.
+- A question whose numbers, wording, diagram, conditions or structure have materially changed is **Adapted PYQ**, not a verbatim/verified PYQ. Link the source and state what was adapted.
+- Use **Original practice — not a PYQ** for a genuinely independently authored question. Use **Probable** only when the item is traceably based on a named syllabus, textbook exercise, official workbook or documented exam pattern. Do not call an invented question a likely future exam question.
+
+### No quota; quality and coverage gate
+
+- There is no fixed minimum or target number of JEE Main, JEE Advanced or NEET questions. The bank is ready when it contains a defensible selection of authentic exam questions and genuinely useful practice that covers the important in-syllabus skills.
+- Choose the strongest questions first. Preserve a well-authenticated PYQ even when it is foundational, but do not surround it with dozens of easy direct-substitution or one-line recall examples.
+- Original practice should normally require a meaningful chain of reasoning: combining two or more chapter skills, interpreting conditions/domains/parameters, reasoning from a graph/figure, or selecting an efficient method. Routine one-step exercises belong in notes or formula drills, not a high-level entrance bank.
+- A set should demonstrate range (foundational-to-hard) without becoming a collection of routine examples. Include a harder tail, not only template problems.
+- Audit every examinable subtopic and core skill. Do not mistake a large count for coverage. Keep distinct methods and question families; remove duplicate ideas, cosmetic number changes and near-identical variants.
+- Keep a visible and truthful PYQ / Adapted PYQ / Original practice split in the chapter resources. If a category has no authentic source question, say so; do not manufacture one.
+- If high-quality source material is sparse, publish the smaller well-curated bank and report the unsolved coverage gap. Never lower the quality bar to reach a quota.
+
+### Match the actual examination format
+
+- JEE Main Paper 1 (2027 pattern checked): Mathematics has a Section A of single-correct MCQs and a Section B of numerical-answer questions. Preserve that difference. Use native Quiz for MCQs; render numeric-response items as a clear question followed by a collapsible worked answer (for example, an HTML details/summary block). Do not invent distractors to turn a numerical PYQ into an MCQ.
+- JEE Main marking and section rules can change. Derive any score summary from the applicable current bulletin; never hard-code a remembered format onto another year.
+- JEE Advanced formats and marking rules vary by year and question. Preserve the format used by the source paper: single-correct, multiple-correct, numerical/integer, matching or shared-stem. Keep multi-part questions together when they share a stem, and retain numeric-response questions without artificial options.
+- The native Starlight Quiz supports choice-based questions; use it for supported MCQs/multiple-correct selections. Use a collapsible worked-answer block for numeric responses, matching/shared-stem formats that the plugin cannot represent faithfully, or any other unsupported format. Do not fake a format to fit the component.
+- NEET is limited to its actual subjects and current syllabus. Do not create NEET Maths or JEE Biology pages.
+
+### Question construction and solutions
+
+- Every question must match the current exam syllabus, question style and intended difficulty. A historical PYQ outside the current syllabus may be included only in a clearly marked historical/enrichment section; it must not be passed off as current-syllabus practice.
+- Every item needs a checked final answer and a complete but concise explanation. Explain the key method choice, non-obvious substitution, sign/endpoint/domain condition, rejected cases and units where relevant.
+- For multiple-correct questions, explain each correct and false statement. For numerical questions, show enough work to reproduce the exact value/accepted response.
+- Distractors must diagnose common mathematical or conceptual errors. Avoid obviously implausible options, four algebraic variants of the same answer, or distractors created only to fill an MCQ template.
+- For shared-stem questions, retain the full common setup once, then state each linked sub-question and its own response format. Do not split related items in a way that loses shared data.
+- Use stable unique Quiz IDs. Preserve existing IDs when a question remains the same; only change an ID when correcting source identity or when the content has been replaced. Keep exactly one QuizResults component after the choice-based bank.
+
+### Subject-specific quality checks
+
+- For Mathematics, ensure the question genuinely tests an examinable skill: a standard integral alone is not enough for an entrance-bank practice item; prefer strategic substitutions, symmetry, partial fractions mixed with conditions, integration by parts inside a definite evaluation, graph/area interpretation, parameter cases, sign analysis or optimisation where the syllabus permits.
+- For Applications of Derivatives, include questions where the derivative sign chart must be inferred, not merely differentiated; test repeated stationary points, endpoint/absolute extrema, parameter thresholds, related rates, or optimisation with a real constraint when they fit the exam syllabus.
+- For diagrams and graphs, use them only when the problem needs the information shown. Preserve source labels and dimensions for PYQs. Original practice diagrams must be labelled as original and must not imitate an official figure so closely that they imply source provenance.
+- Do not force out-of-scope tangents/normals or Rolle/Lagrange MVT items into JEE Main when the current Main syllabus does not list them. Recheck syllabus boundaries whenever a new syllabus is published.
 
 ## Graph and diagram audit
 
