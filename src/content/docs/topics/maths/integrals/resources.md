@@ -26,11 +26,12 @@ The CHSE Board bank uses independently worded, syllabus-mapped questions and doe
   - **Q17 · MCQ:** evaluate the long-interval integral of $\sin^4x+\cos^4x$.
   - **Q19 · MCQ:** recover an antiderivative from a partial-fraction integrand and a given function value; then combine logarithmic coefficients.
   - **Q24 · numerical response:** area between a hyperbola and a line, followed by a logarithmic expression. The original geometry is redrawn as an original, labelled SVG for legibility.
+- **JEE Main 2024 · 06 April · Shift 2 · Q25 · numerical response:** integrate a sum of two greatest-integer functions over $[0,3]$. The NTA final answer key is on page 6 of the official Session 2 final-key PDF; the question-text locator reproduces the original paper statement and records 23 as the official answer.
 - [NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) — official notices, syllabi, papers and keys.
 
 ### JEE Main bank composition
 
-The current sheet contains **three verified PYQs** from the official 2026 paper and **three original practice items**. The practice set deliberately tests a reflection property combined with a rational integral, substitution followed by partial fractions, and integration by parts in a definite integral. The paper's numeric-answer Q24 remains a numeric-response question; it is not converted into an MCQ.
+The current sheet contains **four verified PYQs**: three from the official 2026 paper and the 2024 greatest-integer numerical question. It adds **four original practice items**: a reflection property combined with a rational integral, substitution followed by partial fractions, definite integration by parts, and a weighted reflection/King's-property problem. Numeric-answer PYQs remain numeric-response questions; they are not converted into MCQs.
 
 ## JEE Advanced
 
