@@ -100,7 +100,6 @@ const config = {
 
   sidebar: {
     topicDisplay: 'dropdown',
-    autoCollapse: true,
     topics: [
       subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
       subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),

@@ -24,7 +24,7 @@ Biology chapters use a Diagrams & Processes page in place of Derivations.
 
 ## Learning features
 
-- Starlight-N0ct v1.2.x
+- Starlight-N0ct v2.0.3
 - KaTeX + mhchem for mathematical and chemical notation
 - Mermaid for concept and process diagrams
 - Starlight Quiz for interactive MCQs
