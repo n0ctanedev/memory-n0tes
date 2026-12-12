@@ -10,6 +10,7 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import integralsSignedAreaGraph from './assets/piecewise-signed-area.svg?raw';
 import exponentialTrigonometricGapSvg from './assets/exponential-trigonometric-gap.svg?raw';
+import semicircleWeightedIntegralSvg from './assets/semicircle-weighted-integral.svg?raw';
 
 # Integrals — JEE Advanced
 
@@ -174,6 +175,70 @@ Thus
 =\boxed{2.5}.
 \]
 The graph shows the scaled gap $e^x(C_2-C_1)$ for legibility; the area calculation correctly uses the actual gap, including $e^{-x}$.
+</details>
+
+## Shared-stem numeric questions · JEE Advanced 2024 Paper 2 · Q16–Q17
+
+**Verified PYQ · JEE Advanced 2024 · Paper 2 · Q16–Q17**
+
+For $0\le x\le\pi/2$, define
+\[
+f(x)=\sin^2x,\qquad
+g(x)=\sqrt{\frac{\pi x}{2}-x^2}.
+\]
+
+<ThemeSvg svg={semicircleWeightedIntegralSvg} />
+
+**Q16 — Numeric response:** Evaluate
+\[
+2\int_0^{\pi/2}f(x)g(x)\,dx-\int_0^{\pi/2}g(x)\,dx.
+\]
+
+<details>
+<summary>Answer and worked solution</summary>
+
+**Accepted answer: 0**
+
+Complete the square:
+\[
+g(x)=\sqrt{\left(\frac\pi4\right)^2-\left(x-\frac\pi4\right)^2}.
+\]
+Thus $g$ is the upper semicircle of radius $\pi/4$, so
+\[
+\int_0^{\pi/2}g(x)\,dx
+=\frac12\pi\left(\frac\pi4\right)^2
+=\frac{\pi^3}{32}.
+\]
+Also $g(\pi/2-x)=g(x)$ and
+\[
+f(x)+f\left(\frac\pi2-x\right)
+=\sin^2x+\cos^2x=1.
+\]
+Writing $I=\int_0^{\pi/2}f(x)g(x)\,dx$, reflection gives
+\[
+2I=\int_0^{\pi/2}g(x)\,dx=\frac{\pi^3}{32},
+\]
+hence $I=\pi^3/64$. Therefore the requested value is
+\[
+2I-\frac{\pi^3}{32}
+=\boxed0.
+\]
+</details>
+
+**Q17 — Numeric response:** Find
+\[
+\frac{16}{\pi^3}\int_0^{\pi/2}f(x)g(x)\,dx.
+\]
+
+<details>
+<summary>Answer and worked solution</summary>
+
+Using the same value $I=\pi^3/64$ from Q16,
+\[
+\frac{16}{\pi^3}I
+=\frac{16}{\pi^3}\cdot\frac{\pi^3}{64}
+=\boxed{\frac14}.
+\]
 </details>
 
 ## Original higher-level practice
