@@ -200,7 +200,7 @@ async function checkPage(file, subject, chapter, name) {
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
     checkQuizPage(data, label, true, legacyBank ? 0 : 20);
   }
-  if (name === "boards-questions.md") checkBoardsPage(data, label, legacyBank ? 0 : 30);
+  if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, legacyBank ? 0 : 30);
   if (name === "formula-sheet.md") await checkFormulaSheet(file, label);
 }
 
@@ -228,6 +228,9 @@ for (const subjectEntry of await readDir(root)) {
     const chapterDir = new URL(chapter + "/", subjectDir);
     const chapterFiles = await readDir(chapterDir);
     const names = chapterFiles.filter(item => item.isFile()).map(item => item.name);
+    if (names.includes("boards-questions.md") && names.includes("boards-questions.mdx")) {
+      errors.push(subject + "/" + chapter + ": duplicate boards-questions.md and boards-questions.mdx; keep only one");
+    }
 
     const overview = names.includes("index.mdx") ? "index.mdx" : names.includes("index.md") ? "index.md" : null;
     if (!overview) {
@@ -244,7 +247,7 @@ for (const subjectEntry of await readDir(root)) {
     chapterCount++;
     for (const name of names.filter(name => /\.(md|mdx)$/i.test(name))) {
       if (name === "index.md" || name === "index.mdx" ||
-          name === "general-mcq.mdx" || name === "boards-questions.md" ||
+          name === "general-mcq.mdx" || name === "boards-questions.md" || name === "boards-questions.mdx" ||
           name === "derivations.md" || name === "diagrams-and-processes.md" ||
           name === "jee-mains.mdx" || name === "jee-advanced.mdx" ||
           name === "neet.mdx" || name === "formula-sheet.md" ||
