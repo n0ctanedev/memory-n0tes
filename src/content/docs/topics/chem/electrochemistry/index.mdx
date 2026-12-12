@@ -1,0 +1,419 @@
+---
+title: "Electrochemistry"
+description: "Class XII Chemistry notes on galvanic cells, electrode potentials, Nernst equation, conductivity, electrolysis, batteries and corrosion."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Electrochemistry"
+  - "Redox reactions"
+  - "Galvanic cells"
+  - "Electrolytic cells"
+  - "Cell notation"
+  - "Salt bridge"
+  - "EMF of a cell"
+  - "Standard electrode potential"
+  - "Electrochemical series"
+  - "Nernst equation"
+  - "Gibbs energy"
+  - "Conductance"
+  - "Conductivity"
+  - "Molar conductivity"
+  - "Kohlrausch law"
+  - "Faraday laws"
+  - "Electrolysis"
+  - "Dry cell"
+  - "Lead accumulator"
+  - "Fuel cells"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Electrochemistry
+
+<small>Class XII Chemistry · NCERT Electrochemistry · CHSE Odisha Unit II</small>
+
+## Revision videos
+
+<div class="revision-video-tabs revision-video-tabs--electrochemistry">
+  <Tabs syncKey="chem-electrochemistry-revision">
+    <TabItem label="Quick Revision">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/LSl11rFEdXc" title="Electrochemistry — quick revision" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      [Watch on YouTube](https://www.youtube.com/watch?v=LSl11rFEdXc)
+    </TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/d4464t6ssCw" title="Electrochemistry — chapter one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      [Watch on YouTube](https://www.youtube.com/watch?v=d4464t6ssCw)
+    </TabItem>
+    <TabItem label="Extended One-Shot">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/8RAhIFtABhU" title="Electrochemistry — extended one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      [Watch on YouTube](https://www.youtube.com/watch?v=8RAhIFtABhU)
+    </TabItem>
+  </Tabs>
+</div>
+
+## Syllabus and exam-scope checkpoint
+
+- **Regular CHSE Odisha +2 Science Chemistry (2023–24), Unit II:** 12 periods and 9 marks. The stated scope is redox reactions; EMF and standard electrode potential; Nernst equation and its application to chemical cells; the relation between Gibbs energy and cell EMF; conductance in electrolytic solutions; specific and molar conductivity; variation with concentration; Kohlrausch's law; electrolysis and Faraday's laws at an elementary level; dry cell, electrolytic and galvanic cells, lead accumulator, fuel cells and corrosion.
+- **JEE Main 2027:** includes electrochemical/electrolytic cells, electrode potentials, Nernst equation, Gibbs-energy relation, conductance, Kohlrausch's law, Faraday electrolysis, batteries and fuel cells.
+- **NEET UG 2026:** the latest published syllabus checked for this chapter. It includes redox balancing, electrolytic and metallic conduction, molar conductivity and its concentration dependence, Kohlrausch's law, cell types, electrode potentials, Nernst equation, Gibbs-energy relation, dry cell, lead accumulator and fuel cells. Corrosion is not listed in the cited NEET unit and is omitted from the NEET question bank.
+- **JEE Advanced:** the latest complete official syllabus used here is 2026; the 2027 syllabus has not yet replaced it. Its Electrochemistry coverage includes electrochemical work, electrochemical series, Faraday's laws, equivalent conductivity, primary/secondary batteries, fuel cells and corrosion.
+
+## Chapter map
+
+- [Redox reactions and electrochemical cells](#redox-reactions-and-electrochemical-cells)
+- [Galvanic cells and cell EMF](#galvanic-cells-and-cell-emf)
+- [Standard electrode potential](#standard-electrode-potential)
+- [Nernst equation](#nernst-equation)
+- [Gibbs energy and equilibrium constant](#gibbs-energy-and-equilibrium-constant)
+- [Conductance in electrolytic solutions](#conductance-in-electrolytic-solutions)
+- [Molar conductivity and dilution](#molar-conductivity-and-dilution)
+- [Kohlrausch's law](#kohlrauschs-law)
+- [Electrolysis and Faraday's laws](#electrolysis-and-faradays-laws)
+- [Cells, batteries and corrosion](#cells-batteries-and-corrosion)
+- [CHSE Odisha scope](#chse-odisha-board-scope)
+- [Rapid revision](#rapid-revision)
+
+## Redox reactions and electrochemical cells
+
+Electrochemistry studies the relationship between chemical reactions and electrical energy. A redox reaction consists of oxidation and reduction occurring together.
+
+- **Oxidation:** loss of electrons; oxidation number increases.
+- **Reduction:** gain of electrons; oxidation number decreases.
+- **Oxidising agent:** accepts electrons and is reduced.
+- **Reducing agent:** donates electrons and is oxidised.
+
+An electrochemical cell uses a redox reaction to transfer charge. In a **galvanic (voltaic) cell**, a spontaneous redox reaction produces electrical energy. In an **electrolytic cell**, an external power supply drives a non-spontaneous reaction.
+
+### Anode and cathode
+
+| Electrode | Reaction | Galvanic cell | Electrolytic cell |
+|---|---|---|---|
+| Anode | Oxidation | Negative | Positive |
+| Cathode | Reduction | Positive | Negative |
+
+**Memory rule:** oxidation always occurs at the anode; reduction always occurs at the cathode. The signs change with cell type, but the reaction definitions do not.
+
+## Galvanic cells and cell EMF
+
+### Daniell cell
+
+A standard example is the zinc–copper cell:
+
+$
+\ce{Zn(s) + Cu^{2+}(aq) -> Zn^{2+}(aq) + Cu(s)}
+$
+
+Half-reactions:
+
+$
+\ce{Zn(s) -> Zn^{2+}(aq) + 2e-}
+$
+
+$
+\ce{Cu^{2+}(aq) + 2e- -> Cu(s)}
+$
+
+- Zinc is the anode; oxidation releases electrons.
+- Copper is the cathode; reduction consumes electrons.
+- Electrons travel through the external wire from zinc to copper.
+- The salt bridge completes the internal ionic circuit and prevents charge build-up in the half-cells.
+
+![Schematic Daniell galvanic cell with zinc anode, copper cathode, salt bridge and electron flow from zinc to copper.](./assets/galvanic-cell.svg)
+
+### Salt bridge
+
+A salt bridge generally contains an inert electrolyte whose ions do not react with the cell components.
+
+- Maintains electrical neutrality in both half-cells.
+- Allows ionic migration and completes the circuit.
+- Minimises direct mixing of the two electrolytes.
+- Reduces liquid-junction potential.
+
+In a working galvanic cell, anions from the bridge migrate towards the anode compartment, where cations are produced; cations migrate towards the cathode compartment, where cations are consumed.
+
+### Cell notation
+
+For the Daniell cell:
+
+$
+\ce{Zn(s) | Zn^{2+}(aq) || Cu^{2+}(aq) | Cu(s)}
+$
+
+A single vertical line separates phases; a double vertical line represents the salt bridge / liquid junction. The anode is conventionally written on the left and the cathode on the right. A comma separates species in the same phase.
+
+### EMF of a cell
+
+The cell EMF is the potential difference between the two electrodes under open-circuit conditions (no current drawn):
+
+{/* reference-formula */}
+$
+\boxed{E_{\mathrm{cell}}=E_{\mathrm{cathode}}-E_{\mathrm{anode}}}
+$
+
+When standard reduction potentials are used:
+
+{/* reference-formula */}
+$
+\boxed{E^\circ_{\mathrm{cell}}=E^\circ_{\mathrm{cathode}}-E^\circ_{\mathrm{anode}}}
+$
+
+For a spontaneous galvanic reaction, $E_{\mathrm{cell}}>0$. The EMF is an intensive property: multiplying a half-reaction does not multiply its electrode potential.
+
+## Standard electrode potential
+
+An individual electrode potential cannot be measured in isolation. It is measured relative to a reference electrode. The **standard hydrogen electrode (SHE)** is assigned $E^\circ=0.00\ \mathrm V$.
+
+Standard conditions mean dissolved species have unit activity (approximated by 1 mol L$^{-1}$ in dilute solutions), gases have standard pressure (commonly 1 bar), and pure solids and liquids are in their standard states. Temperature must be specified; school tables commonly use 298 K.
+
+The standard reduction potential describes the tendency of a species to gain electrons. A more positive reduction potential indicates a stronger oxidising agent in the corresponding oxidised form. A more negative reduction potential indicates a stronger reducing agent in the reduced form.
+
+### Electrochemical series
+
+Arrange standard reduction potentials in increasing or decreasing order to compare redox tendencies.
+
+- Higher $E^\circ_{\mathrm{red}}$: stronger tendency for reduction; oxidised form is a stronger oxidising agent.
+- Lower / more negative $E^\circ_{\mathrm{red}}$: reduced form is generally a stronger reducing agent.
+- A cell is spontaneous in the forward direction when the cathode reduction potential exceeds the anode reduction potential.
+
+Do not reverse the sign of a reduction potential unless writing the corresponding oxidation half-reaction.
+
+## Nernst equation
+
+Electrode and cell potentials depend on concentration / activity and gas pressure. For a reduction reaction:
+
+$
+\ce{Ox + ne- -> Red}
+$
+
+The Nernst equation is:
+
+{/* reference-formula */}
+$
+\boxed{E=E^\circ-\frac{RT}{nF}\ln Q}
+$
+
+At 298 K:
+
+{/* reference-formula */}
+$
+\boxed{E=E^\circ-\frac{0.0591}{n}\log_{10}Q}
+$
+
+- $n$: electrons transferred in the balanced reaction.
+- $Q$: reaction quotient, written for the balanced reaction; pure solids and liquids are omitted.
+- $F\approx96485\ \mathrm{C\,mol^{-1}}$.
+- $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
+- $T$: absolute temperature in kelvin.
+
+For a complete cell, use the balanced overall reaction and its reaction quotient. Activities of pure solids and liquids are unity and are omitted; use gas partial pressures where appropriate.
+
+**Concentration cell:** the electrodes are identical, so $E^\circ_{\mathrm{cell}}=0$. A potential is produced by the concentration difference; the cell operates spontaneously as concentrations approach equality.
+
+## Gibbs energy and equilibrium constant
+
+Maximum electrical work from a reversible cell equals the decrease in Gibbs energy:
+
+{/* reference-formula */}
+$
+\boxed{\Delta G=-nFE_{\mathrm{cell}}}
+$
+
+Under standard conditions:
+
+{/* reference-formula */}
+$
+\boxed{\Delta G^\circ=-nFE^\circ_{\mathrm{cell}}}
+$
+
+Thermodynamics also gives $\Delta G=\Delta G^\circ+RT\ln Q$. At equilibrium, $\Delta G=0$ and $Q=K$, hence $\Delta G^\circ=-RT\ln K$. Combining these relations:
+
+{/* reference-formula */}
+$
+\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
+$
+
+At 298 K:
+
+{/* reference-formula */}
+$
+\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
+$
+
+For a spontaneous standard cell, $E^\circ_{\mathrm{cell}}>0$, hence $\Delta G^\circ<0$ and $K>1$.
+
+## Conductance in electrolytic solutions
+
+Ionic solutions conduct electricity through movement of cations and anions. Metallic conduction is due to mobile electrons; electrolytic conduction involves mobile ions and is accompanied by chemical changes at electrodes.
+
+- Resistance: $R=V/I$, unit ohm ($\Omega$).
+- Conductance: $G=1/R$, unit siemens (S).
+- Resistivity: $\rho=RA/l$.
+- Conductivity (specific conductance): $\kappa=1/\rho$.
+
+For a conductivity cell with electrode separation $l$ and effective area $A$:
+
+{/* reference-formula */}
+$
+\boxed{\kappa=G\frac{l}{A}=G\times\text{cell constant}}
+$
+
+Cell constant is $l/A$, commonly in cm$^{-1}$; conductivity is commonly reported in S cm$^{-1}$ or S m$^{-1}$. Keep length, area and concentration units consistent.
+
+## Molar conductivity and dilution
+
+Molar conductivity is the conductance contribution of the volume of solution containing one mole of electrolyte. When $\kappa$ is in S cm$^{-1}$ and concentration $c$ in mol L$^{-1}$:
+
+{/* reference-formula */}
+$
+\boxed{\Lambda_m=\frac{\kappa\times1000}{c}}
+$
+
+The unit is S cm$^2$ mol$^{-1}$. In SI units, use $\Lambda_m=\kappa/c$ with $c$ in mol m$^{-3}$ to obtain S m$^2$ mol$^{-1}$.
+
+### Effect of dilution
+
+- **Conductivity $\kappa$ decreases** on dilution because the number of ions per unit volume decreases.
+- **Molar conductivity $\Lambda_m$ increases** on dilution because ionic mobility/interionic effects improve and, for weak electrolytes, the degree of ionisation also increases.
+- **Strong electrolytes:** $\Lambda_m$ increases gradually on dilution; interionic attractions become weaker.
+- **Weak electrolytes:** $\Lambda_m$ increases sharply on dilution because ionisation increases substantially.
+
+For a weak electrolyte:
+
+{/* reference-formula */}
+$
+\boxed{\alpha=\frac{\Lambda_m}{\Lambda_m^\circ}}
+$
+
+Here $\alpha$ is the degree of dissociation and $\Lambda_m^\circ$ the limiting molar conductivity.
+
+![Qualitative graph showing specific conductivity decreasing and molar conductivity increasing as dilution increases.](./assets/conductivity-dilution.svg)
+
+## Kohlrausch's law
+
+**Kohlrausch's law of independent migration of ions:** at infinite dilution, each ion contributes independently to the total limiting molar conductivity of an electrolyte.
+
+For electrolyte $A_xB_y$:
+
+{/* reference-formula */}
+$
+\boxed{\Lambda_m^\circ=x\lambda_+^\circ+y\lambda_-^\circ}
+$
+
+Here $\lambda_i^\circ$ is the limiting ionic molar conductivity.
+
+The law is used to calculate limiting molar conductivity of weak electrolytes from strong-electrolyte data, determine degree of dissociation of weak electrolytes, and estimate solubility of sparingly soluble salts from conductivity.
+
+Example for acetic acid:
+
+$
+\begin{aligned}
+\Lambda^\circ(\ce{CH3COOH})
+&=\Lambda^\circ(\ce{HCl})\\
+&\quad+\Lambda^\circ(\ce{CH3COONa})\\
+&\quad-\Lambda^\circ(\ce{NaCl})
+\end{aligned}
+$
+
+## Electrolysis and Faraday's laws
+
+Electrolysis uses an external DC source to drive a non-spontaneous chemical change. Cations move towards the cathode and are reduced; anions move towards the anode and are oxidised.
+
+**Faraday's first law:** the mass of substance deposited / liberated at an electrode is proportional to the charge passed:
+
+$
+m\propto Q,\qquad Q=It.
+$
+
+**Faraday's second law:** for the same quantity of electricity through different electrolytes, the masses deposited are proportional to their equivalent masses.
+
+One mole of electrons carries one Faraday of charge: $F\approx96485\ \mathrm{C\,mol^{-1}}$.
+
+For an electrode reaction involving $n$ electrons per formula unit:
+
+{/* reference-formula */}
+$
+\boxed{m=\frac{MIt}{nF}}
+$
+
+Here $M$ is molar mass; $I$ is current in A; $t$ is time in s. For gas liberated, calculate moles from $Q/(nF)$ using the balanced electrode half-reaction.
+
+## Cells, batteries and corrosion
+
+### Primary dry cell (Leclanché type)
+
+- Primary cell: not designed for electrical recharging.
+- Zinc container acts as the anode (negative terminal) and is oxidised.
+- Carbon rod is the current collector at the cathode; the cathodic mixture contains manganese dioxide and carbon.
+- Electrolyte is a moist paste, commonly involving ammonium chloride / zinc chloride.
+- Manganese dioxide acts as a depolariser.
+
+### Lead accumulator
+
+A rechargeable secondary cell. During discharge, lead is oxidised at the anode and lead dioxide is reduced at the cathode. Both plates form lead sulfate; sulfuric acid is consumed and water is formed.
+
+$
+\ce{Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O}
+$
+
+During charging, the reaction is driven in the reverse direction by an external power supply.
+
+### Hydrogen–oxygen fuel cell
+
+A fuel cell converts the chemical energy of continuously supplied fuel and oxidant directly into electrical energy. For the hydrogen–oxygen cell, the overall reaction is:
+
+$
+\ce{2H2(g) + O2(g) -> 2H2O(l)}
+$
+
+In an alkaline cell, hydrogen is oxidised at the anode and oxygen is reduced at the cathode. Water is the overall product. A fuel cell can operate as long as fuel and oxidant are supplied.
+
+### Corrosion
+
+Corrosion is the gradual deterioration of a metal by chemical / electrochemical reaction with its environment. Rusting of iron is an electrochemical process involving anodic dissolution of iron and cathodic reduction of oxygen in moist air.
+
+Anodic reaction:
+
+$
+\ce{Fe -> Fe^{2+} + 2e-}
+$
+
+Cathodic reaction in neutral / basic aerated water:
+
+$
+\ce{O2 + 2H2O + 4e- -> 4OH-}
+$
+
+Iron ions and hydroxide ions form hydroxide species which oxidise and dehydrate to hydrated iron(III) oxide (rust). Prevention methods include barrier coating, galvanising, alloying and cathodic protection using a sacrificial anode.
+
+## CHSE Odisha board scope
+
+The regular CHSE Odisha +2 Science 2023–24 Unit II names redox reactions; EMF and standard electrode potential; Nernst equation and its applications; Gibbs-energy / EMF relation; electrolytic conductance; specific and molar conductivity; concentration variation; Kohlrausch's law; electrolysis and Faraday's laws (elementary idea); dry cell, electrolytic and galvanic cells, lead accumulator, fuel cells and corrosion.
+
+Entrance extensions include more intensive use of reaction quotients and equilibrium constants, concentration cells, detailed conductance calculations and multi-step electrolysis numericals. NEET 2026 does not explicitly list corrosion in its Electrochemistry unit; corrosion practice is therefore retained in CHSE / JEE Advanced coverage, not the NEET page.
+
+## Rapid revision
+
+| Topic | Key result |
+|---|---|
+| Anode / cathode | Oxidation / reduction in every cell |
+| Galvanic cell | Anode −; cathode + |
+| Electrolytic cell | Anode +; cathode − |
+| Cell EMF | $E_{\mathrm{cathode}}-E_{\mathrm{anode}}$ |
+| Spontaneous galvanic reaction | $E_{\mathrm{cell}}>0$ |
+| Nernst (298 K) | $E=E^\circ-(0.0591/n)\log Q$ |
+| Gibbs energy | $\Delta G=-nFE$ |
+| Standard Gibbs energy | $\Delta G^\circ=-nFE^\circ$ |
+| Equilibrium | $\log K=nE^\circ/0.0591$ at 298 K |
+| Conductivity | $\kappa=G(l/A)$ |
+| Molar conductivity | $\Lambda_m=1000\kappa/c$ for $\kappa$ in S cm$^{-1}$ and $c$ in mol L$^{-1}$ |
+| Kohlrausch | $\Lambda_m^\circ=\sum_i\nu_i\lambda_i^\circ$ |
+| Weak electrolyte | $\alpha=\Lambda_m/\Lambda_m^\circ$ |
+| Electrolysis | $m=MIt/(nF)$ |
+| Faraday constant | $F\approx96485\ \mathrm{C\,mol^{-1}}$ |
