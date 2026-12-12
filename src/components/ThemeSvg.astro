@@ -26,8 +26,8 @@ const idMap = new Map(
 const themedSvg = source
   .replace(/\bid=(["'])([^"']+)\1/g, (_match, quote, id) =>
     `id=${quote}${idMap.get(id) ?? id}${quote}`)
-  .replace(/\baria-labelledby=(["'])([^"']+)\1/g, (_match, quote, values) =>
-    `aria-labelledby=${quote}${values.split(/\s+/).map((id) => idMap.get(id) ?? id).join(' ')}${quote}`)
+  .replace(/\baria-labelledby=(["'])([^"']+)\1/g, (_match, quote, values: string) =>
+    `aria-labelledby=${quote}${values.split(/\s+/).map((id: string) => idMap.get(id) ?? id).join(' ')}${quote}`)
   .replace(/url\(#([^)]+)\)/g, (_match, id) =>
     `url(#${idMap.get(id) ?? id})`)
   .replace(/\b(href|xlink:href)=(["'])#([^"']+)\2/g, (_match, attr, quote, id) =>
