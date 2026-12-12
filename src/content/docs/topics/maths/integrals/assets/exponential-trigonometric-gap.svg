@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" role="img" aria-labelledby="title desc">
+<title id="title">Scaled gap between two exponential trigonometric curves</title>
+<desc id="desc">The curve g of x equals sine x plus cosine x minus one crosses the x-axis at zero, pi over two, two pi and five pi over two. Its positive and negative lobes identify alternating regions between the original curves.</desc>
+<rect width="820" height="450" rx="18" fill="var(--n0ct-base)"/>
+<g stroke="var(--n0ct-border)" stroke-width="1">
+<path d="M70 95H780M70 160H780M70 225H780M70 290H780M70 355H780"/>
+<path d="M70 70V375M212 70V375M354 70V375M496 70V375M638 70V375M780 70V375"/>
+</g>
+<g stroke="var(--n0ct-text-muted)" stroke-width="2.5" fill="none"><path d="M70 225H785"/><path d="M70 390V55"/></g>
+<!-- x scale 90 px/radian; y = 0 at 225, y scale 80 px/unit. Curve samples are exact rounded values. -->
+<path d="M70 225 L88 201 L106 180 L124 166 L142 161 L160 168 L178 185 L196 207 L212 225" fill="none" stroke="var(--n0ct-success)" stroke-width="5" stroke-linecap="round"/>
+<path d="M212 225 L230 270 L248 310 L266 341 L284 360 L302 365 L320 357 L338 338 L356 312 L374 282 L392 252 L410 225 L428 203 L446 188 L464 180 L482 181 L500 192 L518 212 L536 225" fill="none" stroke="var(--n0ct-danger)" stroke-width="5" stroke-linecap="round"/>
+<path d="M536 225 L554 199 L572 178 L590 164 L608 161 L626 169 L644 186 L662 207 L680 225" fill="none" stroke="var(--n0ct-success)" stroke-width="5" stroke-linecap="round"/>
+<g stroke="var(--n0ct-warning)" stroke-width="2" stroke-dasharray="6 6"><path d="M212 225V385"/><path d="M536 225V385"/><path d="M680 225V385"/></g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">
+<text x="70" y="414" text-anchor="middle">0</text><text x="212" y="414" text-anchor="middle">π/2</text><text x="536" y="414" text-anchor="middle">2π</text><text x="680" y="414" text-anchor="middle">5π/2</text>
+<text x="788" y="230">x</text><text x="82" y="58">g(x)</text>
+<text x="142" y="138" text-anchor="middle" fill="var(--n0ct-success)">+</text>
+<text x="374" y="382" text-anchor="middle" fill="var(--n0ct-danger)">−</text>
+<text x="608" y="138" text-anchor="middle" fill="var(--n0ct-success)">+</text>
+</g>
+<text x="410" y="35" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="var(--n0ct-text-primary)">Scaled gap: eˣ(C₂ − C₁) = sin x + cos x − 1</text>
+<text x="410" y="439" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="var(--n0ct-text-muted)">Sign pattern of the vertical separation; the actual area still includes the factor e⁻ˣ.</text>
+</svg>
