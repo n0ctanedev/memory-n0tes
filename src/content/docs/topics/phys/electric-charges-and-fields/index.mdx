@@ -27,14 +27,17 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import fieldLinesSvg from './assets/field-lines.svg?raw';
+import gaussianSurfacesSvg from './assets/gaussian-surfaces.svg?raw';
 
 # Electric Charges and Fields
 
 ## Revision videos
 
-<div class="revision-video-tabs revision-video-tabs--electric-charges">
+<div class="revision-video-tabs">
   <Tabs syncKey="electric-charges-and-fields-revision">
-    <TabItem label="Next Toppers">
+    <TabItem label="Quick Revision · 26 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -47,11 +50,9 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Next Toppers - 12th Science · Ravi Sir · Hindi/Hinglish · 25:37 (26 min).</small>
-
-      [Watch on YouTube](https://www.youtube.com/watch?v=nDUpKE0pWJE)
+      <small>Next Toppers - 12th Science · Ravi Sir · Published: not listed</small>
     </TabItem>
-    <TabItem label="Next Toppers — SWAHA">
+    <TabItem label="Chapter One-Shot · 69 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -64,10 +65,9 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Next Toppers - 12th Science · Ravi Sir · Hindi/Hinglish · 1:09:16 (69 min).</small>
-      [Watch on YouTube](https://www.youtube.com/watch?v=BbI4MhU-BYc)
+      <small>Next Toppers - 12th Science · Ravi Sir · Published: not listed</small>
     </TabItem>
-    <TabItem label="Rakshak Sir Science">
+    <TabItem label="Extended Chapter One-Shot · 142 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -80,8 +80,7 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Rakshak Sir Science · Hindi/Hinglish · 2:21:35 (142 min).</small>
-      [Watch on YouTube](https://www.youtube.com/watch?v=oROKtbRr8R0)
+      <small>Rakshak Sir Science · Rakshak Sir · Published: not listed</small>
     </TabItem>
   </Tabs>
 </div>
@@ -202,7 +201,7 @@ The force is in the field direction for a positive charge and opposite to the fi
 
 ## Electric field lines
 
-![Schematic electric field lines for an isolated positive charge, an isolated negative charge and an electric dipole; arrows show the field direction from positive to negative charge.](./assets/field-lines.svg)
+<ThemeSvg svg={fieldLinesSvg} />
 
 An electric field line is a curve whose tangent at each point gives the direction of the electric field there.
 
@@ -298,7 +297,7 @@ $
 
 The Gaussian surface is an imaginary closed surface chosen to exploit symmetry. Gauss's law is always valid, but it gives a simple field calculation only when the symmetry makes the field magnitude and direction sufficiently uniform over useful parts of the surface.
 
-![Gaussian surfaces matched to an infinite line charge, an infinite plane sheet and a spherically symmetric charge distribution.](./assets/gaussian-surfaces.svg)
+<ThemeSvg svg={gaussianSurfacesSvg} />
 
 ### Infinitely long straight line of charge
 

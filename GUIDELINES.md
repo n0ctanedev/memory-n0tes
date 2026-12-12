@@ -18,7 +18,7 @@ Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](S
 
 ## Non-negotiable rules
 
-- Work on exactly one explicitly requested chapter at a time. Do not refactor other chapters as collateral work.
+- Default to exactly one explicitly requested chapter at a time. When the maintainer explicitly requests a site-wide maintenance/refactor sweep, limit changes to existing affected pages and do not create new chapters or filler content.
 - Do not create placeholder chapters, empty boilerplate pages, pending-content notices, fake sidebar entries or template-only files.
 - Register only chapters and pages that contain real content. Optional pages are created only when useful and appropriate.
 - Chapter overview pages use index.mdx so they can embed the synced Hindi-video tabs. Migrate older index.md chapter pages when that chapter is next refactored. Subject-level indexes may remain index.md.

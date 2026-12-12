@@ -26,6 +26,9 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import concentrationTimeOrdersSvg from './assets/concentration-time-orders.svg?raw';
+import activationEnergyCatalysisSvg from './assets/activation-energy-catalysis.svg?raw';
 
 # Chemical Kinetics
 
@@ -33,25 +36,25 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 ## Revision videos
 
-<div class="revision-video-tabs revision-video-tabs--chemical-kinetics">
+<div class="revision-video-tabs">
   <Tabs syncKey="chem-kinetics-revision">
-    <TabItem label="Quick Revision">
+    <TabItem label="Quick Revision · 32 min">
       <div class="not-content">
         <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/eEcLOTEH1g4" title="Chemical Kinetics quick revision" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
-      [Watch on YouTube](https://www.youtube.com/watch?v=eEcLOTEH1g4)
+      <small>Channel not listed · Educator not listed · Published: not listed</small>
     </TabItem>
-    <TabItem label="Chapter One-Shot">
+    <TabItem label="Chapter One-Shot · 60 min">
       <div class="not-content">
         <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/dSkvQBNT9NA" title="Chemical Kinetics chapter one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
-      [Watch on YouTube](https://www.youtube.com/watch?v=dSkvQBNT9NA)
+      <small>Channel not listed · Educator not listed · Published: not listed</small>
     </TabItem>
-    <TabItem label="Extended One-Shot">
+    <TabItem label="Extended Chapter One-Shot · 150 min">
       <div class="not-content">
         <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/WuARVOxfRNQ" title="Chemical Kinetics extended one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
-      [Watch on YouTube](https://www.youtube.com/watch?v=WuARVOxfRNQ)
+      <small>Channel not listed · Educator not listed · Published: not listed</small>
     </TabItem>
   </Tabs>
 </div>
@@ -95,10 +98,10 @@ the reaction rate is defined with stoichiometric coefficients so that the same p
 $
 \boxed{
 \begin{aligned}
-r&=-\frac{1}{a}\frac{d[A]}{dt}\\
-&=-\frac{1}{b}\frac{d[B]}{dt}\\
-&=\frac{1}{c}\frac{d[C]}{dt}\\
-&=\frac{1}{d}\frac{d[D]}{dt}
+r&=-\frac{d[A]}{a\,dt}\\
+&=-\frac{d[B]}{b\,dt}\\
+&=\frac{d[C]}{c\,dt}\\
+&=\frac{d[D]}{d\,dt}
 \end{aligned}
 }
 $
@@ -113,8 +116,8 @@ Over a finite interval from $t_1$ to $t_2$, the average rate is calculated from 
 $
 \boxed{
 \begin{aligned}
-r_{\mathrm{avg}}&=-\frac{1}{a}\frac{[A]_{t_2}-[A]_{t_1}}{t_2-t_1}\\
-&=\frac{1}{c}\frac{[C]_{t_2}-[C]_{t_1}}{t_2-t_1}
+r_{\mathrm{avg}}&=-\frac{[A]_{t_2}-[A]_{t_1}}{a(t_2-t_1)}\\
+&=\frac{[C]_{t_2}-[C]_{t_1}}{c(t_2-t_1)}
 \end{aligned}
 }
 $
@@ -129,8 +132,8 @@ The instantaneous rate is the limiting rate over a very small time interval. On 
 $
 \boxed{
 \begin{aligned}
-r&=-\frac{1}{a}\frac{d[A]}{dt}\\
-&=\frac{1}{c}\frac{d[C]}{dt}
+r&=-\frac{d[A]}{a\,dt}\\
+&=\frac{d[C]}{c\,dt}
 \end{aligned}
 }
 $
@@ -258,7 +261,7 @@ First-order half-life is independent of the initial concentration. Equal time in
 
 ### Comparing zero and first order
 
-![Schematic concentration-versus-time plots for zero-order and first-order reactions. The zero-order line falls linearly; the first-order curve decays exponentially.](./assets/concentration-time-orders.svg)
+<ThemeSvg svg={concentrationTimeOrdersSvg} />
 
 | Feature | Zero order | First order |
 |---|---|---|
@@ -330,7 +333,7 @@ Use kelvin for both temperatures and consistent energy units for $E_a$ and $R$. 
 
 Activation energy is the minimum additional energy that reactant molecules must acquire to reach the activated state along a reaction pathway. The energy profile shows the energy barrier between reactants and the transition state.
 
-![Energy profile comparing an uncatalysed pathway with a catalysed pathway. The catalysed pathway has a lower activation-energy peak; the initial and final energy levels are unchanged.](./assets/activation-energy-catalysis.svg)
+<ThemeSvg svg={activationEnergyCatalysisSvg} />
 
 A catalyst provides a different pathway with a lower activation-energy barrier. It does not change the initial/final energy difference for the reaction or the equilibrium constant. It accelerates forward and reverse reactions through the alternative mechanism.
 

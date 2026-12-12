@@ -30,10 +30,10 @@ For $aA+bB\rightarrow cC+dD$:
 $
 \boxed{
 \begin{aligned}
-r&=-\frac{1}{a}\frac{d[A]}{dt}\\
-&=-\frac{1}{b}\frac{d[B]}{dt}\\
-&=\frac{1}{c}\frac{d[C]}{dt}\\
-&=\frac{1}{d}\frac{d[D]}{dt}
+r&=-\frac{d[A]}{a\,dt}\\
+&=-\frac{d[B]}{b\,dt}\\
+&=\frac{d[C]}{c\,dt}\\
+&=\frac{d[D]}{d\,dt}
 \end{aligned}
 }
 $
@@ -42,7 +42,7 @@ Average disappearance rate of A:
 
 <!-- formula-result -->
 $
-\boxed{r_{\mathrm{avg},A}=-\frac{1}{a}\frac{\Delta[A]}{\Delta t}}
+\boxed{r_{\mathrm{avg},A}=-\frac{\Delta[A]}{a\,\Delta t}}
 $
 
 ## Rate law and order

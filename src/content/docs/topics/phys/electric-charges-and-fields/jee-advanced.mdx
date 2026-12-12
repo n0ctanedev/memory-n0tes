@@ -7,6 +7,8 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import fieldLinesSvg from './assets/field-lines.svg?raw';
 
 # Electric Charges and Fields — JEE Advanced
 
@@ -68,7 +70,7 @@ Opposite vertices give equal and opposite field vectors at the centre. The two d
 
 ## Field lines and dipoles
 
-![Schematic electric field lines for an isolated positive charge, an isolated negative charge and an electric dipole; arrows show the field direction from positive to negative charge.](./assets/field-lines.svg)
+<ThemeSvg svg={fieldLinesSvg} />
 
 <Quiz id="ecf-adv-05" title="Reading a field-line sketch">
 Use the field-line sketch above. Which statements are correct?

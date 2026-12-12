@@ -7,6 +7,8 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import jeeMainPerpendicularDipolesSvg from './assets/jee-main-perpendicular-dipoles.svg?raw';
 
 # Electric Charges and Fields — JEE Main
 
@@ -293,7 +295,7 @@ The components are perpendicular, so $E=\sqrt{(3E_0)^2+(4E_0)^2}=5E_0$.
 </Quiz>
 
 <Quiz id="ecf-main-2026-apr02-s1-q36" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q36">
-![Redrawn schematic of the perpendicular dipoles A and B centred at O, with point X on the axial line of A and equatorial line of B.](./assets/jee-main-perpendicular-dipoles.svg)
+<ThemeSvg svg={jeeMainPerpendicularDipolesSvg} />
 
 Two short electric dipoles A and B have mutually perpendicular axes. A point X lies on the axial line of A and the equatorial line of B, at the same distance $r$ from their common centre O. The resultant electric field at X makes an angle of $60^\circ$ with the axial line of A. Find $p_B/p_A$.
 
