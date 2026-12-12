@@ -28,6 +28,8 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import galvanicCellSvg from './assets/galvanic-cell.svg?raw';
+import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
 
 # Electrochemistry
 
@@ -35,25 +37,25 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 ## Revision videos
 
-<div class="revision-video-tabs revision-video-tabs--electrochemistry">
+<div class="revision-video-tabs">
   <Tabs syncKey="chem-electrochemistry-revision">
-    <TabItem label="Quick Revision">
+    <TabItem label="Quick Revision · 30 min">
       <div class="not-content">
         <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/LSl11rFEdXc" title="Electrochemistry — quick revision" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
-      [Watch on YouTube](https://www.youtube.com/watch?v=LSl11rFEdXc)
+      <small>Next Toppers - 12th Science · Educator not listed · Published: not listed</small>
     </TabItem>
-    <TabItem label="Chapter One-Shot">
+    <TabItem label="Chapter One-Shot · 60 min">
       <div class="not-content">
         <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/d4464t6ssCw" title="Electrochemistry — chapter one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
-      [Watch on YouTube](https://www.youtube.com/watch?v=d4464t6ssCw)
+      <small>Channel not listed · Educator not listed · Published: not listed</small>
     </TabItem>
-    <TabItem label="Extended One-Shot">
+    <TabItem label="Extended Chapter One-Shot · 150 min">
       <div class="not-content">
         <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/8RAhIFtABhU" title="Electrochemistry — extended one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
-      [Watch on YouTube](https://www.youtube.com/watch?v=8RAhIFtABhU)
+      <small>Next Toppers - 12th Science · Tapur Ma'am · Published: not listed</small>
     </TabItem>
   </Tabs>
 </div>
@@ -125,7 +127,7 @@ $
 - Electrons travel through the external wire from zinc to copper.
 - The salt bridge completes the internal ionic circuit and prevents charge build-up in the half-cells.
 
-![Schematic Daniell galvanic cell with zinc anode, copper cathode, salt bridge and electron flow from zinc to copper.](./assets/galvanic-cell.svg)
+<div class="theme-adaptive-svg" set:html={galvanicCellSvg} />
 
 ### Salt bridge
 
@@ -272,7 +274,7 @@ Molar conductivity is the conductance contribution of the volume of solution con
 
 {/* reference-formula */}
 $
-\boxed{\Lambda_m=\frac{\kappa\times1000}{c}}
+\boxed{\Lambda_m=\frac{1000\kappa}{c}}
 $
 
 The unit is S cm$^2$ mol$^{-1}$. In SI units, use $\Lambda_m=\kappa/c$ with $c$ in mol m$^{-3}$ to obtain S m$^2$ mol$^{-1}$.
@@ -293,7 +295,7 @@ $
 
 Here $\alpha$ is the degree of dissociation and $\Lambda_m^\circ$ the limiting molar conductivity.
 
-![Qualitative graph showing specific conductivity decreasing and molar conductivity increasing as dilution increases.](./assets/conductivity-dilution.svg)
+<div class="theme-adaptive-svg" set:html={conductivityDilutionSvg} />
 
 ## Kohlrausch's law
 

@@ -28,14 +28,16 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import vectorParallelogramSvg from './assets/vector-parallelogram.svg?raw';
+import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
 
 # Vector Algebra
 
 <small>Elements of Mathematics · Class XII · Part II · Chapter 12 · Odisha CHSE</small>
 
-<div class="revision-video-tabs revision-video-tabs--vector-algebra">
+<div class="revision-video-tabs">
   <Tabs syncKey="vector-algebra-revision-video">
-    <TabItem label="Next Toppers">
+    <TabItem label="Quick Revision · 18 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -48,11 +50,9 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Required rapid chapter recap · Kuldeep Sir · official Next Toppers 12th Science · approximately 18 min. The session is a compressed CBSE/Class XII recap; use the CHSE scope notes below for syllabus alignment.</small>
-
-      [Watch on YouTube](https://www.youtube.com/watch?v=Q31dVHCp404)
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: not listed</small>
     </TabItem>
-    <TabItem label="Science and Fun">
+    <TabItem label="Extended Chapter One-Shot · 143 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -65,15 +65,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Optional extended one-shot · Ushank Sir · official Science and Fun Education · 143 min (2 h 23 min). Covers Class XII NCERT concepts and examples; cross-check CHSE-specific notation and scope.</small>
-
-      [Watch on YouTube](https://www.youtube.com/watch?v=U7nSbEZyYnA)
+      <small>Science and Fun Education · Ushank Sir · Published: not listed</small>
     </TabItem>
   </Tabs>
 </div>
-<small><strong>Outstanding mandatory resource:</strong> no 60–90-minute full Vector Algebra one-shot by a currently approved Mathematics teacher/channel could be verified. The optional 15–20-minute focused micro-revision slot is also unfilled; the 18-minute video above is a complete rapid recap, not a subtopic-only micro-lesson. No out-of-range lecture is being substituted.</small>
-
-[Formula sheet](/topics/maths/vector-algebra/formula-sheet/) · [Boards Questions](/topics/maths/vector-algebra/boards-questions/) · [General MCQ](/topics/maths/vector-algebra/general-mcq/)
 
 ## Chapter map
 
@@ -216,7 +211,7 @@ $
 
 Geometrically, use the triangle (head-to-tail) rule or the parallelogram rule. The diagonal from the common initial point represents $\vec a+\vec b$.
 
-![Parallelogram rule of vector addition: two vectors from a common origin, their translated copies and the diagonal resultant.](./assets/vector-parallelogram.svg)
+<div class="theme-adaptive-svg" set:html={vectorParallelogramSvg} />
 
 Vector addition is commutative and associative:
 
@@ -339,7 +334,7 @@ $
 
 Its direction is given by the right-hand rule: curl the fingers from $\vec a$ toward $\vec b$ through the smaller angle; the thumb gives the direction of $\vec a\times\vec b$.
 
-![Right-hand rule for the vector product: a and b lie in the xy-plane and a cross b points along the positive z direction.](./assets/vector-cross-product.svg)
+<div class="theme-adaptive-svg" set:html={vectorCrossProductSvg} />
 
 ### Component and determinant forms
 

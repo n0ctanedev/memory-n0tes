@@ -58,11 +58,10 @@ Match the current Class XII chapter and exam scope. A CBSE/NCERT/JEE resource ma
 ## Tabs and presentation
 
 - Place the video selector at the very top of each chapter's `index.mdx`, before the chapter notes.
-- Use Starlight `Tabs` and `TabItem` imported from `@astrojs/starlight/components`.
-- Use one tab per selected approved YouTube channel. Use the channel name as the tab label and show the verified runtime as a separate, right-aligned suffix on that same tab row, in minutes (for example, `18 min`, `75 min`, `143 min`).
-- Use a chapter-specific `syncKey`.
-- Embed videos with a descriptive title and an accessible direct-watch link. Use `youtube-nocookie.com`.
-- Keep the layout responsive and only load/show the selected tab's player.
-- Add a concise description below each player: slot type, teacher, language, exact chapter coverage and any limitation.
-- Show missing mandatory slots as text—not as empty tabs or fake players.
-- Migrate a chapter overview from `index.md` to `index.mdx` when it is next refactored. Subject-level indexes may remain `.md`.
+- Use Starlight `Tabs` and `TabItem` imported from `@astrojs/starlight/components`, with a chapter-specific `syncKey`.
+- Use semantic slot labels rather than channel names: `Quick Revision`, `Chapter One-Shot`, `Focused Revision` (when applicable), and `Extended Chapter One-Shot`. Put the actual runtime directly in the tab label, for example `Quick Revision · 18 min`.
+- Embed videos with a descriptive title using `youtube-nocookie.com`; keep the direct-watch link out of the tab body when the embedded player is already available.
+- Under each player, show exactly one concise credit line in this format: `<Channel-name> · <educator name> · Published: <date>`. Do not add summaries, syllabus caveats, scope notes, language labels, verification/validation statements, sourcing notes, slot-status explanations or other editorial text below the player or after the tab group.
+- Use the exact channel, educator and publication date only when they can be verified. When publication date is unavailable, write `Published: not listed`; do not estimate or invent a date. Do not invent a channel or teacher attribution—use an explicit `not listed` marker when a field cannot be verified.
+- Show missing mandatory slots as text outside the tab group only when the maintainer asks for resource-gap reporting. Never create a fake player or placeholder tab.
+- Preserve the actual videos and their direct IDs when changing labels or presentation. Keep the layout responsive and only load/show the selected tab's player.

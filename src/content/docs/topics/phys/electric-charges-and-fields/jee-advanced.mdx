@@ -6,8 +6,8 @@ sidebar:
   order: 6
 ---
 
-import { Quiz, QuizResults } from 'starlight-quiz/components';
 
+import fieldLinesSvg from './assets/field-lines.svg?raw';
 # Electric Charges and Fields — JEE Advanced
 
 The questions are original **Practice**, not claimed PYQs. They test multi-step reasoning, vector symmetry, approximations and Gauss-law selection. JEE Advanced 2027's syllabus page has not yet published its syllabus; recheck this bank when the official syllabus is released. The present content is based on the established electrostatics topic set.
@@ -68,7 +68,7 @@ Opposite vertices give equal and opposite field vectors at the centre. The two d
 
 ## Field lines and dipoles
 
-![Schematic electric field lines for an isolated positive charge, an isolated negative charge and an electric dipole; arrows show the field direction from positive to negative charge.](./assets/field-lines.svg)
+<div class="theme-adaptive-svg" set:html={fieldLinesSvg} aria-label="Schematic electric field lines for an isolated positive charge, an isolated negative charge and an electric dipole; arrows show the field direction from positive to negative charge." />
 
 <Quiz id="ecf-adv-05" title="Reading a field-line sketch">
 Use the field-line sketch above. Which statements are correct?

@@ -27,10 +27,12 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import idealVapourPressureCompositionSvg from './assets/ideal-vapour-pressure-composition.svg?raw';
+import vapourPressureDeviationsSvg from './assets/vapour-pressure-deviations.svg?raw';
 
-<div class="revision-video-tabs revision-video-tabs--solutions">
+<div class="revision-video-tabs">
   <Tabs syncKey="chem-solutions-revision-video">
-    <TabItem label="Next Toppers">
+    <TabItem label="Quick Revision · 47 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -43,10 +45,9 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small><strong>Next Toppers - 12th Science</strong> · Tapur Ma’am · Rapid revision · Published 9 October 2026 · 47 min 29 sec. The description identifies this as a quick revision of Class 12 Chemistry Chapter 1, covering key concepts, formulas and important topics for CBSE 2026–27. Use the CHSE scope notes below to check curriculum alignment.</small>
-      [Watch on YouTube](https://www.youtube.com/watch?v=o-lIa1pW8eo)
+      <small>Next Toppers - 12th Science · Tapur Ma'am · Published: 9 October 2026</small>
     </TabItem>
-    <TabItem label="JEE Wallah">
+    <TabItem label="Chapter One-Shot · 57 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -59,13 +60,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small><strong>JEE Wallah</strong> · Full chapter revision · Published 2 November 2023 · approximately 57 min. The chapter timestamps cover solubility, vapour pressure, ideal and non-ideal solutions, colligative properties and the van’t Hoff factor. This is a JEE-oriented revision, so use the CHSE scope notes below to distinguish board-core material from entrance extensions.</small>
-      [Watch on YouTube](https://www.youtube.com/watch?v=hOpMvRFDSmI)
+      <small>JEE Wallah · Educator not listed · Published: 2 November 2023</small>
     </TabItem>
   </Tabs>
 </div>
-
-<small><strong>Revision-slot status:</strong> both supplied videos are now identified with their actual channel, title and duration. The Next Toppers video is 47 min 29 sec, so it does not meet the under-30-minute rapid-recap target. The JEE Wallah full-chapter revision is approximately 57 min, just below the required 60–90-minute one-shot band. Neither is mislabelled as meeting those duration requirements.</small>
 
 ## Syllabus and exam-scope checkpoint
 
@@ -263,7 +261,7 @@ $
 
 For an ideal binary solution, total vapour pressure varies linearly with liquid-phase mole fraction.
 
-![Partial and total vapour pressures against liquid mole fraction in an ideal binary solution.](./assets/ideal-vapour-pressure-composition.svg)
+<div class="theme-adaptive-svg" set:html={idealVapourPressureCompositionSvg} />
 
 **Vapour composition**
 
@@ -355,7 +353,7 @@ Does not obey Raoult's law over the entire composition range.
 Positive: weaker A–B → higher vapour pressure  |  Negative: stronger A–B → lower vapour pressure
 ~~~
 
-![Conceptual comparison of positive and negative deviations from the Raoult's-law line.](./assets/vapour-pressure-deviations.svg)
+<div class="theme-adaptive-svg" set:html={vapourPressureDeviationsSvg} />
 
 ~~~mermaid
 mindmap

@@ -43,6 +43,8 @@ KaTeX correctness is mandatory, especially in Maths.
 - Use source-consistent notation. Define symbols, units, domains, sign conventions and validity conditions.
 - Chemical species and reactions use mhchem inside math, for example $\ce{2H2 + O2 -> 2H2O}$.
 - Multiline derivations use valid aligned or gathered environments. Alignment points must be correct. Do not start a row with a bare equals sign or nest math environments.
+- Prefer a single combined fraction when a short reciprocal factor multiplies a simple derivative/rate fraction, especially when the numerator is 1. For example, write $-\frac{1}{a}\frac{d[A]}{dt}$ as $-\frac{d[A]}{a\,dt}$ when it improves readability.
+- Preserve separate fraction factors in intermediate algebra when they make a transformation visible (for example, $(x/y)(a/b)$ in a working step). In the final simplified expression, multiply all numerator factors together and all denominator factors together (for example, $ac/bd$). Do not mechanically combine fractions when it makes the expression harder to read.
 - In chapter-overview notes, box reusable reference formulas and identities as described above. Do not box worked-example final answers or intermediate working merely to emphasise the last line.
 
 Visually review rendered math and run the KaTeX check. Fix syntax errors instead of replacing expressions with plain-text approximations.
@@ -67,6 +69,13 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 - Prefer clean original SVGs or properly reusable, attributed assets over blurry screenshots.
 - Store each asset in the chapter's assets/ directory and provide meaningful alt text.
 - Never create a derivations page for Biology.
+
+## Theme-adaptive custom SVG diagrams
+
+- Every custom SVG used in published pages must follow the active Starlight-N0ct theme palette and light/dark appearance, including named palette switches.
+- Inline SVG source into its MDX page with a raw asset import (for example, `import diagram from './assets/diagram.svg?raw'`) and render it with `set:html`. A standalone SVG loaded through Markdown/image `src` cannot inherit the page's CSS custom properties.
+- Replace hard-coded page backgrounds, text, grid, borders and series colors with the available `--n0ct-*` CSS variables. Use semantic palette roles (base/surface, text, muted/border, primary/secondary/accent, success/warning) rather than a fixed color scheme.
+- Keep the SVG's `<title>`, `<desc>` and viewBox. Confirm text/lines/fills remain distinguishable in every supported palette and in both light and dark appearance.
 
 ## Formula sheets — optional
 

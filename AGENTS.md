@@ -1,7 +1,7 @@
 # Agent Instructions — Memory N0tes
 
 - Read GUIDELINES.md and the relevant files under guidelines/ before editing study content.
-- Work on exactly one maintainer-requested chapter at a time. Do not refactor other chapters opportunistically.
+- Default to one maintainer-requested chapter at a time. When the maintainer explicitly requests a site-wide maintenance sweep, touch only the existing affected pages and do not generate new chapters or filler content.
 - Register only chapters and pages that contain real content. Never create placeholder files, empty boilerplate pages or pending-content notices.
 - Chapter overviews use index.mdx and start with Hindi synced revision-video tabs. Subject indexes may remain index.md.
 - Notes: Elements + CHSE scope for Mathematics; NCERT baseline with CHSE scope for PCB.

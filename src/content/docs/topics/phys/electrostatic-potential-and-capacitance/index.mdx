@@ -27,14 +27,16 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import capacitorDielectricSvg from './assets/capacitor-dielectric.svg?raw';
+import potentialVsPositionSvg from './assets/potential-vs-position.svg?raw';
 
 # Electrostatic Potential and Capacitance
 
 ## Revision videos
 
-<div class="revision-video-tabs revision-video-tabs--electrostatic-potential">
+<div class="revision-video-tabs">
   <Tabs syncKey="electrostatic-potential-and-capacitance-revision">
-    <TabItem label="Next Toppers">
+    <TabItem label="Quick Revision · 24 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -47,11 +49,9 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Next Toppers - 12th Science · Ravi Sir · Hindi/Hinglish · 24:03 (24 min).</small>
-
-      [Watch on YouTube](https://www.youtube.com/watch?v=mXmj3SvINFk)
+      <small>Next Toppers - 12th Science · Ravi Sir · Published: not listed</small>
     </TabItem>
-    <TabItem label="Next Toppers — SWAHA Part 1">
+    <TabItem label="Chapter One-Shot · 86 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -64,10 +64,9 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Next Toppers - 12th Science · Ravi Sir · Hindi/Hinglish · 1:25:57 (86 min).</small>
-      [Watch on YouTube](https://www.youtube.com/watch?v=UaDP8yQ_nDU)
+      <small>Next Toppers - 12th Science · Ravi Sir · Published: not listed</small>
     </TabItem>
-    <TabItem label="Rakshak Sir Science">
+    <TabItem label="Extended Chapter One-Shot · 158 min">
       <div class="not-content">
         <iframe
           width="100%"
@@ -80,8 +79,7 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
           allowFullScreen
         ></iframe>
       </div>
-      <small>Rakshak Sir Science · Hindi/Hinglish · 2:38:13 (158 min).</small>
-      [Watch on YouTube](https://www.youtube.com/watch?v=IhJSYCxnfRY)
+      <small>Rakshak Sir Science · Rakshak Sir · Published: not listed</small>
     </TabItem>
   </Tabs>
 </div>
@@ -273,7 +271,7 @@ $
 
 ### Dielectric slab filling part of the gap
 
-![Cross-section of a parallel-plate capacitor with a dielectric slab of relative permittivity K filling half the plate separation; the dielectric and air regions are in series along the field.](./assets/capacitor-dielectric.svg)
+<div class="theme-adaptive-svg" set:html={capacitorDielectricSvg} />
 
 A dielectric slab of thickness $d_1$ and relative permittivity $K$ fills the full plate area; the remaining air gap is $d_2$, with $d=d_1+d_2$. The two regions act as capacitors in series:
 
