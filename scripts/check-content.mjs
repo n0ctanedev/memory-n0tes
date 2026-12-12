@@ -198,7 +198,9 @@ async function checkPage(file, subject, chapter, name) {
   const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
   if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    checkQuizPage(data, label, true, legacyBank ? 0 : 20);
+    // Entrance banks are source- and quality-gated, not padded to a fixed count.
+    // Keep structural, stable-ID, keyed-answer and worked-explanation checks.
+    checkQuizPage(data, label, true, 0);
   }
   if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, legacyBank ? 0 : 30);
   if (name === "formula-sheet.md") await checkFormulaSheet(file, label);
