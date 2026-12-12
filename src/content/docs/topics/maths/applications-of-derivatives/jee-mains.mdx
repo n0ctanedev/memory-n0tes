@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Main"
-description: "Twelve verified JEE Main PYQs and three original graph, optimisation and related-rate practice problems."
+description: "20 JEE Main paper questions on monotonicity, extrema, optimisation and related rates, including visual PYQs."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -8,12 +8,15 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
-import aodDerivativeGraph from './assets/fprime-parabola.svg?raw';
+import aod2025PiecewiseSvg from './assets/aod-2025-jan28-piecewise.svg?raw';
+import aod2025RectangleSvg from './assets/aod-2025-jan24-region-rectangle.svg?raw';
+import aod2025SphereSvg from './assets/aod-2025-jan23-spherical-shell.svg?raw';
+import aod2024ParabolaRectangleSvg from './assets/aod-2024-apr08-parabola-rectangle.svg?raw';
+import aod2024TriangleSvg from './assets/aod-2024-jan30-parabolic-triangle.svg?raw';
 
 # Applications of Derivatives — JEE Main
 
-The verified PYQs are retained with their confirmed year/shift/question identifiers; items whose subject classification or source identity did not hold up were removed. The former quota-filling practice items have been replaced by a graph-reading question, a constrained optimisation problem and a numeric related-rates problem. Practice is labelled honestly; none of it is presented as a prediction or PYQ.
+20 sourced paper questions are retained or added. Cross-topic PYQs are clearly labelled where the principal skill involves a derivative or optimisation argument; original practice fillers have been removed.
 
 ## Verified previous-year questions
 
@@ -168,6 +171,11 @@ The derivative is zero at $x=-1$ and is undefined at $x=0$, where the function i
 
 A triangle has one vertex at the origin. Its other vertices are $(x,y)$ and $(-x,y)$ on $y=-2x^2+54$, with $y>0$. Find its maximum area.
 
+<figure>
+  <ThemeSvg svg={aod2024TriangleSvg} />
+  <figcaption>Parabola and symmetric triangle; coordinates follow the paper's curve.</figcaption>
+</figure>
+
 - [ ] $88$
 - [ ] $122$
 - [ ] $92$
@@ -316,99 +324,186 @@ a+x_1+x_2=3+6+9=\boxed{18}.
 $
 </Quiz>
 
-## Original exam-level practice
 
-<Quiz id="math-aod-main-practice-derivative-sign-graph" title="Graph of the derivative · monotonicity and extrema">
-**Original graphical practice — not a PYQ.**
 
-The curve shown is $y=f'(x)$. Which statement is correct?
+## Additional verified previous-year questions
 
-<figure>
-  <ThemeSvg svg={aodDerivativeGraph} />
-  <figcaption>The plotted curve is the derivative, not the original function.</figcaption>
-</figure>
+<Quiz id="math-aod-jee-main-2025-jan23-s2-q15" title="JEE Main 2025 · 23 January · Shift 2 · Q15">
+**Verified PYQ · related rates · spherical shell**
 
-- [ ] $f$ is decreasing on $(-\infty,-1)$ and increasing on $(-1,2)$.
-- [x] $f$ increases on $(-\infty,-1)$, decreases on $(-1,2)$ and increases on $(2,\infty)$.
-- [ ] $f$ has a local minimum at $x=-1$ and a local maximum at $x=2$.
-- [ ] $f$ is increasing on all of $\mathbb R$.
+A spherical chocolate ball is covered by a uniform ice-cream layer. When the layer thickness is $1$ cm, the ice-cream volume melts at $81\text{ cm}^3/\text{min}$ and its thickness decreases at $1/(4\pi)\text{ cm/min}$. Find the chocolate ball's surface area.
 
----
+<figure><ThemeSvg svg={aod2025SphereSvg} /><figcaption>Cross-section of the chocolate core and melting ice-cream shell; not to scale.</figcaption></figure>
 
-The sign of $f'$ gives the monotonicity of $f$. It is positive to the left of $-1$, negative between the roots, and positive to the right of $2$. Thus $f$ has a local maximum at $-1$ and a local minimum at $2$.
-</Quiz>
-
-<Quiz id="math-aod-main-practice-open-box-optimisation" title="Open box · absolute volume maximum">
-**Original practice — not a PYQ.**
-
-Squares of side $x$ are cut from the four corners of a $30\text{ cm}\times20\text{ cm}$ rectangular sheet. The sides are folded up to make an open box. Which value of $x$ gives the maximum volume?
-
-- [x] $\dfrac{25-5\sqrt7}{3}\text{ cm}$
-- [ ] $\dfrac{25+5\sqrt7}{3}\text{ cm}$
-- [ ] $5\text{ cm}$
-- [ ] $\dfrac{10}{3}\text{ cm}$
+- [ ] $196\pi$
+- [ ] $128\pi$
+- [x] $256\pi$
+- [ ] $225\pi$
 
 ---
 
-The permitted domain is $0<x<10$. The volume is
+Let $R$ be the outer radius. Since $dR/dt=-1/(4\pi)$ and $dV/dt=-81$,
 $
-\begin{aligned}
-V(x)&=x(30-2x)(20-2x)\\
-&=4x^3-100x^2+600x.
-\end{aligned}
+-81=4\pi R^2\left(-\frac1{4\pi}\right),
 $
-Then
+so $R=9$. The ice-cream thickness is $1$, hence the chocolate radius is $8$ and
 $
-\begin{aligned}
-V'(x)&=12x^2-200x+600
-&=4(3x^2-50x+150).
-\end{aligned}
-$
-The stationary values are
-$
-x=\frac{25\pm5\sqrt7}{3}.
-$
-The larger root is outside the physical domain. At the smaller root, $V''(x)=24x-200<0$, and the endpoint volumes approach zero. Therefore the absolute maximum occurs at
-$
-\boxed{x=\frac{25-5\sqrt7}{3}\text{ cm}}.
+\boxed{S=4\pi(8)^2=256\pi\text{ cm}^2}.
 $
 </Quiz>
 
-**Original practice — numeric response · conical tank related rates**
+<details class="entrance-question">
+<summary>JEE Main 2025 · 28 January · Shift 1 · Q14 · piecewise graph</summary>
 
-An inverted conical tank is $6$ m high and has top radius $3$ m. Water enters at $3\pi\text{ m}^3\text{/min}$. When the water depth is $2$ m, find the rate at which the radius of the water surface is increasing, in m/min.
+**Verified PYQ · sum of local-minimum values · graph-based**
 
-<details>
-<summary>Answer and worked solution</summary>
+The function is
+$
+f(x)=
+\begin{cases}
+1-2x,&x<-1,\\
+(7+2|x|)/3,&-1\le x\le2,\\
+\frac{11}{18}(x-4)(x-5),&x>2.
+\end{cases}
+$
+Find the sum of all its local-minimum values.
 
-**Answer: 1.5**
+<figure><ThemeSvg svg={aod2025PiecewiseSvg} /><figcaption>Faithful redraw of the piecewise branches and the two local minima.</figcaption></figure>
 
-By similar triangles, $r/h=3/6=1/2$, so $r=h/2$. The water volume is
+The middle branch has a local minimum at $x=0$ with value $7/3$. The final branch is an upward parabola with vertex at $x=9/2$, where $f=-11/72$. Hence
 $
-V=\frac13\pi r^2h=\frac{\pi h^3}{12}.
+\boxed{\frac73-\frac{11}{72}=\frac{157}{72}}.
 $
-Differentiate with respect to time:
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2025 · 24 January · Shift 1 · Q17 · constrained rectangle</summary>
+
+**Verified PYQ · optimisation with a region boundary · graph-based**
+
+In
 $
-\frac{dV}{dt}=\frac{\pi h^2}{4}\frac{dh}{dt}.
+R=\{(x,y):0\le x,\ x\le y\le9-\tfrac{11}{3}x^2\},
 $
-At $h=2$ and $dV/dt=3\pi$,
+find the maximum area of an axis-parallel rectangle inscribed in $R$.
+
+<figure><ThemeSvg svg={aod2025RectangleSvg} /><figcaption>Inscribed rectangle between the line and the downward-opening parabolic boundary.</figcaption></figure>
+
+Let the right edge be at $x=t$. Width $t$ and height $9-\frac{11}{3}t^2-t$ give
 $
-\begin{aligned}
-3\pi&=\pi\frac{dh}{dt}
-\quad\Longrightarrow\quad
-\frac{dh}{dt}&=3.
-\end{aligned}
+A(t)=t\left(9-t-\frac{11}{3}t^2\right).
 $
-Since $r=h/2$,
+Then $A'(t)=9-2t-11t^2=0$ gives $t=9/11$ (the other root is negative). Therefore
 $
-\boxed{\frac{dr}{dt}=\frac12\frac{dh}{dt}=\frac32\text{ m/min}}.
+A_{\max}=\frac9{11}\cdot\frac{63}{11}
+=\boxed{\frac{567}{121}}.
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 09 April · Shift 2 · parameter interval · no critical point</summary>
+
+**Verified PYQ · derivative range and parameter restriction**
+
+For
+$
+f(x)=(p^2-6p+8)(\sin^22x-\cos^22x)+2(2-p)x+7,
+$
+the set of parameter values for which $f$ has no critical point is $(a,b)$. Find $16ab$.
+
+Since $\sin^22x-\cos^22x=-\cos4x$,
+$
+f'(x)=2(p-2)\left[2(p-4)\sin4x-1\right].
+$
+The case $p=2$ gives $f'\equiv0$ and is excluded. Otherwise, the bracket has no zero exactly when $|2(p-4)|<1$. Thus $(a,b)=(7/2,9/2)$ and
+$
+\boxed{16ab=252}.
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 09 April · Shift 1 · Q27 · local minimum and parameter interval</summary>
+
+**Verified PYQ · second-derivative test · numerical response**
+
+Let $g(x)=1+x(\lambda^2-x^2)$, $\lambda>0$. The point of local minimum must satisfy
+$
+\frac{x^2+x+2}{x^2+5x+6}<0.
+$
+If the set of eligible $\lambda$ is $(\alpha,\beta)$, find $\alpha^2+\beta^2$.
+
+$
+g'(x)=\lambda^2-3x^2,\qquad g''(x)=-6x.
+$
+The local minimum is at $x=-\lambda/\sqrt3$. The numerator is always positive, and the denominator is negative for $-3<x<-2$. Hence
+$
+2\sqrt3<\lambda<3\sqrt3
+$
+and $\boxed{\alpha^2+\beta^2=39}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 08 April · Shift 2 · Q24 · rectangle in a parabola</summary>
+
+**Verified PYQ · constrained geometric optimisation · numerical response**
+
+Let $A$ be the region enclosed by $y^2=2x$ and $x=24$. Find the maximum area of an axis-parallel rectangle inscribed in $A$.
+
+<figure><ThemeSvg svg={aod2024ParabolaRectangleSvg} /><figcaption>Parabolic cap and symmetric rectangle; the maximum occurs at half-height four.</figcaption></figure>
+
+Let $y$ be the half-height. The rectangle's left edge lies on the parabola at $x=y^2/2$ and its right edge at $x=24$. Thus
+$
+A(y)=2y\left(24-\frac{y^2}{2}\right)=48y-y^3.
+$
+The derivative vanishes at $y=4$, giving the maximum
+$
+\boxed{A_{\max}=2(4)(24-8)=128}.
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 30 January · Shift 2 · Q52 · absolute extrema</summary>
+
+**Verified PYQ · global extrema on a closed interval**
+
+For
+$
+f(x)=(x+3)^2(x-2)^3,\qquad -4\le x\le4,
+$
+find $M-m$, where $M$ and $m$ are its maximum and minimum values.
+
+$
+f'(x)=5(x+3)(x-2)^2(x+1).
+$
+Evaluate at the critical points $-3,-1,2$ and the endpoints:
+$
+\begin{array}{c|rrrrr}
+x&-4&-3&-1&2&4\\ \hline
+f(x)&-216&0&-108&0&392
+\end{array}
+$
+Thus $M=392$, $m=-216$, so $\boxed{M-m=608}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2023 · 13 April · Shift 1 · Q62 · trigonometric maximum</summary>
+
+**Verified PYQ · trigonometric derivative and endpoint comparison**
+
+Find the maximum of
+$
+f(x)=x-2\sin x\cos x+\frac13\sin3x,\qquad 0\le x\le\pi.
+$
+Differentiating,
+$
+f'(x)=1-2\cos2x+\cos3x.
+$
+Writing $\cos x=t$ factors the stationary equation as $(t-1)(4t^2-3)=0$. The interior points are $x=\pi/6,5\pi/6$. The second derivative $f''(x)=4\sin2x-3\sin3x$ is negative at $5\pi/6$ and positive at $\pi/6$. Comparing the local maximum with the endpoints gives
+$
+\boxed{f_{\max}=\frac{5\pi}{6}+\frac{\sqrt3}{2}+\frac13}.
 $
 </details>
 
 <QuizResults />
 
-<ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
-
-**Syllabus boundary:** JEE Main 2027 AOD includes rates of change, increasing/decreasing functions and maxima/minima. Tangents/normals and Rolle/Lagrange MVT questions are not added to this Main bank.
-
-**Primary source:** [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) · [Official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+The sheet contains 20 distinct source-located questions. Numeric-answer PYQs retain their numeric response format; no original practice questions remain.
