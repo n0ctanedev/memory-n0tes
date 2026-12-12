@@ -1,23 +1,23 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "Twenty JEE Advanced Integral Calculus questions: three paper-verified PYQs and seventeen original worked practice items."
+description: "Selected JEE Advanced Integrals questions: authenticated legacy PYQs, a 2026 shared-stem area problem and original multi-step practice."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import integralsSignedAreaGraph from './assets/piecewise-signed-area.svg?raw';
+import exponentialTrigonometricGapSvg from './assets/exponential-trigonometric-gap.svg?raw';
 
 # Integrals — JEE Advanced
 
-This bank contains three verified paper questions and seventeen independently written practice items. The practice section covers substitution, partial fractions, standard and radical forms, definite-integral properties, and area under simple curves. **Original practice items are not PYQs.**
+The bank is source-led rather than quota-led. It preserves verified historical questions, adds the 2026 shared-stem definite-integral/area problem, and uses original practice only where it tests a distinct higher-order skill. Numeric-response items remain numeric-response questions.
 
 ## Verified previous-year questions
 
-<Quiz id="math-integrals-adv-pyq-2012-p1-q45" title="JEE Advanced 2012 · Paper 1 · Q48">
+<Quiz id="math-integrals-adv-pyq-2012-p1-q48" title="JEE Advanced 2012 · Paper 1 · Q48">
 **[Verified PYQ · JEE Advanced 2012 · Paper 1 · Q48](https://jeeadv.ac.in/past_qps/2012_1.pdf)**
 
 Evaluate $\int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx$.
@@ -54,144 +54,201 @@ An antiderivative is $F(x)=x/2-\sin2x/4+C$. Hence $F(x+\pi)=F(x)+\pi/2$, so I is
 </Quiz>
 
 <Quiz id="math-integrals-adv-pyq-2007-p2-q52" title="JEE Advanced 2007 · Paper 2 · Q52">
-**[Verified PYQ · JEE Advanced 2007 · Paper 2 · Q52](https://jeeadv.ac.in/past_qps/2007_2.pdf)**
+**Verified PYQ · JEE Advanced 2007 · Paper 2 · Q52**
 
-For $n\ge2$, let $f(x)=\frac{x}{(1+x^n)^{1/n}}$, and let $g$ be the composition of $f$ with itself $n$ times. Evaluate $\int x^{n-2}g(x)\,dx$.
+For $n\ge2$, define
+\[
+f(x)=\frac{x}{(1+x^n)^{1/n}},
+\]
+and let $g$ be the composition of $f$ with itself $n$ times. Evaluate
+\[
+\int x^{n-2}g(x)\,dx.
+\]
 
-- [x] $\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
-- [ ] $\frac{(1+nx^n)^{1-1/n}}{n-1}+C$
-- [ ] $\frac{(1+nx^n)^{1+1/n}}{n(n+1)}+C$
-- [ ] $\frac{(1+nx^n)^{1+1/n}}{n+1}+C$
+- [x] $\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
+- [ ] $\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C$
+- [ ] $\dfrac{(1+nx^n)^{1+1/n}}{n(n+1)}+C$
+- [ ] $\dfrac{(1+nx^n)^{1+1/n}}{n+1}+C$
 
 ---
 
-One composition changes $x/(1+kx^n)^{1/n}$ to $x/(1+(k+1)x^n)^{1/n}$. Therefore $g(x)=x/(1+nx^n)^{1/n}$. Put $u=1+nx^n$, so $du=n^2x^{n-1}\,dx$. The integral becomes $\frac1{n^2}\int u^{-1/n}\,du=\frac{u^{1-1/n}}{n(n-1)}+C$.
+Define $f_k(x)=x/(1+kx^n)^{1/n}$. Direct composition gives
+\[
+f\bigl(f_k(x)\bigr)
+=\frac{x}{(1+(k+1)x^n)^{1/n}},
+\]
+so induction yields
+\[
+g(x)=\frac{x}{(1+nx^n)^{1/n}}.
+\]
+Therefore
+\[
+\begin{aligned}
+\int x^{n-2}g(x)\,dx
+&=\int\frac{x^{n-1}}{(1+nx^n)^{1/n}}\,dx\\
+&=\frac1{n^2}\int u^{-1/n}\,du\\
+&=\boxed{\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C},
+\end{aligned}
+\]
+where $u=1+nx^n$.
 </Quiz>
 
-## Original practice — not PYQs
+<Quiz id="math-integrals-adv-pyq-2026-p2-q15" title="JEE Advanced 2026 · Paper 2 · Q15 · Shared stem">
+**Verified PYQ · JEE Advanced 2026 · Paper 2 · Q15 · Shared stem**
 
-<Quiz id="math-integrals-adv-practice-04" title="Partial fractions with quadratic factors">
+Consider the curves
+\[
+C_1:\ y=e^{-x},\qquad
+C_2:\ y=e^{-x}(\sin x+\cos x),
+\]
+for $0\le x\le10\pi$. Let $\alpha_1,\alpha_2,\ldots,\alpha_n$ be the $x$-coordinates of their intersections, arranged in increasing order. Find $n$.
+
+- [ ] $10$
+- [x] $11$
+- [ ] $12$
+- [ ] $20$
+
+---
+
+At an intersection,
+\[
+e^{-x}=e^{-x}(\sin x+\cos x)
+\quad\Longleftrightarrow\quad
+\sin x+\cos x=1.
+\]
+The solutions in $[0,10\pi]$ are
+\[
+x=2k\pi,\quad k=0,\ldots,5,
+\]
+and
+\[
+x=\frac\pi2+2k\pi,\quad k=0,\ldots,4.
+\]
+There are $6+5=\boxed{11}$ distinct intersections.
+</Quiz>
+
+## Shared-stem numerical question
+
+**JEE Advanced 2026 · Paper 2 · Q16 — numeric response**
+
+For the same two curves, let $\beta$ be the area enclosed between them and the vertical lines $x=\alpha_1$ and $x=\alpha_4$. Find
+\[
+-\frac1\pi\ln\left(\beta-2e^{-\pi/2}\right).
+\]
+
+<ThemeSvg svg={exponentialTrigonometricGapSvg} />
+
+<details>
+<summary>Answer and worked solution</summary>
+
+<caption color="secondary">Accepted numerical response: 2.5</caption>
+
+From the ordered intersections,
+\[
+\alpha_1=0,\quad \alpha_2=\frac\pi2,\quad
+\alpha_3=2\pi,\quad \alpha_4=\frac{5\pi}{2}.
+\]
+The actual vertical separation is
+\[
+C_2-C_1=e^{-x}(\sin x+\cos x-1).
+\]
+A primitive is
+\[
+F(x)=e^{-x}(1-\cos x),
+\]
+because $F'(x)=e^{-x}(\sin x+\cos x-1)$.
+
+The sign is positive on $(0,\pi/2)$, negative on $(\pi/2,2\pi)$ and positive on $(2\pi,5\pi/2)$. Therefore the enclosed area is the sum of the three absolute lobe areas:
+\[
+\begin{aligned}
+\beta
+&=[F(\pi/2)-F(0)]\\
+&\quad+[F(\pi/2)-F(2\pi)]\\
+&\quad+[F(5\pi/2)-F(2\pi)]\\
+&=2e^{-\pi/2}+e^{-5\pi/2}.
+\end{aligned}
+\]
+Thus
+\[
+-\frac1\pi\ln\left(\beta-2e^{-\pi/2}\right)
+=-\frac1\pi\ln(e^{-5\pi/2})
+=\boxed{2.5}.
+\]
+The graph shows the scaled gap $e^x(C_2-C_1)$ for legibility; the area calculation correctly uses the actual gap, including $e^{-x}$.
+</details>
+
+## Original higher-level practice
+
+<Quiz id="math-integrals-adv-practice-rational-symmetric" title="Definite rational integral · non-obvious substitution">
 **Original practice — not a PYQ.**
 
-Evaluate $\int\frac{dx}{(x^2+1)(x^2+4)}$.
+Evaluate
+\[
+I=\int_0^1\frac{x^2+1}{x^4+x^2+1}\,dx.
+\]
 
-- [x] $\frac13(\tan^{-1}x-\frac12\tan^{-1}(x/2))+C$
-- [ ] $\tan^{-1}x-\tan^{-1}(x/2)+C$
-- [ ] $\frac12(\tan^{-1}x-\tan^{-1}(x/2))+C$
-- [ ] $\frac13\ln\left|\frac{x^2+1}{x^2+4}\right|+C$
-
----
-
-Use $\frac1{(x^2+1)(x^2+4)}=\frac13(\frac1{x^2+1}-\frac1{x^2+4})$. Integrate both inverse-tangent forms.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-05" title="Reflection property">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx$.
-
-- [ ] $\pi/8$
-- [x] $\pi/4$
-- [ ] $\pi/2$
-- [ ] (1)
+- [ ] $\dfrac{\pi}{3\sqrt3}$
+- [x] $\dfrac{\pi}{2\sqrt3}$
+- [ ] $\dfrac{\pi}{4}$
+- [ ] $\dfrac{\pi}{\sqrt3}$
 
 ---
 
-Under $x\mapsto\pi/2-x$, the integral is also $\int_0^{\pi/2}\frac{\cos x}{\sin x+\cos x}\,dx$. Adding both forms gives $2I=\pi/2$, hence $I=\pi/4$.
+Use the derivative of
+\[
+\theta(x)=\tan^{-1}\left(\frac{x^2-1}{\sqrt3\,x}\right).
+\]
+For $x>0$,
+\[
+\theta'(x)=\frac{\sqrt3(x^2+1)}{x^4+x^2+1}.
+\]
+Hence
+\[
+\begin{aligned}
+I&=\frac1{\sqrt3}[\theta(x)]_0^1\\
+&=\frac1{\sqrt3}\left(0-\left(-\frac\pi2\right)\right)\\
+&=\boxed{\frac{\pi}{2\sqrt3}}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="math-integrals-adv-practice-06" title="Quadratic denominator with a linear numerator">
-**Original practice — not a PYQ.**
+**Original practice — numeric response · improper rational integral**
 
-Evaluate $\int\frac{3x+2}{x^2+2x+5}\,dx$.
+Evaluate
+\[
+I=\int_0^\infty\frac{x}{x^4+x^2+1}\,dx.
+\]
 
-- [x] $\frac32\ln(x^2+2x+5)-\frac12\tan^{-1}\frac{x+1}{2}+C$
-- [ ] $\frac32\ln(x^2+2x+5)+\frac12\tan^{-1}\frac{x+1}{2}+C$
-- [ ] $\ln(x^2+2x+5)-\tan^{-1}(x+1)+C$
-- [ ] $\frac32\ln(x^2+2x+5)-\tan^{-1}\frac{x+1}{2}+C$
+<details>
+<summary>Answer and worked solution</summary>
 
----
+<caption color="secondary">Exact answer: $\pi/(3\sqrt3)$</caption>
 
-Write $3x+2=\frac32(2x+2)-1$. The first term gives $\frac32\ln Q$. For the remainder, $Q=(x+1)^2+4$, so $\int dx/Q=\frac12\tan^{-1}((x+1)/2)$.
-</Quiz>
+Put $u=x^2$, so $du=2x\,dx$:
+\[
+\begin{aligned}
+I&=\frac12\int_0^\infty\frac{du}{u^2+u+1}\\
+&=\frac1{\sqrt3}
+\left[\tan^{-1}\frac{2u+1}{\sqrt3}\right]_0^\infty\\
+&=\frac1{\sqrt3}\left(\frac\pi2-\frac\pi6\right)\\
+&=\boxed{\frac{\pi}{3\sqrt3}}.
+\end{aligned}
+\]
+</details>
 
-<Quiz id="math-integrals-adv-practice-07" title="Rational derivative with a repeated denominator">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{x}{(x^2+1)^2}\,dx$.
-
-- [ ] $\frac1{2(x^2+1)}+C$
-- [x] $-\frac1{2(x^2+1)}+C$
-- [ ] $\ln(x^2+1)+C$
-- [ ] $-\frac1{x^2+1}+C$
-
----
-
-Put $u=x^2+1$, $du=2x\,dx$. Then $\frac12\int u^{-2}\,du=-1/(2u)+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-08" title="Distinct real roots">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{x^2-1}$, for $|x|>1$.
-
-- [x] $\frac12\ln\left|\frac{x-1}{x+1}\right|+C$
-- [ ] $\ln|x^2-1|+C$
-- [ ] $\tan^{-1}x+C$
-- [ ] $\frac12\ln|x^2-1|+C$
-
----
-
-Factor $x^2-1=(x-1)(x+1)$. The decomposition is $\frac12(1/(x-1)-1/(x+1))$; integrate term by term.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-09" title="Definite integral by substitution">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^\pi\frac{\sin x}{1+\cos^2x}\,dx$.
-
-- [ ] $\pi/4$
-- [x] $\pi/2$
-- [ ] $\pi$
-- [ ] (1)
-
----
-
-Put $u=\cos x$, $du=-\sin x\,dx$. The limits change from $1$ to $-1$, giving $\int_{-1}^1du/(1+u^2)=\pi/2$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-10" title="Definite radical integral">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^1\frac{x}{\sqrt{1-x^2}}\,dx$.
-
-- [ ] (1/2)
-- [x] (1)
-- [ ] (pi/4)
-- [ ] (2)
-
----
-
-Put $u=1-x^2$, $du=-2x\,dx$. The integral is $-\frac12\int_1^0u^{-1/2}\,du=1$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-11" title="Practice · Signed and unsigned area from a graph">
+<Quiz id="math-integrals-adv-practice-graph-signed-area" title="Graph-based signed and unsigned area">
 **Original graphical practice — not a PYQ.**
 
-The graph of a continuous, piecewise-linear function $f$ is shown. Let
-
-$
-\begin{aligned}
-I&=\int_{-2}^{3}f(x)\,dx,\\
-J&=\int_{-2}^{3}|f(x)|\,dx.
-\end{aligned}
-$
-
+A continuous piecewise-linear function $f$ is shown. Define
+\[
+I=\int_{-2}^{3}f(x)\,dx,\qquad
+J=\int_{-2}^{3}|f(x)|\,dx.
+\]
 Find $J^2-I^2$.
 
 <figure>
   <ThemeSvg svg={integralsSignedAreaGraph} />
-  <figcaption>Positive and negative regions are shaded separately.</figcaption>
+  <figcaption>Read the vertices and signs from the graph; the positive and negative regions are distinct.</figcaption>
 </figure>
 
 - [ ] $4$
@@ -201,154 +258,19 @@ Find $J^2-I^2$.
 
 ---
 
-The positive triangular area is $A_+=\frac12(4)(2)=4$. The negative triangular area has magnitude $A_-=\frac12(1)(1)=\frac12$.
-
-Therefore $I=A_+-A_-=\frac72$ and $J=A_++A_-=\frac92$. Hence
-
-$
-J^2-I^2=(J-I)(J+I)=1\times8=\boxed{8}.
-$
+The positive triangular area is $A_+=\frac12(4)(2)=4$. The negative triangular area has magnitude $A_-=\frac12(1)(1)=1/2$. Thus
+\[
+I=A_+-A_-=\frac72,\qquad
+J=A_++A_-=\frac92.
+\]
+Consequently
+\[
+J^2-I^2=(J-I)(J+I)=1\cdot8=\boxed8.
+\]
 </Quiz>
-
-<Quiz id="math-integrals-adv-practice-12" title="Integration by parts with an endpoint">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^{\pi/2}x\cos x\,dx$.
-
-- [ ] $\frac\pi2+1$
-- [x] $\frac\pi2-1$
-- [ ] (1)
-- [ ] (pi/2)
-
----
-
-By parts, $\int x\cos x\,dx=x\sin x+\cos x$. Evaluating from $0$ to $\pi/2$ gives $\pi/2-1$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-13" title="Improper logarithmic integral">
-**Original practice — not a PYQ.**
-
-Evaluate the convergent improper integral $\int_0^1\ln x\,dx$.
-
-- [ ] (0)
-- [x] (-1)
-- [ ] (1)
-- [ ] (-1/2)
-
----
-
-An antiderivative is $x\ln x-x$. The limit $x\ln x\to0$ as $x\to0^+$, so the value is $-1$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-14" title="Completed-square denominator">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{x^2+2x+2}$.
-
-- [x] $\tan^{-1}(x+1)+C$
-- [ ] $\frac12\tan^{-1}(x+1)+C$
-- [ ] $\ln(x^2+2x+2)+C$
-- [ ] $\sin^{-1}(x+1)+C$
-
----
-
-Complete the square: $x^2+2x+2=(x+1)^2+1$. The integral is $\tan^{-1}(x+1)+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-15" title="Exponential substitution">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{e^x}{1+e^x}\,dx$.
-
-- [ ] $\frac{e^x}{1+e^x}+C$
-- [x] $\ln(1+e^x)+C$
-- [ ] $\ln(e^x)+C$
-- [ ] $\tan^{-1}(e^x)+C$
-
----
-
-Put $u=1+e^x$, so $du=e^x\,dx$. The result is $\ln u+C=\ln(1+e^x)+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-16" title="Linear numerator under a radical">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{2x+1}{\sqrt{x^2+x+1}}\,dx$.
-
-- [ ] $\sqrt{x^2+x+1}+C$
-- [x] $2\sqrt{x^2+x+1}+C$
-- [ ] $\ln|x^2+x+1|+C$
-- [ ] $\tan^{-1}(2x+1)+C$
-
----
-
-The derivative of $Q=x^2+x+1$ is $2x+1$. Therefore $\int Q^{-1/2}\,dQ=2\sqrt Q+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-17" title="Simplifying a rational integrand">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{x^2+2}{x^2+1}\,dx$.
-
-- [ ] $x-\tan^{-1}x+C$
-- [x] $x+\tan^{-1}x+C$
-- [ ] $\ln(x^2+1)+C$
-- [ ] $2\tan^{-1}x+C$
-
----
-
-Divide or split the numerator: $(x^2+2)/(x^2+1)=1+1/(x^2+1)$. Integrate to obtain $x+\tan^{-1}x+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-18" title="Repeated integration by parts">
-**Original practice — not a PYQ.**
-
-Evaluate $\int x^2e^x\,dx$.
-
-- [x] $e^x(x^2-2x+2)+C$
-- [ ] $e^x(x^2+2x+2)+C$
-- [ ] $e^x(x^2-2)+C$
-- [ ] $e^x(x^2-x+1)+C$
-
----
-
-Use parts twice: $\int x^2e^x\,dx=x^2e^x-2\int xe^x\,dx=e^x(x^2-2x+2)+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-19" title="Definite integral by integration by parts">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^\pi x\sin x\,dx$.
-
-- [ ] (0)
-- [ ] (1)
-- [x] (pi)
-- [ ] (2pi)
-
----
-
-By parts, $\int x\sin x\,dx=-x\cos x+\sin x$. At $\pi$ this is $\pi$; at $0$ it is $0$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-20" title="Radical substitution with changed limits">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^1\frac{dx}{\sqrt{x}(1+\sqrt{x})}$.
-
-- [ ] $2(1-\ln2)$
-- [ ] $\ln2$
-- [x] $2\ln2$
-- [ ] $1-\ln2$
-
----
-
-Put $t=\sqrt{x}$, so $x=t^2$, $dx=2t\,dt$, and the limits remain $0,1$. The integral is $2\int_0^1dt/(1+t)=2\ln2$, so the keyed choice is the third option.
-</Quiz>
-
-## Results
 
 <QuizResults />
 
-JEE Advanced marking schemes vary by paper and question type. These native results show correctness, not an official total or partial-credit estimate.
+JEE Advanced uses different partial-credit and response rules across question types and years. The native quiz view reports correctness only; it does not invent a single paper-wide marking total.
 
-**Official paper references:** [JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) · [JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) · [JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) · [Official archive](https://jeeadv.ac.in/archive.html).
+**Primary sources:** [Official JEE Advanced 2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) · [Official JEE Advanced archive](https://jeeadv.ac.in/archive.html) · [Official JEE Advanced 2026 syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The 2027 syllabus was still marked “Coming soon” when checked; this bank uses the 2026 syllabus provisionally.
