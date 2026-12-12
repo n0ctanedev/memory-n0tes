@@ -1,6 +1,6 @@
 # 4. Question banks
 
-Question counts are hard minimums only for the project's two fixed practice-page types. Entrance banks are curated by source quality, exam relevance and coverage, not by a numeric quota.
+Question counts are hard minimums for all required practice-page types. Each applicable JEE Main, JEE Advanced and NEET chapter/exam bank must contain at least 20 distinct questions; the minimum applies separately to each exam page, never to a combined total.
 
 ## Mandatory minimums
 
@@ -8,8 +8,11 @@ Question counts are hard minimums only for the project's two fixed practice-page
 |---|---:|
 | General MCQ | 25 |
 | Boards Questions | 30 |
+| JEE Main | 20 |
+| JEE Advanced | 20 |
+| NEET | 20 |
 
-There is **no minimum or target count** for JEE Main, JEE Advanced or NEET banks. A small set of authenticated PYQs plus a few excellent practice problems can be more useful than twenty repetitive examples. Do not pad an entrance bank to make it look complete. If a syllabus area lacks strong questions, record the coverage gap in the chapter resources instead of manufacturing filler.
+The 20-question minimum is a completion requirement, not permission to pad. Exhaust all relevant, syllabus-valid PYQ sources first. If fewer than 20 suitable PYQs can be verified, search pre-made sample papers and published question banks (PW, Next Toppers, Cengage, Arihant and other credible publishers) and use distinct, high-quality sample questions to fill the gap. Only after that source search is exhausted may independently authored questions be used for the remaining places. Such original items must be genuinely challenging JEE/NEET-level problems with multi-step reasoning, not routine or 2-mark board-style questions. Record the search and source split in chapter resources. Never fabricate PYQ metadata or label a sample question as a PYQ.
 
 Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics paper; Mathematics entrance banks are JEE Main and JEE Advanced only.
 
@@ -79,15 +82,19 @@ Use the existing exam-page filenames and the native Starlight Quiz for choice-ba
 - A question whose numbers, wording, diagram, conditions or structure have materially changed is **Adapted PYQ**, not a verbatim/verified PYQ. Link the source and state what was adapted.
 - Use **Original practice — not a PYQ** for a genuinely independently authored question. Use **Probable** only when the item is traceably based on a named syllabus, textbook exercise, official workbook or documented exam pattern. Do not call an invented question a likely future exam question.
 
-### No quota; quality and coverage gate
+### Mandatory 20-question minimum and source-first selection
 
-- There is no fixed minimum or target number of JEE Main, JEE Advanced or NEET questions. The bank is ready when it contains a defensible selection of authentic exam questions and genuinely useful practice that covers the important in-syllabus skills.
+- Each JEE Main, JEE Advanced or NEET bank must contain at least **20 distinct questions**. This is a per-page minimum; it cannot be met by combining Main and Advanced, counting linked subparts separately, or duplicating an item elsewhere.
 - Choose the strongest questions first. Preserve a well-authenticated PYQ even when it is foundational, but do not surround it with dozens of easy direct-substitution or one-line recall examples.
 - Original practice should normally require a meaningful chain of reasoning: combining two or more chapter skills, interpreting conditions/domains/parameters, reasoning from a graph/figure, or selecting an efficient method. Routine one-step exercises belong in notes or formula drills, not a high-level entrance bank.
 - A set should demonstrate range (foundational-to-hard) without becoming a collection of routine examples. Include a harder tail, not only template problems.
 - Audit every examinable subtopic and core skill. Do not mistake a large count for coverage. Keep distinct methods and question families; remove duplicate ideas, cosmetic number changes and near-identical variants.
 - Keep a visible and truthful PYQ / Adapted PYQ / Original practice split in the chapter resources. If a category has no authentic source question, say so; do not manufacture one.
-- If high-quality source material is sparse, publish the smaller well-curated bank and report the unsolved coverage gap. Never lower the quality bar to reach a quota.
+- Research PYQs exhaustively before selecting sample material. Search official archives and keys, multiple chapter-wise PYQ indexes, coaching archives and paper scans. Track inspected years/papers and reject duplicate topic-bank entries that map to the same exam question.
+- Once the relevant PYQ pool has been exhausted, search published sample papers, mock papers and chapter-wise question banks (for example Physics Wallah/PW, Next Toppers, Cengage, Arihant and other credible publishers). Sample items must have a traceable title/edition/year or stable URL and must be labelled **Sample paper practice** or **Publisher practice**, never PYQ.
+- Only after both PYQ and pre-made sample-paper searches have been exhausted may original questions be authored to fill the remaining places. Record which publishers/collections were checked and why the selected sources did not supply enough usable items.
+- Original questions must meet the target exam's actual difficulty: multi-step, non-routine, parameter/condition-sensitive, diagram-dependent or concept-combining as appropriate. Board-level two-mark drills, direct substitutions, recall-only items and easy number-swapped clones do not qualify.
+- The minimum is mandatory but does not cap the bank. Include additional authentic PYQs when they improve chapter coverage and remain legally reusable or are fairly summarised/redrawn with attribution.
 
 ### Match the actual examination format
 
@@ -110,7 +117,7 @@ Use the existing exam-page filenames and the native Starlight Quiz for choice-ba
 
 - For Mathematics, ensure the question genuinely tests an examinable skill: a standard integral alone is not enough for an entrance-bank practice item. In Integrals, actively audit definite-integral properties (King's/reflection property, symmetric limits and exponential-denominator tricks, periodicity, greatest-integer/fractional-part interval splitting, modulus splitting, reduction relations, reciprocal substitutions and sums-to-integrals) alongside substitution, non-routine partial fractions and integration by parts. Use source-led examples to select combinations; do not blindly include every family. In AOD, favour derivative-sign analysis, parameter thresholds, endpoints/absolute extrema, related rates, graph interpretation and constrained optimisation where the current exam syllabus permits.
 - For Applications of Derivatives, include questions where the derivative sign chart must be inferred, not merely differentiated; test repeated stationary points, endpoint/absolute extrema, parameter thresholds, related rates, or optimisation with a real constraint when they fit the exam syllabus.
-- For diagrams and graphs, use them only when the problem needs the information shown. Preserve source labels and dimensions for PYQs. Original practice diagrams must be labelled as original and must not imitate an official figure so closely that they imply source provenance.
+- Never discard or silently omit a suitable question because it contains a graph, table, plotted curve, geometric figure, circuit, molecular structure or other visual. Inspect the original visual. Preserve exact mathematical information, labels, axes, scales, units, shading and orientation. If reproducing the original asset is not permitted, create a faithful original SVG redraw with a clear source attribution in resources; do not alter the data or imply the redraw is an official image. Any independently authored visual must be labelled Original practice.
 - Do not force out-of-scope tangents/normals or Rolle/Lagrange MVT items into JEE Main when the current Main syllabus does not list them. Recheck syllabus boundaries whenever a new syllabus is published.
 
 ## Graph and diagram audit
@@ -126,7 +133,7 @@ A deliberate visual-source audit is required for every chapter whose concepts na
 - Include a concise alt description and ensure the image remains legible on mobile. Use original SVGs for mathematical plots when appropriate.
 - Do not force area-between-curves questions into the Integrals chapter when the syllabus/source treats them as a separate Applications of Integrals topic. Maintain chapter boundaries.
 
-A zero-visual bank is acceptable only after the source audit finds no suitable graphical/diagrammatic material and the chapter genuinely does not benefit from an original visual practice item. Record that conclusion in the chapter review.
+A zero-visual bank is acceptable only after a deliberate audit of official papers and the publisher/sample-paper pool finds no relevant visual question and the chapter does not materially benefit from a visual problem. Record the audit in resources. Never skip visual questions merely because recreating their figures requires SVG work.
 
 ## Copyright and source integrity
 
