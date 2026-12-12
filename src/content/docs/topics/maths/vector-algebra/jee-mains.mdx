@@ -6,6 +6,9 @@ sidebar:
   order: 5
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import orthogonalVectorsSvg from './assets/orthogonal-vectors.svg?raw';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
@@ -372,7 +375,9 @@ Its magnitude is $\sqrt{1+1+1}=\boxed{\sqrt3}$.
 <Quiz id="math-vector-algebra-main-practice-18" title="Diagram-based area">
 **Original practice — not a PYQ.**
 
-![Two perpendicular vectors a = 3i and b = 4j from the origin, forming adjacent sides of a rectangle.](./assets/orthogonal-vectors.svg)
+<ThemeSvg svg={orthogonalVectorsSvg} />
+
+
 
 The diagram shows two perpendicular vectors $\vec a=3\hat i$ and $\vec b=4\hat j$. Find the area of their parallelogram.
 
