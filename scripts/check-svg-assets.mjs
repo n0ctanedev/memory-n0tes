@@ -84,7 +84,6 @@ for (const page of pages) {
 }
 
 for (const asset of svgAssets) {
-  const label = relative(topicsRoot, asset);
   const svg = await readFile(asset, "utf8");
 
   if (!/<svg\b[^>]*>/i.test(svg)) report(asset, "missing <svg> root");
