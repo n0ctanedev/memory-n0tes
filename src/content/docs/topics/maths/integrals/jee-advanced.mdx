@@ -58,13 +58,13 @@ An antiderivative is $F(x)=x/2-\sin2x/4+C$. Hence $F(x+\pi)=F(x)+\pi/2$, so I is
 **Verified PYQ · JEE Advanced 2007 · Paper 2 · Q52**
 
 For $n\ge2$, define
-\[
+$
 f(x)=\frac{x}{(1+x^n)^{1/n}},
-\]
+$
 and let $g$ be the composition of $f$ with itself $n$ times. Evaluate
-\[
+$
 \int x^{n-2}g(x)\,dx.
-\]
+$
 
 - [x] $\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
 - [ ] $\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C$
@@ -74,33 +74,37 @@ and let $g$ be the composition of $f$ with itself $n$ times. Evaluate
 ---
 
 Define $f_k(x)=x/(1+kx^n)^{1/n}$. Direct composition gives
-\[
+$
+\begin{aligned}
 f\bigl(f_k(x)\bigr)
-=\frac{x}{(1+(k+1)x^n)^{1/n}},
-\]
+&=\frac{x}{(1+(k+1)x^n)^{1/n}},
+\end{aligned}
+$
 so induction yields
-\[
+$
 g(x)=\frac{x}{(1+nx^n)^{1/n}}.
-\]
+$
 Therefore
-\[
+$
 \begin{aligned}
 \int x^{n-2}g(x)\,dx
 &=\int\frac{x^{n-1}}{(1+nx^n)^{1/n}}\,dx\\
 &=\frac1{n^2}\int u^{-1/n}\,du\\
 &=\boxed{\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C},
 \end{aligned}
-\]
+$
 where $u=1+nx^n$.
 </Quiz>
 
 **Shared stem · Verified PYQ · JEE Advanced 2026 · Paper 2 · Q15–Q16**
 
 Consider the curves
-\[
-C_1:\ y=e^{-x},\qquad
-C_2:\ y=e^{-x}(\sin x+\cos x),
-\]
+$
+\begin{aligned}
+C_1:\ y&=e^{-x},\qquad
+C_2:\ y&=e^{-x}(\sin x+\cos x),
+\end{aligned}
+$
 for $0\le x\le10\pi$. Let $\alpha_1,\alpha_2,\ldots,\alpha_n$ be the $x$-coordinates of their intersections, arranged in increasing order.
 
 **Q15 — Numeric response:** Find $n$.
@@ -111,19 +115,21 @@ for $0\le x\le10\pi$. Let $\alpha_1,\alpha_2,\ldots,\alpha_n$ be the $x$-coordin
 **Accepted answer: 11**
 
 At an intersection,
-\[
-e^{-x}=e^{-x}(\sin x+\cos x)
+$
+\begin{aligned}
+e^{-x}&=e^{-x}(\sin x+\cos x)
 \quad\Longleftrightarrow\quad
-\sin x+\cos x=1.
-\]
+\sin x+\cos x&=1.
+\end{aligned}
+$
 The solutions in $[0,10\pi]$ are
-\[
+$
 x=2k\pi,\quad k=0,\ldots,5,
-\]
+$
 and
-\[
+$
 x=\frac\pi2+2k\pi,\quad k=0,\ldots,4.
-\]
+$
 There are $6+5=\boxed{11}$ distinct intersections.
 </details>
 
@@ -132,9 +138,9 @@ There are $6+5=\boxed{11}$ distinct intersections.
 **Q16 — Numeric response · JEE Advanced 2026 · Paper 2**
 
 For the same two curves, let $\beta$ be the area enclosed between them and the vertical lines $x=\alpha_1$ and $x=\alpha_4$. Find
-\[
+$
 -\frac1\pi\ln\left(\beta-2e^{-\pi/2}\right).
-\]
+$
 
 <ThemeSvg svg={exponentialTrigonometricGapSvg} />
 
@@ -144,22 +150,24 @@ For the same two curves, let $\beta$ be the area enclosed between them and the v
 **Accepted numerical response: 2.5**
 
 From the ordered intersections,
-\[
-\alpha_1=0,\quad \alpha_2=\frac\pi2,\quad
-\alpha_3=2\pi,\quad \alpha_4=\frac{5\pi}{2}.
-\]
+$
+\begin{aligned}
+\alpha_1&=0,\quad \alpha_2=\frac\pi2,\quad
+\alpha_3&=2\pi,\quad \alpha_4=\frac{5\pi}{2}.
+\end{aligned}
+$
 The actual vertical separation is
-\[
+$
 C_2-C_1=e^{-x}(\sin x+\cos x-1).
-\]
+$
 A primitive is
-\[
+$
 F(x)=e^{-x}(1-\cos x),
-\]
+$
 because $F'(x)=e^{-x}(\sin x+\cos x-1)$.
 
 The sign is positive on $(0,\pi/2)$, negative on $(\pi/2,2\pi)$ and positive on $(2\pi,5\pi/2)$. Therefore the enclosed area is the sum of the three absolute lobe areas:
-\[
+$
 \begin{aligned}
 \beta
 &=[F(\pi/2)-F(0)]\\
@@ -167,13 +175,15 @@ The sign is positive on $(0,\pi/2)$, negative on $(\pi/2,2\pi)$ and positive on 
 &\quad+[F(5\pi/2)-F(2\pi)]\\
 &=2e^{-\pi/2}+e^{-5\pi/2}.
 \end{aligned}
-\]
+$
 Thus
-\[
+$
+\begin{aligned}
 -\frac1\pi\ln\left(\beta-2e^{-\pi/2}\right)
-=-\frac1\pi\ln(e^{-5\pi/2})
-=\boxed{2.5}.
-\]
+&=-\frac1\pi\ln(e^{-5\pi/2})
+&=\boxed{2.5}.
+\end{aligned}
+$
 The graph shows the scaled gap $e^x(C_2-C_1)$ for legibility; the area calculation correctly uses the actual gap, including $e^{-x}$.
 </details>
 
@@ -182,17 +192,19 @@ The graph shows the scaled gap $e^x(C_2-C_1)$ for legibility; the area calculati
 **Verified PYQ · JEE Advanced 2024 · Paper 2 · Q16–Q17**
 
 For $0\le x\le\pi/2$, define
-\[
-f(x)=\sin^2x,\qquad
-g(x)=\sqrt{\frac{\pi x}{2}-x^2}.
-\]
+$
+\begin{aligned}
+f(x)&=\sin^2x,\qquad
+g(x)&=\sqrt{\frac{\pi x}{2}-x^2}.
+\end{aligned}
+$
 
 <ThemeSvg svg={semicircleWeightedIntegralSvg} />
 
 **Q16 — Numeric response:** Evaluate
-\[
+$
 2\int_0^{\pi/2}f(x)g(x)\,dx-\int_0^{\pi/2}g(x)\,dx.
-\]
+$
 
 <details>
 <summary>Answer and worked solution</summary>
@@ -200,45 +212,53 @@ g(x)=\sqrt{\frac{\pi x}{2}-x^2}.
 **Accepted answer: 0**
 
 Complete the square:
-\[
+$
 g(x)=\sqrt{\left(\frac\pi4\right)^2-\left(x-\frac\pi4\right)^2}.
-\]
+$
 Thus $g$ is the upper semicircle of radius $\pi/4$, so
-\[
+$
+\begin{aligned}
 \int_0^{\pi/2}g(x)\,dx
-=\frac12\pi\left(\frac\pi4\right)^2
-=\frac{\pi^3}{32}.
-\]
+&=\frac12\pi\left(\frac\pi4\right)^2
+&=\frac{\pi^3}{32}.
+\end{aligned}
+$
 Also $g(\pi/2-x)=g(x)$ and
-\[
+$
+\begin{aligned}
 f(x)+f\left(\frac\pi2-x\right)
-=\sin^2x+\cos^2x=1.
-\]
+&=\sin^2x+\cos^2x=1.
+\end{aligned}
+$
 Writing $I=\int_0^{\pi/2}f(x)g(x)\,dx$, reflection gives
-\[
+$
 2I=\int_0^{\pi/2}g(x)\,dx=\frac{\pi^3}{32},
-\]
+$
 hence $I=\pi^3/64$. Therefore the requested value is
-\[
+$
+\begin{aligned}
 2I-\frac{\pi^3}{32}
-=\boxed0.
-\]
+&=\boxed0.
+\end{aligned}
+$
 </details>
 
 **Q17 — Numeric response:** Find
-\[
+$
 \frac{16}{\pi^3}\int_0^{\pi/2}f(x)g(x)\,dx.
-\]
+$
 
 <details>
 <summary>Answer and worked solution</summary>
 
 Using the same value $I=\pi^3/64$ from Q16,
-\[
+$
+\begin{aligned}
 \frac{16}{\pi^3}I
-=\frac{16}{\pi^3}\cdot\frac{\pi^3}{64}
-=\boxed{\frac14}.
-\]
+&=\frac{16}{\pi^3}\cdot\frac{\pi^3}{64}
+&=\boxed{\frac14}.
+\end{aligned}
+$
 </details>
 
 ## Original higher-level practice
@@ -247,9 +267,9 @@ Using the same value $I=\pi^3/64$ from Q16,
 **Original practice — not a PYQ.**
 
 Evaluate
-\[
+$
 I=\int_0^1\frac{x^2+1}{x^4+x^2+1}\,dx.
-\]
+$
 
 - [ ] $\dfrac{\pi}{3\sqrt3}$
 - [x] $\dfrac{\pi}{2\sqrt3}$
@@ -259,29 +279,29 @@ I=\int_0^1\frac{x^2+1}{x^4+x^2+1}\,dx.
 ---
 
 Use the derivative of
-\[
+$
 \theta(x)=\tan^{-1}\left(\frac{x^2-1}{\sqrt3\,x}\right).
-\]
+$
 For $x>0$,
-\[
+$
 \theta'(x)=\frac{\sqrt3(x^2+1)}{x^4+x^2+1}.
-\]
+$
 Hence
-\[
+$
 \begin{aligned}
 I&=\frac1{\sqrt3}[\theta(x)]_0^1\\
 &=\frac1{\sqrt3}\left(0-\left(-\frac\pi2\right)\right)\\
 &=\boxed{\frac{\pi}{2\sqrt3}}.
 \end{aligned}
-\]
+$
 </Quiz>
 
 **Original practice — numeric response · improper rational integral**
 
 Evaluate
-\[
+$
 I=\int_0^\infty\frac{x}{x^4+x^2+1}\,dx.
-\]
+$
 
 <details>
 <summary>Answer and worked solution</summary>
@@ -289,7 +309,7 @@ I=\int_0^\infty\frac{x}{x^4+x^2+1}\,dx.
 **Exact answer: $\pi/(3\sqrt3)$**
 
 Put $u=x^2$, so $du=2x\,dx$:
-\[
+$
 \begin{aligned}
 I&=\frac12\int_0^\infty\frac{du}{u^2+u+1}\\
 &=\frac1{\sqrt3}
@@ -297,17 +317,19 @@ I&=\frac12\int_0^\infty\frac{du}{u^2+u+1}\\
 &=\frac1{\sqrt3}\left(\frac\pi2-\frac\pi6\right)\\
 &=\boxed{\frac{\pi}{3\sqrt3}}.
 \end{aligned}
-\]
+$
 </details>
 
 <Quiz id="math-integrals-adv-practice-graph-signed-area" title="Graph-based signed and unsigned area">
 **Original graphical practice — not a PYQ.**
 
 A continuous piecewise-linear function $f$ is shown. Define
-\[
-I=\int_{-2}^{3}f(x)\,dx,\qquad
-J=\int_{-2}^{3}|f(x)|\,dx.
-\]
+$
+\begin{aligned}
+I&=\int_{-2}^{3}f(x)\,dx,\qquad
+J&=\int_{-2}^{3}|f(x)|\,dx.
+\end{aligned}
+$
 Find $J^2-I^2$.
 
 <figure>
@@ -323,14 +345,16 @@ Find $J^2-I^2$.
 ---
 
 The positive triangular area is $A_+=\frac12(4)(2)=4$. The negative triangular area has magnitude $A_-=\frac12(1)(1)=1/2$. Thus
-\[
-I=A_+-A_-=\frac72,\qquad
-J=A_++A_-=\frac92.
-\]
+$
+\begin{aligned}
+I&=A_+-A_-=\frac72,\qquad
+J&=A_++A_-=\frac92.
+\end{aligned}
+$
 Consequently
-\[
+$
 J^2-I^2=(J-I)(J+I)=1\cdot8=\boxed8.
-\]
+$
 </Quiz>
 
 <QuizResults />
