@@ -25,35 +25,35 @@ The Board probable set is written as practice, not as a prediction. Its items ar
 
 ## JEE Main
 
-- [Official NTA JEE Main 2027 syllabus page](https://jeemain.nta.nic.in/document/syllabus-2027/) — Unit 7 includes rate of change of quantities, increasing/decreasing functions and maxima/minima. Tangents/normals and Rolle/Lagrange MVT are not listed in the current Main AOD unit and are excluded from this bank.
+- [Official NTA JEE Main 2027 syllabus page](https://jeemain.nta.nic.in/document/syllabus-2027/) — Unit 7 includes rates of change, increasing/decreasing functions and maxima/minima. Tangents/normals and Rolle/Lagrange MVT are not listed in the current Main AOD unit and are excluded.
 - [Official NTA JEE Main 2027 syllabus PDF](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf).
-- [Official NTA JEE Main 2026 final answer-key notices](https://jeemain.nta.nic.in/document-category/2026-public-notices/) — Session II final key for 2026 Paper 1, used to cross-check the 2026 paper responses.
-- [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) — official notices, papers and final answer keys.
+- [Official NTA JEE Main 2026 Session II final-answer-key notices](https://jeemain.nta.nic.in/document-category/2026-public-notices/) — primary answer-key record for the April 2026 papers.
+- [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) — paper, notice and answer-key archive.
 
 ### PYQ source ledger
 
-The current sheet keeps **12 verified paper questions**: eight whose primary skill is directly tagged as Applications of Derivatives in the referenced question archive, plus four clearly labelled **cross-topic PYQs** that still test extrema/optimisation. Cross-topic labels are intentional; they do not claim the NTA syllabus or third-party taxonomy assigns every item to the AOD chapter.
+The sheet contains **12 paper-matched PYQs**: eight questions whose principal skill is directly tagged as Applications of Derivatives in the source records, plus four explicitly labelled **cross-topic PYQs** that still test optimisation or extrema. Cross-topic labels are intentional and do not claim the original paper/archive classifies each question under AOD.
 
-| Paper reference | Skill / paper locator |
+| Paper reference | Skill / source verification |
 |---|---|
-| [2026 · 05 April · Shift 1 · Q19](https://www.lumineet.com/past-papers/jee-main/2026/apr-05-shift-1/q19) | **Cross-topic:** differentiability functional equation leading to a global minimum. The question text is attributed to the official NTA paper; the locator reports the NTA final-key option. |
-| [2026 · 04 April · Shift 2 · Q12](https://jeevisionary.in/previous-year-papers/jee-main/2026/4-apr-2026-s2/) | **Cross-topic:** trigonometric maximum on a closed interval. The paper question is retained; the derivative-based maximum is independently worked in the item. Cross-check the final response against the NTA Session II key above. |
+| [2026 · 05 April · Shift 1 · Q19](https://www.lumineet.com/past-papers/jee-main/2026/apr-05-shift-1/q19) | **Cross-topic:** differentiability functional equation leading to a global minimum. The question is matched to the NTA paper; the locator identifies the official final-key option. |
+| [2026 · 04 April · Shift 2 · Q12](https://jeevisionary.in/previous-year-papers/jee-main/2026/4-apr-2026-s2/) | **Cross-topic:** trigonometric maximum on a closed interval. The item is matched to the shift paper; the NTA Session II final-key archive is linked above. |
 | [2026 · 02 April · Shift 2 · Q18](https://www.lumineet.com/past-papers/jee-main/2026/apr-02-shift-2/q18) | Polynomial extrema with unknown coefficients constrained by a limit; official final-key answer is option 4 (112). |
-| [2024 · 27 January · Shift 2 · Maths Q7 / full-paper Q67](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_509.pdf#page=5) | Strict convexity and a derived minimum of a composite function. The FIITJEE paper solution prints the item as Maths Q7; another archive indexes it by the full-paper position Q67. |
-| [2024 · 29 January · Shift 2 · Paper PDF](https://prepwiser.in/pyq-pdfs/jee-main/2024/29-jan-shift-2/PrepWiser_JEE-Main-2024-29-Jan-Shift-2_Question-Paper.pdf#page=11) | Paper Q61: decreasing intervals of a rational function. Paper Q62: local extrema of $2x+3x^{2/3}$. The earlier question-bank labels Q6/Q1 referred to Maths-only ordering; this source ledger uses the paper's full question numbers. |
-| [2024 · 30 January · Shift 1 · Q7](https://www.lumineet.com/past-papers/jee-main/2024/jan-30-shift-1/q7) | Maximum-area triangle with two vertices on a parabola; NTA final-key answer is 108. |
-| [2024 · 04 April · Shift 2 · Q7](https://www.lumineet.com/past-papers/jee-main/2024/apr-04-shift-2/q7) | **Cross-topic:** extrema of a radical function, classified by the locator under Relations and Functions. The NTA final key accepted both 24 and 42; calculus evaluation gives 42. Both accepted options are keyed in the student quiz so either earns credit. [NTA 2024 Session 2 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf#page=6). |
-| [2024 · 08 April · Shift 1 · Q8](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-1/q8) | Critical-point count for a fractional-power function with a cusp; official final key option 3 (2 critical points). |
-| [2024 · 08 April · Shift 1 · Q9](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-1/q9) | Counting local maxima of a trigonometric function on $(0,2\pi)$; official final key option 2 (two maxima). |
-| [2025 · 03 April · Shift 2 · paper/solution PDF](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/JEE%20Main%202025%20April%2003%20Shift%202%20Maths%20Paper%20%26%20Solutions.pdf#page=3) | **Cross-topic:** absolute-value function; count of local minima and maxima. The item is intentionally labelled without a separate question number because the available paper copies use different numbering schemes. |
+| [2024 · 27 January · Shift 2 · Maths Q7 / full-paper Q67](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_509.pdf#page=5) | Strict convexity and a minimum of a composite function. The solution paper labels it Maths Q7; [another paper archive](https://www.jarvisos.net/jee-main/2024/27-january-shift-2) indexes the same Maths question by full-paper position Q67. |
+| [2024 · 29 January · Shift 2 · Paper PDF, page 11](https://prepwiser.in/pyq-pdfs/jee-main/2024/29-jan-shift-2/PrepWiser_JEE-Main-2024-29-Jan-Shift-2_Question-Paper.pdf#page=11) | Paper Q61: decreasing intervals of a rational function. Paper Q62: local extrema of $2x+3x^{2/3}$. These full-paper numbers replace the earlier Maths-only ordering labels. |
+| [2024 · 30 January · Shift 1 · Q7](https://www.lumineet.com/past-papers/jee-main/2024/jan-30-shift-1/q7) | Maximum-area triangle with vertices on a parabola; NTA final-key answer is 108. |
+| [2024 · 04 April · Shift 2 · Q7](https://www.lumineet.com/past-papers/jee-main/2024/apr-04-shift-2/q7) | **Cross-topic:** radical-function extrema, classified by the source as Relations and Functions / optimisation. The NTA final key accepted both 24 and 42; direct evaluation gives 42. Both accepted options are keyed in the student quiz. [NTA 2024 Session II final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf#page=6). |
+| [2024 · 08 April · Shift 1 · Q8](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-1/q8) | Critical-point count for a fractional-power function with a cusp; official final-key option 3 (two critical points). |
+| [2024 · 08 April · Shift 1 · Q9](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-1/q9) | Number of local maxima of a trigonometric function on $(0,2\pi)$; official final-key option 2 (two maxima). |
+| [2025 · 03 April · Shift 2 · paper/solution PDF](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/JEE%20Main%202025%20April%2003%20Shift%202%20Maths%20Paper%20%26%20Solutions.pdf#page=3) | **Cross-topic:** absolute-value function; count of local minima and maxima. No separate question number is shown in the source copy, so none is invented here. |
 | [2025 · 04 April · Shift 2 · Q17](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q17) | Cubic parameter problem using the product of abscissae of local maximum/minimum points; NTA final-key answer is option 3 (18). |
 
 ### Curation decisions
 
-- **12 verified PYQs** are retained; unrelated Sequences and Series, Conic Sections, Functions-only and Straight Lines problems from the former bank were removed.
-- Four retained PYQs are explicitly marked cross-topic (functional equation/minimum, trigonometric maximum, radical-function optimisation, absolute-value extrema). They are useful for AOD reasoning, but the label does not misstate the source archive's chapter classification.
-- **Three original practice questions** remain: a genuine $f'$-graph sign-reading item, a constrained open-box optimisation, and a conical-tank related-rates numeric-response item.
-- The old 20-question quota filler is gone. The bank is sized to its verified source pool and three deliberately selected practice formats, not a quota.
+- **12 verified PYQs** are retained; unrelated Sequences and Series, Conic Sections, Functions-only and Straight Lines questions from the former sheet were removed.
+- Four are explicitly labelled cross-topic: the differentiability functional equation/minimum, trigonometric maximum, radical-function optimisation, and absolute-value extrema. They are useful derivative/optimisation practice but are not falsely represented as AOD chapter-tagged questions.
+- **Three original practice items** remain: derivative-graph sign reading, constrained open-box optimisation, and conical-tank related rates as a numeric response.
+- The previous fixed 20-item quota has been removed. The bank is sized to its verified sources and distinct practice needs, not padded to a target count.
 
 ## JEE Advanced
 
