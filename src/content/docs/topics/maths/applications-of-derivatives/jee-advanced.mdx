@@ -6,8 +6,10 @@ sidebar:
   order: 6
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import aodRepeatedRootGraph from './assets/fprime-touch-and-cross.svg?url';
+import aodRepeatedRootGraph from './assets/fprime-touch-and-cross.svg?raw';
 
 # Applications of Derivatives — JEE Advanced
 
@@ -345,7 +347,7 @@ Thus $f'$ is strictly decreasing on $(0,\infty)$. Also $f'(1)=1>0$ and $f'(e)=1/
 The curve shown is $y=f'(x)$. Select all correct statements about $f$.
 
 <figure>
-  <img src={aodRepeatedRootGraph} alt="Graph of f prime: it touches the x-axis at zero without crossing, remains below the axis until x equals two, then crosses into positive values." width="640" height="360" />
+  <ThemeSvg svg={aodRepeatedRootGraph} />
   <figcaption>Illustrative graph of the derivative; note the touch at $x=0$ and the crossing at $x=2$.</figcaption>
 </figure>
 
