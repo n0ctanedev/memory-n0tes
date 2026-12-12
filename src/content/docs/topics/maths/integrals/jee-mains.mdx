@@ -1,339 +1,245 @@
 ---
 title: "Integrals — JEE Main"
-description: "Twenty original JEE Main-level Integral Calculus practice questions with complete worked explanations."
+description: "Curated JEE Main Integrals bank: verified 2026 PYQs plus multi-step original practice in definite integrals, partial fractions and area."
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
-import integralsSemicircleGraph from './assets/semicircle-signed-area.svg?raw';
-import integralsBetweenCurvesGraph from './assets/line-parabola-area.svg?raw';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import hyperbolaLineAreaSvg from './assets/hyperbola-line-area.svg?raw';
 
 # Integrals — JEE Main
 
-Twenty syllabus-mapped single-correct questions, arranged from standard forms to multi-step applications. Each solution appears after submission. **Practice marking reference: +4 / −1 / 0.** The items below are independently written practice, not claimed as previous-year questions.
+This is a selected practice set, not a mock-paper quota. It starts with three questions checked against the original NTA 2026 paper, then adds problems that combine methods or require a non-obvious property. MCQs stay in the native Quiz; numerical-answer questions retain the exam's numeric-response format.
 
-## Questions
+## Verified previous-year questions
 
-<Quiz id="math-main-int-practice-01" title="Derivative of the denominator">
-**Original practice — not a PYQ.**
+<Quiz id="math-int-main-pyq-2026-apr02-s2-q17" title="JEE Main 2026 · 02 April · Shift 2 · Q17">
+**Verified PYQ · JEE Main 2026 · 02 April · Shift 2 · Q17**
 
-Evaluate $\int\frac{2x+3}{x^2+3x+7}\,dx$.
+Evaluate
+\[
+\int_0^{20\pi}\left(\sin^4x+\cos^4x\right)\,dx.
+\]
 
-- [x] $\ln(x^2+3x+7)+C$
-- [ ] $\frac12\ln(x^2+3x+7)+C$
-- [ ] $\tan^{-1}(x^2+3x+7)+C$
-- [ ] $\frac1{x^2+3x+7}+C$
-
----
-
-The numerator is the derivative of the denominator, so the integral is $\ln(x^2+3x+7)+C$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-02" title="Direct substitution">
-**Original practice — not a PYQ.**
-
-Evaluate $\int 2x\cos(x^2)\,dx$.
-
-- [ ] $\cos(x^2)+C$
-- [x] $\sin(x^2)+C$
-- [ ] $\frac12\sin(x^2)+C$
-- [ ] $\tan(x^2)+C$
+- [ ] $5\pi$
+- [ ] $10\pi$
+- [x] $15\pi$
+- [ ] $20\pi$
 
 ---
 
-With $u=x^2$, $du=2x\,dx$, the integral is $\int\cos u\,du=\sin u+C$.
+Use
+\[
+\sin^4x+\cos^4x
+=(\sin^2x+\cos^2x)^2-2\sin^2x\cos^2x
+=\frac34+\frac14\cos4x.
+\]
+Hence
+\[
+\begin{aligned}
+I&=\int_0^{20\pi}\left(\frac34+\frac14\cos4x\right)dx\\
+&=\frac34(20\pi)+\frac1{16}[\sin4x]_0^{20\pi}\\
+&=\boxed{15\pi}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="math-main-int-practice-03" title="Inverse-tangent form">
-**Original practice — not a PYQ.**
+<Quiz id="math-int-main-pyq-2026-apr02-s2-q19" title="JEE Main 2026 · 02 April · Shift 2 · Q19">
+**Verified PYQ · JEE Main 2026 · 02 April · Shift 2 · Q19**
 
-Evaluate $\int\frac{dx}{x^2+9}$.
+Let $f$ be an antiderivative of
+\[
+f'(x)=\frac{16x+24}{x^2+2x-15},
+\]
+and $f(4)=14\ln3$. If
+\[
+f(7)=\alpha\ln2+\beta\ln3,
+\]
+find $\alpha+\beta$.
 
-- [ ] $\tan^{-1}(x/3)+C$
-- [x] $\frac13\tan^{-1}(x/3)+C$
-- [ ] $\frac13\ln(x^2+9)+C$
-- [ ] $\frac19\tan^{-1}(x/3)+C$
+- [ ] $35$
+- [ ] $37$
+- [x] $39$
+- [ ] $41$
 
 ---
 
-Use $\int dx/(x^2+a^2)=(1/a)\tan^{-1}(x/a)+C$, with $a=3$.
+Factor the denominator and split the numerator:
+\[
+\begin{aligned}
+x^2+2x-15&=(x-3)(x+5),\\
+16x+24&=8(2x+2)+8,\\
+\frac{16x+24}{x^2+2x-15}
+&=\frac8{x^2+2x-15}(2x+2)+\frac8{(x-3)(x+5)}.
+\end{aligned}
+\]
+Since
+\[
+\frac8{(x-3)(x+5)}=\frac1{x-3}-\frac1{x+5},
+\]
+\[
+f(x)=8\ln|x^2+2x-15|+\ln|x-3|-\ln|x+5|+C
+=9\ln|x-3|+7\ln|x+5|+C.
+\]
+At $x=4$, this gives $f(4)=7\ln9+C=14\ln3+C$. The condition forces $C=0$.
+
+\[
+\begin{aligned}
+f(7)&=9\ln4+7\ln12\\
+&=32\ln2+7\ln3.
+\end{aligned}
+\]
+Thus $\alpha+\beta=32+7=\boxed{39}$.
 </Quiz>
 
-<Quiz id="math-main-int-practice-04" title="Difference of squares">
+## Verified numerical-answer question
+
+**JEE Main 2026 · 02 April · Shift 2 · Q24 — numeric response**
+
+The region enclosed by
+\[
+16x^2-9y^2=144,\qquad 8x-3y=24
+\]
+has area $A$. Find the value of
+\[
+3\left(A+6\ln\frac83\right).
+\]
+
+<ThemeSvg svg={hyperbolaLineAreaSvg} />
+
+<details>
+<summary>Answer and worked solution</summary>
+
+<badge color="success">Answer: 24</badge>
+
+The curves intersect at $(3,0)$ and $(5,16/3)$. On $3\le x\le5$, the upper boundary is the right branch of the hyperbola,
+\[
+y=\frac43\sqrt{x^2-9},
+\]
+and the lower boundary is the line,
+\[
+y=\frac83(x-3).
+\]
+Therefore
+\[
+A=\frac43\int_3^5\sqrt{x^2-9}\,dx-\frac83\int_3^5(x-3)\,dx.
+\]
+Using
+\[
+\int\sqrt{x^2-a^2}\,dx
+=\frac12\left(x\sqrt{x^2-a^2}-a^2\ln\left|x+\sqrt{x^2-a^2}\right|\right),
+\]
+we obtain
+\[
+\begin{aligned}
+A&=\left[\frac23x\sqrt{x^2-9}-6\ln\left(x+\sqrt{x^2-9}\right)\right]_3^5-\frac{16}{3}\\
+&=8-6\ln\frac83.
+\end{aligned}
+\]
+Hence
+\[
+3\left(A+6\ln\frac83\right)=3(8)=\boxed{24}.
+\]
+</details>
+
+## Original exam-level practice
+
+<Quiz id="math-int-main-practice-tangent-cubic-definite" title="Definite integral · reflection plus rationalisation">
 **Original practice — not a PYQ.**
 
-Evaluate $\int\frac{dx}{9-x^2}$, for $-3<x<3$.
+Evaluate
+\[
+I=\int_0^{\pi/2}\frac{\tan^2x}{1+\tan^3x}\,dx.
+\]
 
-- [x] $\frac16\ln\left|\frac{3+x}{3-x}\right|+C$
-- [ ] $\frac13\ln|9-x^2|+C$
-- [ ] $\frac13\tan^{-1}(x/3)+C$
-- [ ] $\frac16\ln\left|\frac{3-x}{3+x}\right|+C$
+- [ ] $\dfrac{\pi}{4}$
+- [ ] $\dfrac{\pi}{3\sqrt3}$
+- [x] $\dfrac{2\pi}{3\sqrt3}-\dfrac{\pi}{4}$
+- [ ] $\dfrac{\pi}{2\sqrt3}$
 
 ---
 
-Partial fractions give $\frac1{9-x^2}=\frac16(1/(3+x)+1/(3-x))$. Integration gives the stated logarithm.
+First define
+\[
+J=\int_0^{\pi/2}\frac{dx}{1+\tan^3x}.
+\]
+Under $x\mapsto\frac\pi2-x$,
+\[
+J=\int_0^{\pi/2}\frac{\tan^3x}{1+\tan^3x}\,dx,
+\]
+so $2J=\pi/2$ and $J=\pi/4$.
+
+Now
+\[
+\begin{aligned}
+I+J
+&=\int_0^{\pi/2}\frac{1+\tan^2x}{1+\tan^3x}\,dx\\
+&=\int_0^\infty\frac{dt}{1+t^3}
+\qquad (t=\tan x)\\
+&=\frac{2\pi}{3\sqrt3}.
+\end{aligned}
+\]
+Thus
+\[
+\boxed{I=\frac{2\pi}{3\sqrt3}-\frac\pi4}.
+\]
 </Quiz>
 
-<Quiz id="math-main-int-practice-05" title="Hyperbolic-type radical form">
+<Quiz id="math-int-main-practice-composite-substitution-pf" title="Substitution followed by partial fractions">
 **Original practice — not a PYQ.**
 
-Evaluate $\int\frac{dx}{\sqrt{x^2+16}}$.
+Evaluate
+\[
+I=\int_0^1
+\frac{2x+1}{(x^2+x+1)(x^2+x+2)}\,dx.
+\]
 
-- [ ] $\sin^{-1}(x/4)+C$
-- [ ] $\frac14\ln|x+\sqrt{x^2+16}|+C$
-- [x] $\ln|x+\sqrt{x^2+16}|+C$
-- [ ] $\tan^{-1}(x/4)+C$
+- [ ] $\ln2$
+- [x] $\ln\frac32$
+- [ ] $\ln3$
+- [ ] $\frac12\ln\frac32$
 
 ---
 
-The standard result is $\int dx/\sqrt{x^2+a^2}=\ln|x+\sqrt{x^2+a^2}|+C$.
+Put $u=x^2+x$, so $du=(2x+1)dx$ and the limits become $0$ and $2$:
+\[
+\begin{aligned}
+I&=\int_0^2\frac{du}{(u+1)(u+2)}\\
+&=\int_0^2\left(\frac1{u+1}-\frac1{u+2}\right)du\\
+&=\left[\ln\frac{u+1}{u+2}\right]_0^2\\
+&=\boxed{\ln\frac32}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="math-main-int-practice-06" title="Inverse-sine form">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{\sqrt{25-x^2}}$, for $|x|<5$.
-
-- [ ] $\ln|x+\sqrt{25-x^2}|+C$
-- [x] $\sin^{-1}(x/5)+C$
-- [ ] $5\sin^{-1}(x/5)+C$
-- [ ] $\tan^{-1}(x/5)+C$
-
----
-
-Differentiate $\sin^{-1}(x/5)$ to obtain $1/\sqrt{25-x^2}$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-07" title="Odd trigonometric power">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\sin^3x\,dx$.
-
-- [ ] $\cos x-\frac13\cos^3x+C$
-- [ ]  $-\cos x-\frac13\cos^3x+C$
-- [x] $-\cos x+\frac13\cos^3x+C$
-- [ ] $\sin^4x/4+C$
-
----
-
-Write $\sin^3x=(1-\cos^2x)\sin x$. Put $u=\cos x$, $du=-\sin x\,dx$, giving $-u+u^3/3+C$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-08" title="Even trigonometric power">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\cos^2x\,dx$.
-
-- [ ] $\frac{x}{2}-\frac{\sin2x}{4}+C$
-- [x] $\frac{x}{2}+\frac{\sin2x}{4}+C$
-- [ ] $x+\frac12\sin2x+C$
-- [ ] $\sin^2x+C$
-
----
-
-Use $\cos^2x=(1+\cos2x)/2$ and integrate term by term.
-</Quiz>
-
-<Quiz id="math-main-int-practice-09" title="Partial fractions">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{(x-1)(x+2)}$.
-
-- [ ] $\ln|(x-1)/(x+2)|+C$
-- [x] $\frac13\ln|(x-1)/(x+2)|+C$
-- [ ] $\frac13\ln|(x+2)/(x-1)|+C$
-- [ ] $\frac12\ln|x^2+x-2|+C$
-
----
-
-The decomposition is $\frac1{3(x-1)}-\frac1{3(x+2)}$. Integrating produces the factor $1/3$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-10" title="Repeated factor">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{(x+1)^2}$.
-
-- [ ] $\ln|x+1|+C$
-- [ ] $\frac1{x+1}+C$
-- [x] $-\frac1{x+1}+C$
-- [ ] $-\frac1{(x+1)^2}+C$
-
----
-
-Rewrite as $\int(x+1)^{-2}\,dx$. The antiderivative is $-(x+1)^{-1}+C$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-11" title="Integration by parts">
-**Original practice — not a PYQ.**
-
-Evaluate $\int xe^x\,dx$.
-
-- [ ] $e^x(x+1)+C$
-- [x] $e^x(x-1)+C$
-- [ ] $xe^x+C$
-- [ ] $e^x/x+C$
-
----
-
-Take $u=x$, $dv=e^x\,dx$. Then $xe^x-\int e^x\,dx=e^x(x-1)+C$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-12" title="Logarithmic integration by parts">
-**Original practice — not a PYQ.**
-
-Evaluate $\int x\ln x\,dx$, for $x>0$.
-
-- [x] $\frac{x^2}{2}\ln x-\frac{x^2}{4}+C$
-- [ ] $x\ln x-x+C$
-- [ ] $\frac{x^2}{2}\ln x+\frac{x^2}{4}+C$
-- [ ] $\frac12\ln x+C$
-
----
-
-Choose $u=\ln x$, $dv=x\,dx$. Then $x^2\ln x/2-\frac12\int x\,dx=x^2\ln x/2-x^2/4+C$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-13" title="Definite integral">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^1(3x^2+2x)\,dx$.
-
-- [ ] $1$
-- [ ] $3/2$
-- [x] $2$
-- [ ] $3$
-
----
-
-An antiderivative is $x^3+x^2$. Its value from $0$ to $1$ is $1+1=2$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-14" title="Odd integrand on a symmetric interval">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_{-a}^{a}x^3\cos x\,dx$, where $a>0$.
-
-- [ ] $2\int_0^a x^3\cos x\,dx$
-- [x] $0$
-- [ ] $a^4\cos a$
-- [ ] $\int_0^a x^3\cos x\,dx$
-
----
-
-$x^3$ is odd and $\cos x$ is even, so their product is odd. Its integral over $[-a,a]$ is zero.
-</Quiz>
-
-<Quiz id="math-main-int-practice-15" title="Definite trigonometric integral">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^{\pi/2}\sin x\cos x\,dx$.
-
-- [ ] $1$
-- [x] $\frac12$
-- [ ] $\frac\pi4$
-- [ ] $\frac\pi2$
-
----
-
-An antiderivative is $\frac12\sin^2x$. Evaluating at $0$ and $\pi/2$ gives $1/2$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-16" title="Definite inverse-tangent integral">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^1\frac{dx}{1+x^2}$.
-
-- [ ] $\pi/2$
-- [ ] $\pi/6$
-- [x] $\pi/4$
-- [ ] $1$
-
----
-
-The antiderivative is $\tan^{-1}x$, so the value is $\tan^{-1}1-\tan^{-1}0=\pi/4$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-17" title="Area under a semicircle">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_{-2}^{2}\sqrt{4-x^2}\,dx$.
-
-<figure>
-  <ThemeSvg svg={integralsSemicircleGraph} />
-  <figcaption>Graph of the integrand; the definite integral is the shaded signed area.</figcaption>
-</figure>
-
-- [ ] $\pi$
-- [x] $2\pi$
-- [ ] $4\pi$
-- [ ] $8$
-
----
-
-The curve is the upper semicircle of radius $2$. The area is $\frac12\pi(2)^2=2\pi$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-18" title="Area between two curves">
-**Original practice — not a PYQ.**
-
-The area enclosed between $y=2x$ and $y=x^2$ from $x=0$ to $x=2$ is:
-
-<figure>
-  <ThemeSvg svg={integralsBetweenCurvesGraph} />
-  <figcaption>The line is above the parabola on $0\le x\le2$.</figcaption>
-</figure>
-
-- [ ] $2/3$
-- [x] $4/3$
-- [ ] $2$
-- [ ] $8/3$
-
----
-
-On $[0,2]$, $2x\ge x^2$. Thus area $=\int_0^2(2x-x^2)\,dx=[x^2-x^3/3]_0^2=4/3$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-19" title="General quadratic denominator">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{2x^2+3x+5}$.
-
-- [ ] $\frac1{\sqrt{31}}\tan^{-1}\frac{4x+3}{\sqrt{31}}+C$
-- [x] $\frac2{\sqrt{31}}\tan^{-1}\frac{4x+3}{\sqrt{31}}+C$
-- [ ] $\frac2{\sqrt{31}}\tan^{-1}\frac{2x+3}{\sqrt{31}}+C$
-- [ ] $\ln(2x^2+3x+5)+C$
-
----
-
-Complete the square or use $4ac-b^2=31$. The inverse-tangent form gives $\frac2{\sqrt{31}}\tan^{-1}((4x+3)/\sqrt{31})+C$.
-</Quiz>
-
-<Quiz id="math-main-int-practice-20" title="Linear numerator over a radical">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{2x+3}{\sqrt{x^2+3x+5}}\,dx$.
-
-- [ ] $\ln|x^2+3x+5|+C$
-- [ ] $\sqrt{x^2+3x+5}+C$
-- [x] $2\sqrt{x^2+3x+5}+C$
-- [ ] $\tan^{-1}(2x+3)+C$
-
----
-
-Let $Q=x^2+3x+5$. Since $dQ=(2x+3)\,dx$, the integral is $\int Q^{-1/2}\,dQ=2\sqrt Q+C$.
-</Quiz>
-
-## Results and marking
+**Original practice — numeric response · integration by parts**
+
+Evaluate
+\[
+I=\int_0^1\frac{\ln(1+x)}{(1+x)^2}\,dx.
+\]
+
+<details>
+<summary>Answer and worked solution</summary>
+
+<badge color="success">Answer: $(1-\ln2)/2$</badge>
+
+Take $u=\ln(1+x)$ and $dv=(1+x)^{-2}dx$. Then $du=dx/(1+x)$ and $v=-1/(1+x)$:
+\[
+\begin{aligned}
+I&=\left[-\frac{\ln(1+x)}{1+x}\right]_0^1
++\int_0^1\frac{dx}{(1+x)^2}\\
+&=-\frac{\ln2}{2}+\left[-\frac1{1+x}\right]_0^1\\
+&=\boxed{\frac{1-\ln2}{2}}.
+\end{aligned}
+\]
+</details>
 
 <QuizResults />
-<ExamScoreSummary schemeLabel="Practice marking reference · +4 correct · −1 incorrect · 0 unanswered" />
 
-The score display uses the native Starlight Quiz results. The marking reference is for practice only; it is not an official paper total, percentile, rank or normalisation estimate.
+The native Quiz results report MCQ correctness. Numeric-response questions above are shown separately so their original JEE format is not disguised as a multiple-choice question.
 
-**Syllabus reference:** [NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) · [Integral Calculus syllabus (2026)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/10/202510311323551056.pdf).
+**Primary source:** [Official NTA JEE Main 2026 · 02 April · Shift 2 question paper](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf) · [Official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
