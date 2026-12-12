@@ -4,8 +4,8 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 
 ## 1. Confirm chapter and optional pages
 
-- Identify the exact subject and chapter.
-- Work on that chapter only. Do not touch another chapter, even when unrelated problems are visible.
+- Identify the exact subject and requested scope.
+- Default to one chapter at a time. If the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
 - Decide whether derivations/diagrams, a formula sheet and a rule sheet are appropriate from the curriculum and topic.
 - If optional-page usefulness cannot be determined confidently, ask the maintainer which optional pages to include. Do not assume.
 
@@ -57,17 +57,21 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 - Vary the tested skill and difficulty. Do not pad counts with duplicates, cosmetic number changes or unsupported filler.
 - Do not label invented practice as a sourced probable or PYQ. Preserve source locators and verification notes in chapter resources/disclosure.
 
-## 8. Create JEE/NEET pages
+## 8. Curate JEE/NEET banks
 
-- Create only the exam pages relevant to the chapter's current official syllabus.
-- JEE Main: **minimum 20 distinct questions**.
-- JEE Advanced: **minimum 20 distinct questions**.
-- NEET: **minimum 20 distinct questions**.
-- These minimums apply separately to each applicable exam page, not as a combined entrance total.
-- Use verified PYQs plus source-grounded probable/practice questions where necessary. Preserve paper/year/shift identity and check original question papers and official answer keys for every PYQ.
-- Provide complete worked explanations for every item.
-- Include a real progression in difficulty and a variety of formats actually supported by the exam and Quiz component.
-- Do not invent question provenance, fabricate PYQs, repeat questions or add out-of-syllabus filler to reach the count.
+- Create an entrance page only where the current official exam syllabus includes the chapter. Never create a NEET Mathematics page.
+- Do not use a fixed question minimum or target for JEE Main, JEE Advanced or NEET. The bank size follows the evidence and the level of useful syllabus coverage; do not pad it with easy examples to reach a number.
+- Start from original official papers and official final keys. Inspect the paper image/text, question identity, response type and any diagram. Use chapter-wise PYQ indexes/coaching resources to discover and cross-check, not as sole authentication.
+- Build a compact source ledger in chapter resources: exam/year/paper/date/shift/question number, official paper URL, answer-key source and a short topic/skill label. Mark unverified leads separately.
+- Classify every item accurately: **Verified PYQ**, **Adapted PYQ** (materially altered), **Original practice — not a PYQ**, or **Probable** only when the source basis is recorded. Never invent provenance.
+- Select for exam-level reasoning, not count. Prefer multi-step combinations, conditions/domains, parameter cases, hidden symmetry/substitution, non-routine partial fractions, repeated integration by parts, graph/geometry interpretation, optimisation and sign analysis where the syllabus permits. Routine one-line evaluations should not fill the entrance bank.
+- Audit syllabus coverage by skill and question family. Preserve authentic PYQs, remove duplicates and number-swapped clones, and record genuine coverage gaps rather than inventing filler.
+- Match response formats to the paper. For JEE Main, distinguish single-correct MCQs from numerical-answer questions. For JEE Advanced, preserve the actual year's single/multiple-correct, numerical, matching and shared-stem formats. Do not convert a numeric response into an MCQ just because the Quiz component expects options.
+- Use native Starlight Quiz for supported choice-based items. Use a concise Markdown question with a collapsible worked answer for numeric/shared-stem or unsupported formats. Do not build a parallel quiz interface or fake options.
+- Provide an independently checked worked explanation for every item. For multiple-correct, explain each correct/incorrect statement; for numerical items, show the calculation to the accepted response.
+- Add a graph/diagram only where it supplies information needed to solve the problem. Preserve PYQ figures faithfully; label original illustrations as original. Use accessible, palette-aware SVG assets with ThemeSvg.
+- In chapter resources, report the actual PYQ / adapted / original-practice split and current syllabus source. A bank can be complete with a modest number of excellent questions; question count is not a completion metric.
+- Keep NEET content confined to Physics, Chemistry and Biology as present in the current NEET syllabus; never add NEET Maths or JEE Biology.
 
 ## 9. Final audit, publication and PR
 
