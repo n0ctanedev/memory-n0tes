@@ -1,21 +1,21 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Twenty-one JEE Advanced PYQ and practice problems spanning monotonicity, extrema, Rolle's theorem, MVT, tangents, normals, optimisation and derivative graphs."
+description: "Paper-verified JEE Advanced PYQs and a selective set of original multi-select, parameter and geometry problems."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import aodRepeatedRootGraph from './assets/fprime-touch-and-cross.svg?raw';
+import advancedConicTangentsSvg from './assets/advanced-conic-tangents.svg?raw';
 
 # Applications of Derivatives — JEE Advanced
 
-Ten paper-identified previous-year problems are followed by eleven harder syllabus-aligned practice problems. A graph-reading multiple-correct item tests a repeated zero of the derivative without a sign change. Multiple-correct questions retain multiple keyed options. Read every worked solution after attempting the item.
+The paper-identified PYQs are preserved. The practice section has been reduced to a smaller selection that tests derivative sign changes, parameters and geometric optimisation. The 2026 conic question is kept as a geometry-and-tangent problem with its own figure.
 
-## A · Previous-year questions
+## Verified previous-year questions
 
 <Quiz id="math-aod-jee-advanced-2026-p1-q1" title="JEE Advanced 2026 · Paper 1 · Q1">
 **Verified PYQ · JEE Advanced 2026 · Paper 1 · Q1**
@@ -46,6 +46,37 @@ $
 $
 
 Thus $f'$ increases on $(0,1)$ and decreases on $(1,\infty)$, so its global maximum occurs at $x=1$. Since $f'(1)=0$, we have $f'(x)\le0$ for all $x>0$, with equality only at $1$. The derivative does not change sign, so $f$ is strictly decreasing and has no local extremum.
+</Quiz>
+
+<Quiz id="math-aod-adv-pyq-2026-p1-q2-conic-tangents" title="JEE Advanced 2026 · Paper 1 · Q2">
+**Verified PYQ · JEE Advanced 2026 · Paper 1 · Q2 · Geometry with tangents**
+
+Let $P$ lie on the parabola $y=x^2$, $Q$ lie in the first quadrant on the circle $x^2+y^2=2$, and $R$ lie in the first quadrant on the ellipse $x^2+4y^2=8$. The tangents at $P,Q,R$ have slopes $4,-1,-1/2$, respectively. Find the radius of the circumcircle of $\triangle PQR$.
+
+<figure>
+  <ThemeSvg svg={advancedConicTangentsSvg} />
+  <figcaption>The conics and the three tangent-defined points are shown; the tangent slopes determine the coordinates.</figcaption>
+</figure>
+
+- [ ] $\sqrt{10}$
+- [ ] $\sqrt5$
+- [x] $\sqrt{\frac52}$
+- [ ] $2\sqrt5$
+
+---
+
+For the parabola, $dy/dx=2x=4$, so $P=(2,4)$.
+
+For the circle, implicit differentiation gives $dy/dx=-x/y=-1$. In the first quadrant this gives $Q=(1,1)$.
+
+For the ellipse, $dy/dx=-x/(4y)=-1/2$, so $x=2y$. Substitution into $x^2+4y^2=8$ gives $R=(2,1)$.
+
+Thus $PR=3$, $QR=1$, and $PR\perp QR$. The triangle is right-angled at $R$, so its circumradius is half the hypotenuse:
+\[
+R_c=\frac12\sqrt{PR^2+QR^2}
+=\frac12\sqrt{10}
+=\boxed{\sqrt{\frac52}}.
+\]
 </Quiz>
 
 <Quiz id="math-aod-jee-advanced-2025-p1-q3" title="JEE Advanced 2025 · Paper 1 · Q3">
@@ -339,7 +370,7 @@ $
 Thus $f'$ is strictly decreasing on $(0,\infty)$. Also $f'(1)=1>0$ and $f'(e)=1/e-1<0$, so by continuity it has exactly one zero in $(1,e)$.
 </Quiz>
 
-## B · Advanced practice
+## Original higher-level practice
 
 <Quiz id="math-aod-jee-advanced-practice-q21-repeated-root-graph" title="Practice · A repeated zero on the derivative graph">
 **Original graphical practice — not a PYQ.**
@@ -361,273 +392,89 @@ The curve shown is $y=f'(x)$. Select all correct statements about $f$.
 The derivative stays negative on both sides of $x=0$, so touching zero there does not change the monotonicity and gives no local extremum. At $x=2$, $f'$ changes from negative to positive, so $f$ has a local minimum. The point $x=0$ is stationary but is not a local maximum or minimum.
 </Quiz>
 
+<Quiz id="math-aod-adv-practice-parameter-log-power" title="Parameter · global maximum of a logarithmic power function">
+**Original multiple-correct practice — not a PYQ.**
 
+For $a\in\mathbb R$, define
+\[
+f_a(x)=\frac{\ln x}{x^a},\qquad x>0.
+\]
+Select all statements that are true.
 
-<Quiz id="math-aod-jee-advanced-practice-q11" title="Practice · Tangent and normal to an implicit curve">
-**Probable · Tangent and normal**
-
-For the curve $x^2+xy+y^2=7$, find the slope of the normal at $(1,2)$.
-
-- [ ] $-4/5$
-- [x] $5/4$
-- [ ] $-5/4$
-- [ ] $4/5$
+- [x] If $a>0$, $f_a$ has a unique global maximum at $x=e^{1/a}$.
+- [x] For $a>0$, the maximum value is $1/(ae)$.
+- [ ] If $a=0$, $f_a$ has a local maximum at $x=1$.
+- [ ] If $a<0$, $f_a$ is bounded above on $(0,\infty)$.
 
 ---
 
-Differentiate implicitly:
-
-$
-2x+y+x\frac{dy}{dx}+2y\frac{dy}{dx}=0.
-$
-
-At $(1,2)$,
-
-$
-\frac{dy}{dx}=-\frac{2x+y}{x+2y}=-\frac45.
-$
-
-The normal is perpendicular to the tangent, so its slope is
-
-$
-\boxed{\frac54}.
-$
+Differentiate:
+\[
+f'_a(x)=x^{-a-1}(1-a\ln x).
+\]
+For $a>0$, the derivative is positive before $x=e^{1/a}$ and negative afterwards. The function tends to $-\infty$ as $x\to0^+$ and to $0^+$ as $x\to\infty$, so this stationary point is the unique global maximum. Its value is
+\[
+f_a(e^{1/a})=\frac{1/a}{e}=\frac1{ae}.
+\]
+For $a=0$, $f_0(x)=\ln x$ is increasing. For $a<0$, $f_a(x)=x^{|a|}\ln x\to+\infty$ as $x\to\infty$.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q12" title="Practice · Rolle's theorem">
-**Probable · Rolle's theorem**
+<Quiz id="math-aod-adv-practice-critical-parameter" title="Parameter · number and type of stationary points">
+**Original practice — not a PYQ.**
 
-Let $f(x)=x^3-3x$ on $[-\sqrt3,\sqrt3]$. Which values of $c$ satisfy the conclusion of Rolle's theorem?
+For real $a$, let
+\[
+f_a(x)=x^4-2ax^2,\qquad x\in\mathbb R.
+\]
+Which statement correctly describes its local extrema?
 
-- [ ] $c=0$ only
-- [ ] $c=\pm\sqrt3$
-- [x] $c=-1$ and $c=1$
-- [ ] No such value exists
+- [ ] For every $a$, there is exactly one local minimum and no local maximum.
+- [x] For $a>0$, there are two local minima and one local maximum; for $a\le0$, there is one local minimum and no local maximum.
+- [ ] For $a<0$, there are two local minima and one local maximum.
+- [ ] At $a=0$, every real number is a stationary point.
 
 ---
 
-The function is continuous on the closed interval, differentiable inside it, and
+\[
+f'_a(x)=4x(x^2-a).
+\]
+If $a>0$, the critical points are $-\sqrt a,0,\sqrt a$. The derivative changes $-\to+$ at $-\sqrt a$, $+\to-$ at $0$, and $-\to+$ at $\sqrt a$. Hence there are two local minima and one local maximum.
 
-$
-f(-\sqrt3)=f(\sqrt3)=0.
-$
-
-Rolle's theorem guarantees at least one point with $f'(c)=0$. Here
-
-$
-f'(x)=3x^2-3=3(x-1)(x+1),
-$
-
-so the two values are $c=-1$ and $c=1$.
+If $a<0$, $x^2-a>0$ for all $x$, so $f'_a$ changes from negative to positive only at $x=0$. If $a=0$, $f'_0(x)=4x^3$ has the same sign change. Both cases give one local minimum and no local maximum.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q13" title="Practice · Lagrange mean value theorem">
-**Probable · Lagrange mean value theorem**
+<Quiz id="math-aod-adv-practice-ellipse-rectangle" title="Geometric optimisation · rectangle inscribed in an ellipse">
+**Original graphical practice — not a PYQ.**
 
-For $f(x)=\ln x$ on $[1,e^2]$, find the point $c$ guaranteed by the Lagrange mean value theorem.
+A rectangle is symmetric about both coordinate axes and its four vertices lie on
+\[
+\frac{x^2}{9}+\frac{y^2}{4}=1.
+\]
+What is its maximum possible area?
 
-- [ ] $c=1$
-- [ ] $c=e$
-- [x] $c=\dfrac{e^2-1}{2}$
-- [ ] $c=\dfrac{2}{e^2-1}$
-
----
-
-The theorem gives
-
-$
-\begin{aligned}
-&f'(c)=\frac{f(e^2)-f(1)}{e^2-1} \\
-&=\frac{2}{e^2-1}.
-\end{aligned}
-$
-
-Since $f'(c)=1/c$,
-
-$
-\boxed{c=\frac{e^2-1}{2}}.
-$
-
-This value lies strictly between $1$ and $e^2$.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q14" title="Practice · Parameter for global monotonicity">
-**Probable · Parameter and monotonicity**
-
-Find the condition on real $a,b$ for $f(x)=x^3+ax^2+bx$ to be increasing on all of $\mathbb R$.
-
-- [ ] $b\le a^2/3$
-- [x] $b\ge a^2/3$
-- [ ] $b>a^2$
-- [ ] $b$ must be positive and $a=0$
+- [ ] $6$
+- [ ] $8$
+- [x] $12$
+- [ ] $18$
 
 ---
 
-$
-f'(x)=3x^2+2ax+b.
-$
-
-For this quadratic to be non-negative for every real $x$, its discriminant must be non-positive:
-
-$
-\begin{aligned}
-&4a^2-12b\le0 \\
-&\quad\Longrightarrow\quad \\
-&\boxed{b\ge\frac{a^2}{3}}.
-\end{aligned}
-$
-
-The leading coefficient is positive, so this condition is also sufficient.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q15" title="Practice · Global minimum on positive domain">
-**Probable · Monotonicity and absolute minimum**
-
-For $x>0$, the function $f(x)=x+\dfrac1x+\ln x$ has its global minimum at which point?
-
-- [ ] $x=1$
-- [x] $x=\dfrac{\sqrt5-1}{2}$
-- [ ] $x=\dfrac{\sqrt5+1}{2}$
-- [ ] It has no minimum.
-
----
-
-$
-\begin{aligned}
-&f'(x)=1-\frac1{x^2}+\frac1x \\
-&=\frac{x^2+x-1}{x^2}.
-\end{aligned}
-$
-
-The only positive root is $x=(\sqrt5-1)/2$. Since the numerator is negative before this root and positive after it, $f$ decreases and then increases. Also $f(x)\to\infty$ at both ends of the positive domain, so this is the global minimum.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q16" title="Practice · Absolute extrema of a quartic">
-**Probable · Absolute maximum and minimum**
-
-Find the absolute maximum value of $f(x)=x^4-4x^3+4x^2$ on $[-1,3]$.
-
-- [ ] $0$
-- [ ] $1$
-- [x] $9$
-- [ ] $16$
-
----
-
-$
-f'(x)=4x(x-1)(x-2).
-$
-
-The critical points in the interval are $0,1,2$. Compare the function at the critical points and endpoints:
-
-$
-f(-1)=9,\quad f(0)=0,\quad f(1)=1,
-$
-
-$
-f(2)=0,\quad f(3)=9.
-$
-
-Hence
-
-$
-\boxed{f_{\max}=9}.
-$
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q17" title="Practice · Optimisation under a parabola">
-**Probable · Maximum-area rectangle**
-
-A rectangle is symmetric about the $y$-axis, has its base on the $x$-axis and its upper vertices on $y=12-x^2$. Find its maximum area.
-
-- [ ] $16$
-- [ ] $24$
-- [x] $32$
-- [ ] $36$
-
----
-
-Let the upper-right vertex be $(x,12-x^2)$, with $0\le x\le\sqrt{12}$. The rectangle's width is $2x$ and its height is $12-x^2$.
-
-$
-A(x)=2x(12-x^2)=24x-2x^3.
-$
-
-$
-\begin{aligned}
-&A'(x)=24-6x^2=0 \\
-&\quad\Longrightarrow\quad x=2.
-\end{aligned}
-$
-
-Since $A''(x)=-12x<0$ for $x>0$, the maximum area is
-
-$
-\boxed{A_{\max}=4(12-4)=32}.
-$
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q18" title="Practice · Local extrema of a non-smooth function">
-**Probable · First derivative and corner points**
-
-How many local extrema does $f(x)=|x^2-1|$ have on $\mathbb R$?
-
-- [ ] $0$
-- [ ] $1$
-- [x] $3$
-- [ ] $4$
-
----
-
-For $|x|>1$, $f=x^2-1$; for $|x|<1$, $f=1-x^2$. The function has local maxima at $x=0$ (value $1$) and local minima at $x=\pm1$ (value $0$). Thus it has three local extrema in total.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q19" title="Practice · Number of real roots">
-**Probable · Roots from monotonicity and extrema**
-
-How many distinct real roots does $x^3-3x+1=0$ have?
-
-- [ ] $1$
-- [ ] $2$
-- [x] $3$
-- [ ] $0$
-
----
-
-Let $f(x)=x^3-3x+1$. Then $f'(x)=3(x^2-1)$, so the function increases on $(-\infty,-1)$, decreases on $(-1,1)$ and increases on $(1,\infty)$.
-
-$
-f(-1)=3>0,\qquad f(1)=-1<0.
-$
-
-Also $f(x)\to-\infty$ as $x\to-\infty$ and $f(x)\to\infty$ as $x\to\infty$. Each monotonic branch therefore contributes one root: there are exactly three distinct real roots.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q20" title="Practice · Mean value theorem inequality">
-**Probable · MVT application**
-
-For real $a<b$, which inequality is always true?
-
-- [ ] $|\sin b-\sin a|>|b-a|$
-- [x] $|\sin b-\sin a|\le|b-a|$
-- [ ] $\sin b-\sin a=b-a$
-- [ ] $|\sin b-\sin a|\le1$ only when $b-a\le1$
-
----
-
-Apply the Lagrange mean value theorem to $f(x)=\sin x$ on $[a,b]$. There exists $c\in(a,b)$ such that
-
-$
-\sin b-\sin a=(b-a)\cos c.
-$
-
-Since $|\cos c|\le1$,
-
-$
-\boxed{|\sin b-\sin a|\le|b-a|}.
-$
+Let the first-quadrant vertex be $(x,y)$, where $x,y>0$. The area is $A=4xy$, and the constraint gives $y=2\sqrt{1-x^2/9}$. Therefore
+\[
+A(x)=8x\sqrt{1-\frac{x^2}{9}},\qquad 0<x<3.
+\]
+It is simpler to maximise $A^2$:
+\[
+A^2=64x^2\left(1-\frac{x^2}{9}\right).
+\]
+Differentiating gives $128x(1-2x^2/9)=0$, so the interior maximum occurs at $x^2=9/2$, $y^2=2$. Thus $xy=3$ and
+\[
+\boxed{A_{\max}=4xy=12}.
+\]
 </Quiz>
 
 <QuizResults />
 
-- [Official JEE Advanced question papers and answer keys](https://jeeadv.ac.in/archive.html)
+JEE Advanced has year- and question-type-specific partial-credit rules. The native results show correctness; no uniform total or fabricated marking estimate is displayed.
+
+**Primary source:** [Official JEE Advanced archive](https://jeeadv.ac.in/archive.html) · [Official JEE Advanced 2026 Paper 1](https://jeeadv.ac.in/past_qps/2026_1_English.pdf) · [Official JEE Advanced syllabus (2026)](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The 2027 syllabus page was still marked “Coming soon” when checked, so the 2026 syllabus is the provisional reference.
