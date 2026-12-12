@@ -14,7 +14,7 @@
 - Hindi revision videos only; prioritise trusted teachers/channels.
 - Use strict single-dollar KaTeX syntax for every mathematical expression. Chemical notation uses mhchem. Box every formula-sheet formula individually.
 - Add individual internal search tags to all subject/chapter overview pages (`index.md` / `index.mdx`) and formula/rule sheets only. Tag every main content concept, law, named formula, reaction, definition and method separately; never combine unrelated headings into one tag. The tags must remain hidden from readers and available only to Pagefind. Do not add these tags to question banks, derivations, diagrams or resources.
-- Store chapter assets under that chapter's assets/ directory with descriptive names and meaningful alt text.
+- Store chapter diagrams as palette-aware SVGs under the chapter's assets/ directory. Import them with `?raw` and render them through `ThemeSvg`; never embed palette-dependent SVGs through Markdown images or `<img src>` because external SVG documents cannot inherit the active theme. Keep raster exceptions limited to required public PWA compatibility icons.
 - Keep question pages uncluttered, but maintain truthful source acknowledgement in SOURCE-DISCLOSURE.md and chapter-level source/verification records in resources.md where useful. Credits do not grant reproduction rights.
 - Run npm run check and npm run build. Report actual results; never claim checks passed if they did not.
 - Do not merge pull requests unless explicitly requested by the maintainer.

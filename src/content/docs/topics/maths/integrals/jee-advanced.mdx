@@ -6,8 +6,10 @@ sidebar:
   order: 6
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import integralsSignedAreaGraph from './assets/piecewise-signed-area.svg?url';
+import integralsSignedAreaGraph from './assets/piecewise-signed-area.svg?raw';
 
 # Integrals — JEE Advanced
 
@@ -188,7 +190,7 @@ $
 Find $J^2-I^2$.
 
 <figure>
-  <img src={integralsSignedAreaGraph} alt="Piecewise linear graph through the points minus two zero, zero two, two zero, and three minus one. The graph is above the x-axis from minus two to two and below it from two to three." width="640" height="360" />
+  <ThemeSvg svg={integralsSignedAreaGraph} />
   <figcaption>Positive and negative regions are shaded separately.</figcaption>
 </figure>
 

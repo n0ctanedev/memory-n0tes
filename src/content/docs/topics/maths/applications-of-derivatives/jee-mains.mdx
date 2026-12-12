@@ -6,9 +6,11 @@ sidebar:
   order: 5
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
-import aodDerivativeGraph from './assets/fprime-parabola.svg?url';
+import aodDerivativeGraph from './assets/fprime-parabola.svg?raw';
 
 # Applications of Derivatives — JEE Main
 
@@ -462,7 +464,7 @@ $
 The plotted curve is the graph of $y=f'(x)$. Which statement correctly describes $f$?
 
 <figure>
-  <img src={aodDerivativeGraph} alt="Graph of f prime: an upward-opening parabola crossing the x-axis at x equals minus one and x equals two." width="640" height="360" />
+  <ThemeSvg svg={aodDerivativeGraph} />
   <figcaption>Illustrative derivative graph. The plotted values, not an equation for the curve, are the given data.</figcaption>
 </figure>
 

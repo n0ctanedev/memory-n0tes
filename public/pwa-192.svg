@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Memory N0tes</title>
+  <desc id="desc">A bright magenta letter M with a cyan dot on a dark rounded square.</desc>
+  <rect width="64" height="64" rx="14" fill="var(--n0ct-base, #0B0D17)"/>
+  <path d="M14 45V19h7l11 16 11-16h7v26h-8V31L32 45 22 31v14z" fill="var(--n0ct-primary, #F25CFF)"/>
+  <circle cx="51" cy="14" r="5" fill="var(--n0ct-accent, #00E5FF)"/>
+</svg>

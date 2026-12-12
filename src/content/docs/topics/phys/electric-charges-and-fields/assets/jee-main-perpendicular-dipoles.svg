@@ -25,7 +25,7 @@
 <circle class="chargePlus" cx="450" cy="125" r="27"/><text class="chargeText" x="450" y="125">+</text>
 <circle class="chargeMinus" cx="450" cy="395" r="27"/><text class="chargeText" x="450" y="395">−</text>
 <circle cx="450" cy="260" r="6" fill="var(--n0ct-text-primary)"/>
-<circle cx="790" cy="260" r="8" fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)2ca" stroke-width="2"/>
+<circle cx="790" cy="260" r="8" fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
 <text class="label" x="450" y="295" text-anchor="middle">O</text>
 <text class="label" x="790" y="232" text-anchor="middle">X</text>
 <text class="label" x="160" y="218">Dipole A</text>

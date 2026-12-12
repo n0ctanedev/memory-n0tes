@@ -6,6 +6,9 @@ sidebar:
   order: 5
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import idealVapourPressureCompositionSvg from './assets/ideal-vapour-pressure-composition.svg?raw';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
@@ -110,7 +113,9 @@ Dalton’s law gives $y_B=p_B/P=24/60=0.40$.
 <Quiz id="chem-solutions-main-practice-04" title="Read an ideal pressure–composition plot" autoNumber={true} autoSubmit={true}>
 **Original practice · graph interpretation.**
 
-![Ideal binary vapour-pressure composition plot](./assets/ideal-vapour-pressure-composition.svg)At $x_B=0.50$, read $p_A$, $p_B$ and $P_{\mathrm{total}}$ from the plotted example.
+<ThemeSvg svg={idealVapourPressureCompositionSvg} />
+
+At $x_B=0.50$, read $p_A$, $p_B$ and $P_{\mathrm{total}}$ from the plotted example.
 
 - [x] 50, 20 and 70 mm Hg
 - [ ] 20, 50 and 70 mm Hg

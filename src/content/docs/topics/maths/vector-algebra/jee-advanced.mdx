@@ -6,6 +6,9 @@ sidebar:
   order: 6
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import vectorParallelogramSvg from './assets/vector-parallelogram.svg?raw';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Vector Algebra — JEE Advanced
@@ -29,7 +32,9 @@ $
 
 find the area of triangle $OPR$.
 
-![Parallelogram construction for the resultant of vectors a and b. Triangle OPR is formed by the side a and diagonal a plus b.](./assets/vector-parallelogram.svg)
+<ThemeSvg svg={vectorParallelogramSvg} />
+
+
 
 - [ ] $\sqrt3$
 - [ ] $\frac{\sqrt3}{2}$

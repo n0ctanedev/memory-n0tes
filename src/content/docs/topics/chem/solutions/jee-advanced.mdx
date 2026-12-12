@@ -6,6 +6,9 @@ sidebar:
   order: 6
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import vapourPressureDeviationsSvg from './assets/vapour-pressure-deviations.svg?raw';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Solutions — JEE Advanced
@@ -92,7 +95,9 @@ $p_B=0.40(60)=24$ kPa; $p_A=0.60(120)=72$ kPa. Thus $P=96$ kPa and $y_B=24/96=0.
 <Quiz id="chem-solutions-adv-practice-04" title="Read a non-ideal vapour-pressure plot" autoNumber={true} autoSubmit={true}>
 **Original practice · graph interpretation.**
 
-![Positive and negative deviations from Raoult’s law](./assets/vapour-pressure-deviations.svg)Which interpretations of the plotted curves are correct? Select all that apply.
+<ThemeSvg svg={vapourPressureDeviationsSvg} />
+
+Which interpretations of the plotted curves are correct? Select all that apply.
 
 - [x] The curve above the ideal line represents positive deviation.
 - [x] The curve below the ideal line represents negative deviation.
