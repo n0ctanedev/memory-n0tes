@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Paper-verified JEE Advanced PYQs and a selective set of original multi-select, parameter and geometry problems."
+description: "20 JEE Advanced paper questions on derivatives, extrema, optimisation and graph behaviour."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -8,12 +8,14 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import aodRepeatedRootGraph from './assets/fprime-touch-and-cross.svg?raw';
+import aodAdvCircleSvg from './assets/aod-adv-2021-circle-region.svg?raw';
+import aodAdvEllipseSvg from './assets/aod-adv-2019-ellipse-sequence.svg?raw';
+import aodAdvPiecewiseDerivativeSvg from './assets/aod-adv-2019-piecewise-derivative.svg?raw';
 import advancedConicTangentsSvg from './assets/advanced-conic-tangents.svg?raw';
 
 # Applications of Derivatives — JEE Advanced
 
-The paper-identified PYQs are preserved. The practice section has been reduced to a smaller selection that tests derivative sign changes, parameters and geometric optimisation. The 2026 conic question is kept as a geometry-and-tangent problem with its own figure.
+20 distinct paper questions/stems. The adapted 2017 item remains explicitly labelled as adapted; all other additions are paper-located PYQs. Graphs and geometry use faithful SVG redraws.
 
 ## Verified previous-year questions
 
@@ -372,111 +374,261 @@ $
 Thus $f'$ is strictly decreasing on $(0,\infty)$. Also $f'(1)=1>0$ and $f'(e)=1/e-1<0$, so by continuity it has exactly one zero in $(1,e)$.
 </Quiz>
 
-## Original higher-level practice
 
-<Quiz id="math-aod-jee-advanced-practice-q21-repeated-root-graph" title="Practice · A repeated zero on the derivative graph">
-**Original graphical practice — not a PYQ.**
 
-The curve shown is $y=f'(x)$. Select all correct statements about $f$.
+## Additional verified previous-year questions
 
-<figure>
-  <ThemeSvg svg={aodRepeatedRootGraph} />
-  <figcaption>Illustrative graph of the derivative; note the touch at $x=0$ and the crossing at $x=2$.</figcaption>
-</figure>
+<Quiz id="math-aod-adv-2023-p2-q6" title="JEE Advanced 2023 · Paper 2 · Q6">
+**Verified PYQ · multiple-correct · floor function, continuity and differentiability**
 
-- [ ] $f$ has a local maximum at $x=0$.
-- [x] $f$ is decreasing on both $(-\infty,0)$ and $(0,2)$.
-- [x] $f$ has a local minimum at $x=2$.
-- [ ] $f$ is increasing on $(-\infty,2)$.
+Let $f:(0,1)\to\mathbb R$ be
+$
+f(x)=[4x]\left(x-\frac14\right)^2\left(x-\frac12\right),
+$
+where $[\,\cdot\,]$ is the greatest-integer function. Which statements are true?
+
+A. $f$ is discontinuous at exactly one point in $(0,1)$.
+
+B. There is exactly one point where $f$ is continuous but not differentiable.
+
+C. $f$ is not differentiable at more than three points.
+
+D. The minimum value of $f$ is $-1/512$.
+
+- [x] A
+- [x] B
+- [ ] C
+- [ ] D
 
 ---
 
-The derivative stays negative on both sides of $x=0$, so touching zero there does not change the monotonicity and gives no local extremum. At $x=2$, $f'$ changes from negative to positive, so $f$ has a local minimum. The point $x=0$ is stationary but is not a local maximum or minimum.
+The jump of $[4x]$ at $x=3/4$ is not cancelled, so this is the only discontinuity. At $x=1/4$, the squared factor cancels the jump smoothly. At $x=1/2$, the left and right derivatives differ, giving exactly one continuous non-differentiable point. Between $1/4$ and $1/2$, minimise $(x-1/4)^2(x-1/2)$: its stationary point is $x=5/12$ and
+$
+f(5/12)=\frac1{36}\left(-\frac1{12}\right)=\boxed{-\frac1{432}},
+$
+so D is false. Answer: $\boxed{A,B}$.
 </Quiz>
 
-<Quiz id="math-aod-adv-practice-parameter-log-power" title="Parameter · global maximum of a logarithmic power function">
-**Original multiple-correct practice — not a PYQ.**
+<Quiz id="math-aod-adv-2022-p2-q10" title="JEE Advanced 2022 · Paper 2 · Q10">
+**Verified PYQ · multiple-correct · parameterised global extrema**
 
-For $a\in\mathbb R$, define
+Let
 $
-f_a(x)=\frac{\ln x}{x^a},\qquad x>0.
+\alpha=\sum_{k=1}^{\infty}\sin^{2k}\left(\frac\pi6\right),
+\qquad
+g(x)=2^{\alpha x}+2^{\alpha(1-x)},\quad 0\le x\le1.
 $
-Select all statements that are true.
+Which statements are true?
 
-- [x] If $a>0$, $f_a$ has a unique global maximum at $x=e^{1/a}$.
-- [x] For $a>0$, the maximum value is $1/(ae)$.
-- [ ] If $a=0$, $f_a$ has a local maximum at $x=1$.
-- [ ] If $a<0$, $f_a$ is bounded above on $(0,\infty)$.
+A. The minimum value is $2^{7/6}$.
+
+B. The maximum value is $1+2^{1/3}$.
+
+C. The maximum is attained at more than one point.
+
+D. The minimum is attained at more than one point.
+
+- [x] A
+- [x] B
+- [x] C
+- [ ] D
 
 ---
 
-Differentiate:
+Since $\alpha=\sum(1/4)^k=1/3$,
 $
-f'_a(x)=x^{-a-1}(1-a\ln x).
+g'(x)=\frac{\ln2}{3}\left(2^{x/3}-2^{(1-x)/3}\right).
 $
-For $a>0$, the derivative is positive before $x=e^{1/a}$ and negative afterwards. The function tends to $-\infty$ as $x\to0^+$ and to $0^+$ as $x\to\infty$, so this stationary point is the unique global maximum. Its value is
-$
-f_a(e^{1/a})=\frac{1/a}{e}=\frac1{ae}.
-$
-For $a=0$, $f_0(x)=\ln x$ is increasing. For $a<0$, $f_a(x)=x^{|a|}\ln x\to+\infty$ as $x\to\infty$.
+The unique stationary point $x=1/2$ is the minimum, with value $2^{7/6}$. Convexity places the maximum at both endpoints, where the value is $1+2^{1/3}$. Hence $\boxed{A,B,C}$.
 </Quiz>
 
-<Quiz id="math-aod-adv-practice-critical-parameter" title="Parameter · number and type of stationary points">
-**Original practice — not a PYQ.**
+<details class="entrance-question">
+<summary>JEE Advanced 2021 · Paper 2 · Q7–Q8 · shared circle-region stem</summary>
 
-For real $a$, let
-$
-f_a(x)=x^4-2ax^2,\qquad x\in\mathbb R.
-$
-Which statement correctly describes its local extrema?
+**Verified PYQ · two numerical subparts, one counted stem · geometry/optimisation**
 
-- [ ] For every $a$, there is exactly one local minimum and no local maximum.
-- [x] For $a>0$, there are two local minima and one local maximum; for $a\le0$, there is one local minimum and no local maximum.
-- [ ] For $a<0$, there are two local minima and one local maximum.
-- [ ] At $a=0$, every real number is a stationary point.
+Let
+$
+R=\{(x,y)\in\mathbb R^2:x\ge0,\ y^2\le4-x\}.
+$
+Among all circles contained in $R$ whose centres lie on the $x$-axis, let $C$ be the circle with greatest radius. If $(\alpha,\beta)$ is a point where $C$ meets $y^2=4-x$, find the radius of $C$ and $\alpha$.
+
+<figure><ThemeSvg svg={aodAdvCircleSvg} /><figcaption>Largest admissible circle tangent to the vertical boundary and to the parabolic arc.</figcaption></figure>
+
+Let the centre be $(h,0)$. The largest circle with this centre has radius $h$, due to the boundary $x=0$. Tangency with the parabola gives
+$
+(x-h)^2+(4-x)=h^2
+\Rightarrow x^2-(2h+1)x+4=0.
+$
+At tangency the discriminant vanishes: $(2h+1)^2=16$, so $h=3/2$. The double root is $x=2$, hence $\alpha=2$.
+
+**Q7.** Radius: $\boxed{3/2}$.
+
+**Q8.** $\boxed{\alpha=2}$.
+
+</details>
+
+<Quiz id="math-aod-adv-2019-p2-q5" title="JEE Advanced 2019 · Paper 2 · Q5">
+**Verified PYQ · multiple-correct · oscillatory extrema**
+
+Let
+$
+f(x)=\frac{\sin\pi x}{x^2},\quad x>0,
+$
+and let $x_1<x_2<\cdots$ be all local maxima and $y_1<y_2<\cdots$ all local minima. Which statements are true?
+
+A. $x_1<y_1$.
+
+B. $|x_n-y_n|>1$ for every $n$.
+
+C. $x_n\in(2n,2n+\tfrac12)$ for every $n$.
+
+D. $x_{n+1}-x_n>2$ for every $n$.
+
+- [ ] A
+- [x] B
+- [x] C
+- [x] D
 
 ---
 
+Differentiating gives
 $
-f'_a(x)=4x(x^2-a).
+f'(x)=\frac{\pi x\cos\pi x-2\sin\pi x}{x^3}.
 $
-If $a>0$, the critical points are $-\sqrt a,0,\sqrt a$. The derivative changes $-\to+$ at $-\sqrt a$, $+\to-$ at $0$, and $-\to+$ at $\sqrt a$. Hence there are two local minima and one local maximum.
-
-If $a<0$, $x^2-a>0$ for all $x$, so $f'_a$ changes from negative to positive only at $x=0$. If $a=0$, $f'_0(x)=4x^3$ has the same sign change. Both cases give one local minimum and no local maximum.
+Stationary points satisfy $\tan\pi x=\pi x/2$ (the zeros of $\cos\pi x$ do not change the sign of $f'$). Comparing the successive intersections of $y=\tan\pi x$ and $y=\pi x/2$ places the maxima in $(2n,2n+1/2)$ and minima between successive maxima with the stated separation. The verified answer is $\boxed{B,C,D}$.
 </Quiz>
 
-<Quiz id="math-aod-adv-practice-ellipse-rectangle" title="Geometric optimisation · rectangle inscribed in an ellipse">
-**Original graphical practice — not a PYQ.**
+<Quiz id="math-aod-adv-2019-p1-q4" title="JEE Advanced 2019 · Paper 1 · Q4">
+**Verified PYQ · multiple-correct · piecewise function and derivative graph**
 
-A rectangle is symmetric about both coordinate axes and its four vertices lie on
+Let $f:\mathbb R\to\mathbb R$ be
 $
-\frac{x^2}{9}+\frac{y^2}{4}=1.
+f(x)=
+\begin{cases}
+(x+1)^5-2x,&x<0,\\
+x^2-x+1,&0\le x<1,\\
+\frac23x^3-4x^2+7x-\frac83,&1\le x<3,\\
+(x-2)\ln(x-2)-x+\frac{10}{3},&x\ge3.
+\end{cases}
 $
-What is its maximum possible area?
+Which statements are correct?
 
-- [ ] $6$
-- [ ] $8$
-- [x] $12$
-- [ ] $18$
+A. $f'$ has a local maximum at $x=1$.
+
+B. $f$ is onto.
+
+C. $f$ is increasing on $(-\infty,0)$.
+
+D. $f'$ is not differentiable at $x=1$.
+
+<figure><ThemeSvg svg={aodAdvPiecewiseDerivativeSvg} /><figcaption>Derivative branches on $[0,3]$ around the local maximum at $x=1$.</figcaption></figure>
+
+- [x] A
+- [x] B
+- [ ] C
+- [x] D
 
 ---
 
-Let the first-quadrant vertex be $(x,y)$, where $x,y>0$. The area is $A=4xy$, and the constraint gives $y=2\sqrt{1-x^2/9}$. Therefore
-$
-A(x)=8x\sqrt{1-\frac{x^2}{9}},\qquad 0<x<3.
-$
-It is simpler to maximise $A^2$:
-$
-A^2=64x^2\left(1-\frac{x^2}{9}\right).
-$
-Differentiating gives $128x(1-2x^2/9)=0$, so the interior maximum occurs at $x^2=9/2$, $y^2=2$. Thus $xy=3$ and
-$
-\boxed{A_{\max}=4xy=12}.
-$
+For $x<0$, $f'(x)=5(x+1)^4-2$, which changes sign, so $f$ is not increasing there. The negative branch covers $(-\infty,1)$; the $x\ge3$ branch covers $[1/3,\infty)$, so the full range is $\mathbb R$. On $[0,1)$, $f'=2x-1$; on $[1,3)$, $f'=2x^2-8x+7$. Both meet at $f'(1)=1$, but their slopes are $2$ and $-4$. Thus $f'$ has a local maximum and is not differentiable at $1$. Answer: $\boxed{A,B,D}$.
 </Quiz>
+
+<Quiz id="math-aod-adv-2018-p1-q4" title="JEE Advanced 2018 · Paper 1 · Q4">
+**Verified PYQ · multiple-correct · bounded function and mean value theorem**
+
+For every twice-differentiable $f:\mathbb R\to[-2,2]$ with
+$
+f(0)^2+f'(0)^2=85,
+$
+which statements are true?
+
+A. There exists an open interval on which $f$ is one-one.
+
+B. There exists $x_0\in(-4,0)$ such that $|f'(x_0)|\le1$.
+
+C. $\lim_{x\to\infty}f(x)=1$.
+
+D. There exists $\alpha\in(-4,4)$ such that $f(\alpha)+f''(\alpha)=0$ and $f'(\alpha)\ne0$.
+
+- [x] A
+- [x] B
+- [ ] C
+- [x] D
+
+---
+
+Since $|f(0)|\le2$, the equation gives $|f'(0)|\ge9$. Continuity of $f'$ makes it nonzero on a neighbourhood of zero, so A holds. By the mean value theorem on $[-4,0]$, some $x_0$ has $|f'(x_0)|=|f(0)-f(-4)|/4\le1$, proving B. C is false, for example $f(x)=2\sin(\sqrt{85}x/2)$.
+
+Apply the same mean-value argument on $[0,4]$. There are points $x_0<0<x_1$ where $|f'|\le1$. For $g(x)=f(x)^2+f'(x)^2$, $g(x_0),g(x_1)\le5$ but $g(0)=85$. Its maximum on $[x_0,x_1]$ occurs at an interior $\alpha$, where
+$
+g'(\alpha)=2f'(\alpha)(f(\alpha)+f''(\alpha))=0.
+$
+Since $|f(\alpha)|\le2$ and $g(\alpha)\ge85$, $f'(\alpha)\ne0$, hence $f(\alpha)+f''(\alpha)=0$. Answer $\boxed{A,B,D}$.
+</Quiz>
+
+<Quiz id="math-aod-adv-2020-p1-q2" title="JEE Advanced 2020 · Paper 1 · Q2">
+**Verified PYQ · single-correct · monotonicity and range**
+
+For $f:\mathbb R\to\mathbb R$ defined by
+$
+f(x)=|x|(x-\sin x),
+$
+which statement is true?
+
+- [ ] A. One-one but not onto.
+- [ ] B. Onto but not one-one.
+- [x] C. Both one-one and onto.
+- [ ] D. Neither one-one nor onto.
+
+---
+
+The function is continuous and odd. For $x>0$,
+$
+f'(x)=(x-\sin x)+x(1-\cos x)>0.
+$
+For $x<0$, odd symmetry gives the same positive monotonicity. Thus $f$ is strictly increasing. Also $f(x)\to\infty$ as $x\to\infty$ and $f(x)\to-\infty$ as $x\to-\infty$, so its range is $\mathbb R$. Therefore $f$ is bijective: $\boxed C$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2020 · Paper 1 · Q17 · minimum distinct-root count</summary>
+
+**Verified PYQ · minimum over a polynomial family**
+
+Let $m_g$ denote the number of distinct real roots of a real polynomial $g$. Consider
+$
+S=\{(x^2-1)^2(a_0+a_1x+a_2x^2+a_3x^3):a_i\in\mathbb R\}.
+$
+Find the minimum possible value of $m_{f'}+m_{f''}$ for $f\in S$.
+
+Write $f(x)=(x^2-1)^2p(x)$. Both $x=1$ and $x=-1$ are double roots of $f$, so they are roots of $f'$. Rolle's theorem gives at least one more root of $f'$ in $(-1,1)$: $m_{f'}\ge3$. Applying Rolle between these three ordered roots gives at least two distinct roots of $f''$: $m_{f''}\ge2$. Equality is attained by $p(x)=1$, where $f=(x^2-1)^2$, $f'=4x(x^2-1)$ has three distinct roots and $f''=12x^2-4$ has two. Thus
+$
+\boxed{\min(m_{f'}+m_{f''})=5}.
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2019 · Paper 1 · Ellipses and rectangles · nested optimisation</summary>
+
+**Verified PYQ · multiple-correct · geometric sequence and eccentricity**
+
+Start with
+$
+E_1:\frac{x^2}{9}+\frac{y^2}{4}=1.
+$
+Let $R_1$ be the largest axis-parallel rectangle in $E_1$. Recursively, $E_n$ is the largest-area ellipse in $R_{n-1}$, and $R_n$ is the largest axis-parallel rectangle in $E_n$. Which statements are correct?
+
+A. The eccentricities of $E_{18}$ and $E_{19}$ are not equal.
+
+B. The distance of a focus from the centre in $E_9$ is $\sqrt5/32$.
+
+C. The length of the latus rectum of $E_9$ is $1/6$.
+
+D. $\sum_{n=1}^{N}\operatorname{Area}(R_n)<24$ for every positive integer $N$.
+
+<figure><ThemeSvg svg={aodAdvEllipseSvg} /><figcaption>Nested ellipse/rectangle construction; both semiaxes shrink by $1/\sqrt2$ per cycle.</figcaption></figure>
+</details>
 
 <QuizResults />
 
-JEE Advanced has year- and question-type-specific partial-credit rules. The native results show correctness; no uniform total or fabricated marking estimate is displayed.
-
-**Primary source:** [Official JEE Advanced archive](https://jeeadv.ac.in/archive.html) · [Official JEE Advanced 2026 Paper 1](https://jeeadv.ac.in/past_qps/2026_1_English.pdf) · [Official JEE Advanced syllabus (2026)](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The 2027 syllabus page was still marked “Coming soon” when checked, so the 2026 syllabus is the provisional reference.
+This bank contains 20 distinct question stems. The 2017 item retained in the first section is explicitly marked Adapted PYQ; all nine additions above are verified against paper records.
