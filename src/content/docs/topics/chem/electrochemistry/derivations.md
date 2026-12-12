@@ -123,25 +123,21 @@ $
 At infinite dilution, the limiting molar conductivity is the sum of independent ionic contributions. For acetic acid:
 
 $
-\Lambda_m^\circ(\ce{CH3COOH})
-=\lambda^\circ_{\ce{H+}}+\lambda^\circ_{\ce{CH3COO-}}.
+\Lambda_m^\circ(\ce{CH3COOH})=\lambda^\circ_{\ce{H+}}+\lambda^\circ_{\ce{CH3COO-}}.
 $
 
 Use strong electrolytes to eliminate common ions:
 
 $
-\Lambda_m^\circ(\ce{HCl})
-=\lambda^\circ_{\ce{H+}}+\lambda^\circ_{\ce{Cl-}},
+\Lambda_m^\circ(\ce{HCl})=\lambda^\circ_{\ce{H+}}+\lambda^\circ_{\ce{Cl-}},
 $
 
 $
-\Lambda_m^\circ(\ce{CH3COONa})
-=\lambda^\circ_{\ce{CH3COO-}}+\lambda^\circ_{\ce{Na+}},
+\Lambda_m^\circ(\ce{CH3COONa})=\lambda^\circ_{\ce{CH3COO-}}+\lambda^\circ_{\ce{Na+}},
 $
 
 $
-\Lambda_m^\circ(\ce{NaCl})
-=\lambda^\circ_{\ce{Na+}}+\lambda^\circ_{\ce{Cl-}}.
+\Lambda_m^\circ(\ce{NaCl})=\lambda^\circ_{\ce{Na+}}+\lambda^\circ_{\ce{Cl-}}.
 $
 
 Add the first two and subtract the third:
