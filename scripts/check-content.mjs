@@ -199,7 +199,9 @@ async function checkPage(file, subject, chapter, name) {
   if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
     // Entrance banks are source- and quality-gated, not padded to a fixed count.
-    // Keep structural, stable-ID, keyed-answer and worked-explanation checks.
+    // Numeric-response/shared-stem items may use authored Markdown + collapsible solutions;
+    // only native Quiz items enter this structural check.
+    // Keep stable IDs, keyed answers, worked explanations and one QuizResults validation.
     checkQuizPage(data, label, true, 0);
   }
   if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, legacyBank ? 0 : 30);
