@@ -607,16 +607,14 @@ $
 $
 </details>
 
-<details class="entrance-question">
-<summary>JEE Advanced 2019 · Paper 1 · Ellipses and rectangles · nested optimisation</summary>
-
-**Verified PYQ · multiple-correct · geometric sequence and eccentricity**
+<Quiz id="math-aod-adv-2019-p1-q2-ellipse-sequence" title="JEE Advanced 2019 · Paper 1 · Q2">
+**Verified PYQ · multiple correct · ellipse/rectangle sequence and optimisation** ([official Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf))
 
 Start with
 $
 E_1:\frac{x^2}{9}+\frac{y^2}{4}=1.
 $
-Let $R_1$ be the largest axis-parallel rectangle in $E_1$. Recursively, $E_n$ is the largest-area ellipse in $R_{n-1}$, and $R_n$ is the largest axis-parallel rectangle in $E_n$. Which statements are correct?
+Let $R_1$ be the largest-area axis-parallel rectangle in $E_1$. Recursively, $E_n$ is the largest-area ellipse inscribed in $R_{n-1}$, and $R_n$ is the largest-area axis-parallel rectangle inscribed in $E_n$. Which statements are correct?
 
 A. The eccentricities of $E_{18}$ and $E_{19}$ are not equal.
 
@@ -626,9 +624,53 @@ C. The length of the latus rectum of $E_9$ is $1/6$.
 
 D. $\sum_{n=1}^{N}\operatorname{Area}(R_n)<24$ for every positive integer $N$.
 
-<figure><ThemeSvg svg={aodAdvEllipseSvg} /><figcaption>Nested ellipse/rectangle construction; both semiaxes shrink by $1/\sqrt2$ per cycle.</figcaption></figure>
-</details>
+<figure><ThemeSvg svg={aodAdvEllipseSvg} /><figcaption>Nested ellipse/rectangle construction; each ellipse's semiaxes shrink by $1/\sqrt2$ per step.</figcaption></figure>
+
+- [ ] A
+- [ ] B
+- [x] C
+- [x] D
+
+---
+
+For an ellipse with semiaxes $a,b$, an axis-parallel rectangle with one vertex $(a\cos\theta,b\sin\theta)$ has area
+$
+A_R=4ab\sin\theta\cos\theta=2ab\sin2\theta.
+$
+The maximum occurs at $\theta=\pi/4$. The rectangle's half-width and half-height become the next ellipse's semiaxes, so
+$
+a_n=\frac3{(\sqrt2)^{n-1}},\qquad
+b_n=\frac2{(\sqrt2)^{n-1}}.
+$
+Their ratio is constant, so all ellipses have the same eccentricity: A is false.
+
+For $E_9$, $a_9=3/16$ and $b_9=1/8$. Thus the focus distance is
+$
+c_9=\sqrt{a_9^2-b_9^2}=\frac{\sqrt5}{16},
+$
+not $\sqrt5/32$; B is false. Its latus rectum is
+$
+\frac{2b_9^2}{a_9}
+=\frac{2(1/8)^2}{3/16}
+=\frac16,
+$
+so C is true.
+
+The maximum rectangle area is
+$
+\operatorname{Area}(R_n)=4\left(\frac{a_n}{\sqrt2}\right)
+\left(\frac{b_n}{\sqrt2}\right)
+=\frac{12}{2^{n-1}}.
+$
+Therefore
+$
+\sum_{n=1}^{N}\operatorname{Area}(R_n)
+=12\sum_{k=0}^{N-1}\left(\frac12\right)^k
+=24\left(1-2^{-N}\right)<24.
+$
+Hence D is true and the correct response is $\boxed{C,D}$.
+</Quiz>
 
 <QuizResults />
 
-This bank contains 20 distinct question stems. The 2017 item retained in the first section is explicitly marked Adapted PYQ; all nine additions above are verified against paper records.
+This bank contains 20 distinct question stems: 19 verified PYQs and one explicitly labelled Adapted PYQ (2017 Paper 1 Q52). The 2019 Paper 1 Q2 ellipse-sequence item now has a complete worked explanation.
