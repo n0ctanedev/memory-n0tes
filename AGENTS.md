@@ -1,15 +1,15 @@
 # Agent Instructions — Memory N0tes
 
 - Read GUIDELINES.md and the relevant files under guidelines/ before editing study content.
-- Default to one maintainer-requested chapter at a time. When the maintainer explicitly requests a site-wide maintenance sweep, touch only the existing affected pages and do not generate new chapters or filler content.
+- Default to one maintainer-requested chapter at a time. When the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
 - Register only chapters and pages that contain real content. Never create placeholder files, empty boilerplate pages or pending-content notices.
 - Chapter overviews use index.mdx and start with Hindi synced revision-video tabs. Subject indexes may remain index.md.
 - Notes: Elements + CHSE scope for Mathematics; NCERT baseline with CHSE scope for PCB.
 - Boards Questions: minimum 30 distinct questions per completed board-preparation chapter; include verified CHSE PYQs where available, source-grounded CHSE-pattern probables, full worked answers and complete chapter coverage.
 - General MCQ: minimum 25 distinct native Quiz questions per chapter, with keyed answers, explanations, progressive difficulty and varied skills.
-- JEE Main: minimum 20 questions. JEE Advanced: minimum 20 questions. NEET: minimum 20 questions. Apply each minimum separately and only when the chapter belongs to that exam's current syllabus.
-- Entrance banks must combine verified, correctly labelled PYQs with clearly labelled source-grounded probable/practice items where needed. Give every question a complete worked explanation; never fabricate PYQ metadata or provenance.
-- Cover the full applicable syllabus with varied question formats and increasing difficulty. Do not count subparts, duplicates or superficial number-swapped variants as separate questions.
+- JEE/NEET banks have no numeric question quota. Build the smallest bank that provides strong current-syllabus coverage with authentic exam-level questions; do not pad with easy examples. NEET Maths and JEE Biology pages must not be created.
+- Entrance banks are source-first and quality-gated: prefer verified PYQs, add only genuinely challenging and distinct original practice where coverage needs it, label every item honestly, and give complete checked solutions. Never fabricate PYQ metadata or provenance.
+- Audit current syllabus coverage, difficulty, response format and diagram/graph value. Do not count subparts, duplicates or superficial number-swapped variants as separate questions; fewer excellent questions are better than quota filler.
 - Create optional derivation/diagram, formula and rule pages only when academically useful. Ask when optionality is genuinely unclear.
 - Hindi revision videos only; prioritise trusted teachers/channels.
 - Use strict single-dollar KaTeX syntax for every mathematical expression. Chemical notation uses mhchem. Box every formula-sheet formula individually.
