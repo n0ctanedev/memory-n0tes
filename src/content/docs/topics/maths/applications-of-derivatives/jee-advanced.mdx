@@ -72,11 +72,13 @@ For the circle, implicit differentiation gives $dy/dx=-x/y=-1$. In the first qua
 For the ellipse, $dy/dx=-x/(4y)=-1/2$, so $x=2y$. Substitution into $x^2+4y^2=8$ gives $R=(2,1)$.
 
 Thus $PR=3$, $QR=1$, and $PR\perp QR$. The triangle is right-angled at $R$, so its circumradius is half the hypotenuse:
-\[
-R_c=\frac12\sqrt{PR^2+QR^2}
-=\frac12\sqrt{10}
-=\boxed{\sqrt{\frac52}}.
-\]
+$
+\begin{aligned}
+R_c&=\frac12\sqrt{PR^2+QR^2}
+&=\frac12\sqrt{10}
+&=\boxed{\sqrt{\frac52}}.
+\end{aligned}
+$
 </Quiz>
 
 <Quiz id="math-aod-jee-advanced-2025-p1-q3" title="JEE Advanced 2025 · Paper 1 · Q3">
@@ -396,9 +398,9 @@ The derivative stays negative on both sides of $x=0$, so touching zero there doe
 **Original multiple-correct practice — not a PYQ.**
 
 For $a\in\mathbb R$, define
-\[
+$
 f_a(x)=\frac{\ln x}{x^a},\qquad x>0.
-\]
+$
 Select all statements that are true.
 
 - [x] If $a>0$, $f_a$ has a unique global maximum at $x=e^{1/a}$.
@@ -409,13 +411,13 @@ Select all statements that are true.
 ---
 
 Differentiate:
-\[
+$
 f'_a(x)=x^{-a-1}(1-a\ln x).
-\]
+$
 For $a>0$, the derivative is positive before $x=e^{1/a}$ and negative afterwards. The function tends to $-\infty$ as $x\to0^+$ and to $0^+$ as $x\to\infty$, so this stationary point is the unique global maximum. Its value is
-\[
+$
 f_a(e^{1/a})=\frac{1/a}{e}=\frac1{ae}.
-\]
+$
 For $a=0$, $f_0(x)=\ln x$ is increasing. For $a<0$, $f_a(x)=x^{|a|}\ln x\to+\infty$ as $x\to\infty$.
 </Quiz>
 
@@ -423,9 +425,9 @@ For $a=0$, $f_0(x)=\ln x$ is increasing. For $a<0$, $f_a(x)=x^{|a|}\ln x\to+\inf
 **Original practice — not a PYQ.**
 
 For real $a$, let
-\[
+$
 f_a(x)=x^4-2ax^2,\qquad x\in\mathbb R.
-\]
+$
 Which statement correctly describes its local extrema?
 
 - [ ] For every $a$, there is exactly one local minimum and no local maximum.
@@ -435,9 +437,9 @@ Which statement correctly describes its local extrema?
 
 ---
 
-\[
+$
 f'_a(x)=4x(x^2-a).
-\]
+$
 If $a>0$, the critical points are $-\sqrt a,0,\sqrt a$. The derivative changes $-\to+$ at $-\sqrt a$, $+\to-$ at $0$, and $-\to+$ at $\sqrt a$. Hence there are two local minima and one local maximum.
 
 If $a<0$, $x^2-a>0$ for all $x$, so $f'_a$ changes from negative to positive only at $x=0$. If $a=0$, $f'_0(x)=4x^3$ has the same sign change. Both cases give one local minimum and no local maximum.
@@ -447,9 +449,9 @@ If $a<0$, $x^2-a>0$ for all $x$, so $f'_a$ changes from negative to positive onl
 **Original graphical practice — not a PYQ.**
 
 A rectangle is symmetric about both coordinate axes and its four vertices lie on
-\[
+$
 \frac{x^2}{9}+\frac{y^2}{4}=1.
-\]
+$
 What is its maximum possible area?
 
 - [ ] $6$
@@ -460,17 +462,17 @@ What is its maximum possible area?
 ---
 
 Let the first-quadrant vertex be $(x,y)$, where $x,y>0$. The area is $A=4xy$, and the constraint gives $y=2\sqrt{1-x^2/9}$. Therefore
-\[
+$
 A(x)=8x\sqrt{1-\frac{x^2}{9}},\qquad 0<x<3.
-\]
+$
 It is simpler to maximise $A^2$:
-\[
+$
 A^2=64x^2\left(1-\frac{x^2}{9}\right).
-\]
+$
 Differentiating gives $128x(1-2x^2/9)=0$, so the interior maximum occurs at $x^2=9/2$, $y^2=2$. Thus $xy=3$ and
-\[
+$
 \boxed{A_{\max}=4xy=12}.
-\]
+$
 </Quiz>
 
 <QuizResults />
