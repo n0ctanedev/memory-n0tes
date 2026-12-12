@@ -8,8 +8,8 @@
 </g>
 <g stroke="var(--n0ct-text-primary)" stroke-width="2.5" fill="none"><path d="M75 340H700M120 380V48"/><path d="M692 333l10 7-10 7M113 56l7-10 7 10"/></g>
 <!-- x = 3 maps to 120; x = 5 maps to 620. y = 0 maps to 340; y = 16/3 maps to 73. -->
-<path d="M120 340 C155 225 205 166 300 132 C400 101 510 82 620 73 L620 73 C515 119 410 191 305 257 C230 305 170 331 120 340Z" fill="var(--n0ct-primary)" opacity=".22"/>
-<path d="M120 340 C155 225 205 166 300 132 C400 101 510 82 620 73" fill="none" stroke="var(--n0ct-primary)" stroke-width="5"/>
+<path d="M120 340 C155 240 220 186 300 162 C405 125 515 95 620 73 L120 340Z" fill="var(--n0ct-primary)" opacity=".22"/>
+<path d="M120 340 C155 240 220 186 300 162 C405 125 515 95 620 73" fill="none" stroke="var(--n0ct-primary)" stroke-width="5"/>
 <path d="M120 340L620 73" fill="none" stroke="var(--n0ct-secondary)" stroke-width="4"/>
 <g fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)" stroke-width="2"><circle cx="120" cy="340" r="6"/><circle cx="620" cy="73" r="6"/></g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
