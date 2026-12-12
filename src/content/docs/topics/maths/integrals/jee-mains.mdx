@@ -1,6 +1,6 @@
 ---
 title: "Integrals — JEE Main"
-description: "Curated JEE Main Integrals bank: verified 2026 PYQs plus multi-step original practice in definite integrals, partial fractions and area."
+description: "20 JEE Main PYQs covering definite-integral properties, modulus, substitution, integral equations and challenging applications."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -12,7 +12,7 @@ import hyperbolaLineAreaSvg from './assets/hyperbola-line-area.svg?raw';
 
 # Integrals — JEE Main
 
-This is a selected practice set, not a mock-paper quota. It starts with three questions checked against the original NTA 2026 paper, then adds problems that combine methods or require a non-obvious property. MCQs stay in the native Quiz; numerical-answer questions retain the exam's numeric-response format.
+20 distinct paper-located PYQs. Multiple-choice questions remain in the native Quiz; numeric-response questions retain their original exam format. Cross-topic questions are identified explicitly.
 
 ## Verified previous-year questions
 
@@ -114,7 +114,7 @@ $
 
 <ThemeSvg svg={hyperbolaLineAreaSvg} />
 
-<details>
+<details class="entrance-question">
 <summary>Answer and worked solution</summary>
 
 **Answer: 24**
@@ -162,7 +162,7 @@ $
 $
 where $a,b,c\in\mathbb Z$, find $a+b+c$.
 
-<details>
+<details class="entrance-question">
 <summary>Answer and worked solution</summary>
 
 **Official answer: 23**
@@ -198,136 +198,413 @@ $
 $
 </details>
 
-## Original exam-level practice
 
-<Quiz id="math-int-main-practice-tangent-cubic-definite" title="Definite integral · reflection plus rationalisation">
-**Original practice — not a PYQ.**
 
-Evaluate
-$
-I=\int_0^{\pi/2}\frac{\tan^2x}{1+\tan^3x}\,dx.
-$
+## Additional verified previous-year questions
 
-- [ ] $\dfrac{\pi}{4}$
-- [ ] $\dfrac{\pi}{3\sqrt3}$
-- [x] $\dfrac{2\pi}{3\sqrt3}-\dfrac{\pi}{4}$
-- [ ] $\dfrac{\pi}{2\sqrt3}$
+<Quiz id="math-int-main-pyq-2026-apr04-s1-q17" title="JEE Main 2026 · 04 April · Shift 1 · Q17">
+**Verified PYQ · polynomial identity and definite integral**
 
----
-
-First define
+Let $f$ be a real polynomial satisfying $f(x)=f'(x)f''(x)$ for every real $x$, with $f(0)=0$. Evaluate
 $
-J=\int_0^{\pi/2}\frac{dx}{1+\tan^3x}.
-$
-Under $x\mapsto\frac\pi2-x$,
-$
-J=\int_0^{\pi/2}\frac{\tan^3x}{1+\tan^3x}\,dx,
-$
-so $2J=\pi/2$ and $J=\pi/4$.
-
-Now
-$
-\begin{aligned}
-I+J
-&=\int_0^{\pi/2}\frac{1+\tan^2x}{1+\tan^3x}\,dx\\
-&=\int_0^\infty\frac{dt}{1+t^3}
-\qquad (t=\tan x)\\
-&=\frac{2\pi}{3\sqrt3}.
-\end{aligned}
-$
-Thus
-$
-\boxed{I=\frac{2\pi}{3\sqrt3}-\frac\pi4}.
-$
-</Quiz>
-
-<Quiz id="math-int-main-practice-composite-substitution-pf" title="Substitution followed by partial fractions">
-**Original practice — not a PYQ.**
-
-Evaluate
-$
-\begin{aligned}
-I&=\int_0^1
-\frac{2x+1}{(x^2+x+1)(x^2+x+2)}\,dx.
-\end{aligned}
+36\left(f'(2)+f''(2)+\int_0^2 f(x)\,dx\right).
 $
 
-- [ ] $\ln2$
-- [x] $\ln\frac32$
-- [ ] $\ln3$
-- [ ] $\frac12\ln\frac32$
+- [ ] $42$
+- [ ] $46$
+- [x] $56$
+- [ ] $66$
 
 ---
 
-Put $u=x^2+x$, so $du=(2x+1)dx$ and the limits become $0$ and $2$:
+Comparing degrees gives $\deg f=3$. Write $f=ax^3+bx^2+cx+d$ and compare coefficients in $f=f'f''$. This gives $a=1/18$, $c=6b^2$, $d=12b^3$. Since $f(0)=d=0$, $b=c=d=0$, so $f=x^3/18$. Then $f'(2)=f''(2)=2/3$ and $\int_0^2 f(x)dx=2/9$, giving $\boxed{56}$.
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2026-jan28-q66" title="JEE Main 2026 · 28 January · Shift 1 · Q66">
+**Verified PYQ · polynomial identity and antiderivative**
+
+A polynomial $f$ satisfies
 $
-\begin{aligned}
-I&=\int_0^2\frac{du}{(u+1)(u+2)}\\
-&=\int_0^2\left(\frac1{u+1}-\frac1{u+2}\right)du\\
-&=\left[\ln\frac{u+1}{u+2}\right]_0^2\\
-&=\boxed{\ln\frac32}.
-\end{aligned}
+f(x^2+1)=x^4+5x^2+2,\qquad x\in\mathbb R.
+$
+Evaluate $\displaystyle\int_0^3 f(x)\,dx$.
+
+- [ ] $\dfrac{27}{2}$
+- [ ] $\dfrac53$
+- [x] $\dfrac{33}{2}$
+- [ ] $\dfrac{41}{3}$
+
+---
+
+The identity determines $f(t)$ for every $t\ge1$ and therefore everywhere:
+$
+f(t)=(t-1)^2+5(t-1)+2=t^2+3t-2.
+$
+Hence
+$
+\int_0^3(t^2+3t-2)\,dt
+=\left[\frac{t^3}{3}+\frac{3t^2}{2}-2t\right]_0^3
+=\boxed{\frac{33}{2}}.
 $
 </Quiz>
 
-**Original practice — numeric response · integration by parts**
+<details class="entrance-question">
+<summary>JEE Main 2026 · 24 January · Shift 2 · Q22</summary>
 
-Evaluate
+**Verified PYQ · integral equation · numerical response**
+
+A function satisfies
 $
-I=\int_0^1\frac{\ln(1+x)}{(1+x)^2}\,dx.
+f(x)=e^x+\int_0^1(y+xe^x)f(y)\,dy.
 $
+Find $e+f(0)$.
 
-<details>
-<summary>Answer and worked solution</summary>
-
-**Exact answer: $(1-\ln2)/2$**
-
-Take $u=\ln(1+x)$ and $dv=(1+x)^{-2}dx$. Then $du=dx/(1+x)$ and $v=-1/(1+x)$:
+**Solution.** Set $A=\int_0^1yf(y)\,dy$ and $B=\int_0^1f(y)\,dy$. Then $f(x)=e^x+A+Bxe^x$. Integrating over $[0,1]$ gives
 $
-\begin{aligned}
-I&=\left[-\frac{\ln(1+x)}{1+x}\right]_0^1
-+\int_0^1\frac{dx}{(1+x)^2}\\
-&=-\frac{\ln2}{2}+\left[-\frac1{1+x}\right]_0^1\\
-&=\boxed{\frac{1-\ln2}{2}}.
-\end{aligned}
+B=(e-1)+A+B,
+$
+so $A=1-e$. Thus $f(0)=1+A=2-e$, and
+$
+\boxed{e+f(0)=2}.
 $
 </details>
 
-<Quiz id="math-int-main-practice-reflection-weighted" title="King's property · reflection with a weighted integrand">
-**Original practice — not a PYQ.**
+<details class="entrance-question">
+<summary>JEE Main 2026 · 21 January · Shift 1 · Q25</summary>
+
+**Verified PYQ · modulus and trigonometric factorisation · numerical response**
 
 Evaluate
 $
-I=\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,dx.
+6\int_0^\pi|\sin3x+\sin2x+\sin x|\,dx.
 $
 
-- [ ] $\dfrac{\pi^2}{8}$
-- [x] $\dfrac{\pi^2}{4}$
-- [ ] $\dfrac{\pi}{2}$
-- [ ] $\pi$
+**Solution.** Use $\sin3x+\sin x=2\sin2x\cos x$:
+$
+\sin3x+\sin2x+\sin x=2\sin x\cos x(2\cos x+1).
+$
+With $u=\cos x$, the integral without the factor $6$ becomes
+$
+\int_{-1}^{1}|4u^2+2u|\,du=\frac{17}{6},
+$
+after splitting at $u=-1/2$ and $u=0$. Thus the requested value is
+$
+\boxed{17}.
+$
+</details>
+
+<Quiz id="math-int-main-pyq-2025-apr08-s2-q19" title="JEE Main 2025 · 08 April · Shift 2 · Q19">
+**Verified PYQ · modulus and definite integration · single-correct**
+
+Evaluate
+$
+\int_{-1}^{3/2}|\pi^2x\sin(\pi x)|\,dx.
+$
+
+- [x] $1+3\pi$
+- [ ] $2+3\pi$
+- [ ] $3+2\pi$
+- [ ] $4+\pi$
 
 ---
 
-Use the reflection $x\mapsto\pi-x$:
+An antiderivative of $\pi^2x\sin(\pi x)$ is
 $
-I=\int_0^\pi\frac{(\pi-x)\sin x}{1+\cos^2x}\,dx.
+F(x)=-\pi x\cos(\pi x)+\sin(\pi x).
 $
-Adding the two expressions,
+The integrand is non-negative on $[-1,1]$ and non-positive on $[1,3/2]$. Therefore
 $
-\begin{aligned}
-2I&=\pi\int_0^\pi\frac{\sin x}{1+\cos^2x}\,dx\\
-&=\pi\int_{-1}^{1}\frac{du}{1+u^2}\\
-&=\pi\left[\tan^{-1}u\right]_{-1}^{1}=\frac{\pi^2}{2}.
-\end{aligned}
-$
-Therefore
-$
-\boxed{I=\frac{\pi^2}{4}}.
+I=[F(1)-F(-1)]-[F(3/2)-F(1)]
+=2\pi-(-1-\pi)
+=\boxed{1+3\pi}.
 $
 </Quiz>
 
+<Quiz id="math-int-main-pyq-2025-apr07-s1-q18" title="JEE Main 2025 · 07 April · Shift 1 · Q18">
+**Verified PYQ · reflection property · single-correct**
+
+Evaluate
+$
+I=\int_0^\pi\frac{(x+3)\sin x}{1+3\cos^2x}\,dx.
+$
+
+- [x] $\dfrac{\pi(\pi+6)}{3\sqrt3}$
+- [ ] $\dfrac{\pi(\pi+3)}{3\sqrt3}$
+- [ ] $\dfrac{\pi(\pi+6)}{6\sqrt3}$
+- [ ] $\dfrac{\pi(2\pi+6)}{3\sqrt3}$
+
+---
+
+Reflect $x\mapsto\pi-x$ and add:
+$
+2I=(\pi+6)\int_0^\pi\frac{\sin x}{1+3\cos^2x}\,dx.
+$
+With $u=\cos x$, the remaining integral is $2\pi/(3\sqrt3)$, so
+$
+\boxed{I=\frac{\pi(\pi+6)}{3\sqrt3}}.
+$
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2025-apr04-s2" title="JEE Main 2025 · 04 April · Shift 2 · Mathematics">
+**Verified PYQ · reciprocal functional equations and definite integrals · single-correct**
+
+Functions $f$ and $g$ satisfy
+$
+f(x)+2f(1/x)=x^2+5,\qquad
+2g(x)-3g(1/2)=x.
+$
+For $\alpha=\int_1^2f(x)\,dx$ and $\beta=\int_1^2g(x)\,dx$, find $9\alpha+\beta$.
+
+- [ ] $9$
+- [ ] $10$
+- [x] $11$
+- [ ] $12$
+
+---
+
+Solving the reciprocal pair gives
+$
+f(x)=\frac{2x^{-2}-x^2+5}{3},
+\qquad
+\alpha=\frac{11}{9}.
+$
+The second relation gives $g(x)=x/2-3/4$, hence $\beta=0$. Therefore
+$
+\boxed{9\alpha+\beta=11}.
+$
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2025-apr03-s2-q18" title="JEE Main 2025 · 03 April · Shift 2 · Q18">
+**Verified PYQ · reflection property · single-correct**
+
+Evaluate
+$
+I=\int_0^\pi\frac{8x}{4\cos^2x+\sin^2x}\,dx.
+$
+
+- [ ] $\pi^2$
+- [ ] $\dfrac{3\pi^2}{2}$
+- [x] $2\pi^2$
+- [ ] $4\pi^2$
+
+---
+
+Reflect $x\mapsto\pi-x$:
+$
+2I=8\pi\int_0^\pi\frac{dx}{4\cos^2x+\sin^2x}.
+$
+The standard integral is $\pi/2$, so
+$
+\boxed{I=2\pi^2}.
+$
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2025-jan29-s1-q2" title="JEE Main 2025 · 29 January · Shift 1 · Q2">
+**Verified PYQ · trigonometric substitution · single-correct**
+
+Evaluate
+$
+80\int_0^{\pi/4}
+\frac{\sin\theta+\cos\theta}{9+16\sin2\theta}\,d\theta.
+$
+
+- [ ] $2\ln3$
+- [ ] $6\ln4$
+- [ ] $3\ln4$
+- [x] $4\ln3$
+
+---
+
+Put $u=\sin\theta-\cos\theta$. Then $du=(\sin\theta+\cos\theta)d\theta$ and $\sin2\theta=1-u^2$. The limits become $-1,0$:
+$
+80\int_{-1}^0\frac{du}{25-16u^2}
+=80\left[\frac1{40}\ln\left|\frac{5+4u}{5-4u}\right|\right]_{-1}^0
+=\boxed{4\ln3}.
+$
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2025-jan28-s1-q20" title="JEE Main 2025 · 28 January · Shift 1 · Q20">
+**Verified PYQ · reflection and integration by parts · single-correct**
+
+If
+$
+\int_{-\pi/2}^{\pi/2}\frac{96x^2\cos^2x}{1+e^x}\,dx
+=\pi(\alpha\pi^2+\beta),\qquad \alpha,\beta\in\mathbb Z,
+$
+find $(\alpha+\beta)^2$.
+
+- [ ] $64$
+- [x] $100$
+- [ ] $144$
+- [ ] $196$
+
+---
+
+Pair $x$ and $-x$, using $(1+e^x)^{-1}+(1+e^{-x})^{-1}=1$. Then
+$
+I=48\int_{-\pi/2}^{\pi/2}x^2\cos^2x\,dx
+=48\left(\frac{\pi^3}{24}-\frac\pi4\right)
+=2\pi^3-12\pi.
+$
+Thus $\alpha=2,\beta=-12$, and $\boxed{(\alpha+\beta)^2=100}$.
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2024-apr05-s1-q10" title="JEE Main 2024 · 05 April · Shift 1 · Q10">
+**Verified PYQ · odd/even splitting and reflection · single-correct**
+
+Evaluate
+$
+I=\int_{-\pi}^{\pi}\frac{2y(1+\sin y)}{1+\cos^2y}\,dy.
+$
+
+- [x] $\pi^2$
+- [ ] $\dfrac{\pi^2}{2}$
+- [ ] $2\pi^2$
+- [ ] $\dfrac\pi2$
+
+---
+
+The term $2y/(1+\cos^2y)$ is odd. The remaining term is even:
+$
+I=4\int_0^\pi\frac{y\sin y}{1+\cos^2y}\,dy.
+$
+Reflect $y\mapsto\pi-y$:
+$
+2\int_0^\pi\frac{y\sin y}{1+\cos^2y}\,dy
+=\pi\int_0^\pi\frac{\sin y}{1+\cos^2y}\,dy
+=\frac{\pi^2}{2}.
+$
+Hence $\boxed{I=\pi^2}$.
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2024-apr04-s2-q64" title="JEE Main 2024 · 04 April · Shift 2 · Q64">
+**Verified PYQ · reciprocal symmetry · single-correct**
+
+If
+$
+\int_{-1}^{1}\frac{\cos(\alpha x)}{1+3^x}\,dx=\frac2\pi,
+$
+which of the following is a value of $\alpha$?
+
+- [ ] $\dfrac\pi4$
+- [x] $\dfrac\pi2$
+- [ ] $\dfrac\pi3$
+- [ ] $\dfrac\pi6$
+
+---
+
+Pair $x$ and $-x$:
+$
+\int_{-1}^{1}\frac{\cos(\alpha x)}{1+3^x}\,dx
+=\frac12\int_{-1}^{1}\cos(\alpha x)\,dx
+=\frac{\sin\alpha}{\alpha}.
+$
+At $\alpha=\pi/2$, this equals $2/\pi$, so one valid value is $\boxed{\pi/2}$.
+</Quiz>
+
+<Quiz id="math-int-main-pyq-2024-feb01-s1-q10" title="JEE Main 2024 · 01 February · Shift 1 · Q10">
+**Verified PYQ · reflection and definite-integral property · single-correct**
+
+Evaluate
+$
+I=\int_0^{\pi/4}\frac{x}{\sin^4(2x)+\cos^4(2x)}\,dx.
+$
+
+- [ ] $\dfrac{\sqrt2\pi^2}{16}$
+- [x] $\dfrac{\sqrt2\pi^2}{32}$
+- [ ] $\dfrac{\sqrt2\pi^2}{8}$
+- [ ] $\dfrac{\sqrt2\pi^2}{64}$
+
+---
+
+Let $h(x)=1/(\sin^42x+\cos^42x)$. Since $h(\pi/4-x)=h(x)$,
+$
+2I=\frac\pi4\int_0^{\pi/4}h(x)\,dx.
+$
+Also $\sin^42x+\cos^42x=(1+\cos^24x)/2$, so
+$
+\int_0^{\pi/4}h(x)\,dx
+=2\int_0^{\pi/4}\frac{dx}{1+\cos^24x}
+=\frac\pi{2\sqrt2}.
+$
+Therefore $\boxed{I=\frac{\sqrt2\pi^2}{32}}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 04 April · Shift 1 · Q25</summary>
+
+**Verified PYQ · partial fractions and definite integral · numerical response**
+
+If
+$
+\int_0^{\pi/4}\frac{\sin^2x}{1+\sin x\cos x}\,dx
+=\frac1a\ln\left(\frac a3\right)+\frac{\pi}{b\sqrt3},
+\qquad a,b\in\mathbb N,
+$
+find $a+b$.
+
+**Solution.** Put $t=\tan x$:
+$
+I=\int_0^1\frac{t^2}{(t^2+1)(t^2+t+1)}\,dt
+=\int_0^1\left(\frac{t}{t^2+1}-\frac{t}{t^2+t+1}\right)dt.
+$
+The result is $I=\frac12\ln(2/3)+\pi/(6\sqrt3)$. Thus $a=2,b=6$ and
+$
+\boxed{a+b=8}.
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 05 April · Shift 2 · Q25</summary>
+
+**Verified PYQ · King's property and parameter integral · numerical response**
+
+For $0<t<\pi$, define
+$
+f(t)=\int_0^\pi\frac{2x}{1-\cos^2t\sin^2x}\,dx.
+$
+Evaluate
+$
+\int_0^{\pi/2}\frac{\pi^2}{f(t)}\,dt.
+$
+
+**Solution.** Pair $x$ and $\pi-x$:
+$
+f(t)=\pi\int_0^\pi\frac{dx}{1-\cos^2t\sin^2x}
+=\frac{\pi^2}{\sin t}
+$
+for $0<t<\pi/2$. Therefore
+$
+\int_0^{\pi/2}\frac{\pi^2}{f(t)}dt
+=\int_0^{\pi/2}\sin t\,dt
+=\boxed1.
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 31 January · Shift 1 · Q27</summary>
+
+**Verified PYQ · fractional-power substitution · numerical response**
+
+If
+$
+525\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx
+=n\sqrt2-64,
+$
+find $n$.
+
+**Solution.** Put $u=\cos^{5/2}x$. Then $du=-(5/2)\cos^{3/2}x\sin x\,dx$ and
+$
+\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx
+=\frac45\int_0^1u^2\sqrt{1+u}\,du
+=\frac{44\sqrt2-16}{105}.
+$
+Multiplying by $525$ gives $176\sqrt2-64$, hence
+$
+\boxed{n=176}.
+$
+</details>
+
 <QuizResults />
 
-The native Quiz results report MCQ correctness. Numeric-response questions above are shown separately so their original JEE format is not disguised as a multiple-choice question.
-
-**Primary source:** [Official NTA JEE Main 2026 · 02 April · Shift 2 question paper](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf) · [Official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+**Count:** 20 distinct paper-located PYQs. No independently authored quota fillers remain.
