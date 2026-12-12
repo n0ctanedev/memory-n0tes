@@ -7,7 +7,7 @@
     <marker id="arr-z" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-accent)"/></marker>
   </defs>
   <rect width="720" height="420" rx="22" fill="var(--n0ct-base)"/>
-  <g stroke="#26334C" stroke-width="1">
+  <g stroke="var(--n0ct-border)" stroke-width="1">
     <path d="M55 85H665 M55 145H665 M55 205H665 M55 265H665 M55 325H665 M55 385H665"/>
     <path d="M100 55V380 M160 55V380 M220 55V380 M280 55V380 M340 55V380 M400 55V380 M460 55V380 M520 55V380 M580 55V380 M640 55V380"/>
   </g>
@@ -26,9 +26,9 @@
     <text x="92" y="320" fill="var(--n0ct-text-primary)" font-size="18">O</text>
   </g>
   <g transform="translate(490 95)">
-    <circle cx="70" cy="68" r="38" fill="#151D32" stroke="var(--n0ct-accent)" stroke-width="3"/>
+    <circle cx="70" cy="68" r="38" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="3"/>
     <circle cx="70" cy="68" r="9" fill="var(--n0ct-accent)"/>
-    <text x="70" y="125" text-anchor="middle" fill="#C9BBFF" font-family="Inter,Arial,sans-serif" font-size="16">+z (out of plane)</text>
+    <text x="70" y="125" text-anchor="middle" fill="var(--n0ct-accent)" font-family="Inter,Arial,sans-serif" font-size="16">+z (out of plane)</text>
   </g>
   <text x="55" y="390" fill="var(--n0ct-text-muted)" font-family="Inter,Arial,sans-serif" font-size="14">Reverse the order and the perpendicular direction changes sign.</text>
 </svg>

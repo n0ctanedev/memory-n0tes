@@ -9,7 +9,7 @@
     .chargePlus{fill:var(--n0ct-surface);stroke:var(--n0ct-primary);stroke-width:3}
     .chargeMinus{fill:var(--n0ct-surface);stroke:var(--n0ct-secondary);stroke-width:3}
     .chargeText{font:700 30px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle;dominant-baseline:central}
-    .label{font:600 24px system-ui,sans-serif;fill:#e8eff8}
+    .label{font:600 24px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
     .small{font:500 19px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
   </style>
 </defs>

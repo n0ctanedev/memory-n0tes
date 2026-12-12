@@ -16,8 +16,8 @@
  <text x="500" y="155" text-anchor="middle" fill="var(--n0ct-primary)">External wire</text>
  <text x="500" y="205" text-anchor="middle">Salt bridge</text>
 </g>
-<rect x="235" y="205" width="65" height="250" rx="8" fill="#a7b2c9" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<rect x="685" y="205" width="65" height="250" rx="8" fill="#d98b52" stroke="#ffe0c2" stroke-width="3"/>
+<rect x="235" y="205" width="65" height="250" rx="8" fill="var(--n0ct-text-muted)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<rect x="685" y="205" width="65" height="250" rx="8" fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
 <path d="M330 145 H670 M645 132 L670 145 L645 158" stroke="var(--n0ct-secondary)" stroke-width="5" fill="none" stroke-linecap="round"/>
 <g fill="var(--n0ct-secondary)" font-family="Arial,sans-serif" font-size="22" font-weight="700"><text x="500" y="130" text-anchor="middle">e⁻ flow: Zn → Cu</text></g>
 <g fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="22"><text x="175" y="315">Zn²⁺</text><text x="790" y="315">Cu²⁺</text><text x="500" y="240" text-anchor="middle">Anions → anode · Cations → cathode</text></g>
