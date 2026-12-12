@@ -6,6 +6,9 @@ sidebar:
   order: 7
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import potentialVsPositionSvg from './assets/potential-vs-position.svg?raw';
+
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — JEE Advanced
@@ -95,7 +98,9 @@ The axial far-potential is $kp/r^2$ and the axial far-field magnitude is $2kp/r^
 </Quiz>
 
 <Quiz id="epc-adv-04" title="Potential gradient from a graph">
-![Potential-versus-position graph with a straight rising line and point P at x = 2 m, V = 80 V.](./assets/potential-vs-position.svg)
+<ThemeSvg svg={potentialVsPositionSvg} />
+
+
 
 The graph gives electric potential $V$ as a function of position $x$. At point P, determine the electric-field component $E_x$.
 
