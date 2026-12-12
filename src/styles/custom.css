@@ -92,3 +92,25 @@
 .revision-video-tabs--electrostatic-potential [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
   content: '158 min';
 }
+
+.revision-video-tabs--electric-charges [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '69 min';
+}
+.revision-video-tabs--chemical-kinetics [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '32 min';
+}
+.revision-video-tabs--chemical-kinetics [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '60 min';
+}
+.revision-video-tabs--chemical-kinetics [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '150 min';
+}
+.revision-video-tabs--electrochemistry [role='tablist'] > li.tab:nth-child(1) > [role='tab']::after {
+  content: '30 min';
+}
+.revision-video-tabs--electrochemistry [role='tablist'] > li.tab:nth-child(2) > [role='tab']::after {
+  content: '60 min';
+}
+.revision-video-tabs--electrochemistry [role='tablist'] > li.tab:nth-child(3) > [role='tab']::after {
+  content: '150 min';
+}
