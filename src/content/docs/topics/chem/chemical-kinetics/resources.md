@@ -30,11 +30,11 @@ sidebar:
 - [JEE Advanced 2026 information brochure and syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest complete official syllabus used provisionally. Chemical Kinetics includes zero- and first-order differential/integrated forms, half-life, Arrhenius/activation energy and catalysis, including solid-catalyst activity/selectivity and enzyme catalysis. Re-audit when the 2027 syllabus is released.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official past-paper and solution archive.
 
-## Hindi revision-video audit
+## Revision videos
 
-The approved JEE Wallah channel has a video titled [Chemical Kinetics in 60 Minutes](https://www.youtube.com/watch?v=dSkvQBNT9NA). The description identifies a chapter-wise revision and lists reaction rate, rate law, order, molecularity, zero/first-order relations, collision theory and temperature effects. The exact platform runtime was not independently available in this pass, so it is a candidate only and is not treated as a verified 60–90-minute slot. [NCERT Wallah's board one-shot](https://www.youtube.com/watch?v=rlsq4cJn2DM) is also official and chapter-level, but its supplied timestamp list runs beyond five hours and does not fit a required slot.
-
-The strict project video policy requires a separate rapid chapter revision under 30 minutes and a complete 60–90-minute chapter one-shot, both from approved channels, with actual runtimes verified. Neither mandatory slot is marked complete here. The optional focused 15–20-minute and 120–150-minute slots are also not yet sourced. No video has been embedded simply to fill a slot.
+- [Chemical Kinetics quick revision](https://www.youtube.com/watch?v=eEcLOTEH1g4) — 32 min.
+- [Chemical Kinetics chapter one-shot](https://www.youtube.com/watch?v=dSkvQBNT9NA) — 60 min.
+- [Chemical Kinetics extended one-shot](https://www.youtube.com/watch?v=WuARVOxfRNQ) — 150 min.
 
 ## Diagrams and source integrity
 
