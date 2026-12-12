@@ -1,22 +1,21 @@
 ---
 title: "Applications of Derivatives — JEE Main"
-description: "Twenty-one verified and original-practice questions covering the current JEE Main applications-of-derivatives syllabus, including a graph-reading item."
+description: "Seventeen retained paper-identified JEE Main PYQs plus a small set of stronger graph, optimisation and related-rate practice."
 sidebar:
   label: "JEE Main"
   order: 5
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 import aodDerivativeGraph from './assets/fprime-parabola.svg?raw';
 
 # Applications of Derivatives — JEE Main
 
-Seventeen paper-identified PYQs (with shift details where recorded) are followed by four syllabus-aligned practice questions. One original graph-reading item tests monotonicity and local extrema; it is labelled Practice, not a PYQ. Every PYQ label identifies its paper.
+The verified PYQs are retained with their year/shift identifiers. The former quota-filling practice items have been replaced by a graph-reading question, a constrained optimisation problem and a numeric related-rates problem. Practice is labelled honestly; none of it is presented as a prediction or PYQ.
 
-## A · Recent previous-year questions
+## Verified previous-year questions
 
 <Quiz id="math-aod-jee-main-2026-apr05-s1-q01" title="JEE Main 2026 · 05 April · Shift 1 · Q19">
 **Verified PYQ · JEE Main 2026 · 05 April · Shift 1 · Q19**
@@ -456,105 +455,95 @@ a+x_1+x_2=3+6+9=\boxed{18}.
 $
 </Quiz>
 
-## B · Syllabus-aligned practice
+## Original exam-level practice
 
-<Quiz id="math-aod-jee-main-practice-q21-derivative-graph" title="Practice · Read the graph of the derivative">
+<Quiz id="math-aod-main-practice-derivative-sign-graph" title="Graph of the derivative · monotonicity and extrema">
 **Original graphical practice — not a PYQ.**
 
-The plotted curve is the graph of $y=f'(x)$. Which statement correctly describes $f$?
+The curve shown is $y=f'(x)$. Which statement is correct?
 
 <figure>
   <ThemeSvg svg={aodDerivativeGraph} />
-  <figcaption>Illustrative derivative graph. The plotted values, not an equation for the curve, are the given data.</figcaption>
+  <figcaption>The plotted curve is the derivative, not the original function.</figcaption>
 </figure>
 
 - [ ] $f$ is decreasing on $(-\infty,-1)$ and increasing on $(-1,2)$.
-- [x] $f$ increases on $(-\infty,-1)$, decreases on $(-1,2)$, and increases on $(2,\infty)$.
-- [ ] $f$ increases on all of $\mathbb R$.
+- [x] $f$ increases on $(-\infty,-1)$, decreases on $(-1,2)$ and increases on $(2,\infty)$.
 - [ ] $f$ has a local minimum at $x=-1$ and a local maximum at $x=2$.
+- [ ] $f$ is increasing on all of $\mathbb R$.
 
 ---
 
-Where the graph of $f'$ lies above the $x$-axis, $f$ is increasing; where it lies below, $f$ is decreasing. The sign changes from positive to negative at $x=-1$, giving a local maximum there. It changes from negative to positive at $x=2$, giving a local minimum there.
+The sign of $f'$ gives the monotonicity of $f$. It is positive to the left of $-1$, negative between the roots, and positive to the right of $2$. Thus $f$ has a local maximum at $-1$ and a local minimum at $2$.
 </Quiz>
 
+<Quiz id="math-aod-main-practice-open-box-optimisation" title="Open box · absolute volume maximum">
+**Original practice — not a PYQ.**
 
+Squares of side $x$ are cut from the four corners of a $30\text{ cm}\times20\text{ cm}$ rectangular sheet. The sides are folded up to make an open box. Which value of $x$ gives the maximum volume?
 
-<Quiz id="math-aod-jee-main-practice-q18" title="Practice · Parameter condition for monotonicity">
-**Probable · Monotonicity with a parameter**
-
-Find the condition on real $a,b$ such that $f(x)=x^3+ax^2+bx$ is increasing on all of $\mathbb R$.
-
-- [ ] $b\le a^2/3$
-- [x] $b\ge a^2/3$
-- [ ] $b>a^2$
-- [ ] No restriction on $a,b$
+- [x] $\dfrac{25-5\sqrt7}{3}\text{ cm}$
+- [ ] $\dfrac{25+5\sqrt7}{3}\text{ cm}$
+- [ ] $5\text{ cm}$
+- [ ] $\dfrac{10}{3}\text{ cm}$
 
 ---
 
-$
-f'(x)=3x^2+2ax+b.
-$
-
-For this quadratic to be non-negative for every real $x$, its discriminant must be non-positive:
-
-$
+The permitted domain is $0<x<10$. The volume is
+\[
 \begin{aligned}
-&4a^2-12b\le0 \\
-&\quad\Longrightarrow\quad \\
-&\boxed{b\ge\frac{a^2}{3}}.
+V(x)&=x(30-2x)(20-2x)\\
+&=4x^3-100x^2+600x.
 \end{aligned}
-$
+\]
+Then
+\[
+V'(x)=12x^2-200x+600
+=4(3x^2-50x+150).
+\]
+The stationary values are
+\[
+x=\frac{25\pm5\sqrt7}{3}.
+\]
+The larger root is outside the physical domain. At the smaller root, $V''(x)=24x-200<0$, and the endpoint volumes approach zero. Therefore the absolute maximum occurs at
+\[
+\boxed{x=\frac{25-5\sqrt7}{3}\text{ cm}}.
+\]
 </Quiz>
 
-<Quiz id="math-aod-jee-main-practice-q19" title="Practice · Absolute extrema on a closed interval">
-**Probable · Absolute maximum and minimum**
+**Original practice — numeric response · conical tank related rates**
 
-Find the absolute minimum value of $f(x)=x^4-4x^2+2$ on $[-2,2]$.
+An inverted conical tank is $6$ m high and has top radius $3$ m. Water enters at $3\pi\text{ m}^3\text{/min}$. When the water depth is $2$ m, find the rate at which the radius of the water surface is increasing, in m/min.
 
-- [ ] $-4$
-- [x] $-2$
-- [ ] $0$
-- [ ] $2$
+<details>
+<summary>Answer and worked solution</summary>
 
----
+**Answer: 1.5**
 
-$
-f'(x)=4x(x^2-2).
-$
-
-The critical points in the interval are $0$ and $\pm\sqrt2$. Comparing the values at these points and the endpoints gives $f(0)=2$, $f(\pm2)=2$ and $f(\pm\sqrt2)=-2$.
-
-$
-\boxed{f_{\min}=-2}.
-$
-</Quiz>
-
-<Quiz id="math-aod-jee-main-practice-q20" title="Practice · Related rates">
-**Probable · Rate of change of sphere volume**
-
-The radius of a spherical bubble increases at $0.5\ \mathrm{cm\,s^{-1}}$. At the instant when its radius is $4\ \mathrm{cm}$, find the rate of increase of its volume.
-
-- [ ] $8\pi\ \mathrm{cm^3\,s^{-1}}$
-- [ ] $16\pi\ \mathrm{cm^3\,s^{-1}}$
-- [x] $32\pi\ \mathrm{cm^3\,s^{-1}}$
-- [ ] $64\pi\ \mathrm{cm^3\,s^{-1}}$
-
----
-
-For a sphere $V=4\pi r^3/3$. Differentiate with respect to time:
-
-$
-\begin{aligned}
-&\frac{dV}{dt}=4\pi r^2\frac{dr}{dt} \\
-&=4\pi(4)^2(0.5) \\
-&=\boxed{32\pi\ \mathrm{cm^3\,s^{-1}}}.
-\end{aligned}
-$
-</Quiz>
+By similar triangles, $r/h=3/6=1/2$, so $r=h/2$. The water volume is
+\[
+V=\frac13\pi r^2h=\frac{\pi h^3}{12}.
+\]
+Differentiate with respect to time:
+\[
+\frac{dV}{dt}=\frac{\pi h^2}{4}\frac{dh}{dt}.
+\]
+At $h=2$ and $dV/dt=3\pi$,
+\[
+3\pi=\pi\frac{dh}{dt}
+\quad\Longrightarrow\quad
+\frac{dh}{dt}=3.
+\]
+Since $r=h/2$,
+\[
+\boxed{\frac{dr}{dt}=\frac12\frac{dh}{dt}=\frac32\text{ m/min}}.
+\]
+</details>
 
 <QuizResults />
 
 <ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-[Official NTA JEE Main document archive](https://jeemain.nta.nic.in/documents/)
+**Syllabus boundary:** JEE Main 2027 AOD includes rates of change, increasing/decreasing functions and maxima/minima. Tangents/normals and Rolle/Lagrange MVT questions are not added to this Main bank.
+
+**Primary source:** [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) · [Official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
