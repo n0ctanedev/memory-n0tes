@@ -20,12 +20,11 @@ This is a selected practice set, not a mock-paper quota. It starts with three qu
 **Verified PYQ · JEE Main 2026 · 02 April · Shift 2 · Q17**
 
 Evaluate
-$
+\[
 \int_0^{20\pi}\left(\sin^4x+\cos^4x\right)\,dx.
-$
+\]
 
 - [ ] $\dfrac{15\pi}{2}$
-\begin{aligned}
 - [ ] $25\pi$
 - [x] $15\pi$
 - [ ] $\dfrac{25\pi}{2}$
@@ -33,36 +32,32 @@ $
 ---
 
 Use
-\end{aligned}
-$
+\[
 \sin^4x+\cos^4x
 =(\sin^2x+\cos^2x)^2-2\sin^2x\cos^2x
 =\frac34+\frac14\cos4x.
-$
+\]
 Hence
-$
+\[
 \begin{aligned}
 I&=\int_0^{20\pi}\left(\frac34+\frac14\cos4x\right)dx\\
 &=\frac34(20\pi)+\frac1{16}[\sin4x]_0^{20\pi}\\
 &=\boxed{15\pi}.
 \end{aligned}
-$
-\begin{aligned}
+\]
 </Quiz>
 
 <Quiz id="math-int-main-pyq-2026-apr02-s2-q19" title="JEE Main 2026 · 02 April · Shift 2 · Q19">
 **Verified PYQ · JEE Main 2026 · 02 April · Shift 2 · Q19**
 
 Let $f$ be an antiderivative of
-\end{aligned}
-$
+\[
 f'(x)=\frac{16x+24}{x^2+2x-15},
-$
+\]
 and $f(4)=14\ln3$. If
-$
+\[
 f(7)=\alpha\ln2+\beta\ln3,
-$
-\begin{aligned}
+\]
 find $\alpha+\beta$.
 
 - [ ] $35$
@@ -73,33 +68,30 @@ find $\alpha+\beta$.
 ---
 
 Factor the denominator and split the numerator:
-\end{aligned}
-$
+\[
 \begin{aligned}
 x^2+2x-15&=(x-3)(x+5),\\
 16x+24&=8(2x+2)+8,\\
 \frac{16x+24}{x^2+2x-15}
 &=\frac8{x^2+2x-15}(2x+2)+\frac8{(x-3)(x+5)}.
 \end{aligned}
-$
+\]
 Since
-$
+\[
 \frac8{(x-3)(x+5)}=\frac1{x-3}-\frac1{x+5},
-$
-\begin{aligned}
-$
+\]
+\[
 f(x)=8\ln|x^2+2x-15|+\ln|x-3|-\ln|x+5|+C
-&=9\ln|x-3|+7\ln|x+5|+C.
-\end{aligned}
-$
+=9\ln|x-3|+7\ln|x+5|+C.
+\]
 At $x=4$, this gives $f(4)=7\ln9+C=14\ln3+C$. The condition forces $C=0$.
 
-$
+\[
 \begin{aligned}
 f(7)&=9\ln4+7\ln12\\
 &=32\ln2+7\ln3.
 \end{aligned}
-$
+\]
 Thus $\alpha+\beta=32+7=\boxed{39}$.
 </Quiz>
 
@@ -108,13 +100,13 @@ Thus $\alpha+\beta=32+7=\boxed{39}$.
 **JEE Main 2026 · 02 April · Shift 2 · Q24 — numeric response**
 
 The region enclosed by
-$
+\[
 16x^2-9y^2=144,\qquad 8x-3y=24
-$
+\]
 has area $A$. Find the value of
-$
+\[
 3\left(A+6\ln3\right).
-$
+\]
 
 <ThemeSvg svg={hyperbolaLineAreaSvg} />
 
@@ -124,46 +116,42 @@ $
 **Answer: 24**
 
 The curves intersect at $(3,0)$ and $(5,16/3)$. On $3\le x\le5$, the upper boundary is the right branch of the hyperbola,
-$
+\[
 y=\frac43\sqrt{x^2-9},
-$
+\]
 and the lower boundary is the line,
-$
+\[
 y=\frac83(x-3).
-$
+\]
 Therefore
-$
+\[
 A=\frac43\int_3^5\sqrt{x^2-9}\,dx-\frac83\int_3^5(x-3)\,dx.
-$
+\]
 Using
-$
-\begin{aligned}
+\[
 \int\sqrt{x^2-a^2}\,dx
-&=\frac12\left(x\sqrt{x^2-a^2}-a^2\ln\left|x+\sqrt{x^2-a^2}\right|\right),
-\end{aligned}
-$
+=\frac12\left(x\sqrt{x^2-a^2}-a^2\ln\left|x+\sqrt{x^2-a^2}\right|\right),
+\]
 we obtain
-$
+\[
 \begin{aligned}
 A&=\left[\frac23x\sqrt{x^2-9}-6\ln\left(x+\sqrt{x^2-9}\right)\right]_3^5-\frac{16}{3}\\
 &=8-6\ln3.
 \end{aligned}
-$
+\]
 Hence
-$
+\[
 3\left(A+6\ln3\right)=3(8)=\boxed{24}.
-$
+\]
 </details>
 
 **Verified PYQ · JEE Main 2024 · 06 April · Shift 2 · Q25 — numeric response**
 
 Let $[t]$ denote the greatest integer less than or equal to $t$. If
-$
-\begin{aligned}
+\[
 \int_0^3\left([x^2]+\left[\frac{x^2}{2}\right]\right)dx
-&=a+b\sqrt2-\sqrt3-\sqrt5+c\sqrt6-\sqrt7,
-\end{aligned}
-$
+=a+b\sqrt2-\sqrt3-\sqrt5+c\sqrt6-\sqrt7,
+\]
 where $a,b,c\in\mathbb Z$, find $a+b+c$.
 
 <details>
@@ -172,7 +160,7 @@ where $a,b,c\in\mathbb Z$, find $a+b+c$.
 **Official answer: 23**
 
 Split the interval at every point where $x^2$ or $x^2/2$ crosses an integer:
-$
+\[
 \begin{array}{c|c}
 \text{Interval}&[x^2]+[x^2/2]\\ \hline
 [0,1)&0\\
@@ -185,9 +173,9 @@ $
 [\sqrt7,2\sqrt2)&10\\
 [2\sqrt2,3]&12
 \end{array}
-$
+\]
 Hence
-$
+\[
 \begin{aligned}
 I={}&(\sqrt2-1)+3(\sqrt3-\sqrt2)+4(2-\sqrt3)\\
 &+6(\sqrt5-2)+7(\sqrt6-\sqrt5)\\
@@ -195,11 +183,11 @@ I={}&(\sqrt2-1)+3(\sqrt3-\sqrt2)+4(2-\sqrt3)\\
 &+12(3-2\sqrt2)\\
 ={}&31-6\sqrt2-\sqrt3-\sqrt5-2\sqrt6-\sqrt7.
 \end{aligned}
-$
+\]
 Thus $a=31$, $b=-6$, $c=-2$, and
-$
+\[
 \boxed{a+b+c=23}.
-$
+\]
 </details>
 
 ## Original exam-level practice
@@ -208,12 +196,11 @@ $
 **Original practice — not a PYQ.**
 
 Evaluate
-$
+\[
 I=\int_0^{\pi/2}\frac{\tan^2x}{1+\tan^3x}\,dx.
-$
+\]
 
 - [ ] $\dfrac{\pi}{4}$
-\begin{aligned}
 - [ ] $\dfrac{\pi}{3\sqrt3}$
 - [x] $\dfrac{2\pi}{3\sqrt3}-\dfrac{\pi}{4}$
 - [ ] $\dfrac{\pi}{2\sqrt3}$
@@ -221,20 +208,17 @@ $
 ---
 
 First define
-\end{aligned}
-$
+\[
 J=\int_0^{\pi/2}\frac{dx}{1+\tan^3x}.
-$
+\]
 Under $x\mapsto\frac\pi2-x$,
-$
+\[
 J=\int_0^{\pi/2}\frac{\tan^3x}{1+\tan^3x}\,dx,
-$
-\begin{aligned}
+\]
 so $2J=\pi/2$ and $J=\pi/4$.
 
 Now
-\end{aligned}
-$
+\[
 \begin{aligned}
 I+J
 &=\int_0^{\pi/2}\frac{1+\tan^2x}{1+\tan^3x}\,dx\\
@@ -242,24 +226,21 @@ I+J
 \qquad (t=\tan x)\\
 &=\frac{2\pi}{3\sqrt3}.
 \end{aligned}
-$
+\]
 Thus
-$
+\[
 \boxed{I=\frac{2\pi}{3\sqrt3}-\frac\pi4}.
-$
-\begin{aligned}
+\]
 </Quiz>
 
 <Quiz id="math-int-main-practice-composite-substitution-pf" title="Substitution followed by partial fractions">
 **Original practice — not a PYQ.**
 
 Evaluate
-\end{aligned}
-$
+\[
 I=\int_0^1
 \frac{2x+1}{(x^2+x+1)(x^2+x+2)}\,dx.
-$
-\begin{aligned}
+\]
 
 - [ ] $\ln2$
 - [x] $\ln\frac32$
@@ -269,26 +250,22 @@ $
 ---
 
 Put $u=x^2+x$, so $du=(2x+1)dx$ and the limits become $0$ and $2$:
-\end{aligned}
-$
+\[
 \begin{aligned}
 I&=\int_0^2\frac{du}{(u+1)(u+2)}\\
 &=\int_0^2\left(\frac1{u+1}-\frac1{u+2}\right)du\\
 &=\left[\ln\frac{u+1}{u+2}\right]_0^2\\
 &=\boxed{\ln\frac32}.
 \end{aligned}
-$
-\begin{aligned}
+\]
 </Quiz>
 
 **Original practice — numeric response · integration by parts**
 
 Evaluate
-\end{aligned}
-$
+\[
 I=\int_0^1\frac{\ln(1+x)}{(1+x)^2}\,dx.
-$
-\begin{aligned}
+\]
 
 <details>
 <summary>Answer and worked solution</summary>
@@ -296,27 +273,23 @@ $
 **Exact answer: $(1-\ln2)/2$**
 
 Take $u=\ln(1+x)$ and $dv=(1+x)^{-2}dx$. Then $du=dx/(1+x)$ and $v=-1/(1+x)$:
-\end{aligned}
-$
+\[
 \begin{aligned}
 I&=\left[-\frac{\ln(1+x)}{1+x}\right]_0^1
 +\int_0^1\frac{dx}{(1+x)^2}\\
 &=-\frac{\ln2}{2}+\left[-\frac1{1+x}\right]_0^1\\
 &=\boxed{\frac{1-\ln2}{2}}.
 \end{aligned}
-$
-\begin{aligned}
+\]
 </details>
 
 <Quiz id="math-int-main-practice-reflection-weighted" title="King's property · reflection with a weighted integrand">
 **Original practice — not a PYQ.**
 
 Evaluate
-\end{aligned}
-$
+\[
 I=\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,dx.
-$
-\begin{aligned}
+\]
 
 - [ ] $\dfrac{\pi^2}{8}$
 - [x] $\dfrac{\pi^2}{4}$
@@ -326,23 +299,22 @@ $
 ---
 
 Use the reflection $x\mapsto\pi-x$:
-\end{aligned}
-$
+\[
 I=\int_0^\pi\frac{(\pi-x)\sin x}{1+\cos^2x}\,dx.
-$
+\]
 Adding the two expressions,
-$
+\[
 \begin{aligned}
 2I&=\pi\int_0^\pi\frac{\sin x}{1+\cos^2x}\,dx\\
 &=\pi\int_{-1}^{1}\frac{du}{1+u^2}\\
 &=\pi\left[\tan^{-1}u\right]_{-1}^{1}
 =\frac{\pi^2}{2}.
 \end{aligned}
-$
+\]
 Therefore
-$
+\[
 \boxed{I=\frac{\pi^2}{4}}.
-$
+\]
 </Quiz>
 
 <QuizResults />
