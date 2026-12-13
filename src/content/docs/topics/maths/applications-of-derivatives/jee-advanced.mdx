@@ -684,6 +684,100 @@ $
 Hence B and C are true; the correct response is $\boxed{B,C}$.
 </Quiz>
 
+
+<Quiz id="math-aod-adv-2014-p1-q41-accumulated-integral" title="JEE Advanced 2014 · Paper 1 · Q41">
+**Verified PYQ · multiple correct · integral-defined function and differentiability** ([official-paper solution scan](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2014/papers/JEE-Advanced-2014-Solution-Paper-1-Code-8.pdf#page=37))
+
+Let $f:[a,b]\to[1,\infty)$ be continuous and define $g:\mathbb R\to\mathbb R$ by
+$
+g(x)=
+\begin{cases}
+0,&x<a,\\\\
+\displaystyle\int_a^x f(t)\,dt,&a\le x\le b,\\\\
+\displaystyle\int_a^b f(t)\,dt,&x>b.
+\end{cases}
+$
+Which statements are correct?
+
+- [x] **A.** $g$ is continuous but not differentiable at $a$.
+- [ ] **B.** $g$ is differentiable on $\mathbb R$.
+- [x] **C.** $g$ is continuous but not differentiable at $b$.
+- [ ] **D.** $g$ is continuous and differentiable at either $a$ or $b$, but not both.
+
+---
+
+The accumulated integral tends to zero as $x\to a^+$, so $g$ is continuous at $a$. At the endpoints the one-sided derivatives are
+$
+g'_-(a)=0,\quad g'_+(a)=f(a)>0,
+$
+and
+$
+g'_-(b)=f(b)>0,\quad g'_+(b)=0.
+$
+Thus $g$ is continuous everywhere, but fails to be differentiable at both endpoints. The correct options are $\boxed{A,C}$.
+</Quiz>
+
+<Quiz id="math-aod-adv-2014-p1-q47-integral-symmetry" title="JEE Advanced 2014 · Paper 1 · Q47">
+**Verified PYQ · multiple correct · monotonicity and reciprocal symmetry** ([official-paper solution scan](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2014/papers/JEE-Advanced-2014-Solution-Paper-1-Code-8.pdf#page=45))
+
+For $x>0$, define
+$
+f(x)=\int_{1/x}^{x}e^{-(t+1/t)}\frac{dt}{t}.
+$
+Which statements are correct?
+
+- [x] **A.** $f$ is monotonically increasing on $[1,\infty)$.
+- [ ] **B.** $f$ is monotonically decreasing on $(0,1)$.
+- [x] **C.** $f(x)+f(1/x)=0$ for all $x>0$.
+- [x] **D.** $f(2^x)$ is an odd function of $x$ on $\mathbb R$.
+
+---
+
+By the Leibniz rule,
+$
+f'(x)=\frac{2e^{-(x+1/x)}}{x}>0
+\qquad(x>0),
+$
+so A is true and B false. Swapping the limits gives
+$
+f(1/x)=-f(x),
+$
+so C is true. Therefore
+$
+f(2^{-x})=-f(2^x),
+$
+and D is true. The correct options are $\boxed{A,C,D}$.
+</Quiz>
+
+<Quiz id="math-aod-adv-2012-p2-q54-integral-defined-extrema" title="JEE Advanced 2012 · Paper 2 · Q54">
+**Verified PYQ · multiple correct · integral-defined function and extrema** ([official Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf))
+
+For $x>0$, let
+$
+f(x)=\int_0^x e^{t^2}(t-2)(t-3)\,dt.
+$
+Which statements are correct?
+
+- [x] **A.** $f$ has a local maximum at $x=2$.
+- [x] **B.** $f$ is decreasing on $(2,3)$.
+- [x] **C.** There exists $c>0$ such that $f''(c)=0$.
+- [x] **D.** $f$ has a local minimum at $x=3$.
+
+---
+
+By the fundamental theorem,
+$
+f'(x)=e^{x^2}(x-2)(x-3).
+$
+Its sign is positive on $(0,2)$, negative on $(2,3)$ and positive on $(3,\infty)$. Hence $x=2$ is a local maximum, $f$ decreases on $(2,3)$ and $x=3$ is a local minimum.
+
+Also,
+$
+f''(x)=e^{x^2}\left(2x(x-2)(x-3)+2x-5\right).
+$
+The bracket is $-5$ at $x=0$ and $1$ at $x=1$, so continuity guarantees a zero in $(0,1)$. Thus C is true and all four statements are correct: $\boxed{A,B,C,D}$.
+</Quiz>
+
 <QuizResults />
 
-This bank contains 20 distinct question stems: 19 verified PYQs and one explicitly labelled Adapted PYQ (2017 Paper 1 Q52). The 2019 Paper 1 Q9 ellipse-sequence item now has a complete worked explanation.
+This bank contains 23 distinct question stems: 22 verified PYQs and one explicitly labelled Adapted PYQ (2017 Paper 1 Q52). Added integral-defined function PYQs from 2012 Paper 2 Q54 and 2014 Paper 1 Q41/Q47.
