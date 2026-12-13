@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — JEE Advanced"
-description: "20 multi-step and multi-select practice problems on electrostatic fields, dipoles, flux and Gauss-law symmetry."
+description: "JEE Advanced PYQs plus multi-step practice on Coulomb interaction, dipoles, electric fields, flux and Gauss law."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -14,7 +14,260 @@ import fieldLinesSvg from './assets/field-lines.svg?raw';
 
 The questions are original **Practice**, not claimed PYQs. They test multi-step reasoning, vector symmetry, approximations and Gauss-law selection. JEE Advanced 2027's syllabus page has not yet published its syllabus; recheck this bank when the official syllabus is released. The present content is based on the established electrostatics topic set.
 
-## Charge configurations and Coulomb interaction
+## Verified JEE Advanced PYQs
+
+Paper identities and answer keys: [JEE Advanced official archive](https://jeeadv.ac.in/archive.html); chapter locator and cross-check list: [PreviousYearQuestions — Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/). Every item below is paraphrased from an official paper, with its paper/question identity retained.
+
+
+
+<Quiz id="ecf-adv-pyq-2026-p2-q08" title="JEE Advanced 2026 · Paper 2 · Q8">
+**Verified PYQ · electric-dipole rotation · multiple correct**
+
+A rigid dipole consists of charges $+q$ and $-q$, each of mass $m$, separated by distance $d$. It starts from rest with $\vec p$ along $\hat i$. A uniform field $E\hat j$ is switched on, then switched off when $\vec p$ makes angle $\theta_f$ with $\hat i$. Select the correct statements.
+
+- [ ] The centre of mass accelerates along $\hat j$ while the field is on.
+- [x] If $\omega_f=\sqrt{2qE/(md)}$, then $\theta_f=\pi/6$.
+- [ ] At $\theta_f=\pi/3$, the kinetic-energy gain is $2\sqrt3qEd$.
+- [x] If the field is switched off at $\theta_f=\pi/4$, the dipole continues rotating with constant angular velocity.
+
+---
+
+The net force on the two charges is zero, so the centre of mass does not accelerate. The torque is $\tau=qdE\cos\theta$; the work from $0$ to $\theta_f$ is $qdE\sin\theta_f$. With $I=md^2/2$,
+$
+\frac12I\omega_f^2=qdE\sin\theta_f.
+$
+The stated angular speed gives $\sin\theta_f=1/2$, hence $\theta_f=\pi/6$. At $\pi/3$, the kinetic-energy gain is $\sqrt3qdE/2$, not the value in C. After switch-off, torque is zero and angular speed remains constant. Correct: **B, D**.
+</Quiz>
+
+<Quiz id="ecf-adv-pyq-2025-p2-q02" title="JEE Advanced 2025 · Paper 2 · Q2">
+**Verified PYQ · coaxial cylinders and electric flux · single correct**
+
+Two long coaxial conducting cylinders have radii $\sqrt2R$ and $2R$. The inner cylinder carries charge $Q$ and the outer cylinder is grounded. The annular region is filled with dielectric $\kappa=5$. A rectangular plane of length $\ell$, parallel to the axes and at perpendicular distance $R$ from the common axis, cuts the dielectric region. Neglect edge effects. Find the electric flux through the part of the plane in the dielectric.
+
+- [ ] $Q/(30\varepsilon_0)$
+- [ ] $Q/(15\varepsilon_0)$
+- [x] $Q/(60\varepsilon_0)$
+- [ ] $Q/(120\varepsilon_0)$
+
+---
+
+In the dielectric,
+$
+E(r)=\frac{Q}{2\pi\kappa\varepsilon_0\ell r}.
+$
+For the plane $x=R$, $r^2=R^2+y^2$. It intersects the annulus only for $R<|y|<\sqrt3R$. The normal field component is $E_x=E(R/r)$, so
+$
+\begin{aligned}
+\Phi&=2\int_R^{\sqrt3R}
+\frac{QR}{2\pi\kappa\varepsilon_0(R^2+y^2)}\,dy\\
+&=\frac{Q}{\pi\kappa\varepsilon_0}
+\left[\tan^{-1}\frac yR\right]_R^{\sqrt3R}\\
+&=\frac{Q}{5\pi\varepsilon_0}
+\left(\frac\pi3-\frac\pi4\right)
+&=\boxed{\frac{Q}{60\varepsilon_0}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="ecf-adv-pyq-2024-p1-q03" title="JEE Advanced 2024 · Paper 1 · Q3">
+**Verified PYQ · charged beads on a circular hoop · single correct**
+
+Two beads, each of charge $q$ and mass $m$, lie on a horizontal frictionless non-conducting circular hoop of radius $R$. One bead is fixed to the hoop; the other can move along it. Find the square of the angular frequency of small oscillations about equilibrium.
+
+- [ ] $\dfrac{q^2}{4\pi\varepsilon_0mR^3}$
+- [x] $\dfrac{q^2}{32\pi\varepsilon_0mR^3}$
+- [ ] $\dfrac{q^2}{8\pi\varepsilon_0mR^3}$
+- [ ] $\dfrac{q^2}{16\pi\varepsilon_0mR^3}$
+
+---
+
+At equilibrium the beads are diametrically opposite. Let the moving bead's small angular displacement from this position be $\phi$. Their separation is $2R\cos(\phi/2)$, so
+$
+U=\frac{kq^2}{2R\cos(\phi/2)} \quad \approx\frac{kq^2}{2R}+\frac{kq^2}{16R}\phi^2.
+$
+The moving bead has kinetic energy $\frac12mR^2\dot\phi^2$. Comparing the quadratic potential term with $\frac12mR^2\omega^2\phi^2$ gives
+$
+\omega^2=\frac{kq^2}{8mR^3} \quad =\boxed{\frac{q^2}{32\pi\varepsilon_0mR^3}}.
+$
+</Quiz>
+
+
+<Quiz id="ecf-adv-pyq-2022-p1-q13" title="JEE Advanced 2022 · Paper 1 · Q13">
+**Verified PYQ · six charges around a regular hexagon · multiple correct**
+
+Six charges occupy the six positions around a regular hexagon of side $a$: five carry $q$ and the remaining one carries $x$. The perpendicular from each charge to its nearest side passes through the centre and is bisected by that side. Which statements are correct?
+
+- [x] If $x=q$, the electric field at the centre is zero.
+- [x] If $x=-q$, the field magnitude is $\dfrac{q}{6\pi\varepsilon_0a^2}$.
+- [x] If $x=2q$, the potential at the centre is $\dfrac{7q}{4\sqrt3\pi\varepsilon_0a}$.
+- [ ] If $x=-3q$, the potential at the centre is $-\dfrac{3q}{4\sqrt3\pi\varepsilon_0a}$.
+
+---
+
+For $x=q$, symmetry makes the net field zero. Changing one charge from $q$ to $-q$ is equivalent to adding $-2q$ at that location; its distance from the centre is $\sqrt3a$, giving
+$
+E=\frac1{4\pi\varepsilon_0}\frac{2q}{3a^2} \quad =\frac{q}{6\pi\varepsilon_0a^2}.
+$
+Each charge is at distance $\sqrt3a$ from the centre, so for $x=2q$,
+$
+V=\frac1{4\pi\varepsilon_0}\frac{7q}{\sqrt3a} \quad =\frac{7q}{4\sqrt3\pi\varepsilon_0a}.
+$
+For $x=-3q$, the total charge is $2q$, giving $V=q/(2\sqrt3\pi\varepsilon_0a)$, not option D. Correct: **A, B, C**.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2022 · Paper 2 · Q6 — numerical response</summary>
+
+**Verified PYQ · flux through a conical surface**
+
+A point charge $q$ is at the centre of the common circular base of a hemisphere and an inverted cone. The hemisphere and cone together form a closed surface; the cone has base radius equal to the hemisphere radius. If the flux through the conical curved surface is $nq/(6\varepsilon_0)$, find $n$.
+
+**Answer: $3$**
+
+The hemisphere subtends half the full solid angle, so its flux is
+$
+\Phi_H=\frac{q}{2\varepsilon_0}.
+$
+The total closed-surface flux is $q/\varepsilon_0$. Therefore
+$
+\Phi_C=\frac{q}{\varepsilon_0}-\frac{q}{2\varepsilon_0} \quad =\frac{q}{2\varepsilon_0} \quad =\frac{3q}{6\varepsilon_0}.
+$
+Thus $\boxed{n=3}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2020 · Paper 1 · Q18 — numerical response</summary>
+
+**Verified PYQ · non-uniformly charged disc and enclosed flux**
+
+A disc of radius $R$ has surface charge density $\sigma(r)=\sigma_0(1-r/R)$. A large sphere encloses the entire disc and has flux $\Phi_0$. A concentric sphere of radius $R/4$ has flux $\Phi$. Find $\Phi_0/\Phi$.
+
+**Answer: $32/5$**
+
+By Gauss's law, flux is proportional to enclosed charge. The total charge is
+$
+Q_0=2\pi\sigma_0\int_0^Rr\left(1-\frac rR\right)dr \quad =\frac{\pi\sigma_0R^2}{3}.
+$
+The smaller sphere encloses the disc portion of radius $R/4$:
+$
+Q=2\pi\sigma_0\int_0^{R/4}r\left(1-\frac rR\right)dr \quad =\frac{5\pi\sigma_0R^2}{96}.
+$
+Hence
+$
+\frac{\Phi_0}{\Phi}=\frac{Q_0}{Q} \quad =\boxed{\frac{32}{5}}.
+$
+</details>
+
+
+<Quiz id="ecf-adv-pyq-2022-p2-q09" title="JEE Advanced 2022 · Paper 2 · Q9">
+**Verified PYQ · radially varying volume charge density · multiple correct**
+
+A spherical region A of radius $r_A=1$ has volume charge density $\rho_A=kr$. The surrounding spherical shell B, from $r=1$ to outer radius $r_B$, has density $\rho_B=2k/r$, with $k>0$. Which statements are correct?
+
+- [ ] If $r_B=\sqrt{3/2}$, the electric field is zero everywhere outside B.
+- [x] If $r_B=3/2$, the potential just outside B is $k/\varepsilon_0$.
+- [ ] If $r_B=2$, the total charge is $15\pi k$.
+- [ ] If $r_B=5/2$, the electric-field magnitude just outside B is $13\pi k/\varepsilon_0$.
+
+---
+
+The inner-region charge is
+$
+Q_A=4\pi\int_0^1kr^3dr=\pi k.
+$
+For the shell,
+$
+Q_B=4\pi\int_1^{r_B}\frac{2k}{r}r^2dr \quad =4\pi k(r_B^2-1).
+$
+For $r_B=3/2$, $Q=\pi k+5\pi k=6\pi k$, so
+$
+V=\frac{1}{4\pi\varepsilon_0}\frac{6\pi k}{3/2} \quad =\frac{k}{\varepsilon_0}.
+$
+For A, $r_B^2=3/2$ gives $Q=3\pi k\ne0$. For C, $r_B=2$ gives $Q=13\pi k$, not $15\pi k$. For D, $r_B=5/2$ gives $E=Q/(4\pi\varepsilon_0r_B^2)=22k/(25\varepsilon_0)$, not the stated value. Correct: **B only**.
+
+Source: [JEE Advanced 2022 · Paper 2 · Q9](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/).
+</Quiz>
+
+
+<Quiz id="ecf-adv-pyq-2025-p1-q14" title="JEE Advanced 2025 · Paper 1 · Q14">
+**Verified PYQ · resultant field of two dipoles · matching**
+
+Two ideal dipoles, each of moment magnitude $p$, are separated by $2r$ along the x-axis; X is their midpoint. Match each configuration to its resultant field at X.
+
+- **P:** both dipole moments point upward, $+\hat j$.
+- **Q:** left moment $+\hat j$, right moment $-\hat j$.
+- **R:** left moment $+\hat j$, right moment $+\hat i$.
+- **S:** both moments point right, $+\hat i$.
+
+List-II:
+
+1. $\vec E=0$
+2. $\vec E=-\dfrac{p}{2\pi\varepsilon_0r^3}\hat j$
+3. $\vec E=-\dfrac{p}{4\pi\varepsilon_0r^3}(\hat i-\hat j)$
+4. $\vec E=\dfrac{p}{4\pi\varepsilon_0r^3}(2\hat i-\hat j)$
+5. $\vec E=\dfrac{p}{\pi\varepsilon_0r^3}\hat i$
+
+- [ ] P→3, Q→1, R→2, S→4
+- [ ] P→4, Q→5, R→3, S→1
+- [x] P→2, Q→1, R→4, S→5
+- [ ] P→2, Q→1, R→3, S→5
+
+---
+
+At X, each dipole is observed at distance $r$. An equatorial dipole contributes magnitude $kp/r^3$ opposite to its moment; an axial dipole contributes $2kp/r^3$ along its moment. Therefore:
+- P: two equal downward equatorial fields → option 2.
+- Q: equal and opposite equatorial fields → zero.
+- R: $2kp/r^3\,\hat i-kp/r^3\,\hat j$ → option 4.
+- S: two axial fields $2kp/r^3\,\hat i$ → option 5.
+
+Source: [JEE Advanced 2025 · Paper 1 · Physics Q14](https://jeeneetai.com/pyq/jee-advanced-2025-paper-1/4828-list-i-shows-four-configurations-each-consisting-of).
+</Quiz>
+
+<Quiz id="ecf-adv-pyq-2024-p2-q05" title="JEE Advanced 2024 · Paper 2 · Q5">
+**Verified PYQ · dipole near a charged spherical shell · multiple correct**
+
+A small dipole of moment $p_0$ and moment of inertia $I$ is held at distance $r$ from the centre of a spherical shell of radius $R$, uniformly charged with surface density $\sigma$. It is free to rotate about its centre and is initially at a small angular displacement from stable equilibrium. Which statements are correct?
+
+- [ ] It undergoes small oscillations for every finite $r$.
+- [x] It undergoes small oscillations for every finite $r>R$.
+- [ ] At $r=2R$, $\omega=\sqrt{\dfrac{2\sigma p_0}{\varepsilon_0I}}$.
+- [x] At $r=10R$, $\omega=\sqrt{\dfrac{\sigma p_0}{100\varepsilon_0I}}$.
+
+---
+
+Inside a uniformly charged spherical shell, $E=0$, so there is no restoring torque; A is false. Outside,
+$
+E(r)=\frac{Q}{4\pi\varepsilon_0r^2} \quad =\frac{\sigma R^2}{\varepsilon_0r^2}.
+$
+The small-oscillation frequency is $\omega=\sqrt{p_0E/I}$. At $r=2R$, this gives $\omega=\sqrt{\sigma p_0/(4\varepsilon_0I)}$, not C. At $r=10R$ it gives the value in D. Correct: **B, D**.
+
+Source: [JEE Advanced 2024 · Paper 2 · Physics Q5](https://www.jee-advanced.com/2024-P2.html); [official 2024 Paper 2](https://jeeadv.ac.in/documents/JEEAdv2024_Paper2_English.pdf).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2024 · Paper 2 · Physics Q10 — numerical response</summary>
+
+**Verified PYQ · flux through the curved surface of a cylinder**
+
+A charge is at the centre P of a cylindrical Gaussian surface. The circular edges subtend half-angle $\theta$ at P. When $\theta=30^\circ$, the flux through the curved surface is $\Phi$. When $\theta=60^\circ$, it is $\Phi/\sqrt n$. Find $n$.
+
+**Answer: $3$**
+
+The two end faces together subtend solid angle $4\pi(1-\cos\theta)$, so the curved surface subtends $4\pi\cos\theta$. Hence
+$
+\Phi_\theta=\frac{q}{\varepsilon_0}\cos\theta.
+$
+Therefore
+$
+\frac{\Phi_{60^\circ}}{\Phi_{30^\circ}} \quad =\frac{\cos60^\circ}{\cos30^\circ} \quad =\frac1{\sqrt3} \quad =\frac1{\sqrt n},
+$
+giving $\boxed{n=3}$.
+
+Source: [JEE Advanced 2024 · Paper 2 · Physics Q10](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point).
+</details>
+
+
+## Charge configurations and Coulomb interaction — Practice
 
 <Quiz id="ecf-adv-01" title="Equilibrium of a third charge">
 Two identical positive charges $+Q$ are fixed at $x=-a$ and $x=+a$. A charge $q$ is placed at the origin. Which statements are correct?
@@ -68,7 +321,7 @@ Four equal positive charges are fixed at the vertices of a square. The net elect
 Opposite vertices give equal and opposite field vectors at the centre. The two diagonal pairs cancel independently.
 </Quiz>
 
-## Field lines and dipoles
+## Field lines and dipoles — Practice
 
 <ThemeSvg svg={fieldLinesSvg} />
 
@@ -143,7 +396,7 @@ $
 $
 </Quiz>
 
-## Flux and Gaussian surfaces
+## Flux and Gaussian surfaces — Practice
 
 <Quiz id="ecf-adv-10" title="Charge at a cube vertex">
 A point charge $q$ is placed at a vertex of a cube. The net flux through the three faces not meeting at that vertex is:
@@ -210,7 +463,7 @@ A thin spherical shell of radius $R$ carries total charge $Q$. At an interior po
 For a uniformly charged spherical shell, spherical symmetry and Gauss's law give zero field everywhere inside the shell.
 </Quiz>
 
-## Integrated reasoning
+## Integrated reasoning — Practice
 
 <Quiz id="ecf-adv-15" title="Field and potential at a symmetry point">
 Two equal positive charges are fixed at equal distances from O. At O:
@@ -299,4 +552,4 @@ $
 
 <QuizResults />
 
-Native results require the complete correct set for multi-select questions. They do not emulate JEE Advanced's section-specific partial-marking rules.
+The 20 items under the Practice headings are independently authored JEE Advanced-level questions. Dated questions above are paraphrased from the cited official papers. Native results require the complete correct set for multi-select questions and do not emulate JEE Advanced's section-specific partial-marking rules.

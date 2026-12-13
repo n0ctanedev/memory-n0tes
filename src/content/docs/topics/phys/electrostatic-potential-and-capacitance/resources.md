@@ -37,7 +37,16 @@ The Boards Questions page contains two paraphrased CHSE PYQs—2024(A), Set B, G
 - [NEET UG official portal](https://neet.nta.nic.in/) — latest published syllabus checked was 2026; recheck when the 2027 syllabus is released.
 - NEET UG 2024, booklet T3 Physics Q16, Q33 and Q40 are paraphrased PYQs. The printed booklet/question identity was checked against a third-party hosted scan; solution cross-checks were made against the Aakash answer/solution material. This is **not** represented as an official NTA final-key citation. Use the official NEET portal for exam notices and syllabus.
 
-All other questions in the JEE Main, JEE Advanced and NEET banks are original Practice questions, not historical exam questions.
+## JEE Main / JEE Advanced PYQ research and provenance
+
+- [Accelerate Physics — Electrostatic Potential and Capacitance JEE Main PYQs](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) — chapter-wise locator for 2021–2026 with shift, question number, answers and solution checks. April 2025/2026 entries are cross-checked against public NTA papers and final keys; January-session records are marked as third-party paper records, not as publicly paper-verified NTA questions.
+- [JEE Prep Master — Capacitance JEE Main PYQs](https://jeeprepmaster.com/jee-main-pyq/physics/capacitance/) — 2024–2026 capacitance question locator with individual records; used to discover additional question identities and verify calculations, not as an official NTA archive.
+- [JEE Prep Master — Electrostatics JEE Main PYQs](https://jeeprepmaster.com/jee-main-pyq/physics/electrostatics/) — broader cross-chapter locator for potential, conductor and electrostatic-energy questions.
+- [PreviousYearQuestions — JEE Advanced Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/) — 37-question locator covering 22 official papers from 2016–2026. Potential, capacitance, dielectric and conductor questions were assigned to this chapter; dipole, Coulomb and Gauss-law questions remain in Electric Charges and Fields.
+- [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative papers and keys. Cross-checks include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), the [2025 official solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and official 2024/2023 paper records.
+- [JEE Advanced 2024 Paper 1 revised solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Qs%20%26%20Ans_JEE%20%28Advanced%29-2024_Paper-1_Revised.pdf) and [JEE Advanced 2023 Paper 1 Physics solutions](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2023/solutions/cbt/paper-1/physics-v2.pdf) were used as independent working checks; official papers and final keys remain the provenance authority.
+
+The JEE Main bank distinguishes publicly paper-verified April 2024–2026 questions from any January-session third-party records. JEE Advanced items are paraphrased from official papers, with original response formats preserved where supported. The remaining Practice section is separate; no publisher sample or independently authored item is labelled as a PYQ.
 
 ## Diagram and visual-question audit
 
