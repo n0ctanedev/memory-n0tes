@@ -90,6 +90,80 @@ $
 </Quiz>
 
 
+<Quiz id="ecf-adv-pyq-2022-p1-q13" title="JEE Advanced 2022 · Paper 1 · Q13">
+**Verified PYQ · six charges around a regular hexagon · multiple correct**
+
+Six charges occupy the six positions around a regular hexagon of side $a$: five carry $q$ and the remaining one carries $x$. The perpendicular from each charge to its nearest side passes through the centre and is bisected by that side. Which statements are correct?
+
+- [x] If $x=q$, the electric field at the centre is zero.
+- [x] If $x=-q$, the field magnitude is $\dfrac{q}{6\pi\varepsilon_0a^2}$.
+- [x] If $x=2q$, the potential at the centre is $\dfrac{7q}{4\sqrt3\pi\varepsilon_0a}$.
+- [ ] If $x=-3q$, the potential at the centre is $-\dfrac{3q}{4\sqrt3\pi\varepsilon_0a}$.
+
+---
+
+For $x=q$, symmetry makes the net field zero. Changing one charge from $q$ to $-q$ is equivalent to adding $-2q$ at that location; its distance from the centre is $\sqrt3a$, giving
+$
+E=\frac1{4\pi\varepsilon_0}\frac{2q}{3a^2}
+=\frac{q}{6\pi\varepsilon_0a^2}.
+$
+Each charge is at distance $a/\sqrt3$ from the centre, so for $x=2q$,
+$
+V=\frac1{4\pi\varepsilon_0}\frac{7q}{a/\sqrt3}
+=\frac{7q}{4\sqrt3\pi\varepsilon_0a}.
+$
+For $x=-3q$, the total charge is $2q$, giving $V=q/(2\sqrt3\pi\varepsilon_0a)$, not option D. Correct: **A, B, C**.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2022 · Paper 2 · Q6 — numerical response</summary>
+
+**Verified PYQ · flux through a conical surface**
+
+A point charge $q$ lies at the common centre of a hemisphere and an inverted cone. The hemisphere and cone together form a closed surface; the cone has base radius equal to the hemisphere radius. If the flux through the conical curved surface is $nq/(6\varepsilon_0)$, find $n$.
+
+**Answer: $3$**
+
+The hemisphere subtends half the full solid angle, so its flux is
+$
+\Phi_H=\frac{q}{2\varepsilon_0}.
+$
+The total closed-surface flux is $q/\varepsilon_0$. Therefore
+$
+\Phi_C=\frac{q}{\varepsilon_0}-\frac{q}{2\varepsilon_0}
+=\frac{q}{2\varepsilon_0}
+=\frac{3q}{6\varepsilon_0}.
+$
+Thus $\boxed{n=3}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2020 · Paper 1 · Q18 — numerical response</summary>
+
+**Verified PYQ · non-uniformly charged disc and enclosed flux**
+
+A disc of radius $R$ has surface charge density $\sigma(r)=\sigma_0(1-r/R)$. A large sphere encloses the entire disc and has flux $\Phi_0$. A concentric sphere of radius $R/4$ has flux $\Phi$. Find $\Phi_0/\Phi$.
+
+**Answer: $32/5$**
+
+By Gauss's law, flux is proportional to enclosed charge. The total charge is
+$
+Q_0=2\pi\sigma_0\int_0^Rr\left(1-\frac rR\right)dr
+=\frac{\pi\sigma_0R^2}{3}.
+$
+The smaller sphere encloses the disc portion of radius $R/4$:
+$
+Q=2\pi\sigma_0\int_0^{R/4}r\left(1-\frac rR\right)dr
+=\frac{5\pi\sigma_0R^2}{96}.
+$
+Hence
+$
+\frac{\Phi_0}{\Phi}=\frac{Q_0}{Q}
+=\boxed{\frac{32}{5}}.
+$
+</details>
+
+
 ## Charge configurations and Coulomb interaction
 
 <Quiz id="ecf-adv-01" title="Equilibrium of a third charge">
