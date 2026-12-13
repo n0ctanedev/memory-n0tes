@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 410" role="img" aria-labelledby="title desc">
+<rect width="100%" height="100%" fill="var(--n0ct-base)" opacity="0.04"/>
+
 <title id="title">Closed surface made from a hemisphere and inverted cone</title>
 <desc id="desc">A hemisphere and an inverted cone share a circular base of radius R. A point charge q is at the centre of the common base; the cone height is h.</desc>
-<g stroke="currentColor" fill="none" stroke-width="2.5">
+<g stroke="var(--n0ct-text-primary)" fill="none" stroke-width="2.5">
 <path d="M105 152A125 45 0 0 1 355 152" />
 <path d="M105 152A125 45 0 0 0 355 152" stroke-dasharray="5 5" opacity=".65"/>
 <path d="M105 152L230 365L355 152"/>
@@ -10,9 +12,9 @@
 <path d="M230 152L320 120" marker-end="url(#a)"/>
 <path d="M76 152V365M68 152H84M68 365H84"/>
 </g>
-<defs><marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="currentColor"/></marker></defs>
-<circle cx="230" cy="152" r="4.5" fill="currentColor"/>
-<g fill="currentColor" font-family="sans-serif" font-size="18">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="var(--n0ct-text-primary)"/></marker></defs>
+<circle cx="230" cy="152" r="4.5" fill="var(--n0ct-text-primary)"/>
+<g fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="18">
 <text x="241" y="146">q</text><text x="285" y="129">R</text><text x="53" y="265">h</text><text x="230" y="35" text-anchor="middle">hemisphere</text><text x="230" y="395" text-anchor="middle">inverted cone</text>
 </g>
 </svg>
