@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 430" role="img" aria-labelledby="title desc">
+<title id="title">Point charge at the centre of a cylindrical region</title>
+<desc id="desc">A point charge P lies at the centre of a cylinder. Dashed lines from P to the upper rim and lower rim mark equal half-angles theta to the cylinder axis; flux is considered through the curved surface.</desc>
+<g stroke="currentColor" stroke-width="2.2" fill="none">
+<ellipse cx="250" cy="105" rx="115" ry="33"/>
+<path d="M135 105V320M365 105V320"/>
+<path d="M135 320A115 33 0 0 0 365 320"/>
+<path d="M135 320A115 33 0 0 1 365 320" stroke-dasharray="5 5" opacity=".5"/>
+<path d="M250 35V386" stroke-dasharray="6 5" opacity=".75"/>
+<path d="M250 190L135 105M250 190L365 105M250 190L365 320" stroke-dasharray="6 4"/>
+<path d="M250 190V105M250 190V320" stroke-dasharray="5 4"/>
+<path d="M250 153A37 37 0 0 0 224 164M250 227A37 37 0 0 1 276 216"/>
+</g>
+<circle cx="250" cy="190" r="5" fill="currentColor"/>
+<g fill="currentColor" font-family="sans-serif" font-size="18">
+<text x="263" y="196">P</text><text x="270" y="157">θ</text><text x="270" y="235">θ</text><text x="250" y="18" text-anchor="middle">axis</text><text x="250" y="410" text-anchor="middle">curved cylindrical surface</text>
+</g>
+</svg>
