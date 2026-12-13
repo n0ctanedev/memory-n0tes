@@ -1,23 +1,26 @@
 ---
 title: "Electrochemistry — NEET"
-description: "Electrochemistry interactive practice questions with worked explanations."
+description: "NEET Electrochemistry paper-record questions with independently checked answers and source provenance"
 sidebar:
   label: "NEET"
   order: 9
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Electrochemistry — NEET
 
-20 distinct questions · verified NEET 2025 and NEET 2026 Re-NEET PYQs plus syllabus-matched practice. Corrosion is excluded from the cited NEET 2026 unit.
+**Scope:** NEET UG 2026 Chemistry Unit 7: redox, electrolytic and metallic conduction, conductance, molar conductivity, Kohlrausch’s law, galvanic/electrolytic cells, electrode potentials, Nernst equation, cell EMF, Gibbs energy, dry cells, lead accumulators and fuel cells. Corrosion is not listed in the 2026 unit and is not tested here.
 
-## A · Verified NEET PYQs
+**64 distinct question stems · 2006–2026.** Items are adapted from third-party chapter-wise paper records; the original official paper booklet has not been independently inspected for each item. Answers are independently recomputed. The detailed source and key-status audit is in chapter Resources.
 
-<Quiz id="chem-electrochem-neet-01" title="NEET 2026 Re-NEET · 21 June · Q67" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · NEET UG 2026 Re-Examination · 21 June · Q67.**
+## Third-party paper records — not independently verified against the official booklet
 
-At 298 K, $E^\circ(\ce{Fe^{3+}/Fe})=-0.04$ V and $E^\circ(\ce{Fe^{2+}/Fe})=-0.44$ V. Calculate $E^\circ$ for $\ce{Fe^{3+}+e- -> Fe^{2+}}$.
+<Quiz id="chem-ec-neet-2026-re-67" title="NEET 2026 Re-NEET · Q67 · Fe³⁺/Fe²⁺ potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+At 298 K, E°(Fe³⁺/Fe) = −0.04 V and E°(Fe²⁺/Fe) = −0.44 V. Find E° for Fe³⁺ + e⁻ → Fe²⁺.
 
 - [ ] +0.92 V
 - [ ] +0.40 V
@@ -26,28 +29,58 @@ At 298 K, $E^\circ(\ce{Fe^{3+}/Fe})=-0.04$ V and $E^\circ(\ce{Fe^{2+}/Fe})=-0.44
 
 ---
 
-Combine Gibbs energies for the 3-electron and 2-electron reductions: $E^\circ=(3(-0.04)-2(-0.44))=+0.76$ V. NTA final-key locator: [NEET Electrochemistry PYQs](https://www.turron.in/neet/pyq/chemistry/electrochemistry).
+Combine standard Gibbs energies: E° = 3(−0.04) − 2(−0.44) = +0.76 V.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-02" title="NEET 2026 Re-NEET · 21 June · Q70" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · NEET UG 2026 Re-Examination · 21 June · Q70.**
+<Quiz id="chem-ec-neet-2026-re-70" title="NEET 2026 Re-NEET · Q70 · Limiting ionic conductivity" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-For a strong 1:1 electrolyte XY, the slope of $\Lambda_m$ against $\sqrt c$ is −90.0 S cm$^2$ mol$^{-1.5}$ at 298 K. At 0.01 M, $\Lambda_m=145.0$ S cm$^2$ mol$^{-1}$. If $\lambda_X^\circ=74.0$ S cm$^2$ mol$^{-1}$, find $\lambda_Y^\circ$.
+For a strong 1:1 electrolyte XY, the slope of Λm versus √c is −90.0 S cm² mol⁻¹·⁵ at 298 K. At c = 0.01 M, Λm = 145.0 S cm² mol⁻¹. If λ°X = 74.0 S cm² mol⁻¹, find λ°Y.
 
 - [ ] 76.0
 - [x] 80.0
 - [ ] 100.0
-- [ ] 90.0 S cm$^2$ mol$^{-1}$
+- [ ] 90.0 S cm² mol⁻¹
 
 ---
 
-For a strong electrolyte, $\Lambda_m=\Lambda_m^\circ-A\sqrt c$. Here $\Lambda_m^\circ=145+90(0.1)=154$. Thus $\lambda_Y^\circ=154-74=80.0$ S cm² mol⁻¹. NTA final-key locator: [NEET Electrochemistry PYQs](https://www.turron.in/neet/pyq/chemistry/electrochemistry).
+Λ°m = Λm + 90√0.01 = 145 + 9 = 154. Hence λ°Y = 154 − 74 = 80.0 S cm² mol⁻¹.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-03" title="NEET 2025 · Q69" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · NEET UG 2025 · Q69.**
+<Quiz id="chem-ec-neet-2026-55" title="NEET 2026 · Q55 · Hydrogen half-cell EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-The molar conductivity of a 0.050 M monobasic weak acid is 90 S cm$^2$ mol$^{-1}$. Given $\lambda_+^\circ=349.6$ and $\lambda_-^\circ=50.4$ S cm$^2$ mol$^{-1}$, find its degree of dissociation.
+For Pt | H₂(g, 2 atm) | HCl(aq, 0.02 M), E°H₂/H⁺ = 0 V at 298 K. Use 2.303RT/F = 0.059 V and log 2 = 0.3010. Find the half-cell potential.
+
+- [ ] +0.109 V
+- [ ] +0.035 V
+- [ ] −0.035 V
+- [x] −0.109 V
+
+---
+
+For H₂ → 2H⁺ + 2e⁻, E = −(0.059/2) log(pH₂/[H⁺]²) = −0.0295 log(2/0.0004) ≈ −0.109 V.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2026-73" title="NEET 2026 · Q73 · Copper electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+A CuSO₄ solution is electrolysed for 10 min at 1.5 A. Find the mass of Cu deposited. M(Cu) = 63 g mol⁻¹; F = 96487 C mol⁻¹.
+
+- [ ] 2.4036 g
+- [ ] 1.7018 g
+- [ ] 0.5876 g
+- [x] 0.2938 g
+
+---
+
+m = ItM/(nF) = (1.5 × 600 × 63)/(2 × 96487) = 0.2938 g.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2025-69" title="NEET 2025 · Q69 · Weak-acid dissociation" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+A 0.050 M monobasic weak acid has Λm = 90 S cm² mol⁻¹. Given λ°+ = 349.6 and λ°− = 50.4 S cm² mol⁻¹, find its degree of dissociation.
 
 - [x] 0.225
 - [ ] 0.215
@@ -56,270 +89,914 @@ The molar conductivity of a 0.050 M monobasic weak acid is 90 S cm$^2$ mol$^{-1}
 
 ---
 
-$\Lambda_m^\circ=349.6+50.4=400.0$. Therefore $\alpha=\Lambda_m/\Lambda_m^\circ=90/400=0.225$. NTA final-key locator: [NEET Electrochemistry PYQs](https://www.turron.in/neet/pyq/chemistry/electrochemistry).
+Λ°m = 349.6 + 50.4 = 400.0. Thus α = Λm/Λ°m = 90/400 = 0.225.
 </Quiz>
 
-## B · Cells and electrode potentials
+<Quiz id="chem-ec-neet-2024-65" title="NEET 2024 · Q65 · Faraday-law matching" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-<Quiz id="chem-electrochem-neet-04" title="Anode and cathode" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+Match each conversion with the charge required:
 
-In a galvanic cell, oxidation takes place at the:
+I. 1 mol H₂O converted to O₂  
+II. 1 mol MnO₄⁻ converted to Mn²⁺  
+III. 1.5 mol Ca deposited from molten CaCl₂  
+IV. 1 mol FeO oxidised to Fe₂O₃
 
-- [ ] Cathode
-- [x] Anode
-- [ ] Salt bridge
-- [ ] Both electrodes equally
+a. 3 F · b. 2 F · c. 1 F · d. 5 F
+
+- [ ] I–b, II–c, III–a, IV–d
+- [ ] I–c, II–d, III–b, IV–a
+- [x] I–b, II–d, III–a, IV–c
+- [ ] I–c, II–d, III–a, IV–b
 
 ---
 
-Oxidation always occurs at the anode. In a galvanic cell the anode is negative because it releases electrons.
+The electron requirements are 2 F per mol H₂O, 5 F per mol MnO₄⁻, 3 F for 1.5 mol Ca²⁺, and 1 F per mol Fe²⁺ oxidised to Fe³⁺.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-05" title="Standard EMF" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-neet-2024-99" title="NEET 2024 · Q99 · Copper deposition" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-If the standard reduction potentials of cathode and anode are +0.80 V and −0.76 V, respectively, the standard EMF is:
+A current of 9.6487 A passes through CuSO₄ solution for 100 s. Find the mass of copper deposited. M(Cu) = 63 g mol⁻¹; F = 96487 C mol⁻¹.
 
-- [ ] 0.04 V
-- [ ] 0.76 V
-- [x] 1.56 V
-- [ ] −1.56 V
+- [ ] 31.5 g
+- [ ] 0.0315 g
+- [ ] 3.15 g
+- [x] 0.315 g
 
 ---
 
-$E^\circ_{cell}=0.80-(-0.76)=1.56$ V.
+Q = It = 964.87 C = 0.010 F. Since Cu²⁺ + 2e⁻ → Cu, deposited Cu = 0.005 mol = 0.315 g.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-06" title="Salt bridge" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-neet-2023-manipur-74" title="NEET 2023 Manipur · Q74 · Cell potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-Which ion migration occurs towards the anode compartment of a working galvanic cell?
+Given E°(Fe²⁺/Fe) = −0.44 V and E°(Cr₂O₇²⁻/Cr³⁺) = +1.33 V in acidic medium, calculate the standard cell potential for the spontaneous cell reaction.
 
-- [ ] Cations from the salt bridge
-- [x] Anions from the salt bridge
-- [ ] Electrons from the salt bridge
-- [ ] No ions move
+- [ ] +0.01 V
+- [ ] +0.89 V
+- [x] +1.77 V
+- [ ] +2.65 V
 
 ---
 
-Oxidation at the anode produces cations in solution, so anions from the salt bridge migrate into the anode compartment to maintain neutrality.
+Dichromate is reduced at the cathode and Fe is oxidised at the anode. E°cell = 1.33 − (−0.44) = 1.77 V.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-07" title="SHE reference" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-neet-2023-52" title="NEET 2023 · Q52 · Cell constant" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-The standard electrode potential of the standard hydrogen electrode is:
+A centimolar KCl solution has conductivity 0.0210 Ω⁻¹ cm⁻¹. Its resistance in a conductivity cell is 60 Ω. Find the cell constant.
 
-- [x] 0.00 V
-- [ ] +1.00 V
-- [ ] −0.76 V
-- [ ] +0.34 V
+- [ ] 3.28 cm⁻¹
+- [x] 1.26 cm⁻¹
+- [ ] 3.34 cm⁻¹
+- [ ] 1.34 cm⁻¹
 
 ---
 
-The standard hydrogen electrode is assigned zero potential by convention.
+κ = cell constant/R, so cell constant = κR = 0.0210 × 60 = 1.26 cm⁻¹.
 </Quiz>
 
-## C · Nernst equation and thermodynamics
+<Quiz id="chem-ec-neet-2023-64" title="NEET 2023 · Q64 · Gibbs energy and EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-<Quiz id="chem-electrochem-neet-08" title="Nernst equation" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+**Assertion:** In ΔrG = −nFEcell, ΔrG depends on n.  
+**Reason:** Ecell is intensive whereas ΔrG is extensive.
 
-At 298 K, the Nernst equation for a reaction involving n electrons is:
-
-- [x] $E=E^\circ-(0.0591/n)\log Q$
-- [ ] $E=E^\circ+(0.0591/n)\log Q$
-- [ ] $E=E^\circ-0.0591n\log Q$
-- [ ] $E=E^\circ+RT\ln Q$
+- [ ] Both true, but reason does not explain assertion
+- [ ] Assertion true, reason false
+- [ ] Assertion false, reason true
+- [x] Both true, and reason explains assertion
 
 ---
 
-The Nernst equation at 298 K uses the negative logarithmic correction and the electron number in the denominator.
+For a fixed cell reaction, scaling its stoichiometric equation scales n and ΔrG, while Ecell remains unchanged. Both statements are true and the reason explains the assertion.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-09" title="Gibbs energy" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-neet-2022-51" title="NEET 2022 · Q51 · Permanganate and oxygen evolution" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-For an electrochemical cell, the relation between Gibbs energy change and EMF is:
+In acid, E°red(MnO₄⁻/Mn²⁺) = +1.510 V and E°red(O₂/H₂O) = +1.223 V. Can permanganate oxidise water to liberate O₂?
 
-- [ ] $\Delta G=nFE$
-- [x] $\Delta G=-nFE$
-- [ ] $\Delta G=-FE/n$
-- [ ] $\Delta G=RT\ln E$
+- [ ] Yes; E°cell = +2.733 V
+- [ ] No; E°cell = −2.733 V
+- [x] Yes; E°cell = +0.287 V
+- [ ] No; E°cell = −0.287 V
 
 ---
 
-The reversible electrical work is $-\Delta G=nFE$, so $\Delta G=-nFE$.
+Permanganate is reduced and water is oxidised. E°cell = 1.510 − 1.223 = +0.287 V, so the reaction is thermodynamically feasible.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-10" title="Cell EMF from concentration" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-neet-2022-85" title="NEET 2022 · Q85 · Displacement feasibility" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
 
-For a cell with $E^\circ=1.10$ V, n=2 and Q=1 at 298 K, its EMF is:
+Given E°red(Cu²⁺/Cu) = +0.34 V, Zn²⁺/Zn = −0.76 V, Fe²⁺/Fe = −0.44 V and Ag⁺/Ag = +0.80 V, which reaction cannot occur spontaneously as written?
 
-- [ ] 0 V
-- [ ] 0.0591 V
+- [ ] FeSO₄(aq) + Zn(s) → ZnSO₄(aq) + Fe(s)
+- [x] 2CuSO₄(aq) + 2Ag(s) → 2Cu(s) + Ag₂SO₄(aq)
+- [ ] CuSO₄(aq) + Zn(s) → ZnSO₄(aq) + Cu(s)
+- [ ] CuSO₄(aq) + Fe(s) → FeSO₄(aq) + Cu(s)
+
+---
+
+For option 2, E°cell = E°red(Cu²⁺/Cu) − E°red(Ag⁺/Ag) = 0.34 − 0.80 = −0.46 V. The reaction is non-spontaneous as written.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2021-52" title="NEET 2021 · Q52 · Kohlrausch’s law" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+At infinite dilution, Λ°m values (S cm² mol⁻¹) are: NaCl = 126.45, HCl = 426.16 and CH₃COONa = 91.0. Find Λ°m(CH₃COOH).
+
+- [x] 390.71
+- [ ] 698.28
+- [ ] 540.48
+- [ ] 201.28 S cm² mol⁻¹
+
+---
+
+Λ°(CH₃COOH) = Λ°(HCl) + Λ°(CH₃COONa) − Λ°(NaCl) = 426.16 + 91.0 − 126.45 = 390.71.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2021-96" title="NEET 2021 · Q96 · Acetic-acid dissociation constant" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+A 0.007 M acetic-acid solution has Λm = 20 S cm² mol⁻¹. Given λ°H⁺ = 350 and λ°CH₃COO⁻ = 50 S cm² mol⁻¹, estimate Ka.
+
+- [ ] 2.50 × 10⁻⁴
+- [x] 1.75 × 10⁻⁵
+- [ ] 2.50 × 10⁻⁵
+- [ ] 1.75 × 10⁻⁴ mol L⁻¹
+
+---
+
+Λ°m = 400; α = 20/400 = 0.05. Ka = cα²/(1 − α) = 0.007(0.05)²/0.95 = 1.84 × 10⁻⁵ mol L⁻¹, nearest listed value 1.75 × 10⁻⁵.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2020-137" title="NEET 2020 · Q137 · Electrolysis of dilute sulphuric acid" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+During electrolysis of dilute H₂SO₄ using inert platinum electrodes, which product forms at the anode?
+
+- [x] Oxygen gas
+- [ ] Hydrogen sulphide
+- [ ] Sulphur dioxide
+- [ ] Hydrogen gas
+
+---
+
+Water is oxidised at the anode: 2H₂O → O₂ + 4H⁺ + 4e⁻. Hydrogen forms at the cathode.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2020-177" title="NEET 2020 · Q177 · Faradays for calcium deposition" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+How many faradays are required to deposit 20 g calcium from molten CaCl₂? M(Ca) = 40 g mol⁻¹.
+
+- [ ] 2 F
+- [ ] 3 F
+- [ ] 4 F
+- [x] 1 F
+
+---
+
+20 g Ca = 0.5 mol. Each Ca²⁺ needs 2 mol electrons, so 0.5 mol Ca needs 1 mol electrons = 1 F.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2019-odisha-58" title="NEET 2019 Odisha · Q58 · Reducing power" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+Given E°red values: Al³⁺/Al = −1.66 V, Ag⁺/Ag = +0.80 V, K⁺/K = −2.93 V and Cr³⁺/Cr = −0.74 V. Arrange the metals in decreasing reducing power.
+
+- [ ] Al > K > Ag > Cr
+- [ ] Ag > Cr > Al > K
+- [x] K > Al > Cr > Ag
+- [ ] K > Al > Ag > Cr
+
+---
+
+A more negative reduction potential means the metal is more readily oxidised and is a stronger reducing agent. Hence K > Al > Cr > Ag.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2019-odisha-69" title="NEET 2019 Odisha · Q69 · Kohlrausch combination" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+Let Λ°m(H₂SO₄) = x, Λ°m(K₂SO₄) = y and Λ°m(CH₃COOK) = z. Express Λ°m(CH₃COOH).
+
+- [x] (x − y)/2 + z
+- [ ] x − y + 2z
+- [ ] x + y + z
+- [ ] x − y + z
+
+---
+
+From ionic contributions: λ°H⁺ = (x − y)/2 + λ°K⁺ and λ°CH₃COO⁻ = z − λ°K⁺. Their sum is (x − y)/2 + z.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2019-54" title="NEET 2019 · Q54 · Equilibrium constant from EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+At 298 K, a one-electron cell reaction has E°cell = 0.59 V. Given 2.303RT/F = 0.059 V, estimate its equilibrium constant.
+
+- [ ] 10⁵
+- [x] 10¹⁰
+- [ ] 10³⁰
+- [ ] 10²
+
+---
+
+At equilibrium, log₁₀K = nE°/0.059 = 0.59/0.059 = 10. Thus K = 10¹⁰.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2019-89" title="NEET 2019 · Q89 · Standard Gibbs energy" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+For 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂, E°cell = 0.24 V. Find ΔrG°. Use F = 96500 C mol⁻¹.
+
+- [ ] −23.16 kJ mol⁻¹
+- [ ] +46.32 kJ mol⁻¹
+- [ ] +23.16 kJ mol⁻¹
+- [x] −46.32 kJ mol⁻¹
+
+---
+
+n = 2. ΔrG° = −nFE° = −2(96500)(0.24) = −46.32 kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2018-62" title="NEET 2018 · Q62 · Disproportionation from a potential diagram" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+A Latimer sequence in acidic medium is:
+
+BrO₄⁻ —1.82 V→ BrO₃⁻ —1.50 V→ HBrO —1.595 V→ Br₂ —1.0652 V→ Br⁻.
+
+Which intermediate is thermodynamically prone to disproportionation?
+
+- [ ] BrO₃⁻
+- [ ] BrO₄⁻
+- [ ] Br₂
+- [x] HBrO
+
+---
+
+An intermediate tends to disproportionate when the potential on its right is greater than that on its left. For HBrO, 1.595 V > 1.50 V.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2017-54" title="NEET 2017 · Q54 · Daniell-cell concentration effect" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+For Zn | ZnSO₄(0.01 M) || CuSO₄(1.0 M) | Cu, let the EMF be E₁. After changing concentrations to ZnSO₄ = 1.0 M and CuSO₄ = 0.01 M, the EMF is E₂. Which relation is correct?
+
+- [ ] E₁ < E₂
+- [x] E₁ > E₂
+- [ ] E₂ = 0 ≠ E₁
+- [ ] E₁ = E₂
+
+---
+
+For Zn + Cu²⁺ → Zn²⁺ + Cu, Q = [Zn²⁺]/[Cu²⁺]. Initially Q = 0.01, giving a positive Nernst correction; after swapping, Q = 100, lowering E. Hence E₁ > E₂.
+</Quiz>
+
+
+
+<Quiz id="chem-ec-neet-2016p2-59" title="NEET 2016 Phase II · Q59 · Electron count in electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+A current of 1 A passes for 60 s. How many electrons reach the cathode? Charge on one electron = 1.60 × 10⁻¹⁹ C.
+
+- [ ] 7.48 × 10²³
+- [ ] 6.0 × 10²³
+- [ ] 6.0 × 10²⁰
+- [x] 3.75 × 10²⁰
+
+---
+
+Q = It = 60 C. Number of electrons = Q/e = 60/(1.60 × 10⁻¹⁹) = 3.75 × 10²⁰.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2016p2-69" title="NEET 2016 Phase II · Q69 / AIPMT 2011 · Q50 · Repeated negative-EMF sign question" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · repeated stem counted once.** [NEET 2016 Phase II locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry) · [AIPMT 2011 locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+If E°cell for a reaction is negative, which signs are correct?
+
+- [ ] ΔG° < 0; Keq < 1
+- [x] ΔG° > 0; Keq < 1
+- [ ] ΔG° > 0; Keq > 1
+- [ ] ΔG° < 0; Keq > 1
+
+---
+
+ΔG° = −nFE°cell, so a negative E° gives positive ΔG°. Also log K = nE°/(0.0591) is negative, hence K < 1.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2016p2-78" title="NEET 2016 Phase II · Q78 · Chlorine electrolysis time" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+How long is required to produce 0.10 mol Cl₂ by electrolysis of molten NaCl at 3 A? Use F = 96500 C mol⁻¹.
+
+- [ ] 330 min
+- [ ] 55 min
+- [x] 110 min
+- [ ] 220 min
+
+---
+
+2Cl⁻ → Cl₂ + 2e⁻. Required charge = 0.20F = 19300 C. Time = Q/I = 19300/3 = 6433 s ≈ 107 min, nearest option 110 min.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2016p2-87" title="NEET 2016 Phase II · Q87 · Molar conductivity" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+A 0.5 mol dm⁻³ AgNO₃ solution has conductivity 5.76 × 10⁻³ S cm⁻¹ at 298 K. Find its molar conductivity.
+
+- [ ] 28.8 S cm² mol⁻¹
+- [ ] 2.88 S cm² mol⁻¹
+- [x] 11.52 S cm² mol⁻¹
+- [ ] 0.086 S cm² mol⁻¹
+
+---
+
+Λm = 1000κ/C = 1000(5.76 × 10⁻³)/0.5 = 11.52 S cm² mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2016p1-60" title="NEET 2016 Phase I · Q60 · Hydrogen pressure for zero potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+At 298 K, what hydrogen pressure makes the potential of a hydrogen electrode zero in pure water? Take [H⁺] = 10⁻⁷ M.
+
+- [ ] 10⁻¹⁰ atm
+- [ ] 10⁻⁴ atm
+- [x] 10⁻¹⁴ atm
+- [ ] 10⁻¹² atm
+
+---
+
+For 2H⁺ + 2e⁻ → H₂, E = −(0.0591/2)log(pH₂/[H⁺]²). Setting E = 0 gives pH₂ = [H⁺]² = 10⁻¹⁴ atm.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2015-retest-88" title="AIPMT 2015 Re-Test · Q88 · Conductivity of aqueous solutions" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+Which aqueous solution is expected to conduct electricity best at comparable concentration?
+
+- [ ] Ammonia
+- [ ] Fructose
+- [ ] Acetic acid
+- [x] Hydrochloric acid
+
+---
+
+HCl is a strong electrolyte and ionises almost completely. Ammonia and acetic acid are weak electrolytes; fructose is a non-electrolyte.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2015-68" title="AIPMT 2015 · Q68 · Fuel cell" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+Which device converts the chemical energy of fuel combustion directly into electrical energy?
+
+- [x] Fuel cell
+- [ ] Electrolytic cell
+- [ ] Dynamo
+- [ ] Ni–Cd storage cell
+
+---
+
+A fuel cell converts the free-energy change of a redox reaction directly into electrical work.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2014-51" title="AIPMT 2014 · Q51 · Silver deposition from oxygen-equivalent charge" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+The same quantity of electricity that liberates 5600 mL O₂ at STP is passed through Ag⁺ solution. Find the mass of silver deposited. Atomic mass Ag = 108.
+
+- [ ] 5.4 g
+- [ ] 10.8 g
+- [ ] 54.0 g
+- [x] 108.0 g
+
+---
+
+5600 mL O₂ at STP = 0.25 mol. Formation of 1 mol O₂ requires 4 mol electrons, so this charge is 1 F. Ag⁺ needs 1 electron; 1 F deposits 1 mol Ag = 108 g.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2014-82" title="AIPMT 2014 · Q82 · Oxidation of manganate" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry)
+
+Find the charge required to oxidise 0.10 mol MnO₄²⁻ completely to MnO₄⁻.
+
+- [ ] 965 C
+- [x] 9650 C
+- [ ] 19300 C
+- [ ] 96500 C
+
+---
+
+Mn changes from +6 to +7, losing one electron per ion. Required charge = 0.10F = 0.10 × 96500 = 9650 C.
+</Quiz>
+
+
+<Quiz id="chem-ec-neet-2024-jhajjar-6" title="NEET 2024 Jhajjar · Q6 · Faradays for water oxidation and aluminium deposition" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+**Statement I:** Oxidising 1 mol H₂O to O₂ requires 2 F.  
+**Statement II:** Depositing 40.0 g Al from molten Al₂O₃ requires about 4.44 F.
+
+- [x] Both statements are true
+- [ ] Both statements are false
+- [ ] I is true; II is false
+- [ ] I is false; II is true
+
+---
+
+For water, 1 mol H₂O loses 2 mol electrons = 2 F. For aluminium, 40/27 mol Al × 3 F mol⁻¹ = 4.44 F.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2024-reexam-8" title="NEET 2024 Re-exam · Q8 · Gibbs energy from cell EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+For Zn(s) + Fe²⁺(aq) → Zn²⁺(aq) + Fe(s), E°cell = 0.32 V. Find ΔrG°. Use F = 96487 C mol⁻¹.
+
+- [x] −61.75 kJ mol⁻¹
+- [ ] +5.006 kJ mol⁻¹
+- [ ] −5.006 kJ mol⁻¹
+- [ ] +61.75 kJ mol⁻¹
+
+---
+
+n = 2. ΔrG° = −nFE° = −2 × 96487 × 0.32 = −61.75 kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2023-manipur-13" title="NEET 2023 Manipur · Q13 · Molar conductivity in SI units" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+A solution has conductivity 0.248 S m⁻¹ and concentration 0.20 mol m⁻³. Find its molar conductivity.
+
+- [ ] 0.124 S cm² mol⁻¹
+- [x] 1.24 S m² mol⁻¹
+- [ ] 124 S cm² mol⁻¹
+- [ ] 124 S m² mol⁻¹
+
+---
+
+Λm = κ/c = 0.248/0.20 = 1.24 S m² mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2022-ganganagar-16" title="NEET 2022 Ganganagar · Q16 · Feasible Co–Al cell" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Given Co³⁺ + e⁻ → Co²⁺ with E°red = +1.81 V and Al³⁺ + 3e⁻ → Al with E°red = −1.66 V, find the EMF of the feasible cell.
+
+- [ ] +7.09 V
+- [ ] +0.15 V
+- [x] +3.47 V
+- [ ] −3.47 V
+
+---
+
+Co³⁺ is reduced and Al is oxidised. E°cell = 1.81 − (−1.66) = +3.47 V.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2022-ganganagar-17" title="NEET 2022 Ganganagar · Q17 · Gibbs energy of a Daniell-type cell" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+For Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), E°cell = 1.10 V. Calculate ΔrG°. Use F = 96487 C mol⁻¹.
+
+- [ ] −200.27 kJ mol⁻¹
+- [x] −212.27 kJ mol⁻¹
+- [ ] −212.27 J mol⁻¹
+- [ ] −200.27 J mol⁻¹
+
+---
+
+n = 2. ΔrG° = −2 × 96487 × 1.10 = −212.27 kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2022-abroad-19" title="NEET 2022 Abroad · Q19 · Degree of dissociation from conductivity" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+At infinite dilution, Λ°m values for NaCl, HCl and CH₃COONa are 126.4, 425.9 and 91.05 S cm² mol⁻¹. A 0.001028 M acetic-acid solution has κ = 4.95 × 10⁻⁵ S cm⁻¹. Find its degree of dissociation.
+
+- [ ] 0.01233
+- [ ] 1.00
+- [x] 0.1233
+- [ ] 1.233
+
+---
+
+Λ°m(CH₃COOH) = 425.9 + 91.05 − 126.4 = 390.55. Λm = 1000κ/c = 48.15. α = Λm/Λ°m = 0.1233.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2022-21" title="NEET 2022 · Q21 · Nernst equation for Ni–Ag cell" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+For Ni(s) + 2Ag⁺(0.001 M) → Ni²⁺(0.001 M) + 2Ag(s), E°cell = 1.05 V at 298 K. Use 2.303RT/F = 0.059 V. Find Ecell.
+
+- [ ] 1.05 V
+- [ ] 1.0385 V
+- [ ] 1.385 V
+- [x] 0.9615 V
+
+---
+
+Q = [Ni²⁺]/[Ag⁺]² = 0.001/(10⁻³)² = 10³. E = 1.05 − (0.059/2)log(10³) = 0.9615 V.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2020-covid-24" title="NEET 2020 Covid Re-exam · Q24 · Fuel-cell reaction" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Which reactants and product describe a typical hydrogen–oxygen fuel cell?
+
+- [ ] H₂(g) + O₂(g) → H₂O₂(l)
+- [x] H₂(g) + O₂(g) → H₂O(l)
+- [ ] H₂(g) + Cl₂(g) → HClO₄(aq)
+- [ ] H₂(g) + N₂(g) → NH₃(aq)
+
+---
+
+Hydrogen is oxidised and oxygen is reduced; the overall cell reaction forms water: H₂ + ½O₂ → H₂O.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2013-karnataka-40" title="NEET 2013 Karnataka · Q40 · Manganese disproportionation potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Given E°red(Mn²⁺/Mn) = −1.18 V and E°ox(Mn²⁺/Mn³⁺) = −1.51 V, find E° for 3Mn²⁺ → Mn + 2Mn³⁺ and decide whether the forward reaction is feasible.
+
+- [ ] −4.18 V; feasible
+- [ ] +0.33 V; feasible
+- [ ] +2.69 V; not feasible
+- [x] −2.69 V; not feasible
+
+---
+
+The balanced reaction couples Mn²⁺ reduction to Mn with Mn²⁺ oxidation to Mn³⁺. E°cell = −1.18 + (−1.51) = −2.69 V; negative E° means non-spontaneous.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2013-karnataka-41" title="NEET 2013 Karnataka · Q41 · Cobalt electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+How much cobalt is deposited from CoCl₂(aq) by a current of 10 A for 109 min? M(Co) = 59 g mol⁻¹; F = 96500 C mol⁻¹.
+
+- [ ] 4.0 g
+- [x] 20.0 g
+- [ ] 40.0 g
+- [ ] 0.66 g
+
+---
+
+Co²⁺ + 2e⁻ → Co. m = MIt/(nF) = 59 × 10 × (109 × 60)/(2 × 96500) ≈ 20.0 g.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2013-42" title="NEET 2013 · Q42 · Degree of ionisation of NH₄OH" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+At 25 °C, Λm of 0.10 M NH₄OH is 9.54 S cm² mol⁻¹ and Λ°m = 238 S cm² mol⁻¹. Find its degree of ionisation.
+
+- [ ] 20.800%
+- [x] 4.008%
+- [ ] 40.800%
+- [ ] 2.080%
+
+---
+
+For a weak electrolyte, α = Λm/Λ°m = 9.54/238 = 0.04008 = 4.008%.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2013-43" title="NEET 2013 · Q43 · Hydrogen electrode oxidation potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+A hydrogen electrode uses HCl of pH 10 and H₂ at 1 atm. Find its oxidation potential at 298 K. Take 2.303RT/F = 0.059 V.
+
+- [x] +0.59 V
+- [ ] +0.118 V
+- [ ] +1.18 V
+- [ ] +0.059 V
+
+---
+
+For the reduction half-cell, Ered = −0.059(pH) = −0.590 V at pH 10 and pH₂ = 1 atm. The oxidation potential is the opposite sign: +0.590 V.
+</Quiz>
+
+<Quiz id="chem-ec-neet-2013-44" title="NEET 2013 · Q44 · Silver-oxide button-cell EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+A watch button cell has Zn²⁺/Zn E°red = −0.76 V and Ag₂O/Ag E°red = +0.34 V. Find its standard cell potential.
+
+- [ ] 0.42 V
+- [ ] 0.84 V
+- [ ] 1.34 V
 - [x] 1.10 V
-- [ ] 1.159 V
 
 ---
 
-If Q=1, then $\log Q=0$ and the Nernst correction vanishes. Hence E=E°.
+Ag₂O is reduced at the cathode and Zn is oxidised at the anode. E°cell = 0.34 − (−0.76) = 1.10 V.
 </Quiz>
 
-## D · Conductance and conductivity
+<Quiz id="chem-ec-aipmt-2012-45" title="AIPMT 2012 Mains · Q45 · Minimum voltage for Al₂O₃ electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-<Quiz id="chem-electrochem-neet-11" title="Conductivity unit" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+For ⅔Al₂O₃ → 4/3Al + O₂ at 500 °C, ΔrG = +960 kJ mol⁻¹. Find the minimum potential difference required. Use F = 96500 C mol⁻¹.
 
-The SI unit of conductivity is:
-
-- [x] S m$^{-1}$
-- [ ] S m$^2$ mol$^{-1}$
-- [ ] S mol m$^{-1}$
-- [ ] Ω m
+- [ ] 3.0 V
+- [x] 2.5 V
+- [ ] 5.0 V
+- [ ] 4.5 V
 
 ---
 
-Conductivity is conductance per unit geometry and its SI unit is siemens per metre.
+The balanced reaction transfers n = 4 mol electrons. Eminimum = ΔG/(nF) = 960000/(4 × 96500) ≈ 2.49 V.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-12" title="Molar conductivity" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2012-46" title="AIPMT 2012 Mains · Q46 · Kohlrausch’s law for acetic acid" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-For a solution with $\kappa=0.020$ S cm$^{-1}$ and concentration 0.10 M, molar conductivity is:
+At infinite dilution, Λ°m(NaCl) = 126.4, Λ°m(HCl) = 425.9 and Λ°m(CH₃COONa) = 91.0 S cm² mol⁻¹. Find Λ°m(CH₃COOH).
 
-- [ ] 20
-- [ ] 100
-- [x] 200
-- [ ] 500 S cm$^2$ mol$^{-1}$
+- [ ] 180.5
+- [ ] 290.8
+- [x] 390.5
+- [ ] 425.5 S cm² mol⁻¹
 
 ---
 
-$\Lambda_m=1000(0.020)/0.10=200$ S cm² mol⁻¹.
+Λ°m(CH₃COOH) = Λ°m(HCl) + Λ°m(CH₃COONa) − Λ°m(NaCl) = 425.9 + 91.0 − 126.4 = 390.5.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-13" title="Dilution effect" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2012-47" title="AIPMT 2012 · Q47 · Limiting conductivity of NH₄OH" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-Which quantity decreases on dilution of an electrolyte solution?
+Which Kohlrausch combination gives Λ°m(NH₄OH)?
 
-- [ ] Molar conductivity
-- [ ] Degree of ionisation of a weak electrolyte
-- [x] Specific conductivity
-- [ ] Limiting molar conductivity
+- [ ] Λ°(NaOH) + Λ°(NaCl) − Λ°(NaOH)
+- [ ] Λ°(NaOH) + Λ°(NaCl) − Λ°(NH₄Cl)
+- [ ] Λ°(NH₄OH) + Λ°(NH₄Cl) − Λ°(HCl)
+- [x] Λ°(NH₄Cl) + Λ°(NaOH) − Λ°(NaCl)
 
 ---
 
-Specific conductivity decreases because the concentration of ions per unit volume falls. Molar conductivity usually increases.
+Adding NH₄Cl and NaOH supplies NH₄⁺, OH⁻, Na⁺ and Cl⁻ contributions; subtracting NaCl cancels Na⁺ and Cl⁻, leaving NH₄⁺ + OH⁻.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-14" title="Kohlrausch law" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2011-48" title="AIPMT 2011 · Q48 · Relative reducing power" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-At infinite dilution, limiting ionic contributions are:
+Metals X, Y and Z have standard reduction potentials −1.2 V, +0.5 V and −3.0 V, respectively. Arrange decreasing reducing power.
 
-- [ ] Not additive
-- [x] Independent and additive
-- [ ] Always equal for all ions
-- [ ] Zero
+- [ ] Y > X > Z
+- [x] Z > X > Y
+- [ ] X > Y > Z
+- [ ] Y > Z > X
 
 ---
 
-Kohlrausch's law states that each ion contributes independently to limiting molar conductivity.
+More negative reduction potential means a greater tendency for oxidation. Thus reducing strength is Z > X > Y.
 </Quiz>
 
-## E · Electrolysis and cells
+<Quiz id="chem-ec-aipmt-2011-49" title="AIPMT 2011 · Q49 · Standard EMF of Sn–Cr cell" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-<Quiz id="chem-electrochem-neet-15" title="Faraday law" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+E°red(Sn⁴⁺/Sn²⁺) = +0.15 V and E°red(Cr³⁺/Cr) = −0.74 V. Find E°cell under standard conditions.
 
-The mass deposited during electrolysis is proportional to:
-
-- [ ] Voltage only
-- [x] Quantity of charge passed
-- [ ] Resistance only
-- [ ] Electrode area only
+- [x] +0.89 V
+- [ ] +0.18 V
+- [ ] +1.83 V
+- [ ] +1.199 V
 
 ---
 
-Faraday's first law gives $m\propto Q$, where $Q=It$.
+Sn⁴⁺ is reduced and Cr is oxidised. E°cell = 0.15 − (−0.74) = 0.89 V.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-16" title="Copper deposition" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
 
-How many moles of electrons are required to deposit 0.5 mol Cu from Cu²⁺?
+<Quiz id="chem-ec-aipmt-2011-51" title="AIPMT 2011 · Q51 · Combined Cu²⁺/Cu potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-- [ ] 0.25 mol
-- [ ] 0.5 mol
-- [x] 1.0 mol
-- [ ] 2.0 mol
+Given E°red(Cu²⁺/Cu⁺) = 0.15 V and E°red(Cu⁺/Cu) = 0.50 V, find E°red(Cu²⁺/Cu).
+
+- [x] 0.325 V
+- [ ] 0.650 V
+- [ ] 0.150 V
+- [ ] 0.500 V
 
 ---
 
-$\ce{Cu^{2+}+2e- -> Cu}$, so 0.5 mol Cu requires 1.0 mol electrons.
+Combine ΔG° values: E°overall = (1 × 0.15 + 1 × 0.50)/2 = 0.325 V.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-17" title="Dry cell" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2010-52" title="AIPMT 2010 · Q52 · Strong-electrolyte conductance on dilution" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-The anode container in a common Leclanché dry cell is made of:
+The increase in equivalent conductance of a strong electrolyte on dilution is mainly due to:
 
-- [ ] Copper
-- [x] Zinc
-- [ ] Carbon
-- [ ] Nickel
+- [x] Increased ionic mobility
+- [ ] Increased ionisation to 100%
+- [ ] Increase in both ion count and ionic mobility
+- [ ] Increased number of ions
 
 ---
 
-The zinc container acts as the anode and is oxidised during discharge.
+Strong electrolytes are already almost fully ionised. Dilution reduces interionic attraction and increases ionic mobility.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-18" title="Lead accumulator" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2010-53" title="AIPMT 2010 · Q53 · Gibbs energy from EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-Which compound forms on both plates of a lead accumulator during discharge?
+For reduction of Ag⁺ by Cu, E°cell = +0.46 V at 25 °C. Find ΔG°. Use F = 96500 C mol⁻¹.
 
-- [ ] PbO₂
-- [x] PbSO₄
-- [ ] PbCl₂
-- [ ] PbCO₃
+- [x] −89.0 kJ
+- [ ] −89.0 J
+- [ ] −44.5 kJ
+- [ ] −98.0 kJ
 
 ---
 
-Both electrodes are converted to lead sulfate during discharge, consuming sulfuric acid.
+Cu + 2Ag⁺ → Cu²⁺ + 2Ag transfers n = 2. ΔG° = −2 × 96500 × 0.46 = −88.78 kJ mol⁻¹ ≈ −89.0 kJ mol⁻¹.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-19" title="Fuel cell" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2010-54" title="AIPMT 2010 · Q54 · Chlorine production by electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-The main product of a hydrogen–oxygen fuel cell is:
+A chlorine plant consumes 100 kW at 125 V. If the electrochemical equivalent of chlorine is 0.367 × 10⁻⁶ kg C⁻¹, find the mass of chlorine liberated per minute.
 
-- [x] Water
-- [ ] Hydrogen peroxide
-- [ ] Ozone
-- [ ] Carbon dioxide
+- [ ] 1.76 × 10⁻³ kg
+- [ ] 9.67 × 10⁻³ kg
+- [x] 17.61 × 10⁻³ kg
+- [ ] 3.67 × 10⁻³ kg
 
 ---
 
-The overall reaction is $\ce{2H2+O2->2H2O}$.
+I = P/V = 100000/125 = 800 A. In 60 s, Q = 48000 C. m = ZQ = 0.367 × 10⁻⁶ × 48000 = 0.01762 kg.
 </Quiz>
 
-<Quiz id="chem-electrochem-neet-20" title="Reducing agent" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+<Quiz id="chem-ec-aipmt-2009-55" title="AIPMT 2009 · Q55 · Aluminium deposition by electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
 
-A metal with a very negative standard reduction potential is generally:
+A current of 4.0 × 10⁴ A is passed through molten Al₂O₃ for 6 h at 100% current efficiency. Find the aluminium mass deposited. M(Al) = 27 g mol⁻¹; F = 96500 C mol⁻¹.
 
-- [x] A strong reducing agent in its reduced form
-- [ ] A strong oxidising agent in its reduced form
-- [ ] Chemically inert
-- [ ] Unable to lose electrons
+- [ ] 9.0 × 10³ g
+- [x] 8.1 × 10⁴ g
+- [ ] 2.4 × 10⁵ g
+- [ ] 1.3 × 10⁴ g
 
 ---
 
-A very negative reduction potential means the metal is more readily oxidised, so its reduced form is a strong reducing agent.
+Al³⁺ + 3e⁻ → Al. m = 27 × (4.0 × 10⁴ × 6 × 3600)/(3 × 96500) ≈ 8.1 × 10⁴ g.
 </Quiz>
+
+<Quiz id="chem-ec-aipmt-2009-56" title="AIPMT 2009 · Q56 · Ka from molar conductivity" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+A weak monobasic acid has Λm = 8.0 S cm² mol⁻¹ at concentration M/32 and Λ°m = 400 S cm² mol⁻¹. Find Ka.
+
+- [x] 1.25 × 10⁻⁵
+- [ ] 1.25 × 10⁻⁶
+- [ ] 6.25 × 10⁻⁴
+- [ ] 1.25 × 10⁻⁴
+
+---
+
+α = Λm/Λ°m = 8/400 = 0.02; c = 1/32 = 0.03125 M. Ka = cα²/(1 − α) ≈ 1.28 × 10⁻⁵ M.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2009-57" title="AIPMT 2009 · Q57 · Cu⁺/Cu electrode potential" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Given E°red(Cu²⁺ + 2e⁻ → Cu) = 0.337 V and E°red(Cu²⁺ + e⁻ → Cu⁺) = 0.153 V, find E°red(Cu⁺ + e⁻ → Cu).
+
+- [x] 0.52 V
+- [ ] 0.90 V
+- [ ] 0.30 V
+- [ ] 0.38 V
+
+---
+
+Combine standard Gibbs energies: 2(0.337) = 0.153 + E°unknown. Hence E°unknown = 0.521 V ≈ 0.52 V.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2008-58" title="AIPMT 2008 · Q58 · Kohlrausch’s law" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Kohlrausch’s law states that at:
+
+- [ ] Finite dilution, each ion contributes independently
+- [ ] Infinite dilution, each molecule contributes depending on the other ion
+- [ ] Finite dilution, each molecule contributes independently
+- [x] Infinite dilution, each ion makes a definite contribution independent of the counter-ion
+
+---
+
+At infinite dilution, interionic interactions vanish sufficiently for each ion’s limiting contribution to be treated independently.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2008-59" title="AIPMT 2008 · Q59 · Ionic mobility in water" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Choose the correct decreasing order of ionic mobility in water.
+
+- [ ] K⁺ > Na⁺ > Rb⁺ > Cs⁺
+- [x] Cs⁺ > Rb⁺ > K⁺ > Na⁺
+- [ ] Rb⁺ > K⁺ > Cs⁺ > Na⁺
+- [ ] Na⁺ > K⁺ > Rb⁺ > Cs⁺
+
+---
+
+In water, mobility depends strongly on hydrated radius. Cs⁺ is least hydrated and most mobile; Na⁺ is most hydrated and least mobile.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2007-60" title="AIPMT 2007 · Q60 · Equilibrium constant from standard EMF" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+For Cu + 2Ag⁺ → Cu²⁺ + 2Ag, E°cell = 0.46 V at 298 K. Use 2.303RT/F = 0.0591 V. Estimate K.
+
+- [ ] 2.4 × 10¹⁰
+- [ ] 2.0 × 10¹⁰
+- [ ] 4.0 × 10¹⁰
+- [x] 4.0 × 10¹⁵
+
+---
+
+log₁₀K = nE°/0.0591 = 2(0.46)/0.0591 ≈ 15.57, so K ≈ 3.7 × 10¹⁵, nearest option 4.0 × 10¹⁵.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2007-61" title="AIPMT 2007 · Q61 · Fuel-cell efficiency" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+The maximum thermodynamic efficiency of a fuel cell is expressed as:
+
+- [ ] ΔH/ΔG
+- [ ] ΔG/ΔS
+- [x] ΔG/ΔH
+- [ ] ΔS/ΔG
+
+---
+
+Maximum useful electrical work is |ΔG|, while the total energy input is |ΔH|. Their ratio gives the maximum efficiency.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2007-62" title="AIPMT 2007 · Q62 · Copper deposition from electrochemical equivalent" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+A current of 1.5 A flows through a copper voltameter for 10 min. If Z(Cu) = 30 × 10⁻⁵ g C⁻¹, find the deposited mass.
+
+- [ ] 0.40 g
+- [ ] 0.50 g
+- [ ] 0.67 g
+- [x] 0.27 g
+
+---
+
+m = ZIt = 30 × 10⁻⁵ × 1.5 × 600 = 0.27 g.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2006-63" title="AIPMT 2006 · Q63 · Fe³⁺/Fe²⁺ and Fe²⁺/Fe potentials" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+Given E°red(Fe²⁺/Fe) = −0.441 V and E°red(Fe³⁺/Fe²⁺) = +0.771 V, find E°cell for Fe + 2Fe³⁺ → 3Fe²⁺.
+
+- [ ] 0.330 V
+- [ ] 1.653 V
+- [x] 1.212 V
+- [ ] 0.111 V
+
+---
+
+Fe is oxidised and Fe³⁺ is reduced. E°cell = 0.771 − (−0.441) = 1.212 V.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2006-64" title="AIPMT 2006 · Q64 · Reaction direction from cell notation" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+For A | A⁺(x M) || B⁺(y M) | B, the measured cell EMF is +0.20 V. Which overall reaction is spontaneous as written?
+
+- [ ] A⁺ + B → A + B⁺
+- [ ] A⁺ + e⁻ → A; B⁺ + e⁻ → B
+- [ ] The cell reaction cannot be predicted
+- [x] A + B⁺ → A⁺ + B
+
+---
+
+Positive EMF in the written cell orientation means A is oxidised at the anode and B⁺ is reduced at the cathode. Combining the half-reactions gives A + B⁺ → A⁺ + B.
+</Quiz>
+
+<Quiz id="chem-ec-aipmt-2006-65" title="AIPMT 2006 · Q65 · Chlorine production by electrolysis" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/electrochemistry/)
+
+A chlorine plant consumes 100 W at 125 V. If the electrochemical equivalent of chlorine is 0.367 × 10⁻⁶ kg C⁻¹, find the chlorine liberated per minute.
+
+- [x] 17.6 mg
+- [ ] 21.3 mg
+- [ ] 24.3 mg
+- [ ] 13.6 mg
+
+---
+
+I = P/V = 100/125 = 0.8 A. Q in 60 s = 48 C. m = 0.367 × 10⁻⁶ × 48 kg = 17.6 mg.
+</Quiz>
+
+## Results and marking
 
 <QuizResults />
+<ExamScoreSummary schemeLabel="NEET UG raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The score is a raw practice score calculated from quiz responses, not a percentile or rank prediction.

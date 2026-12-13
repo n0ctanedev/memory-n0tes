@@ -1,325 +1,1106 @@
 ---
 title: "Chemical Kinetics — NEET"
-description: "Syllabus-matched interactive Chemical Kinetics practice with worked explanations."
+description: "NEET Chemical Kinetics paper-record questions with independently checked answers and source provenance"
 sidebar:
   label: "NEET"
   order: 7
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Chemical Kinetics — NEET
 
-20 original syllabus-matched practice questions · not PYQs. Scope follows the latest published NEET UG 2026 syllabus.
+**Scope:** NEET UG 2026 Chemistry Unit 8: reaction rate and factors, elementary/complex reactions, order and molecularity, rate law and units, zero- and first-order differential/integrated laws and half-lives, Arrhenius equation, activation energy and qualitative collision theory.
 
-## A · Basic concepts
+**68 distinct question stems · 2006–2026.** All items are adapted from third-party chapter-wise paper records; the original official paper booklet has not been independently inspected for each item. Answers are independently recomputed. The source ledger records the years for which the archive reports an NTA final-key answer.
 
-<Quiz id="chem-kinetics-neet-01" title="Definition of rate" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+## Third-party paper records — not independently verified against the official booklet
 
-The rate of a chemical reaction is expressed as change in:
+<Quiz id="chem-kin-neet-2026-re-49" title="NEET 2026 Re-NEET · Q49 · Arrhenius plot" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · graph data transcribed into an equivalent relation; answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-- [x] Molar concentration per unit time
-- [ ] Molar mass per unit volume
-- [ ] Temperature per unit time
-- [ ] Pressure per mole only
+An Arrhenius plot of ln k against 1/T is a straight line with intercept ln A = 6. The activation energy is 6.64 kJ mol⁻¹. At what temperature is k = e² min⁻¹? Use R = 8.3 J K⁻¹ mol⁻¹.
 
----
-
-Chemical reaction rate measures concentration change per unit time.
-</Quiz>
-
-<Quiz id="chem-kinetics-neet-02" title="Reactant rate sign" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-The rate of disappearance of a reactant is assigned a negative derivative because its concentration:
-
-- [ ] Is always negative
-- [x] Decreases with time
-- [ ] Is constant
-- [ ] Becomes equal to the product concentration
+- [ ] 250 K
+- [ ] 125 K
+- [ ] 150 K
+- [x] 200 K
 
 ---
 
-The derivative of a decreasing reactant concentration is negative. The conventional minus sign makes the reaction rate positive.
+ln k = ln A − Ea/(RT). Thus 2 = 6 − 6640/(8.3T), so T = 200 K. The original graph’s numerical information is preserved in its intercept and Arrhenius relation.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-03" title="Factors affecting rate" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2026-re-77" title="NEET 2026 Re-NEET · Q77 · Zero-order completion time" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-Which combination generally increases the rate of many reactions?
+For 2A → B, the reaction is zero order with rate constant k = 1.0 mol L⁻¹ min⁻¹. Initial [A] = 2.0 M. Find the time for 75% completion.
 
-- [ ] Lower concentration and lower temperature
-- [x] Higher temperature and suitable catalyst
-- [ ] Lower surface area and lower pressure for gas reactants
-- [ ] Removal of all reactants
+- [ ] 2.0 min
+- [ ] 1.5 min
+- [x] 0.75 min
+- [ ] 1.0 min
 
 ---
 
-Higher temperature generally increases the fraction of energetic collisions; an appropriate catalyst provides a lower-barrier route.
+75% of A consumed = 1.5 M. Since reaction rate r = −(1/2)d[A]/dt = k, disappearance rate of A is 2k = 2 M min⁻¹. Time = 1.5/2 = 0.75 min.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-04" title="Rate law interpretation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2026-56" title="NEET 2026 · Q56 · Units of rate constants" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-For $r=k[A]^2$, doubling [A] at constant temperature changes the rate by:
+Match the reaction order with the unit of k:
 
-- [ ] 2 times
-- [x] 4 times
-- [ ] 8 times
-- [ ] No change
+I. Zero order  
+II. First order  
+III. Second order  
+IV. Third order
+
+a. L² mol⁻² s⁻¹  
+b. L mol⁻¹ s⁻¹  
+c. s⁻¹  
+d. mol L⁻¹ s⁻¹
+
+- [x] I–d, II–c, III–b, IV–a
+- [ ] I–a, II–b, III–c, IV–d
+- [ ] I–d, II–c, III–a, IV–b
+- [ ] I–d, II–b, III–a, IV–c
 
 ---
 
-The rate varies as the square of [A], so doubling concentration multiplies the rate by $2^2=4$.
+For overall order n, [k] = (concentration)^(1−n) time⁻¹. This gives d, c, b and a, respectively.
 </Quiz>
 
-## B · Order and molecularity
+<Quiz id="chem-kin-neet-2026-83" title="NEET 2026 · Q83 · Order from concentration–time graph" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · straight-line graph described in the stem; answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-<Quiz id="chem-kinetics-neet-05" title="Order" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+A plot of reactant concentration [R] against time is a straight line with a negative slope, and its slope magnitude is k. What is the reaction order?
 
-The order of a reaction is:
-
-- [ ] Always equal to molecularity
-- [x] The sum of the powers in its experimental rate law
-- [ ] Always a positive integer
-- [ ] The number of products formed
+- [x] Zero
+- [ ] First
+- [ ] Second
+- [ ] 2.5
 
 ---
 
-Order is defined from the experimentally determined rate law and may be zero or fractional.
+For zero order, [R]t = [R]₀ − kt, a straight line of slope −k. First-order kinetics gives a straight line for ln[R] versus time instead.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-06" title="Molecularity definition" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2025-49" title="NEET 2025 · Q49 · First-order concentration decay" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-Molecularity refers to the number of:
+A first-order reaction has k = 0.03 s⁻¹. How long does it take for reactant concentration to fall from 7.2 M to 0.9 M? Use log₁₀2 = 0.301.
 
-- [ ] Products at equilibrium
-- [x] Reacting species in an elementary step
-- [ ] Steps in a complex mechanism
-- [ ] Molecules formed per second
+- [ ] 210 s
+- [ ] 21.0 s
+- [x] 69.3 s
+- [ ] 23.1 s
 
 ---
 
-Molecularity counts the reactant species participating in one elementary step.
+The concentration falls by a factor of 8. t = (2.303/0.03)log₁₀8 = (2.303/0.03)(3 × 0.301) ≈ 69.3 s.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-07" title="First-order unit" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2025-73" title="NEET 2025 · Q73 · Time for 99.9% completion" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-The SI-style unit of a first-order rate constant is:
+A first-order reaction has half-life 1 min. Estimate the time for 99.9% completion.
 
-- [x] s$^{-1}$
-- [ ] mol L$^{-1}$ s$^{-1}$
-- [ ] L mol$^{-1}$
-- [ ] mol$^{-1}$ s
-
----
-
-For a first-order rate law, the concentration terms cancel, leaving inverse time.
-</Quiz>
-
-<Quiz id="chem-kinetics-neet-08" title="Zero-order rate" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For a zero-order reaction, the reaction rate is:
-
-- [ ] Proportional to [A]
-- [ ] Proportional to [A]$^2$
-- [x] Independent of [A] in the zero-order range
-- [ ] Always zero
-
----
-
-The zero-order rate law is $r=k$, independent of reactant concentration over the applicable regime.
-</Quiz>
-
-## C · Zero- and first-order equations
-
-<Quiz id="chem-kinetics-neet-09" title="Zero-order equation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which equation describes a zero-order reaction?
-
-- [x] $[A]_t=[A]_0-kt$
-- [ ] $\ln([A]_0/[A]_t)=kt$
-- [ ] $t_{1/2}=0.693/k$
-- [ ] $k=Ae^{E_a/RT}$
-
----
-
-The zero-order integrated equation is linear in concentration and time.
-</Quiz>
-
-<Quiz id="chem-kinetics-neet-10" title="Zero-order calculation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For [A]$_0=0.40$ M and k=0.01 M min$^{-1}$, [A] after 15 min is:
-
-- [ ] 0.10 M
-- [ ] 0.15 M
-- [x] 0.25 M
-- [ ] 0.55 M
-
----
-
-$[A]_t=0.40-(0.01)(15)=0.25$ M.
-</Quiz>
-
-<Quiz id="chem-kinetics-neet-11" title="First-order half-life" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A first-order reaction has k=$0.0693$ min$^{-1}$. Its half-life is:
-
-- [ ] 1 min
 - [ ] 5 min
 - [x] 10 min
-- [ ] 20 min
+- [ ] 2 min
+- [ ] 4 min
 
 ---
 
-$t_{1/2}=0.693/0.0693=10$ min.
+For 99.9% completion, 0.1% remains: t = (2.303/k)log₁₀1000 = 6.908/k. Since k = 0.693 min⁻¹, t ≈ 9.97 min.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-12" title="First-order fraction" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2024-80" title="NEET 2024 · Q80 · Data required for activation energy" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-A first-order reaction is allowed to proceed for two half-lives. The fraction of reactant remaining is:
+Which data are sufficient to calculate activation energy using the Arrhenius equation?
 
-- [ ] 1/2
-- [ ] 1/3
-- [x] 1/4
-- [ ] 1/8
+- [ ] Orientation of reactant molecules during collision
+- [x] Rate constants at two different temperatures
+- [ ] Rate constant at one standard temperature
+- [ ] Collision probability alone
 
 ---
 
-After each half-life the remaining amount is halved, giving $(1/2)^2=1/4$.
+ln(k₂/k₁) = Ea/R(1/T₁ − 1/T₂). Two rate constants at known, different temperatures determine Ea.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-13" title="First-order concentration law" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2024-86" title="NEET 2024 · Q86 · Activation energy from a rate change" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-Which expression is equivalent to the integrated first-order law?
+The rate constant increases fourfold when temperature rises from 27 °C to 57 °C. Find Ea. Use R = 8.314 J K⁻¹ mol⁻¹ and log₁₀4 = 0.6021.
 
-- [ ] $k=([A]_0-[A]_t)/t$
-- [x] $k=2.303/t\log([A]_0/[A]_t)$
-- [ ] $k=[A]_0/(2t)$
-- [ ] $k=t/[A]_0$
+- [ ] 3.80 kJ mol⁻¹
+- [ ] 3804 kJ mol⁻¹
+- [x] 38.04 kJ mol⁻¹
+- [ ] 380.4 kJ mol⁻¹
 
 ---
 
-The common-log form follows from $\ln([A]_0/[A]_t)=kt$ using $\ln x=2.303\log x$.
+Using log₁₀(k₂/k₁) = Ea/(2.303R)(1/T₁ − 1/T₂), with 300 K and 330 K, Ea ≈ 38.0 kJ mol⁻¹.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-14" title="Graphical test" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2023-manipur-53" title="NEET 2023 Manipur · Q53 · Overall reaction order" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
 
-A straight line is obtained when $\ln[A]$ is plotted against time. The reaction is:
+Which rate law has overall first order?
 
-- [ ] Zero order
+- [ ] k[A]¹ᐟ²[B]²
+- [x] k[A]⁻¹ᐟ²[B]³ᐟ²
+- [ ] k[A]⁰[B]²
+- [ ] k[A][B]
+
+---
+
+The overall order is the sum of exponents. For option 2, −1/2 + 3/2 = 1.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2023-manipur-81" title="NEET 2023 Manipur · Q81 · Stoichiometric rate relation" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For 3A → 2B, relate the average rate of appearance of B to the average rate of disappearance of A.
+
+- [x] Δ[B]/Δt = −(2/3)Δ[A]/Δt
+- [ ] Δ[B]/Δt = Δ[A]/Δt
+- [ ] Δ[B]/Δt = −Δ[A]/Δt
+- [ ] Δ[B]/Δt = −(3/2)Δ[A]/Δt
+
+---
+
+The stoichiometric rate is −(1/3)Δ[A]/Δt = (1/2)Δ[B]/Δt. Rearranging gives the first relation.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2023-53" title="NEET 2023 · Q53 · Effect of tripling concentration" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For rate = k[A]²[B], [A] is tripled while [B] remains fixed. How does the initial rate change?
+
+- [ ] Sixfold increase
+- [x] Ninefold increase
+- [ ] Threefold increase
+- [ ] Ninefold decrease
+
+---
+
+Rate ratio = (3[A])²/[A]² = 9.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2023-62" title="NEET 2023 · Zero activation energy assertion–reason (paper-code numbering varies)" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer cross-checked against paper-code key.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics) · [Code F5 solution key](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Answer%20_%20Solution_NEET-2023%20%28Code-F5%29_Final.pdf#page=21)
+
+**Assertion:** A chemical reaction can have zero activation energy.  
+**Reason:** Activation energy is the minimum additional energy required for reactants to reach the threshold energy.
+
+- [x] Both true; reason does not explain assertion
+- [ ] Assertion true; reason false
+- [ ] Assertion false; reason true
+- [ ] Both true; reason explains assertion
+
+---
+
+The assertion is true: some radical reactions can be barrierless and have zero activation energy. The reason is also true as a definition, but it does not explain why such reactions can be barrierless. The paper-code answer key selects both true, reason does not explain assertion.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2022-82" title="NEET 2022 · Q82 · Zero- and first-order graph properties" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · horizontal-line graph interpreted in words; answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+A horizontal line at fixed temperature represents a quantity independent of concentration. Which pair of axes gives this property for zero- and first-order reactions, respectively?
+
+- [x] Zero order: rate vs [A]; first order: t₁/₂ vs [A]
+- [ ] Zero order: rate vs [A]; first order: rate vs t₁/₂
+- [ ] Zero order: [A] vs time; first order: t₁/₂ vs [A]
+- [ ] Zero order: [A] vs time; first order: k vs [A]
+
+---
+
+Zero-order rate is constant independent of [A]. First-order half-life is 0.693/k and is also independent of [A]₀.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2022-99" title="NEET 2022 · Q99 · First-order rate constant" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For a first-order reaction, [A]₀ = 0.1 M and [A] = 0.001 M after 5 min. Find k in min⁻¹.
+
+- [ ] 0.4606
+- [ ] 0.2303
+- [ ] 1.3818
+- [x] 0.9212
+
+---
+
+k = (2.303/5)log₁₀(0.1/0.001) = (2.303/5)(2) = 0.9212 min⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2021-87" title="NEET 2021 · Q87 · Activation energy from Arrhenius slope" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+The slope of an ln k versus 1/T Arrhenius plot is −5.0 × 10³ K. Find Ea. Use R = 8.314 J K⁻¹ mol⁻¹.
+
+- [ ] 83.0 kJ mol⁻¹
+- [ ] 166 kJ mol⁻¹
+- [ ] −83 kJ mol⁻¹
+- [x] 41.5 kJ mol⁻¹
+
+---
+
+Slope = −Ea/R. Thus Ea = 5.0 × 10³ × 8.314 = 41.57 kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2020-138" title="NEET 2020 · Q138 · Concentration and collision frequency" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+Increasing reactant concentration generally increases which factor directly?
+
+- [ ] Heat of reaction
+- [ ] Threshold energy
+- [x] Collision frequency
+- [ ] Activation energy
+
+---
+
+More reactant particles per unit volume increase collision frequency. Concentration alone does not change Ea or the reaction enthalpy.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2020-153" title="NEET 2020 · Q153 · First-order decay to one-tenth" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+A first-order reaction has k = 4.606 × 10⁻³ s⁻¹. Find the time for a 2.0 g sample to fall to 0.2 g.
+
+- [ ] 200 s
+- [x] 500 s
+- [ ] 1000 s
+- [ ] 100 s
+
+---
+
+t = (2.303/k)log₁₀(2.0/0.2) = 2.303/(4.606 × 10⁻³) = 500 s.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2019-odisha-56" title="NEET 2019 Odisha · Q56 · First-order decay to one-quarter" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+A first-order reaction has k = 2.303 × 10⁻³ s⁻¹. How long does it take for a 40 g sample to fall to 10 g? Use log₁₀2 = 0.3010.
+
+- [x] 602 s
+- [ ] 230.3 s
+- [ ] 301 s
+- [ ] 2000 s
+
+---
+
+The remaining fraction is 1/4. t = (2.303/k)log₁₀4 = (2.303/2.303 × 10⁻³)(0.602) = 602 s.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2019-odisha-88" title="NEET 2019 Odisha · Q88 · Zero activation energy" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+A reaction has Ea = 0 and k = 1.6 × 10⁶ s⁻¹ at 200 K. What is k at 400 K under the Arrhenius equation?
+
+- [ ] 3.2 × 10⁶ s⁻¹
+- [ ] 3.2 × 10⁴ s⁻¹
+- [x] 1.6 × 10⁶ s⁻¹
+- [ ] 1.6 × 10³ s⁻¹
+
+---
+
+With Ea = 0, k = A exp(0) = A, independent of temperature in this model.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2019-48" title="NEET 2019 · Q48 · Stoichiometric rate expression" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For N₂ + 3H₂ → 2NH₃, which relation correctly connects the disappearance rate of N₂ and appearance rate of NH₃?
+
+- [ ] −d[N₂]/dt = 2 d[NH₃]/dt
+- [x] −d[N₂]/dt = (1/2)d[NH₃]/dt
+- [ ] 3d[H₂]/dt = 2d[NH₃]/dt
+- [ ] −(1/3)d[H₂]/dt = −(1/2)d[NH₃]/dt
+
+---
+
+The reaction rate is −d[N₂]/dt = −(1/3)d[H₂]/dt = (1/2)d[NH₃]/dt.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2019-77" title="NEET 2019 · Q77 · Time for 99% completion" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For a first-order reaction with rate constant k, which expression gives the time required for 99% completion?
+
+- [ ] 6.909/k
+- [x] 4.606/k
+- [ ] 2.303/k
+- [ ] 0.693/k
+
+---
+
+At 99% completion, 1% remains. t = (2.303/k)log₁₀(100) = 4.606/k.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2018-65" title="NEET 2018 · Q65 · First- versus second-order half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+Which is a correct distinction between first- and second-order reactions?
+
+- [ ] First-order rate is independent of concentration, second-order rate depends on it
+- [x] First-order half-life is independent of [A]₀; second-order half-life depends on [A]₀
+- [ ] Only first-order reactions can be catalysed
+- [ ] First-order rate depends on concentration, second-order rate does not
+
+---
+
+For first order, t₁/₂ = 0.693/k. For a single-reactant second-order reaction, t₁/₂ = 1/(k[A]₀).
+</Quiz>
+
+<Quiz id="chem-kin-neet-2018-86" title="NEET 2018 · Q86 · Zero-order half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+If the initial concentration of a zero-order reactant is doubled while k remains constant, its half-life:
+
+- [ ] Is halved
+- [x] Is doubled
+- [ ] Is tripled
+- [ ] Remains unchanged
+
+---
+
+For zero order, t₁/₂ = [A]₀/(2k), so doubling [A]₀ doubles the half-life.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2017-69" title="NEET 2017 · Q69 · Order from a mechanism" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+A mechanism for X₂ + Y₂ → 2XY is:
+
+1. X₂ ⇌ 2X (fast equilibrium)
+2. X + Y₂ → XY + Y (slow)
+3. X + Y → XY (fast)
+
+Find the overall order.
+
+- [ ] 0
+- [ ] 1
+- [x] 1.5
+- [ ] 2
+
+---
+
+The slow-step rate is r = k[X][Y₂]. From the fast equilibrium, [X]²/[X₂] = K, so [X] ∝ [X₂]¹ᐟ². Therefore r ∝ [X₂]¹ᐟ²[Y₂], total order = 1.5.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2017-74" title="NEET 2017 · Q74 · First-order decay to one-quarter" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+A first-order reaction has k = 1.0 × 10⁻² s⁻¹. How long does it take for 20 g reactant to fall to 5 g?
+
+- [x] 138.6 s
+- [ ] 346.5 s
+- [ ] 639.0 s
+- [ ] 238.6 s
+
+---
+
+t = (2.303/0.01)log₁₀4 = 138.6 s.
+</Quiz>
+
+
+<Quiz id="chem-kin-neet-2016p2-67" title="NEET 2016 Phase II · Q67 · Surface-catalysed decomposition" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+The decomposition of PH₃ on tungsten at low pressure follows first-order kinetics. Which surface-catalysis condition explains this behaviour?
+
+- [ ] The decomposition rate is simply very slow
+- [x] Rate is proportional to surface coverage
+- [ ] Rate is inversely proportional to surface coverage
+- [ ] Rate is independent of surface coverage
+
+---
+
+At low pressure, adsorbed PH₃ coverage is proportional to gas pressure. If the surface reaction rate is proportional to coverage, the observed rate is first order in PH₃.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2016p1-55" title="NEET 2016 Phase I · Q55 · Effect of a catalyst" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+Which quantity is altered by adding a catalyst to a reaction?
+
+- [ ] Entropy
+- [ ] Internal energy
+- [ ] Enthalpy
+- [x] Activation energy
+
+---
+
+A catalyst provides an alternative pathway with a lower activation-energy barrier. It does not change the reaction’s ΔH, ΔU or overall entropy change.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2016p1-63" title="NEET 2016 Phase I · Q63 · Half-life from rate data" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For a first-order reaction, the rates at 10 s and 20 s are 0.04 and 0.03 mol L⁻¹ s⁻¹, respectively. Find the half-life.
+
+- [ ] 44.1 s
+- [ ] 54.1 s
+- [x] 24.1 s
+- [ ] 34.1 s
+
+---
+
+For first order, rate ∝ [A]. Thus k = (1/10)ln(0.04/0.03) = 0.02877 s⁻¹. t₁/₂ = 0.693/k = 24.1 s.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2015-retest-69" title="AIPMT 2015 Re-Test · Q69 · Zero-order product formation" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+For A → B, a zero-order reaction has k = 0.6 × 10⁻³ mol L⁻¹ s⁻¹. Initial [A] = 5 M. Find [B] after 20 min, assuming [B]₀ = 0.
+
+- [ ] 0.36 M
+- [x] 0.72 M
+- [ ] 1.08 M
+- [ ] 3.60 M
+
+---
+
+For A → B, [B] formed = kt = 0.6 × 10⁻³ × 1200 = 0.72 M.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2015-58" title="AIPMT 2015 · Q58 · Reaction order from half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+When the initial concentration is doubled, the half-life of a reaction remains unchanged. What is its order?
+
+- [ ] Zero
+- [x] First
+- [ ] Second
+- [ ] Between zero and first
+
+---
+
+For first order, t₁/₂ = 0.693/k and is independent of initial concentration. Zero-order half-life is proportional to [A]₀; second-order half-life is inversely proportional.
+</Quiz>
+
+
+<Quiz id="chem-kin-neet-2015-76" title="AIPMT 2015 · Q76 · Arrhenius plot axes" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · graph question converted to its axis-equivalent wording; answer independently checked.** [Question locator](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics)
+
+The activation energy is obtained from the slope of which Arrhenius plot?
+
+- [ ] ln(kT) against T
+- [x] ln k against 1/T
+- [ ] T ln k against 1/T
+- [ ] ln k against T
+
+---
+
+The Arrhenius form is ln k = ln A − (Ea/R)(1/T). A plot of ln k against 1/T has slope −Ea/R, so Ea = −R × slope.
+</Quiz>
+
+
+<Quiz id="chem-kin-neet-2026-88" title="NEET 2026 · Q88 · Activation energy from an Arrhenius expression" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · expression independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For a first-order reaction, $\ln k = 14.34 - \dfrac{1.25\times10^4}{T}$, with $k$ in s⁻¹. Find Ea in kcal mol⁻¹. Use R = 1.987 cal K⁻¹ mol⁻¹.
+
+- [ ] 12.42
+- [ ] 14.34
+- [ ] 18.63
+- [x] 24.84
+
+---
+
+Comparing with $\ln k = \ln A - E_a/(RT)$ gives $E_a/R = 1.25\times10^4$. Thus $E_a = 1.987(1.25\times10^4) = 24838$ cal mol⁻¹ ≈ 24.84 kcal mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2025-64" title="NEET 2025 · Q64 · Energy profile for an exothermic reaction" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · energy-profile question expressed through its required energy relationships.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $\ce{C(s) + 2H2(g) -> CH4(g)}$, $\Delta H = -74.8$ kJ mol⁻¹. Which energy-profile description must be correct?
+
+- [ ] Products lie 74.8 kJ mol⁻¹ above reactants.
+- [x] Products lie 74.8 kJ mol⁻¹ below reactants; the forward activation energy exceeds zero and the reverse barrier is larger.
+- [ ] Products and reactants have equal potential energy.
+- [ ] Products lie below reactants, but the forward activation energy is necessarily zero.
+
+---
+
+The negative enthalpy change means the products are lower in energy by 74.8 kJ mol⁻¹. Since $E_{a,\mathrm{rev}} = E_{a,\mathrm{fwd}} - \Delta H$, the reverse barrier exceeds the forward barrier by 74.8 kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2024-jhajjar-9" title="NEET 2024 Jhajjar · Q9 · Stoichiometric rate relation for HI" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $2HI(g) \rightarrow H_2(g) + I_2(g)$, which relation connects the rate of disappearance of HI with the rate of appearance of H₂?
+
+- [x] $-\dfrac{\Delta[HI]}{\Delta t}=2\dfrac{\Delta[H_2]}{\Delta t}$
+- [ ] $-\dfrac{\Delta[HI]}{\Delta t}=4\dfrac{\Delta[I_2]}{\Delta t}$
+- [ ] $-\dfrac{\Delta[HI]}{\Delta t}=4\dfrac{\Delta[H_2]}{\Delta t}$
+- [ ] $-\dfrac{\Delta[HI]}{\Delta t}=\dfrac{\Delta[H_2]}{\Delta t}$
+
+---
+
+Two moles of HI disappear for every one mole of H₂ formed. The disappearance rate of HI is therefore twice the appearance rate of H₂.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2024-jhajjar-10" title="NEET 2024 Jhajjar · Q10 · Conditions for effective collisions" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+Which set describes the requirements/features of an effective collision?
+
+A. Energy at least equal to threshold energy  
+B. Breaking of old bonds  
+C. Formation of new bonds  
+D. High activation energy  
+E. Proper orientation
+
+- [ ] A, B, C, D only
+- [x] A, B, C, E only
+- [ ] A, C, D, E only
+- [ ] B, C, D, E only
+
+---
+
+Effective collisions need sufficient energy and proper orientation; these allow old bonds to break and new bonds to form. A high activation energy is not itself a requirement of an individual collision.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2024-jhajjar-11" title="NEET 2024 Jhajjar · Q11 · First-order decomposition to 40%" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked; original wording is ambiguous.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+A first-order decomposition of SO₂Cl₂ is reported to be 40% complete in 560 s. Given log₁₀(5/3) = 0.22185, select the rate constant.
+
+- [ ] 2.726 × 10⁻⁵ min⁻¹
+- [ ] 2.276 × 10⁻⁵ min⁻¹
+- [ ] 2.216 × 10⁻⁵ min⁻¹
+- [x] None of the above
+
+---
+
+If 40% has decomposed, 60% remains: $k=\ln(100/60)/560=9.12\times10^{-4}\,\mathrm{s}^{-1}=5.47\times10^{-2}\,\mathrm{min}^{-1}$. If 40% instead remains, the result is still about $9.82\times10^{-2}\,\mathrm{min}^{-1}$. Neither interpretation matches the listed values, so “None” is robust.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2024-reexam-12" title="NEET 2024 Re-exam · Q12 · Order from initial-rate data" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For a reaction involving A and B:
+
+| Run | Rate (mol L⁻¹ s⁻¹) | [A] | [B] |
+|---|---:|---:|---:|
+| 1 | 2 × 10⁻³ | 0.1 M | 0.1 M |
+| 2 | 4 × 10⁻³ | 0.2 M | 0.1 M |
+| 3 | 1.6 × 10⁻² | 0.2 M | 0.2 M |
+
+Find the orders with respect to A and B, respectively.
+
+- [ ] 1, 0
+- [ ] 0, 1
+- [x] 1, 2
+- [ ] 2, 1
+
+---
+
+Runs 1→2: doubling A at fixed B doubles rate, so order in A = 1. Runs 2→3: doubling B at fixed A quadruples rate, so order in B = 2.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2024-arrhenius-plot" title="NEET 2024 / Re-exam · Arrhenius plot selection (repeated paper item)" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · repeated graph item; both paper locators recorded.** [Re-exam Q13 locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/) · [Main-paper Q16 locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+Which graph represents $\ln k$ against $1/T$ according to the Arrhenius equation?
+
+- [ ] A straight line with positive slope
+- [ ] A horizontal line
+- [x] A straight line with negative slope
+- [ ] A curve with positive curvature
+
+---
+
+$\ln k = \ln A - (E_a/R)(1/T)$. For positive activation energy, the slope is $-E_a/R$, so the line is straight and falls as $1/T$ increases. The source archive lists the same graph-selection item in the NEET 2024 Re-exam and main paper; it is counted once here.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2024-reexam-14" title="NEET 2024 Re-exam · Q14 · Activation energy from two rate constants" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+Rate constants are 0.04 s⁻¹ at 500 K and 0.14 s⁻¹ at 700 K. Find Ea. Given log₁₀(3.5) = 0.5441 and R = 8.31 J K⁻¹ mol⁻¹.
+
+- [ ] 18,231 J mol⁻¹
+- [ ] 18,500 J mol⁻¹
+- [x] 18,219 J mol⁻¹
+- [ ] 18,030 J mol⁻¹
+
+---
+
+$\log(k_2/k_1)=\dfrac{E_a}{2.303R}(1/T_1-1/T_2)$. Substituting $k_2/k_1=3.5$, $T_1=500$ K and $T_2=700$ K gives $E_a\approx18.22$ kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2022-ganganagar-22" title="NEET 2022 Ganganagar · Q22 · Initial concentration from half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+A first-order reaction has half-life 2000 years. Its concentration after 8000 years is 0.02 M. Find the initial concentration.
+
+- [ ] 0.16 M
+- [x] 0.32 M
+- [ ] 0.08 M
+- [ ] 0.04 M
+
+---
+
+8000 years = 4 half-lives. Thus $[A]_t=[A]_0/2^4$, so $[A]_0=16(0.02)=0.32$ M.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2022-ganganagar-23" title="NEET 2022 Ganganagar · Q23 · Stoichiometric rate and amount consumed" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $4A+3B\rightarrow6C+9D$, the rate of formation of C is $6\times10^{-2}$ mol L⁻¹ s⁻¹ and the rate of disappearance of A is $4\times10^{-2}$ mol L⁻¹ s⁻¹. Find the reaction rate and the amount of B consumed in 10 s.
+
+- [x] $1\times10^{-2}$ mol L⁻¹ s⁻¹; $30\times10^{-2}$ mol L⁻¹
+- [ ] $10\times10^{-2}$ mol L⁻¹ s⁻¹; $10\times10^{-2}$ mol L⁻¹
+- [ ] $1\times10^{-2}$ mol L⁻¹ s⁻¹; $10\times10^{-2}$ mol L⁻¹
+- [ ] $10\times10^{-2}$ mol L⁻¹ s⁻¹; $30\times10^{-2}$ mol L⁻¹
+
+---
+
+$r=(1/6)(6\times10^{-2})=10^{-2}$. B disappears at $3r=3\times10^{-2}$ mol L⁻¹ s⁻¹; over 10 s, $\Delta[B]=0.30$ mol L⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2022-abroad-24" title="NEET 2022 Abroad · Q24 · Effect of concentration on a second-order rate" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $2A\rightarrow B$, the rate law is $r=k[A]^2$. If [A] is doubled, which statements are correct?
+
+(a) Rate doubles.  
+(b) Rate constant remains unchanged.  
+(c) Rate constant changes because rate changes.  
+(d) Rate increases fourfold.
+
+- [ ] (a) and (c) only
+- [ ] (a) and (b) only
+- [x] (b) and (d) only
+- [ ] (c) and (d) only
+
+---
+
+The rate becomes $k(2[A])^2=4k[A]^2$. The rate constant is unchanged at fixed temperature; statements (b) and (d) are correct.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2022-abroad-25" title="NEET 2022 Abroad · Q25 · Activation energy from Arrhenius slope" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+The slope of an Arrhenius plot of $\ln k$ against $1/T$ is $-1.0\times10^4$ K. Find Ea. Use R = 8.3 J K⁻¹ mol⁻¹.
+
+- [ ] $4.0\times10^2$ J mol⁻¹
+- [ ] $4.0\times10^{-2}$ J mol⁻¹
+- [ ] $8.3\times10^{-4}$ J mol⁻¹
+- [x] $8.3\times10^4$ J mol⁻¹
+
+---
+
+Slope = $-E_a/R$. Thus $E_a=10^4(8.3)=8.3\times10^4$ J mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2021-28" title="NEET 2021 · Q28 · Potential-energy profile data" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · diagram values converted to equivalent energy-level choices.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For a reaction, $\Delta H=-4.2$ kJ mol⁻¹ and the forward activation energy is 9.6 kJ mol⁻¹. Which energy-level description is consistent?
+
+- [ ] Products are 4.2 kJ mol⁻¹ above reactants; transition state is 9.6 above reactants.
+- [x] Products are 4.2 kJ mol⁻¹ below reactants; transition state is 9.6 above reactants.
+- [ ] Products are 9.6 kJ mol⁻¹ below reactants; transition state is 4.2 above reactants.
+- [ ] Products and reactants have equal energy; transition state is 9.6 above them.
+
+---
+
+The negative ΔH places products 4.2 kJ mol⁻¹ below reactants. The forward transition state is 9.6 kJ mol⁻¹ above reactants; the reverse barrier is 9.6 + 4.2 = 13.8 kJ mol⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2020-covid-30" title="NEET 2020 Covid Re-exam · Q30 · Zero-order rate constant from half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+A zero-order reaction has initial concentration 0.02 M and half-life 100 s. Find k in mol L⁻¹ s⁻¹.
+
+- [x] $1.0\times10^{-4}$
+- [ ] $2.0\times10^{-4}$
+- [ ] $2.0\times10^{-3}$
+- [ ] $1.0\times10^{-2}$
+
+---
+
+For zero order, $t_{1/2}=[A]_0/(2k)$. Thus $k=0.02/(2\times100)=1.0\times10^{-4}$ mol L⁻¹ s⁻¹.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2020-covid-31" title="NEET 2020 Covid Re-exam · Q31 · Collision-frequency symbol" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+In collision theory, what does $Z_{AB}$ represent?
+
+- [ ] Fraction of molecules with energy greater than Ea
+- [x] Collision frequency between reactants A and B
+- [ ] Steric factor
+- [ ] Fraction of molecules with energy exactly equal to Ea
+
+---
+
+$Z_{AB}$ denotes the number of A–B collisions per unit volume per unit time.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2017-41" title="NEET 2017 · Q41 · Catalyst and equilibrium constant" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+Which statement about catalysts is incorrect?
+
+- [x] A catalyst changes the equilibrium constant.
+- [ ] Enzymes mainly catalyse biochemical reactions.
+- [ ] Coenzymes can increase enzyme catalytic activity.
+- [ ] A catalyst does not initiate a thermodynamically impossible reaction.
+
+---
+
+A catalyst lowers activation barriers for both forward and reverse reactions. It changes the rate of reaching equilibrium, not the equilibrium constant.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2013-karnataka-48" title="NEET 2013 Karnataka · Q48 · Rate change when both concentrations double" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+The reaction is second order in A and third order in B. By what factor does its rate increase when both [A] and [B] are doubled?
+
+- [ ] 12
+- [ ] 16
+- [x] 32
+- [ ] 10
+
+---
+
+Rate factor = $2^2\times2^3=2^5=32$.
+</Quiz>
+
+<Quiz id="chem-kin-neet-2013-karnataka-49" title="NEET 2013 Karnataka · Q49 · Order from completion times" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+A reaction is 50% complete in 2 h and 75% complete in 4 h. What is its order?
+
 - [x] First order
-- [ ] Always second order
-- [ ] At equilibrium
+- [ ] Second order
+- [ ] Third order
+- [ ] Zero order
 
 ---
 
-The first-order integrated expression is linear in $\ln[A]$ and time.
+After 2 h, half remains; after another 2 h, half of that remains (25% of the initial amount). Equal half-lives indicate first-order kinetics.
 </Quiz>
 
-## D · Temperature and collision theory
+<Quiz id="chem-kin-neet-2013-karnataka-50" title="NEET 2013 Karnataka · Q50 · Activation energy from temperature coefficient" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
 
-<Quiz id="chem-kinetics-neet-15" title="Arrhenius equation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+A reaction rate doubles when temperature rises from 20 °C to 35 °C. Find Ea. Use R = 8.314 J K⁻¹ mol⁻¹.
 
-Which is the Arrhenius equation?
-
-- [x] $k=Ae^{-E_a/(RT)}$
-- [ ] $k=A+E_aRT$
-- [ ] $k=E_a/(AT)$
-- [ ] $k=RT/E_a$
+- [ ] 269 kJ mol⁻¹
+- [x] 34.7 kJ mol⁻¹
+- [ ] 15.1 kJ mol⁻¹
+- [ ] 342 kJ mol⁻¹
 
 ---
 
-The Arrhenius equation relates the rate constant to temperature and activation energy.
+$\ln2=(E_a/R)(1/T_1-1/T_2)$ with $T_1=293$ K and $T_2=308$ K. Rearranging gives $E_a\approx34.7$ kJ mol⁻¹.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-16" title="Activation energy" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-neet-2013-karnataka-51" title="NEET 2013 Karnataka · Q51 · Equal forward and reverse activation energies" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
 
-Activation energy is the energy barrier between:
+A reaction has equal activation energies for its forward and reverse reactions. What follows?
 
-- [ ] Product and solvent only
-- [x] Reactants and activated state
-- [ ] Two equilibrium states only
-- [ ] Catalyst and product
+- [ ] ΔG = 0
+- [x] ΔH = 0
+- [ ] ΔH = ΔG = ΔS = 0
+- [ ] ΔS = 0
 
 ---
 
-Reactant molecules must reach the activated state by overcoming the activation-energy barrier.
+$\Delta H=E_{a,\mathrm{fwd}}-E_{a,\mathrm{rev}}$. Equal activation energies therefore give ΔH = 0.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-17" title="Collision theory" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-aipmt-2012-52" title="AIPMT 2012 Mains · Q52 · Two-temperature Arrhenius equation" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
 
-A collision is effective when molecules have:
+Which relation connects Ea with rate constants k₁ and k₂ at temperatures T₁ and T₂?
 
-- [ ] Only correct orientation
-- [ ] Only energy above activation energy
-- [x] Sufficient energy and suitable orientation
-- [ ] Equal kinetic energies
+- [x] $\ln\dfrac{k_2}{k_1}=-\dfrac{E_a}{R}\left(\dfrac1{T_2}-\dfrac1{T_1}\right)$
+- [ ] $\ln\dfrac{k_2}{k_1}=-\dfrac{E_a}{R}\left(\dfrac1{T_2}+\dfrac1{T_1}\right)$
+- [ ] $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}{R}\left(\dfrac1{T_2}-\dfrac1{T_1}\right)$
+- [ ] $\ln\dfrac{k_2}{k_1}=-\dfrac{E_a}{R}\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$
 
 ---
 
-Both the energy condition and orientation condition are required.
+Subtracting the two Arrhenius equations gives $\ln(k_2/k_1)=(E_a/R)(1/T_1-1/T_2)$, equivalent to option 1.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-18" title="Pressure effect" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-aipmt-2012-53" title="AIPMT 2012 · Q53 · Temperature coefficient" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
 
-For gaseous reactants at constant temperature, increasing partial pressure generally:
+The rate doubles for every 10 °C rise. By what factor does the rate increase when temperature rises from 10 °C to 100 °C?
 
-- [ ] Reduces their concentration
-- [x] Increases their concentration
-- [ ] Changes molecularity
-- [ ] Makes k independent of temperature
+- [ ] 256
+- [x] 512
+- [ ] 64
+- [ ] 128
 
 ---
 
-At fixed temperature, ideal-gas concentration is proportional to partial pressure. The rate response depends on the rate law.
+The increase is 90 °C = nine 10-degree intervals. Rate factor = $2^9=512$.
 </Quiz>
 
-## E · Catalysis and applications
+<Quiz id="chem-kin-aipmt-2012-54" title="AIPMT 2012 · Q54 / AIPMT 2009 · Q60 · Repeated rate-law item" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · repeated stem counted once.** [AIPMT 2012 locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/) · [AIPMT 2009 locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
 
-<Quiz id="chem-kinetics-neet-19" title="Catalyst role" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+For A + B → product, doubling [B] alone doubles the rate; doubling both [A] and [B] increases the rate eightfold. Choose the rate law.
 
-A catalyst increases reaction rate mainly by:
-
-- [ ] Increasing reaction enthalpy
-- [x] Lowering activation energy through an alternate pathway
-- [ ] Changing the equilibrium constant
-- [ ] Increasing product molar mass
+- [ ] $r=k[A][B]^2$
+- [ ] $r=k[A]^2[B]^2$
+- [ ] $r=k[A][B]$
+- [x] $r=k[A]^2[B]$
 
 ---
 
-The catalyst supplies an alternate lower-activation-energy mechanism and is regenerated in the overall process.
+B is first order because doubling it doubles the rate. Overall order is 3 because doubling both gives an eightfold increase; therefore A is second order.
 </Quiz>
 
-<Quiz id="chem-kinetics-neet-20" title="Pseudo-first-order reaction" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kin-aipmt-2011-55" title="AIPMT 2011 · Q55 · Order of reaction" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
 
-Hydrolysis of an ester in excess water is often treated as:
+Which statement about reaction order is incorrect?
 
-- [ ] Zero-order
-- [x] Pseudo-first-order
-- [ ] Always termolecular
-- [ ] Second-order in ester alone
+- [ ] It is not determined by stoichiometric coefficients.
+- [ ] It is the sum of concentration exponents in the rate law.
+- [x] It is always a whole number.
+- [ ] It is determined experimentally.
 
 ---
 
-Water concentration is effectively constant in large excess, so the observed rate is proportional to ester concentration.
+Reaction order can be zero, fractional or negative; it is not restricted to whole numbers.
 </Quiz>
+
+<Quiz id="chem-kin-aipmt-2010-56" title="AIPMT 2010 · Q56 · Rate law from initial-rate data" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $2A+B\rightarrow C+D$, the data are:
+
+| Run | [A] (M) | [B] (M) | Initial rate (M s⁻¹) |
+|---|---:|---:|---:|
+| I | 0.1 | 0.1 | $6.0\times10^{-3}$ |
+| II | 0.3 | 0.2 | $7.2\times10^{-2}$ |
+| III | 0.3 | 0.4 | $2.88\times10^{-1}$ |
+| IV | 0.4 | 0.1 | $2.40\times10^{-2}$ |
+
+Choose the rate law.
+
+- [ ] $r=k[A]^2[B]$
+- [ ] $r=k[A][B]$
+- [ ] $r=k[A]^2[B]^2$
+- [x] $r=k[A][B]^2$
+
+---
+
+Runs II→III: doubling B at fixed A quadruples rate, so order in B = 2. Runs I→IV: quadrupling A at fixed B quadruples rate, so order in A = 1.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2010-57" title="AIPMT 2010 · Q57 · Product-formation rates from stoichiometry" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $N_2O_5\rightarrow2NO_2+\tfrac12O_2$, the disappearance rate of N₂O₅ is $6.25\times10^{-3}$ mol L⁻¹ s⁻¹. Find the formation rates of NO₂ and O₂, respectively.
+
+- [ ] $6.25\times10^{-3}$ and $6.25\times10^{-3}$
+- [x] $1.25\times10^{-2}$ and $3.125\times10^{-3}$
+- [ ] $6.25\times10^{-3}$ and $3.125\times10^{-3}$
+- [ ] $1.25\times10^{-2}$ and $6.25\times10^{-3}$ mol L⁻¹ s⁻¹
+
+---
+
+The coefficients give $d[NO_2]/dt=2(6.25\times10^{-3})$ and $d[O_2]/dt=\tfrac12(6.25\times10^{-3})$.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2010-58" title="AIPMT 2010 · Q58 · Activation energy for an endothermic reaction" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For an endothermic reaction, how does the forward activation energy compare with ΔH?
+
+- [ ] It is less than ΔH
+- [ ] It is equal to ΔH
+- [x] It is greater than ΔH
+- [ ] It is zero
+
+---
+
+For an endothermic reaction, $E_{a,\mathrm{fwd}}=\Delta H+E_{a,\mathrm{rev}}$. Since the reverse activation energy is positive, $E_{a,\mathrm{fwd}}>\Delta H$.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2009-59" title="AIPMT 2009 · Q59 · First-order k from half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+The half-life of a first-order reaction is 1386 s. Find k.
+
+- [ ] $5.0\times10^{-3}$ s⁻¹
+- [ ] $0.5\times10^{-2}$ s⁻¹
+- [x] $0.5\times10^{-3}$ s⁻¹
+- [ ] $5.0\times10^{-2}$ s⁻¹
+
+---
+
+$k=0.693/t_{1/2}=0.693/1386=5.0\times10^{-4}$ s⁻¹.
+</Quiz>
+
+
+<Quiz id="chem-kin-aipmt-2009-61" title="AIPMT 2009 · Q61 · Rate of H₂ disappearance" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $N_2+3H_2\rightarrow2NH_3$, if $d[NH_3]/dt=2\times10^{-4}$ mol L⁻¹ s⁻¹, find $-d[H_2]/dt$.
+
+- [x] $3\times10^{-4}$ mol L⁻¹ s⁻¹
+- [ ] $4\times10^{-4}$ mol L⁻¹ s⁻¹
+- [ ] $6\times10^{-4}$ mol L⁻¹ s⁻¹
+- [ ] $1\times10^{-4}$ mol L⁻¹ s⁻¹
+
+---
+
+$-\frac13\frac{d[H_2]}{dt}=\frac12\frac{d[NH_3]}{dt}$. Hence $-d[H_2]/dt=\frac32(2\times10^{-4})=3\times10^{-4}$.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2009-62" title="AIPMT 2009 · Q62 · Bromine formation rate" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $BrO_3^-+5Br^-+6H^+\rightarrow3Br_2+3H_2O$, relate the rate of appearance of Br₂ to the rate of disappearance of Br⁻.
+
+- [x] $\dfrac{d[Br_2]}{dt}=-\dfrac35\dfrac{d[Br^-]}{dt}$
+- [ ] $\dfrac{d[Br_2]}{dt}=-\dfrac53\dfrac{d[Br^-]}{dt}$
+- [ ] $\dfrac{d[Br_2]}{dt}=\dfrac53\dfrac{d[Br^-]}{dt}$
+- [ ] $\dfrac{d[Br_2]}{dt}=\dfrac35\dfrac{d[Br^-]}{dt}$
+
+---
+
+The stoichiometric coefficients give $\frac13d[Br_2]/dt=-\frac15d[Br^-]/dt$, hence the first relation.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2008-63" title="AIPMT 2008 · Q63 · Temperature where two rate constants match" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+Two reactions have $k_1=10^{16}e^{-2000/T}$ and $k_2=10^{15}e^{-1000/T}$. At what temperature are the rate constants equal?
+
+- [ ] 1000 K
+- [ ] $2000/2.303$ K
+- [ ] 2000 K
+- [x] $1000/2.303$ K
+
+---
+
+Set $k_1=k_2$: $10e^{-1000/T}=1$. Thus $e^{-1000/T}=0.1$, so $1000/T=\ln10=2.303$ and $T=1000/2.303$ K.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2008-64" title="AIPMT 2008 · Q64 · Rate law for acetone bromination" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For acid-catalysed bromination of acetone, the initial-rate data are:
+
+| Run | [Acetone] | [Br₂] | [H⁺] | Rate (M s⁻¹) |
+|---|---:|---:|---:|---:|
+| I | 0.30 | 0.05 | 0.05 | $5.7\times10^{-5}$ |
+| II | 0.30 | 0.10 | 0.05 | $5.7\times10^{-5}$ |
+| III | 0.30 | 0.10 | 0.10 | $1.2\times10^{-4}$ |
+| IV | 0.40 | 0.05 | 0.20 | $3.1\times10^{-4}$ |
+
+Which rate law best fits the data?
+
+- [x] $r=k[\text{acetone}][H^+]$
+- [ ] $r=k[\text{acetone}][Br_2]$
+- [ ] $r=k[\text{acetone}][Br_2][H^+]^2$
+- [ ] $r=k[\text{acetone}][Br_2][H^+]$
+
+---
+
+Doubling Br₂ (I→II) leaves the rate unchanged: zero order in Br₂. Doubling H⁺ (II→III) doubles the rate, and increasing acetone also increases rate proportionally. Thus $r=k[\text{acetone}][H^+]$.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2007-65" title="AIPMT 2007 · Q65 · Time for 50% first-order completion" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+A first-order reaction is 60% complete in 60 min. Estimate the time for 50% completion. Given log₁₀2.5 = 0.40 and log₁₀2 = 0.30.
+
+- [ ] 50 min
+- [x] 45 min
+- [ ] 60 min
+- [ ] 40 min
+
+---
+
+60% completion leaves 40%: $k=(2.303/60)\log(2.5)$. For 50% completion, $t=(2.303/k)\log2=60(0.30/0.40)=45$ min.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2007-66" title="AIPMT 2007 · Q66 · Mechanism consistent with observed first order in each reactant" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $H_2+2ICl\rightarrow2HCl+I_2$, the observed rate is first order in H₂ and first order in ICl. Which proposed mechanism is consistent?
+
+A. One elementary termolecular step: $H_2+2ICl\rightarrow2HCl+I_2$.  
+B. $H_2+ICl\rightarrow HCl+HI$ (slow); then $HI+ICl\rightarrow HCl+I_2$ (fast).
+
+- [x] B only
+- [ ] A and B both
+- [ ] Neither A nor B
+- [ ] A only
+
+---
+
+Mechanism B has a slow step involving one H₂ and one ICl, giving rate $r=k[H_2][ICl]$. Mechanism A would be third order if elementary.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2007-67" title="AIPMT 2007 · Q67 · First-order half-life" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For a first-order reaction A → B with rate constant k and initial concentration 0.5 M, the half-life is:
+
+- [ ] $0.693/(0.5k)$
+- [ ] $\log2/k$
+- [ ] $\log2/(k\sqrt{0.5})$
+- [x] $\ln2/k$
+
+---
+
+First-order half-life is independent of initial concentration: $t_{1/2}=\ln2/k$.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2006-68" title="AIPMT 2006 · Q68 · Correct rate expression" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $2A+B\rightarrow3C+D$, which expression is incorrect for the reaction rate?
+
+- [x] $-\dfrac{d[C]}{3dt}$
+- [ ] $-\dfrac{d[B]}{dt}$
+- [ ] $\dfrac{d[D]}{dt}$
+- [ ] $-\dfrac{d[A]}{2dt}$
+
+---
+
+C is a product, so its concentration increases. The correct term is $+\frac13d[C]/dt$, not a negative derivative.
+</Quiz>
+
+<Quiz id="chem-kin-aipmt-2006-69" title="AIPMT 2006 · Q69 · NH₃ and H₂ rate relationship" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · answer independently checked.** [Question locator](https://neetcoaching.com/neet/pyq/chemistry/chemical-kinetics/)
+
+For $N_2+3H_2\rightarrow2NH_3$, relate the rates of NH₃ formation and H₂ disappearance.
+
+- [ ] $\dfrac{d[NH_3]}{dt}=-\dfrac13\dfrac{d[H_2]}{dt}$
+- [x] $\dfrac{d[NH_3]}{dt}=-\dfrac23\dfrac{d[H_2]}{dt}$
+- [ ] $\dfrac{d[NH_3]}{dt}=-\dfrac32\dfrac{d[H_2]}{dt}$
+- [ ] $\dfrac{d[NH_3]}{dt}=-\dfrac{d[H_2]}{dt}$
+
+---
+
+$\frac12d[NH_3]/dt=-\frac13d[H_2]/dt$. Rearranging gives $d[NH_3]/dt=-\frac23d[H_2]/dt$.
+</Quiz>
+
+## Results and marking
 
 <QuizResults />
+<ExamScoreSummary schemeLabel="NEET UG raw marking · +4 correct · −1 incorrect · 0 unanswered" />
+
+The score is a raw practice score calculated from quiz responses, not a percentile or rank prediction.
