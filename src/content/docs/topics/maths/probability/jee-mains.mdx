@@ -8,6 +8,8 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import fourByFourBoardSvg from './assets/four-by-four-board.svg?raw';
 
 # Probability — JEE Main
 
@@ -166,6 +168,8 @@ There are 36 equally likely face-pairs. Sum 4 occurs in $4+4+1=9$ ways; sum 5 oc
 
 <Quiz id="math-prob-main-pyq-09" title="2025 · 23 January · Evening Shift">
 **Third-party paper record · not official-paper-verified · JEE Main 2025 · 23 January · Evening Shift**
+
+<ThemeSvg svg={fourByFourBoardSvg} />
 
 A board has 16 squares arranged in a $4\times4$ grid. Two squares are chosen at random. Find the probability that they have no side in common.
 
