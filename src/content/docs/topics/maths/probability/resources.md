@@ -39,6 +39,12 @@ The JEE Main bank contains **29 third-party paper records** from 2022–2026; no
 
 The JEE Advanced bank contains **25 distinct stems** (27 response cards, with two linked shared-stem passages counted once): **1 official-paper-verified PYQ** (2017 Paper 2 Q43) and **24 third-party paper records**. Official paper question numbers are used only where checked; chapter-bank sequence numbers are never passed off as exam question numbers.
 
+## Diagram and visual-question audit
+
+- JEE Main's 4×4 board probability question is accompanied by a theme-adaptive redraw in `assets/four-by-four-board.svg`. Its source is the linked third-party paper record; the diagram is not presented as an official-paper scan.
+- JEE Advanced's 6×6 lattice question is accompanied by `assets/six-by-six-lattice.svg`. The 7×7 intersection-point geometry is preserved in a palette-adaptive schematic. The item remains a third-party paper record because the original official paper was not independently matched.
+- The figures are rendered through `ThemeSvg`, use N0ct palette variables, and include accessible titles/descriptions.
+
 ## Revision videos
 
 - **Required rapid chapter recap:** [Probability Class 12 RAPID REVISION](https://www.youtube.com/watch?v=SRJ1B8XOP4Y) — Kuldeep Sir, official Next Toppers 12th Science; approximately 21 minutes.
