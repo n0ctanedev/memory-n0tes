@@ -25,7 +25,7 @@ The Board probable set is written as practice, not as a prediction. Its items ar
 
 ## JEE Main — 24 distinct paper questions
 
-The bank contains **24 distinct source-located questions**: **16 questions whose principal skill is Applications of Derivatives** and **4 clearly labelled cross-topic PYQs** that test optimisation/extrema through another syllabus unit. There are no publisher-sample or original-practice quota fillers.
+The bank contains **24 distinct source-located questions**: **20 questions whose principal skill is Applications of Derivatives** and **4 clearly labelled cross-topic PYQs** that test optimisation/extrema through another syllabus unit. There are no publisher-sample or original-practice quota fillers.
 
 | Paper identity | Skill / source record |
 |---|---|

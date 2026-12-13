@@ -20,7 +20,7 @@ The CHSE Board bank uses independently worded, syllabus-mapped questions and doe
 
 ## JEE Main — 23 distinct question entries
 
-The Main bank contains **20 distinct paper questions**. There are no publisher-sample or original-practice fillers. Five January-session entries are retained from third-party paper records because NTA did not publish the full original shift papers; the question page labels them as third-party records rather than official-paper-verified PYQs. The remaining entries have paper locators and answer-key cross-checks.
+The Main bank contains **23 distinct paper questions** and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
 
 | Paper identity | Source / verification record |
 |---|---|
