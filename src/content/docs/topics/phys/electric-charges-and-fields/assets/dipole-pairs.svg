@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" role="img" aria-labelledby="title desc">
+<title id="title">Four pairs of electric dipoles</title>
+<desc id="desc">Four configurations P through S show two dipoles separated by distance two r along the x direction, with midpoint X. The dipole directions are upward-upward, upward-downward, upward-right, and right-right.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="currentColor"/></marker></defs>
+<g stroke="currentColor" fill="none" stroke-width="2">
+<path d="M80 84H340M80 176H340M80 268H340M80 360H340" stroke-dasharray="5 6" opacity=".4"/>
+<path d="M145 30V75M275 30V75M145 122V167M275 214V259M145 214V259M275 306V351" marker-end="url(#arr)"/>
+<path d="M145 122V167" marker-end="url(#arr)"/>
+<path d="M275 122V167" marker-end="url(#arr)"/>
+<path d="M145 214V259" marker-end="url(#arr)"/>
+<path d="M275 260H318" marker-end="url(#arr)"/>
+<path d="M145 352H190M275 352H320" marker-end="url(#arr)"/>
+<path d="M145 30V75M275 30V75" marker-end="url(#arr)"/>
+<path d="M145 122V167M275 167V122" marker-end="url(#arr)"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="19" font-weight="600">
+<text x="28" y="57">P</text><text x="28" y="149">Q</text><text x="28" y="241">R</text><text x="28" y="333">S</text>
+</g>
+<g fill="currentColor" stroke="none">
+<circle cx="145" cy="84" r="7"/><circle cx="275" cy="84" r="7"/>
+<circle cx="145" cy="176" r="7"/><circle cx="275" cy="176" r="7"/>
+<circle cx="145" cy="268" r="7"/><circle cx="275" cy="268" r="7"/>
+<circle cx="145" cy="360" r="7"/><circle cx="275" cy="360" r="7"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="17">
+<text x="210" y="73" font-style="italic">X</text><text x="210" y="165" font-style="italic">X</text><text x="210" y="257" font-style="italic">X</text><text x="210" y="349" font-style="italic">X</text>
+<text x="345" y="90">P: ↑  ↑</text><text x="345" y="182">Q: ↑  ↓</text><text x="345" y="274">R: ↑  →</text><text x="345" y="366">S: →  →</text>
+<text x="520" y="28" text-anchor="middle" font-size="15">dipoles at x = ±r</text>
+</g>
+<g stroke="currentColor" stroke-width="1.5" fill="none">
+<path d="M145 45V18H275V45" stroke-dasharray="4 4"/>
+<path d="M145 18H275"/>
+</g>
+<text x="210" y="12" fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle">2r</text>
+</svg>
