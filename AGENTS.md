@@ -1,6 +1,16 @@
 # Agent Instructions — Memory N0tes
 
 - Read GUIDELINES.md and the relevant files under guidelines/ before editing study content. Consult the matching chapter entry in the root-level SYLLABUS.md before creating or modifying any academic content; verify CHSE, JEE and NEET scope separately.
+## Mandatory syllabus gate
+
+Before **any** academic creation, editing or refactoring, open the exact subject/chapter entry in root `SYLLABUS.md`. Do not rely on memory, a generic NCERT chapter outline or another examination's scope.
+
+- **Notes:** identify the complete CHSE subtopic list first; retain all prescribed Board material in the main sequence; identify JEE/NEET-only additions separately; put verified additions only in the final extension section with the required caution callout.
+- **Formula Sheets:** check every formula, condition, method and identity against the chapter syllabus; separate CHSE formulas from examination-specific additions; keep extensions at the end; cross-check the sheet against the chapter Notes before registering it in a root Formula Sheet.
+- **Questions:** verify the chapter and every tested subtopic against the selected exam/session. Do not use entrance-only content in CHSE Board Questions. Mathematics Board Questions must remain direct Elements textbook questions only.
+- **Existing-content refactors:** classify each existing section/formula/question before moving, retaining or removing it. Preserve useful entrance material but move it to the correct final extension section; do not delete useful material merely because it is outside CHSE.
+- **Unclear scope:** record the precise ambiguity and source checked; do not guess, silently broaden Board scope or invent official syllabus coverage. Update the syllabus entry whenever a verified new official source changes the map.
+
 - Default to one maintainer-requested chapter at a time. When the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
 - Register only chapters and pages that contain real content. Never create placeholder files, empty boilerplate pages or pending-content notices.
 - Chapter overviews use index.mdx and start with Hindi synced revision-video tabs. Subject indexes may remain index.md.

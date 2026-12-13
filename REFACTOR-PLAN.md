@@ -54,15 +54,15 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P0.2 | Open the PR targeting main | **Complete** | PR #51 is open against main on refactor/syllabus-driven-content; it remains unmerged. Initial PR-head workflow confirmed `npm run check` and `npm run build` success; deploy job was skipped on pull_request as intended. |
 | P1 | Reconcile guidelines and enforce Quiz-only question banks | **Complete** | Reconciled GUIDELINES.md, AGENTS.md and guidelines/03–07: native Quiz for every bank question, source-faithful choice/fill-in formats, no disclosure/plain-Markdown fallbacks, syllabus-first CHSE/JEE/NEET classification, final extension sections and video source preferences. scripts/check-content.mjs now counts Quiz blocks only, rejects details/legacy wrappers, validates IDs/answers/explanations/QuizResults and removes legacy exemptions. Existing bank content violating the new standard remains P5 migration work; final CI validation follows P5/P6. |
 | P2 | Research and create the complete root syllabus | **Complete** | Added and source-audited root SYLLABUS.md: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology chapter entries; CHSE rationalised Class XII topics/official unit or chapter marks; JEE Main 2027 and NEET UG 2026 topic mappings; JEE Advanced 2027 explicitly pending with 2026 marked reference only. Includes official totals/marking, no invented per-chapter JEE/NEET weightage, detailed CHSE/JEE/NEET tags, source ambiguities, and links only to existing overview files. |
-| P3 | Make all agent workflows syllabus-aware | **Not started** | |
-| P4 | Rebuild root Formula Sheets and establish incremental registration | **Not started** | |
+| P3 | Make all agent workflows syllabus-aware | **Complete** | Added mandatory syllabus gates to AGENTS.md, GUIDELINES.md and guidelines/06-generation-workflow.md. Explicitly requires chapter/session scope checks before Notes, Formula Sheets, questions and existing-content refactors; distinguishes CHSE Board core from JEE/NEET extensions; requires final warning section; specifies uncertainty handling and formula-sheet cross-check before registration. |
+| P4 | Rebuild root Formula Sheets and establish incremental registration | **Complete** | Replaced the Mathematics, Physics and Chemistry root Formula Sheets with incremental indexes containing only chapter sheets that actually exist in this repository (Maths: AOD, Integrals, Vectors, Probability; Physics: Electric Charges and Fields, Electrostatic Potential and Capacitance; Chemistry: Solutions, Electrochemistry, Chemical Kinetics). Confirmed all nine linked chapter-level sheets exist. No Biology root sheet was created because no Biology chapter Formula Sheet exists. Root indices now document the same-set registration rule; detailed syllabus-extension audits remain in P5. |
 | P5 | Audit and refactor existing chapter content | **Not started** | |
 | P5.BIO | Apply Biology content, diagram, Mermaid, and question-quality standards | **Not started** | |
 | P6 | Add/update validators and run complete validation | **Not started** | |
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-13  
-**Current checkpoint:** P3 — enforce syllabus-aware workflows for every academic edit.
+**Current checkpoint:** P5 — audit and refactor every existing chapter.
 
 ---
 

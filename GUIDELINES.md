@@ -2,6 +2,8 @@
 
 These documents define the source, structure, writing and validation rules for all study content.
 
+**Mandatory syllabus gate:** before creating or modifying any academic content, consult the relevant chapter in root `SYLLABUS.md`. For Notes, Formula Sheets, question banks and existing-content refactors, classify CHSE Board scope separately from JEE/NEET scope; keep verified entrance-only additions at the end under the warning callout. Never infer syllabus inclusion from memory.
+
 Read this index and the relevant topic-specific guidelines before editing a chapter. Before creating or changing any academic content, consult the matching chapter entry in the root-level [SYLLABUS.md](SYLLABUS.md); the syllabus is authoritative for CHSE, JEE and NEET scope.
 
 ## Guideline index

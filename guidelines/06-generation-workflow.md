@@ -4,6 +4,19 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 
 ## 1. Confirm chapter and optional pages
 
+### Mandatory syllabus preflight — repeat for every type of academic edit
+
+Open the chapter entry in root `SYLLABUS.md` before drafting or editing. Record the applicable syllabus session and use this checklist:
+
+| Work type | Required scope check before editing |
+|---|---|
+| Notes | Read CHSE subtopics and verified exclusions; inspect JEE and/or NEET tags; keep Board sequence separate from entrance-only material and add the warning callout at the very end. |
+| Formula Sheet | Check every formula/method/condition against CHSE; classify entrance-only formulas by exam; cross-check with Notes; keep extensions last; register in the root sheet only after the chapter sheet is complete and checked. |
+| Question bank | Verify selected exam/session and topic inclusion; never classify entrance-only material as a Board question; retain the applicable response type, native Quiz requirement, provenance and quota. Maths Board items must be direct Elements textbook questions only. |
+| Existing-content refactor | Audit every section/question/formula against the chapter entry first; retain and relocate useful entrance material, repair omissions and remove only genuinely out-of-scope/incorrect content. |
+
+For an uncertain topic, inspect the cited official syllabus document. Record the ambiguity and avoid placing it in the CHSE core until resolved. Update `SYLLABUS.md` and affected content together when an official session document changes.
+
 - Identify the exact subject and requested scope.
 - Before any academic drafting or refactoring, read the matching chapter entry in the root-level `SYLLABUS.md`; classify CHSE Board content separately from JEE/NEET-only extensions.
 - Default to one chapter at a time. If the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
