@@ -145,10 +145,10 @@ $
 
 $M$ is molar mass; $n$ is the electrons required per formula unit in the electrode half-reaction; time is in seconds when current is in amperes.
 
-## Supplementary relation
+## Entrance extension — JEE Main 2027 / NEET UG 2026
 
-<Aside type="note">
-  **Scope note:** The CHSE syllabus explicitly lists the Nernst equation and the relation between Gibbs energy change and cell EMF. The equilibrium-constant form below is retained as a useful derived relation; do not treat it as a separately listed Board topic.
+<Aside type="caution">
+  **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The equilibrium-constant form below is a useful derived relation for entrance preparation, not a separately listed CHSE Board requirement.
 </Aside>
 
 For a balanced cell reaction:

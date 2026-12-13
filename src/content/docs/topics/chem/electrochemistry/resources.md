@@ -10,13 +10,14 @@ sidebar:
 
 ## CHSE Odisha syllabus and question sources
 
-- [Regular CHSE Odisha Chemistry syllabus, Class XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — Class XII Unit II, Electrochemistry: 12 periods and 9 marks. Its scope includes redox, cell EMF, standard electrode potentials, Nernst equation, Gibbs-energy / EMF relationship, conductance, conductivity, molar conductivity, dilution effects, Kohlrausch's law, electrolysis and Faraday's laws (elementary idea), dry / galvanic / electrolytic cells, lead accumulator, fuel cells and corrosion.
+- [BFC-PCMB Rationalised 2024 — official CHSE syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) — governing Board source. The Electrochemistry core is redox reactions and cell EMF; standard electrode potential; Nernst equation and applications to chemical cells; Gibbs-energy / cell-EMF relation; electrolytic conductance; specific and molar conductivity with concentration dependence; Kohlrausch's law; electrolysis and Faraday's law (elementary idea).
+- [Older CHSE Odisha Chemistry syllabus, Class XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — historical reference only. Its broader list of dry cells, lead accumulators, fuel cells and corrosion must not enlarge the BFC-PCMB Rationalised 2024 Board core.
 - [CHSE Odisha Chemistry Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — official topic-wise Unit II questions on salt bridges, cell EMF, electrode potential, Nernst equation, Gibbs energy, conductivity, molar conductivity, Kohlrausch's law, Faraday electrolysis, batteries, fuel cells and corrosion. This is a question bank, not an annual examination paper.
 - [Government of Odisha Class XII Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — supplementary CHSE-pattern source; check the current syllabus before selecting any older-pattern item.
 - [Sikhya Jyoti CHSE question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for annual papers and question-paper notices.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — Chapter 2, Electrochemistry; theory, worked examples and standard derivations.
 
-The Boards Questions page contains 30 independently worded **Probable** questions mapped to the current CHSE scope and to the topic coverage of the official CHSE Chemistry Question Bank 2023 (Unit II) and Government of Odisha 2022 workbook. No question is labelled a CHSE annual-paper PYQ without a verified original paper and authoritative answer record.
+The Boards Questions page contains 30 independently worded **Probable** questions. Their older CHSE question-bank/workbook source basis must be filtered against BFC-PCMB Rationalised 2024 before any item is counted as a current-syllabus Board question. Named batteries, fuel cells and corrosion from the 2023–24 syllabus are historical/practice enrichment, not current Board core.
 
 ## Entrance-exam syllabi and question papers
 
@@ -33,13 +34,18 @@ The Boards Questions page contains 30 independently worded **Probable** question
 - [NEET UG official documents](https://neet.nta.nic.in/documents/) — examination papers and answer keys.
 - [NEET Electrochemistry question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry) — locators for NEET 2026 Re-NEET 21 June Q67/Q70 and NEET 2025 Q69. These entries identify answers as cross-checked to NTA's final answer keys.
 
-## Revision videos
+## Revision-video audit — 14 December 2026
 
-- [Electrochemistry quick revision](https://www.youtube.com/watch?v=LSl11rFEdXc) — 30 min (maintainer-supplied).
-- [Electrochemistry chapter one-shot](https://www.youtube.com/watch?v=d4464t6ssCw) — 60 min (maintainer-supplied).
-- [Electrochemistry extended one-shot](https://www.youtube.com/watch?v=8RAhIFtABhU) — 150 min (maintainer-supplied).
+- **Quick Revision (under 30 min): not sourced.** The approved [Next Toppers / Tapur Ma'am rapid revision](https://www.youtube.com/watch?v=LSl11rFEdXc) is 33:01, so it exceeds the required maximum.
+- **Chapter One-Shot (60–90 min): not sourced.** The approved [Next Toppers / Tapur Ma'am full chapter one-shot](https://www.youtube.com/watch?v=8RAhIFtABhU) is 2:34:36, outside the required range.
+- **Focused Revision (15–20 min, optional): not sourced.** No approved, verified subtopic recap in the required range was identified.
+- **Extended Chapter One-Shot (120–150 min, optional): not sourced.** The same full chapter session is 154:36, 4:36 beyond the maximum.
+
+The former `d4464t6ssCw` entry was removed from the overview because its channel, educator, publication date and runtime could not be verified. Do not relax slot limits or insert an unverified player to fill a gap.
 
 ## Diagram and question-bank audit
+
+The two existing SVGs were retained after checking their scientific labels and diagram purpose; no replacement asset was needed. The current CHSE syllabus scope is the BFC-PCMB Rationalised 2024 list above. The older subject-specific 2023–24 syllabus and its question bank are historical practice sources only.
 
 - The assets directory contains an original galvanic-cell schematic with a salt bridge and electron-flow direction.
 - An original qualitative graph shows conductivity and molar conductivity trends on dilution; it is illustrative, not a reproduced examination-paper figure.
