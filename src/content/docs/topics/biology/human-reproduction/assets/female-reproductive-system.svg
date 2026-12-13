@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="640" viewBox="0 0 980 640" role="img" aria-labelledby="title desc">
+<title id="title">Schematic of the human female reproductive system</title>
+<desc id="desc">A frontal simplified schematic showing ovaries, fimbriae, infundibulum, ampulla, isthmus, uterus, cervix and vagina. It is not to scale.</desc>
+<rect x="8" y="8" width="964" height="624" rx="22" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
+<text x="490" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="var(--n0ct-text-primary)">Female reproductive system · schematic</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M390 185 C350 130 285 132 250 190 C230 224 247 260 280 267" stroke="var(--n0ct-primary)" stroke-width="13"/>
+  <path d="M590 185 C630 130 695 132 730 190 C750 224 733 260 700 267" stroke="var(--n0ct-primary)" stroke-width="13"/>
+  <path d="M390 185 C410 210 430 225 450 230" stroke="var(--n0ct-primary)" stroke-width="13"/>
+  <path d="M590 185 C570 210 550 225 530 230" stroke="var(--n0ct-primary)" stroke-width="13"/>
+  <path d="M450 230 Q490 202 530 230 L560 315 Q550 370 520 398 L520 445 Q490 466 460 445 L460 398 Q430 370 420 315 Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="7"/>
+  <path d="M460 445 L460 500 Q490 522 520 500 L520 445" stroke="var(--n0ct-warning)" stroke-width="10"/>
+  <path d="M460 500 L460 555 Q490 570 520 555 L520 500" stroke="var(--n0ct-success)" stroke-width="12"/>
+  <path d="M280 267 C300 240 330 238 350 260" stroke="var(--n0ct-accent)" stroke-width="9"/>
+  <path d="M700 267 C680 240 650 238 630 260" stroke="var(--n0ct-accent)" stroke-width="9"/>
+  <ellipse cx="270" cy="290" rx="36" ry="48" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="6"/>
+  <ellipse cx="710" cy="290" rx="36" ry="48" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="6"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="18">
+  <text x="85" y="130">Oviduct / fallopian tube</text><path d="M285 135 L355 165" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="75" y="250">Fimbriae</text><path d="M155 253 L245 258" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="75" y="330">Ovary</text><path d="M145 326 L230 300" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="755" y="205">Infundibulum</text><path d="M752 210 L720 242" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="755" y="280">Ampulla</text><path d="M752 284 L650 210" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="755" y="345">Isthmus</text><path d="M750 350 L555 300" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="755" y="410">Uterus</text><path d="M750 414 L545 380" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="755" y="485">Cervix</text><path d="M750 489 L526 477" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="755" y="560">Vagina</text><path d="M750 555 L520 540" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+</g>
+<text x="490" y="602" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="var(--n0ct-text-muted)">Conceptual frontal view only; not to scale. Oviduct segments are shown for orientation.</text>
+</svg>

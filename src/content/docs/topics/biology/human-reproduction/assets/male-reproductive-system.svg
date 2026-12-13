@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="640" viewBox="0 0 980 640" role="img" aria-labelledby="title desc">
+<title id="title">Schematic of the human male reproductive system</title>
+<desc id="desc">A simplified schematic showing paired testes, epididymides, vasa deferentia, seminal vesicles, ejaculatory ducts, prostate, urethra and penis. It is not to scale.</desc>
+<rect x="8" y="8" width="964" height="624" rx="22" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
+<text x="490" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="var(--n0ct-text-primary)">Male reproductive system · schematic</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M390 485 C380 430 388 375 425 324 C452 286 452 240 446 190" stroke="var(--n0ct-primary)" stroke-width="9"/>
+  <path d="M590 485 C600 430 592 375 555 324 C528 286 528 240 534 190" stroke="var(--n0ct-primary)" stroke-width="9"/>
+  <path d="M446 190 C448 150 475 130 490 126 C505 130 532 150 534 190" stroke="var(--n0ct-primary)" stroke-width="9"/>
+  <path d="M446 190 C432 153 402 145 376 166" stroke="var(--n0ct-secondary)" stroke-width="8"/>
+  <path d="M534 190 C548 153 578 145 604 166" stroke="var(--n0ct-secondary)" stroke-width="8"/>
+  <path d="M376 166 C330 200 322 275 354 330 C372 360 388 385 390 425" stroke="var(--n0ct-secondary)" stroke-width="8"/>
+  <path d="M604 166 C650 200 658 275 626 330 C608 360 592 385 590 425" stroke="var(--n0ct-secondary)" stroke-width="8"/>
+  <path d="M447 245 C460 220 480 213 490 213 C500 213 520 220 533 245" stroke="var(--n0ct-accent)" stroke-width="8"/>
+  <path d="M458 276 Q490 255 522 276 L518 310 Q490 328 462 310 Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-warning)" stroke-width="4"/>
+  <path d="M490 310 L490 475" stroke="var(--n0ct-success)" stroke-width="10"/>
+  <path d="M490 475 C490 510 515 530 550 530 L680 530" stroke="var(--n0ct-success)" stroke-width="18"/>
+  <path d="M490 475 C490 510 465 530 430 530 L300 530" stroke="var(--n0ct-success)" stroke-width="18"/>
+  <ellipse cx="386" cy="473" rx="38" ry="52" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="5"/>
+  <ellipse cx="594" cy="473" rx="38" ry="52" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="5"/>
+  <path d="M350 446 C330 420 337 396 356 389 C374 383 384 404 378 426" stroke="var(--n0ct-warning)" stroke-width="8"/>
+  <path d="M630 446 C650 420 643 396 624 389 C606 383 596 404 602 426" stroke="var(--n0ct-warning)" stroke-width="8"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="18">
+  <text x="90" y="145">Vas deferens</text><path d="M220 150 L344 198" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="690" y="140">Seminal vesicle</text><path d="M680 145 L610 166" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="690" y="260">Ejaculatory duct</text><path d="M675 265 L527 263" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="690" y="320">Prostate gland</text><path d="M675 325 L528 294" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="690" y="395">Urethra</text><path d="M675 400 L500 405" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="690" y="520">Penis</text><path d="M675 515 L640 530" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="85" y="420">Epididymis</text><path d="M210 415 L348 412" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+  <text x="95" y="510">Testis</text><path d="M160 505 L348 480" stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"/>
+</g>
+<text x="490" y="602" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="var(--n0ct-text-muted)">Conceptual arrangement only; not to scale. Follow the duct pathway in the notes.</text>
+</svg>

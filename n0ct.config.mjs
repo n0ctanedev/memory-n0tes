@@ -89,6 +89,8 @@ const maths = [["applications-of-derivatives","Applications of Derivatives"],["i
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
 const chemistry = [["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
+/** @type {Array<[string, string]>} */
+const biology = [["human-reproduction","Human Reproduction"]];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
@@ -104,6 +106,7 @@ const config = {
       subjectTopic('Maths', 'maths', 'lucide:sigma', 'maths', maths),
       subjectTopic('Physics', 'phys', 'lucide:atom', 'phys', physics),
       subjectTopic('Chemistry', 'chem', 'lucide:flask-conical', 'chem', chemistry),
+      subjectTopic('Biology', 'biology', 'lucide:dna', 'biology', biology, false),
     ].filter((topic) => topic !== null),
   },
 
@@ -127,6 +130,17 @@ const config = {
       rotateInterval: 5000,
       showRotateIndicator: true,
       announcements: [
+        {
+          id: 'chapter-biology-human-reproduction-2026-12-13',
+          content: 'Biology has arrived on Memory N0tes: Human Reproduction is the first Biology chapter. Have a look and help improve the format with your suggestions!',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/biology/human-reproduction/',
+          },
+          endDate: '2027-02-13',
+        },
         {
           id: 'chapter-chem-solutions-2026-12-12',
           content: 'Chemistry - Solutions has been refactored with CHSE notes, worked board practice and complete entrance question banks. Check it out..',
