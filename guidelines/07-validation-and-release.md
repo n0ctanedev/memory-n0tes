@@ -23,7 +23,7 @@ Before a PR, confirm:
 - Entrance PYQs carry the correct year/paper/session and worked explanations.
 - Every entrance bank uses separate, ordered source tiers: Official-paper-verified PYQs → Third-party paper records (not official-paper-verified) → Published sample/publisher practice → Original practice (not PYQs). Empty tiers are omitted; official and third-party records are never mixed under one generic PYQ heading.
 - Every non-original question has an accurate, visible provenance label and a question-level source locator. The resources ledger distinguishes official paper verification from official final-key verification and reports counts for each source tier.
-- No question stem, options/response format, source label/link or essential diagram is hidden in `<details>` or another collapsed container. For unsupported numeric/matching formats, only the worked answer may be collapsed; the question itself remains visible.
+- Every question in every question bank is a native Starlight Quiz block; question quotas count Quiz blocks only. No question, answer or explanation is placed in `<details>`, `<summary>`, an accordion, a custom wrapper or standalone Markdown. Unsupported response formats are recorded as blockers and are not counted as completed questions.
 - Numeric and other unsupported response formats preserve the actual paper response type; no artificial options are added. Shared stems and linked subparts remain together and count once.
 - A visual-source audit is documented. Relevant source diagrams and graph-dependent questions are retained faithfully; figures are visible beside the questions they support and use accessible, palette-aware assets where appropriate.
 - General MCQ and entrance pages use native Quiz components without parallel quiz UI.
@@ -36,11 +36,11 @@ Before a PR, confirm:
 
 A page below its minimum is incomplete. Do not report it as finished or merge it as a completed question bank.
 
-## Legacy-bank migration
+## Question-bank validation
 
-The minimums apply to every newly authored or refactored question bank. Existing chapters are migrated one chapter at a time, consistent with the one-chapter workflow. Until an existing chapter has been rebuilt to all applicable minimums, it must remain explicitly listed in the legacy-bank exemption set in `scripts/check-content.mjs`. Remove that chapter from the set in the same PR that brings every applicable question page up to the new minimum. Never add a newly created chapter to the exemption set.
+The content validator counts native `<Quiz>` blocks only for General MCQ, Boards Questions, JEE Main, JEE Advanced and NEET quotas. Every Quiz must have a unique stable ID, a keyed response, a post-submission explanation and a valid response syntax supported by the locked integration. Every bank page with quizzes must have exactly one `QuizResults` after the final question. Any details/summary/disclosure use or legacy question wrapper in a question-bank page is a validation error. There is no legacy exemption for non-Quiz questions and no separate count for unsupported formats.
 
-The validator enforces the minimums for every chapter outside that explicit legacy set. It also continues to validate IDs, keyed answers, QuizResults, Boards navigation and worked-answer presence on legacy pages.
+A question whose source response cannot be represented faithfully remains a documented technical blocker; do not count it toward the page quota and do not weaken the validator to pass it.
 
 ## Publication and notification channels
 

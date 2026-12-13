@@ -12,6 +12,26 @@ Keep the existing overview's content structure and presentation. The extension c
 - Maths follows Elements notation and treatment; distinguish CHSE scope from textbook extensions where relevant.
 - PCB notes use NCERT terminology and treatment while respecting CHSE scope.
 
+## CHSE scope and JEE/NEET-only extensions
+
+Before creating or refactoring Notes or a Formula Sheet, consult the matching subject/chapter entry in the root-level `SYLLABUS.md`.
+
+- Keep all topics prescribed by CHSE Odisha in the normal chapter sequence, even when they are also relevant to JEE or NEET.
+- Move only verified JEE/NEET-only topics, methods, derivations and formulas outside the CHSE scope into a separate final section at the very end of the Notes page or Formula Sheet.
+- Introduce that final section with the Starlight warning callout:
+
+```mdx
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** This content is included as additional preparation for JEE/NEET. It is not prescribed for the CHSE Board examination.
+</Aside>
+```
+
+- Do not classify material as an extension merely because it is difficult or advanced. Verify its status in `SYLLABUS.md`.
+- Do not remove useful entrance-exam content; separate it accurately. If scope is uncertain, research and record the uncertainty instead of guessing.
+- Keep all extension content after the CHSE material. Do not interrupt the Board learning sequence with entrance-only content.
+
+Apply the same classification and final-section rule to both chapter-overview Notes and chapter Formula Sheets.
+
 ## Reference formulas in chapter-overview notes
 
 - In Maths chapter-overview notes, visibly box the reusable formulas, standard integral/derivative forms, named identities, laws, theorem statements and test criteria students should recall or apply.

@@ -5,6 +5,7 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 ## 1. Confirm chapter and optional pages
 
 - Identify the exact subject and requested scope.
+- Before any academic drafting or refactoring, read the matching chapter entry in the root-level `SYLLABUS.md`; classify CHSE Board content separately from JEE/NEET-only extensions.
 - Default to one chapter at a time. If the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
 - Decide whether derivations/diagrams, a formula sheet and a rule sheet are appropriate from the curriculum and topic.
 - If optional-page usefulness cannot be determined confidently, ask the maintainer which optional pages to include. Do not assume.
@@ -27,7 +28,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
 - Place the verified revision-video tabs at the top. The required rapid recap (<30 min) and full one-shot (60–90 min) are separate resources; optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show each actual runtime right-aligned in minutes. Record missing mandatory videos as outstanding gaps.
-- Curate notes from the correct subject source and syllabus.
+- Curate notes from the correct subject source and the chapter's `SYLLABUS.md` entry. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required warning callout.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
 - In Maths chapter overviews, box reusable reference formulas, identities, standard forms and test criteria; keep worked-example calculations and their final answers unboxed. Put every reference formula in its own display block and add `{/* reference-formula */}` before each boxed block in migrated notes pages.
@@ -38,7 +39,7 @@ For the subject index, chapter overview/notes page and every formula/rule sheet,
 
 ## 5. Create optional reference pages
 
-Create relevant formula, rule and resources pages only when useful. Formula sheets use their separate setup/conditions → final-result layout: box only final formula results, leave supporting identities/cases/intermediate steps unboxed where appropriate, and separate each variant with a blank line. Do not use the formula-sheet rule to strip reference-formula boxes from the chapter overview. Rule sheets use a compact table. Never create empty optional files.
+Create relevant formula, rule and resources pages only when useful. Formula sheets use their separate setup/conditions → final-result layout: box only final formula results, leave supporting identities/cases/intermediate steps unboxed where appropriate, and separate each variant with a blank line. Classify every formula against `SYLLABUS.md`; put JEE/NEET-only formulas in a distinct final extension section with the warning callout. Do not use the formula-sheet rule to strip reference-formula boxes from the chapter overview. Rule sheets use a compact table. Never create empty optional files.
 
 ## 6. Create derivations or diagrams
 
@@ -50,7 +51,7 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 ## 7. Create Boards Questions and General MCQ
 
-- Boards Questions must contain **at least 30 distinct questions**, with complete worked answers. Cover the full CHSE chapter scope, include identifiable CHSE PYQs wherever available and fill topic/format gaps with source-grounded CHSE-pattern probables. Include short, long, numerical, proof, graph and diagram formats where applicable to the current CHSE pattern.
+- Boards Questions must contain **at least 30 distinct questions**, with complete worked answers. Cover the full CHSE chapter scope, include identifiable CHSE PYQs wherever available and fill topic/format gaps with source-grounded CHSE-pattern probables. Every question must be a native Starlight Quiz using a faithful supported response type; never use plain Markdown, `<details>`, `<summary>` or custom question wrappers. Preserve the actual response format. If a proof/essay/matching response cannot be represented faithfully, record the exact technical limitation and block the affected item/bank rather than changing its format.
 - General MCQ must contain **at least 25 distinct native Quiz questions**, each with a checked answer and explanation. Cover the chapter progressively from foundational understanding to challenging application/synthesis.
 - Audit every JEE Main and JEE Advanced question source for graphs/diagrams; include a few genuine graph/diagram-dependent items where relevant, using verified source diagrams for PYQs or original SVGs for clearly labelled Practice.
 - Use stable question numbering for Boards Questions (Q01, Q02, …) and stable unique Quiz IDs for MCQs.
@@ -72,8 +73,8 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
   - **Original practice — not a PYQ** for independently authored material.
 - Present the question page in this exact visible source order, omitting empty tiers: **Official-paper-verified PYQs → Third-party paper records → Published sample/publisher practice → Original practice**. Never mix officially verified and third-party records under one generic “Previous-year questions” heading. Never use bare “PYQ” as the only identity/provenance label.
 - Each non-original question must show a concise tier label and a question-level source locator. Put the detailed official-paper/key links, secondary archive identity and research notes in the chapter's `resources.md`. Do not interrupt the questions with methodology essays or publisher branding.
-- **Never collapse the question itself.** The question's identity, source label, full stem, options/response format and necessary diagram must render visibly without interaction. For numerical, matching, shared-stem or unsupported formats, only the worked answer/solution may be inside `<details>` with a summary such as “Worked solution”. The source link should remain visible next to the stem. Do not put the question, options, source or figure inside a dropdown.
-- Use native Starlight Quiz for response formats it supports faithfully. Use plain Markdown for numeric-answer, matching or other unsupported types; preserve the original response format and do not fabricate choices. Keep shared stems together. Place exactly one `QuizResults` after the choice-based bank.
+- Keep the complete question identity, source label, stem, options/response format and necessary diagram visible inside its native Quiz block. Explanations and worked solutions belong in the Quiz's post-submission content section; never use `<details>`, `<summary>` or another disclosure component for any question-bank content.
+- Use native Starlight Quiz for every question. Use choice syntax for single/multiple choice and fill-in-the-blank only for exact-match responses the plugin supports. Do not use plain Markdown, `<details>`, `<summary>` or custom fallbacks for unsupported formats. Record an exact technical blocker when the original format cannot be represented faithfully. Keep shared stems together and place exactly one `QuizResults` after all question Quiz blocks.
 - Every item needs a checked answer and an independently reproducible explanation. Explain all correct/incorrect statements for multiple-correct items; for numeric items show substitutions, conditions, units and the accepted response.
 - After PYQ searches, inspect pre-made sample papers, mock papers and publisher question collections (PW, Next Toppers, Cengage, Arihant and other credible sources) only to fill remaining syllabus/coverage gaps. Record exact title/edition/year/URL and label as sample/publisher practice, never PYQ.
 - Only after both the relevant PYQ pool and pre-made published pool have been searched may original questions fill a genuine shortfall. They must match actual JEE/NEET difficulty: multi-step, non-routine, parameter/condition-sensitive, diagram-dependent or concept-combining. Do not use board-level drills, routine substitutions or number-swapped clones. If the sourced pool already exceeds 20 and covers the chapter well, do not add original filler just to make the page longer.

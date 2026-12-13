@@ -1,5 +1,18 @@
 # 5. Revision videos
 
+## Subject-level source preferences
+
+Check these preferred sources first when selecting a suitable revision resource:
+
+| Subject | Preferred source |
+|---|---|
+| Mathematics | Official Next Toppers Class 12 / 12th Science channel |
+| Physics | Official Next Toppers Class 12 / 12th Science channel |
+| Chemistry | Official Next Toppers Class 12 / 12th Science channel |
+| Biology | Official Physics Wallah (PW) channels and verified PW teacher channels |
+
+These are preferences within the strict source/teacher whitelist below, not permission to use an unverified channel or unsuitable video. If the preferred source has no video that meets the required chapter coverage, teacher, language and runtime criteria, select another approved source or report the resource gap. Do not relax the whitelist or runtime rules.
+
 ## Strict source and teacher whitelist
 
 Revision videos may come **only** from these sources:

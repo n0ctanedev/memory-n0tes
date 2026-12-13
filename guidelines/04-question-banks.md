@@ -24,6 +24,20 @@ Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics p
 - A question duplicated across sections or pages does not increase the count.
 - Every counted question must have a complete, checked answer. Board questions need full worked answers; entrance questions need a worked explanation, not just an answer key.
 
+## Native Quiz requirement — all question banks
+
+Every question in **General MCQ, Boards Questions, JEE Main, JEE Advanced and NEET** must be one native Starlight Quiz block. A question only counts toward its page quota when it is represented by a valid Quiz block.
+
+- Single-correct and multiple-correct questions use the plugin's native checkbox-list syntax (`- [x]` / `- [ ]`). Multiple correct answers are represented by multiple checked choices.
+- Exact-response questions may use the plugin's fill-in-the-blank syntax (`[[answer]]`) only when the original response can be faithfully and deterministically graded by its exact-match behaviour. State any required unit, sign and rounding format in the stem. Do not assume numerical tolerance, aliases or symbolic equivalence.
+- For choice questions, put the explanation after the answer options in the Quiz's post-submission content. For fill-in-the-blank questions, use the plugin's `---` separator before the post-submission explanation.
+- Preserve the original question type, source identity, values, conditions, options and figures. Never invent distractors or change a numerical/free-response question into an MCQ just to fit the component.
+- Do not use `<details>`, `<summary>`, accordions, HTML disclosure containers, custom question components or plain-Markdown question fallbacks anywhere in a question-bank page. This prohibition includes worked answers and explanations.
+- If a question's response type cannot be represented faithfully by the installed Quiz integration (for example, a proof/essay response or a matching format without native support), record the exact question, source and technical limitation in the chapter's resources/audit record. Mark the item and the affected bank as **Blocked** until an approved faithful representation exists. Do not silently omit it, count it outside Quiz, or alter its response type.
+- Keep exactly one `QuizResults` component after all question Quiz blocks on a bank page. Use stable unique Quiz IDs and retain existing IDs when the underlying question is unchanged.
+
+The installed `starlight-quiz` integration supports single-choice, multiple-choice and fill-in-the-blank questions. Verify the project's locked package version and the upstream component documentation before relying on any additional response type.
+
 ## Boards Questions — boards-questions.md
 
 This page contains questions **and their answers**. It is not a source-policy essay.
@@ -84,9 +98,7 @@ Every JEE Main, JEE Advanced and NEET page must present question sources in this
 
 Do not mix official-paper-verified questions and third-party paper records under one generic “Previous-year questions” heading. Do not use bare “PYQ” as the only provenance label. Distinguish “Verified PYQ” from “Third-party paper record”; mark material changes as “Adapted PYQ” and disclose the adaptation. An adapted item belongs with its underlying source tier, not with original practice. When source status is uncertain, choose the less-assertive classification.
 
-A question's **entire stem must remain visible on the page**. Never wrap the whole question, its provenance, source link, options or essential diagram inside `<details>`, an accordion or another collapsed component. For numerical-answer, matching, shared-stem or other formats that the native Quiz cannot represent faithfully, render the title, question text, response format and source label normally; only the answer and worked solution may be collapsed under a concise “Worked solution” summary. Keep the solution adjacent to its question. Native Starlight Quiz remains the preferred format for supported choice-based items. Do not invent options for a numeric question.
-
-Show the source-tier label and a question-level source locator beside every non-original question. Keep the detailed paper/key audit in `resources.md`; avoid long research commentary between questions. The question page should open with a concise scope/count note, then the ordered source tiers, followed by one `QuizResults` component after the choice-based questions. Preserve shared stems as one visible question and count them once. Put a figure directly beside the relevant visible question; do not hide or detach a diagram from the stem it explains.
+A question's **entire stem and source identity must remain visible within its native Quiz block**. Keep diagrams, source labels and source locators in the question content, not in a collapsed wrapper. The answer and worked explanation belong in that Quiz's post-submission content. No part of a question-bank question, answer or explanation may be placed in a disclosure container.
 
 The source ledger in `resources.md` must report separate counts for official-paper-verified PYQs, third-party paper records, adapted PYQs (with their underlying source tier), sample/publisher practice and original practice. For verified items, link the inspected official paper and final key when available. For third-party records, name and link the secondary locator and explicitly say the original official paper was not independently verified. Record the syllabus year, searches performed, exclusions, duplicate/shared-stem decisions, visual audit and remaining gaps. Never inflate the official count with secondary transcriptions.
 
@@ -115,11 +127,13 @@ The source ledger in `resources.md` must report separate counts for official-pap
 
 ### Match the actual examination format
 
-- JEE Main Paper 1 (2027 pattern checked): Mathematics has a Section A of single-correct MCQs and a Section B of numerical-answer questions. Preserve that difference. Use native Quiz for MCQs; render numeric-response items as a clear question followed by a collapsible worked answer (for example, an HTML details/summary block). Do not invent distractors to turn a numerical PYQ into an MCQ.
-- JEE Main marking and section rules can change. Derive any score summary from the applicable current bulletin; never hard-code a remembered format onto another year.
-- JEE Advanced formats and marking rules vary by year and question. Preserve the format used by the source paper: single-correct, multiple-correct, numerical/integer, matching or shared-stem. Keep multi-part questions together when they share a stem, and retain numeric-response questions without artificial options.
-- The native Starlight Quiz supports choice-based questions; use it for supported MCQs/multiple-correct selections. Use a collapsible worked-answer block for numeric responses, matching/shared-stem formats that the plugin cannot represent faithfully, or any other unsupported format. Do not fake a format to fit the component.
-- NEET is limited to its actual subjects and current syllabus. Do not create NEET Maths or JEE Biology pages.
+- Follow the response type specified by the applicable examination's official paper and current information bulletin; do not assume a remembered pattern applies to another session.
+- Represent single-correct and multiple-correct choice questions with native Quiz choices.
+- Represent deterministic numerical/integer responses with native Quiz fill-in-the-blank only when its exact-match behaviour can check the stated response format faithfully.
+- Do not invent distractors, convert a numerical response to MCQ, or alter units, precision, signs, accepted values or the original paper's response type.
+- The Quiz integration does not provide arbitrary free-text essay/proof grading, matching widgets or numerical tolerance. Do not simulate those formats with details, custom controls or plain-Markdown fallbacks. Record the exact unsupported question and block that item/bank pending a faithful implementation.
+- Keep shared-stem material together in one native Quiz block where the original structure is a single problem; preserve its parts and count it once.
+- Add the worked explanation to the Quiz's post-submission content. For choice questions, place it after the option list; for fill-in-the-blank, separate it with the plugin's `---` content separator.
 
 ### Question construction and solutions
 
