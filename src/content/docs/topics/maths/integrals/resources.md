@@ -73,7 +73,12 @@ The Advanced page contains **24 distinct JEE Advanced question stems**. Shared-s
 | [2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) | Q57 — periodicity of an antiderivative. |
 | [2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) | Q52 — repeated composition followed by integration. |
 
-The chapter-wise review covers 39 tagged Integral Calculus questions from 2016–2026; this page deliberately retains the definite-integral, limit-of-sum, repeated-integration and integral-defined-function material while excluding the separately classified Area Under Curves and unrelated calculus topics ([question-by-question topic index](https://previousyearquestions.app/jee-advanced/chapters/integral-calculus/)). The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the paper source of truth.
+The chapter-wise review covers 39 tagged Integral Calculus questions from 2016–2026; this page deliberately retains the definite-integral, limit-of-sum, repeated-integration and integral-defined-function material while excluding the separately classified Area Under Curves and unrelated calculus topics ([question-by-question topic index](https://previousyearquestions.app/jee-advanced/chapters/integral-calculus/)). | 2015 Paper 2 | Periodic ratio of definite integrals; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-029/), [official paper](https://jeeadv.ac.in/past_qps/2015_2.pdf). |
+| 2012 Paper 2 | Symmetric-limit integral with an odd logarithmic term; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-017/), [official paper](https://jeeadv.ac.in/past_qps/2012_2.pdf). |
+| 2011 Paper 1 | Definite-integral reflection after the substitution $t=x^2$; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-014/), [official paper](https://jeeadv.ac.in/past_qps/2011_1.pdf). |
+| 2008 Paper 1 | Fundamental theorem of calculus and odd implicit branch; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-005/), [official paper](https://jeeadv.ac.in/past_qps/2008_1.pdf). |
+
+The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the paper source of truth.
 
 ## Approved Hindi / English revision videos
 

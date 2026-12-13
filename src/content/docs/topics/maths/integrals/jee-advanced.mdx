@@ -1,6 +1,6 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "24 JEE Advanced PYQs covering definite-integral properties, limit-of-sums and repeated integration techniques."
+description: "28 JEE Advanced PYQs covering definite-integral properties, limit-of-sums and repeated integration techniques."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -793,6 +793,132 @@ By continuity and strict monotonicity, there is exactly one root in $[0,1]$: $\b
 
 </details>
 
+
+<Quiz id="math-integrals-adv-pyq-2015-p2-periodic-integral-ratio" title="JEE Advanced 2015 · Paper 2 · Periodic integral ratio">
+**Verified PYQ · multiple correct · definite integrals with periodic factors** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-029/) · [official Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf))
+
+Let
+$
+L=
+\frac{\displaystyle\int_0^{4\pi}e^t\left(\sin^6(at)+\cos^4(at)\right)\,dt}
+{\displaystyle\int_0^\pi e^t\left(\sin^6(at)+\cos^4(at)\right)\,dt}.
+$
+Which pairs $(a,L)$ are possible?
+
+- [x] $a=2,\quad L=\dfrac{e^{4\pi}-1}{e^\pi-1}$
+- [ ] $a=2,\quad L=\dfrac{e^{4\pi}+1}{e^\pi+1}$
+- [x] $a=4,\quad L=\dfrac{e^{4\pi}-1}{e^\pi-1}$
+- [ ] $a=4,\quad L=\dfrac{e^{4\pi}+1}{e^\pi+1}$
+
+---
+
+For $a=2$ and $a=4$, the periodic factor
+$
+P_a(t)=\sin^6(at)+\cos^4(at)
+$
+has period dividing $\pi$. Split the numerator into four intervals of length $\pi$ and put $t=u+k\pi$:
+$
+\begin{aligned}
+\int_0^{4\pi}e^tP_a(t)\,dt
+&=\sum_{k=0}^{3}e^{k\pi}
+\int_0^\pi e^uP_a(u)\,du\\\\
+&=\left(1+e^\pi+e^{2\pi}+e^{3\pi}\right)
+\int_0^\pi e^uP_a(u)\,du.
+\end{aligned}
+$
+Thus
+$
+L=1+e^\pi+e^{2\pi}+e^{3\pi}
+=\frac{e^{4\pi}-1}{e^\pi-1}.
+$
+The correct options are $\boxed{A,C}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2012 · Paper 2 · symmetric definite integral</summary>
+
+**Verified PYQ · single-correct** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-017/) · [official Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf))
+
+Evaluate
+$
+I=\int_{-\pi/2}^{\pi/2}
+\left(x^2+\ln\frac{\pi+x}{\pi-x}\right)\cos x\,dx.
+$
+
+- [ ] $0$
+- [x] $\dfrac{\pi^2}{2}-4$
+- [ ] $\dfrac{\pi^2}{2}+4$
+- [ ] $\pi^2$
+
+The logarithmic term is odd because
+$
+\ln\frac{\pi-x}{\pi+x}
+=-\ln\frac{\pi+x}{\pi-x},
+$
+while $\cos x$ is even. Its integral over symmetric limits vanishes. Hence
+$
+\begin{aligned}
+I&=2\int_0^{\pi/2}x^2\cos x\,dx\\\\
+&=2\left[x^2\sin x+2x\cos x-2\sin x\right]_0^{\pi/2}\\\\
+&=\boxed{\frac{\pi^2}{2}-4}.
+\end{aligned}
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2011 · Paper 1 · definite integral by reflection</summary>
+
+**Verified PYQ · single-correct** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-014/) · [official Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf))
+
+Evaluate
+$
+I=\int_{\sqrt{\ln2}}^{\sqrt{\ln3}}
+\frac{x\sin x^2}
+{\sin x^2+\sin(\ln6-x^2)}\,dx.
+$
+
+- [x] $\dfrac14\ln\dfrac32$
+- [ ] $\dfrac12\ln\dfrac32$
+- [ ] $\ln\dfrac32$
+- [ ] $\dfrac16\ln\dfrac32$
+
+Put $t=x^2$, so $x\,dx=dt/2$ and the bounds become $\ln2,\ln3$. Since these add to $\ln6$, the substitution $t\mapsto\ln6-t$ maps the interval to itself and interchanges the two sine terms. Adding the transformed integral gives
+$
+2I=\frac12\int_{\ln2}^{\ln3}dt
+=\frac12\ln\frac32.
+$
+Therefore $\boxed{I=\frac14\ln\frac32}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2008 · Paper 1 · fundamental theorem of calculus</summary>
+
+**Verified PYQ · single-correct** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-005/) · [official Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf))
+
+The equation
+$
+y^3-3y+x=0
+$
+defines a unique differentiable function $g(x)$ on $(-2,2)$ with $g(0)=0$. Which expression equals
+$
+\int_{-1}^{1}g'(x)\,dx?
+$
+
+- [ ] $2g(-1)$
+- [ ] $0$
+- [ ] $-2g(1)$
+- [x] $2g(1)$
+
+By the fundamental theorem,
+$
+\int_{-1}^{1}g'(x)\,dx=g(1)-g(-1).
+$
+If $y$ solves $y^3-3y+x=0$, then $-y$ solves the equation with $-x$. The branch through the origin is odd, so $g(-1)=-g(1)$. Therefore
+$
+\boxed{\int_{-1}^{1}g'(x)\,dx=2g(1)}.
+$
+</details>
+
 <QuizResults />
 
-**Count:** 24 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.
+**Count:** 28 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.
