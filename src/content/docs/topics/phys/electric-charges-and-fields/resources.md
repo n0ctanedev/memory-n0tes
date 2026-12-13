@@ -41,6 +41,19 @@ The Boards Questions page contains one paraphrased annual-paper PYQ (2025(A), Gr
 
 The JEE Main bank contains **27 paper-sourced questions**: **2 official-paper-verified** (original papers and NTA final keys checked) and **25 third-party paper records** not independently matched to the original NTA paper. The JEE Advanced bank contains **9 official-paper-verified PYQs**, **1 third-party paper record** (2022 Paper 2 Q9; secondary locator not independently matched to the official paper), and **20 original Practice questions**. Practice remains a separate tier; no authored item is labelled a PYQ.
 
+## Diagram and visual-question audit
+
+The JEE Advanced page restores the figure-dependent source questions with accessible, theme-adaptive SVG redraws. These are redrawn schematics, not official-paper image extracts:
+
+- **Coaxial cylinders and intersecting plane** — JEE Advanced 2025 Paper 2 Q2; [official paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf).
+- **Four dipole-pair configurations** — JEE Advanced 2025 Paper 1 Q14; [official paper](https://jeeadv.ac.in/past_qps/2025_1_English.pdf).
+- **External charges around a regular hexagon** — JEE Advanced 2022 Paper 1 Q13; [official paper](https://jeeadv.ac.in/past_qps/2022_1_English.pdf).
+- **Hemisphere and inverted-cone Gaussian surface** — JEE Advanced 2022 Paper 2 Q6; [official paper](https://jeeadv.ac.in/past_qps/2022_2_English.pdf).
+- **Dipole outside a uniformly charged spherical shell** — JEE Advanced 2024 Paper 2 Q5; [official paper](https://jeeadv.ac.in/past_qps/2024_2_English.pdf).
+- **Point charge and cylindrical Gaussian surface** — JEE Advanced 2024 Paper 2 numerical Q10; [official paper](https://jeeadv.ac.in/past_qps/2024_2_English.pdf).
+
+Each redraw preserves the geometry/labels needed by its stem and is rendered via `ThemeSvg` with accessible labels and N0ct palette tokens. The 2022 Paper 2 Q9 candidate remains in the third-party tier and is not included in this official-figure list.
+
 ## Verified CHSE PYQ and paper-scope audit
 
 - **Included:** [CHSE Physics 2025(A) paper scan — printed first page](https://cdn.aglasem.com/aglasem-doc/de41bb84-2429-11f1-be8b-0a5e36bc6706/1.jpg). Group A Q1(a) asks which law governs the force between stationary electric charges. It is paraphrased as Q31; the answer is Coulomb's law. The printed paper cover identifies the annual paper as 2025(A). This is a third-party-hosted scan, not an official CHSE-hosted copy; use the [Sikhya Jyoti official question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) for the authoritative archive.
