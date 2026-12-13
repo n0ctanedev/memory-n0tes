@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Concentration–time alternatives for a reversible first-order reaction</title>
+  <desc id="desc">Four candidate concentration-time plots for R reversibly forming P. In the correct option C, reactant R decreases from its initial value to 0.8 of the total concentration and product P increases from zero to 0.2, as required when the reverse rate constant is four times the forward rate constant.</desc>
+  <rect width="1200" height="760" fill="var(--n0ct-base)"/>
+  <text x="600" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="30" font-weight="700">Reversible first-order reaction: R ⇌ P</text>
+  <text x="600" y="82" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="19">Initial state: [R] = [R]₀, [P] = 0  ·  kᵦ = 4k𝒇  ·  total concentration is conserved</text>
+
+  <g transform="translate(55 112)">
+    <rect x="0" y="0" width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="24" y="34" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">A</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M70 85H480M70 145H480M70 205H480"/></g>
+    <path d="M70 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M70 65C130 143 205 181 480 181" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 220C145 144 220 94 480 94" fill="none" stroke="var(--n0ct-secondary)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 181H480M70 94H480" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="4 7" opacity=".65"/>
+    <text x="16" y="70" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">1.0</text>
+    <text x="16" y="187" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0.2</text>
+    <text x="16" y="225" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0</text>
+    <text x="280" y="254" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">Time</text>
+    <text x="82" y="58" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">R</text>
+    <text x="445" y="89" fill="var(--n0ct-secondary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">P</text>
+    <text x="468" y="236" text-anchor="end" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="14">wrong limits</text>
+  </g>
+
+  <g transform="translate(625 112)">
+    <rect x="0" y="0" width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="24" y="34" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">B</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M70 85H480M70 145H480M70 205H480"/></g>
+    <path d="M70 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M70 65C135 115 195 145 480 145" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 220C140 170 205 145 480 145" fill="none" stroke="var(--n0ct-secondary)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 145H480" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="4 7" opacity=".65"/>
+    <text x="16" y="70" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">1.0</text>
+    <text x="16" y="151" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0.5</text>
+    <text x="16" y="225" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0</text>
+    <text x="280" y="254" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">Time</text>
+    <text x="82" y="58" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">R</text>
+    <text x="445" y="132" fill="var(--n0ct-secondary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">P</text>
+    <text x="468" y="236" text-anchor="end" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="14">wrong limits</text>
+  </g>
+
+  <g transform="translate(55 420)">
+    <rect x="0" y="0" width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-primary)" stroke-width="3"/>
+    <text x="24" y="34" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">C</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M70 85H480M70 145H480M70 205H480"/></g>
+    <path d="M70 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M70 65C128 105 184 94 480 94" fill="none" stroke="var(--n0ct-primary)" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M70 220C135 182 192 181 480 181" fill="none" stroke="var(--n0ct-secondary)" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M70 94H480M70 181H480" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="4 7" opacity=".65"/>
+    <text x="16" y="70" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">1.0</text>
+    <text x="16" y="100" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0.8</text>
+    <text x="16" y="187" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0.2</text>
+    <text x="16" y="225" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0</text>
+    <text x="280" y="254" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">Time</text>
+    <text x="82" y="58" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">R</text>
+    <text x="445" y="174" fill="var(--n0ct-secondary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">P</text>
+    <rect x="350" y="14" width="145" height="28" rx="14" fill="var(--n0ct-primary)"/>
+    <text x="422" y="34" text-anchor="middle" fill="var(--n0ct-base)" font-family="Arial,sans-serif" font-size="14" font-weight="700">CORRECT LIMITS</text>
+  </g>
+
+  <g transform="translate(625 420)">
+    <rect x="0" y="0" width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="24" y="34" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">D</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M70 85H480M70 145H480M70 205H480"/></g>
+    <path d="M70 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M70 220C130 155 220 105 480 94" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 65C135 130 220 175 480 181" fill="none" stroke="var(--n0ct-secondary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="16" y="70" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">1.0</text>
+    <text x="16" y="225" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="15">0</text>
+    <text x="280" y="254" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">Time</text>
+    <text x="82" y="212" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">R</text>
+    <text x="82" y="58" fill="var(--n0ct-secondary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">P</text>
+    <text x="468" y="236" text-anchor="end" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="14">wrong initial state</text>
+  </g>
+
+  <g transform="translate(355 720)" font-family="Arial,sans-serif" font-size="17" font-weight="700">
+    <path d="M0 0H40" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/><text x="50" y="6" fill="var(--n0ct-text-primary)">[R]</text>
+    <path d="M130 0H170" stroke="var(--n0ct-secondary)" stroke-width="5" stroke-linecap="round"/><text x="180" y="6" fill="var(--n0ct-text-primary)">[P]</text>
+  </g>
+</svg>

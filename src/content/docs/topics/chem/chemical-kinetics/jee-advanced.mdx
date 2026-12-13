@@ -7,10 +7,138 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import kineticsReversibleSvg from './assets/jee-advanced-2026-p1-q2-reversible.svg?raw';
+import kineticsFirstOrderGraphsSvg from './assets/jee-advanced-2026-p2-q5-first-order.svg?raw';
 
 # Chemical Kinetics — JEE Advanced
 
-20 original higher-level practice questions · not PYQs. Catalysis coverage is provisionally aligned with the latest complete official 2026 syllabus; recheck when the 2027 syllabus is published.
+28 distinct problems · eight JEE Advanced PYQ records plus original higher-level practice. Scope is provisionally aligned with the latest complete official 2026 syllabus; recheck when the 2027 syllabus is published.
+
+## Verified and traceable previous-year questions
+
+
+<Quiz id="chem-kinetics-advanced-pyq-2026-p1-q2" title="JEE Advanced 2026 · Paper 1 · Q2" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper-record cross-check; graph redrawn schematically.**
+
+For the reversible reaction $R\rightleftharpoons P$, both directions are first-order elementary reactions at constant temperature. Initially $[R]=[R]_0$ and $[P]=0$. If $k_b=4k_f$, choose the correct concentration-time graph.
+
+<figure><ThemeSvg svg={kineticsReversibleSvg} /><figcaption>Four schematic alternatives for the time evolution of R and P; only option C has the correct equilibrium composition.</figcaption></figure>
+
+- [ ] A
+- [ ] B
+- [x] C
+- [ ] D
+
+---
+
+At equilibrium, $k_f[R]_{eq}=k_b[P]_{eq}$, so $[R]_{eq}=4[P]_{eq}$. Since the total concentration is conserved, $[R]_{eq}=0.8[R]_0$ and $[P]_{eq}=0.2[R]_0$. Only C has these limiting values. [Official paper](https://jeeadv.ac.in/past_qps/2026_1_English.pdf).
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2026-p2-q5" title="JEE Advanced 2026 · Paper 2 · Q5" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper-record cross-check; multiple correct; graph redrawn schematically.**
+
+For a first-order reaction $R\rightarrow P$ at fixed temperature, select the correct graphical representations.
+
+<figure><ThemeSvg svg={kineticsFirstOrderGraphsSvg} /><figcaption>Schematic alternatives for the product concentration, reactant-rate derivative, product-rate derivative and rate constant.</figcaption></figure>
+
+- [ ] A
+- [ ] B
+- [x] C
+- [x] D
+
+---
+
+$[P]=[R]_0(1-e^{-kt})$ rises with decreasing slope, not with the concave-up shape in A. Also $d[R]/dt=-k[R]$, so its graph against $[R]$ has negative, not positive, slope. The product-formation rate $d[P]/dt=k[R]_0e^{-kt}$ decays exponentially, and $k$ is constant at fixed temperature. Therefore C and D are correct. [Official paper](https://jeeadv.ac.in/past_qps/2026_2_English.pdf).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2025 · Paper 2 · Q12 · pseudo-first-order relative-error numerical response</summary>
+
+**PYQ · official paper-record cross-check; answer independently recomputed.**
+
+For $A+R\rightarrow$ products, the rate is $k[A][R]$. Initially $[R]_0=10[A]_0$. If the reaction is approximated as pseudo-first-order by treating $[R]$ as constant, find the relative error (in %) in the rate when the reaction is 40% complete.
+
+**Answer: 4.16% (accepted range 4.00–4.25%)**
+
+At 40% completion, $[A]=0.6[A]_0$ and $[R]=9.6[A]_0$. The exact rate is $5.76k[A]_0^2$. Holding $[R]$ at its initial value gives $6.00k[A]_0^2$. Thus the relative error is $(6.00-5.76)/5.76\times100=4.17\%$, within the accepted range. [Official paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf).
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2024 · Paper 1 · reaction-mechanism order numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+The reaction $2\mathrm H_2(g)+2\mathrm{NO}(g)\rightarrow\mathrm N_2(g)+2\mathrm H_2O(g)$ proceeds by:
+
+1. $2\mathrm{NO}\rightleftharpoons\mathrm{N_2O_2}$ (fast equilibrium, forward and reverse constants $k_1$ and $k_{-1}$);
+2. $\mathrm{N_2O_2}+\mathrm H_2\rightarrow\mathrm{N_2O}+\mathrm H_2O$ (slow, $k_2$);
+3. $\mathrm{N_2O}+\mathrm H_2\rightarrow\mathrm N_2+\mathrm H_2O$ (fast, $k_3$).
+
+Find the overall order.
+
+**Answer: 3**
+
+The slow step gives $r=k_2[\mathrm{N_2O_2}][\mathrm H_2]$. The fast pre-equilibrium gives $[\mathrm{N_2O_2}]=(k_1/k_{-1})[\mathrm{NO}]^2$. Hence $r=(k_1k_2/k_{-1})[\mathrm{NO}]^2[\mathrm H_2]$, an overall third-order law. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/).
+</details>
+
+
+<Quiz id="chem-kinetics-advanced-pyq-2021-p2" title="JEE Advanced 2021 · Paper 2" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; multiple correct; answer independently recomputed.**
+
+For $2X+Y\rightarrow P$, the rate is $d[P]/dt=k[X]$. Initially 2 mol X and 1 mol Y are mixed to make 1 L solution. After 50 s, 0.5 mol Y remains. Use $\ln2=0.693$. Which statements are correct?
+
+- [ ] $k=13.86×10^{-4}$ s⁻¹.
+- [x] The half-life of X is 50 s.
+- [x] At 50 s, $-d[X]/dt=13.86×10^{-3}$ mol L⁻¹ s⁻¹.
+- [x] At 100 s, $-d[Y]/dt=3.46×10^{-3}$ mol L⁻¹ s⁻¹.
+
+---
+
+At 50 s, 0.5 M Y has reacted, consuming 1 M X; hence [X] has fallen from 2 M to 1 M and its half-life is 50 s. Since $-d[X]/dt=2k[X]$, $2k=0.693/50=0.01386$ s⁻¹ and $k=6.93×10^{-3}$ s⁻¹. At 50 s, the X-disappearance rate is 0.01386 M s⁻¹. At 100 s, [X]=0.5 M, so $-d[Y]/dt=k[X]=0.003465$ M s⁻¹. B, C and D are correct. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/integrated-rate-equations/).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2019 · Paper 2 · N₂O₅ pressure-time numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+The decomposition $2N₂O₅(g)\rightarrow2N₂O₄(g)+O₂(g)$ starts in a closed, isothermal, isochoric cylinder at 1 atm. After $Y×10^3$ s, the total pressure is 1.45 atm. Given the first-order rate constant $k=5×10^{-4}$ s⁻¹, find Y.
+
+**Answer: 2.3**
+
+If the oxygen formed contributes pressure $p$, the total pressure is $1+p=1.45$, so $p=0.45$ atm. The N₂O₅ pressure consumed is $2p=0.90$ atm and its remaining pressure is 0.10 atm. Because the stoichiometric rate is $-(1/2)dP_{N₂O₅}/dt=kP_{N₂O₅}$, $\ln(1/0.1)=2kt$. Hence $t=2.303/(10^{-3})=2.303×10^3$ s and $Y=2.3$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/integrated-rate-equations/).
+</details>
+
+<Quiz id="chem-kinetics-advanced-pyq-2017-p2" title="JEE Advanced 2017 · Paper 2 · steric factor" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; multiple correct.**
+
+For a bimolecular reaction, the experimentally determined steric factor is 4.5. Which statements are correct?
+
+- [ ] The frequency factor predicted by collision theory is greater than the experimentally measured value.
+- [x] Activation energy is unaffected by the steric factor.
+- [ ] A reaction with a steric factor greater than one cannot proceed without a catalyst.
+- [x] The experimentally determined frequency factor is greater than the collision-theory prediction.
+
+---
+
+The steric factor modifies the pre-exponential factor, not activation energy. Here the experimental frequency factor is 4.5 times the collision-theory prediction; a value greater than one does not prevent reaction. B and D are correct. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/arrhenius-equation-and-activation-energy/).
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2011-p2" title="JEE Advanced 2011 · Paper 2 · first-order decomposition" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; multiple correct.**
+
+For the first-order reaction $2N₂O₅(g)\rightarrow4NO₂(g)+O₂(g)$, which statements are correct?
+
+- [x] Reactant concentration decreases exponentially with time.
+- [x] The half-life decreases when temperature increases.
+- [ ] The half-life depends on the initial reactant concentration.
+- [x] The reaction is 99.6% complete after eight half-lives.
+
+---
+
+For first order, $[A]=[A]_0e^{-kt}$, so A is true. The half-life is $0.693/k$, independent of initial concentration and decreases as temperature raises k; B is true and C false. After eight half-lives, the fraction remaining is $1/2^8=1/256=0.00391$, so completion is 99.6%; D is true. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/integrated-rate-equations/).
+</Quiz>
 
 ## A · Mechanistic and rate-law reasoning
 

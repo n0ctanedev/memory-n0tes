@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Four graph options for a first-order reaction</title>
+  <desc id="desc">Four panels show candidate first-order plots. Option A incorrectly curves product concentration upward; option B incorrectly gives a positive slope for reactant concentration derivative against concentration; option C correctly shows product-formation rate proportional to reactant concentration; option D correctly shows the rate constant constant with time.</desc>
+  <rect width="1200" height="760" fill="var(--n0ct-base)"/>
+  <text x="600" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="30" font-weight="700">First-order reaction: R → P</text>
+  <text x="600" y="82" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="19">At fixed temperature: [P] = [R]₀(1 − e⁻ᵏᵗ)  ·  d[P]/dt = k[R]  ·  k is constant</text>
+
+  <g transform="translate(55 112)">
+    <rect width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="24" y="35" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">A · [P] against time</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M75 90H480M75 150H480M75 210H480"/></g>
+    <path d="M75 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M75 220C165 214 250 170 320 115S425 68 480 65" fill="none" stroke="var(--n0ct-danger)" stroke-width="5" stroke-linecap="round"/>
+    <text x="278" y="252" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">Time, t</text>
+    <text x="36" y="145" text-anchor="middle" transform="rotate(-90 36 145)" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">[P]</text>
+    <text x="480" y="55" text-anchor="end" fill="var(--n0ct-danger)" font-family="Arial,sans-serif" font-size="15" font-weight="700">wrong curvature</text>
+  </g>
+
+  <g transform="translate(625 112)">
+    <rect width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="24" y="35" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">B · d[R]/dt against [R]</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M75 90H480M75 150H480M75 210H480"/></g>
+    <path d="M75 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M90 205L455 75" fill="none" stroke="var(--n0ct-danger)" stroke-width="5" stroke-linecap="round"/>
+    <text x="278" y="252" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">[R]</text>
+    <text x="36" y="145" text-anchor="middle" transform="rotate(-90 36 145)" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">d[R]/dt</text>
+    <text x="480" y="55" text-anchor="end" fill="var(--n0ct-danger)" font-family="Arial,sans-serif" font-size="15" font-weight="700">wrong sign</text>
+  </g>
+
+  <g transform="translate(55 420)">
+    <rect width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-primary)" stroke-width="3"/>
+    <text x="24" y="35" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">C · d[P]/dt against [R]</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M75 90H480M75 150H480M75 210H480"/></g>
+    <path d="M75 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M75 220L455 72" fill="none" stroke="var(--n0ct-primary)" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="75" cy="220" r="5" fill="var(--n0ct-primary)"/>
+    <text x="278" y="252" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">[R]</text>
+    <text x="36" y="145" text-anchor="middle" transform="rotate(-90 36 145)" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">d[P]/dt</text>
+    <text x="475" y="57" text-anchor="end" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="15" font-weight="700">slope = k &gt; 0</text>
+  </g>
+
+  <g transform="translate(625 420)">
+    <rect width="520" height="275" rx="16" fill="var(--n0ct-surface)" stroke="var(--n0ct-primary)" stroke-width="3"/>
+    <text x="24" y="35" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="23" font-weight="700">D · k against time</text>
+    <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 7"><path d="M75 90H480M75 150H480M75 210H480"/></g>
+    <path d="M75 65V220H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M75 125H455" fill="none" stroke="var(--n0ct-primary)" stroke-width="5.5" stroke-linecap="round"/>
+    <text x="278" y="252" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">Time, t</text>
+    <text x="36" y="145" text-anchor="middle" transform="rotate(-90 36 145)" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="16">k</text>
+    <text x="475" y="108" text-anchor="end" fill="var(--n0ct-primary)" font-family="Arial,sans-serif" font-size="15" font-weight="700">constant</text>
+  </g>
+
+  <g transform="translate(350 720)" font-family="Arial,sans-serif" font-size="17" font-weight="700">
+    <path d="M0 0H40" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/><text x="50" y="6" fill="var(--n0ct-text-primary)">Correct</text>
+    <path d="M170 0H210" stroke="var(--n0ct-danger)" stroke-width="5" stroke-linecap="round"/><text x="220" y="6" fill="var(--n0ct-text-primary)">Incorrect</text>
+  </g>
+</svg>

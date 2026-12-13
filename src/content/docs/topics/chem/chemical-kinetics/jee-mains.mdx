@@ -7,10 +7,138 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import kineticsHalfLifeSvg from './assets/jee-main-2026-apr-05-s2-q75-half-life.svg?raw';
 
 # Chemical Kinetics — JEE Main
 
-20 original syllabus-matched practice questions · not PYQs. Scope follows the NTA JEE Main 2027 Chemistry syllabus.
+28 distinct problems · eight JEE Main PYQ records from 2024–2026 plus original syllabus-matched practice. Scope follows the NTA JEE Main 2027 Chemistry syllabus.
+
+## Verified and traceable previous-year questions
+
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-02-s2-q57" title="JEE Main 2026 · 02 April · Shift 2 · Q57" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+For $aX\rightarrow bY$, the rate constant at 30 °C is $1\times10^{-3}$ L mol⁻¹ s⁻¹. Which statements are true?
+
+A. Quadrupling [X] increases the rate 16-fold.  
+B. The reaction is second order.  
+C. Its half-life is independent of initial [X].  
+D. Decomposition of N₂O₅ is an example of this reaction.  
+E. $\ln([R]_0/[R])$ plotted against time is linear for this reaction.
+
+- [x] A and B only
+- [ ] A, B and C only
+- [ ] A, B, D and E only
+- [ ] C and D only
+
+---
+
+The units of $k$ identify an overall second-order law. Thus rate is proportional to $[X]^2$, making A and B true. For a second-order single-reactant law, $t_{1/2}=1/(k[X]_0)$ depends on initial concentration; the N₂O₅ example and the first-order logarithmic plot do not apply. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/rate-law-and-order/).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-01-23-s2-q57" title="JEE Main 2026 · 23 January · Shift 2 · Q57" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+At the same instant, reactions I and II have equal rates. Reaction II is
+$5\mathrm{Br^-}+\mathrm{BrO_3^-}+6\mathrm H^+\rightarrow3\mathrm{Br_2}+3\mathrm H_2O$.
+If $-\Delta[\mathrm{Br^-}]/\Delta t=2.0\times10^{-4}$ mol L⁻¹ min⁻¹, find the first-order rate constant for reaction I when $[A]=1.0\times10^{-2}$ M.
+
+- [ ] $1.0\times10^{-2}$ min⁻¹
+- [ ] $1.0\times10^{-3}$ min⁻¹
+- [ ] $2.0\times10^{-3}$ min⁻¹
+- [x] $4.0\times10^{-3}$ min⁻¹
+
+---
+
+The reaction rate for II is $r_{II}=-(1/5)d[\mathrm{Br^-}]/dt=4.0\times10^{-5}$ mol L⁻¹ min⁻¹. The rates are equal, so $k[A]=4.0\times10^{-5}$ and $k=4.0\times10^{-3}$ min⁻¹. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/rate-law-and-order/).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 06 April · Shift 1 · Q74 · first-order numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Sucrose hydrolyses in acidic medium by a first-order reaction with half-life 3 hours. Find the percentage of sucrose remaining after 6 hours.
+
+**Answer: 25%**
+
+Six hours correspond to two half-lives, so the fraction remaining is $(1/2)^2=1/4$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/integrated-rate-equations/).
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 06 April · Shift 2 · Q75 · Arrhenius numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+A decomposition follows $k=(5.5\times10^{11}\ \mathrm{s^{-1}})\exp(-28000\ \mathrm K/T)$. Find the activation energy in kJ mol⁻¹ (nearest integer). Use $R=8.3$ J K⁻¹ mol⁻¹.
+
+**Answer: 232 kJ mol⁻¹**
+
+Comparing with $k=Ae^{-E_a/RT}$ gives $E_a/R=28000$ K. Hence $E_a=28000(8.3)=232400$ J mol⁻¹ $=232.4$ kJ mol⁻¹, which rounds to 232. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/arrhenius-equation-and-activation-energy/).
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 05 April · Shift 2 · Q75 · half-life graph numerical response</summary>
+
+**PYQ · third-party paper record; graph redrawn schematically and answer independently recomputed.**
+
+For a reaction $A\rightarrow P$ at fixed temperature, the half-life is plotted against the initial concentration $[A]_0$. Use the supplied graph to find $x$.
+
+<figure><ThemeSvg svg={kineticsHalfLifeSvg} /><figcaption>Redrawn half-life versus initial-concentration plot; illustrative line through the paper’s two labelled points.</figcaption></figure>
+
+**Answer: 90 s**
+
+The straight line through the origin indicates zero-order kinetics, for which $t_{1/2}=[A]_0/(2k)$. Therefore $t_{1/2}$ is proportional to $[A]_0$. Using the labelled point $[A]_0=4.0\times10^{-3}$ M and $t_{1/2}=240$ s, at $1.5\times10^{-3}$ M we obtain $x=240(1.5/4)=90$ s. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/).
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 09 April · Shift 1 · Q86 · combined rate-law and graph response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+For $A+B\rightarrow C$, the rate law is $r=k[A]^2[B]$. Doubling both reactant concentrations multiplies the rate by $x$. A concentration-versus-time plot is a straight line, corresponding to reaction order $y$. Find $x+y$.
+
+**Answer: 8**
+
+Doubling both concentrations gives $x=2^2(2)=8$. A linear concentration-time plot identifies zero-order behaviour, so $y=0$. Therefore $x+y=8$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/rate-law-and-order/).
+</details>
+
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-08-s2" title="JEE Main 2026 · 08 April · Shift 2" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Given $E_a=12.6$ kcal mol⁻¹, compare rate constants at 298 K and 308 K ($R=1.987$ cal K⁻¹ mol⁻¹).
+
+Statement I: Increasing the temperature from 298 K to 308 K doubles the rate constant.
+
+Statement II: For a first-order reaction, the half-life is directly proportional to the initial concentration.
+
+- [ ] Both statements are true.
+- [ ] Both statements are false.
+- [x] Statement I is true but Statement II is false.
+- [ ] Statement I is false but Statement II is true.
+
+---
+
+From Arrhenius, $\ln(k_{308}/k_{298})=(E_a/R)(1/298-1/308)≈0.693$, so the ratio is approximately 2. For a first-order reaction, $t_{1/2}=0.693/k$ is independent of initial concentration. Thus I is true and II is false. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/arrhenius-equation-and-activation-energy/).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-05-s1-pressure" title="JEE Main 2026 · 05 April · Shift 1 · gas-phase pressure method" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+A first-order gas-phase reaction $A\rightarrow B+C$ starts with pure A. Let $p_i$ be the initial pressure of A and $p_t$ the total pressure at time $t$. Which expression gives the rate constant?
+
+- [x] $\displaystyle k=\frac1t\ln\left(\frac{p_i}{2p_i-p_t}\right)$
+- [ ] $\displaystyle k=\frac1t\ln\left(\frac{2p_i-p_t}{p_i}\right)$
+- [ ] $\displaystyle k=\frac1t\ln\left(\frac{p_i}{3p_i-2p_t}\right)$
+- [ ] $\displaystyle k=\frac1t\ln\left(\frac{3p_i-2p_t}{p_i}\right)$
+
+---
+
+If the pressure of A falls by $x$, B and C each rise by $x$, so $p_t=p_i+x$ and $p_A=p_i-x=2p_i-p_t$. The first-order law gives $k=t^{-1}\ln(p_i/p_A)$, which is option A. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/integrated-rate-equations/).
+</Quiz>
 
 ## A · Rate laws and kinetics data
 
