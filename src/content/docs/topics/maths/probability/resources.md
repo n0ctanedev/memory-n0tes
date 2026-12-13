@@ -22,18 +22,22 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 
 ## JEE Main
 
-- [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Probability under Unit 13 includes event probability, addition and multiplication theorems, Bayes' theorem and probability distribution of a random variable. The separate Statistics topics must not be confused with this Probability list.
-- [JEE Main 2026 · 08 April · Shift 2 · Probability Q6](https://www.lumineet.com/past-papers/jee-main/2026/apr-08-shift-2/q6) — secondary question locator showing the question and NTA final-key answer. The JEE Main bank restates the question while retaining its data and answer; the other 19 items are original practice, not PYQs.
+- [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Probability under Unit 13 includes event probability, addition and multiplication theorems, Bayes' theorem and probability distribution of a random variable.
+- [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) — secondary question-level discovery source for the 2023–2026 records linked from the JEE Main page.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
+
+The JEE Main bank contains **20 third-party paper transcriptions** from 2023–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
 
 ## JEE Advanced
 
-- [Official JEE Advanced archive](https://jeeadv.ac.in/archive.html) — original papers and answer documents.
-- [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multi-correct Probability question (Paper 1, Q5).
-- [JEE Advanced 2025 Paper 2 question paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf) — source and answer record for the 2025 manufacturing-units Probability question (Paper 2, Q11).
-- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this chapter. Its Probability and Statistics section includes addition/multiplication rules, conditional probability, independence, total probability, Bayes, P&C-based probability, and mean/variance of a random variable. It does not list Bernoulli trials or the binomial distribution. The 2027 detailed syllabus was not yet available when this chapter was reviewed.
+- [Official JEE Advanced past-paper archive](https://jeeadv.ac.in/past_qps.html) and [older-paper archive](https://jeeadv.ac.in/archive.html) — original papers and answer documents.
+- [MARKS chapter-wise JEE Advanced Probability archive](https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/probability) — question-level discovery and secondary transcription source; the chapter archive index is not treated as the paper question number.
+- [JEE Advanced 2017 Paper 2 official question paper](https://jeeadv.ac.in/past_qps/2017_2.pdf) — source for the non-negative integer-triple probability PYQ.
+- [JEE Advanced 2025 Paper 1 question paper](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) and [Paper 2 question paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf).
+- [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multiple-correct Probability question.
+- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this bank. Bernoulli/binomial-distribution archive entries are excluded because the detailed syllabus does not list that distribution. Recheck against the 2027 detailed syllabus when published.
 
-The JEE Advanced bank has two source-verified PYQs and eighteen independently written practice problems. The latter are labelled as practice and are not attributed to a past paper.
+The JEE Advanced bank contains **20 distinct PYQ stems** (22 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
 
 ## Revision videos
 
