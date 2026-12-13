@@ -53,6 +53,30 @@ The JEE Main bank distinguishes publicly paper-verified April 2024–2026 questi
 - The Advanced bank's potential-gradient question uses an original, labelled $V$ versus $x$ graph in `assets/potential-vs-position.svg`. The plotted slope at P is $+40\ \mathrm{V/m}$, so the electric-field component is $-40\ \mathrm{N/C}$.
 - The electrostatics question in the Advanced bank remains the verified JEE Advanced 2026 Paper 2 Q7. The official final solutions give A, B and C; see the linked official final-solutions PDF above.
 
+## NEET UG syllabus, PYQ research and source ledger
+
+### Current syllabus boundary
+
+- [NTA/NMC NEET UG 2026 syllabus notice](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest officially published syllabus checked for this refactor. Physics Unit 11, **Electrostatics**, includes potential and potential difference, equipotential surfaces, potential energy of charges/dipoles, conductors/insulators, dielectric polarisation, capacitance, series/parallel combinations, parallel-plate capacitors with/without dielectrics and capacitor energy.
+- [Official NEET UG 2026 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf).
+- [NTA NEET documents and public notices](https://neet.nta.nic.in/documents/) — official papers, examination notices and key records. Final-key references include [NEET UG 2026 Re-Examination](https://neet.nta.nic.in/final-answer-keys-for-neet-ug-2026-re-examination/) and [NEET UG 2025](https://neet.nta.nic.in/document/final-answer-keys-for-neetug-2025/).
+- No official NEET UG 2027 syllabus was available in the official sources checked. Re-audit against the 2027 NMC/NTA syllabus when published.
+
+### PYQ discovery archives
+
+- [Turron — Electrostatic Potential and Capacitance](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) — 41 indexed questions from 18 NEET/AIPMT papers, 2014–2026. The archive explicitly identifies where it has NTA final-key answers: NEET 2021, 2022, 2023, 2023 Manipur, 2025 and 2026 Re-Examination. It states that other year entries are based on published paper copies and may differ slightly from NTA's printed booklet; those entries are not represented here as NTA-key verified.
+- [NEETCoaching — Electrostatic Potential and Capacitance](https://neetcoaching.com/neet/pyq/physics/electrostatic-potential-and-capacitance/) — wider 2006–2026 paper archive and topic index, used to locate older AIPMT and NEET records.
+- [NEET Master Academy — Electrostatic Potential and Capacitance](https://www.neetmaster.academy/neet-chapter-wise-pyqs/physics/electrostatic-potential-capacitance) — 2019–2026 PYQ locator and independent worked-solution cross-check.
+- [VocoStudy — Electrostatic Potential and Capacitance](https://www.vocostudy.com/neet/physics/electrostatic-potential-and-capacitance/pyq) — second chapter-wise locator covering NEET/AIPMT questions from 2013–2026 with worked solutions.
+
+### Provenance split and verification
+
+The page contains **28 historical NEET/AIPMT question records** and **20 original Practice questions**. The NTA final-key-verified set is explicitly marked item by item: 2026 Re-Examination Q13, Q19 and Q25; NEET 2025 Q2 and Q42; NEET 2023 Q20 and Q46; NEET 2023 Manipur Q46; NEET 2022 Q25, Q35 and Q36; and NEET 2021 Q16, Q21 and Q42. These identities and keyed answers are cross-checked against Turron's NTA-key annotations and the official NTA final-key publications.
+
+The remaining selected records are labelled **third-party paper record**: the cancelled NEET 2026 3 May paper's charge-sharing item; NEET 2024 Q17, Q19, Q22 and Q41; NEET 2020 Q95/Q113; NEET 2019 Odisha Q14; NEET 2018 Q5; NEET 2017 Q16; NEET 2016 Phase I Q22; AIPMT 2015 Q29 and 2015 Re-Test Q5; and AIPMT 2014 Q35/Q39. Their answers are recomputed in the page and are not described as NTA-key verified.
+
+The bank retains historical response formats and paraphrases question wording rather than reproducing paper text. Visual circuit context is stated in the stem where needed; no unavailable or conflicting diagram is silently reconstructed as an official image. The 20 Practice questions are independently authored to test multi-step potential, field-gradient, energy, conductor and capacitor reasoning; they are not labelled PYQs or publisher samples.
+
 ## Revision videos
 
 - [Electrostatic Potential and Capacitance rapid revision](https://www.youtube.com/watch?v=mXmj3SvINFk) — 24 min.
