@@ -162,7 +162,7 @@ Use consistent units for $R$, pressure and volume; use temperature in kelvin.
   **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
 </Aside>
 
-The JEE Main 2027 and NEET UG 2026 Solutions units explicitly include abnormal molar mass and the van’t Hoff factor. These are not part of the CHSE rationalised Class XII Solutions topic list used for the Board core above.
+JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 explicitly include abnormal molar mass and the van't Hoff factor in Solutions. These are not part of the CHSE BFC-PCMB Rationalised 2024 Solutions topic list used for the Board core above.
 
 ### van’t Hoff factor
 
@@ -211,3 +211,15 @@ $
 \boxed{\Delta T_b=iK_bm,\quad\Delta T_f=iK_fm,\quad\Pi=iCRT}
 $
 
+### JEE Advanced 2026 reference — Henry's law
+
+<Aside type="note">
+  **Exam placement:** Henry's law is listed in JEE Advanced 2026 Solutions. JEE Main 2027 and NEET UG 2026 place it in Equilibrium rather than their Solutions units. Do not put this formula in the CHSE Board core.
+</Aside>
+
+<!-- formula-result -->
+$
+\boxed{p=K_Hx}
+$
+
+Here $p$ is the gas partial pressure above the solution, $x$ is the mole fraction of dissolved gas, and $K_H$ is Henry's law constant at the stated temperature.

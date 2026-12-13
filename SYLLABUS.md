@@ -570,14 +570,16 @@ The chapter marks above are from the CHSE Class XII table and total 70. JEE Main
 - Molecular-mass determination using colligative properties.
 
 **JEE Main 2027**
-- Unit 5: concentration as molality, molarity, mole fraction and mass/volume percentage.
-- Vapour pressure and Raoult's law; ideal/non-ideal solutions and composition plots.
-- Colligative properties, molecular-mass determination, abnormal molar mass and van't Hoff factor.
-- **JEE-only/expanded topics:** full concentration-unit set, ideal/non-ideal solution plots, abnormal molar mass and van't Hoff factor where not stated by CHSE.
+- Unit 5: concentration as molality, molarity, mole fraction and mass/volume percentage; vapour pressure and Raoult's law; ideal/non-ideal solutions and composition plots; colligative properties, molecular-mass determination, abnormal molar mass and van't Hoff factor.
+- Henry's law is listed in Unit 6, Equilibrium, not Unit 5, Solutions.
 
 **NEET UG 2026**
 - Unit 5: concentration units; vapour pressure/Raoult's law; ideal/non-ideal solutions; colligative properties; molecular-mass determination; abnormal molar mass and van't Hoff factor.
-- **NEET-only/expanded topics:** apply the same CHSE-versus-NEET distinction; do not import every JEE extension into the Board section.
+- Henry's law is listed in Equilibrium, not the Solutions unit.
+
+**JEE Advanced 2026 — latest published reference**
+- Solutions includes Henry's law, Raoult's law, ideal solutions, colligative properties and van't Hoff factor.
+- The official JEE Advanced 2027 syllabus was not yet published at the audit date; do not label the 2026 reference as confirmed 2027 coverage.
 
 ### C2. Electrochemistry
 

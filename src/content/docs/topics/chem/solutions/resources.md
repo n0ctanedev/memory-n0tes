@@ -10,22 +10,23 @@ sidebar:
 
 ## Board scope and references
 
-- [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/) — currently lists **CHEMISTRY (RATIONALISED 2023)** separately from the **BFC PCMB Rationalised 2024** syllabus. The [regular Chemistry syllabus, XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) is the detailed theory document used here. Class XII Unit I, Solutions: 10 periods and 7 marks. It lists types of solutions; concentration of solids in liquids; solubility of gases in liquids; solid solutions; Raoult’s law; relative lowering of vapour pressure; elevation of boiling point; depression of freezing point; osmotic pressure; molar-mass determination using colligative properties; abnormal molar mass; and van’t Hoff factor.
-- [Sikhya Jyoti CHSE question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for available CHSE papers. The current public listing did not provide a chapter-level question plus authoritative key suitable for labelling a Solutions item as a verified PYQ.
-- [CHSE Odisha Chemistry Question Bank (2023)](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — official topic-wise question bank for Solutions, not a past examination paper. It includes questions on gas solubility / Henry’s law, concentration terms, Raoult’s law, colligative properties, abnormal molar mass and van’t Hoff factor. Its ideal/non-ideal-solution and azeotrope prompts are treated as question-bank enrichment because those details are not expressly listed in the regular theory syllabus.
-- [Government of Odisha Class XII CHSE Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — secondary CHSE-pattern practice reference. It was prepared against an earlier examination pattern and is filtered against the current syllabus before use.
-- [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — official reference for chapter explanations, standard data, examples and derivations.
+- [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/) — official entry point for applicable session changes.
+- [BFC PCMB Rationalised 2024 — official CHSE PDF](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) — governing Class XII Chemistry Board source for this refactor. It allocates Solutions 10 periods and 7 marks and lists types of solutions, concentration expressions for solids in liquids, Raoult's law, the four colligative properties and molecular-mass determination using colligative properties.
+- [Older CHSE Chemistry 2023–24 subject-specific syllabus](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — historical reference only. Its broader Solutions details (including gas solubility, solid solutions, abnormal molar mass and van't Hoff factor) must not enlarge the current BFC-PCMB Rationalised 2024 Board core.
+- [CHSE Odisha Chemistry Question Bank (2023)](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — official practice/question bank, not an annual past paper or syllabus amendment. It includes prompts on Henry's law, van't Hoff factor, association/dissociation, ideal/non-ideal solutions and azeotropes. Such content is labelled historical/practice enrichment, not guaranteed BFC 2024 Board theory.
+- [Government of Odisha Class XII CHSE Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — older pattern-practice reference; filter each item against the rationalised 2024 syllabus before use.
+- [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — conceptual reference and examples; supplementary textbook material is separated below.
 
-The 36 board questions are independently written, syllabus-mapped **Probable** practice. Their sources are identified beside each item: the regular CHSE Chemistry syllabus, CHSE Chemistry Question Bank 2023 (including gas solubility, Henry’s law, van’t Hoff factor and association/dissociation prompts), the Government of Odisha 2022 Chemistry Workbook (Group C Q6, Q8 and Q9), and NCERT Class XII Chemistry. Numerical variants state their concentration basis, use changed data and contain independently checked worked solutions. The final two items are explicitly marked as official-question-bank enrichment because ideal/non-ideal deviations and azeotropes are not expressly enumerated in the regular theory syllabus. These are **not PYQs**: no actual CHSE annual examination paper plus authoritative final answer record was identified for an in-scope Solutions question during this pass.
+The existing 36 Boards Questions are independently written **Probable** practice, not CHSE PYQs. Their earlier source basis included the older 2023–24 Chemistry syllabus and CHSE Chemistry Question Bank 2023. Each item must be rechecked against the BFC-PCMB Rationalised 2024 scope before being counted as a current-syllabus Board question. Henry's law, solid solutions, ideal/non-ideal deviations, azeotropes and abnormal molar mass/van't Hoff topics are outside the current CHSE Board theory core. The separate Boards Questions migration is tracked in its own later P5 checklist item.
 
 ## Entrance scope and official references
 
-- [JEE Main 2027 syllabus — NTA](https://jeemain.nta.nic.in/document/syllabus-2027/) — Chemistry Unit 5, Solutions. Henry’s law is placed in Unit 6, Equilibrium, so it is not counted in the JEE Main Solutions bank.
+- [JEE Main 2027 syllabus — NTA](https://jeemain.nta.nic.in/document/syllabus-2027/) — Chemistry Unit 5, Solutions. It includes ideal/non-ideal solutions and abnormal molar mass/van't Hoff factor; Henry's law is in Unit 6, Equilibrium, not Solutions.
+- [NEET UG 2026 syllabus — NTA](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest published NEET syllabus in this audit. Unit 5 includes ideal/non-ideal solutions and abnormal molar mass/van't Hoff factor; Henry's law is in Equilibrium, not Solutions. Refresh when NEET 2027 is published.
+- [JEE Advanced syllabus and notices](https://jeeadv.ac.in/syllabus.html) — official page for 2027; it still stated “Coming soon” at the audit date.
+- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest complete published syllabus reference. Its Solutions unit explicitly lists Henry's law, Raoult's law, ideal solutions, colligative properties and van't Hoff factor. Treat it as a 2026 reference only, not confirmation of 2027 scope.
 - [JEE Main 2026 public notices and final answer keys — NTA](https://jeemain.nta.nic.in/document-category/2026-public-notices/) — official final-key record for the 2026 PYQs identified in the Main bank.
-- [NEET UG 2026 syllabus — NTA](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest published NEET syllabus used for this refactor. Henry’s law is placed under Equilibrium, not the Solutions unit. Refresh this page when the 2027 syllabus is published.
-- [NEET UG official documents — NTA](https://neet.nta.nic.in/documents/) — paper and final answer-key archive.
-- [JEE Advanced syllabus and notices](https://jeeadv.ac.in/syllabus.html) — the official page for the 2027 syllabus; at the time of this refactor, the 2027 syllabus page still says it will be updated.
-- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest complete published syllabus used provisionally for the Advanced bank.
+- [NTA NEET UG official documents](https://neet.nta.nic.in/documents/) — paper and final answer-key archive.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official past-paper archive and source of the referenced Advanced papers.
 - [Aakash Solutions — JEE Advanced 2025 Paper 2 answers and solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/chemistry-Answers-and-Solutions_JEE-Advanced-2025_Paper-2.pdf) — cross-check locator for Paper 2 Question 13; answer independently recomputed as $2.49$.
 
@@ -41,19 +42,32 @@ The 36 board questions are independently written, syllabus-mapped **Probable** p
 
 Chapter-wise entrance PYQ locators are for identity and verification; the student-facing questions are concise adaptations. The original paper and official final key remain the verification authorities.
 
-## Hindi revision videos — unresolved resource gap
+## Revision-video audit — 14 December 2026
 
-The approved-channel/runtime audit did not produce a qualifying player for either mandatory slot:
+**Required — Quick Revision (under 30 min)**
 
-- A Next Toppers / Tapur Ma’am video titled as a rapid revision was found at about 47 minutes, outside the strict under-30-minute slot.
-- A verified NCERT Wallah full-session result exceeded the 150-minute maximum and cannot stand in for the 60–90-minute full chapter one-shot.
-- No 15–20-minute focused micro-revision or 120–150-minute extended one-shot was selected.
+- **Not yet sourced.** [Next Toppers / Tapur Ma'am rapid revision](https://www.youtube.com/watch?v=o-lIa1pW8eo) is a verified official-channel upload published 9 October 2026, but runs approximately 47 minutes and cannot be relabelled into a strict under-30-minute slot.
+- [Next Toppers / Tapur Ma'am — 45-minute revision](https://www.youtube.com/watch?v=wONsfq3rw1w), published 2 February 2025, also exceeds the rapid-slot limit.
 
-Do not treat a title’s wording as proof of runtime or scope. Recheck the approved channels for new uploads before filling these slots.
+**Required — Chapter One-Shot (60–90 min)**
+
+- **Not yet sourced.** [Competition Wallah — “Solutions in 70 minutes”](https://www.youtube.com/watch?v=YEA9y7F59Gk) is an official PW channel candidate with full-chapter topic timestamps ending at 1:15:40, but the educator is not identified in the video information. It is not selected while the approved teacher identity remains unverified.
+- [Next Toppers / Tapur Ma'am — full chapter one-shot](https://www.youtube.com/watch?v=wLE1BT_wDo4) is an approved-channel resource but runs 3 h 1 min 54 sec, beyond the 60–90-minute requirement.
+- [NCERT Wallah / Aakash Sir — full chapter one-shot](https://www.youtube.com/watch?v=rAchBEU49SQ) is an approved PW-channel resource, but its full lesson runs to approximately 2 h 57 min 45 sec, also outside the required band.
+
+**Optional — Focused Revision (15–20 min)**
+
+- No approved and verified 15–20-minute subtopic-specific Solutions recap was identified. The 47-minute Next Toppers rapid recap covers the whole chapter and is not a focused micro-revision.
+
+**Optional — Extended Chapter One-Shot (120–150 min)**
+
+- No suitable approved full-chapter session in the 120–150-minute range was verified. The approved Tapur Ma'am / Aakash Sir sessions exceed 150 minutes; the approximately 76-minute Competition Wallah candidate fits the required full-one-shot time band but is not used because the educator identity is unverified.
+
+Do not create placeholder players or relax runtime/teacher rules. Recheck official Next Toppers and PW channels for new uploads before filling a missing slot.
 
 ## Source integrity
 
-The question banks distinguish verified entrance PYQs from independently authored practice. The CHSE question bank and government workbook are cited as pattern references; the regular CHSE syllabus is the authority for board scope. The BFC-PCMB Rationalised 2024 syllabus is a separate, narrower course and is not used to exclude topics from regular +2 Science Chemistry. Student-facing board problems use independently written wording, changed data and worked calculations, not facsimiles of the source banks. Third-party question wording, diagrams and solutions remain subject to their respective ownership and reuse terms.
+The question banks distinguish verified entrance PYQs from independently authored practice. The CHSE question bank and government workbook are cited as pattern references; the regular CHSE syllabus is the authority for board scope. The BFC-PCMB Rationalised 2024 syllabus is the governing Board scope for this refactor; older subject-specific material is historical/practice context only. Student-facing board problems use independently written wording, changed data and worked calculations, not facsimiles of the source banks. Third-party question wording, diagrams and solutions remain subject to their respective ownership and reuse terms.
 
 
 ## NEET question-bank research and provenance audit
