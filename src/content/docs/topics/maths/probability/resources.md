@@ -37,7 +37,7 @@ The JEE Main bank contains **25 third-party paper transcriptions** from 2022–2
 - [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multiple-correct Probability question.
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this bank. Bernoulli/binomial-distribution archive entries are excluded because the detailed syllabus does not list that distribution. Recheck against the 2027 detailed syllabus when published.
 
-The JEE Advanced bank contains **20 distinct PYQ stems** (22 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
+The JEE Advanced bank contains **25 distinct PYQ stems** (27 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
 
 ## Revision videos
 
