@@ -46,6 +46,13 @@ The 30 board questions are labelled **Probable** and are independently worded fr
 - **Full chapter one-shot — outstanding:** the approved-channel search found full chapter sessions, but the inspected options exceeded the strict 60–90-minute requirement (including a 3-hour-plus Next Toppers session and longer PW sessions). They are not substituted into the required slot.
 - Optional focused micro-revision (15–20 minutes) and extended one-shot (120–150 minutes) were not selected. Re-check approved channels for new uploads before filling those slots.
 
+## Scientific diagram and asset audit
+
+- `assets/male-reproductive-system.svg` and `assets/female-reproductive-system.svg` are existing in-repository vector schematics. Their SVG metadata includes titles/descriptions, anatomical labels, leader lines, 1200 × 900 viewBoxes and N0ct theme variables. The male figure includes the duct route and erectile-tissue inset; the female figure identifies ovaries/follicles, fimbriae, infundibulum, ampulla, isthmus, uterine wall, cervix and vagina. They were retained without changing scientific geometry or labels.
+- The two local SVG files do not contain a third-party source or licence statement, and no external origin is recorded in the existing resource file. This audit therefore does **not** claim they are externally licensed or attribute them to an unverified creator. Preserve this provenance gap until the original author/source is confirmed.
+- Added five compact Mermaid process diagrams in `index.mdx`: spermatogenesis, hormonal control of spermatogenesis, oogenesis, menstrual-cycle feedback, zygote-to-implantation development, and parturition/lactation. These are explanatory process maps, not substitutes for anatomical illustrations. They must be checked by the site's Mermaid build integration.
+- Reviewed Wikimedia Commons candidates for seminiferous tubule histology and menstrual-cycle/ovarian-cycle figures. The reviewed seminiferous-tubule PNG is CC BY-SA 4.0 (Monica Rivero Gutierrez), but its available preview did not provide the clear label set needed for this page; it was not imported. The reviewed ovarian-cycle SVG is CC BY-SA 3.0 (Shazz), and the menstrual-cycle SVG is CC BY-SA 4.0 (Sydney Fought); neither was imported in this pass because the current page already has a labelled cycle table and no asset was locally materialised/verified. No third-party binary was copied.
+
 ## Scope and reuse notes
 
 - Reproductive Health is a separate CHSE/NCERT chapter. This chapter intentionally excludes contraception, sexually transmitted infections, MTP, infertility and assisted reproductive technologies.
