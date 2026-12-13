@@ -1,626 +1,519 @@
 ---
 title: "Vector Algebra — JEE Advanced"
-description: "JEE Advanced vector algebra PYQs and original multi-step practice on dot, cross and triple products."
+description: "JEE Advanced Vector Algebra PYQs with worked solutions and source locators."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import vectorParallelogramSvg from './assets/vector-parallelogram.svg?raw';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Vector Algebra — JEE Advanced
 
-**Coverage:** vector addition, scalar multiplication, dot and cross products, scalar and vector triple products, and geometric interpretations. The latest complete official syllabus is the JEE Advanced 2026 brochure; the 2027 syllabus page had not yet published its syllabus at the time of this refactor. Recheck the official notice when it appears.
+**Coverage:** vector algebra, dot and cross products, projections, geometric applications, scalar triple product and volume. Questions are retained only where vector operations are central to the problem; chapter-wise archive tags are treated as discovery metadata, not as proof of syllabus fit.
 
-## Verified previous-year questions
+## Previous-year questions
 
-<Quiz id="math-vector-adv-pyq-2026-p2" title="2026 · Paper 2 · Q1">
-**Verified PYQ · JEE Advanced 2026 · Paper 2 · Q1**
+This bank contains **25 distinct JEE Advanced PYQs** from 2011–2026. Question numbers are the printed mathematics-paper numbers where verified against the paper; chapter-bank sequence numbers are not used as exam locators. Each item links to a question-level record, and the official past-paper archive is linked below.
 
-Let $\vec a,\vec b$ be vectors, and let $P,Q,R$ have position vectors $\vec a,\vec b,\vec a+\vec b$ with respect to the origin $O$. If
+<Quiz id="math-adv-vector-pyq-2026-p2-q19" title="2026 · Paper 2 · Q1">
+**JEE Advanced 2026 · Paper 2 · Q1 · Single correct**
 
-$
-\begin{gathered}
-|\vec a+\vec b|=\sqrt{21},\qquad\\
-|\vec a-\vec b|=3,\qquad\\
-\vec a\perp(\vec a-\vec b),
-\end{gathered}
-$
-
-find the area of triangle $OPR$.
-
-<ThemeSvg svg={vectorParallelogramSvg} />
-
-
+Let $P,Q,R$ have position vectors $a,b,a+b$ respectively. If $|a+b|=\sqrt{21}$, $|a-b|=3$, and $a\perp(a-b)$, find the area of triangle OPR.
 
 - [ ] $\sqrt3$
-- [ ] $\frac{\sqrt3}{2}$
-- [x] $\frac{3\sqrt3}{2}$
-- [ ] $\frac32$
+- [ ] $\sqrt3/2$
+- [x] $3\sqrt3/2$
+- [ ] $3/2$
 
 ---
 
-Square the first two magnitude relations and add:
+Squaring and adding the magnitude equations gives $|a|^2+|b|^2=15$; subtracting gives $a\cdot b=3$. Perpendicularity gives $|a|^2=a\cdot b=3$, hence $|b|^2=12$. Therefore $|a\times b|^2=3(12)-9=27$. Since $OR=a+b$, the area is $\frac12|a\times(a+b)|=\boxed{3\sqrt3/2}$.
 
-$
-2(|\vec a|^2+|\vec b|^2)=21+9=30,
-$
-
-so $|\vec a|^2+|\vec b|^2=15$. Subtract them:
-
-$
-\begin{gathered}
-4\vec a\cdot\vec b=21-9=12\\
-\quad\Longrightarrow\quad\\
-\vec a\cdot\vec b=3.
-\end{gathered}
-$
-
-The perpendicularity condition gives
-
-$
-\begin{gathered}
-\vec a\cdot(\vec a-\vec b)=0\\
-\quad\Longrightarrow\quad\\
-|\vec a|^2=3.
-\end{gathered}
-$
-
-Hence $|\vec b|^2=12$. Then
-
-$
-\begin{aligned}
-|\vec a\times\vec b|^2&=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2\\
-&=36-9=27.
-\end{aligned}
-$
-
-Since $\overrightarrow{OP}=\vec a$ and $\overrightarrow{OR}=\vec a+\vec b$,
-
-$
-\begin{aligned}
-A_{\triangle OPR}&=\frac12|\vec a\times(\vec a+\vec b)|\\
-&=\frac12|\vec a\times\vec b|\\
-&=\boxed{\frac{3\sqrt3}{2}}.
-\end{aligned}
-$
+[Question record](https://www.getmarks.app/exams/questions/let-be-two-vectors-and-let-and-be-6a0be51144d287c9361e5ca8)
 </Quiz>
 
-<Quiz id="math-vector-adv-pyq-2024-p2" title="2024 · Paper 2 · Numerical">
-**Verified PYQ · JEE Advanced 2024 · Paper 2**
+<details class="entrance-question">
+<summary>2025 · Paper 1 · Q9</summary>
+
+**JEE Advanced 2025 · Paper 1 · Q9 · Numerical**
+
+For points P,Q,R in the plane, let S be inside triangle PQR and satisfy
+$\overrightarrow{SP}+5\overrightarrow{SQ}+6\overrightarrow{SR}=0$.
+Let E and F be the midpoints of PR and QR. Find $EF/ES$.
+
+**Answer:** 1.2
+
+---
+
+Using position vectors $p,q,r,s$, the condition gives $s=(p+5q+6r)/12$. Also $e=(p+r)/2$ and $f=(q+r)/2$. Thus $\overrightarrow{EF}=(q-p)/2$ and $\overrightarrow{ES}=5(q-p)/12$. The ratio is $\boxed{6/5=1.2}$.
+
+[Question record](https://www.getmarks.app/exams/questions/for-any-two-points-and-in-the-plane-685102bd6bba689a3eb09c77)
+</details>
+
+<details class="entrance-question">
+<summary>2025 · Paper 1 · Q16</summary>
+
+**JEE Advanced 2025 · Paper 1 · Q16 · Match the following**
+
+Let $w=i+j-2k$, with $u\times v=w$ and $v\times w=u$. Write $u=\alpha i+\beta j+\gamma k$ and suppose
+$-t\alpha+\beta+\gamma=0$, $\alpha-t\beta+\gamma=0$, $\alpha+\beta-t\gamma=0$.
+Match:
+
+- P. $|v|^2$
+- Q. $\gamma^2$ when $\alpha=\sqrt3$
+- R. $(\beta+\gamma)^2$ when $\alpha=\sqrt3$
+- S. $t+3$ when $\alpha=\sqrt2$
+
+with 1: 0, 2: 1, 3: 2, 4: 3, 5: 5.
+
+- P–2, Q–1, R–4, S–5
+- P–2, Q–4, R–3, S–5
+- P–2, Q–1, R–4, S–3
+- P–5, Q–4, R–1, S–3
+
+**Answer:** P–2, Q–1, R–4, S–5 (Option A).
+
+---
+
+The cross-product equations imply $u\perp v,w$ and $v\perp w$. From $v\times w=u$ and $u\times v=w$, $|v|=1$, so P–2. The coefficient determinant gives $t=-1$ or $2$. For $t=-1$, $\gamma=0$, $\beta=-\alpha$, giving Q–1 and R–4. For $t=2$, $\alpha=\beta=\gamma$ and $3\alpha^2=6$, so S–5. Option A.
+
+[Question record](https://www.getmarks.app/exams/questions/let-and-and-be-two-vectors-such-685102be6bba689a3eb09c7e)
+</details>
+
+<details class="entrance-question">
+<summary>2025 · Paper 2 · Q12</summary>
+
+**JEE Advanced 2025 · Paper 2 · Q12 · Numerical**
+
+Let $x=i+2j+3k$, $y=2i+3j+k$, $z=3i+j+2k$. For distinct positive $\alpha,\beta$, define
+$X=\alpha x+\beta y-z$, $Y=\alpha y+\beta z-x$, $Z=\alpha z+\beta x-y$.
+If X,Y,Z are coplanar, find $\alpha+\beta-3$.
+
+**Answer:** -2
+
+---
+
+Since $\det[x,y,z]=-18\ne0$, coplanarity requires
+$\det\begin{pmatrix}\alpha&\beta&-1\\-1&\alpha&\beta\\\beta&-1&\alpha\end{pmatrix}=0$.
+Thus $\alpha^3+\beta^3+3\alpha\beta-1=0$, i.e. $\alpha^3+\beta^3+(-1)^3=3\alpha\beta(-1)$. Hence $\alpha+\beta=1$ and the answer is $\boxed{-2}$.
+
+[Question record](https://www.getmarks.app/exams/questions/consider-the-vectors-for-two-distinct-positive-real-685102c26bba689a3eb09caa)
+</details>
+
+<details class="entrance-question">
+<summary>2024 · Paper 1 · Q12</summary>
+
+**JEE Advanced 2024 · Paper 1 · Q12 · Numerical**
 
 Let
+$OP=\frac{\alpha-1}{\alpha}i+j+k$, $OQ=i+\frac{\beta-1}{\beta}j+k$, and $OR=i+j+\frac12k$.
+If $(OP\times OQ)\cdot OR=0$ and $(\alpha,\beta,2)$ lies on $3x+3y-z+l=0$, find l.
 
-$
-\begin{gathered}
-\vec p=2\hat i+\hat j+3\hat k,\qquad\\
-\vec q=\hat i-\hat j+\hat k.
-\end{gathered}
-$
+**Answer:** 5
 
-If
+---
 
-$
-\begin{aligned}
-15\hat i+10\hat j+6\hat k&=\alpha(2\vec p+\vec q)+\beta(\vec p-2\vec q)+\gamma(\vec p\times\vec q),
-\end{aligned}
-$
+The scalar triple product condition gives
+$\det\begin{pmatrix}(\alpha-1)/\alpha&1&1\\1&(\beta-1)/\beta&1\\1&1&1/2\end{pmatrix}=0$,
+which simplifies to $\alpha+\beta+1=0$. Substitution into the plane gives $l=2-3(\alpha+\beta)=\boxed5$.
 
+[Question record](https://www.getmarks.app/exams/questions/let-and-be-three-vectors-where-and-denotes-66965dcfd603121f43a3edb7)
+</details>
+
+<details class="entrance-question">
+<summary>2024 · Paper 2 · Q11</summary>
+
+**JEE Advanced 2024 · Paper 2 · Q11 · Numerical**
+
+Let $p=2i+j+3k$ and $q=i-j+k$. If
+$15i+10j+6k=\alpha(2p+q)+\beta(p-2q)+\gamma(p\times q)$,
 find $\gamma$.
 
-[[2]]
+**Answer:** 2
 
 ---
 
-First calculate
+Dot both sides with $p\times q$. The first two terms vanish, leaving
+$\gamma|p\times q|^2=(15i+10j+6k)\cdot(p\times q)$.
+Here $p\times q=4i+j-3k$, so the right side is 52 and $|p\times q|^2=26$. Thus $\boxed{\gamma=2}$.
 
-$
-2\vec p+\vec q=5\hat i+\hat j+7\hat k,
-$
+[Question record](https://www.getmarks.app/exams/questions/let-and-if-for-some-real-numbers-66965defd603121f43a46107)
+</details>
 
-$
-\begin{gathered}
-\vec p-2\vec q=3\hat j+\hat k,\\
-\qquad\\
-\vec p\times\vec q=4\hat i+\hat j-3\hat k.
-\end{gathered}
-$
+<details class="entrance-question">
+<summary>2023 · Paper 1 · Q12</summary>
 
-Comparing components:
+**JEE Advanced 2023 · Paper 1 · Q12 · Numerical**
 
-$
-\begin{aligned}
-5\alpha+4\gamma&=15,\\
-\alpha+3\beta+\gamma&=10,\\
-7\alpha+\beta-3\gamma&=6.
-\end{aligned}
-$
+Let $P$ be the plane $\sqrt3x+2y+3z=16$. Let S be the set of unit vectors whose endpoints are at distance $7/2$ from P. If distinct $u,v,w\in S$ satisfy $|u-v|=|v-w|=|w-u|$, and V is the volume of the parallelepiped determined by u,v,w, find $\frac{80}{\sqrt3}V$.
 
-From the first equation $\alpha=3-\frac45\gamma$. Substitution into the second gives $\beta=\frac73-\frac1{15}\gamma$. Use both in the third:
+**Answer:** 45
 
-$
-\begin{gathered}
-\frac{70}{3}-\frac{26}{3}\gamma=6\\
-\quad\Longrightarrow\quad\\
-\boxed{\gamma=2}.
-\end{gathered}
-$
+---
+
+For a unit endpoint, the distance condition gives $\sqrt3\alpha+2\beta+3\gamma=2$. This is a circle on the unit sphere, with centre distance $1/2$ from the origin and radius $\sqrt3/2$. The three points form an equilateral triangle on this circle, of area $9\sqrt3/16$. The determinant volume is twice the triangle area times the plane distance $1/2$, hence $V=9\sqrt3/16$. Therefore the requested value is $\boxed{45}$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-p-be-the-plane-3-x-64b16aa5f23ac7d519f9b64d)
+</details>
+
+<Quiz id="math-adv-vector-pyq-2023-p2-q21" title="2023 · Paper 2 · Q4">
+**JEE Advanced 2023 · Paper 2 · Q4 · Single correct**
+
+Position vectors of P,Q,R,S are
+$a=i+2j-5k$, $b=3i+6j+3k$, $c=\frac{17}{5}i+\frac{16}{5}j+7k$, and $d=2i+j+k$.
+Which statement is true?
+
+- [ ] P,Q,R,S are not coplanar.
+- [x] $(b+2d)/3$ is the position vector of the point dividing PR internally in ratio 5:4.
+- [ ] $(b+2d)/3$ divides PR externally in ratio 5:4.
+- [ ] $|b\times d|^2=95$.
+
+---
+
+$(b+2d)/3=(7/3,8/3,5/3)$. The internal section point of PR in ratio $5:4$ is $(4a+5c)/9$, which is the same vector. Thus option B.
+
+[Question record](https://www.getmarks.app/exams/questions/let-the-position-vectors-of-points-p-64b16aaaf23ac7d519f9b67a)
 </Quiz>
 
-## Original probable practice — not PYQs
+<Quiz id="math-adv-vector-pyq-2022-p2-q31" title="2022 · Paper 2 · Q13">
+**JEE Advanced 2022 · Paper 2 · Q13 · Multiple correct**
 
-<Quiz id="math-vector-adv-practice-03" title="Scalar triple product">
-**Original practice — not a PYQ.**
+Let $a=3i+j-k$, $b=i+b_2j+b_3k$ and $c=c_1i+c_2j+c_3k$, with $b_2b_3>0$, $a\cdot b=0$, and the given skew-symmetric matrix equation equivalent to $b\times c=c-a$. Which statements are true?
 
-For $\vec a=\hat i+2\hat j$, $\vec b=\hat j+\hat k$ and $\vec c=2\hat i+\hat k$, find $[\vec a,\vec b,\vec c]$.
-
-[[5]]
+- [ ] $a\cdot c=0$
+- [x] $b\cdot c=0$
+- [x] $|b|>\sqrt{10}$
+- [x] $|c|\le\sqrt{11}$
 
 ---
 
-$
-\begin{aligned}
-\vec b\times\vec c&=\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-0&1&1\\
-2&0&1
-\end{vmatrix}\\
-&=\hat i+2\hat j-2\hat k.
-\end{aligned}
-$
+Dot $b\times c=c-a$ with b to get $b\cdot c=0$. Dot with c to get $|c|^2=a\cdot c$, hence $|c|\le|a|=\sqrt{11}$. Also $a\cdot b=0$ gives $3+b_2-b_3=0$, so $b_3=b_2+3$. With $b_2b_3>0$, either $b_2>0$ or $b_2<-3$, and $|b|^2=1+b_2^2+(b_2+3)^2>10$. Thus B, C and D.
 
+[Question record](https://www.getmarks.app/exams/questions/let-i-j-and-k-64b16a9ff23ac7d519f9b61a)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2021 · Paper 1 · Q19</summary>
+
+**JEE Advanced 2021 · Paper 1 · Q19 · Numerical**
+
+Unit vectors u,v are not perpendicular. Given $u\cdot w=v\cdot w=1$, $w\cdot w=4$, and the parallelepiped volume formed by u,v,w is $\sqrt2$, find $|3u+5v|$.
+
+**Answer:** 7
+
+---
+
+Let $t=u\cdot v$. The squared volume is the Gram determinant:
+$\det\begin{pmatrix}1&t&1\\t&1&1\\1&1&4\end{pmatrix}=2$.
+This gives $t(1-2t)=0$. Since u and v are not perpendicular, $t=1/2$. Therefore
+$|3u+5v|^2=9+25+30(1/2)=49$, so $\boxed7$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-u-v-and-w-be-vectors-64b16a8ef23ac7d519f9b57a)
+</details>
+
+<Quiz id="math-adv-vector-pyq-2021-p2-q24" title="2021 · Paper 2 · Q5">
+**JEE Advanced 2021 · Paper 2 · Q5 · Multiple correct**
+
+Let $OA=2i+2j+k$, $OB=i-2j+2k$ and $OC=\frac12(OB-\lambda OA)$, $\lambda>0$. Given $|OB\times OC|=9/2$, which statements are true?
+
+- [x] The scalar projection of OC on OA is $-3/2$.
+- [x] Area of triangle OAB is $9/2$.
+- [x] Area of triangle ABC is $9/2$.
+- [ ] The acute angle between the diagonals of the parallelogram with adjacent sides OA and OC is $\pi/3$.
+
+---
+
+$OB\times OC=-\frac\lambda2(OB\times OA)$ and $|OA\times OB|=9$, so $\lambda=1$. Then $OC=(-i-4j+k)/2$. Its scalar projection on OA is $-3/2$. Also $|OA\times OB|/2=9/2$ and $|AB\times AC|/2=9/2$. The diagonal-angle statement is false. Correct: A, B, C.
+
+[Question record](https://www.getmarks.app/exams/questions/let-o-be-the-origin-and-o-a-64b16a92f23ac7d519f9b5a5)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2020 · Paper 1 · Q16</summary>
+
+**JEE Advanced 2020 · Paper 1 · Q16 · Numerical**
+
+In triangle PQR, let $a=QR$, $b=RP$, $c=PQ$. Given $|a|=3$, $|b|=4$ and
+$\dfrac{a\cdot(c-b)}{c\cdot(a-b)}=\dfrac{|a|}{|a|+|b|}$,
+find $|a\times b|^2$.
+
+**Answer:** 108
+
+---
+
+Since $a+b+c=0$, the ratio becomes
+$(|c|^2-|b|^2)/(|a|^2-|b|^2)=3/7$, giving $|c|^2=13$. From $|a+b|^2=|c|^2$, $a\cdot b=-6$. Therefore
+$|a\times b|^2=|a|^2|b|^2-(a\cdot b)^2=9(16)-36=\boxed{108}$.
+
+[Question record](https://www.getmarks.app/exams/questions/in-a-triangle-p-q-r-let-64b16a81f23ac7d519f9b509)
+</details>
+
+<Quiz id="math-adv-vector-pyq-2020-p2-q29" title="2020 · Paper 2 · Q11">
+**JEE Advanced 2020 · Paper 2 · Q11 · Multiple correct**
+
+Adjacent sides of parallelogram PQRS are $PQ=ai+bj$ and $PS=ai-bj$, with $a,b>0$. Let u,v be the projection vectors of $w=i+j$ along PQ and PS. Given $|u|+|v|=|w|$ and area 8, which statements are true?
+
+- [x] $a+b=4$
+- [ ] $a-b=2$
+- [x] Diagonal PR has length 4.
+- [ ] w is an angle bisector of PQ and PS.
+
+---
+
+The area gives $2ab=8$, so $ab=4$. Using the projection-length condition gives $a=b=2$. Hence $a+b=4$ and $|PR|=|PQ+PS|=|4i|=4$. Correct: A and C.
+
+[Question record](https://www.getmarks.app/exams/questions/let-a-and-b-be-positive-real-numbers-64b16a87f23ac7d519f9b53a)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2019 · Paper 2</summary>
+
+**JEE Advanced 2019 · Paper 2 · Numerical**
+
+Let $a=2i+j-k$, $b=i+2j+k$, and $c=\alpha a+\beta b$. If the projection of c on $a+b$ is $3\sqrt2$, find the minimum value of $(c-a\times b)\cdot c$.
+
+**Answer:** 18
+
+---
+
+The projection condition gives $(a+b)\cdot c=18$. Since $|a|^2=|b|^2=6$ and $a\cdot b=3$, this reduces to $\alpha+\beta=2$. Also $c$ lies in the span of a,b, so $(a\times b)\cdot c=0$. Thus the expression is $|c|^2$, minimized under $\alpha+\beta=2$ at $\alpha=\beta=1$. Then $|a+b|^2=6+6+6=\boxed{18}$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-a-2-i-j-64b16a7bf23ac7d519f9b4d1)
+</details>
+
+<details class="entrance-question">
+<summary>2018 · Paper 1 · Q12</summary>
+
+**JEE Advanced 2018 · Paper 1 · Q12 · Numerical**
+
+Let a,b be perpendicular unit vectors and $c=xa+yb+(a\times b)$. If $|c|=2$ and c makes equal angles $\alpha$ with a and b, find $8\cos^2\alpha$.
+
+**Answer:** 3
+
+---
+
+Equal angles give $x=y=2\cos\alpha$. Since a,b are perpendicular unit vectors, $|a\times b|=1$ and the three components are mutually perpendicular. Hence
+$|c|^2=8\cos^2\alpha+1=4$, so $\boxed3$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-a-and-b-be-two-64b16a69f23ac7d519f9b42d)
+</details>
+
+<details class="entrance-question">
+<summary>2018 · Paper 2 · Q13</summary>
+
+**JEE Advanced 2018 · Paper 2 · Q13 · Numerical**
+
+In the unit cube, let S be its centre and T the vertex opposite O. Define $p=SP$, $q=SQ$, $r=SR$, $t=ST$, where P,Q,R are the unit-axis vertices. Find $|(p\times q)\times(r\times t)|$.
+
+**Answer:** 0.5
+
+---
+
+Using the centre-relative coordinates,
+$p=(1,-1,-1)/2$, $q=(-1,1,-1)/2$, $r=(-1,-1,1)/2$, $t=(1,1,1)/2$.
+Then $p\times q=(1/2,1/2,0)$ and $r\times t=(-1/2,1/2,0)$. Their cross product has magnitude $\boxed{1/2}$.
+
+[Question record](https://www.getmarks.app/exams/questions/consider-the-cube-in-the-first-octant-with-64b16a6ff23ac7d519f9b464)
+</details>
+
+<Quiz id="math-adv-vector-pyq-2017-p2-q24" title="2017 · Paper 2 · Q50">
+**JEE Advanced 2017 · Paper 2 · Q50 · Single correct**
+
+For triangle PQR, point S satisfies
+$OP\cdot OQ+OR\cdot OS=OR\cdot OP+OQ\cdot OS=OQ\cdot OR+OP\cdot OS$.
+S is the triangle's:
+
+- [ ] Incentre
+- [x] Orthocentre
+- [ ] Circumcentre
+- [ ] Centroid
+
+---
+
+Rearranging the first equality gives $(p-s)\cdot(q-r)=0$, so $SP\perp QR$. The other two cyclic equalities similarly give $SQ\perp PR$ and $SR\perp PQ$. Therefore S is the orthocentre.
+
+[Question record](https://www.getmarks.app/exams/questions/let-o-be-the-origin-and-let-p-64b16a62f23ac7d519f9b3f1)
+</Quiz>
+
+<Quiz id="math-adv-vector-pyq-2017-p2-q33" title="2017 · Paper 2 · Q51">
+**JEE Advanced 2017 · Paper 2 · Q51 · Single correct**
+
+Let unit vectors $OX,OY,OZ$ point along the directed sides $QR,RP,PQ$ of triangle PQR. Find $|OX\times OY|$.
+
+- [x] $\sin(P+Q)$
+- [ ] $\sin2R$
+- [ ] $\sin(P+R)$
+- [ ] $\sin(Q+R)$
+
+---
+
+The angle between the directed sides QR and RP is the exterior angle at R, equal to $P+Q$. Since both vectors are unit, their cross-product magnitude is $\boxed{\sin(P+Q)}$.
+
+[Question record](https://www.getmarks.app/exams/questions/paragraph-let-be-the-origin-and-be-three-64b16a63f23ac7d519f9b3fa)
+</Quiz>
+
+<Quiz id="math-adv-vector-pyq-2016-p2-q28" title="2016 · Paper 2 · Q44">
+**JEE Advanced 2016 · Paper 2 · Q44 · Multiple correct**
+
+Let u be a unit vector and $w=(i+j+2k)/\sqrt6$. Suppose there exists v such that $|u\times v|=1$ and $w\cdot(u\times v)=1$. Which statements are true?
+
+- [ ] There is exactly one such v.
+- [x] There are infinitely many such v.
+- [x] If u lies in the xy-plane, then $|u_1|=|u_2|$.
+- [ ] If u lies in the xz-plane, then $2|u_1|=|u_3|$.
+
+---
+
+Both w and $u\times v$ are unit, and their dot product is 1, so $u\times v=w$. This requires $u\perp w$. The component of v parallel to u is arbitrary, giving infinitely many v. For u in the xy-plane, $u_1+u_2=0$, so $|u_1|=|u_2|$. In the xz-plane, $u_1+2u_3=0$, which does not match option D. Correct: B and C.
+
+[Question record](https://www.getmarks.app/exams/questions/let-u-u-1-i-64b16a57f23ac7d519f9b389)
+</Quiz>
+
+<Quiz id="math-adv-vector-pyq-2015-p1-q38" title="2015 · Paper 1 · Q49">
+**JEE Advanced 2015 · Paper 1 · Q49 · Multiple correct**
+
+For triangle PQR, let $a=QR$, $b=RP$, $c=PQ$. Given $|a|=12$, $|b|=4\sqrt3$ and $b\cdot c=24$, which statements are true?
+
+- [x] $|c|^2/2-|a|=12$
+- [ ] $|c|^2/2-|a|=30$
+- [x] $|a\times b+c\times a|=48\sqrt3$
+- [x] $a\cdot b=-72$
+
+---
+
+Since $a+b+c=0$, $|a|^2=|b+c|^2$ gives $144=48+|c|^2+48$, so $|c|^2=48$. Also $|c|^2=|a+b|^2$ gives $48=144+48+2a\cdot b$, hence $a\cdot b=-72$. Thus $|a\times b|^2=144(48)-72^2=6912$, so $|a\times b|=24\sqrt{12}=48\sqrt3$. As $c=-a-b$, $a\times b+c\times a=2a\times b$. Correct: A, C and D.
+
+[Question record](https://www.getmarks.app/exams/questions/let-p-q-r-be-a-triangle-let-64b16a45f23ac7d519f9b2e7)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2014 · Paper 1 · Q35 · Numerical</summary>
+
+**JEE Advanced 2014 · Paper 1 · Q35 · Numerical**
+
+Let $\vec a,\vec b,\vec c$ be non-coplanar unit vectors with the angle between every pair equal to $\pi/3$. If
+$\vec a\times\vec b+\vec b\times\vec c=p\vec a+q\vec b+r\vec c$,
+find $\dfrac{p^2+2q^2+r^2}{q^2}$.
+
+**Answer:** $4$
+
+---
+
+The scalar triple product is $[abc]=1/\sqrt2$. Dotting the vector equation successively with $\vec a,\vec b,\vec c$ gives
+\[
+p+\frac q2+\frac r2=[abc],\quad
+\frac p2+q+\frac r2=0,\quad
+\frac p2+\frac q2+r=[abc].
+\]
+Hence $p=r=-q$, and the requested ratio is
+$\dfrac{q^2+2q^2+q^2}{q^2}=\boxed4$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-a-b-and-c-be-three-64b16a38f23ac7d519f9b26c)
+</details>
+
+<details class="entrance-question">
+<summary>2013 · Paper 2 · Q39 · Match the following</summary>
+
+**JEE Advanced 2013 · Paper 2 · Q39 · Match the following**
+
+Match List I with List II.
+
+- **A.** If $[\vec a,\vec b,\vec c]=2$, find the volume generated by $2(\vec a\times\vec b),3(\vec b\times\vec c),(\vec c\times\vec a)$.
+- **B.** If $[\vec a,\vec b,\vec c]=5$, find the volume generated by $3(\vec a+\vec b),(\vec b+\vec c),2(\vec c+\vec a)$.
+- **C.** If the area of the triangle with adjacent sides $\vec a,\vec b$ is $20$, find the area with adjacent sides $2\vec a+3\vec b$ and $\vec a-\vec b$.
+- **D.** If the area of the parallelogram with adjacent sides $\vec a,\vec b$ is $30$, find the area with adjacent sides $\vec a+\vec b$ and $\vec a$.
+
+List II: **P:** 100; **Q:** 30; **R:** 24; **S:** 60.
+
+Options:
+- A: A–S, B–Q, C–R, D–P
+- B: A–R, B–P, C–S, D–Q
+- C: A–R, B–S, C–Q, D–P
+- D: A–R, B–S, C–P, D–Q
+
+**Answer:** A–R, B–S, C–P, D–Q.
+
+---
+
+Using scalar triple products:
+- A: $6[abc]^2=6(4)=24\Rightarrow R$.
+- B: $6\cdot2[abc]=12(5)=60\Rightarrow S$.
+- C: $(2a+3b)\times(a-b)=-5(a\times b)$, so the triangle area is $5(20)=100\Rightarrow P$.
+- D: $(a+b)\times a=b\times a$, so the area remains $30\Rightarrow Q$.
+
+[Question record](https://www.getmarks.app/exams/questions/match-list-i-with-list-ii-and-select-64b16a32f23ac7d519f9b234)
+</details>
+
+<details class="entrance-question">
+<summary>2012 · Paper 1 · Q36 · Numerical</summary>
+
+**JEE Advanced 2012 · Paper 1 · Q36 · Numerical**
+
+If $\vec a,\vec b,\vec c$ are unit vectors satisfying
+$|\vec a-\vec b|^2+|\vec b-\vec c|^2+|\vec c-\vec a|^2=9$,
+find $|2\vec a+5\vec b+5\vec c|$.
+
+**Answer:** $3$
+
+---
+
+Expanding gives
+$\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a=-3/2$.
 Therefore
+$|\vec a+\vec b+\vec c|^2=3+2(-3/2)=0$, so
+$\vec b+\vec c=-\vec a$.
+Hence
+$|2\vec a+5(\vec b+\vec c)|=|-3\vec a|=\boxed3$.
 
-$
-\begin{aligned}
-[\vec a,\vec b,\vec c]&=(\hat i+2\hat j)\cdot(\hat i+2\hat j-2\hat k)\\
-&=1+4=\boxed{5}.
-\end{aligned}
-$
-</Quiz>
+[Question record](https://www.getmarks.app/exams/questions/if-and-are-unit-vectors-satisfying-then-64b16a1ef23ac7d519f9b17d)
+</details>
 
-<Quiz id="math-vector-adv-practice-04" title="Coplanarity parameter">
-**Original practice — not a PYQ.**
+<Quiz id="math-vector-adv-pyq-2011-p1-q33" title="2011 · Paper 1 · Q33">
+**JEE Advanced 2011 · Paper 1 · Q33 · Multiple correct**
 
-The vectors
+Which of the following vectors are coplanar with $\hat i+\hat j+2\hat k$ and $\hat i+2\hat j+\hat k$, and perpendicular to $\hat i+\hat j+\hat k$?
 
-$
-\begin{gathered}
-\vec a=\hat i+2\hat j+\hat k,\quad\\
-\vec b=2\hat i-\hat j,\quad\\
-\vec c=\lambda\hat i+\hat j+3\hat k
-\end{gathered}
-$
-
-are coplanar. Find $\lambda$.
-
-[[13]]
+- [x] $\hat j-\hat k$
+- [ ] $-\hat i+\hat j$
+- [ ] $\hat i-\hat j$
+- [x] $-\hat j+\hat k$
 
 ---
 
-Coplanarity requires $[\vec a,\vec b,\vec c]=0$. Calculate
+A vector satisfying both conditions is parallel to
+\[
+\big[(\hat i+\hat j+2\hat k)\times(\hat i+2\hat j+\hat k)\big]
+\times(\hat i+\hat j+\hat k)
+=4(\hat j-\hat k).
+\]
+Both listed directions parallel to this vector are valid. Correct: **A and D**.
 
-$
-\begin{aligned}
-\vec b\times\vec c&=\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-2&-1&0\\
-\lambda&1&3
-\end{vmatrix}\\
-&=-3\hat i-6\hat j+(\lambda+2)\hat k.
-\end{aligned}
-$
-
-Then
-
-$
-\begin{aligned}
-\vec a\cdot(\vec b\times\vec c)&=-3-12+\lambda+2=\lambda-13.
-\end{aligned}
-$
-
-Set it to zero: $\boxed{\lambda=13}$.
+[Question record](https://www.getmarks.app/exams/questions/the-vector-s-which-is-are-coplanar-with-vectors-and-64b16a10f23ac7d519f9b0fc)
 </Quiz>
 
-<Quiz id="math-vector-adv-practice-05" title="Vector triple product evaluation">
-**Original practice — not a PYQ.**
+<details class="entrance-question">
+<summary>2011 · Paper 2 · Q34 · Numerical</summary>
 
-If $\vec a=\hat i+2\hat j$, $\vec b=\hat j+\hat k$ and $\vec c=2\hat i-\hat j$, find $\vec a\times(\vec b\times\vec c)$.
+**JEE Advanced 2011 · Paper 2 · Q34 · Numerical**
 
-- [x] $-4\hat i+2\hat j$
-- [ ] $4\hat i-2\hat j$
-- [ ] $-2\hat i+4\hat j$
-- [ ] $\vec0$
+Let $\vec a=-\hat i-\hat k$, $\vec b=-\hat i+\hat j$ and $\vec c=\hat i+2\hat j+3\hat k$. If $\vec r\times\vec b=\vec c\times\vec b$ and $\vec r\cdot\vec a=0$, find $\vec r\cdot\vec b$.
+
+**Answer:** $9$
 
 ---
 
-Using BAC–CAB,
-
-$
-\begin{aligned}
-\vec a\times(\vec b\times\vec c)&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b).
-\end{aligned}
-$
-
-Here $\vec a\cdot\vec c=0$ and $\vec a\cdot\vec b=2$. Thus the result is
-
-$
--2(2\hat i-\hat j)=\boxed{-4\hat i+2\hat j}.
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-06" title="Properties of the vector product">
-**Original practice — not a PYQ. Select all correct statements.**
-
-- [x] $\vec a\times\vec b$ is perpendicular to $\vec a$.
-- [ ] $\vec a\times\vec b=\vec b\times\vec a$.
-- [x] $|\vec a\times\vec b|$ is the parallelogram area.
-- [x] $\vec a\times(\vec b+\vec c)=\vec a\times\vec b+\vec a\times\vec c$.
-
----
-
-The vector product is perpendicular to both factors, its magnitude gives the parallelogram area, and it is distributive. It is anti-commutative, not commutative.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-07" title="Lagrange identity">
-**Original practice — not a PYQ.**
-
-If $|\vec a|=3$, $|\vec b|=4$ and $\vec a\cdot\vec b=6$, find $|\vec a\times\vec b|$.
-
-- [ ] $6$
-- [x] $6\sqrt3$
-- [ ] $12$
-- [ ] $3\sqrt6$
-
----
-
-$
-\begin{aligned}
-|\vec a\times\vec b|^2&=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2\\
-&=9\cdot16-36=108.
-\end{aligned}
-$
-
-Thus $|\vec a\times\vec b|=\boxed{6\sqrt3}$.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-08" title="Parallelepiped volume">
-**Original practice — not a PYQ.**
-
-Find the volume of the parallelepiped formed by
-
-$
-\begin{gathered}
-\vec a=\hat i,\qquad\\
-\vec b=\hat i+2\hat j,\qquad\\
-\vec c=\hat j+3\hat k.
-\end{gathered}
-$
-
-[[6]]
-
----
-
-$
-\begin{aligned}
-\vec b\times\vec c&=\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-1&2&0\\
-0&1&3
-\end{vmatrix}\\
-&=6\hat i-3\hat j+\hat k.
-\end{aligned}
-$
-
-Therefore the volume is
-
-$
-|[\vec a,\vec b,\vec c]|=|\vec a\cdot(\vec b\times\vec c)|=\boxed{6}.
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-09" title="Coplanarity of four points">
-**Original practice — not a PYQ.**
-
-Determine whether $A(1,0,0)$, $B(0,1,0)$, $C(0,0,1)$ and $D(1,1,1)$ are coplanar.
-
-- [ ] They are coplanar.
-- [x] They are not coplanar.
-- [ ] The points are collinear.
-- [ ] The test is inconclusive.
-
----
-
-$
-\begin{gathered}
-\overrightarrow{AB}=(-1,1,0),\quad\\
-\overrightarrow{AC}=(-1,0,1),\quad\\
-\overrightarrow{AD}=(0,1,1).
-\end{gathered}
-$
-
-$
-\begin{aligned}
-\overrightarrow{AB}\times\overrightarrow{AC}&=(1,1,1).
-\end{aligned}
-$
-
-Dot with $\overrightarrow{AD}$:
-
-$
-(1,1,1)\cdot(0,1,1)=2\ne0.
-$
-
-The scalar triple product is non-zero, so the points are $\boxed{\text{not coplanar}}$.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-10" title="Tetrahedron volume">
-**Original practice — not a PYQ.**
-
-The absolute value of the scalar triple product of three edge vectors from one vertex of a tetrahedron is $12$. Find its volume.
-
-[[2]]
-
----
-
-The tetrahedron occupies one-sixth of the corresponding parallelepiped:
-
-$
-V=\frac16|[\vec a,\vec b,\vec c]|=\frac{12}{6}=\boxed{2}.
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-11" title="Cross-product magnitude from components">
-**Original practice — not a PYQ.**
-
-For $\vec a=2\hat i+\hat j+2\hat k$ and $\vec b=\hat i-2\hat j+\hat k$, find $|\vec a\times\vec b|$.
-
-- [ ] $5$
-- [x] $5\sqrt2$
-- [ ] $10$
-- [ ] $2\sqrt5$
-
----
-
-$
-\begin{gathered}
-|\vec a|^2=9,\quad|\vec b|^2=6,\quad\\
-\vec a\cdot\vec b=2-2+2=2.
-\end{gathered}
-$
-
-$
-|\vec a\times\vec b|^2=9\cdot6-2^2=50.
-$
-
-Hence $\boxed{|\vec a\times\vec b|=5\sqrt2}$.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-12" title="BAC–CAB numerical evaluation">
-**Original practice — not a PYQ.**
-
-For $\vec a=\hat i+\hat k$, $\vec b=\hat j$ and $\vec c=\hat i$, find $\vec a\times(\vec b\times\vec c)$.
-
-- [ ] $\hat i$
-- [x] $\hat j$
-- [ ] $-\hat j$
-- [ ] $\hat k$
-
----
-
-$\vec a\cdot\vec c=1$ and $\vec a\cdot\vec b=0$. Hence
-
-$
-\begin{aligned}
-\vec a\times(\vec b\times\vec c)&=\vec b(1)-\vec c(0)=\boxed{\hat j}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-13" title="Scalar triple product with a parameter">
-**Original practice — not a PYQ.**
-
-Find $t$ such that $\vec a+t\vec b$, $\vec c$ and $\vec d$ are coplanar, where
-
-$
-\begin{gathered}
-\vec a=\hat i+\hat k,\quad\\
-\vec b=\hat j+\hat k,\quad\\
-\vec c=\hat i+\hat j,\quad\\
-\vec d=\hat j+2\hat k.
-\end{gathered}
-$
-
-[[3]]
-
----
-
-Coplanarity requires
-
-$
-(\vec a+t\vec b)\cdot(\vec c\times\vec d)=0.
-$
-
-$
-\begin{aligned}
-\vec c\times\vec d&=\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-1&1&0\\
-0&1&2
-\end{vmatrix}\\
-&=2\hat i-2\hat j+\hat k.
-\end{aligned}
-$
-
-Now
-
-$
-\begin{gathered}
-\vec a\cdot(\vec c\times\vec d)=3,\qquad\\
-\vec b\cdot(\vec c\times\vec d)=-1.
-\end{gathered}
-$
-
-Thus $3-t=0$ and $\boxed{t=3}$.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-14" title="Scalar triple product calculation">
-**Original practice — not a PYQ.**
-
-Find $[\vec a,\vec b,\vec c]$ for $\vec a=\hat i+\hat k$, $\vec b=\hat i+2\hat j$ and $\vec c=\hat j+2\hat k$.
-
-[[5]]
-
----
-
-$
-\begin{aligned}
-\vec b\times\vec c&=\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-1&2&0\\
-0&1&2
-\end{vmatrix}\\
-&=4\hat i-2\hat j+\hat k.
-\end{aligned}
-$
-
-Dot with $\vec a=\hat i+\hat k$:
-
-$
-[\vec a,\vec b,\vec c]=4+1=\boxed{5}.
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-15" title="Vector triple product with given dot products">
-**Original practice — not a PYQ.**
-
-If $\vec a\cdot\vec b=1$ and $\vec a\cdot\vec c=2$, then simplify $\vec a\times(\vec b\times\vec c)$.
-
-- [ ] $2\vec b+\vec c$
-- [x] $2\vec b-\vec c$
-- [ ] $\vec b-2\vec c$
-- [ ] $\vec0$
-
----
-
-By BAC–CAB,
-
-$
-\begin{aligned}
-\vec a\times(\vec b\times\vec c)&=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)\\
-&=2\vec b-\vec c.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-16" title="Sign change in scalar triple product">
-**Original practice — not a PYQ.**
-
-If $[\vec a,\vec b,\vec c]=-7$, find $[\vec b,\vec a,\vec c]$.
-
-[[7]]
-
----
-
-Interchanging two vectors reverses the sign of a determinant. Therefore
-
-$
-[\vec b,\vec a,\vec c]=-[\vec a,\vec b,\vec c]=\boxed{7}.
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-17" title="Volume from orthogonal vectors">
-**Original practice — not a PYQ.**
-
-Three mutually perpendicular vectors have magnitudes $2,3,4$. Find the volume of the parallelepiped they form.
-
-[[24]]
-
----
-
-For mutually perpendicular vectors, the parallelepiped is a rectangular box. Its volume is the product of the side lengths:
-
-$
-V=2\cdot3\cdot4=\boxed{24}.
-$
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-18" title="Scalar triple product of a linear combination">
-**Original practice — not a PYQ.**
-
-If $[\vec a,\vec b,\vec c]=3$, find $[2\vec a-\vec b,\vec c,\vec a+\vec c]$.
-
-[[-3]]
-
----
-
-Use linearity in the first and third positions:
-
-$
-\begin{aligned}
-[2\vec a-\vec b,\vec c,\vec a+\vec c]&={}&2[\vec a,\vec c,\vec a]+2[\vec a,\vec c,\vec c]\\
-&-[\vec b,\vec c,\vec a]-[\vec b,\vec c,\vec c].
-\end{aligned}
-$
-
-Terms with repeated vectors vanish. Also $[\vec b,\vec c,\vec a]=[\vec a,\vec b,\vec c]=3$ by cyclic invariance. Thus the result is $\boxed{-3}$.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-19" title="Linearity and cyclic property of the scalar triple product">
-**Original practice — not a PYQ.**
-
-If $[\vec a,\vec b,\vec c]=6$, find $[\vec a+\vec b,\vec b+\vec c,\vec c+\vec a]$.
-
-[[12]]
-
----
-
-Expand by linearity. All terms with a repeated vector vanish, leaving
-
-$
-[\vec a,\vec b,\vec c]+[\vec b,\vec c,\vec a].
-$
-
-The two remaining terms are equal by cyclic invariance. Hence the value is $\boxed{2\times6=12}$.
-</Quiz>
-
-<Quiz id="math-vector-adv-practice-20" title="Cross product of sum and difference">
-**Original practice — not a PYQ.**
-
-Let $\vec a,\vec b$ be unit vectors with $\vec a\cdot\vec b=\frac13$. Find $|(\vec a+\vec b)\times(\vec a-\vec b)|$.
-
-- [ ] $\frac{2\sqrt2}{3}$
-- [ ] $\frac{2}{3}$
-- [x] $\frac{4\sqrt2}{3}$
-- [ ] $\frac43$
-
----
-
-Expand the cross product:
-
-$
-(\vec a+\vec b)\times(\vec a-\vec b)=-2(\vec a\times\vec b).
-$
-
-Then
-
-$
-\begin{aligned}
-|(\vec a+\vec b)\times(\vec a-\vec b)|^2&=4\bigl(|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2\bigr)\\
-&=4\left(1-\frac19\right)=\frac{32}{9}.
-\end{aligned}
-$
-
-Therefore the magnitude is $\boxed{\frac{4\sqrt2}{3}}$.
-</Quiz>
+$(\vec r-\vec c)\times\vec b=0$, so $\vec r=\vec c+t\vec b$.
+Using $\vec r\cdot\vec a=0$:
+$t=-\dfrac{\vec a\cdot\vec c}{\vec a\cdot\vec b}=4$.
+Thus $\vec r=\vec c+4\vec b=(-3,6,3)$ and
+$\vec r\cdot\vec b=3+6=\boxed9$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-and-be-three-given-vectors-if-is-64b16a17f23ac7d519f9b13f)
+</details>
 
 ## Results
 
 <QuizResults />
 
-JEE Advanced uses different marking schemes across papers and question types. The quiz records correctness; it does not invent a total exam score.
-
-**PYQ locator:** [JEE Advanced Vector Algebra questions](https://pyqside.com/pyq/jee-advanced/mathematics/vector-algebra) · [Official JEE Advanced paper archive](https://jeeadv.ac.in/archive.html) · [Official 2026 Information Brochure and syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf).
+**Source references:** [MARKS chapter-wise JEE Advanced Vector Algebra archive (46 records)](https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/vector-algebra) · [Official JEE Advanced past question papers](https://jeeadv.ac.in/past_qps.html) · [Official syllabus](https://jeeadv.ac.in/).

@@ -1,35 +1,422 @@
 ---
 title: "Vector Algebra — JEE Main"
-description: "JEE Main Vector Algebra PYQs and original practice in native interactive quizzes."
+description: "JEE Main Vector Algebra PYQs with worked solutions and source locators."
 sidebar:
   label: "JEE Main"
   order: 5
 ---
-
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import orthogonalVectorsSvg from './assets/orthogonal-vectors.svg?raw';
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Vector Algebra — JEE Main
 
-**Scope:** vectors and scalars, components in two and three dimensions, addition, scalar multiplication, dot product and cross product. The current JEE Main syllabus treats these as the vector unit; scalar and vector triple products are not included here.
+**Syllabus boundary:** vectors and scalars, components in two and three dimensions, addition, scalar multiplication, dot product and cross product. Scalar and vector triple products are not introduced as standalone JEE Main syllabus topics. Questions involving nested cross products are retained only where the original item can be solved using the stated vector-product operations.
 
-Each question is a single-correct or numerical-response item. The three historical items are labelled with their reported paper session; the remaining questions are original practice, not PYQs.
+## Previous-year questions
 
-## Verified previous-year questions
+This bank contains **29 third-party paper records** from JEE Main 2024–2026. Each entry gives the reported exam date/shift and an individual source link; the linked records report NTA answer-key mappings but are not NTA-hosted question-paper files. Questions are retained only when vector operations are central. The archive sequence number is not presented as the printed paper question number.
 
-<Quiz id="math-vector-algebra-main-pyq-1" title="2026 · 08 April · Shift 2">
-**Verified PYQ · JEE Main 2026 · 08 April · Shift 2**
+<Quiz id="math-vector-main-pyq-01" title="2026 · 21 January · Shift 2">
+**Third-party paper record · JEE Main 2026 · 21 January · Shift 2**
 
-Let $\vec a=4\hat i-\hat j+3\hat k$, $\vec b=10\hat i+2\hat j-\hat k$ and $\vec c$ satisfy
+For a triangle ABC, let $\vec p=\overrightarrow{BC}$, $\vec q=\overrightarrow{CA}$ and $\vec r=\overrightarrow{BA}$. If $|\vec p|=2\sqrt3$, $|\vec q|=2$ and the angle between $\vec p,\vec q$ has cosine $1/\sqrt3$, find
+$|\vec p\times(\vec q-3\vec r)|^2+3|\vec r|^2$.
 
-$
-2(\vec a\times\vec b)+3(\vec b\times\vec c)=\vec0,\qquad \vec a\cdot\vec c=15.
-$
+- [ ] 410
+- [ ] 340
+- [x] 200
+- [ ] 220
 
-Find $\vec c\cdot(\hat i+\hat j-3\hat k)$.
+---
+
+Since $\vec r=\vec p+\vec q$, the cross-product term is $|-2(\vec p\times\vec q)|^2$. Also $\vec p\cdot\vec q=4$, $|\vec p\times\vec q|^2=32$ and $|\vec r|^2=12+4+8=24$. Thus the required value is $4(32)+3(24)=\boxed{200}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/1/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-02" title="2026 · 21 January · Shift 1">
+**Third-party paper record · JEE Main 2026 · 21 January · Shift 1**
+
+Let $\vec a=-\hat i+2\hat j+2\hat k$, $\vec b=8\hat i+7\hat j-3\hat k$, and $\vec a\times\vec c=\vec b$. If $\vec c\cdot(\hat i+\hat j+\hat k)=4$, find $|\vec a+\vec c|^2$.
+
+- [x] 27
+- [ ] 33
+- [ ] 35
+- [ ] 30
+
+---
+
+Use $\vec a\times(\vec a\times\vec c)=(\vec a\cdot\vec c)\vec a-|\vec a|^2\vec c=\vec a\times\vec b$. Here $|\vec a|^2=9$ and $\vec a\times\vec b=-20\hat i+13\hat j-23\hat k$. Dot the resulting equation with $\hat i+\hat j+\hat k$ to obtain $\vec a\cdot\vec c=2$, hence $\vec c=2\hat i-\hat j+3\hat k$. Therefore $|\vec a+\vec c|^2=|\hat i+\hat j+5\hat k|^2=\boxed{27}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/2/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-03" title="2026 · 2 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 2**
+
+Let $\vec a=-\hat i+\hat j+3\hat k$ and $\vec b=\hat i+3\hat j+\hat k$. If $\vec c=\lambda\vec a+\mu\vec b$ satisfies
+$\vec c\cdot(3\hat i-6\hat j+2\hat k)=10$ and $\vec c\cdot(\hat i+\hat j+\hat k)=-2$, find $|\vec c|^2$.
+
+- [ ] 8
+- [x] 12
+- [ ] 14
+- [ ] 15
+
+---
+
+The two conditions give $-3\lambda-13\mu=10$ and $3\lambda+5\mu=-2$. Thus $\lambda=1,\mu=-1$, so $\vec c=\vec a-\vec b=-2\hat i-2\hat j+2\hat k$. Hence $|\vec c|^2=4+4+4=\boxed{12}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/3/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2026-01-24-s1-q21" title="2026 · 24 January · Shift 1">
+**Third-party paper record · JEE Main 2026 · 24 January · Shift 1**
+
+Let $\vec a=2\hat i+\hat j-2\hat k$, $\vec b=\hat i+\hat j$ and $\vec c=\vec a\times\vec b$. A vector $\vec d$ satisfies
+$|\vec d-\vec a|=\sqrt{11}$, $|\vec c\times\vec d|=3$, and the angle between $\vec c$ and $\vec d$ is $\pi/4$. Find $\vec a\cdot\vec d$.
+
+- [ ] $3$
+- [ ] $11$
+- [x] $0$
+- [ ] $1$
+
+---
+
+$\vec c=\vec a\times\vec b=(2,-2,1)$, so $|\vec c|=3$. Then
+$3=|\vec c||\vec d|\sin(\pi/4)=3|\vec d|/\sqrt2$, giving $|\vec d|^2=2$.
+Also $|\vec a|^2=9$ and
+$11=|\vec d-\vec a|^2=2+9-2\vec a\cdot\vec d$.
+Hence $\boxed{\vec a\cdot\vec d=0}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/21/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-05" title="2024 · 30 January · Evening Shift">
+**Third-party paper record · JEE Main 2024 · 30 January · Evening Shift**
+
+Let $a=i+\alpha j+\beta k$, where $\alpha,\beta\in\mathbb R$. Let b satisfy the angle between a and b is $\pi/4$, $|b|^2=6$, and $a\cdot b=3\sqrt2$. Find $(\alpha^2+\beta^2)|a\times b|^2$.
+
+- [ ] 85
+- [x] 90
+- [ ] 75
+- [ ] 95
+
+---
+
+From $a\cdot b=|a||b|\cos(\pi/4)$, $3\sqrt2=|a|\sqrt3$, so $|a|^2=6$ and $\alpha^2+\beta^2=5$. Also $|a\times b|^2=|a|^2|b|^2\sin^2(\pi/4)=18$. The required value is $5\cdot18=\boxed{90}$.
+
+[Source record](https://hive.pracbee.com/jee-main/questions/2024/mathematics/vector-algebra/1lsg4dytc)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2026 · 28 January · Shift 1</summary>
+
+**Third-party paper record · JEE Main 2026 · 28 January · Shift 1**
+
+In triangle PQR, $\overrightarrow{PQ}=-2\hat i-\hat j+2\hat k$ and $\overrightarrow{PR}=a\hat i+b\hat j-4\hat k$, where $a,b\in\mathbb Z$. Point S lies on QR and is equidistant from lines PQ and PR. If $|\overrightarrow{PR}|=9$ and $\overrightarrow{PS}=\hat i-7\hat j+2\hat k$, find $3a-4b$.
+
+**Answer:** 37
+
+---
+
+S lies on the internal angle bisector, so $\vec{PS}$ is parallel to
+$\vec{PQ}/|PQ|+\vec{PR}/|PR|$. Since $|PQ|=3$ and $|PR|=9$, comparison with $(1,-7,2)$ gives $a=7$ and $b=-4$. Hence $3a-4b=\boxed{37}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/6/)
+</details>
+
+<Quiz id="math-vector-main-pyq-07" title="2026 · 2 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 2**
+
+Adjacent sides of a parallelogram are $\vec{PQ}=\hat j+\hat k$ and $\vec{PS}=\hat i-\hat j$. Side PS is rotated in the plane through an acute angle $\alpha$ until it is perpendicular to PQ. Find
+$\sin^2(5\alpha/2)-\sin^2(\alpha/2)$.
+
+- [ ] $1/2$
+- [x] $\sqrt3/2$
+- [ ] $\sqrt3/4$
+- [ ] $2\sqrt3/5$
+
+---
+
+$|PQ|=|PS|=\sqrt2$ and $PQ\cdot PS=-1$, so the original angle is $120^\circ$. The acute rotation is $\alpha=30^\circ$. Using $\sin^2A-\sin^2B=\sin(A+B)\sin(A-B)$ gives $\sin90^\circ\sin60^\circ=\boxed{\sqrt3/2}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/7/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-08" title="2026 · 28 January · Shift 2">
+**Third-party paper record · JEE Main 2026 · 28 January · Shift 2**
+
+In the plane of $\overrightarrow{AB}=3\hat i+\hat j-\hat k$ and $\overrightarrow{AC}=\hat i-\hat j+3\hat k$, point P is equidistant from lines AB and AC. If $|\overrightarrow{AP}|=\sqrt5/2$, find the area of triangle ABP.
+
+- [ ] 2
+- [x] $\sqrt{30}/4$
+- [ ] $3/2$
+- [ ] $\sqrt{26}/4$
+
+---
+
+Both side vectors have magnitude $\sqrt{11}$, so the internal angle-bisector direction is $AB+AC=4\hat i+2\hat k$. Its unit vector is $(2\hat i+\hat k)/\sqrt5$, hence $\vec{AP}=\hat i+\hat k/2$. Therefore
+$\frac12|\vec{AB}\times\vec{AP}|=\boxed{\sqrt{30}/4}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/8/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-09" title="2026 · 5 April · Shift 1">
+**Third-party paper record · JEE Main 2026 · 5 April · Shift 1**
+
+Let $\vec a=\sqrt7\hat i+\hat j-\hat k$ and $\vec b=\hat j+2\hat k$. If $\vec r\times\vec a+\vec a\times\vec b=\vec0$ and $\vec r\cdot\vec a=0$, find $|3\vec r|^2$.
+
+- [x] 44
+- [ ] 54
+- [ ] 86
+- [ ] 132
+
+---
+
+The cross-product condition gives $(\vec r-\vec b)\times\vec a=0$, hence $\vec r=\vec b+t\vec a$. Orthogonality gives $t=-(a\cdot b)/|a|^2=1/9$. Thus
+$|r|^2=|b|^2-(a\cdot b)^2/|a|^2=5-1/9=44/9$, so $|3r|^2=\boxed{44}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/9/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-10" title="2026 · 23 January · Shift 1">
+**Third-party paper record · JEE Main 2026 · 23 January · Shift 1**
+
+Let $\vec a=-\hat i+\hat j+2\hat k$, $\vec b=\hat i-\hat j-3\hat k$, $\vec c=\vec a\times\vec b$ and $\vec d=\vec c\times\vec a$. Find $(\vec a-\vec b)\cdot\vec d$.
+
+- [ ] $-4$
+- [ ] 4
+- [ ] 2
+- [x] $-2$
+
+---
+
+Since $\vec d\perp\vec a$, the expression is $-\vec b\cdot(\vec c\times\vec a)=-\vec c\cdot(\vec a\times\vec b)=-|\vec c|^2$. Here $\vec a\times\vec b=-\hat i-\hat j$, so the answer is $\boxed{-2}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/10/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-11" title="2026 · 28 January · Shift 1">
+**Third-party paper record · JEE Main 2026 · 28 January · Shift 1**
+
+For unit vectors $\vec a,\vec b,\vec c$,
+$|\vec a-\vec b|^2+|\vec b-\vec c|^2+|\vec c-\vec a|^2=9$ and $|2\vec a+k\vec b+k\vec c|=3$. Find the positive value of k.
+
+- [ ] 4
+- [ ] 3
+- [x] 5
+- [ ] 6
+
+---
+
+Expanding the first condition gives $\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a=-3/2$, so $|\vec a+\vec b+\vec c|^2=0$. Thus $\vec b+\vec c=-\vec a$. The second condition becomes $|2-k|=3$, giving the positive value $\boxed5$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/11/)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2026 · 6 April · Shift 1</summary>
+
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 1**
+
+If $\vec a=\hat i+\hat j+\hat k$, $\vec b=\hat j-\hat k$, and $\vec a\times\vec c=\vec b$, $\vec a\cdot\vec c=3$, find $\vec c\cdot(\vec a-2\vec b)$.
+
+**Answer:** 3
+
+---
+
+Since $\vec b=\vec a\times\vec c$, $\vec b\perp\vec c$. Therefore
+$\vec c\cdot(\vec a-2\vec b)=\vec c\cdot\vec a=\boxed3$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/12/)
+</details>
+
+<Quiz id="math-vector-main-pyq-13" title="2026 · 23 January · Shift 2">
+**Third-party paper record · JEE Main 2026 · 23 January · Shift 2**
+
+If $\vec a\times\vec b=2(\vec a\times\vec c)$, $|a|=1$, $|b|=4$, $|c|=2$, and the angle between b and c is $60^\circ$, find $|\vec a\cdot\vec c|$.
+
+- [x] 1
+- [ ] 2
+- [ ] 0
+- [ ] 4
+
+---
+
+$\vec a\times(\vec b-2\vec c)=0$, so $\vec b-2\vec c=t\vec a$. Its squared magnitude is $16+16-4(4)=16$, hence $|t|=4$. Also $(b-2c)\cdot c=4-8=-4=t(a\cdot c)$, giving $|a\cdot c|=\boxed1$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/13/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-14" title="2026 · 23 January · Shift 2">
+**Third-party paper record · JEE Main 2026 · 23 January · Shift 2**
+
+Let $a=\hat i-2\hat j+3\hat k$, $b=2\hat i+\hat j-\hat k$, $c=\lambda\hat i+\hat j+\hat k$ and $v=a\times b$. If $v\cdot c=11$ and the scalar projection of b on c has length p, find $9p^2$.
+
+- [x] 12
+- [ ] 6
+- [ ] 4
+- [ ] 9
+
+---
+
+$a\times b=-\hat i+7\hat j+5\hat k$. Thus $-\lambda+7+5=11$ gives $\lambda=1$ and $c=(1,1,1)$. Then $b\cdot c=2$ and $|c|=\sqrt3$, so $p^2=4/3$ and $9p^2=\boxed{12}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/14/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-15" title="2026 · 5 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 5 April · Shift 2**
+
+Let O be the origin, $\overrightarrow{OP}=\vec a$, $\overrightarrow{OQ}=\vec b$. R lies on OP with $\overrightarrow{OP}=5\overrightarrow{OR}$, and $\overrightarrow{OQ}=5\overrightarrow{RM}$. Find $\overrightarrow{PM}$.
+
+- [ ] $\frac15(\vec a-4\vec b)$
+- [x] $\frac15(\vec b-4\vec a)$
+- [ ] $\frac15(-\vec a+4\vec b)$
+- [ ] $\frac15(-\vec b+4\vec a)$
+
+---
+
+$\vec{OR}=\vec a/5$ and $\vec{RM}=\vec b/5$. Hence $\vec{OM}=(\vec a+\vec b)/5$ and
+$\vec{PM}=\vec{OM}-\vec{OP}=\boxed{(\vec b-4\vec a)/5}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/15/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-16" title="2026 · 4 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 2**
+
+Let $\hat u,\hat v$ be unit vectors with an acute included angle and $|\hat u\times\hat v|=\sqrt3/2$. If
+$\vec A=\lambda\hat u+\hat v+(\hat u\times\hat v)$, express $\lambda$ in terms of $\vec A\cdot\hat u$ and $\vec A\cdot\hat v$.
+
+- [x] $\frac43(\vec A\cdot\hat u)-\frac23(\vec A\cdot\hat v)$
+- [ ] $\frac23(\vec A\cdot\hat u)-\frac13(\vec A\cdot\hat v)$
+- [ ] $\frac43(\vec A\cdot\hat u)+\frac23(\vec A\cdot\hat v)$
+- [ ] $(\vec A\cdot\hat u)-\frac12(\vec A\cdot\hat v)$
+
+---
+
+The acute angle is $60^\circ$, so $\hat u\cdot\hat v=1/2$. Taking dot products gives $A\cdot u=\lambda+1/2$ and $A\cdot v=\lambda/2+1$. Eliminating yields
+$\boxed{\lambda=\frac43(A\cdot u)-\frac23(A\cdot v)}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/16/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-17" title="2026 · 24 January · Shift 2">
+**Third-party paper record · JEE Main 2026 · 24 January · Shift 2**
+
+Let $a=2\hat i-5\hat j+5\hat k$, $b=\hat i-\hat j+3\hat k$. If $2(a\times c)+3(b\times c)=0$ and $(a-b)\cdot c=-97$, find $|c\times\hat k|^2$.
+
+- [ ] 233
+- [x] 218
+- [ ] 193
+- [ ] 205
+
+---
+
+$(2a+3b)\times c=0$, so $c=t(2a+3b)=t(7,-13,19)$. Since $(a-b)\cdot(2a+3b)=97$, $t=-1$. Thus $c=(-7,13,-19)$ and $|c\times\hat k|^2=13^2+7^2=\boxed{218}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/17/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-18" title="2026 · 6 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 2**
+
+Let $a=2\hat i+3\hat j+3\hat k$ and $b=6\hat i+3\hat j+3\hat k$. Find the square of the area of the triangle whose adjacent sides are $2a+3b$ and $a-b$.
+
+- [ ] 450
+- [ ] 900
+- [x] 1800
+- [ ] 2400
+
+---
+
+$(2a+3b)\times(a-b)=-5(a\times b)$. Also $a\times b=12\hat j-12\hat k$, so $|a\times b|^2=288$. The triangle area squared is
+$\frac14\cdot25\cdot288=\boxed{1800}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/18/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-19" title="2026 · 22 January · Shift 2">
+**Third-party paper record · JEE Main 2026 · 22 January · Shift 2**
+
+Let $a=2\hat i-\hat j+\hat k$, $b=\lambda\hat j+2\hat k$, $\lambda\in\mathbb Z$, and $c=a\times b$. If $|c|=\sqrt{53}$ and d is a vector of magnitude 2 in the yz-plane, find the maximum possible value of $(c\cdot d)^2$.
+
+- [ ] 26
+- [ ] 52
+- [x] 208
+- [ ] 104
+
+---
+
+$c=(-2-\lambda,-4,2\lambda)$. The magnitude condition gives $(\lambda+2)^2+16+4\lambda^2=53$, so $5\lambda^2+4\lambda-33=0$. The integer root is $\lambda=-3$, hence $c=(1,-4,-6)$. The yz-projection has squared magnitude $16+36=52$; maximizing against a length-2 vector gives $(c\cdot d)^2_{\max}=4(52)=\boxed{208}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/19/)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2026 · 22 January · Shift 2</summary>
+
+**Third-party paper record · JEE Main 2026 · 22 January · Shift 2**
+
+Let $a=\sqrt2\hat i-\hat j+\lambda\hat k$, $\lambda>0$, make an obtuse angle with $b=-\lambda^2\hat i+4\sqrt2\hat j+4\sqrt2\hat k$ and an angle $\theta$ with the positive z-axis, where $\pi/6<\theta<\pi/2$. If the possible values of $\lambda$ are $(\alpha,\beta)-\{\gamma\}$, find $\alpha+\beta+\gamma$.
+
+**Answer:** 5
+
+---
+
+The angle bound gives $0<\lambda<3$, since $\cos\theta=\lambda/\sqrt{\lambda^2+3}<\sqrt3/2$. The obtuse-angle condition $a\cdot b<0$ becomes $-\sqrt2(\lambda-2)^2<0$ with equality excluded at $\lambda=2$. Thus the set is $(0,3)-\{2\}$ and the requested sum is $\boxed5$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/20/)
+</details>
+
+<Quiz id="math-vector-main-pyq-2026-04-02-s1-q22" title="2026 · 2 April · Shift 1">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Single correct**
+
+If $|\vec a|=2$ and $|\vec b|=3$, find the maximum value of
+$3|3\vec a+2\vec b|+4|3\vec a-2\vec b|$.
+
+- [ ] $30$
+- [ ] $36$
+- [x] $60$
+- [ ] $72$
+
+---
+
+Let $\vec u=3\vec a+2\vec b$ and $\vec v=3\vec a-2\vec b$. The parallelogram identity gives
+$|\vec u|^2+|\vec v|^2=2(9|\vec a|^2+4|\vec b|^2)=144$.
+By Cauchy–Schwarz,
+$3|\vec u|+4|\vec v|\le\sqrt{3^2+4^2}\sqrt{144}=60$.
+Equality requires $|\vec u|:|\vec v|=3:4$, which gives $\vec a\cdot\vec b=-42/25$. This is admissible because $|\vec a\cdot\vec b|\le|\vec a||\vec b|=6$, so the bound is attained and the maximum is $\boxed{60}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/22/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2026-01-22-s1-q23" title="2026 · 22 January · Shift 1">
+**Third-party paper record · JEE Main 2026 · 22 January · Shift 1 · Single correct**
+
+In parallelogram $ABCD$, let $\overrightarrow{AB}=2\hat i+4\hat j-5\hat k$ and $\overrightarrow{AD}=\hat i+2\hat j+\lambda\hat k$. The projection of $\vec v=\hat i+\hat j+\hat k$ on diagonal $AC$ has length one. If $\alpha>\beta$ are the roots of $\lambda^2x^2-6\lambda x+5=0$, find $2\alpha-\beta$.
+
+- [x] $3$
+- [ ] $4$
+- [ ] $1$
+- [ ] $6$
+
+---
+
+$\overrightarrow{AC}=(3,6,\lambda-5)$. The projection condition gives
+$(\lambda+4)^2=45+(\lambda-5)^2$, hence $\lambda=3$.
+The quadratic becomes $9x^2-18x+5=0$, with roots $5/3$ and $1/3$. Thus
+$2\alpha-\beta=\boxed3$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/23/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2026-04-08-s2-q24" title="2026 · 8 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 8 April · Shift 2 · Single correct**
+
+Let $\vec a=4\hat i-\hat j+3\hat k$, $\vec b=10\hat i+2\hat j-\hat k$ and $2(\vec a\times\vec b)+3(\vec b\times\vec c)=\vec0$. If $\vec a\cdot\vec c=15$, find $\vec c\cdot(\hat i+\hat j-3\hat k)$.
 
 - [ ] $-6$
 - [x] $-5$
@@ -38,404 +425,159 @@ Find $\vec c\cdot(\hat i+\hat j-3\hat k)$.
 
 ---
 
-Since $\vec b\times\vec c=-\vec c\times\vec b$,
+$\vec b\times(3\vec c-2\vec a)=0$, so $3\vec c-2\vec a=t\vec b$.
+Now $|\vec a|^2=26$ and $\vec a\cdot\vec b=35$. Dotting with $\vec a$:
+$45-52=35t$, hence $t=-1/5$ and
+$\vec c=\frac23\vec a-\frac1{15}\vec b$.
+With $\vec a\cdot(1,1,-3)=-6$ and $\vec b\cdot(1,1,-3)=15$, the answer is $\boxed{-5}$.
 
-$
-(2\vec a-3\vec c)\times\vec b=\vec0.
-$
-
-Therefore $3\vec c=2\vec a-\lambda\vec b$ for some scalar $\lambda$. Dot with $\vec a$:
-
-$
-\begin{aligned}
-45&=2|\vec a|^2-\lambda(\vec a\cdot\vec b)\\
-&=52-35\lambda.
-\end{aligned}
-$
-
-so $\lambda=1/5$. With $\vec v=\hat i+\hat j-3\hat k$, $\vec a\cdot\vec v=-6$ and $\vec b\cdot\vec v=15$. Hence
-
-$
-3\vec c\cdot\vec v=2(-6)-\frac15(15)=-15
-$
-
-and the answer is $\boxed{-5}$.
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/24/)
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-pyq-2" title="2026 · 06 April · Shift 2">
-**Verified PYQ · JEE Main 2026 · 06 April · Shift 2**
+<Quiz id="math-vector-main-pyq-2025-04-02-s2-q26" title="2025 · 2 April · Shift 2">
+**Third-party paper record · JEE Main 2025 · 2 April · Shift 2 · Single correct**
 
-For $\vec a=2\hat i+3\hat j+3\hat k$ and $\vec b=6\hat i+3\hat j+3\hat k$, find the square of the area of the triangle whose two adjacent side vectors are $2\vec a+3\vec b$ and $\vec a-\vec b$.
+Let $\vec a=2\hat i-3\hat j+\hat k$, $\vec b=3\hat i+2\hat j+5\hat k$ and $\vec c$ satisfy
+$(\vec a-\vec c)\times\vec b=-18\hat i-3\hat j+12\hat k$ and $\vec a\cdot\vec c=3$.
+If $\vec d=\vec b\times\vec c$, find $|\vec a\cdot\vec d|$.
 
-- [ ] $450$
-- [ ] $900$
-- [x] $1800$
-- [ ] $2400$
+- [ ] $18$
+- [ ] $12$
+- [ ] $9$
+- [x] $15$
 
 ---
 
-$
-(2\vec a+3\vec b)\times(\vec a-\vec b)=-5(\vec a\times\vec b).
-$
+$\vec a\times\vec b=(-17,-7,13)$, so
+$\vec c\times\vec b=\vec a\times\vec b-(\vec a-\vec c)\times\vec b=(1,-4,1)$.
+Thus $\vec d=\vec b\times\vec c=(-1,4,-1)$ and
+$|\vec a\cdot\vec d|=|{-2-12-1}|=\boxed{15}$.
 
-Also $\vec a\times\vec b=12\hat j-12\hat k$, so $|\vec a\times\vec b|^2=288$. The triangle area is $\frac52|\vec a\times\vec b|$. Its square is
-
-$
-\frac{25}{4}\times288=\boxed{1800}.
-$
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/26/)
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-pyq-3" title="2026 · 06 April · Shift 1">
-**Verified PYQ · JEE Main 2026 · 06 April · Shift 1**
+<Quiz id="math-vector-main-pyq-2025-01-28-s2-q27" title="2025 · 28 January · Shift 2">
+**Third-party paper record · JEE Main 2025 · 28 January · Shift 2 · Single correct**
 
-If $\vec a=\hat i+\hat j+\hat k$, $\vec b=\hat j-\hat k$, and $\vec c$ satisfies $\vec a\times\vec c=\vec b$ and $\vec a\cdot\vec c=3$, find $\vec c\cdot(\vec a-2\vec b)$.
+The components of $\vec a$ parallel and perpendicular to $\vec b=3\hat i+\hat j-\hat k$ are respectively
+$\frac{16}{11}(3\hat i+\hat j-\hat k)$ and
+$\frac1{11}(-4\hat i-5\hat j-17\hat k)$.
+Find $|\vec a|^2$.
 
-[[3]]
+- [x] $26$
+- [ ] $18$
+- [ ] $23$
+- [ ] $16$
 
 ---
 
-Since $\vec b=\vec a\times\vec c$, $\vec b$ is perpendicular to $\vec c$, so $\vec b\cdot\vec c=0$. Thus
+The parallel and perpendicular components are orthogonal. Therefore
+\[
+|\vec a|^2=\frac{256}{121}|\vec b|^2+
+\frac{16+25+289}{121}
+=\frac{256}{11}+\frac{330}{121}
+=\boxed{26}.
+\]
 
-$
-\begin{aligned}
-\vec c\cdot(\vec a-2\vec b)&=\vec a\cdot\vec c-2\vec b\cdot\vec c\\
-&=\boxed{3}.
-\end{aligned}
-$
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/27/)
 </Quiz>
 
-## Original probable practice — not PYQs
+<Quiz id="math-vector-main-pyq-2025-04-04-s1-q28" title="2025 · 4 April · Shift 1">
+**Third-party paper record · JEE Main 2025 · 4 April · Shift 1 · Single correct**
 
-<Quiz id="math-vector-algebra-main-practice-04" title="Dot product in three dimensions">
-**Original practice — not a PYQ.**
+Let $\vec u=3\hat i-\hat j$ and $\vec v=2\hat i+\hat j-\lambda\hat k$, $\lambda>0$. The angle between them is
+$\cos^{-1}\left(\frac{\sqrt5}{2\sqrt7}\right)$.
+Write $\vec v=\vec v_1+\vec v_2$, where $\vec v_1\parallel\vec u$ and $\vec v_2\perp\vec u$. Find $|\vec v_1|^2+|\vec v_2|^2$.
 
-For $\vec a=2\hat i-\hat j+2\hat k$ and $\vec b=\hat i+2\hat j-2\hat k$, find $\vec a\cdot\vec b$.
-
-- [ ] $-2$
-- [x] $-4$
-- [ ] $2$
-- [ ] $4$
+- [ ] $23/2$
+- [x] $14$
+- [ ] $25/2$
+- [ ] $10$
 
 ---
 
-$
-\vec a\cdot\vec b=2(1)+(-1)(2)+2(-2)=2-2-4=\boxed{-4}.
-$
+Since $\vec v_1\perp\vec v_2$, the required sum is $|\vec v|^2=5+\lambda^2$.
+Using the angle,
+$\frac5{\sqrt{10}\sqrt{5+\lambda^2}}=\frac{\sqrt5}{2\sqrt7}$,
+so $\lambda^2=9$. Hence the answer is $\boxed{14}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/28/)
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-practice-05" title="Angle using the dot product">
-**Original practice — not a PYQ.**
+<Quiz id="math-vector-main-pyq-2025-04-08-s2-q29" title="2025 · 8 April · Shift 2">
+**Third-party paper record · JEE Main 2025 · 8 April · Shift 2 · Single correct**
 
-Find the angle between $\vec a=\hat i+\hat j$ and $\vec b=\hat i+\hat k$.
+Let $\vec a=\hat i+2\hat j+\hat k$ and $\vec b=2\hat i+\hat j-\hat k$. A unit vector $\hat c$ lies in the plane of $\vec a,\vec b$ and is perpendicular to $\vec a$. Which option gives $\hat c$?
 
-- [ ] $30^\circ$
-- [ ] $45^\circ$
-- [x] $60^\circ$
-- [ ] $90^\circ$
+- [ ] $\frac1{\sqrt5}(\hat j-2\hat k)$
+- [ ] $\frac1{\sqrt3}(-\hat i+\hat j-\hat k)$
+- [ ] $\frac1{\sqrt3}(\hat i-\hat j+\hat k)$
+- [x] $\frac1{\sqrt2}(-\hat i+\hat k)$
 
 ---
 
-$\vec a\cdot\vec b=1$ and $|\vec a|=|\vec b|=\sqrt2$. Hence
+The component of $\vec b$ perpendicular to $\vec a$ is
+$\vec b-\frac{\vec a\cdot\vec b}{|\vec a|^2}\vec a
+=\vec b-\frac12\vec a=\frac32(\hat i-\hat k)$.
+The listed unit direction is its negative:
+$\boxed{\hat c=\frac1{\sqrt2}(-\hat i+\hat k)}$.
 
-$
-\begin{aligned}
-\cos\theta&=\frac12\\
-&\quad\Longrightarrow\quad\boxed{\theta=60^\circ}.
-\end{aligned}
-$
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/29/)
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-practice-06" title="Vector projection">
-**Original practice — not a PYQ.**
+<Quiz id="math-vector-main-pyq-2025-04-07-s1-q31" title="2025 · 7 April · Shift 1">
+**Third-party paper record · JEE Main 2025 · 7 April · Shift 1 · Single correct**
 
-Find the vector projection of $\vec a=2\hat i+\hat k$ on $\vec b=\hat i+2\hat j+2\hat k$.
+The angle $\theta$ between unit vectors $\hat a,\hat b$ satisfies
+$\sin\theta=\sqrt{65}/9$, $0<\theta<\pi/2$. If
+$\vec c=3\hat a+6\hat b+9(\hat a\times\hat b)$, find
+$9(\vec c\cdot\hat a)-3(\vec c\cdot\hat b)$.
 
-- [ ] $\frac29(\hat i+2\hat j+2\hat k)$
-- [x] $\frac49(\hat i+2\hat j+2\hat k)$
-- [ ] $\frac43(\hat i+2\hat j+2\hat k)$
-- [ ] $4(\hat i+2\hat j+2\hat k)$
+- [ ] $31$
+- [ ] $27$
+- [x] $29$
+- [ ] $24$
 
 ---
 
-$\vec a\cdot\vec b=2+2=4$ and $|\vec b|^2=1+4+4=9$. Therefore
+$\cos\theta=4/9$. Since $\hat a\times\hat b$ is perpendicular to both,
+$\vec c\cdot\hat a=3+6(4/9)=17/3$ and
+$\vec c\cdot\hat b=3(4/9)+6=22/3$.
+Thus $9(17/3)-3(22/3)=\boxed{29}$.
 
-$
-\begin{aligned}
-\operatorname{proj}_{\vec b}\vec a&=\frac{\vec a\cdot\vec b}{|\vec b|^2}\vec b\\
-&=\boxed{\frac49(\hat i+2\hat j+2\hat k)}.
-\end{aligned}
-$
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/31/)
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-practice-07" title="Cross product by components">
-**Original practice — not a PYQ.**
+<Quiz id="math-vector-main-pyq-2025-01-24-s2-q33" title="2025 · 24 January · Shift 2">
+**Third-party paper record · JEE Main 2025 · 24 January · Shift 2 · Single correct**
 
-If $\vec a=2\hat i+\hat j-\hat k$ and $\vec b=\hat i+2\hat k$, find $\vec a\times\vec b$.
+Let $\vec a=3\hat i-\hat j+2\hat k$,
+$\vec b=\vec a\times(\hat i-2\hat k)$ and
+$\vec c=\vec b\times\hat k$. Find the scalar projection of
+$\vec c-2\hat j$ on $\vec a$.
 
-- [ ] $-2\hat i+5\hat j+\hat k$
-- [ ] $-2\hat i-5\hat j+\hat k$
-- [x] $2\hat i-5\hat j-\hat k$
-- [ ] $2\hat i+5\hat j+\hat k$
+- [x] $2\sqrt{14}$
+- [ ] $\sqrt{14}$
+- [ ] $3\sqrt7$
+- [ ] $2\sqrt7$
 
 ---
 
-The determinant expansion gives
+Successive cross products give $\vec b=(2,8,1)$ and $\vec c=(8,-2,0)$.
+Thus $\vec c-2\hat j=(8,-4,0)$ and
+\[
+\frac{(8,-4,0)\cdot(3,-1,2)}{|\vec a|}
+=\frac{28}{\sqrt{14}}=\boxed{2\sqrt{14}}.
+\]
 
-$
-\begin{aligned}
-\vec a\times\vec b
-&=\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-2&1&-1\\
-1&0&2
-\end{vmatrix}\\
-&=2\hat i-5\hat j-\hat k.
-\end{aligned}
-$
-
-Correct result: $\boxed{2\hat i-5\hat j-\hat k}$.
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/33/)
 </Quiz>
 
-<Quiz id="math-vector-algebra-main-practice-08" title="Magnitude of a cross product">
-**Original practice — not a PYQ.**
-
-For $\vec a=\hat i+2\hat j+2\hat k$ and $\vec b=2\hat i+\hat j+2\hat k$, find $|\vec a\times\vec b|$.
-
-- [ ] $3$
-- [ ] $4$
-- [x] $\sqrt{17}$
-- [ ] $17$
-
----
-
-$|\vec a|^2=|\vec b|^2=9$ and $\vec a\cdot\vec b=8$. Using
-
-$
-|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2,
-$
-
-we get $81-64=17$. Thus the magnitude is $\boxed{\sqrt{17}}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-09" title="Area of a triangle">
-**Original practice — not a PYQ.**
-
-Two sides of a triangle from one vertex are $\vec a=3\hat i+\hat j$ and $\vec b=\hat i+2\hat j$. Find its area.
-
-- [ ] $2$
-- [ ] $3$
-- [x] $\frac52$
-- [ ] $5$
-
----
-
-$
-\vec a\times\vec b=(3\cdot2-1\cdot1)\hat k=5\hat k.
-$
-
-The triangle area is half the parallelogram area:
-
-$
-\boxed{A=\frac12|\vec a\times\vec b|=\frac52}.
-$
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-10" title="Magnitude of vector addition">
-**Original practice — not a PYQ.**
-
-For $\vec a=2\hat i+\hat j$ and $\vec b=-\hat i+3\hat j+2\hat k$, find $|\vec a+\vec b|$.
-
-- [ ] $\sqrt{13}$
-- [ ] $\sqrt{17}$
-- [x] $\sqrt{21}$
-- [ ] $7$
-
----
-
-$\vec a+\vec b=\hat i+4\hat j+2\hat k$. Hence
-
-$
-|\vec a+\vec b|=\sqrt{1+16+4}=\boxed{\sqrt{21}}.
-$
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-11" title="Orthogonality parameter">
-**Original practice — not a PYQ.**
-
-Find $t$ such that $\vec a=\hat i+t\hat j+2\hat k$ is perpendicular to $\vec b=2\hat i-\hat j+\hat k$.
-
-[[4]]
-
----
-
-$
-\vec a\cdot\vec b=2-t+2=4-t.
-$
-
-Set the dot product to zero. Therefore $\boxed{t=4}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-12" title="Parallel-vector parameter">
-**Original practice — not a PYQ.**
-
-For which value of $\lambda$ are $\vec a=\lambda\hat i+2\hat j-\hat k$ and $\vec b=2\hat i+4\hat j-2\hat k$ parallel?
-
-[[1]]
-
----
-
-The second vector is twice $(\hat i+2\hat j-\hat k)$. Therefore the first vector must be $(\hat i+2\hat j-\hat k)$, giving $\boxed{\lambda=1}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-13" title="Dot product from sum and difference">
-**Original practice — not a PYQ.**
-
-If $|\vec a+\vec b|=5$ and $|\vec a-\vec b|=3$, find $\vec a\cdot\vec b$.
-
-[[4]]
-
----
-
-$
-|\vec a+\vec b|^2-|\vec a-\vec b|^2=4\vec a\cdot\vec b.
-$
-
-Thus $25-9=4\vec a\cdot\vec b$, so $\boxed{\vec a\cdot\vec b=4}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-14" title="Dot product at an obtuse angle">
-**Original practice — not a PYQ.**
-
-If $|\vec a|=2$, $|\vec b|=3$ and their included angle is $120^\circ$, find $\vec a\cdot\vec b$.
-
-- [ ] $3$
-- [ ] $-6$
-- [x] $-3$
-- [ ] $3\sqrt3$
-
----
-
-$
-\begin{aligned}
-\vec a\cdot\vec b&=|\vec a||\vec b|\cos120^\circ\\
-&=6\left(-\frac12\right)=\boxed{-3}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-15" title="Angle from cross-product magnitude">
-**Original practice — not a PYQ.**
-
-For two non-zero vectors, $|\vec a\times\vec b|=|\vec a||\vec b|$. What is the angle between them?
-
-- [ ] $0^\circ$
-- [x] $90^\circ$
-- [ ] $180^\circ$
-- [ ] $45^\circ$
-
----
-
-$\sin\theta=1$. For the angle between two vectors, $0\le\theta\le\pi$, so $\boxed{\theta=90^\circ}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-16" title="Distributive property of cross product">
-**Original practice — not a PYQ.**
-
-Which identity is correct?
-
-- [ ] $\vec a\times(\vec b+\vec c)=\vec a\times\vec b-\vec a\times\vec c$
-- [x] $\vec a\times(\vec b+\vec c)=\vec a\times\vec b+\vec a\times\vec c$
-- [ ] $\vec a\times(\vec b+\vec c)=\vec b\times\vec c$
-- [ ] $\vec a\times(\vec b+\vec c)=\vec0$
-
----
-
-The cross product is distributive over vector addition. The order of the factors remains unchanged.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-17" title="Cross product of a pair of vectors">
-**Original practice — not a PYQ.**
-
-For $\vec a=\hat i+\hat j$ and $\vec b=\hat i+\hat k$, find $|\vec a\times\vec b|$.
-
-- [ ] $1$
-- [ ] $\sqrt2$
-- [x] $\sqrt3$
-- [ ] $2$
-
----
-
-$
-\boxed{\vec a\times\vec b=\hat i-\hat j-\hat k}.
-$
-
-Its magnitude is $\sqrt{1+1+1}=\boxed{\sqrt3}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-18" title="Diagram-based area">
-**Original practice — not a PYQ.**
-
-<ThemeSvg svg={orthogonalVectorsSvg} />
-
-
-
-The diagram shows two perpendicular vectors $\vec a=3\hat i$ and $\vec b=4\hat j$. Find the area of their parallelogram.
-
-[[12]]
-
----
-
-The angle is $90^\circ$. Thus
-
-$
-\begin{aligned}
-A&=|\vec a\times\vec b|\\
-&=|\vec a||\vec b|\sin90^\circ\\
-&=3\cdot4=\boxed{12}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-19" title="Unknown component from dot product">
-**Original practice — not a PYQ.**
-
-If $(2\hat i+\lambda\hat j+\hat k)\cdot(\hat i+2\hat j-3\hat k)=7$, find $\lambda$.
-
-[[4]]
-
----
-
-$
-\begin{aligned}
-2+2\lambda-3&=7\\
-2\lambda&=8.
-\end{aligned}
-$
-
-Therefore $\boxed{\lambda=4}$.
-</Quiz>
-
-<Quiz id="math-vector-algebra-main-practice-20" title="Cross-product magnitude from orthogonal directions">
-**Original practice — not a PYQ.**
-
-If $\vec a=2\hat i+2\hat j$ and $\vec b=3\hat i-3\hat j$, find $|\vec a\times\vec b|$.
-
-[[12]]
-
----
-
-$
-\vec a\times\vec b=((2)(-3)-(2)(3))\hat k=-12\hat k.
-$
-
-in the $\hat k$ direction. Its magnitude is $\boxed{12}$.
-</Quiz>
-
-## Results and marking
+## Results
 
 <QuizResults />
 <ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-The raw score is calculated from native quiz results. It is not a percentile, rank or normalisation estimate.
+The source locators are secondary transcriptions. Use the linked question records for the shift attribution; NTA remains the authority for official papers and answer keys.
 
-**PYQ locator:** [Chapter-wise JEE Main Vector Algebra questions](https://www.molsynapse.com/maths/jee-main/vector-algebra/) · [Official NTA JEE Main syllabus and documents](https://jeemain.nta.nic.in/documents/).
+**Further source coverage:** [Wegenz chapter-wise JEE Main Vector Algebra bank (234 records)](https://pyq.wegenz.in/main/maths/vector-algebra/) · [ExamSIDE chapter-wise Vector Algebra bank (307 records, 2002–2026)](https://questions.examside.com/past-years/jee/jee-main/mathematics/vector-algebra) · [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/).
