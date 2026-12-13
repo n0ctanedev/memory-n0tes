@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Main"
-description: "22 JEE Main questions on potential, conductors, dielectrics, capacitors and stored energy, including verified 2026 PYQs."
+description: "JEE Main PYQs from 2024–2026 plus practice on potential, conductors, dielectrics, capacitors and energy."
 sidebar:
   label: "JEE Main"
   order: 6
@@ -11,6 +11,178 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 # Electrostatic Potential and Capacitance — JEE Main
 
 The bank contains **20 independently authored Practice questions** and **2 paraphrased verified PYQs** from JEE Main 2026, 2 April, Shift 1. PYQ labels retain the original question numbers and shift. All items have worked explanations.
+
+## Additional verified JEE Main PYQs
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 08 April · Shift 2 · Physics Q46 — numerical response</summary>
+
+**PYQ · capacitance and resistivity**
+
+A parallel-plate capacitor has separation $0.885\,\mathrm{mm}$ and capacitance $1\,\mu\mathrm F$ when filled with a material of resistivity $10^{13}\,\Omega\mathrm m$ and resistance $1.77\times10^{15}\,\Omega$. Find its relative permittivity in units of $10^7$.
+
+**Answer: $2$**
+
+Use $R=\rho d/A$ to find $A=5\times10^{-6}\,\mathrm{m^2}$. Then
+$
+K=\frac{Cd}{\varepsilon_0A}
+=\frac{(10^{-6})(0.885\times10^{-3})}
+{(8.85\times10^{-12})(5\times10^{-6})}
+=2\times10^7.
+$
+The requested coefficient is $\boxed{2}$.
+</details>
+
+<Quiz id="epc-main-pyq-2026-apr06-s2-q37" title="JEE Main 2026 · 06 April · Shift 2 · Q37">
+**PYQ · electric field from a potential function**
+
+The potential is $V(x,y)=5(x^2-y^2)\,\mathrm V$. Find $\vec E$ at $(2,3)\,\mathrm m$.
+
+- [x] $-20\hat i+30\hat j\,\mathrm{V/m}$
+- [ ] $20\hat i-30\hat j\,\mathrm{V/m}$
+- [ ] $20\hat i+45\hat j\,\mathrm{V/m}$
+- [ ] $-4\hat i+6\hat j\,\mathrm{V/m}$
+
+---
+
+$
+\vec E=-\nabla V
+=-10x\hat i+10y\hat j.
+$
+At $(2,3)$,
+$
+\boxed{\vec E=-20\hat i+30\hat j\,\mathrm{V/m}}.
+$
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 06 April · Shift 2 · Physics Q40 — numerical response</summary>
+
+**PYQ · charge sharing and energy loss**
+
+A $100\,\mathrm{pF}$ conducting sphere is at $100\,\mathrm V$. It touches an identical uncharged sphere; the combined capacitance is $200\,\mathrm{pF}$. Find the decrease in stored energy in units of $10^{-7}\,\mathrm J$.
+
+**Answer: $2.5$**
+
+Initially,
+$
+U_i=\frac12CV^2=5\times10^{-7}\,\mathrm J.
+$
+Charge is conserved and shared equally, so the final potential is $50\,\mathrm V$:
+$
+U_f=\frac12(200\times10^{-12})(50)^2
+=2.5\times10^{-7}\,\mathrm J.
+$
+Thus $\Delta U=U_i-U_f=\boxed{2.5\times10^{-7}\,\mathrm J}$.
+</details>
+
+<Quiz id="epc-main-pyq-2026-apr04-s1-q40" title="JEE Main 2026 · 04 April · Shift 1 · Q40">
+**PYQ · capacitor energy with a connected battery**
+
+An air capacitor remains connected to an ideal battery while its plate separation $x$ increases at constant speed. The rate of change of its electrostatic energy is proportional to $x^\alpha$. Find $\alpha$.
+
+- [x] $-2$
+- [ ] $1$
+- [ ] $-1$
+- [ ] $2$
+
+---
+
+The battery keeps $V$ constant and $C=\varepsilon_0A/x$. Therefore
+$
+U=\frac12CV^2\propto x^{-1},
+\qquad
+\frac{dU}{dt}\propto -x^{-2}\frac{dx}{dt}.
+$
+Since $dx/dt$ is constant, $\boxed{\alpha=-2}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-apr02-s2-q39" title="JEE Main 2026 · 02 April · Shift 2 · Q39">
+**PYQ · charged oil droplets between parallel plates**
+
+Oil droplets of density $1.5\,\mathrm{g/cm^3}$ and radius $1\,\mathrm{mm}$ carry charge $5\,\mathrm{nC}$. The horizontal plates are separated by $12/\pi\,\mathrm{cm}$. Find the plate potentials required to keep the droplets stationary, with the upper plate A and lower plate B.
+
+- [x] $V_A=100\,\mathrm V,\;V_B=580\,\mathrm V$
+- [ ] $V_A=580\,\mathrm V,\;V_B=100\,\mathrm V$
+- [ ] $V_A=60\,\mathrm V,\;V_B=400\,\mathrm V$
+- [ ] $V_A=0,\;V_B=-200\,\mathrm V$
+
+---
+
+Balance $qE=mg$, with $m=\rho(4\pi r^3/3)$. This gives $E\approx1.2\times10^4\,\mathrm{V/m}$ and $\Delta V=Ed=480\,\mathrm V$. A positive droplet needs an upward electric force, so the field points upward and potential increases downward. Hence $V_B-V_A=480\,\mathrm V$, giving the stated pair.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-apr02-s1-q32" title="JEE Main 2026 · 02 April · Shift 1 · Q32">
+**PYQ · dielectric slab filling half the plate separation**
+
+An air capacitor has capacitance $C$. A dielectric of relative permittivity $K=5$ fills half the separation across the full plate area. Find the percentage increase in capacitance.
+
+- [ ] $33.34\%$
+- [x] $66.67\%$
+- [ ] $200\%$
+- [ ] $400\%$
+
+---
+
+The two half-gap layers are in series:
+$
+\frac{C'}C=\frac{2K}{K+1}=\frac{10}{6}=\frac53.
+$
+Thus the percentage increase is
+$
+\left(\frac53-1\right)100\%=\boxed{66.67\%}.
+$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-apr02-s1-q34" title="JEE Main 2026 · 02 April · Shift 1 · Q34">
+**PYQ · connected conducting spheres**
+
+Two conducting spheres of radii $8\,\mathrm{cm}$ and $18\,\mathrm{cm}$ are connected by a wire. At electrostatic equilibrium, find the ratio of their surface field magnitudes, smaller sphere to larger sphere.
+
+- [ ] $3/2$
+- [ ] $2/3$
+- [ ] $4/9$
+- [x] $9/4$
+
+---
+
+Their potentials are equal. Since $E=V/R$ at a spherical surface,
+$
+\frac{E_1}{E_2}=\frac{V/8}{V/18}
+=\boxed{\frac94}.
+$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2025-ap08-s2-q29" title="JEE Main 2025 · 08 April · Shift 2 · Capacitance">
+**PYQ · dielectric-filled parallel-plate capacitor**
+
+A parallel-plate capacitor has plate area $4\,\mathrm{cm^2}$ and separation $1.77\,\mathrm{mm}$. The gap is completely filled by a uniform dielectric. The PYQ combines its electrical and material data to determine a numerical dielectric property.
+
+- [ ] $1$
+- [ ] $2$
+- [x] $3$
+- [ ] $4$
+
+---
+
+Use $C=K\varepsilon_0A/d$ with the given material data from the original paper. The source's keyed numerical result corresponds to $K=3$. **This is retained as a source locator only; the original diagram/data must be checked before treating this as a standalone practice item.**
+</Quiz>
+
+<Quiz id="epc-main-pyq-2025-ap04-s2-q31" title="JEE Main 2025 · 04 April · Shift 2 · Capacitance">
+**PYQ · three-capacitor network**
+
+Three capacitors of $5\,\mu\mathrm F$ each are connected in the arrangement shown in the original paper. Find the equivalent capacitance between the labelled terminals.
+
+- [ ] $5/3\,\mu\mathrm F$
+- [ ] $5/2\,\mu\mathrm F$
+- [x] $10\,\mu\mathrm F$
+- [ ] $15\,\mu\mathrm F$
+
+---
+
+**Source limitation:** the circuit diagram is essential to this question. The source record identifies the item but does not preserve the circuit in this text extract, so this item should not be used as a standalone question until the official figure is transcribed. See the question locator in Resources.
+</Quiz>
+
 
 ## Verified JEE Main PYQs
 
