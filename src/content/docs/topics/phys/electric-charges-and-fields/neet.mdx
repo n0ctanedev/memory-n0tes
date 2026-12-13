@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — NEET"
-description: "20 NEET-level practice MCQs on charge, electric field, dipoles, flux and Gauss's law."
+description: "NEET PYQs from 2011–2026 plus 20 higher-quality practice MCQs on charge, fields, dipoles and Gauss's law."
 sidebar:
   label: "NEET"
   order: 7
@@ -10,286 +10,707 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electric Charges and Fields — NEET
 
-The page has 20 independent **Practice** questions aligned to the latest officially published NEET UG 2026 physics syllabus checked for this refactor. Recheck the syllabus when the 2027 notice is published. No item below is represented as a NEET PYQ.
+The bank separates **22 PYQs / third-party paper records** from **20 original NEET-level Practice questions**. Older AIPMT/NEET questions are retained only where the tested concept remains within the latest officially published NEET UG 2026 Physics syllabus (Unit 11: Electrostatics). The official 2027 syllabus was not available in the source set checked for this refactor; re-audit when NMC publishes it.
 
-## Charge and Coulomb's law
+## Previous-year questions
 
-<Quiz id="ecf-neet-01" title="Net charge after electron gain">
-A body gains $2\times10^{12}$ electrons. Its charge becomes:
+<Quiz id="ecf-neet-pyq-2026-reexam-q41" title="NEET UG Re-Examination 2026 · Physics Q41">
+**Verified PYQ · NTA final-key record · conductor with a charge in a cavity**
 
-- [ ] $+3.2\times10^{-7}\ \mathrm C$
-- [x] $-3.2\times10^{-7}\ \mathrm C$
-- [ ] $-1.6\times10^{-7}\ \mathrm C$
-- [ ] Zero
+A point charge is placed inside an off-centre cavity of an isolated conducting sphere. Point A lies inside the cavity; B and C are outside the conductor at equal distances from its centre. Which relation is correct?
 
----
-
-$
-q=-Ne=-2\times10^{12}\times1.6\times10^{-19}=-3.2\times10^{-7}\ \mathrm C
-$
-</Quiz>
-
-<Quiz id="ecf-neet-02" title="Force between equal charges">
-Two equal charges $+q$ are separated by distance $r$. If each charge is doubled and the separation is also doubled, the force magnitude:
-
-- [ ] Doubles
-- [x] Remains unchanged
-- [ ] Becomes four times
-- [ ] Becomes one-fourth
+- [ ] $E_A=0,\ E_B=E_C$
+- [x] $E_A\ne0,\ E_B=E_C$
+- [ ] $E_A\ne0,\ E_B<E_C$
+- [ ] $E_A=0,\ E_B>E_C$
 
 ---
 
-The new force is $k(2q)(2q)/(2r)^2=kq^2/r^2$, equal to the original.
+The field inside the cavity is generally non-zero. The isolated conductor's induced charge on its outer spherical surface is uniform, so the external field is spherically symmetric; equal-radius points B and C have equal field magnitudes.
+
+Source: [VocoStudy · NEET Re-Exam 2026 PYQ](https://www.vocostudy.com/neet/physics/electric-charges-and-fields/pyq) · [Turron · NTA final-key cross-check](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance).
 </Quiz>
 
-<Quiz id="ecf-neet-03" title="Coulomb force in a dielectric">
-The force in vacuum is $F$. If the same charges are placed in a medium of dielectric constant $5$, the force is:
+<Quiz id="ecf-neet-pyq-2025-spheres" title="NEET UG 2025 · identical conducting spheres">
+**PYQ · third-party paper record · sequential charge sharing**
 
-- [ ] $5F$
+Two identical conducting spheres A and B each carry charge $q$ and repel with force $F$. A third identical uncharged sphere C touches A, then touches B, and is removed. The final force between A and B is:
+
+- [ ] $F/4$
 - [ ] $F/2$
-- [x] $F/5$
-- [ ] $F/25$
+- [x] $3F/8$
+- [ ] $9F/16$
 
 ---
 
-For a homogeneous dielectric, $F_m=F/K=F/5$.
+After C touches A, the charges on A and C are $q/2$ each. C then touches B, so their combined charge $3q/2$ is shared equally: $q_B=3q/4$. Thus
+$
+\frac{F'}F=\frac{(q/2)(3q/4)}{q^2}=\boxed{\frac38}.
+$
+Source: [NEETCoaching · Electric Charges and Fields PYQ archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-04" title="Force ratio for different charge pairs">
-At the same separation, pair A has charges $q$ and $2q$, while pair B has charges $2q$ and $3q$. The force ratio $F_A:F_B$ is:
+<Quiz id="ecf-neet-pyq-2024-gauss-match" title="NEET UG 2024 (Jhajjar) · Gauss-law matching">
+**PYQ · third-party paper record · match field expressions**
 
-- [x] $1:3$
-- [ ] $2:3$
-- [ ] $2:5$
-- [ ] $3:1$
+Match each case to its electric-field magnitude:
+
+A. Inside a uniformly charged thin spherical shell  
+B. Outside the shell  
+C. At the shell surface  
+D. At distance $r$ from an infinitely long line charge
+
+I. $\lambda/(2\pi\varepsilon_0r)$  
+II. $q/(4\pi\varepsilon_0R^2)$  
+III. $q/(4\pi\varepsilon_0r^2)$  
+IV. $0$
+
+- [ ] A–I, B–II, C–III, D–IV
+- [x] A–IV, B–III, C–II, D–I
+- [ ] A–IV, B–II, C–I, D–III
+- [ ] A–III, B–IV, C–II, D–I
 
 ---
 
-At fixed separation, $F\propto|q_1q_2|$. The products are $2q^2$ and $6q^2$, giving $1:3$.
+Gauss's law gives zero field inside the shell, the point-charge field outside, and its $r=R$ value at the surface. The infinite-line result is $\lambda/(2\pi\varepsilon_0r)$.
+
+Source: [NEETCoaching · 2024 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-## Electric field and dipoles
+<Quiz id="ecf-neet-pyq-2024-particle-ke" title="NEET UG 2024 (Jhajjar) · charged particle in a uniform field">
+**PYQ · third-party paper record · kinetic energy after time $t$**
 
-<Quiz id="ecf-neet-05" title="Electric field at a point">
-A charge $+2\ \mu\mathrm C$ produces an electric field at a point $0.30\ \mathrm m$ away. Its magnitude is:
+A particle of mass $m$ and charge $q$ starts from rest in a uniform electric field of magnitude $E$. Its kinetic energy after time $t$ is:
 
-- [ ] $2\times10^4\ \mathrm{N/C}$
-- [x] $2\times10^5\ \mathrm{N/C}$
-- [ ] $6\times10^5\ \mathrm{N/C}$
-- [ ] $9\times10^5\ \mathrm{N/C}$
+- [ ] $qEt/m$
+- [x] $q^2E^2t^2/(2m)$
+- [ ] $2qE^2t^2/m$
+- [ ] $q^2Em/(2t^2)$
+
+---
+
+The acceleration magnitude is $a=qE/m$, so $v=qEt/m$. Therefore
+$
+K=\frac12mv^2=\boxed{\frac{q^2E^2t^2}{2m}}.
+$
+Source: [NEETCoaching · 2024 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2024-reexam-cube" title="NEET UG 2024 Re-Examination · charged metal cube">
+**PYQ · third-party paper record · average surface charge density**
+
+A conducting cube of side $5\,\mathrm{cm}$ carries charge $6\,\mu\mathrm C$. Its average surface charge density is:
+
+- [ ] $0.125\times10^{-3}\,\mathrm{C/m^2}$
+- [ ] $0.25\times10^{-3}\,\mathrm{C/m^2}$
+- [ ] $4.0\times10^{-3}\,\mathrm{C/m^2}$
+- [x] $0.4\times10^{-3}\,\mathrm{C/m^2}$
+
+---
+
+The cube area is $6a^2=6(0.05)^2=0.015\,\mathrm{m^2}$. Hence
+$
+\sigma_{\rm avg}=\frac{6\times10^{-6}}{0.015}
+=\boxed{4.0\times10^{-4}\,\mathrm{C/m^2}}.
+$
+Source: [NEETCoaching · 2024 Re-Examination archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2023-cube-face-flux" title="NEET UG 2023 (Manipur) · flux through one face of a cube">
+**PYQ · third-party paper record**
+
+A charge $Q\,\mu\mathrm C$ is placed at the centre of a cube. The outward flux through any one face is:
+
+- [ ] $Q/(6\varepsilon_0)$
+- [ ] $Q\times10^{-3}/(6\varepsilon_0)$
+- [x] $Q\times10^{-6}/(6\varepsilon_0)$
+- [ ] $Q\times10^{-6}/\varepsilon_0$
+
+---
+
+The total flux is $Q\times10^{-6}/\varepsilon_0$. By symmetry it is shared equally by six faces:
+$
+\boxed{\Phi_{\rm face}=\frac{Q\times10^{-6}}{6\varepsilon_0}}.
+$
+Source: [NEETCoaching · 2023 Manipur archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2023-zero-flux" title="NEET UG 2023 · zero net flux">
+**PYQ · third-party paper record**
+
+If the net electric flux through a closed surface is zero, which statement must hold?
+
+- [ ] The field is uniform over the surface.
+- [x] The total inward flux equals the total outward flux in magnitude.
+- [ ] The field magnitude is constant everywhere on the surface.
+- [ ] Every charge must lie inside the surface.
+
+---
+
+Gauss's law says $\Phi_{\rm net}=Q_{\rm enclosed}/\varepsilon_0$. Zero net flux means the algebraic entering and leaving fluxes balance; it does not imply a uniform field or zero field.
+
+Source: [NEETCoaching · 2023 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2023-gauss-dependence" title="NEET UG 2023 (Manipur) · Gauss's law">
+**PYQ · third-party paper record**
+
+The net electric flux through a closed surface depends on:
+
+- [ ] its area
+- [x] the net charge enclosed
+- [ ] its shape
+- [ ] its volume
+
+---
+
+$\Phi_{\rm net}=Q_{\rm enclosed}/\varepsilon_0$; the surface geometry does not alter the net flux for the same enclosed charge.
+
+Source: [NEETCoaching · 2023 Manipur archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2023-dipole-torque" title="NEET UG 2023 · torque on a dipole">
+**PYQ · third-party paper record**
+
+A dipole is at $30^\circ$ to a uniform field of $2\times10^5\,\mathrm{N/C}$ and experiences torque $4\,\mathrm{N\,m}$. The separation of its charges is $2\,\mathrm{cm}$. The magnitude of either charge is:
+
+- [x] $2\,\mathrm{mC}$
+- [ ] $4\,\mathrm{mC}$
+- [ ] $6\,\mathrm{mC}$
+- [ ] $8\,\mathrm{mC}$
+
+---
+
+With dipole separation $d=0.02\,\mathrm m$,
+$
+\tau=q d E\sin30^\circ
+\quad\Rightarrow\quad
+q=\frac{4}{0.02(2\times10^5)(1/2)}
+=\boxed{2\times10^{-3}\,\mathrm C}.
+$
+Source: [NEETCoaching · 2023 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2022-ring" title="NEET UG 2022 (Abroad) · symmetric charges on a circle">
+**PYQ · third-party paper record**
+
+Twelve equal positive charges are equally spaced on a circle of radius $r$. One charge is removed. The magnitude of the electric field at the centre is:
+
+- [ ] $0$
+- [ ] $12kq/r^2$
+- [x] $kq/r^2$
+- [ ] $kq/(12r^2)$
+
+---
+
+The original twelve-charge configuration has zero field by symmetry. Removing one charge is equivalent to adding a charge $-q$ at that position; the remaining field therefore has the magnitude of one charge's field, $kq/r^2$.
+
+Source: [NEETCoaching · 2022 Abroad archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2022-dipole-decay" title="NEET UG 2022 · far-field of a dipole">
+**PYQ · third-party paper record**
+
+Two opposite charges separated by distance $L$ form a short dipole. At a distant point $R\gg L$, the electric-field magnitude varies as:
+
+- [ ] $R^{-2}$
+- [ ] $R^{-4}$
+- [x] $R^{-3}$
+- [ ] $R^{-6}$
+
+---
+
+The far-field dipole term is proportional to $p/R^3$, on both the axial and equatorial directions.
+
+Source: [NEETCoaching · 2022 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2022-force-ratio" title="NEET UG 2022 · Coulomb force versus gravity">
+**PYQ · third-party paper record**
+
+The ratio of the electrostatic attraction to the gravitational attraction between an electron and a proton is $2.4\times10^{39}$. Given $e=1.6\times10^{-19}\,\mathrm C$, $m_e=9.11\times10^{-31}\,\mathrm{kg}$ and $m_p=1.67\times10^{-27}\,\mathrm{kg}$, the order of magnitude of $k/G$ is:
+
+- [x] $10^{20}$
+- [ ] $10^{30}$
+- [ ] $10^{40}$
+- [ ] $10$
+
+---
+
+The force ratio is $ke^2/(Gm_em_p)$. Thus
+$
+\frac{k}{G}=2.4\times10^{39}
+\frac{m_em_p}{e^2}
+\approx1.4\times10^{20},
+$
+so the order is $\boxed{10^{20}}$.
+
+Source: [NEETCoaching · 2022 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2020-equatorial-dipole" title="NEET UG 2020 Phase 2 · equatorial dipole field">
+**PYQ · third-party paper record**
+
+At a distant point on the equatorial plane of a short dipole with moment $\vec p$, the electric field is:
+
+- [ ] $+\vec p/(4\pi\varepsilon_0r^2)$
+- [ ] $+2\vec p/(4\pi\varepsilon_0r^3)$
+- [ ] $-\vec p/(4\pi\varepsilon_0r^2)$
+- [x] $-\vec p/(4\pi\varepsilon_0r^3)$
+
+---
+
+The equatorial field is opposite to the dipole moment:
+$
+\boxed{\vec E_{\rm eq}=-\frac{\vec p}{4\pi\varepsilon_0r^3}}.
+$
+Source: [NEETCoaching · 2020 Phase 2 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2020-acceleration" title="NEET UG 2020 Phase 2 · electron–proton acceleration">
+**PYQ · third-party paper record**
+
+An electron and proton are separated by $1.6\,\text{\AA}$. Taking $e=1.6\times10^{-19}\,\mathrm C$, $m_e=9\times10^{-31}\,\mathrm{kg}$ and $k=9\times10^9$, the electron's acceleration due to their mutual attraction is closest to:
+
+- [ ] $10^{20}\,\mathrm{m/s^2}$
+- [ ] $10^{21}\,\mathrm{m/s^2}$
+- [x] $10^{22}\,\mathrm{m/s^2}$
+- [ ] $10^{24}\,\mathrm{m/s^2}$
 
 ---
 
 $
-E=9\times10^9\frac{2\times10^{-6}}{0.09}=2\times10^5\ \mathrm{N/C}
+a=\frac{ke^2}{m_er^2}
+=\frac{9\times10^9(1.6\times10^{-19})^2}
+{(9\times10^{-31})(1.6\times10^{-10})^2}
+=\boxed{10^{22}\,\mathrm{m/s^2}}.
 $
+Source: [NEETCoaching · 2020 Phase 2 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-06" title="Force on an electron">
-An electron is placed in a uniform electric field directed east. The electric force on it is directed:
+<Quiz id="ecf-neet-pyq-2020-conducting-sphere" title="NEET UG 2020 · field outside a charged conducting sphere">
+**PYQ · third-party paper record**
 
-- [ ] East
-- [x] West
-- [ ] North
-- [ ] Vertically downward
+A conducting sphere of radius $10\,\mathrm{cm}$ carries charge $3.2\times10^{-7}\,\mathrm C$. The electric-field magnitude at $r=15\,\mathrm{cm}$ is:
+
+- [x] $1.28\times10^5\,\mathrm{N/C}$
+- [ ] $1.28\times10^4\,\mathrm{N/C}$
+- [ ] $1.28\times10^6\,\mathrm{N/C}$
+- [ ] $1.28\times10^7\,\mathrm{N/C}$
 
 ---
 
-The electron has negative charge, so $\vec F=q\vec E$ is opposite to the field direction.
-</Quiz>
-
-<Quiz id="ecf-neet-07" title="Dipole moment">
-A dipole consists of charges $\pm3\ \mu\mathrm C$ separated by $4\ \mathrm{mm}$. Its dipole moment magnitude is:
-
-- [ ] $3\times10^{-9}\ \mathrm{C\,m}$
-- [x] $1.2\times10^{-8}\ \mathrm{C\,m}$
-- [ ] $6\times10^{-8}\ \mathrm{C\,m}$
-- [ ] $1.2\times10^{-6}\ \mathrm{C\,m}$
-
----
-
+Outside a spherical conductor, the field is that of a point charge at its centre:
 $
-p=q(2a)=3\times10^{-6}\times4\times10^{-3}=1.2\times10^{-8}\ \mathrm{C\,m}
+E=\frac{kQ}{r^2}
+=\frac{9\times10^9(3.2\times10^{-7})}{(0.15)^2}
+=\boxed{1.28\times10^5\,\mathrm{N/C}}.
 $
+Source: [NEETCoaching · 2020 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-08" title="Torque on a perpendicular dipole">
-A dipole of moment $p$ is placed perpendicular to a uniform field $E$. Its torque magnitude is:
+<Quiz id="ecf-neet-pyq-2019-shell" title="NEET UG 2019 · field of a charged hollow sphere">
+**PYQ · third-party paper record**
 
-- [ ] Zero
-- [x] $pE$
-- [ ] $pE/2$
-- [ ] $2pE$
+A uniformly charged hollow metal sphere has radius $R$. Its electric field varies with distance $r$ from the centre as:
+
+- [x] $E=0$ for $r<R$ and $E=kQ/r^2$ for $r>R$
+- [ ] $E=kQ/r^2$ for all $r$
+- [ ] $E=0$ both inside and outside
+- [ ] $E$ is constant inside and outside
 
 ---
 
-$\tau=pE\sin90^\circ=pE$.
+A Gaussian surface wholly inside encloses no charge, so the interior field is zero. Outside, spherical symmetry gives $E=kQ/r^2$.
+
+Source: [NEETCoaching · 2019 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-09" title="Potential energy of a dipole">
-A dipole is aligned parallel to a uniform electric field. Its potential energy is:
+<Quiz id="ecf-neet-pyq-2019-lines" title="NEET UG 2019 · two equal parallel line charges">
+**PYQ · third-party paper record**
 
-- [x] $-pE$
-- [ ] $+pE$
-- [ ] Zero
-- [ ] $2pE$
-
----
-
-$U=-pE\cos0^\circ=-pE$.
-</Quiz>
-
-<Quiz id="ecf-neet-10" title="Axial and equatorial far fields">
-At a distant point from a short dipole, the axial field magnitude is:
-
-- [ ] Half the equatorial field
-- [x] Twice the equatorial field
-- [ ] Equal to the equatorial field
-- [ ] Four times the equatorial field
-
----
-
-$E_{\mathrm{axial}}=2kp/r^3$ and $E_{\mathrm{equatorial}}=kp/r^3$.
-</Quiz>
-
-## Flux and Gauss's law
-
-<Quiz id="ecf-neet-11" title="Flux at 90 degrees to the area vector">
-A uniform electric field lies in the plane of a flat surface. Its electric flux through the surface is:
+Two infinitely long parallel line charges each have positive linear density $+\lambda$ and are separated by distance $R$. The electric field at their midpoint is:
 
 - [x] Zero
-- [ ] $EA$
-- [ ] $EA/2$
-- [ ] $2EA$
+- [ ] $\lambda/(\pi\varepsilon_0R)$
+- [ ] $\lambda/(2\pi\varepsilon_0R)$
+- [ ] $2\lambda/(\pi\varepsilon_0R)$
 
 ---
 
-The angle between the field and the area vector is $90^\circ$, so $\Phi_E=EA\cos90^\circ=0$.
+The midpoint is equidistant from both lines. Their fields have equal magnitudes and opposite directions, so the resultant is $\boxed{0}$.
+
+Source: [NEETCoaching · 2019 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-12" title="Flux for enclosed charge">
-A closed surface encloses $-4\ \mathrm{nC}$. The net outward flux is:
+<Quiz id="ecf-neet-pyq-2019-transfer" title="NEET UG 2019 · transfer of charge between opposite charges">
+**PYQ · third-party paper record**
 
-- [x] $-4\times10^{-9}/\varepsilon_0$
-- [ ] $+4\times10^{-9}/\varepsilon_0$
-- [ ] Zero
-- [ ] $-4\times10^{-9}\varepsilon_0$
+Two point charges $+Q$ and $-Q$ exert force of magnitude $F$ on each other. A quarter of the positive charge on A is transferred to B, with separation unchanged. The new force magnitude is:
+
+- [ ] $F$
+- [ ] $4F/3$
+- [x] $9F/16$
+- [ ] $16F/9$
 
 ---
 
-Gauss's law gives $\Phi_E=q_{\mathrm{enc}}/\varepsilon_0$. The negative enclosed charge gives negative net outward flux.
+The new charges are $+3Q/4$ and $-3Q/4$. Therefore
+$
+\frac{F'}F=\frac{(3Q/4)^2}{Q^2}
+=\boxed{\frac9{16}}.
+$
+Source: [NEETCoaching · 2019 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-13" title="Field inside a spherical shell">
-The electric field inside a uniformly charged thin spherical shell is:
+<Quiz id="ecf-neet-pyq-2018-toy-car" title="NEET UG 2018 · motion after field reversal">
+**PYQ · third-party paper record**
 
-- [x] Zero at every interior point
-- [ ] Constant and non-zero
-- [ ] Inversely proportional to $r$
-- [ ] Inversely proportional to $r^2$
+A charged toy car starts from rest and reaches $6\,\mathrm{m/s}$ in $1\,\mathrm s$ under a uniform electric field. The field is then reversed, and the car moves for another $2\,\mathrm s$. The average velocity and average speed over all $3\,\mathrm s$ are:
+
+- [x] $1\,\mathrm{m/s},\ 3\,\mathrm{m/s}$
+- [ ] $3\,\mathrm{m/s},\ 1\,\mathrm{m/s}$
+- [ ] $2\,\mathrm{m/s},\ 2\,\mathrm{m/s}$
+- [ ] $0,\ 3\,\mathrm{m/s}$
 
 ---
 
-The shell encloses no charge for an interior Gaussian sphere. Spherical symmetry then gives zero field.
+The acceleration magnitude is $6\,\mathrm{m/s^2}$. During the first second, displacement is $3\,\mathrm m$. After reversal, the car stops in one second and then returns $3\,\mathrm m$ in the final second. Net displacement is $3\,\mathrm m$ and total distance is $9\,\mathrm m$. Thus average velocity is $1\,\mathrm{m/s}$ and average speed is $3\,\mathrm{m/s}$.
+
+Source: [NEETCoaching · 2018 archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/).
 </Quiz>
 
-<Quiz id="ecf-neet-14" title="Field outside a spherical shell">
-At an external point a distance $r$ from the centre of a uniformly charged thin spherical shell, the field is equivalent to that of:
+<Quiz id="ecf-neet-pyq-2012-corner-flux" title="AIPMT 2012 Prelims · charge at a cube corner">
+**PYQ · third-party paper record**
 
-- [x] A point charge at the centre
-- [ ] A line charge along a diameter
-- [ ] A plane sheet at the centre
-- [ ] Zero charge
+A point charge $q$ is placed at one corner of a cube. The outward flux through the given cube is:
 
----
-
-For $r>R$, the spherical Gaussian surface encloses the full charge and the field is radial and uniform over that surface, so $E=k|Q|/r^2$.
-</Quiz>
-
-<Quiz id="ecf-neet-15" title="Field due to infinite line charge">
-At distance $r$ from an infinite line charge, the field is $E$. At $r/2$, its field is:
-
-- [ ] $E/2$
-- [x] $2E$
-- [ ] $4E$
-- [ ] $E/4$
-
----
-
-For an infinite line, $E=|\lambda|/(2\pi\varepsilon_0r)$. Halving the distance doubles the field.
-</Quiz>
-
-<Quiz id="ecf-neet-16" title="Field due to infinite sheet">
-A uniform infinite non-conducting sheet has surface charge density $\sigma$. The field magnitude is:
-
-- [x] $|\sigma|/(2\varepsilon_0)$
-- [ ] $|\sigma|/\varepsilon_0$
-- [ ] $2|\sigma|/\varepsilon_0$
-- [ ] $|\sigma|/(4\varepsilon_0)$
-
----
-
-A pillbox gives $2EA=\sigma A/\varepsilon_0$, hence $E=|\sigma|/(2\varepsilon_0)$.
-</Quiz>
-
-## Applications and conceptual checks
-
-<Quiz id="ecf-neet-17" title="Field of a conducting surface">
-Immediately outside a charged conducting surface in vacuum, the electric field magnitude is:
-
-- [ ] $|\sigma|/(2\varepsilon_0)$
-- [x] $|\sigma|/\varepsilon_0$
-- [ ] $2|\sigma|/\varepsilon_0$
-- [ ] Zero
-
----
-
-The boundary condition for a conductor in electrostatic equilibrium gives the normal field immediately outside as $|\sigma|/\varepsilon_0$.
-</Quiz>
-
-<Quiz id="ecf-neet-18" title="Charge enclosed by a Gaussian surface">
-A Gaussian sphere encloses a dipole with charges $+q$ and $-q$. Its net flux is:
-
-- [x] Zero
 - [ ] $q/\varepsilon_0$
-- [ ] $2q/\varepsilon_0$
-- [ ] $-q/\varepsilon_0$
+- [x] $q/(8\varepsilon_0)$
+- [ ] $q/(6\varepsilon_0)$
+- [ ] $q/(24\varepsilon_0)$
 
 ---
 
-The total enclosed charge is zero. Gauss's law therefore gives zero net flux, even though the field on the sphere is not generally zero.
+Eight identical cubes can be joined so that the corner charge lies at the centre of the resulting larger cube. The total flux $q/\varepsilon_0$ is shared equally by the eight cubes, giving $\boxed{q/(8\varepsilon_0)}$.
+
+Source: [PYQSide · Electric Charges and Fields archive](https://pyqside.com/pyq/neet/physics/electric-charges-and-fields).
 </Quiz>
 
-<Quiz id="ecf-neet-19" title="Perpendicular field components">
-At a point, two electric-field contributions are perpendicular and have magnitudes $6\ \mathrm{N/C}$ and $8\ \mathrm{N/C}$. The resultant magnitude is:
+<Quiz id="ecf-neet-pyq-2011-flux" title="AIPMT 2011 Prelims · changing Gaussian radius">
+**PYQ · third-party paper record**
 
-- [ ] $2\ \mathrm{N/C}$
-- [ ] $12\ \mathrm{N/C}$
-- [x] $10\ \mathrm{N/C}$
-- [ ] $14\ \mathrm{N/C}$
+A point charge $Q$ is enclosed by a spherical Gaussian surface of radius $R$. If the radius is doubled, the outward electric flux:
+
+- [ ] Increases four times
+- [ ] Becomes half
+- [x] Remains unchanged
+- [ ] Doubles
+
+---
+
+The enclosed charge is unchanged, so Gauss's law gives $\Phi=Q/\varepsilon_0$ for either radius.
+
+Source: [PYQSide · Electric Charges and Fields archive](https://pyqside.com/pyq/neet/physics/electric-charges-and-fields).
+</Quiz>
+
+<Quiz id="ecf-neet-pyq-2012-equilibrium" title="AIPMT 2012 Prelims · equilibrium of three collinear charges">
+**PYQ · third-party paper record**
+
+Two equal positive charges $Q$ are fixed a distance $2a$ apart. A charge $q$ is placed at the midpoint. For all three charges to be in equilibrium, $q$ must be:
+
+- [ ] $+Q/4$
+- [x] $-Q/4$
+- [ ] $+Q/2$
+- [ ] $-Q/2$
+
+---
+
+The middle charge must be negative to attract each outer charge. For either outer charge, equate the repulsion from the other outer charge to the attraction from the midpoint charge:
+$
+\frac{kQ^2}{(2a)^2}=\frac{kQ|q|}{a^2}
+\quad\Rightarrow\quad
+|q|=\frac Q4.
+$
+Hence $\boxed{q=-Q/4}$.
+
+Source: [PYQSide · Electric Charges and Fields archive](https://pyqside.com/pyq/neet/physics/electric-charges-and-fields).
+</Quiz>
+
+## Original NEET-level Practice
+
+<Quiz id="ecf-neet-01" title="Field null point for unequal like charges">
+Two positive charges $q$ and $4q$ are fixed $3a$ apart. The zero-field point between them is at a distance from the smaller charge equal to:
+
+- [ ] $a$
+- [x] $a$
+- [ ] $2a$
+- [ ] $3a$
+
+---
+
+Let the point be $x$ from $q$. Equating opposing fields,
+$
+\frac{kq}{x^2}=\frac{4kq}{(3a-x)^2}
+\Rightarrow 3a-x=2x
+\Rightarrow x=\boxed{a}.
+$
+</Quiz>
+
+<Quiz id="ecf-neet-02" title="Three-charge equilibrium on a line">
+Charges $+Q$ are fixed at $x=0$ and $x=2a$. A test charge $q$ is placed at $x=a$. Which statement is correct?
+
+- [ ] The field at the midpoint is non-zero.
+- [x] The field at the midpoint is zero, but its equilibrium for a displaced test charge is unstable along the line.
+- [ ] The field is zero and the equilibrium is stable in every direction.
+- [ ] The field points towards the left charge.
+
+---
+
+The two fields cancel at the midpoint. A small displacement towards either fixed charge makes the nearer repulsion stronger, pushing the test charge farther from the midpoint: the equilibrium is unstable along the line.
+</Quiz>
+
+<Quiz id="ecf-neet-03" title="Vector superposition at a square centre">
+Four equal positive charges $q$ occupy the corners of a square of side $a$. The magnitude of the electric field at the centre is:
+
+- [x] Zero
+- [ ] $4kq/a^2$
+- [ ] $2\sqrt2kq/a^2$
+- [ ] $kq/a^2$
+
+---
+
+Opposite corners form equal and opposite field-vector pairs at the centre. The vector sum is $\boxed{0}$.
+</Quiz>
+
+<Quiz id="ecf-neet-04" title="Field at the centre after removing a corner charge">
+Three equal positive charges occupy three corners of a square of side $a$; the fourth corner is empty. The field magnitude at the square centre is:
+
+- [ ] Zero
+- [ ] $kq/a^2$
+- [x] $2kq/a^2$
+- [ ] $4kq/a^2$
+
+---
+
+The field of four equal charges would cancel. The resultant of the remaining three equals the negative of the field that the missing charge would have produced. Its distance from the centre is $a/\sqrt2$, so
+$
+E=\frac{kq}{(a/\sqrt2)^2}=\boxed{\frac{2kq}{a^2}}.
+$
+</Quiz>
+
+<Quiz id="ecf-neet-05" title="Dipole torque and rotational equilibrium">
+A dipole of moment $p$ is in a uniform field $E$. It is released from rest at angle $60^\circ$ to the field. The magnitude of its torque at release is:
+
+- [ ] $pE$
+- [x] $\sqrt3pE/2$
+- [ ] $pE/2$
+- [ ] Zero
+
+---
+
+$\tau=pE\sin\theta$; at $60^\circ$, $\tau=\boxed{\sqrt3pE/2}$.
+</Quiz>
+
+<Quiz id="ecf-neet-06" title="Work in rotating a dipole">
+A dipole of moment $p$ is rotated slowly from parallel to antiparallel in a uniform field $E$. The external work is:
+
+- [ ] $-pE$
+- [ ] $pE$
+- [x] $2pE$
+- [ ] Zero
+
+---
+
+$U=-pE\cos\theta$. Thus $\Delta U=U_\pi-U_0=pE-(-pE)=\boxed{2pE}$.
+</Quiz>
+
+<Quiz id="ecf-neet-07" title="Non-uniform field and a released charge">
+A particle of charge $q>0$ and mass $m$ starts from rest in a uniform field $E$. After moving through distance $s$ along the field, its speed is:
+
+- [ ] $qEs/m$
+- [x] $\sqrt{2qEs/m}$
+- [ ] $2qEs/m$
+- [ ] $\sqrt{qEs/(2m)}$
+
+---
+
+Work-energy gives $qEs=\tfrac12mv^2$, hence $v=\boxed{\sqrt{2qEs/m}}$.
+</Quiz>
+
+<Quiz id="ecf-neet-08" title="Superposition for a point and a dipole">
+At a point, the electric fields due to two sources are perpendicular and have magnitudes $3E$ and $4E$. The resultant magnitude is:
+
+- [ ] $E$
+- [ ] $5E$
+- [ ] $6E$
+- [x] $5E$
 
 ---
 
 $
-E=\sqrt{6^2+8^2}=10\ \mathrm{N/C}
+E_{\rm net}=\sqrt{(3E)^2+(4E)^2}=\boxed{5E}.
 $
 </Quiz>
 
-<Quiz id="ecf-neet-20" title="Field-line density comparison">
-The electric-field lines in region P are three times as dense as in region Q. The field-magnitude ratio represented is:
+<Quiz id="ecf-neet-09" title="Flux through a closed surface with external charges">
+A closed surface encloses charges $+3q$ and $-q$. A third charge $+5q$ is outside. The net flux through the surface is:
 
-- [ ] $1:3$
-- [ ] $1:9$
-- [x] $3:1$
-- [ ] $9:1$
+- [ ] $7q/\varepsilon_0$
+- [x] $2q/\varepsilon_0$
+- [ ] $3q/\varepsilon_0$
+- [ ] Zero
 
 ---
 
-In a field-line representation, density is proportional to field magnitude. The ratio is $E_P:E_Q=3:1$.
+Only enclosed charge contributes to net flux: $Q_{\rm enc}=2q$. Thus $\boxed{\Phi=2q/\varepsilon_0}$.
+</Quiz>
+
+<Quiz id="ecf-neet-10" title="Charge placed at a cube-face centre">
+A charge $q$ is placed at the centre of one face of a cube. The outward flux through the cube is:
+
+- [ ] $q/\varepsilon_0$
+- [ ] $q/(8\varepsilon_0)$
+- [x] $q/(2\varepsilon_0)$
+- [ ] $q/(6\varepsilon_0)$
+
+---
+
+Two identical cubes joined at that face enclose the charge at the centre of a combined closed surface. The total flux $q/\varepsilon_0$ is shared equally: $\boxed{q/(2\varepsilon_0)}$.
+</Quiz>
+
+<Quiz id="ecf-neet-11" title="Field of an infinite non-conducting sheet">
+Two large parallel non-conducting sheets have surface densities $+\sigma$ and $-\sigma$. The magnitude of the field in the region between them is:
+
+- [ ] $\sigma/(2\varepsilon_0)$
+- [x] $\sigma/\varepsilon_0$
+- [ ] $2\sigma/\varepsilon_0$
+- [ ] Zero
+
+---
+
+Each sheet contributes $\sigma/(2\varepsilon_0)$ between the sheets, and the two fields point in the same direction. Hence $E=\boxed{\sigma/\varepsilon_0}$.
+</Quiz>
+
+<Quiz id="ecf-neet-12" title="Line charge and distance scaling">
+The field at distance $r$ from an infinitely long line charge is $E$. At distance $3r$, it is:
+
+- [x] $E/3$
+- [ ] $E/9$
+- [ ] $3E$
+- [ ] $9E$
+
+---
+
+For an infinite line, $E=\lambda/(2\pi\varepsilon_0r)$, so it varies as $1/r$.
+</Quiz>
+
+<Quiz id="ecf-neet-13" title="Spherical shell and a Gaussian surface">
+A spherical Gaussian surface of radius $r<R$ lies inside a thin uniformly charged spherical shell of radius $R$. The field on the Gaussian surface is:
+
+- [x] Zero
+- [ ] $kQ/r^2$
+- [ ] $kQ/R^2$
+- [ ] Depends on the shell's material
+
+---
+
+No charge is enclosed, and spherical symmetry makes the field uniform and radial on the Gaussian surface. Thus $E=0$.
+</Quiz>
+
+<Quiz id="ecf-neet-14" title="Dipole field ratio at equal distance">
+At the same large distance $r$, the axial and equatorial field magnitudes of a short dipole are in the ratio:
+
+- [ ] $1:1$
+- [x] $2:1$
+- [ ] $1:2$
+- [ ] $4:1$
+
+---
+
+$E_{\rm axial}=2kp/r^3$ and $E_{\rm equatorial}=kp/r^3$, so the ratio is $\boxed{2:1}$.
+</Quiz>
+
+<Quiz id="ecf-neet-15" title="Charge sharing by three spheres">
+Identical conducting spheres A and B carry $+6q$ and $0$. A third identical uncharged sphere C touches A, then B. The final charge on B is:
+
+- [ ] $q$
+- [x] $3q/2$
+- [ ] $2q$
+- [ ] $3q$
+
+---
+
+After C touches A, both carry $3q$. C then touches B, so $3q$ is shared equally between C and B. Thus $q_B=\boxed{3q/2}$.
+</Quiz>
+
+<Quiz id="ecf-neet-16" title="Field and acceleration of a charged particle">
+An electron enters a uniform electric field with initial velocity parallel to the field. Its acceleration is:
+
+- [ ] Along the field, magnitude $eE/m_e$
+- [x] Opposite the field, magnitude $eE/m_e$
+- [ ] Perpendicular to the field
+- [ ] Zero
+
+---
+
+Since $q_e=-e$, $\vec a=q_e\vec E/m_e$ points opposite to $\vec E$ and has magnitude $eE/m_e$.
+</Quiz>
+
+<Quiz id="ecf-neet-17" title="Dipole in a non-uniform field">
+A dipole is aligned with a non-uniform electric field whose magnitude increases in the $+x$ direction. The net force on the dipole is directed:
+
+- [x] Along $+x$
+- [ ] Along $-x$
+- [ ] Perpendicular to $x$
+- [ ] Zero
+
+---
+
+The positive charge experiences the stronger force in the direction of the field; the negative charge experiences a weaker force opposite to it. The net force is along $+x$.
+</Quiz>
+
+<Quiz id="ecf-neet-18" title="Field-line interpretation">
+Two points P and Q lie in regions where electric-field lines are respectively more dense and less dense. The correct relation is:
+
+- [x] $E_P>E_Q$
+- [ ] $E_P<E_Q$
+- [ ] $E_P=E_Q$
+- [ ] Field-line density gives potential, not field
+
+---
+
+Field-line density represents the local magnitude of the field; greater density indicates greater $|E|$.
+</Quiz>
+
+<Quiz id="ecf-neet-19" title="Charge conservation in a conductor">
+A neutral metal sphere is given charge $-Q$ and reaches electrostatic equilibrium. The excess charge resides:
+
+- [ ] Uniformly throughout its volume
+- [ ] Only at the centre
+- [x] On its outer surface
+- [ ] Equally on every concentric internal surface
+
+---
+
+In electrostatic equilibrium, the electric field inside the conducting material is zero and excess charge resides on the outer surface when there is no internal cavity charge.
+</Quiz>
+
+<Quiz id="ecf-neet-20" title="Field at a point on the perpendicular bisector">
+Two equal positive charges $q$ are at $(+a,0)$ and $(-a,0)$. At point $(0,y)$, the resultant field is directed:
+
+- [ ] Along $+x$
+- [ ] Along $-x$
+- [x] Along $+y$
+- [ ] Zero for all $y$
+
+---
+
+The horizontal components cancel by symmetry. The vertical components add and point away from the two positive charges, along $+y$.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-These questions are NEET-style practice, not historical NEET questions. Native quiz correctness is not a percentile or rank estimate.
+The PYQ section contains historical NEET/AIPMT paper records; some early and re-examination records are hosted by third-party archives rather than an NTA paper portal. The 20 Practice questions are independently authored and are not labelled as past-year questions.
