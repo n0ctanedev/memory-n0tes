@@ -53,7 +53,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P0.1 | Create the working branch from the latest main | **Complete** | Branch refactor/syllabus-driven-content created from main. |
 | P0.2 | Open the PR targeting main | **Complete** | PR #51 is open against main on refactor/syllabus-driven-content; it remains unmerged. Initial PR-head workflow confirmed `npm run check` and `npm run build` success; deploy job was skipped on pull_request as intended. |
 | P1 | Reconcile guidelines and enforce Quiz-only question banks | **Complete** | Reconciled GUIDELINES.md, AGENTS.md and guidelines/03–07: native Quiz for every bank question, source-faithful choice/fill-in formats, no disclosure/plain-Markdown fallbacks, syllabus-first CHSE/JEE/NEET classification, final extension sections and video source preferences. scripts/check-content.mjs now counts Quiz blocks only, rejects details/legacy wrappers, validates IDs/answers/explanations/QuizResults and removes legacy exemptions. Existing bank content violating the new standard remains P5 migration work; final CI validation follows P5/P6. |
-| P2 | Research and create the complete root syllabus | **Not started** | |
+| P2 | Research and create the complete root syllabus | **Complete** | Added and source-audited root SYLLABUS.md: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology chapter entries; CHSE rationalised Class XII topics/official unit or chapter marks; JEE Main 2027 and NEET UG 2026 topic mappings; JEE Advanced 2027 explicitly pending with 2026 marked reference only. Includes official totals/marking, no invented per-chapter JEE/NEET weightage, detailed CHSE/JEE/NEET tags, source ambiguities, and links only to existing overview files. |
 | P3 | Make all agent workflows syllabus-aware | **Not started** | |
 | P4 | Rebuild root Formula Sheets and establish incremental registration | **Not started** | |
 | P5 | Audit and refactor existing chapter content | **Not started** | |
@@ -62,7 +62,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-13  
-**Current checkpoint:** P2 — research and create the complete root syllabus.
+**Current checkpoint:** P3 — enforce syllabus-aware workflows for every academic edit.
 
 ---
 

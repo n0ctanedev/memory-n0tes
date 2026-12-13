@@ -198,8 +198,8 @@ async function checkPage(file, subject, chapter, name) {
 
   if (name === "general-mcq.mdx") checkQuizPage(data, label, 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    // One native Quiz block is one question. Unsupported numeric/shared-stem
-    // responses count only inside an explicitly marked details.entrance-question block.
+    // Count only native Quiz blocks. Unsupported response formats must be logged as blockers;
+    // they may not be moved into details or plain-Markdown fallbacks.
     checkEntrancePage(data, label);
   }
   if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, 30);

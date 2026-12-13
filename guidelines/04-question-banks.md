@@ -57,7 +57,7 @@ This page contains questions **and their answers**. It is not a source-policy es
 - Cover every examinable subtopic, core skill and meaningful question form. Do not let one popular subtopic consume the entire bank.
 - Include verified CHSE Odisha PYQs wherever identifiable papers are available, then add source-grounded CHSE-pattern probable questions to achieve broad coverage.
 - A probable question must be grounded in an actual textbook exercise, official workbook, CHSE-style test paper or reputable Odisha/CHSE practice book. Do not label a self-invented problem as a sourced probable.
-- This applies to Mathematics too; do not apply the obsolete Elements-only Maths rule.
+- For Mathematics Boards Questions, use **only direct questions from the Elements / CHSE Odisha Class XII Mathematics textbook**. Do not invent, curate, adapt, or substitute a problem and present it as an Elements textbook question. Preserve the exact exercise/section locator and the question's original data and conditions.
 - Increase difficulty progressively and include variety: direct concept checks, short responses, proof/reasoning, calculations, multi-step problems, application/optimisation and diagrams/graphs wherever relevant. Use only formats supported by the current CHSE pattern.
 - Put a complete, independently checked answer immediately after every question.
 - Answers must match the applicable CHSE marks and depth. Show the method, reasoning, calculations, units, conditions and final result.

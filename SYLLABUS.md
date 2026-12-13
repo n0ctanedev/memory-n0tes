@@ -118,9 +118,9 @@ The CHSE Biology table allocates marks to the Botany/Zoology units, not to an in
 
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE Main 2027 | NEET UG 2026 |
 |---|---|---|---|
-| [Relations and Functions](src/content/docs/topics/maths/) | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
+| Relations and Functions | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
-| [Matrices](src/content/docs/topics/maths/) | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
+| Matrices | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
 | Continuity and Differentiability | Included; Unit III (30 marks shared across four calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
 | [Applications of Derivatives](src/content/docs/topics/maths/applications-of-derivatives/index.mdx) | Included; Unit III (30 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |
@@ -131,7 +131,7 @@ The CHSE Biology table allocates marks to the Botany/Zoology units, not to an in
 | Linear Programming | Included; Unit V (10 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
 | [Probability](src/content/docs/topics/maths/probability/index.mdx) | Included; Unit VI (8 marks) | Partial — probability is included in Unit 13, which also includes Statistics and probability distributions. | Not included. |
 
-The generic directory links in this table are intentionally plain repository paths only when an overview does not exist. Replace them with direct overview-file links when those chapter pages are generated; do not invent a page URL.
+Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching `index.mdx` actually exists; add the new link to this same table in the chapter-creation change.
 
 ## 3.2 Detailed chapter syllabus and exam tags
 
@@ -397,12 +397,12 @@ No Physics chapter-wise marks are published by CHSE in the cited document. The f
 - Definition of ampere; moving-coil galvanometer.
 
 **JEE Main 2027**
-- Unit 13: Biot–Savart law and circular loop; Ampere's law and straight wire; solenoid; force on moving charges/current-carrying conductors; force between parallel currents; torque on current loop; moving-coil galvanometer and conversions.
-- **JEE-only/expanded topics:** force between parallel currents, torque on a current loop and additional galvanometer treatment if not prescribed in the CHSE wording.
+- Unit 13: Biot–Savart law and circular loop; Ampere's law and straight wire/solenoid; force on moving charges and current-carrying conductors; force between parallel currents; torque on current loop; moving-coil galvanometer, sensitivity and ammeter/voltmeter conversion; current loop as magnetic dipole and magnetic moment; bar-magnet axial/perpendicular fields; dipole torque; magnetic materials and temperature effects.
+- **JEE Main additions beyond the CHSE chapter wording:** force between parallel current-carrying conductors; torque/current-loop dipole moment; additional bar-magnet field detail; galvanometer sensitivity and conversion to ammeter/voltmeter. Keep CHSE's qualitative-only restrictions in Board Notes.
 
 **NEET UG 2026**
-- Unit 13: magnetic field from current; Biot–Savart and Ampere's laws; solenoid; force on moving charge and conductor; force between parallel currents; torque on current loop; moving-coil galvanometer and conversion.
-- **NEET-only/expanded topics:** same explicitly listed additions beyond CHSE's chapter description.
+- Unit 13 lists the same detailed entrance scope: Biot–Savart/Ampere applications; parallel-current force; current-loop torque/dipole moment; galvanometer sensitivity/conversion; axial/perpendicular bar-magnet field; magnetic-dipole torque; dia-, para- and ferromagnetism and temperature effects.
+- **NEET additions beyond the CHSE chapter wording:** parallel-current force, loop torque/dipole moment, galvanometer sensitivity/conversion and the additional magnetic-field detail. Preserve the qualitative limits in CHSE Board Notes.
 
 ### P5. Magnetism and Matter
 
@@ -428,12 +428,12 @@ No Physics chapter-wise marks are published by CHSE in the cited document. The f
 - Induced emf and induced current.
 
 **JEE Main 2027**
-- Unit 14: Faraday's laws; induced emf/current; Lenz's law; self and mutual induction.
-- **JEE-only/expanded topics:** Lenz's law and self/mutual inductance where not stated in the CHSE chapter text.
+- Unit 14: Faraday's law, induced emf/current, Lenz's law, eddy currents, self-inductance and mutual inductance.
+- **JEE Main additions:** Lenz's law, eddy currents and self/mutual inductance are not separately stated in the CHSE chapter description.
 
 **NEET UG 2026**
-- Unit 14: Faraday's laws, induced emf/current, Lenz's law, self and mutual induction.
-- **NEET-only/expanded topics:** same additions beyond the CHSE wording.
+- Unit 14: Faraday's law, induced emf/current, Lenz's law, eddy currents, self-inductance and mutual inductance.
+- **NEET additions:** Lenz's law, eddy currents and self/mutual inductance are not separately stated in the CHSE chapter description.
 
 ### P7. Alternating Current
 
@@ -442,12 +442,12 @@ No Physics chapter-wise marks are published by CHSE in the cited document. The f
 - AC generator and transformer.
 
 **JEE Main 2027**
-- Unit 14: alternating current, peak and rms values, reactance/impedance, LCR circuit, resonance, power in AC circuits, generator and transformer.
-- **JEE-only/expanded topics:** reactance, impedance, LCR circuits, resonance and AC power where not detailed in the CHSE chapter.
+- Unit 14 additionally lists reactance, impedance, series LCR circuit, resonance, AC-circuit power and wattless current.
+- **JEE Main additions:** reactance/impedance, LCR/resonance, AC power and wattless current.
 
 **NEET UG 2026**
-- Unit 14: alternating current, peak/rms values, reactance/impedance, LCR circuit, resonance, power, AC generator and transformer.
-- **NEET-only/expanded topics:** same additions beyond the CHSE wording.
+- Unit 14 additionally lists reactance, impedance, series LCR circuit, resonance, AC-circuit power and wattless current.
+- **NEET additions:** reactance/impedance, LCR/resonance, AC power and wattless current.
 
 ### P8. Electromagnetic Waves
 
@@ -506,12 +506,12 @@ No Physics chapter-wise marks are published by CHSE in the cited document. The f
 - Integrated circuits: idea, types and classification.
 
 **JEE Main 2027**
-- Unit 19: semiconductors, diode and rectifier; additional electronic-device/logic-gate topics as specified by the current JEE unit.
-- **Entrance extension:** only add a device/circuit/logic-gate topic after checking the exact JEE 2027 unit text; do not assume the Class XII CHSE treatment covers the entire JEE unit.
+- Unit 19: semiconductors and diode forward/reverse I–V characteristics; diode rectifier; I–V characteristics of LED, photodiode and solar cell; Zener diode and Zener voltage regulator; OR, AND, NOT, NAND and NOR logic gates.
+- **JEE Main additions:** LED/photodiode/solar-cell characteristics, Zener regulation and the five listed logic gates.
 
 **NEET UG 2026**
-- Unit 19: energy bands, intrinsic/extrinsic semiconductors, p–n junction, diode characteristics, rectifier, and the additional semiconductor/electronic-device scope in Unit 19.
-- **Entrance extension:** identify the exact extra device topics against the NEET 2026 document before inclusion.
+- Unit 19 lists the same entrance scope: semiconductor diode and rectification; LED, photodiode and solar-cell I–V characteristics; Zener diode as voltage regulator; OR, AND, NOT, NAND and NOR logic gates.
+- **NEET additions:** LED/photodiode/solar-cell characteristics, Zener regulation and the five listed logic gates.
 
 ### Physics topics outside the CHSE Class XII chapter list
 
@@ -849,10 +849,9 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Human disease agents/pathogens and disease prevention; immunity, vaccines and immunisation.
-- Cancer, HIV/AIDS and related concepts.
-- Substance abuse and health effects.
-- **NEET-only/expanded topics:** additional pathogens/diseases, immune-system detail and abuse-related content listed in the NEET syllabus but not explicitly enumerated by CHSE.
+- Malaria, filariasis, ascariasis, typhoid, pneumonia, common cold, amoebiasis, ringworm, dengue and chikungunya.
+- Basic immunology and vaccines; cancer, HIV/AIDS; drug and alcohol abuse; tobacco abuse.
+- **NEET-only additions:** ascariasis, amoebiasis, ringworm, chikungunya and explicit tobacco abuse beyond the CHSE list above.
 
 ### B8. Microbes in Human Welfare (Botany)
 
@@ -865,10 +864,8 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Microbes in household food processing, industrial products and sewage treatment.
-- Biogas/energy production; biocontrol and biofertilisers.
-- Antibiotics and their production/use.
-- Included. Keep any expanded named examples or process details tied to the NEET syllabus/text, not assumed CHSE exclusions.
+- Microbes in household food processing, industrial production, sewage treatment, energy generation, biocontrol and biofertilisers.
+- The NEET unit does not separately list antibiotics; keep that explicit CHSE topic in Board Notes without attributing it to the NEET syllabus.
 
 ### B9. Biotechnology — Principles and Processes (Zoology)
 
@@ -878,8 +875,7 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Principles/processes of biotechnology and recombinant DNA technology.
-- **NEET-only/expanded topics:** use the exact NEET unit and prescribed text to scope tools/process steps; CHSE's one-line description does not by itself verify every detailed NEET subtopic for the Board.
+- Genetic engineering (recombinant DNA technology), matching the broad CHSE chapter description. The syllabus line does not provide a separate list of tools/process subtopics; do not infer additional NEET-only items from this entry alone.
 
 ### B10. Biotechnology and its Applications (Botany)
 
@@ -892,9 +888,8 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Applications in health/agriculture; insulin, gene therapy, genetically modified organisms and transgenic animals.
-- Biosafety, biopiracy and patents/related ethical issues where prescribed in the NEET unit.
-- **NEET-only/expanded topics:** use the exact NEET unit for scope beyond the CHSE chapter's short description.
+- Applications in health/agriculture: human insulin and **vaccine production**, gene therapy, Bt crops, transgenic animals, and biosafety issues (biopiracy and patents).
+- NEET explicitly names vaccine production, biopiracy and patents; retain those as NEET-specific detail where not separately stated by CHSE.
 
 ### B11. Organisms and Populations (Botany)
 
@@ -905,8 +900,9 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Organism/environment relationships and population interactions/attributes in the Unit 10 ecology scope.
-- **NEET-only/expanded topics:** additional ecological adaptations and population-growth models/representations specified in the NEET unit.
+- Organism/environment population interactions: mutualism, competition, predation and parasitism.
+- Population attributes: growth, birth rate, death rate and age distribution.
+- These listed items match the CHSE chapter description; no additional NEET-only topic is asserted from this syllabus entry.
 
 ### B12. Ecosystem (Botany)
 
@@ -918,8 +914,8 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Ecosystem structure/function; productivity, decomposition, energy flow and ecological pyramids in the Unit 10 scope.
-- **NEET-only/expanded topics:** detailed productivity, decomposition and ecosystem-function concepts where not explicitly named by CHSE.
+- Ecosystem patterns and components; productivity and decomposition; energy flow; pyramids of number, biomass and energy.
+- **NEET-only additions:** productivity and decomposition are explicitly named in the NEET unit but not separately stated in the CHSE chapter description.
 
 ### B13. Biodiversity and its Conservation (Zoology)
 
@@ -932,9 +928,8 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 **JEE:** Not applicable.
 
 **NEET UG 2026**
-- Biodiversity patterns/importance, loss and conservation.
-- Hotspots, endangered species and extinction; protected-area categories and conservation examples.
-- **CHSE-specific emphasis:** examples, definitions and wildlife of Odisha. Preserve this in Board Notes even when NEET content is broader.
+- Biodiversity concept, patterns and importance; loss and conservation; hotspots, endangered organisms, extinction, Red Data Book, biosphere reserves, national parks, sanctuaries and Sacred Groves.
+- **CHSE-specific additions:** Ramsar sites and Odisha-specific examples/wildlife are explicit in the CHSE rationalised syllabus; retain them in Board Notes without attributing them to NEET 2026.
 
 ### Biology content guardrails
 
@@ -945,24 +940,9 @@ Biology has no JEE Mathematics/Physics/Chemistry analogue: JEE does not test Bio
 
 ---
 
-# 7. Current Memory-N0tes chapter coverage
+# 7. Overview-link maintenance
 
-This is not a second manual chapter index: the main subject tables above are authoritative. The following records which table entries already have an overview in this repository snapshot, so newly created overviews can be linked into the relevant table in the same change.
-
-| Subject | Existing overview | Repository file |
-|---|---|---|
-| Mathematics | Applications of Derivatives | src/content/docs/topics/maths/applications-of-derivatives/index.mdx |
-| Mathematics | Integrals | src/content/docs/topics/maths/integrals/index.mdx |
-| Mathematics | Probability | src/content/docs/topics/maths/probability/index.mdx |
-| Mathematics | Vectors | src/content/docs/topics/maths/vector-algebra/index.mdx |
-| Physics | Electric Charges and Fields | src/content/docs/topics/phys/electric-charges-and-fields/index.mdx |
-| Physics | Electrostatic Potential and Capacitance | src/content/docs/topics/phys/electrostatic-potential-and-capacitance/index.mdx |
-| Chemistry | Solutions | src/content/docs/topics/chem/solutions/index.mdx |
-| Chemistry | Electrochemistry | src/content/docs/topics/chem/electrochemistry/index.mdx |
-| Chemistry | Chemical Kinetics | src/content/docs/topics/chem/chemical-kinetics/index.mdx |
-| Biology | Human Reproduction | src/content/docs/topics/biology/human-reproduction/index.mdx |
-
-All other chapters are still syllabus entries without a generated Memory-N0tes overview in this repository snapshot. Add links to the actual overview file as each chapter is created; update the relevant row in Sections 3–6 in the same change set. Never create a link to a non-existent overview.
+The chapter-wise tables in Sections 3–6 are the single source of truth for overview links. They link only the ten overview files present in the audited repository tree at this commit; chapters without an overview remain plain text. Do not maintain a separate chapter-link inventory. Whenever a chapter overview is added, update its corresponding table cell in the same change set and verify that the repository path resolves.
 
 ---
 
