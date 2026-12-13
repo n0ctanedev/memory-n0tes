@@ -46,7 +46,7 @@ The Boards Questions page contains two paraphrased CHSE PYQs—2024(A), Set B, G
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative papers and keys. Cross-checks include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), the [2025 official solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and official 2024/2023 paper records.
 - [JEE Advanced 2024 Paper 1 revised solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Qs%20%26%20Ans_JEE%20%28Advanced%29-2024_Paper-1_Revised.pdf) and [JEE Advanced 2023 Paper 1 Physics solutions](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2023/solutions/cbt/paper-1/physics-v2.pdf) were used as independent working checks; official papers and final keys remain the provenance authority.
 
-The JEE Main bank distinguishes publicly paper-verified April 2024–2026 questions from any January-session third-party records. JEE Advanced items are paraphrased from official papers, with original response formats preserved where supported. The remaining Practice section is separate; no publisher sample or independently authored item is labelled as a PYQ.
+The JEE Main bank contains **15 paper-sourced questions**: **2 official-paper-verified** (original papers and NTA final keys checked) and **13 third-party paper records** not independently matched to the original official paper. The JEE Advanced bank contains **6 official-paper-verified questions** followed by **20 original Practice questions**. Original Practice remains separate; no authored item is labelled as a PYQ.
 
 ## Diagram and visual-question audit
 
@@ -71,7 +71,7 @@ The JEE Main bank distinguishes publicly paper-verified April 2024–2026 questi
 
 ### Provenance split and verification
 
-The page contains **29 historical NEET/AIPMT question records** and **20 original Practice questions**. The NTA final-key-verified set is explicitly marked item by item: 2026 Re-Examination Q13, Q19 and Q25; NEET 2025 Q2 and Q42; NEET 2023 Q20 and Q46; NEET 2023 Manipur Q46; NEET 2022 Q25, Q35 and Q36; and NEET 2021 Q16, Q21 and Q42. These identities and keyed answers are cross-checked against Turron's NTA-key annotations and the official NTA final-key publications.
+The NEET bank contains **29 historical question records** and **20 original Practice questions**: **14 NTA-final-key-verified PYQs** (2026 Re-Examination Q13, Q19, Q25; NEET 2025 Q2/Q42; 2023 Q20/Q46 and 2023 Manipur Q46; 2022 Q25/Q35/Q36; 2021 Q16/Q21/Q42) and **15 third-party paper records**. Verified identities and keys are matched against official NTA final-key publications; remaining records are not presented as NTA-key-verified.
 
 The remaining selected records are labelled **third-party paper record**: the cancelled NEET 2026 3 May paper's charge-sharing item; NEET 2024 Q17, Q19, Q22 and Q41; NEET 2020 Q95/Q113; NEET 2019 Odisha Q14; NEET 2018 Q5; NEET 2017 Q16; NEET 2016 Phase I Q22; AIPMT 2015 Q29 and 2015 Re-Test Q5; and AIPMT 2014 Q35/Q39. Their answers are recomputed in the page and are not described as NTA-key verified.
 
