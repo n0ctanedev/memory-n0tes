@@ -47,7 +47,7 @@ The Elements book continues with Exercise 12(d). Those triple-product/coplanarit
 - [JEE Advanced 2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1.pdf) and [Paper 2](https://jeeadv.ac.in/past_qps/2018_2.pdf).
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for the Advanced extension; recheck against the 2027 detailed syllabus when published.
 
-The JEE Main bank contains **20 third-party paper records** with reported dates/shifts and individual source links. One non-vector-centered trigonometric item and one incomplete source record were excluded; a verified vector-product PYQ was used instead. The JEE Advanced bank contains **20 PYQs from 2015–2026**. Paper question numbers are corrected against the original subject papers where verified; the 2019 Paper 2 item is labelled by year/paper only because secondary locators conflict on its printed number.
+The JEE Main bank contains **20 third-party paper records** with reported dates/shifts and individual source links. One non-vector-centered trigonometric item and one incomplete source record were excluded; a verified vector-product PYQ was used instead. The JEE Advanced bank contains **25 PYQs from 2011–2026**. Paper question numbers are corrected against the original subject papers where verified; the 2019 Paper 2 item is labelled by year/paper only because secondary locators conflict on its printed number.
 
 **Visual audit:** the cube and triangle-direction questions include all coordinates or directed-side definitions needed to solve them. No answer depends on an omitted source-only diagram.
 
