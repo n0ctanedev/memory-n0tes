@@ -21,18 +21,24 @@ sidebar:
 
 The 30 board questions are labelled **Probable** and are independently worded from the CHSE syllabus, CHSE Zoology Question Bank 2023 topic families and NCERT Class XII chapter coverage. They are not presented as CHSE past-year questions. Each has a checked answer; the probable label does not imply that a question is guaranteed to appear.
 
-## NEET syllabus and paper verification
+## NEET syllabus and source audit
 
-- [NTA NEET UG 2026 official portal](https://neet.nta.nic.in/2026/) — official 2026 examination and final-answer-key notices.
+- [NTA NEET UG 2026 official portal](https://neet.nta.nic.in/2026/) — official examination notices, current syllabus and answer-key notices.
 - [NTA NEET UG 2026 Information Bulletin](https://www.nta.gov.in/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf) — Unit 6, Reproduction. Human Reproduction covers reproductive systems, testis/ovary anatomy, gametogenesis, menstrual cycle, fertilisation, development to blastocyst, implantation, pregnancy/placenta, parturition and lactation.
-- [Turron — Human Reproduction NEET PYQ locator](https://www.turron.in/neet/pyq/biology/human-reproduction) — chapter-wise paper-question locator. Its page states that its questions come from published copies of the papers and that NTA final-key answers are shown for selected years. Where the official key exists, the answer was cross-checked against its report of the NTA final key. The locator is a secondary discovery/verification aid, not the exam authority.
-- [NEET Coaching — Human Reproduction PYQ archive](https://neetcoaching.com/neet/pyq/biology/human-reproduction/) — independent second locator for year/paper and topic cross-checking; not treated as an official authority.
+- [Official NTA final answer key — NEET UG 2026 Re-Examination](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf) — primary NTA answer-key PDF, published 16 July 2026 for the 21 June re-examination. The booklet-code mapping for the selected secondary question records has not been reconciled here; the PDF is not used to claim that every option in this bank was directly key-verified.
+- [Turron — Human Reproduction NEET PYQ locator](https://www.turron.in/neet/pyq/biology/human-reproduction) — secondary chapter-wise paper locator used to discover the 2021–2026 item identities and locator question numbers. Its stated NTA-key alignment is treated as a claim by the archive, not independent primary verification.
+- [NEET Coaching — Human Reproduction PYQ archive](https://neetcoaching.com/neet/pyq/biology/human-reproduction/) — independently inspected secondary archive listing 109 chapter questions across NEET/AIPMT papers from 2006–2026. Used to cross-check recent paper records and discover distinct 2024, 2020 and 2017 items.
+- [Parth Goyal — Human Reproduction PYQ archive](https://parthgoyal.in/neet/pyq/biology/human-reproduction/) — secondary archive listing 49 questions from 2019–2026; used as an additional cross-check for recent-year paper records.
+- [LumiNEET — Human Reproduction paper index](https://www.lumineet.com/past-papers/neet/chapters/human-reproduction) — a further 2017–2026 chapter index used to compare year coverage and question families; it is not treated as an official authority.
 
-### NEET bank composition
+### NEET bank source-status ledger
 
-- **19 adapted PYQs** from NEET 2026 Re-Examination (21 June), NEET 2025, NEET 2023 (including Manipur), NEET 2022 and NEET 2021. Question wording/structure has been independently paraphrased; each item records its paper and question number. Answer keys are reported by the chapter-wise locator as NTA final-key answers for those years. The 3 May 2026 paper is excluded because it was cancelled and the locator states that an NTA final key was not available for it.
-- **1 original practice question** to complete the 20-question minimum. It is labelled Original practice — not a PYQ.
-- The 2026 Re-Examination final answer key is listed on the official NTA portal. Older PYQ answer-key claims are linked to the locator and its stated final-key basis; the official paper/key must remain the authority.
+- **24 adapted PYQ paper records; 0 original filler; 0 publisher-sample items.** Selected years: NEET UG 2026 Re-Examination, 2025, 2024 (including the 1,563-candidate re-examination), 2023 (including Manipur), 2022, 2021, 2020 and 2017.
+- These are **secondary-source paper-record adaptations**, not official-paper-verified PYQs. The archive record provides the stated exam/year/session and, in some cases, a question number. Where the original booklet question number was not established, the page explicitly calls it an *archive record* rather than implying that the archive's sequence number is the official booklet number.
+- The question wording and option order have been paraphrased/reconstructed for a compact native Quiz format; these are not verbatim paper reproductions. The answer explanations were checked against the chapter concepts and compared with the answer reports on the independent chapter-wise archives.
+- The NTA 2026 final answer-key PDF is directly linked above, but the precise booklet code/order for each selected question has not been independently matched. No question in this set is therefore represented as directly authenticated against an original official NTA question-paper booklet and its exact matching key.
+- **Search limitation:** the inspected chapter archives contain many more questions than the 24 selected here. This first release prioritises distinct recent question families and syllabus fit; it is not a claim that every question from every archive, AIPMT year or alternate paper/shift has been exhausted. Continue the year/shift audit and upgrade only those records that can be matched to an original paper and the correct official key. Do not promote a secondary archive claim to *verified PYQ* without that check.
+- The cancelled NEET UG 2026 sitting held on 3 May is excluded; it was cancelled and no NTA final answer key was issued for that sitting.
 
 ## Hindi revision-video audit
 
