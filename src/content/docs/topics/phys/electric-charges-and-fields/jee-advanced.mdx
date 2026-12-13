@@ -9,6 +9,12 @@ sidebar:
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import fieldLinesSvg from './assets/field-lines.svg?raw';
+import coaxialCylindersSvg from './assets/coaxial-cylinders.svg?raw';
+import dipolePairsSvg from './assets/dipole-pairs.svg?raw';
+import hexagonChargesSvg from './assets/hexagon-charges.svg?raw';
+import hemisphereConeSvg from './assets/hemisphere-cone.svg?raw';
+import dipoleSphericalShellSvg from './assets/dipole-spherical-shell.svg?raw';
+import cylinderFluxSvg from './assets/cylinder-flux.svg?raw';
 
 # Electric Charges and Fields — JEE Advanced
 
@@ -47,6 +53,8 @@ The stated angular speed gives $\sin\theta_f=1/2$, hence $\theta_f=\pi/6$. At $\
 
 <Quiz id="ecf-adv-pyq-2025-p2-q02" title="JEE Advanced 2025 · Paper 2 · Q2">
 **Verified PYQ · official paper checked; solution independently checked · coaxial cylinders and electric flux · single correct**
+
+<ThemeSvg svg={coaxialCylindersSvg} />
 
 Two long coaxial conducting cylinders have radii $\sqrt2R$ and $2R$. The inner cylinder carries charge $Q$ and the outer cylinder is grounded. The annular region is filled with dielectric $\kappa=5$. A rectangular plane of length $\ell$, parallel to the axes and at perpendicular distance $R$ from the common axis, cuts the dielectric region. Neglect edge effects. Find the electric flux through the part of the plane in the dielectric.
 
@@ -110,6 +118,8 @@ $
 <Quiz id="ecf-adv-pyq-2022-p1-q13" title="JEE Advanced 2022 · Paper 1 · Q13">
 **Verified PYQ · official paper checked; solution independently checked · six charges around a regular hexagon · multiple correct**
 
+<ThemeSvg svg={hexagonChargesSvg} />
+
 Six charges occupy the six positions around a regular hexagon of side $a$: five carry $q$ and the remaining one carries $x$. The perpendicular from each charge to its nearest side passes through the centre and is bisected by that side. Which statements are correct?
 
 - [x] If $x=q$, the electric field at the centre is zero.
@@ -140,6 +150,8 @@ For $x=-3q$, the total charge is $2q$, giving $V=q/(2\sqrt3\pi\varepsilon_0a)$, 
 **JEE Advanced 2022 · Paper 2 · Q6 — numerical response**
 
 **Verified PYQ · official paper checked; solution independently checked · flux through a conical surface**
+
+<ThemeSvg svg={hemisphereConeSvg} />
 
 A point charge $q$ is at the centre of the common circular base of a hemisphere and an inverted cone. The hemisphere and cone together form a closed surface; the cone has base radius equal to the hemisphere radius. If the flux through the conical curved surface is $nq/(6\varepsilon_0)$, find $n$.
 
@@ -193,6 +205,8 @@ $
 <Quiz id="ecf-adv-pyq-2025-p1-q14" title="JEE Advanced 2025 · Paper 1 · Q14">
 **Verified PYQ · official paper checked; solution independently checked · resultant field of two dipoles · matching**
 
+<ThemeSvg svg={dipolePairsSvg} />
+
 Two ideal dipoles, each of moment magnitude $p$, are separated by $2r$ along the x-axis; X is their midpoint. Match each configuration to its resultant field at X.
 
 - **P:** both dipole moments point upward, $+\hat j$.
@@ -230,6 +244,8 @@ Source: [JEE Advanced 2025 · Paper 1 · Physics Q14](https://jeeneetai.com/pyq/
 <Quiz id="ecf-adv-pyq-2024-p2-q05" title="JEE Advanced 2024 · Paper 2 · Q5">
 **Verified PYQ · official paper checked; solution independently checked · dipole near a charged spherical shell · multiple correct**
 
+<ThemeSvg svg={dipoleSphericalShellSvg} />
+
 A small dipole of moment $p_0$ and moment of inertia $I$ is held at distance $r$ from the centre of a spherical shell of radius $R$, uniformly charged with surface density $\sigma$. It is free to rotate about its centre and is initially at a small angular displacement from stable equilibrium. Which statements are correct?
 
 - [ ] It undergoes small oscillations for every finite $r$.
@@ -256,6 +272,8 @@ Source: [JEE Advanced 2024 · Paper 2 · Physics Q5](https://www.jee-advanced.co
 **JEE Advanced 2024 · Paper 2 · Physics Q10 — numerical response**
 
 **Verified PYQ · official paper checked; solution independently checked · flux through the curved surface of a cylinder**
+
+<ThemeSvg svg={cylinderFluxSvg} />
 
 A charge is at the centre P of a cylindrical Gaussian surface. The circular edges subtend half-angle $\theta$ at P. When $\theta=30^\circ$, the flux through the curved surface is $\Phi$. When $\theta=60^\circ$, it is $\Phi/\sqrt n$. Find $n$.
 
