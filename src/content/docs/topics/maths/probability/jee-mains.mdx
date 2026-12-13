@@ -372,6 +372,109 @@ $P=\dfrac{6\cdot5\cdot4}{6^3}=\dfrac{5}{9}$, so $q-p=9-5=\boxed4$.
 [Source record](https://pyqside.com/pyq/q/Q9CB74F8756FE469-three-dice-are-rolled-if-the-probability-of-getting-different-numbers)
 </Quiz>
 
+<Quiz id="math-prob-main-pyq-2024-06-04-s1-q56" title="2024 · 6 April · Shift 1">
+**Third-party paper record · JEE Main 2024 · 6 April · Shift 1 · Single correct**
+
+A company has two plants A and B. Plant A manufactures 60% of the motorcycles and plant B manufactures the rest. Of the motorcycles from A, 80% are standard quality; from B, 90% are standard quality. A randomly selected motorcycle is standard quality. If $p$ is the probability that it came from plant B, find $126p$.
+
+- [x] $54$
+- [ ] $66$
+- [ ] $64$
+- [ ] $56$
+
+---
+
+$P(B\mid S)=\dfrac{0.4(0.9)}{0.6(0.8)+0.4(0.9)}=\dfrac{0.36}{0.84}=\dfrac37$.
+Thus $126p=126\cdot\frac37=\boxed{54}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/56/)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2023-04-15-s1-q65" title="2023 · 15 April · Shift 1">
+**Third-party paper record · JEE Main 2023 · 15 April · Shift 1 · Single correct**
+
+A bag contains 6 white and 4 black balls. A die is rolled once and the number of balls equal to the number shown is drawn at random from the bag. Find the probability that all drawn balls are white.
+
+- [ ] $1/4$
+- [ ] $11/50$
+- [x] $1/5$
+- [ ] $9/50$
+
+---
+
+If the die shows $k$, the conditional probability is $\binom6k/\binom{10}k$. Hence
+\[
+P=\frac16\sum_{k=1}^{6}\frac{\binom6k}{\binom{10}k}
+=\frac16\left(\frac35+\frac13+\frac16+\frac1{14}+\frac1{42}+\frac1{210}\right)
+=\boxed{\frac15}.
+\]
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/65/)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2023-04-13-s1-q67" title="2023 · 13 April · Shift 1">
+**Third-party paper record · JEE Main 2023 · 13 April · Shift 1 · Single correct**
+
+A coin is biased so that a head is three times as likely as a tail. It is tossed until a head or three tails occur. If $X$ is the number of tosses, find $E(X)$.
+
+- [ ] $38/16$
+- [ ] $15/16$
+- [x] $21/16$
+- [ ] $81/64$
+
+---
+
+$P(H)=3/4$, $P(T)=1/4$. The stopping outcomes are $H$, $TH$, $TTH$ and $TTT$, with probabilities $3/4$, $3/16$, $3/64$ and $1/64$. Therefore
+$E(X)=1(3/4)+2(3/16)+3(4/64)=\boxed{21/16}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/67/)
+</Quiz>
+
+<details>
+<summary>2023 · 25 January · Shift 2 · Numerical</summary>
+
+**Third-party paper record · JEE Main 2023 · 25 January · Shift 2 · Numerical**
+
+25% of a population are smokers. A smoker is 27 times as likely to develop lung cancer as a non-smoker. If a person diagnosed with lung cancer is a smoker with probability $k/10$, find $k$.
+
+**Answer:** $9$
+
+---
+
+Let $P(C\mid N)=p$ and $P(C\mid S)=27p$. With $P(S)=1/4$ and $P(N)=3/4$,
+\[
+P(S\mid C)=\frac{(1/4)27p}{(1/4)27p+(3/4)p}=\frac9{10}.
+\]
+Thus $k=\boxed9$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/69/)
+</details>
+
+<Quiz id="math-prob-main-pyq-2022-07-29-s2-q89" title="2022 · 29 July · Shift 2">
+**Third-party paper record · JEE Main 2022 · 29 July · Shift 2 · Single correct**
+
+Bag I contains 3 red, 4 black and 3 white balls; Bag II contains 2 red, 5 black and 2 white balls. One ball is transferred from Bag I to Bag II, then a ball is drawn from Bag II. Given that the drawn ball is black, find the probability that the transferred ball was red.
+
+- [ ] $4/9$
+- [x] $5/18$
+- [ ] $1/6$
+- [ ] $3/10$
+
+---
+
+Let $R,B,W$ denote the transferred colour and $K$ the event that the second draw is black. Then
+\[
+P(K\mid R)=\frac12,\quad P(K\mid B)=\frac35,\quad P(K\mid W)=\frac12.
+\]
+Therefore
+\[
+P(R\mid K)=\frac{(3/10)(1/2)}{(3/10)(1/2)+(4/10)(3/5)+(3/10)(1/2)}
+=\boxed{\frac5{18}}.
+\]
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/89/)
+</Quiz>
+
 ## Results
 
 <QuizResults />
