@@ -80,13 +80,13 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P2 | Research and create the complete root syllabus | **Complete** | Added and source-audited root SYLLABUS.md: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology chapter entries; CHSE rationalised Class XII topics/official unit or chapter marks; JEE Main 2027 and NEET UG 2026 topic mappings; JEE Advanced 2027 explicitly pending with 2026 marked reference only. Includes official totals/marking, no invented per-chapter JEE/NEET weightage, detailed CHSE/JEE/NEET tags, source ambiguities, and links only to existing overview files. |
 | P3 | Make all agent workflows syllabus-aware | **Complete** | Added mandatory syllabus gates to AGENTS.md, GUIDELINES.md and guidelines/06-generation-workflow.md. Explicitly requires chapter/session scope checks before Notes, Formula Sheets, questions and existing-content refactors; distinguishes CHSE Board core from JEE/NEET extensions; requires final warning section; specifies uncertainty handling and formula-sheet cross-check before registration. |
 | P4 | Rebuild root Formula Sheets and establish incremental registration | **Complete** | Replaced the Mathematics, Physics and Chemistry root Formula Sheets with incremental indexes containing only chapter sheets that actually exist in this repository (Maths: AOD, Integrals, Vectors, Probability; Physics: Electric Charges and Fields, Electrostatic Potential and Capacitance; Chemistry: Solutions, Electrochemistry, Chemical Kinetics). Confirmed all nine linked chapter-level sheets exist. No Biology root sheet was created because no Biology chapter Formula Sheet exists. Root indices now document the same-set registration rule; detailed syllabus-extension audits remain in P5. |
-| P5 | Audit and refactor existing chapter content | **In progress** | Completed the first audit milestone across all nine existing chapter Formula Sheets. Reclassified CHSE core vs entrance/textbook additions in Mathematics, Physics and Chemistry; moved Probability distributions/statistical extensions, Physics dipole/Gauss/dielectric formulae, Chemistry van’t Hoff and Arrhenius/pseudo-first-order material into separately labelled extension sections; recorded the Integral radical-form source ambiguity; removed Henry’s law from Class XII Solutions (it is a Class XI Equilibrium topic, not a CHSE/JEE Main/NEET Class XII Solutions topic). Rebuilt the two Physics chapter sheets around explicit CHSE core + entrance extensions. Corrected the checker so root Formula Sheet navigation indexes are validated as indexes and chapter sheets still require formulae. Changes are on this branch in the P5 formula-sheet commits; P5 remains open for overview/bank/video/asset audits. |
+| P5 | Audit and refactor existing chapter content | **In progress** | Formula-sheet audit milestone is recorded above. Completed the first itemized overview task: Mathematics Applications of Derivatives (`index.mdx`, `resources.md`) checked against `SYLLABUS.md` M6; duplicate absolute-extrema heading removed; Quick Revision and Focused Revision slots corrected; mandatory 60–90-minute Chapter One-Shot remains an explicit resource gap, with over-length candidates rejected. The new P5 itemized ledger lists each remaining overview and each of the 44 bank files as separate commit-sized items. |
 | P5.BIO | Apply Biology content, diagram, Mermaid, and question-quality standards | **Not started** | |
 | P6 | Add/update validators and run complete validation | **Not started** | |
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — audit and refactor every existing chapter.
+**Current checkpoint:** P5 — Mathematics / Integrals overview audit (next unchecked item).
 
 ---
 
@@ -649,6 +649,71 @@ Compare each chapter Formula Sheet against its Notes and syllabus entry, includi
 Keep content that already meets the new standards. Refactor only where there is a real issue: accuracy, completeness, compression, syllabus classification, sourcing, diagrams, question format, or presentation.
 
 ---
+
+
+## P5 itemized execution checklist
+
+Each unchecked entry below is an independent checklist item and requires its own implementation-plus-plan commit before the next entry begins. Chapter-overview items include the overview, its associated resources/video record, chapter-local diagrams/assets, syllabus boundary and relevant links. Question-bank items are one file per commit. Do not combine entries.
+
+### Existing chapter overview audits
+
+- [x] Mathematics — Applications of Derivatives: `index.mdx` and `resources.md`. Confirmed CHSE scope against M6; relabelled the 22-minute full-chapter recap as Quick Revision, relabelled the 14:32 maxima/minima-only video as Focused Revision, removed the 333-minute out-of-range optional video, reported the missing 60–90-minute one-shot, and removed a duplicate heading.
+- [ ] Mathematics — Integrals: `index.mdx` and associated resources/assets.
+- [ ] Mathematics — Probability: `index.mdx` and associated resources/assets.
+- [ ] Mathematics — Vector Algebra: `index.mdx` and associated resources/assets.
+- [ ] Physics — Electric Charges and Fields: `index.mdx` and associated resources/assets.
+- [ ] Physics — Electrostatic Potential and Capacitance: `index.mdx` and associated resources/assets.
+- [ ] Chemistry — Solutions: `index.mdx` and associated resources/assets.
+- [ ] Chemistry — Electrochemistry: `index.mdx` and associated resources/assets.
+- [ ] Chemistry — Chemical Kinetics: `index.mdx` and associated resources/assets.
+- [ ] Biology — Human Reproduction: `index.mdx`, associated resources, diagrams, Mermaid and licensed scientific assets; the broader Biology quality overhaul is also tracked under P5.BIO.
+
+### Existing question-bank pages — one file per checklist item
+
+- [ ] `src/content/docs/topics/maths/applications-of-derivatives/boards-questions.md`
+- [ ] `src/content/docs/topics/maths/applications-of-derivatives/general-mcq.mdx`
+- [ ] `src/content/docs/topics/maths/applications-of-derivatives/jee-mains.mdx`
+- [ ] `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/maths/integrals/boards-questions.md`
+- [ ] `src/content/docs/topics/maths/integrals/general-mcq.mdx`
+- [ ] `src/content/docs/topics/maths/integrals/jee-mains.mdx`
+- [ ] `src/content/docs/topics/maths/integrals/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/maths/probability/boards-questions.md`
+- [ ] `src/content/docs/topics/maths/probability/general-mcq.mdx`
+- [ ] `src/content/docs/topics/maths/probability/jee-mains.mdx`
+- [ ] `src/content/docs/topics/maths/probability/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/maths/vector-algebra/boards-questions.md`
+- [ ] `src/content/docs/topics/maths/vector-algebra/general-mcq.mdx`
+- [ ] `src/content/docs/topics/maths/vector-algebra/jee-mains.mdx`
+- [ ] `src/content/docs/topics/maths/vector-algebra/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/phys/electric-charges-and-fields/boards-questions.md`
+- [ ] `src/content/docs/topics/phys/electric-charges-and-fields/general-mcq.mdx`
+- [ ] `src/content/docs/topics/phys/electric-charges-and-fields/jee-mains.mdx`
+- [ ] `src/content/docs/topics/phys/electric-charges-and-fields/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/phys/electric-charges-and-fields/neet.mdx`
+- [ ] `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/boards-questions.md`
+- [ ] `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/general-mcq.mdx`
+- [ ] `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/jee-mains.mdx`
+- [ ] `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/neet.mdx`
+- [ ] `src/content/docs/topics/chem/solutions/boards-questions.mdx`
+- [ ] `src/content/docs/topics/chem/solutions/general-mcq.mdx`
+- [ ] `src/content/docs/topics/chem/solutions/jee-mains.mdx`
+- [ ] `src/content/docs/topics/chem/solutions/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/chem/solutions/neet.mdx`
+- [ ] `src/content/docs/topics/chem/electrochemistry/boards-questions.md`
+- [ ] `src/content/docs/topics/chem/electrochemistry/general-mcq.mdx`
+- [ ] `src/content/docs/topics/chem/electrochemistry/jee-mains.mdx`
+- [ ] `src/content/docs/topics/chem/electrochemistry/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/chem/electrochemistry/neet.mdx`
+- [ ] `src/content/docs/topics/chem/chemical-kinetics/boards-questions.md`
+- [ ] `src/content/docs/topics/chem/chemical-kinetics/general-mcq.mdx`
+- [ ] `src/content/docs/topics/chem/chemical-kinetics/jee-mains.mdx`
+- [ ] `src/content/docs/topics/chem/chemical-kinetics/jee-advanced.mdx`
+- [ ] `src/content/docs/topics/chem/chemical-kinetics/neet.mdx`
+- [ ] `src/content/docs/topics/biology/human-reproduction/boards-questions.md`
+- [ ] `src/content/docs/topics/biology/human-reproduction/general-mcq.mdx`
+- [ ] `src/content/docs/topics/biology/human-reproduction/neet.mdx`
 
 # 9. Phase P6 — Validation and CI
 

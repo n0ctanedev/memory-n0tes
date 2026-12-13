@@ -82,11 +82,23 @@ The Advanced bank contains **23 distinct paper stems: 22 verified PYQs and one c
 
 The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) contains the original papers. The 2027 syllabus page was still marked “Coming soon” when checked; use the [2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) provisionally.
 
-## Approved Hindi revision videos
+## Revision-video audit — 14 December 2026
 
-- [Science & Fun Education — Application of Derivatives: Maxima and Minima, Ushank Sir](https://www.youtube.com/watch?v=zeqTnCIG5QQ) — approximately 14 min 32 sec; focused maxima/minima recap, not a complete chapter revision.
-- [Next Toppers — Applications of Derivatives rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=3czseEZaHss) — approximately 22 min; CBSE-oriented chapter recap. Check the CHSE scope on the overview page.
-- [JEE Wallah (official PW) — Application of Derivatives one-shot, Tarun Khandelwal Sir](https://www.youtube.com/watch?v=jOVcucQLv38) — approximately 5 h 33 min; includes broader JEE extensions beyond the CHSE core.
+**Required — Quick Revision (under 30 min)**
+
+- [Next Toppers — Application of Derivatives (AOD) rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=3czseEZaHss) — approximately 22 min; complete-chapter rapid recap. Published 28 January 2026. Selected for the overview's Quick Revision slot.
+
+**Required — Chapter One-Shot (60–90 min)**
+
+- **Not yet sourced.** The available approved full-chapter candidates checked in this pass do not meet the required runtime. [Next Toppers' earlier full-chapter session](https://www.youtube.com/watch?v=Z-1IAGaBWb0) has chapter timestamps extending beyond 3 hours; [JEE Wallah's full one-shot](https://www.youtube.com/watch?v=jOVcucQLv38) is approximately 5 h 33 min. Neither is substituted into the required 60–90-minute slot.
+
+**Optional — Focused Revision (15–20 min)**
+
+- [Science & Fun Education — Application of Derivatives: Maxima and Minima, Ushank Sir](https://www.youtube.com/watch?v=zeqTnCIG5QQ) — 14 min 32 sec; focused maxima/minima recap, not a complete chapter revision. Publication date not listed. Selected for the overview's Focused Revision slot.
+
+**Optional — Extended Chapter One-Shot (120–150 min)**
+
+- No verified approved video in the required 120–150-minute range was found in this pass. The 5 h 33 min JEE Wallah session is outside the allowed range and is not included in the overview tabs.
 
 ## Source and reproduction note
 
