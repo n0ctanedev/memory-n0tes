@@ -71,7 +71,7 @@ The JEE Main bank contains **15 paper-sourced questions**: **2 official-paper-ve
 
 ### Provenance split and verification
 
-The NEET bank contains **29 historical question records** and **20 original Practice questions**: **14 NTA-final-key-verified PYQs** (2026 Re-Examination Q13, Q19, Q25; NEET 2025 Q2/Q42; 2023 Q20/Q46 and 2023 Manipur Q46; 2022 Q25/Q35/Q36; 2021 Q16/Q21/Q42) and **15 third-party paper records**. Verified identities and keys are matched against official NTA final-key publications; remaining records are not presented as NTA-key-verified.
+The NEET bank contains **29 third-party paper records** and **20 original Practice questions**. Fourteen records (2026 Re-Examination Q13/Q19/Q25; NEET 2025 Q2/Q42; NEET 2023 Q20/Q46 and 2023 Manipur Q46; NEET 2022 Q25/Q35/Q36; NEET 2021 Q16/Q21/Q42) have official NTA final-answer-key cross-checks, but their question identities remain secondary-source records because the original official papers were not independently matched. The remaining 15 records have independently recomputed answers.
 
 The remaining selected records are labelled **third-party paper record**: the cancelled NEET 2026 3 May paper's charge-sharing item; NEET 2024 Q17, Q19, Q22 and Q41; NEET 2020 Q95/Q113; NEET 2019 Odisha Q14; NEET 2018 Q5; NEET 2017 Q16; NEET 2016 Phase I Q22; AIPMT 2015 Q29 and 2015 Re-Test Q5; and AIPMT 2014 Q35/Q39. Their answers are recomputed in the page and are not described as NTA-key verified.
 
