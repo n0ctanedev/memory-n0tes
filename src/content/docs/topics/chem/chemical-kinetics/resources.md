@@ -10,15 +10,16 @@ sidebar:
 
 ## Curriculum and textbooks
 
-- [CHSE Odisha Chemistry syllabus, Class XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — regular +2 Science syllabus. Class XII Unit III, Chemical Kinetics: 10 periods and 7 marks. Its listed topics are average/instantaneous rate, concentration/temperature/catalyst factors, order and molecularity, rate law and specific rate constant, zero- and first-order integrated equations and half-lives, elementary collision theory without mathematical treatment, activation energy and Arrhenius equation.
-- [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/) — check for later cohort-specific revisions or notifications. The regular Chemistry syllabus must not be confused with the separate BFC-PCMB rationalised syllabus.
+- [BFC-PCMB Rationalised 2024 — official CHSE syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) — governing Board source. Chemical Kinetics includes average and instantaneous rates; concentration, temperature and catalyst factors; order and molecularity; rate law and specific rate constant; integrated rate equations and half-life for zero- and first-order reactions only.
+- [Older CHSE Odisha Chemistry syllabus, Class XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — historical reference only. Its broader collision-theory, activation-energy and Arrhenius entries must not enlarge the BFC-PCMB Rationalised 2024 Board core.
+- [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/) — check for later cohort-specific revisions or notifications. The BFC-PCMB Rationalised 2024 syllabus governs this refactor; older subject-specific Chemistry documents are historical context only.
 - [NCERT textbooks](https://ncert.nic.in/textbook.php) — Class XII Chemistry, Chemical Kinetics. Used for definitions, integrated derivations, examples, graphs and the general treatment of catalysts and enzymes.
 
 ## CHSE question-bank and workbook references
 
 - [Official CHSE Odisha Chemistry Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — Unit III Chemical Kinetics. Used as a source locator for question styles and concept coverage including rates, order, molecularity, rate-constant units, zero/first-order equations and half-lives, Arrhenius relation, collision theory and catalysis. It is a question bank, not an annual CHSE examination paper.
 - [Government of Odisha Class XII Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — the contents identify Chemical Kinetics as Chapter IV. It follows an earlier question pattern and is used only as a secondary practice-topic locator, filtered against the regular current CHSE unit.
-- Boards Questions are 30 independently worded CHSE-syllabus Probable items. No item is labelled a CHSE annual PYQ: an in-scope annual paper question plus authoritative answer record was not identified during this pass. The questions are fresh exercises based on the syllabus and reference topics, not copied from the workbook or question bank.
+- Boards Questions are 30 independently worded Probable items. Their older question-bank/workbook source basis must be rechecked against BFC-PCMB Rationalised 2024 before any item is counted as current-syllabus Board practice. Arrhenius, activation-energy and collision-theory material from older sources is not part of the current Board core.
 
 ## Entrance-exam syllabus references
 
@@ -30,13 +31,18 @@ sidebar:
 - [JEE Advanced 2026 information brochure and syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest complete official syllabus used provisionally. Chemical Kinetics includes zero- and first-order differential/integrated forms, half-life, Arrhenius/activation energy and catalysis, including solid-catalyst activity/selectivity and enzyme catalysis. Re-audit when the 2027 syllabus is released.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official past-paper and solution archive.
 
-## Revision videos
+## Revision-video audit — 14 December 2026
 
-- [Chemical Kinetics quick revision](https://www.youtube.com/watch?v=eEcLOTEH1g4) — 32 min.
-- [Chemical Kinetics chapter one-shot](https://www.youtube.com/watch?v=dSkvQBNT9NA) — 60 min.
-- [Chemical Kinetics extended one-shot](https://www.youtube.com/watch?v=WuARVOxfRNQ) — 150 min.
+- **Quick Revision (under 30 min): not sourced.** No verified complete-chapter rapid recap under the strict 30-minute maximum was found from the preferred Next Toppers source.
+- **Chapter One-Shot (60–90 min): not sourced.** The approved [Next Toppers / Tapur Ma'am full chapter one-shot](https://www.youtube.com/watch?v=dSkvQBNT9NA) is outside the required range at 2:34:52; the link is intentionally not included here because a verified video ID was not returned by the source audit.
+- **Focused Revision (15–20 min, optional): selected.** [Next Toppers — Collision Theory and Arrhenius Equation in 15 Min](https://www.youtube.com/watch?v=VmZXkdJeq2I), 15:38. This is a focused extension recap, not a complete chapter recap.
+- **Extended Chapter One-Shot (120–150 min, optional): not sourced.** The approved full chapter session is 154:52, 4:52 beyond the maximum.
+
+The former `eEcLOTEH1g4`, `dSkvQBNT9NA` and `WuARVOxfRNQ` embeds were removed because their channel, educator, publication date and/or runtimes were not adequately verified. Do not relax slot limits or insert unverified players to fill gaps.
 
 ## Diagrams and source integrity
+
+Both existing SVG assets were retained after checking the axes/curves, scientific labels, `viewBox` dimensions and N0ct theme variables. Neither contains hard-coded hex colours. The activation-energy graphic now belongs to the final JEE/NEET extension because activation energy is outside the governing CHSE BFC-PCMB 2024 theory list.
 
 - The concentration-time figure is an original schematic comparing zero- and first-order profiles; it is explanatory, not an official paper image.
 - The activation-energy figure is an original schematic comparing catalysed and uncatalysed energy pathways; it is not a reproduced publisher diagram.

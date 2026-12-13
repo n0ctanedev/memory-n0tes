@@ -102,15 +102,13 @@ $
 
 For a first-order plot, slope of $\ln[A]$ vs $t$ is $-k$; slope of $\log_{10}[A]$ vs $t$ is $-k/2.303$.
 
-## Entrance-syllabus extension — temperature dependence and pseudo-first-order reactions
+## Entrance and textbook extensions
 
 <Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
+  **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The following formulas are additional preparation. Arrhenius/activation-energy relations are included in JEE Main 2027 and NEET UG 2026; pseudo-first-order kinetics is retained as NCERT textbook context, not asserted as a named topic in those syllabus entries.
 </Aside>
 
-The CHSE rationalised Class XII Kinetics entry explicitly prescribes zero- and first-order integrated rate equations and half-life. Arrhenius/activation-energy/collision-theory and pseudo-first-order content is retained for entrance preparation where the target session syllabus includes it.
-
-### Pseudo-first-order reaction
+### NCERT textbook context — pseudo-first-order reaction
 
 When reactant B is in large excess and its concentration is effectively constant:
 
@@ -121,7 +119,7 @@ $
 
 The observed rate law then depends only on the concentration of the reactant whose concentration changes appreciably.
 
-### Arrhenius equation
+### JEE Main 2027 / NEET UG 2026 — Arrhenius equation
 
 <!-- formula-result -->
 $
