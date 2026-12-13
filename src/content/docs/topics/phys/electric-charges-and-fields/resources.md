@@ -70,8 +70,22 @@ The page contains **22 historical NEET/AIPMT question records** and **20 origina
 
 The PYQ selections span the current-syllabus themes of point charges and superposition, dipoles, fields and potential, Gauss's law, flux, conductors and charge sharing. Older AIPMT questions are retained only when the concept remains within the 2026 Unit 11 scope. Original Practice questions are independently authored and are not described as past-year or probable future questions.
 
-## Revision videos
+## Revision-video audit — 14 December 2026
 
-- [Electric Charges and Fields rapid revision](https://www.youtube.com/watch?v=nDUpKE0pWJE) — 26 min.
-- [Electric Charges and Fields — Next Toppers SWAHA](https://www.youtube.com/watch?v=BbI4MhU-BYc) — 69 min.
-- [Electric Charges and Fields one-shot](https://www.youtube.com/watch?v=oROKtbRr8R0) — 142 min.
+**Required — Quick Revision (under 30 min)**
+
+- [Electric Charges and Fields Class 12 in 25 Mins](https://www.youtube.com/watch?v=nDUpKE0pWJE) — Ravi Sir, verified official Next Toppers 12th Science channel; 25 min 37 sec (tab label rounded to 26 min). Published 15 January 2026. Used as the overview's Quick Revision.
+
+**Required — Chapter One-Shot (60–90 min)**
+
+- [Electric Charges and Field — Class 12th Physics Chapter 1 | SWAHA Series](https://www.youtube.com/watch?v=BbI4MhU-BYc) — Ravi Sir, verified official Next Toppers 12th Science channel; 1 h 9 min 16 sec (tab label rounded to 69 min). Published 19 July 2026. Full chapter session; used as the overview's Chapter One-Shot.
+
+**Optional — Focused Revision (15–20 min)**
+
+- No separate, verified 15–20-minute subtopic recap was identified in this pass.
+
+**Optional — Extended Chapter One-Shot (120–150 min)**
+
+- No video from the approved source/teacher whitelist was verified in the 120–150-minute range. The previous 142-minute Rakshak Sir Science candidate was removed because that channel is outside the project's approved source list; it is not counted as an eligible revision resource.
+
+The Next Toppers videos are CBSE/NCERT-labelled resources; their concept overlap does not change the CHSE syllabus boundary stated in the overview. The CHSE syllabus remains the authority for Board content.

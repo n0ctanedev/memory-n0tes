@@ -17,7 +17,7 @@ tags:
 
 # Electric Charges and Fields — Formula Sheet
 
-Use SI units unless stated otherwise. The CHSE core below follows the rationalised Class XII scope: electric charge and conservation, Coulomb's law, electric field due to a point charge, and field lines. Formulae for dipoles, continuous charge distributions and Gauss-law applications are separated as entrance-syllabus extensions.
+Use SI units unless stated otherwise. The CHSE core below follows the rationalised Class XII scope: electric charge and conservation, Coulomb's law, electric field due to a point charge, and field lines. Formulae for superposition, continuous charge distributions, dipoles, flux and Gauss-law applications are separated as JEE Main 2027 / NEET UG 2026 extensions. The Coulomb-in-a-medium relation is separately marked as additional textbook context.
 
 ## CHSE Board core
 
@@ -71,17 +71,9 @@ $
 ## Entrance-syllabus extensions
 
 <Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
+  **Outside CHSE Odisha Board syllabus:** The following sections contain JEE Main 2027 / NEET UG 2026 topics and separately labelled textbook context; they are not prescribed in the CHSE rationalised Class XII chapter scope.
 </Aside>
 
-### Coulomb force in a medium
-
-For a homogeneous medium with relative permittivity $K$:
-
-<!-- formula-result -->
-$
-\boxed{F_{\mathrm{medium}}=\frac{F_{\mathrm{vacuum}}}{K}}
-$
 
 ### Superposition and continuous charge distribution
 
@@ -202,4 +194,15 @@ Conducting surface in vacuum, immediately outside:
 <!-- formula-result -->
 $
 \boxed{E=\frac{|\sigma|}{\varepsilon_0}}
+$
+
+### Additional textbook context — Coulomb force in a medium
+
+### Coulomb force in a medium
+
+For a homogeneous medium with relative permittivity $K$:
+
+<!-- formula-result -->
+$
+\boxed{F_{\mathrm{medium}}=\frac{F_{\mathrm{vacuum}}}{K}}
 $
