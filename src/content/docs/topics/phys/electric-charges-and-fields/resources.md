@@ -48,6 +48,28 @@ The JEE Main page now separates publicly paper-verified April questions from Jan
 
 The included item is paraphrased rather than reproduced verbatim. The 2025(A) scan was checked directly at the printed question page; the official portal is linked for independent verification.
 
+## NEET UG syllabus, PYQ sources and bank composition
+
+### Current syllabus boundary
+
+- [NTA/NMC NEET UG 2026 syllabus notice](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest officially published syllabus checked for this refactor. Physics Unit 11, **Electrostatics**, includes charge/conservation, Coulomb's law and superposition, continuous charge distribution, electric field and field lines, dipole/torque, electric flux and the specified Gauss-law applications.
+- [Official 2026 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) — direct curriculum reference.
+- [NTA NEET documents and public notices](https://neet.nta.nic.in/documents/) — official examination notices, answer-key notices and examination records. The official NEET 2026 re-examination final-key notice is listed [here](https://neet.nta.nic.in/final-answer-keys-for-neet-ug-2026-re-examination/).
+- No official NEET UG 2027 syllabus was available in the NTA sources checked. Re-audit this page when NMC publishes the 2027 syllabus; do not infer its scope from coaching predictions.
+
+### PYQ discovery and cross-check archives
+
+- [NEETCoaching — Electric Charges and Fields PYQ archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/) — chapter-wise archive covering AIPMT/NEET records; used as a discovery and solution cross-check source.
+- [Parth Goyal — Electric Charges and Fields PYQs](https://parthgoyal.in/neet/pyq/physics/electric-charges-and-fields/) — additional question locator, including recent re-examination questions.
+- [VocoStudy — Electric Charges and Fields PYQs](https://www.vocostudy.com/neet/physics/electric-charges-and-fields/pyq) — chapter-wise question locator and worked-solution cross-check.
+- [PYQSide — Electric Charges and Fields](https://pyqside.com/pyq/neet/physics/electric-charges-and-fields) — older AIPMT/NEET question discovery archive.
+
+### Provenance split
+
+The page contains **22 historical NEET/AIPMT question records** and **20 original Practice questions**. Only the NEET UG 2026 Re-Examination conductor-cavity item is labelled as an NTA final-key-verified question in the page. The remaining historical items are explicitly marked as third-party paper records; their calculations have been independently recomputed. Do not treat a chapter-archive locator as an official NTA answer key.
+
+The PYQ selections span the current-syllabus themes of point charges and superposition, dipoles, fields and potential, Gauss's law, flux, conductors and charge sharing. Older AIPMT questions are retained only when the concept remains within the 2026 Unit 11 scope. Original Practice questions are independently authored and are not described as past-year or probable future questions.
+
 ## Revision videos
 
 - [Electric Charges and Fields rapid revision](https://www.youtube.com/watch?v=nDUpKE0pWJE) — 26 min.

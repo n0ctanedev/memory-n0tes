@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — NEET"
-description: "20 NEET-level questions on potential, conductors, dielectrics and capacitors, including three paraphrased 2024 PYQs."
+description: "29 NEET and AIPMT PYQs from 2014–2026 plus 20 multi-step practice MCQs on potential, dielectrics and capacitors."
 sidebar:
   label: "NEET"
   order: 8
@@ -10,295 +10,861 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — NEET
 
-This bank contains **3 paraphrased NEET UG 2024 PYQs** from booklet T3 and **17 original Practice questions**. The PYQ booklet identity and question numbering were checked against a hosted scan; their worked answers were cross-checked against Aakash solution material. This is not represented as an official NTA final-answer-key citation. The latest published syllabus checked for this refactor is NEET UG 2026; recheck when the 2027 syllabus is released.
+This bank contains **28 historical NEET/AIPMT questions** and **20 independently authored NEET-level Practice questions**. PYQ labels distinguish entries with NTA final-key confirmation from paper records found in third-party archives. Where NTA's final key was not available in the archive, the answer below is independently recomputed and is not described as an NTA-key-verified answer.
 
-## Verified NEET UG 2024 questions
+The syllabus boundary is the latest officially published NEET UG Physics syllabus checked for this refactor: **NEET UG 2026, Unit 11 — Electrostatics**. The 2027 syllabus was not available in the official source checked; re-audit when NMC/NTA publishes it.
 
-<Quiz id="epc-neet-2024-t3-q16" title="NEET UG 2024 · Booklet T3 · Physics Q16 · assertion–reason">
-A dipole has moment magnitude $4\times10^{-6}\ \mathrm{C\,m}$. At an axial point $2\ \mathrm m$ from its centre, the assertion states that the potential magnitude is $9\times10^3\ \mathrm V$. The reason states that the axial far-field potential is $V=\pm2kp/r^2$. Choose the correct statement.
+## Previous-year questions
 
-- [x] Assertion is true; reason is false.
-- [ ] Assertion is false; reason is true.
-- [ ] Both are true, and the reason explains the assertion.
-- [ ] Both are true, but the reason does not explain the assertion.
+<Quiz id="epc-neet-pyq-2026-reexam-q13" title="NEET UG Re-Examination 2026 · Q13">
+**Verified PYQ · NTA final-key record · energy share in a capacitor network**
+
+Three identical capacitors $P$, $Q$ and $S$, each of capacitance $C$, are connected to a battery of voltage $V$. Capacitors $P$ and $Q$ are in series in one branch; $S$ is alone in a parallel branch. If $U_P$ is the energy in $P$ and $U_T$ the total energy stored, find $U_P/U_T$.
+
+- [x] $1/6$
+- [ ] $2/3$
+- [ ] $1/3$
+- [ ] $1/2$
 
 ---
 
-For a distant axial point, $|V|=kp/r^2$, not $2kp/r^2$. Substituting $k=9\times10^9$, $p=4\times10^{-6}\ \mathrm{C\,m}$ and $r=2\ \mathrm m$:
+The series pair shares the battery voltage equally, so $V_P=V/2$ and $U_P=\frac12C(V/2)^2=CV^2/8$. The equivalent capacitance is $C/2+C=3C/2$, hence $U_T=\frac12(3C/2)V^2=3CV^2/4$. Therefore
+$
+\boxed{\frac{U_P}{U_T}=\frac16}.
+$
+Source: [Turron · NEET 2026 Re-Examination Q13](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
+</Quiz>
+
+<details class="entrance-question">
+<summary>NEET UG Re-Examination 2026 · Q19 — numerical response</summary>
+
+**Verified PYQ · NTA final-key record · work through a uniformly charged sphere**
+
+A unit positive charge is moved slowly from a point at distance $2R$ to a point at distance $3R$ from the centre of a uniformly charged sphere of radius $R$ and volume charge density $\rho$. If the magnitude of work is $\rho R^2/(n\varepsilon_0)$, find $n$.
+
+**Answer: $18$**
+
+Outside the sphere, its potential is that of a point charge $Q=4\pi R^3\rho/3$. Thus
+$
+|\Delta V|=\frac{Q}{4\pi\varepsilon_0}\left(\frac1{2R}-\frac1{3R}\right) \quad =\frac{\rho R^2}{18\varepsilon_0}.
+$
+For a unit charge, $|W|=|\Delta V|$, so $\boxed{n=18}$.
+
+Source: [Turron · NEET 2026 Re-Examination Q19](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
+</details>
+
+<Quiz id="epc-neet-pyq-2026-reexam-q25" title="NEET UG Re-Examination 2026 · Q25">
+**Verified PYQ · NTA final-key record · charge reaching an insulating sphere**
+
+A uniformly charged insulating sphere has radius $R$ and total charge $+Q$. A point charge $-q$ ($q\ll Q$), mass $m$, is released from rest at $3R$. Neglect gravity. Its speed when it reaches the sphere's surface is:
+
+- [ ] $\sqrt{\dfrac{Qq}{4\pi\varepsilon_0mR}}$
+- [ ] $\sqrt{\dfrac{3Qq}{4\pi\varepsilon_0mR}}$
+- [ ] $\sqrt{\dfrac{2Qq}{3\pi\varepsilon_0mR}}$
+- [x] $\sqrt{\dfrac{Qq}{3\pi\varepsilon_0mR}}$
+
+---
+
+Energy conservation gives
+$
+\frac12mv^2=kQq\left(\frac1R-\frac1{3R}\right) \quad =\frac{2kQq}{3R}.
+$
+Hence
+$
+v=\sqrt{\frac{4kQq}{3mR}} \quad =\boxed{\sqrt{\frac{Qq}{3\pi\varepsilon_0mR}}}.
+$
+Source: [Turron · NEET 2026 Re-Examination Q25](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
+</Quiz>
+
+<details class="entrance-question">
+<summary>NEET UG 2026 · energy loss on sharing a capacitor — numerical response</summary>
+
+**PYQ · third-party paper record · equal capacitors**
+
+A $200\,\mathrm{pF}$ capacitor is charged to $100\,\mathrm V$, disconnected from the source, and connected in parallel to an identical uncharged capacitor. Find the energy lost.
+
+**Answer: $5.0\times10^{-7}\,\mathrm J$**
+
+Initially,
+$
+U_i=\frac12CV^2 \quad =\frac12(200\times10^{-12})(100)^2 \quad =10^{-6}\,\mathrm J.
+$
+The final voltage is $V/2=50\,\mathrm V$ and the combined capacitance is $2C$:
+$
+U_f=\frac12(2C)(V/2)^2=\frac12U_i.
+$
+Thus $\boxed{\Delta U=5.0\times10^{-7}\,\mathrm J}$.
+
+Source: [NEET Master Academy · NEET 2026 capacitance PYQs](https://www.neetmaster.academy/neet-chapter-wise-pyqs/physics/electrostatic-potential-capacitance) · [Turron chapter archive](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance).
+</details>
+
+<Quiz id="epc-neet-pyq-2025-q2" title="NEET UG 2025 · Q2">
+**Verified PYQ · NTA final-key record · dipole energy change**
+
+An electric dipole of moment $5\times10^{-6}\,\mathrm{C\,m}$ is aligned with a uniform electric field of $4\times10^5\,\mathrm{N/C}$. It is rotated through $60^\circ$. The increase in potential energy is:
+
+- [ ] $1.2\,\mathrm J$
+- [ ] $1.5\,\mathrm J$
+- [ ] $0.8\,\mathrm J$
+- [x] $1.0\,\mathrm J$
+
+---
 
 $
-\begin{aligned}
-|V|&=\frac{9\times10^9\times4\times10^{-6}}{2^2}\\
-&=9\times10^3\ \mathrm V
-\end{aligned}
+\Delta U=-pE\cos60^\circ-(-pE) \quad =pE(1-\cos60^\circ) \quad =\frac12pE \quad =\boxed{1.0\,\mathrm J}.
 $
-
-The assertion is true and the stated reason is false.
+Source: [Turron · NEET 2025 Q2](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-2024-t3-q33" title="NEET UG 2024 · Booklet T3 · Physics Q33">
-A thin uniformly charged spherical shell has radius $3\ \mathrm{cm}$ and charge $1\ \mu\mathrm C$. Find the potential difference between its centre C and a point P on its surface.
+<Quiz id="epc-neet-pyq-2025-q42" title="NEET UG 2025 · Q42">
+**Verified PYQ · NTA final-key record · two dielectric slabs**
 
-- [ ] $3.0\times10^5\ \mathrm V$
-- [x] $0\ \mathrm V$
-- [ ] $-3.0\times10^5\ \mathrm V$
-- [ ] $6.0\times10^5\ \mathrm V$
+A parallel-plate capacitor has plate separation $d$. Two dielectric slabs of thicknesses $3d/8$ and $d/2$, with dielectric constants $K_1$ and $K_2$, are inserted in series; the remaining gap is air. The capacitance doubles. If $K_1=1.25K_2$, find $K_1$.
+
+- [ ] $1.60$
+- [ ] $1.33$
+- [x] $2.66$
+- [ ] $2.33$
 
 ---
 
-The electric field inside a uniformly charged thin spherical shell is zero, so its potential is constant throughout the interior and equals the surface potential. Therefore $V_C-V_P=0$. The potential itself is not zero; it is $kQ/R=3.0\times10^5\ \mathrm V$.
+The effective gap condition is
+$
+\frac18+\frac{3}{8K_1}+\frac{1}{2K_2}=\frac12.
+$
+Using $K_2=K_1/1.25=0.8K_1$:
+$
+\frac{3}{8K_1}+\frac{5}{8K_1}=\frac38 \Rightarrow \boxed{K_1=\frac83\approx2.66}.
+$
+Source: [Turron · NEET 2025 Q42](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-2024-t3-q40" title="NEET UG 2024 · Booklet T3 · Physics Q40">
-A parallel-plate capacitor remains connected to an ideal battery while its plates are moved closer. Consider the statements:
+<Quiz id="epc-neet-pyq-2024-q17" title="NEET UG 2024 · Q17">
+**PYQ · third-party paper record · assertion and reason on dipole potential**
 
-A: stored charge increases.  
-B: stored energy decreases.  
-C: capacitance increases.  
-D: $Q/V$ remains unchanged.  
-E: the product $QV$ increases.
+Assertion (A): At an axial point $2\,\mathrm m$ from a dipole of moment $4\times10^{-6}\,\mathrm{C\,m}$, the potential magnitude is $9\times10^3\,\mathrm V$.
 
-Which set is correct?
+Reason (R): The axial potential magnitude is $2kp/r^2$.
 
-- [ ] B, D and E only
-- [ ] A, B and C only
-- [ ] A, B and E only
-- [x] A, C and E only
+- [x] A is true but R is false.
+- [ ] A is false but R is true.
+- [ ] Both are true and R explains A.
+- [ ] Both are true but R does not explain A.
 
 ---
 
-The battery fixes $V$. Decreasing plate separation increases $C=\varepsilon_0A/d$. Therefore $Q=CV$ increases and $U=\frac12CV^2$ also increases, so B is false. Since $Q/V=C$, D is false. With $V$ fixed and $Q$ increased, $QV$ increases. Thus A, C and E are correct.
+For a short dipole on its axial line, $|V|=kp/r^2$, not $2kp/r^2$. Substitution gives
+$
+|V|=\frac{(9\times10^9)(4\times10^{-6})}{2^2} \quad =9\times10^3\,\mathrm V.
+$
+The assertion is true and the reason is false.
+
+Source: [Turron · NEET 2024 Q17](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). Its archive notes that the NTA final key was not available for this item; the answer is independently derived here.
 </Quiz>
 
-## Potential and potential energy — Practice
+<Quiz id="epc-neet-pyq-2024-q19" title="NEET UG 2024 · Q19">
+**PYQ · third-party paper record · symmetric capacitor bridge**
 
-<Quiz id="epc-neet-01" title="Potential at an axial dipole point">
-A short dipole of moment $p$ is observed at a distant point on its positive axial side. Its potential is:
+Two branches connect terminals A and B. Each branch contains two $2\,\mu\mathrm F$ capacitors in series. A fifth $2\,\mu\mathrm F$ capacitor connects the midpoints of the two branches. Find the equivalent capacitance between A and B.
 
-- [ ] $2kp/r^3$
-- [x] $kp/r^2$
-- [ ] $kp/r^3$
-- [ ] Zero
+- [ ] $0.5\,\mu\mathrm F$
+- [ ] $4\,\mu\mathrm F$
+- [x] $2\,\mu\mathrm F$
+- [ ] $1\,\mu\mathrm F$
 
 ---
 
-The short-dipole potential is $V=kp\cos\theta/r^2$. On the positive axis, $\theta=0$, so $V=kp/r^2$.
+The bridge capacitor has zero potential difference because the branches are identical. Each branch is $2$ capacitors in series, giving $1\,\mu\mathrm F$; the two branches are in parallel:
+$
+C_{\rm eq}=1+1=\boxed{2\,\mu\mathrm F}.
+$
+Source: [Turron · NEET 2024 capacitor network](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
 </Quiz>
 
-<Quiz id="epc-neet-02" title="Potential due to a negative point charge">
-The potential due to a charge $-q$ at distance $r$, with zero at infinity, is:
+<Quiz id="epc-neet-pyq-2024-q22" title="NEET UG 2024 · Q22">
+**PYQ · third-party paper record · charged spherical shell**
 
-- [ ] $+kq/r$
-- [x] $-kq/r$
-- [ ] $-kq/r^2$
-- [ ] Zero
+A thin spherical shell has radius $3\,\mathrm{cm}$ and charge $1\,\mu\mathrm C$. The potential difference between its centre C and a point P on its surface is:
+
+- [ ] $0.5\times10^5\,\mathrm V$
+- [x] $0$
+- [ ] $3\times10^5\,\mathrm V$
+- [ ] $1\times10^5\,\mathrm V$
 
 ---
 
-$V=k(-q)/r=-kq/r$.
+The potential inside a thin charged spherical shell is constant and equals the surface potential. Therefore $V_C-V_P=\boxed{0}$. The potential itself is $kQ/R=3\times10^5\,\mathrm V$.
+
+Source: [Turron · NEET 2024 Q22](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
 </Quiz>
 
-<Quiz id="epc-neet-03" title="Work and potential energy">
-A charge $+2\ \mu\mathrm C$ moves from $V_A=10\ \mathrm V$ to $V_B=40\ \mathrm V$. The change in potential energy is:
+<Quiz id="epc-neet-pyq-2024-q41" title="NEET UG 2024 · Q41">
+**PYQ · third-party paper record · battery-connected capacitor**
 
-- [ ] $-60\ \mu\mathrm J$
-- [x] $+60\ \mu\mathrm J$
-- [ ] $+30\ \mu\mathrm J$
-- [ ] Zero
+The plates of a parallel-plate capacitor remain connected to a battery while they are moved closer. Which statements are correct?
+
+I. Stored charge increases.  
+II. Stored energy decreases.  
+III. Capacitance increases.  
+IV. The ratio $Q/V$ remains unchanged.  
+V. The product $QV$ increases.
+
+- [ ] II, IV and V only
+- [ ] I, II and III only
+- [ ] I, II and V only
+- [x] I, III and V only
 
 ---
 
-$\Delta U=q(V_B-V_A)=2\ \mu\mathrm C\times30\ \mathrm V=+60\ \mu\mathrm J$.
+The battery fixes $V$, while $C=\varepsilon_0A/d$ increases as $d$ decreases. Thus $Q=CV$ increases, and $U=\frac12CV^2$ increases. Also $Q/V=C$ increases, so IV is false. Correct: **I, III and V**.
+
+Source: [Turron · NEET 2024 Q41](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
 </Quiz>
 
-<Quiz id="epc-neet-04" title="Equipotential surface">
-The electric field at a point on an equipotential surface is:
+<Quiz id="epc-neet-pyq-2023-q20" title="NEET UG 2023 · Q20">
+**Verified PYQ · NTA final-key record · equivalent capacitance**
 
-- [ ] Tangential to the surface
-- [x] Normal to the surface, or zero
-- [ ] Necessarily zero
-- [ ] At $45^\circ$ to the surface
+A $3\,\mu\mathrm F$ capacitor is in series with a parallel pair of two $3\,\mu\mathrm F$ capacitors. Find the equivalent capacitance.
+
+- [ ] $3\,\mu\mathrm F$
+- [ ] $6\,\mu\mathrm F$
+- [ ] $9\,\mu\mathrm F$
+- [x] $2\,\mu\mathrm F$
 
 ---
 
-The tangential component would do work for a small displacement along the surface. Since the potential does not change along it, the electric field has no tangential component.
+The parallel pair is $6\,\mu\mathrm F$. In series with $3\,\mu\mathrm F$:
+$
+C_{\rm eq}=\frac{3\times6}{3+6}=\boxed{2\,\mu\mathrm F}.
+$
+Source: [Turron · NEET 2023 Q20](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-## Conductors and dielectrics — Practice
+<Quiz id="epc-neet-pyq-2023-manipur-q46" title="NEET UG 2023 (Manipur) · Q46">
+**Verified PYQ · NTA final-key record · external field from surface potential**
 
-<Quiz id="epc-neet-05" title="Electrostatic equilibrium">
-For a conductor in electrostatic equilibrium, the electric field in its conducting material is:
+A conducting sphere of radius $R$ has surface potential $V$. At a point at distance $r>R$ from its centre, the electric-field magnitude is:
 
-- [x] Zero
-- [ ] Uniform and non-zero
-- [ ] Proportional to depth
-- [ ] Infinite
+- [x] $VR/r^2$
+- [ ] $V/r$
+- [ ] $rV/R^2$
+- [ ] $R^2V/r^3$
 
 ---
 
-Free charges redistribute until the internal electrostatic field vanishes.
+The charge is $Q=4\pi\varepsilon_0RV$. Outside, $E=kQ/r^2$, giving
+$
+\boxed{E=\frac{VR}{r^2}}.
+$
+Source: [Turron · NEET 2023 Manipur Q46](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-06" title="Field at a conducting surface">
-Immediately outside a smooth conductor in vacuum, the electric field magnitude is:
+<Quiz id="epc-neet-pyq-2023-q46" title="NEET UG 2023 · Q46">
+**Verified PYQ · NTA final-key record · potential due to a dipole**
 
-- [ ] $|\sigma|/(2\varepsilon_0)$
-- [x] $|\sigma|/\varepsilon_0$
-- [ ] $2|\sigma|/\varepsilon_0$
-- [ ] Zero
+A dipole has charges $-q$ and $+q$ at $x=-3\,\mathrm{cm}$ and $x=+3\,\mathrm{cm}$ respectively. Point P is on the same axis at $x=+5\,\mathrm{cm}$. If $K=1/(4\pi\varepsilon_0)$, express the potential at P in units of $10^2\,\mathrm V$.
+
+- [ ] $\dfrac58qK$
+- [ ] $\dfrac85qK$
+- [ ] $\dfrac83qK$
+- [x] $\dfrac38qK$
 
 ---
 
-The conductor boundary condition gives $E_{\mathrm{outside}}=|\sigma|/\varepsilon_0$. The half-value belongs to an infinite non-conducting sheet.
+Distances from P to the positive and negative charges are $2\,\mathrm{cm}$ and $8\,\mathrm{cm}$. Hence
+$
+V=Kq\left(\frac1{0.02}-\frac1{0.08}\right) \quad =37.5Kq \quad =10^2\left(\frac38qK\right).
+$
+The requested coefficient is $\boxed{\frac38qK}$.
+
+Source: [Turron · NEET 2023 Q46](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-07" title="Relative permittivity">
-The relative permittivity of a medium is defined as:
+<Quiz id="epc-neet-pyq-2022-q25" title="NEET UG 2022 · Q25">
+**Verified PYQ · NTA final-key record · equipotential surface**
 
-- [ ] $\varepsilon_0/\varepsilon$
-- [x] $\varepsilon/\varepsilon_0$
-- [ ] $\varepsilon+\varepsilon_0$
-- [ ] $\varepsilon\varepsilon_0$
+The angle between electric field lines and an equipotential surface is:
+
+- [x] $90^\circ$
+- [ ] $180^\circ$
+- [ ] $0^\circ$
+- [ ] $45^\circ$
 
 ---
 
-By definition, $K=\varepsilon/\varepsilon_0$.
+The electric field has no tangential component along an equipotential surface, so it is perpendicular to the surface.
+
+Source: [Turron · NEET 2022 Q25](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-08" title="Polarisation of a dielectric">
-The bound surface charges on a dielectric arise due to:
+<Quiz id="epc-neet-pyq-2022-q35" title="NEET UG 2022 · Q35">
+**Verified PYQ · NTA final-key record · potentials of charged conducting spheres**
 
-- [ ] Complete electron transfer through the dielectric
-- [x] Polarisation of bound charges
-- [ ] Nuclear fission
-- [ ] A change in free-space permittivity
+Two hollow conducting spheres of radii $R_1$ and $R_2$, with $R_1\gg R_2$, carry equal charges. Their potentials are:
+
+- [ ] Equal
+- [ ] Dependent on material
+- [ ] Greater on the bigger sphere
+- [x] Greater on the smaller sphere
 
 ---
 
-An external field displaces bound positive and negative charge centres slightly, producing polarisation and bound charges.
+For a charged conducting sphere $V=kQ/R$. With equal $Q$, potential is inversely proportional to radius; the smaller sphere has greater potential.
+
+Source: [Turron · NEET 2022 Q35](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-## Capacitors — Practice
+<Quiz id="epc-neet-pyq-2022-q36" title="NEET UG 2022 · Q36">
+**Verified PYQ · NTA final-key record · energy after charge sharing**
 
-<Quiz id="epc-neet-09" title="Capacitance calculation">
-A capacitor stores $60\ \mu\mathrm C$ at $12\ \mathrm V$. Its capacitance is:
+A $900\,\mathrm{pF}$ capacitor is charged to $100\,\mathrm V$, disconnected from the battery and connected to an identical uncharged capacitor. The final energy stored in the two-capacitor system is:
 
-- [ ] $0.2\ \mu\mathrm F$
-- [ ] $2\ \mu\mathrm F$
-- [x] $5\ \mu\mathrm F$
-- [ ] $72\ \mu\mathrm F$
+- [x] $2.25\times10^{-6}\,\mathrm J$
+- [ ] $1.5\times10^{-6}\,\mathrm J$
+- [ ] $4.5\times10^{-6}\,\mathrm J$
+- [ ] $3.25\times10^{-6}\,\mathrm J$
 
 ---
 
-$C=Q/V=60/12=5\ \mu\mathrm F$.
+Charge is shared equally, so the final voltage is $50\,\mathrm V$ and total capacitance is $1800\,\mathrm{pF}$:
+$
+U_f=\frac12(1800\times10^{-12})(50)^2 \quad =\boxed{2.25\times10^{-6}\,\mathrm J}.
+$
+Source: [Turron · NEET 2022 Q36](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-10" title="Series combination">
-Two capacitors of $4\ \mu\mathrm F$ and $12\ \mu\mathrm F$ are connected in series. The equivalent capacitance is:
+<Quiz id="epc-neet-pyq-2021-q16" title="NEET UG 2021 · Q16">
+**Verified PYQ · NTA final-key record · connected conducting spheres**
 
-- [ ] $16\ \mu\mathrm F$
-- [x] $3\ \mu\mathrm F$
-- [ ] $8\ \mu\mathrm F$
-- [ ] $48\ \mu\mathrm F$
+Two charged spherical conductors of radii $R_1$ and $R_2$ are connected by a wire. The ratio of their surface charge densities is:
+
+- [x] $\dfrac{R_2}{R_1}$
+- [ ] $\sqrt{R_1R_2}$
+- [ ] $\dfrac{R_1^2}{R_2^2}$
+- [ ] $\dfrac{R_1}{R_2}$
 
 ---
 
-$C_{\mathrm{eq}}=C_1C_2/(C_1+C_2)=48/16=3\ \mu\mathrm F$.
+At equilibrium their potentials are equal, so $Q_1/R_1=Q_2/R_2$. Since $\sigma=Q/(4\pi R^2)$,
+$
+\frac{\sigma_1}{\sigma_2} \quad =\frac{Q_1}{Q_2}\frac{R_2^2}{R_1^2} \quad =\boxed{\frac{R_2}{R_1}}.
+$
+Source: [Turron · NEET 2021 Q16](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-11" title="Parallel combination">
-Capacitors of $2\ \mu\mathrm F$ and $8\ \mu\mathrm F$ are connected in parallel. The equivalent capacitance is:
+<Quiz id="epc-neet-pyq-2021-q21" title="NEET UG 2021 · Q21">
+**Verified PYQ · NTA final-key record · capacitor energy in terms of field**
 
-- [ ] $4\ \mu\mathrm F$
-- [ ] $6\ \mu\mathrm F$
-- [x] $10\ \mu\mathrm F$
-- [ ] $16\ \mu\mathrm F$
+A parallel-plate capacitor has plate area $A$, separation $d$ and uniform electric field $E$. The stored energy is:
+
+- [ ] $\varepsilon_0EAd$
+- [x] $\dfrac12\varepsilon_0E^2Ad$
+- [ ] $\dfrac{\varepsilon_0E^2Ad}{1}$
+- [ ] $\dfrac12\varepsilon_0E^2$
 
 ---
 
-$C_{\mathrm{eq}}=2+8=10\ \mu\mathrm F$.
+Energy density is $u=\frac12\varepsilon_0E^2$ and the field volume is $Ad$. Thus
+$
+\boxed{U=\frac12\varepsilon_0E^2Ad}.
+$
+Source: [Turron · NEET 2021 Q21](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-12" title="Energy at fixed voltage">
-A capacitor remains connected to a battery while its capacitance increases. Its stored energy:
+<Quiz id="epc-neet-pyq-2021-q42" title="NEET UG 2021 · Q42">
+**Verified PYQ · NTA final-key record · potential of a merged drop**
 
-- [ ] Decreases
-- [x] Increases
-- [ ] Remains fixed
-- [ ] Becomes zero
+Twenty-seven identical drops are each at potential $220\,\mathrm V$. They combine into one larger spherical drop. The potential of the resulting drop is:
+
+- [ ] $1320\,\mathrm V$
+- [ ] $1520\,\mathrm V$
+- [x] $1980\,\mathrm V$
+- [ ] $660\,\mathrm V$
 
 ---
 
-The voltage remains fixed and $U=\frac12CV^2$, so energy increases with capacitance.
+Charge becomes $27q$ and radius becomes $27^{1/3}r=3r$. Since $V=kQ/R$,
+$
+V'=\frac{27}{3}V=9(220)=\boxed{1980\,\mathrm V}.
+$
+Source: [Turron · NEET 2021 Q42](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance) · NTA final answer key.
 </Quiz>
 
-<Quiz id="epc-neet-13" title="Energy at fixed charge">
-A charged capacitor is disconnected from the battery. If its capacitance decreases to half, its energy:
+<Quiz id="epc-neet-pyq-2020-q95" title="NEET UG 2020 · Q95">
+**PYQ · third-party paper record · constant potential**
 
-- [ ] Decreases to half
-- [ ] Remains the same
+In a region of space the electric potential is $5\,\mathrm V$ throughout. The magnitude of the electric field is:
+
+- [ ] $0.5\,\mathrm{N/C}$
+- [ ] $1\,\mathrm{N/C}$
+- [ ] $5\,\mathrm{N/C}$
+- [x] $0$
+
+---
+
+The electric field is the negative potential gradient. A constant potential has zero gradient, so $\boxed{E=0}$.
+
+Source: [Turron · NEET 2020 Q95](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this item.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2020-q113" title="NEET UG 2020 · Q113">
+**PYQ · third-party paper record · NEET UG 2026 (3 May, cancelled paper) · energy lost on capacitor connection**
+
+An air-filled parallel-plate capacitor has capacitance $6\,\mu\mathrm F$. After a dielectric is inserted completely, its capacitance becomes $30\,\mu\mathrm F$. Find the permittivity of the medium. Take $\varepsilon_0=8.85\times10^{-12}\,\mathrm{F/m}$.
+
+- [ ] $1.77\times10^{-12}\,\mathrm{F/m}$
+- [x] $4.4\times10^{-11}\,\mathrm{F/m}$
+- [ ] $5.0\,\mathrm{F/m}$
+- [ ] $4.4\times10^{-13}\,\mathrm{F/m}$
+
+---
+
+$K=C/C_0=30/6=5$, so
+$
+\varepsilon=K\varepsilon_0=5(8.85\times10^{-12}) \quad =\boxed{4.425\times10^{-11}\,\mathrm{F/m}}.
+$
+Source: [Turron · NEET 2020 Q113](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this item.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2019-odisha-q14" title="NEET UG 2019 Odisha · Q14">
+**PYQ · third-party paper record · energy loss on sharing capacitors**
+
+Two identical capacitors are connected so that one is first charged to voltage $V$; the source is disconnected, then the charged capacitor is connected in parallel to the identical uncharged capacitor. The percentage loss of stored energy is:
+
+- [ ] $25\%$
+- [ ] $75\%$
+- [ ] $0\%$
+- [x] $50\%$
+
+---
+
+Initial energy is $\frac12CV^2$. After sharing, the common voltage is $V/2$ and the combined capacitance is $2C$:
+$
+U_f=\frac12(2C)(V/2)^2=\frac14CV^2.
+$
+Half the initial energy is lost, so $\boxed{50\%}$.
+
+Source: [Turron · NEET 2019 Odisha Q14](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this item.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2018-q5" title="NEET UG 2018 · Q5">
+**PYQ · third-party paper record · isolated capacitor force**
+
+The electrostatic force between the plates of an isolated parallel-plate capacitor with fixed charge $Q$ and plate area $A$ is:
+
+- [x] Independent of plate separation.
+- [ ] Directly proportional to separation.
+- [ ] Proportional to the square root of separation.
+- [ ] Inversely proportional to separation.
+
+---
+
+With charge fixed, the surface charge density is $\sigma=Q/A$. The field due to the opposite plate acting on one plate is $\sigma/(2\varepsilon_0)$, so
+$
+F=\frac{Q}{A}\frac{Q}{2\varepsilon_0A}A \quad =\boxed{\frac{Q^2}{2\varepsilon_0A}},
+$
+which does not depend on $d$.
+
+Source: [Turron · NEET 2018 Q5](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this item.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2017-q16" title="NEET UG 2017 · Q16">
+**PYQ · third-party paper record · work across equipotentials**
+
+In four different diagrams, a positive charge is moved from point A on a $10\,\mathrm V$ equipotential to point B on a $40\,\mathrm V$ equipotential. The work required by an external agent in a slow move is:
+
+- [ ] Maximum in figure (a)
+- [x] The same in all four cases
+- [ ] Minimum in figure (c)
+- [ ] Maximum in figure (d)
+
+---
+
+The external work in a slow move depends only on endpoint potentials:
+$
+W_{\rm ext}=q(V_B-V_A)=30q.
+$
+The path and shape of the equipotentials do not change it.
+
+Source: [Turron · NEET 2017 Q16](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this item.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2016-phase1-q22" title="NEET UG 2016 Phase I · Q22">
+**PYQ · third-party paper record · energy dissipated during capacitor connection**
+
+A $2\,\mu\mathrm F$ capacitor is charged by a battery to potential $V$, disconnected, and then connected in parallel to an initially uncharged $8\,\mu\mathrm F$ capacitor. The percentage of initial stored energy dissipated is:
+
+- [ ] $75\%$
+- [x] $80\%$
+- [ ] $0\%$
+- [ ] $20\%$
+
+---
+
+Initial charge is $Q=2V$ in $\mu\mathrm C$. The common final voltage is $V_f=Q/(2+8)=V/5$. The initial energy is $\frac12(2)V^2=V^2$ in $\mu\mathrm J$; the final energy is
+$
+U_f=\frac12(10)(V/5)^2=0.2V^2.
+$
+Thus the lost fraction is $0.8$, giving $\boxed{80\%}$.
+
+Source: [Turron · NEET 2016 Phase I Q22](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2015-q29" title="AIPMT 2015 · Q29">
+**PYQ · third-party paper record · dielectric in an isolated capacitor**
+
+An air capacitor of capacitance $C$ is charged to voltage $V$ and disconnected from the battery. A dielectric of constant $K$ completely fills the gap. Which statement is incorrect?
+
+- [ ] The potential difference decreases by a factor $K$.
+- [ ] The stored energy decreases by a factor $K$.
+- [ ] The change in energy is $\frac12CV^2(1/K-1)$.
+- [x] The charge on the capacitor is not conserved.
+
+---
+
+The capacitor is isolated, so its charge remains fixed. Capacitance becomes $KC$, voltage becomes $V/K$, and energy becomes $U_i/K$. Hence the first three statements are correct; the fourth is false.
+
+Source: [Turron · AIPMT 2015 Q29](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2015-retest-q5" title="AIPMT 2015 Re-Test · Q5">
+**PYQ · third-party paper record · field from a potential function**
+
+In a region, $V(x,y,z)=6xy-y+2yz$ volts. The electric field at $(1,1,0)$ is:
+
+- [ ] $-(6\hat i+9\hat j+\hat k)\,\mathrm{N/C}$
+- [ ] $-(3\hat i+5\hat j+3\hat k)\,\mathrm{N/C}$
+- [x] $-(6\hat i+5\hat j+2\hat k)\,\mathrm{N/C}$
+- [ ] $-(2\hat i+3\hat j+\hat k)\,\mathrm{N/C}$
+
+---
+
+$
+\nabla V=(6y)\hat i+(6x-1+2z)\hat j+(2y)\hat k.
+$
+At $(1,1,0)$, $\nabla V=6\hat i+5\hat j+2\hat k$, so
+$
+\boxed{\vec E=-6\hat i-5\hat j-2\hat k\ \mathrm{N/C}}.
+$
+Source: [Turron · AIPMT 2015 Re-Test Q5](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2014-q35" title="AIPMT 2014 · Q35">
+**PYQ · third-party paper record · force from a three-dimensional potential**
+
+The potential is $V(x,y,z)=6x-8xy-8y+6yz$ volts. Find the magnitude of the force on a $2\,\mathrm C$ charge at $(1,1,1)$.
+
+- [ ] $6\sqrt5\,\mathrm N$
+- [ ] $30\,\mathrm N$
+- [ ] $24\,\mathrm N$
+- [x] $4\sqrt{35}\,\mathrm N$
+
+---
+
+$
+\nabla V=(6-8y)\hat i+(-8x-8+6z)\hat j+6y\hat k.
+$
+At $(1,1,1)$, $\vec E=-\nabla V=2\hat i+10\hat j-6\hat k$. Thus
+$
+|\vec F|=2\sqrt{2^2+10^2+(-6)^2} \quad =\boxed{4\sqrt{35}\,\mathrm N}.
+$
+Source: [Turron · AIPMT 2014 Q35](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
+</Quiz>
+
+<Quiz id="epc-neet-pyq-2014-q39" title="AIPMT 2014 · Q39">
+**PYQ · third-party paper record · potential and field at a conductor's centre**
+
+A conducting sphere of radius $R$ carries charge $Q$. Its electric potential and electric field at the centre are respectively:
+
+- [ ] $0$ and $Q/(4\pi\varepsilon_0R^2)$
+- [x] $Q/(4\pi\varepsilon_0R)$ and $0$
+- [ ] $Q/(4\pi\varepsilon_0R)$ and $Q/(4\pi\varepsilon_0R^2)$
+- [ ] Both zero
+
+---
+
+Potential is constant throughout the conducting material and equals the surface value $kQ/R$. The field inside the conductor is zero. Therefore
+$
+\boxed{\left(V,E\right)=\left(\frac{Q}{4\pi\varepsilon_0R},0\right)}.
+$
+Source: [Turron · AIPMT 2014 Q39](https://www.turron.in/neet/pyq/physics/electrostatic-potential-and-capacitance). The archive does not claim NTA final-key verification for this question.
+</Quiz>
+
+## Original NEET-level Practice
+
+<Quiz id="epc-neet-01" title="Potential from a two-charge configuration">
+Charges $+4q$ and $-q$ are fixed at $x=0$ and $x=3a$. The electric potential at the point $x=a$ is:
+
+- [ ] $0$
+- [ ] $2kq/a$
+- [x] $7kq/(2a)$
+- [ ] $4kq/a$
+
+---
+
+$
+V=k\left(\frac{4q}{a}-\frac{q}{2a}\right) \quad =\frac{7kq}{2a}.
+$
+</Quiz>
+
+<Quiz id="epc-neet-02" title="Potential equality and zero field">
+Two identical positive point charges are at $x=-a$ and $x=+a$. At the origin:
+
+- [x] Potential is positive and field is zero.
+- [ ] Potential is zero and field is positive.
+- [ ] Both potential and field are zero.
+- [ ] Potential is positive and field points along $+x$.
+
+---
+
+Scalar potentials add: $V=2kq/a>0$. The field vectors have equal magnitudes and opposite directions, so $\vec E=0$.
+</Quiz>
+
+<Quiz id="epc-neet-03" title="Electric field from a spatial potential">
+In a region, $V(x)=12-4x+2x^2$ in SI units. The electric-field component at $x=1\,\mathrm m$ is:
+
+- [ ] $+8\,\mathrm{N/C}$
+- [x] $0$
+- [ ] $-4\,\mathrm{N/C}$
+- [ ] $-8\,\mathrm{N/C}$
+
+---
+
+$E_x=-dV/dx=4-4x$. At $x=1$, $E_x=\boxed{0}$.
+</Quiz>
+
+<Quiz id="epc-neet-04" title="Work in a non-uniform electric field">
+A charge $+2\,\mu\mathrm C$ moves from $x=0$ to $x=2\,\mathrm m$ in a field $E_x=3x^2\,\mathrm{N/C}$. The work done by the electric field is:
+
+- [ ] $4\,\mu\mathrm J$
+- [ ] $8\,\mu\mathrm J$
+- [x] $16\,\mu\mathrm J$
+- [ ] $24\,\mu\mathrm J$
+
+---
+
+$
+W=q\int_0^2E_x\,dx \quad =2\times10^{-6}\left[x^3\right]_0^2 \quad =\boxed{16\,\mu\mathrm J}.
+$
+</Quiz>
+
+<Quiz id="epc-neet-05" title="Potential energy of three collinear charges">
+Charges $+q$, $+q$ and $-q$ are placed at $x=0$, $x=a$ and $x=2a$. The total electrostatic potential energy is:
+
+- [ ] $0$
+- [x] $-kq^2/(2a)$
+- [ ] $+kq^2/(2a)$
+- [ ] $-2kq^2/a$
+
+---
+
+$
+U=kq^2\left(\frac1a-\frac1{2a}-\frac1a\right) \quad =\boxed{-\frac{kq^2}{2a}}.
+$
+</Quiz>
+
+<Quiz id="epc-neet-06" title="Dipole rotation from an arbitrary orientation">
+A dipole of moment $p$ is rotated slowly from $30^\circ$ to $120^\circ$ in a uniform field $E$. The external work is:
+
+- [ ] $0$
+- [ ] $pE/2$
+- [x] $(1+\sqrt3)pE/2$
+- [ ] $(\sqrt3-1)pE/2$
+
+---
+
+$
+W_{\rm ext}=\Delta U \quad =pE(\cos30^\circ-\cos120^\circ) \quad =\boxed{\frac{1+\sqrt3}{2}pE}.
+$
+</Quiz>
+
+<Quiz id="epc-neet-07" title="Equipotential motion and non-zero field">
+A particle moves along a curved equipotential surface in a region where the electric field is non-zero. Which statement is correct?
+
+- [x] Work by the electrostatic field is zero.
+- [ ] The electric field must be zero everywhere.
+- [ ] The particle's speed must remain constant.
+- [ ] The path must be a straight line.
+
+---
+
+The field is normal to an equipotential surface; a displacement along it has zero dot product with $\vec E$, so the work is zero even when $E\ne0$.
+</Quiz>
+
+<Quiz id="epc-neet-08" title="Connected isolated spheres">
+Two conducting spheres of radii $R$ and $2R$ are connected by a wire and isolated from all other conductors. The ratio of their final charges $Q_R:Q_{2R}$ is:
+
+- [ ] $1:4$
+- [x] $1:2$
+- [ ] $2:1$
+- [ ] $1:1$
+
+---
+
+Their potentials are equal: $kQ_R/R=kQ_{2R}/(2R)$, hence $Q_R:Q_{2R}=\boxed{1:2}$.
+</Quiz>
+
+<Quiz id="epc-neet-09" title="Conducting sphere with a cavity">
+A point charge $q$ is placed at the centre of an empty spherical cavity inside an isolated neutral conducting sphere. The net charge on the inner and outer surfaces is:
+
+- [x] $-q$ and $+q$
+- [ ] $+q$ and $-q$
+- [ ] $0$ and $0$
+- [ ] $-q$ and $0$
+
+---
+
+The conductor's material must have zero field. A Gaussian surface inside the conductor encloses net charge zero, so the cavity surface has induced charge $-q$. Charge conservation leaves $+q$ on the outer surface.
+</Quiz>
+
+<Quiz id="epc-neet-10" title="Dielectric slab inserted into an isolated capacitor">
+An isolated capacitor has capacitance $C$ and charge $Q$. A dielectric of constant $K=3$ fills half the plate area and the full gap, with the remaining half left as air. The new capacitance is:
+
+- [ ] $C/2$
+- [x] $2C$
+- [ ] $3C$
+- [ ] $4C$
+
+---
+
+The two area regions are in parallel: $C'=(K+1)C/2=2C$.
+</Quiz>
+
+<Quiz id="epc-neet-11" title="Dielectric slab across half the gap">
+A dielectric of constant $K=5$ fills half the separation of a parallel-plate capacitor over the full plate area. The ratio $C'/C_0$ is:
+
+- [ ] $5/2$
+- [x] $5/3$
+- [ ] $3$
+- [ ] $3/2$
+
+---
+
+The air and dielectric layers are in series:
+$
+\frac{C'}{C_0}=\frac{2K}{K+1}=\boxed{\frac53}.
+$
+</Quiz>
+
+<Quiz id="epc-neet-12" title="Capacitor energy when voltage is fixed">
+A capacitor remains connected to an ideal battery. Its plate separation is reduced to half. The ratio of final to initial stored energy is:
+
+- [ ] $1/2$
+- [ ] $1$
+- [x] $2$
+- [ ] $4$
+
+---
+
+At fixed voltage, $C\propto1/d$ and $U=\frac12CV^2$. Halving $d$ doubles $C$ and energy.
+</Quiz>
+
+<Quiz id="epc-neet-13" title="Capacitor energy when charge is fixed">
+A charged capacitor is disconnected from its battery and its plate separation is doubled. Neglect fringing. Its stored energy:
+
+- [ ] Becomes half
+- [ ] Remains unchanged
 - [x] Doubles
 - [ ] Becomes four times
 
 ---
 
-With $Q$ fixed, $U=Q^2/(2C)$. Halving $C$ doubles the energy.
+For an isolated ideal parallel-plate capacitor, $Q$ and $A$ stay fixed; $U=Q^2/(2C)$ and $C=\varepsilon_0A/d$. Thus doubling $d$ doubles $U$.
 </Quiz>
 
-<Quiz id="epc-neet-14" title="Dielectric fully inserted">
-A dielectric of relative permittivity $K=4$ completely fills a capacitor gap. The new capacitance is:
+<Quiz id="epc-neet-14" title="Charge sharing among unequal capacitors">
+A capacitor $C$ charged to voltage $V$ is connected in parallel, like-plate to like-plate, to an uncharged capacitor $3C$. The common final voltage is:
 
-- [ ] $C_0/4$
-- [ ] $2C_0$
-- [x] $4C_0$
-- [ ] $16C_0$
+- [ ] $V/2$
+- [ ] $V/3$
+- [x] $V/4$
+- [ ] $3V/4$
 
 ---
 
-A completely filling dielectric multiplies capacitance by $K$, hence $C=4C_0$.
+Charge conservation gives $CV=(C+3C)V_f$, so $V_f=\boxed{V/4}$.
 </Quiz>
 
-<Quiz id="epc-neet-15" title="Parallel-plate spacing">
-The plate separation of a parallel-plate capacitor is doubled, with area unchanged. Its capacitance:
+<Quiz id="epc-neet-15" title="Energy lost when an isolated capacitor is doubled">
+A charged capacitor is connected in parallel to an identical uncharged capacitor. The fraction of initial electrostatic energy lost is:
 
-- [ ] Doubles
-- [x] Halves
-- [ ] Becomes four times
-- [ ] Remains unchanged
+- [ ] $1/4$
+- [x] $1/2$
+- [ ] $3/4$
+- [ ] $1$
 
 ---
 
-$C=\varepsilon_0A/d$, so doubling $d$ halves $C$.
+The final capacitance is $2C$ and voltage becomes $V/2$. Thus $U_f=U_i/2$, so half is dissipated.
 </Quiz>
 
-<Quiz id="epc-neet-16" title="Capacitor energy formula">
-Which is the correct expression for energy stored in a capacitor?
+<Quiz id="epc-neet-16" title="Equivalent capacitance of a symmetric bridge">
+Four equal capacitors $C$ form the four edges of a square. Terminals are connected across one diagonal. The equivalent capacitance is:
 
-- [ ] $CV^2$
-- [x] $\frac12CV^2$
-- [ ] $2CV^2$
-- [ ] $C^2V/2$
+- [ ] $C/2$
+- [x] $C$
+- [ ] $2C$
+- [ ] $4C$
 
 ---
 
-The equivalent forms are $U=\frac12CV^2=\frac12QV=Q^2/(2C)$.
+The two paths each contain two capacitors in series, giving $C/2$ per path. These paths are in parallel, so $C_{\rm eq}=C$.
 </Quiz>
 
-<Quiz id="epc-neet-17" title="Series charge relation">
-In a series combination of ideal capacitors, the magnitude of charge on each capacitor is:
+<Quiz id="epc-neet-17" title="Spherical conductor: potential inside and outside">
+A conducting sphere of radius $R$ carries charge $Q$. At $r=R/2$ and $r=2R$, its potentials are respectively:
 
-- [x] Equal
-- [ ] Proportional to its capacitance
-- [ ] Inversely proportional to capacitance
-- [ ] Always zero
+- [x] $kQ/R,\ kQ/(2R)$
+- [ ] $2kQ/R,\ kQ/(2R)$
+- [ ] $kQ/(2R),\ kQ/R$
+- [ ] $0,\ kQ/(2R)$
 
 ---
 
-The series path has a common charge magnitude on each capacitor. Voltage division, not charge division, is inverse to capacitance.
+Potential is constant inside a conductor and equals $kQ/R$. Outside, $V=kQ/r$, so at $2R$ it is $kQ/(2R)$.
+</Quiz>
+
+<Quiz id="epc-neet-18" title="Energy density in a dielectric">
+A uniform field $E$ exists in a linear dielectric of permittivity $K\varepsilon_0$. Its electrostatic energy density is:
+
+- [ ] $\varepsilon_0E^2$
+- [x] $\frac12K\varepsilon_0E^2$
+- [ ] $\frac12\varepsilon_0E$
+- [ ] $K\varepsilon_0/E^2$
+
+---
+
+For a linear dielectric, $u=\frac12\varepsilon E^2=\boxed{\frac12K\varepsilon_0E^2}$.
+</Quiz>
+
+<Quiz id="epc-neet-19" title="Potential from a given field">
+In a region, $\vec E=(6x\hat i+4y\hat j)\,\mathrm{N/C}$. If $V(0,0)=10\,\mathrm V$, then $V(1,1)$ is:
+
+- [ ] $0\,\mathrm V$
+- [ ] $2\,\mathrm V$
+- [x] $5\,\mathrm V$
+- [ ] $15\,\mathrm V$
+
+---
+
+Since $\vec E=-\nabla V$, $V=10-3x^2-2y^2$. At $(1,1)$, $V=\boxed{5\,\mathrm V}$.
+</Quiz>
+
+<Quiz id="epc-neet-20" title="Potential at the centre of a charged arc">
+A uniformly charged semicircular wire of radius $R$ carries total charge $Q$. Its potential at the centre is:
+
+- [ ] $kQ/(2R)$
+- [x] $kQ/R$
+- [ ] $2kQ/R$
+- [ ] Zero
+
+---
+
+Every element is at distance $R$ from the centre, so $V=\int k\,dq/R=\boxed{kQ/R}$.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-The three 2024 booklet T3 questions are paraphrased PYQs; the remaining 17 items are Practice. Native quiz results are not a percentile or rank estimate.
+This bank preserves original NEET response formats and separates sourced PYQs from original Practice. Some older paper identities and answers are third-party-record based because the NTA final key for those years was not present in the consulted source archives; those items are not represented as NTA-key verified.
