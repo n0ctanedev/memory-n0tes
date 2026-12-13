@@ -47,9 +47,9 @@ The Main bank contains **20 distinct paper questions**. There are no publisher-s
 
 NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
-## JEE Advanced — 24 question stems
+## JEE Advanced — 28 question stems
 
-The Advanced page contains **24 distinct JEE Advanced question stems**. Shared-stem subparts are counted once (2024 Paper 2 Q16–Q17 and 2021 Paper 2 Q11–Q12). The selected pool covers definite integration, integral-defined functions, greatest-integer integration, repeated integration, inverse-function integral identities and limit-of-sum techniques. Area Under Curves and unrelated Limits/Continuity questions are kept out of this chapter page. No publisher-sample or independently authored fillers are used.
+The Advanced page contains **28 distinct JEE Advanced question stems**. Shared-stem subparts are counted once (2024 Paper 2 Q16–Q17 and 2021 Paper 2 Q11–Q12). The selected pool covers definite integration, integral-defined functions, greatest-integer integration, repeated integration, inverse-function integral identities and limit-of-sum techniques. Area Under Curves and unrelated Limits/Continuity questions are kept out of this chapter page. No publisher-sample or independently authored fillers are used.
 
 | Paper | Questions retained |
 |---|---|
