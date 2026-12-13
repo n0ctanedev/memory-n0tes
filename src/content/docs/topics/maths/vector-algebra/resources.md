@@ -53,9 +53,9 @@ The JEE Main bank contains **29 third-party paper records** from 2024–2026, wi
 
 ## Revision videos
 
-- **Required rapid recap:** [Vectors Class 12 RAPID REVISION](https://www.youtube.com/watch?v=Q31dVHCp404) — Kuldeep Sir, official Next Toppers 12th Science; approximately 18 minutes. Complete compressed chapter recap.
+- **Required rapid recap:** [Vectors Class 12 RAPID REVISION](https://www.youtube.com/watch?v=Q31dVHCp404) — Kuldeep Sir, official Next Toppers 12th Science; approximately 18 minutes. Complete compressed chapter recap. Publication date: not listed.
 - **Required full one-shot (60–90 min):** not yet sourced. No verified video in this runtime band by the currently approved Mathematics teachers/channels was identified for this release.
 - **Optional focused micro-revision (15–20 min):** not yet sourced. The 18-minute resource above is chapter-wide, not a focused subtopic lesson.
-- **Optional extended one-shot:** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session.
+- **Optional extended chapter one-shot (120–150 min):** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session. Publication date: not listed.
 
 The former PW JEE English session is approximately 282 minutes, so it does not meet the required 60–90-minute slot or the optional 120–150-minute extended slot and is not presented as a qualifying revision resource.

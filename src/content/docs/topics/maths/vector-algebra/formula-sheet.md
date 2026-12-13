@@ -197,10 +197,10 @@ $
 
 For non-zero vectors, this is equivalent to parallelism.
 
-## Elements / JEE Advanced extension
+## Elements / JEE Advanced 2026 reference extension
 
 <Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam or textbook preparation. Use it only where the applicable JEE/NEET session syllabus or prescribed textbook includes it; it is not prescribed CHSE Class XII Board content.
+  **Outside CHSE Odisha Board and JEE Main 2027 core:** The following triple-product material is retained for Elements textbook practice and JEE Advanced preparation. It is explicitly listed in the published JEE Advanced 2026 syllabus; the 2027 syllabus was pending at the audit date.
 </Aside>
 
 
