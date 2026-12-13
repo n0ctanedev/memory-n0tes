@@ -74,9 +74,9 @@ The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stem
 | [2016 Paper 2](https://jeeadv.ac.in/past_qps/2016_2.pdf) | Q40 — symmetric-limit exponential-denominator integral. |
 | [2015 Paper 1](https://jeeadv.ac.in/past_qps/2015_1.pdf) | Q47 — Leibniz rule and a variable-limit integral; area-function condition is explicitly marked cross-topic. |
 | [2015 Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf) | Q16 — periodic integral ratio; Q46, Q55 and Q56 as above. |
-| [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Integral of a second derivative; no question number is asserted without a matching official locator. |
+
 | [2014 Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf) | Q42 and Q44. |
-| [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit-of-sum question; the official paper archive is linked, and question-level wording/key is cross-checked at the MolSynapse locator. |
+
 | [2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) | Q48 — indefinite integral. |
 | [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q54 — integral-defined function with extrema (classified in AOD); Q55 — symmetric definite integral. |
 | [2011 Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf) | Definite-integral reflection after $t=x^2$; no official question number is asserted. |
