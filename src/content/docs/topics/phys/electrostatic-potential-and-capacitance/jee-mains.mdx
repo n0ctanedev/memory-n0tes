@@ -169,6 +169,80 @@ $
 This is a paraphrased JEE Main 2026 PYQ; the NTA final answer key is linked in Resources.
 </Quiz>
 
+<Quiz id="epc-main-pyq-2024-feb01-s1-q11" title="JEE Main 2024 · 01 February · Shift 1 · Q11">
+**PYQ · energy loss on joining charged capacitors**
+
+Two identical capacitors of capacitance $C$ are charged to potentials $V$ and $2V$. Their negative plates are connected together, then their positive plates are joined. Find the decrease in electrostatic energy.
+
+- [x] $\dfrac14CV^2$
+- [ ] $2CV^2$
+- [ ] $\dfrac12CV^2$
+- [ ] $\dfrac34CV^2$
+
+---
+
+Charge conservation gives the final common potential:
+$
+V_f=\frac{CV+2CV}{2C}=\frac32V.
+$
+Initial and final energies are
+$
+U_i=\frac12CV^2+\frac12C(2V)^2=\frac52CV^2,
+$
+$
+U_f=\frac12(2C)\left(\frac32V\right)^2=\frac94CV^2.
+$
+Therefore $\boxed{U_i-U_f=\frac14CV^2}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2024-apr09-s1-q11" title="JEE Main 2024 · 09 April · Shift 1 · Q11">
+**PYQ · stepped-plate capacitor**
+
+A flat plate of area $A$ faces a connected stepped plate whose three horizontal sections each have area $A/3$ and separations $d$, $2d$ and $3d$. Neglect fringing. Find the capacitance.
+
+- [ ] $\dfrac{13\varepsilon_0A}{17d}$
+- [x] $\dfrac{11\varepsilon_0A}{18d}$
+- [ ] $\dfrac{18\varepsilon_0A}{11d}$
+- [ ] $\dfrac{11\varepsilon_0A}{20d}$
+
+---
+
+All three steps are at the same potential, so the three regions act as capacitors in parallel:
+$
+\begin{aligned}
+C&=\frac{\varepsilon_0(A/3)}d
++\frac{\varepsilon_0(A/3)}{2d}
++\frac{\varepsilon_0(A/3)}{3d}\\
+&=\frac{\varepsilon_0A}{3d}
+\left(1+\frac12+\frac13\right)
+=\boxed{\frac{11\varepsilon_0A}{18d}}.
+\end{aligned}
+$
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2024 · 05 April · Shift 1 · Physics Q25 — numerical response</summary>
+
+**PYQ · capacitor discharge**
+
+A $1.5\,\mu\mathrm F$ capacitor is discharged through a thin wire. Its electric field falls to one-third of its initial value in $6.6\,\mu\mathrm s$. Find the wire resistance. Use $\ln3=1.1$.
+
+**Answer: $4\,\Omega$**
+
+With fixed geometry, field is proportional to charge. For RC discharge,
+$
+\frac{E(t)}{E_0}=e^{-t/(RC)}=\frac13.
+$
+Therefore
+$
+R=\frac{t}{C\ln3}
+=\frac{6.6\times10^{-6}}
+{(1.5\times10^{-6})(1.1)}
+=\boxed{4\,\Omega}.
+$
+</details>
+
+
 ## Potential and potential energy — Practice
 
 <Quiz id="epc-main-01" title="Potential at a point due to two charges">
