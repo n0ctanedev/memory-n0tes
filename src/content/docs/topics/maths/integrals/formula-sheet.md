@@ -22,14 +22,13 @@ tags:
   - "Definite-integral properties"
   - "Even integrands"
   - "Odd integrands"
-  - "Reduction formulae"
 ---
 
 # Integrals — Formula Sheet
 
 [Full notes and method examples](/topics/maths/integrals/)
 
-Only the final integral results are boxed. Variable choices, assumptions, domains and supporting identities remain unboxed. Separate formula variants are spaced apart.
+Only the final integral results are boxed. Variable choices, assumptions, domains and supporting identities remain unboxed. Separate formula variants are spaced apart. The rationalised CHSE syllabus includes standard quadratic-denominator and square-root-of-quadratic forms, but its typeset list is visually ambiguous; use the prescribed Elements exercise and exact CHSE text as the final check for a particular variant.
 
 ## Basic antiderivatives
 
@@ -194,6 +193,11 @@ $
 
 ## General radical quadratic forms
 
+<Aside type="note">
+  **Scope limitation:** The CHSE rationalised syllabus names square roots of quadratic expressions but the exact typeset list is ambiguous. Treat the fully parameterised cases below as supplementary until the matching prescribed Elements exercise is verified.
+</Aside>
+
+
 Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$:
 
 <!-- formula-result -->
@@ -281,12 +285,6 @@ $
 
 ILATE is a selection cue, not a formula: inverse trigonometric → logarithmic → algebraic → trigonometric → exponential.
 
-A useful recognised result is:
-
-<!-- formula-result -->
-$
-\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
-$
 
 ## Definite-integral properties
 
@@ -341,3 +339,16 @@ $
 - For a definite integral, subtract the lower-limit value from the upper-limit value.
 - When changing variable in a definite integral, change both limits.
 - Test odd/even symmetry before calculating.
+
+## Supplementary entrance identity
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam or textbook preparation. Use it only where the applicable JEE/NEET session syllabus or prescribed textbook includes it; it is not prescribed CHSE Class XII Board content.
+</Aside>
+
+The following compact identity is useful for selected integration problems but is not separately named in the CHSE rationalised syllabus:
+
+<!-- formula-result -->
+$
+\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
+$

@@ -23,7 +23,7 @@ tags:
 
 # Probability — Formula Sheet
 
-Use the conditions first. Each boxed result is a separate formula to recall. CHSE-core results appear before JEE Main and Elements/JEE Advanced extensions.
+Use the conditions first. Each boxed result is a separate formula to recall. CHSE-core results appear first. Probability distributions, expectation and additional statistical/binomial results are kept outside the CHSE core and must be checked against the relevant examination session or textbook.
 
 ## CHSE core
 
@@ -84,6 +84,12 @@ $
 \boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
+## JEE Main / JEE Advanced extension
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam or textbook preparation. Use it only where the applicable JEE/NEET session syllabus or prescribed textbook includes it; it is not prescribed CHSE Class XII Board content.
+</Aside>
+
 ### Discrete probability distribution
 
 <!-- formula-result -->
@@ -98,8 +104,6 @@ $
 \boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
 $
 
-## JEE Main / JEE Advanced extension
-
 ### Addition theorem
 
 <!-- formula-result -->
@@ -109,7 +113,12 @@ $
 
 For mutually exclusive events, $P(A\cap B)=0$.
 
-## Elements / JEE Advanced extensions
+## Additional textbook / entrance enrichment
+
+<Aside type="note">
+  **Scope limitation:** Binomial distribution is retained as an Elements/textbook enrichment. Do not assume it is part of the JEE Main 2027 or NEET 2026 syllabus unless the target session's official document says so.
+</Aside>
+
 
 ### Variance and standard deviation
 
