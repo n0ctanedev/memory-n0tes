@@ -56,9 +56,9 @@ The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stem
 | [2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) | Q4 — rational definite integral. |
 | [2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) | Q47 — variable-limit integral and Leibniz rule (**cross-topic: area-function condition**). |
 | [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q16 — reciprocal symmetry; Q46 — exponential derivative integral; Q55 — trigonometric definite integrals; Q56 — integral bounds from derivative inequalities. |
-| [2024 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Definite integral with a second derivative (question number not independently verified in the available public paper index); [question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-019/). |
+| [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Q57 — definite integral of a second derivative; [Q57 scan and worked solution](https://cms.careerpoint.ac.in/pdf/que_1733399586.pdf#page=42). Q41 and Q47 from this paper are classified in the AOD bank because they test accumulated-area differentiability and integral-defined monotonicity/symmetry. |
 | [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q13 — piecewise function and integral zero count; Q16–Q17 — shared weighted-integral stem; Q42 — cosecant-power substitution; Q44 — integral-defined function and FTC. |
-| [2023 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit of a sum as a definite integral; [question-level record and answer B/D](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/). |
+| [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit of a sum as a definite integral; [question-level record and answer B/D](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/). |
 | [2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf) | Q9 — parameter in a definite-integral equation. |
 | [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q3 — inverse-function integral identity; Q18 — Riemann sum. |
 | [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q3 — integral constraints and limits; Q11–Q12 — shared weighted-integral stem; Q19 — greatest-integer integral. |
@@ -78,7 +78,7 @@ The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stem
 | [2014 Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf) | Q42 and Q44. |
 | [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit-of-sum question; the official paper archive is linked, and question-level wording/key is cross-checked at the MolSynapse locator. |
 | [2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) | Q48 — indefinite integral. |
-| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q46 — symmetric definite integral. |
+| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q54 — integral-defined function with extrema (classified in AOD); Q55 — symmetric definite integral. |
 | [2011 Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf) | Definite-integral reflection after $t=x^2$; no official question number is asserted. |
 | [2010 Paper 1](https://jeeadv.ac.in/past_qps/2010_1.pdf) | Q41 — rational definite integral. |
 | [2008 Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf) | Riemann-sum bounds; [question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/limit-of-a-sum-as-a-definite-integral/). |
