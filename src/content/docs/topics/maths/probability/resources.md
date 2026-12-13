@@ -41,9 +41,9 @@ The JEE Advanced bank contains **25 distinct PYQ stems** (27 response cards beca
 
 ## Revision videos
 
-- **Required rapid chapter recap:** [Probability Class 12 RAPID REVISION](https://www.youtube.com/watch?v=SRJ1B8XOP4Y) — Kuldeep Sir, official Next Toppers 12th Science; approximately 21 minutes.
+- **Required rapid chapter recap:** [Probability Class 12 RAPID REVISION](https://www.youtube.com/watch?v=SRJ1B8XOP4Y) — Kuldeep Sir, official Next Toppers 12th Science; approximately 21 minutes. Publication date: not listed.
 - **Required full chapter one-shot (60–90 minutes):** not yet sourced. No video in this strict runtime band by the currently approved Mathematics teachers/channels was verified for this release.
 - **Optional focused micro-revision (15–20 minutes):** not yet sourced. The 21-minute video above is a complete rapid chapter recap, not a focused subtopic lesson.
-- **Optional extended one-shot:** [Probability One Shot Maths 2024–25](https://www.youtube.com/watch?v=I4WvS7_rk8k) — Ushank Sir, official Science and Fun Education; 135 minutes (2 h 15 min), with NCERT concepts and worked examples.
+- **Optional extended one-shot (120–150 minutes):** [Probability One Shot Maths 2024–25](https://www.youtube.com/watch?v=I4WvS7_rk8k) — Ushank Sir, official Science and Fun Education; 135 minutes (2 h 15 min), with NCERT concepts and worked examples. Publication date: not listed.
 
 The CBSE/NCERT videos are supplementary resources, not evidence that the lesson exactly follows CHSE's rationalised scope. Use the CHSE syllabus as the board authority.

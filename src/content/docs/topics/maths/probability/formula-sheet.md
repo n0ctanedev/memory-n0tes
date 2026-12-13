@@ -23,7 +23,7 @@ tags:
 
 # Probability — Formula Sheet
 
-Use the conditions first. Each boxed result is a separate formula to recall. CHSE-core results appear first. Probability distributions, expectation and additional statistical/binomial results are kept outside the CHSE core and must be checked against the relevant examination session or textbook.
+Use the conditions first. Each boxed result is a separate formula to recall. The CHSE core includes conditional probability, the multiplication theorem, independent events, total probability, Bayes' theorem, discrete probability distributions and the mean of a random variable, as specified in `SYLLABUS.md` M12. The addition theorem, variance and binomial model are kept in the final extension section.
 
 ## CHSE core
 
@@ -84,12 +84,6 @@ $
 \boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
-## JEE Main / JEE Advanced extension
-
-<Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam or textbook preparation. Use it only where the applicable JEE/NEET session syllabus or prescribed textbook includes it; it is not prescribed CHSE Class XII Board content.
-</Aside>
-
 ### Discrete probability distribution
 
 <!-- formula-result -->
@@ -104,7 +98,17 @@ $
 \boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
 $
 
-### Addition theorem
+---
+
+**Notation:** $p_i$ is the probability of value $x_i$; $p$ is the success probability in the binomial model; $q=1-p$. Do not confuse these uses.
+
+## JEE and Elements textbook extensions
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The addition theorem and variance material are retained for JEE/Elements preparation; binomial distribution is a wider Elements textbook extension. The JEE Advanced 2026 syllabus is a historical reference only until its 2027 syllabus is published. Probability is not a NEET subject.
+</Aside>
+
+### JEE Main 2027 addition theorem (JEE Advanced 2026 reference)
 
 <!-- formula-result -->
 $
@@ -113,14 +117,12 @@ $
 
 For mutually exclusive events, $P(A\cap B)=0$.
 
-## Additional textbook / entrance enrichment
-
 <Aside type="note">
-  **Scope limitation:** Binomial distribution is retained as an Elements/textbook enrichment. Do not assume it is part of the JEE Main 2027 or NEET 2026 syllabus unless the target session's official document says so.
+  **Scope limitation:** Binomial distribution is retained as an Elements/textbook enrichment. Do not assume it is part of the JEE Main 2027 or JEE Advanced 2026 syllabus unless the target session's official document says so.
 </Aside>
 
 
-### Variance and standard deviation
+### Elements / JEE Advanced 2026 reference: variance and standard deviation
 
 <!-- formula-result -->
 $
@@ -155,7 +157,3 @@ $
 $
 \boxed{\operatorname{Var}(X)=npq}
 $
-
----
-
-**Notation:** $p_i$ is the probability of value $x_i$; $p$ is the success probability in the binomial model; $q=1-p$. Do not confuse these uses.

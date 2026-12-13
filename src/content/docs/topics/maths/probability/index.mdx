@@ -50,6 +50,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
   </Tabs>
 </div>
 
+**Chapter One-Shot · 60–90 min:** Not yet sourced. The available 135-minute full-chapter session remains in the optional Extended Chapter One-Shot slot.
+
 ## Chapter map
 
 - [CHSE scope and notation](#chse-scope-and-notation)
@@ -61,7 +63,7 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 - [Bayes' theorem](#bayes-theorem)
 - [Random variables and distributions](#random-variables-and-distributions)
 - [Mean of a random variable](#mean-of-a-random-variable)
-- [Textbook and entrance extensions](#textbook-and-entrance-extensions)
+- [JEE and Elements textbook extensions](#jee-and-elements-textbook-extensions)
 - [Method selection and common traps](#method-selection-and-common-traps)
 - [Rapid revision](#rapid-revision)
 
@@ -244,38 +246,6 @@ Calculate $x_i p_i$ for every row and add the products. Do not take the unweight
 
 For the previous distribution, $E(X)=0(1/4)+1(1/2)+2(1/4)=1$. The mean is a long-run average; it does not need to be one of the possible values of $X$.
 
-## Textbook and entrance extensions
-
-### JEE Main and JEE Advanced: addition theorem
-
-The current JEE Main syllabus includes the addition theorem. It is useful for the probability of at least one of two events:
-
-{/* reference-formula */}
-$
-\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}
-$
-
-For mutually exclusive events, $P(A\cap B)=0$, so the sum of the two probabilities is the union probability. This is an entrance-syllabus extension here, not a listed CHSE Probability unit heading.
-
-### Elements / JEE Advanced: variance
-
-Variance measures the probability-weighted squared spread around the mean:
-
-$
-\operatorname{Var}(X)=E[(X-\mu)^2].
-$
-
-The computational identity is $\operatorname{Var}(X)=E(X^2)-[E(X)]^2$, with $E(X^2)=\sum_i x_i^2p_i$. Standard deviation is the non-negative square root of variance. This is useful textbook/entrance extension content, not part of the CHSE Probability unit's listed requirements.
-
-### Elements textbook extension: Bernoulli trials and binomial distribution
-
-A Bernoulli trial has two outcomes: success and failure. For a binomial model, the number of trials $n$ is fixed, trials are independent and success probability $p$ is constant. Let $q=1-p$. Then
-
-$
-P(X=r)=\binom{n}{r}p^rq^{n-r},\qquad r=0,1,\ldots,n.
-$
-
-For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Elements textbook extension only; do not label it as part of the CHSE, JEE Main or JEE Advanced Probability syllabus.
 
 ## Method selection and common traps
 
@@ -314,6 +284,44 @@ For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Eleme
 
 **Last check:** identify the conditioning event first; write the partition before total probability/Bayes; update counts after a non-replacement draw; and validate the distribution before calculating its mean.
 
+[Formula sheet](/topics/maths/probability/formula-sheet/) · [Derivations](/topics/maths/probability/derivations/) · [Boards Questions](/topics/maths/probability/boards-questions/) · [General MCQ](/topics/maths/probability/general-mcq/) · [JEE Main](/topics/maths/probability/jee-mains/) · [JEE Advanced](/topics/maths/probability/jee-advanced/) · [Resources](/topics/maths/probability/resources/)
+
 <small>Primary syllabus source: [CHSE Odisha Class XII Mathematics syllabus, Unit VI — Probability](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf). Entrance-only and textbook extensions are explicitly separated above.</small>
 
-[Formula sheet](/topics/maths/probability/formula-sheet/) · [Derivations](/topics/maths/probability/derivations/) · [Boards Questions](/topics/maths/probability/boards-questions/) · [General MCQ](/topics/maths/probability/general-mcq/) · [JEE Main](/topics/maths/probability/jee-mains/) · [JEE Advanced](/topics/maths/probability/jee-advanced/) · [Resources](/topics/maths/probability/resources/)
+## JEE and Elements textbook extensions
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The following addition-theorem, variance and wider Elements material is retained for entrance or textbook preparation. The JEE Advanced 2026 reference is not confirmation of the unpublished 2027 syllabus. Probability is not a NEET subject.
+</Aside>
+
+
+### JEE Main 2027 addition theorem (JEE Advanced 2026 reference)
+
+The JEE Main 2027 syllabus explicitly includes the addition theorem. The JEE Advanced 2027 syllabus had not yet been published at the audit date; retain its 2026 syllabus only as a historical reference, not as a confirmed 2027 scope claim. The theorem is useful for the probability of at least one of two events:
+
+{/* reference-formula */}
+$
+\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}
+$
+
+For mutually exclusive events, $P(A\cap B)=0$, so the sum of the two probabilities is the union probability. This is an entrance-syllabus extension here, not a listed CHSE Probability unit heading.
+
+### Elements / JEE Advanced 2026 reference: variance
+
+Variance measures the probability-weighted squared spread around the mean:
+
+$
+\operatorname{Var}(X)=E[(X-\mu)^2].
+$
+
+The computational identity is $\operatorname{Var}(X)=E(X^2)-[E(X)]^2$, with $E(X^2)=\sum_i x_i^2p_i$. Standard deviation is the non-negative square root of variance. This is useful textbook/entrance extension content, not part of the CHSE Probability unit's listed requirements.
+
+### Elements textbook extension: Bernoulli trials and binomial distribution
+
+A Bernoulli trial has two outcomes: success and failure. For a binomial model, the number of trials $n$ is fixed, trials are independent and success probability $p$ is constant. Let $q=1-p$. Then
+
+$
+P(X=r)=\binom{n}{r}p^rq^{n-r},\qquad r=0,1,\ldots,n.
+$
+
+For this model, $E(X)=np$ and $\operatorname{Var}(X)=npq$. Keep this as an Elements textbook extension only; do not label it as part of the CHSE, JEE Main or JEE Advanced Probability syllabus.
