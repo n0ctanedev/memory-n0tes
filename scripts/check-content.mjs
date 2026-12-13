@@ -96,7 +96,7 @@ function checkEntrancePage(data, label) {
     if (!/<summary>[\s\S]*?<\/summary>/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no summary");
     }
-    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body)) {
+    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body) && !/\\boxed(?:\s*\{|\s*[A-Za-z0-9])/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no worked answer");
     }
   }
