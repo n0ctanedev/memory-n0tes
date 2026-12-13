@@ -1,13 +1,9 @@
-import { readdir, readFile, access } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 
 const root = new URL("../src/content/docs/topics/", import.meta.url);
 const errors = [];
 let pageCount = 0;
 let chapterCount = 0;
-
-async function exists(file) {
-  try { await access(file); return true; } catch { return false; }
-}
 
 async function readDir(directory) {
   try { return await readdir(directory, { withFileTypes: true }); }
@@ -127,7 +123,10 @@ async function checkFormulaSheet(file, label) {
     spans.push(tex);
     return "";
   });
-  if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
+  // Root Formula Sheets are navigation indexes: they register verified chapter sheets
+  // and intentionally contain no duplicate formula catalogue of their own.
+  const rootIndex = label.split("/").length === 2;
+  if (!spans.length && !rootIndex) errors.push(label + ": formula sheet contains no KaTeX formulae");
 
   // Newly migrated sheets mark their final display-result blocks. Legacy sheets
   // retain the previous all-boxed convention until refactored individually.
