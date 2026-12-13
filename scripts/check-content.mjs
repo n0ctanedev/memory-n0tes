@@ -90,19 +90,19 @@ function checkQuizPage(data, label, examPage = false, minimum = 0) {
 
 function checkEntrancePage(data, label) {
   const quizCount = checkQuizPage(data, label, true, 0);
-  const detailBlocks = [...data.matchAll(/<details\\b[^>]*class=["'][^"']*\\bentrance-question\\b[^"']*["'][^>]*>([\\s\\S]*?)<\\/details>/g)];
+  const detailBlocks = [...data.matchAll(/<details\b[^>]*class=["'][^"']*\bentrance-question\b[^"']*["'][^>]*>([\s\S]*?)<\/details>/g)];
   for (const [index, match] of detailBlocks.entries()) {
     const body = match[1] ?? "";
-    if (!/<summary>[\\s\\S]*?<\\/summary>/i.test(body)) {
+    if (!/<summary>[\s\S]*?<\/summary>/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no summary");
     }
-    if (!/\\b(?:Answer|Solution|Explanation)\\b/i.test(body) && !/\\\\boxed(?:\\s*\\{|\\s*[A-Za-z0-9])/i.test(body)) {
+    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body) && !/\\boxed(?:\s*\{|\s*[A-Za-z0-9])/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no worked answer");
     }
   }
 
   // Visible Markdown stems use an explicit marker; only the worked solution is collapsed.
-  const visibleMarkers = [...data.matchAll(/<!--\\s*entrance-question\\s*-->/g)];
+  const visibleMarkers = [...data.matchAll(/<!--\s*entrance-question\s*-->/g)];
   for (const [index, marker] of visibleMarkers.entries()) {
     const start = marker.index + marker[0].length;
     const nextMarker = visibleMarkers[index + 1]?.index ?? data.length;
@@ -111,16 +111,16 @@ function checkEntrancePage(data, label) {
     const boundaries = [nextMarker, nextQuiz, nextResults].filter(value => value >= 0);
     const end = Math.min(...boundaries, data.length);
     const segment = data.slice(start, end);
-    const answer = segment.match(/<details\\b[^>]*class=["'][^"']*\\bentrance-answer\\b[^"']*["'][^>]*>([\\s\\S]*?)<\\/details>/i);
+    const answer = segment.match(/<details\b[^>]*class=["'][^"']*\bentrance-answer\b[^"']*["'][^>]*>([\s\S]*?)<\/details>/i);
     if (!answer) {
       errors.push(label + ": visible numeric/shared-stem question " + (index + 1) + " has no worked-answer disclosure");
       continue;
     }
     const body = answer[1] ?? "";
-    if (!/<summary>[\\s\\S]*?<\\/summary>/i.test(body)) {
+    if (!/<summary>[\s\S]*?<\/summary>/i.test(body)) {
       errors.push(label + ": visible numeric/shared-stem question " + (index + 1) + " has no solution summary");
     }
-    if (!/\\b(?:Answer|Solution|Explanation)\\b/i.test(body) && !/\\\\boxed(?:\\s*\\{|\\s*[A-Za-z0-9])/i.test(body)) {
+    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body) && !/\\boxed(?:\s*\{|\s*[A-Za-z0-9])/i.test(body)) {
       errors.push(label + ": visible numeric/shared-stem question " + (index + 1) + " has no worked answer");
     }
   }
