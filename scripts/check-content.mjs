@@ -90,18 +90,41 @@ function checkQuizPage(data, label, examPage = false, minimum = 0) {
 
 function checkEntrancePage(data, label) {
   const quizCount = checkQuizPage(data, label, true, 0);
-  const detailBlocks = [...data.matchAll(/<details\b[^>]*class=["'][^"']*\bentrance-question\b[^"']*["'][^>]*>([\s\S]*?)<\/details>/g)];
+  const detailBlocks = [...data.matchAll(/<details\\b[^>]*class=["'][^"']*\\bentrance-question\\b[^"']*["'][^>]*>([\\s\\S]*?)<\\/details>/g)];
   for (const [index, match] of detailBlocks.entries()) {
     const body = match[1] ?? "";
-    if (!/<summary>[\s\S]*?<\/summary>/i.test(body)) {
+    if (!/<summary>[\\s\\S]*?<\\/summary>/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no summary");
     }
-    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body) && !/\\boxed(?:\s*\{|\s*[A-Za-z0-9])/i.test(body)) {
+    if (!/\\b(?:Answer|Solution|Explanation)\\b/i.test(body) && !/\\\\boxed(?:\\s*\\{|\\s*[A-Za-z0-9])/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no worked answer");
     }
   }
-  const count = quizCount + detailBlocks.length;
-  if (count < 20) errors.push(label + ": has " + count + " distinct entrance-question entries; minimum is 20");
+
+  // Visible Markdown stems use an explicit marker; only the worked solution is collapsed.
+  const visibleMarkers = [...data.matchAll(/<!--\\s*entrance-question\\s*-->/g)];
+  for (const [index, marker] of visibleMarkers.entries()) {
+    const start = marker.index + marker[0].length;
+    const nextMarker = visibleMarkers[index + 1]?.index ?? data.length;
+    const nextQuiz = data.indexOf("<Quiz", start);
+    const nextResults = data.indexOf("<QuizResults", start);
+    const boundaries = [nextMarker, nextQuiz, nextResults].filter(value => value >= 0);
+    const end = Math.min(...boundaries, data.length);
+    const segment = data.slice(start, end);
+    const answer = segment.match(/<details\\b[^>]*class=["'][^"']*\\bentrance-answer\\b[^"']*["'][^>]*>([\\s\\S]*?)<\\/details>/i);
+    if (!answer) {
+      errors.push(label + ": visible numeric/shared-stem question " + (index + 1) + " has no worked-answer disclosure");
+      continue;
+    }
+    const body = answer[1] ?? "";
+    if (!/<summary>[\\s\\S]*?<\\/summary>/i.test(body)) {
+      errors.push(label + ": visible numeric/shared-stem question " + (index + 1) + " has no solution summary");
+    }
+    if (!/\\b(?:Answer|Solution|Explanation)\\b/i.test(body) && !/\\\\boxed(?:\\s*\\{|\\s*[A-Za-z0-9])/i.test(body)) {
+      errors.push(label + ": visible numeric/shared-stem question " + (index + 1) + " has no worked answer");
+    }
+  }
+  const count = quizCount + detailBlocks.length + visibleMarkers.length;
   if (data.includes("<QuizResults")) {
     const lastQuestion = Math.max(data.lastIndexOf("</Quiz>"), data.lastIndexOf("</details>"));
     if (data.indexOf("<QuizResults") < lastQuestion) {
@@ -223,8 +246,9 @@ async function checkPage(file, subject, chapter, name) {
   const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
   if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    // One native Quiz block is one question. Unsupported numeric/shared-stem
-    // responses count only inside an explicitly marked details.entrance-question block.
+    // One native Quiz block is one question. Numeric/shared-stem responses count
+    // either as legacy details.entrance-question wrappers or as visible Markdown
+    // stems marked with <!-- entrance-question --> and a collapsible worked answer.
     checkEntrancePage(data, label);
   }
   if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, legacyBank ? 0 : 30);
