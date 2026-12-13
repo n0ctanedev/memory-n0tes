@@ -90,13 +90,13 @@ function checkQuizPage(data, label, examPage = false, minimum = 0) {
 
 function checkEntrancePage(data, label) {
   const quizCount = checkQuizPage(data, label, true, 0);
-  const detailBlocks = [...data.matchAll(/<details\\b[^>]*class=["'][^"']*\\bentrance-question\\b[^"']*["'][^>]*>([\\s\\S]*?)<\\/details>/g)];
+  const detailBlocks = [...data.matchAll(/<details\b[^>]*class=["'][^"']*\bentrance-question\b[^"']*["'][^>]*>([\s\S]*?)<\/details>/g)];
   for (const [index, match] of detailBlocks.entries()) {
     const body = match[1] ?? "";
-    if (!/<summary>[\\s\\S]*?<\\/summary>/i.test(body)) {
+    if (!/<summary>[\s\S]*?<\/summary>/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no summary");
     }
-    if (!/\\b(?:Answer|Solution|Explanation)\\b/i.test(body)) {
+    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body)) {
       errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no worked answer");
     }
   }
@@ -108,7 +108,7 @@ function checkEntrancePage(data, label) {
       errors.push(label + ": QuizResults must appear after all question entries");
     }
   }
-  if (label.startsWith("maths/") && /neet\\.mdx$/i.test(label)) {
+  if (label.startsWith("maths/") && /neet\.mdx$/i.test(label)) {
     errors.push(label + ": NEET Mathematics pages are not allowed");
   }
 }
