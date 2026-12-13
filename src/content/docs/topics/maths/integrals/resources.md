@@ -47,15 +47,18 @@ The Main bank contains **20 distinct paper questions**. There are no publisher-s
 
 NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
-## JEE Advanced — 28 question stems
+## JEE Advanced — 39 distinct question stems
 
-The Advanced page contains **28 distinct JEE Advanced question stems**. Shared-stem subparts are counted once (2024 Paper 2 Q16–Q17 and 2021 Paper 2 Q11–Q12). The selected pool covers definite integration, integral-defined functions, greatest-integer integration, repeated integration, inverse-function integral identities and limit-of-sum techniques. Area Under Curves and unrelated Limits/Continuity questions are kept out of this chapter page. No publisher-sample or independently authored fillers are used.
+The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**. Shared stems with multiple subparts count once. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
 
-| Paper | Questions retained |
+| Official paper | Integral Calculus questions included |
 |---|---|
 | [2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) | Q4 — rational definite integral. |
-| [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q16 — reciprocal-symmetry definite integral. |
-| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q13 — piecewise-function integral and zero count; Q16–Q17 — shared weighted definite-integral stem. |
+| [2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) | Q47 — variable-limit integral and Leibniz rule (**cross-topic: area-function condition**). |
+| [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q16 — reciprocal symmetry; Q46 — exponential derivative integral; Q55 — trigonometric definite integrals; Q56 — integral bounds from derivative inequalities. |
+| [2024 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Definite integral with a second derivative (question number not independently verified in the available public paper index); [question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-019/). |
+| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q13 — piecewise function and integral zero count; Q16–Q17 — shared weighted-integral stem; Q42 — cosecant-power substitution; Q44 — integral-defined function and FTC. |
+| [2023 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit of a sum as a definite integral; [question-level record and answer B/D](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/). |
 | [2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf) | Q9 — parameter in a definite-integral equation. |
 | [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q3 — inverse-function integral identity; Q18 — Riemann sum. |
 | [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q3 — integral constraints and limits; Q11–Q12 — shared weighted-integral stem; Q19 — greatest-integer integral. |
@@ -66,19 +69,23 @@ The Advanced page contains **28 distinct JEE Advanced question stems**. Shared-s
 | [2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1.pdf) | Q11 — limit as a sum. |
 | [2018 Paper 2](https://jeeadv.ac.in/past_qps/2018_2.pdf) | Q7 — fractional-power definite integral. |
 | [2017 Paper 1](https://jeeadv.ac.in/past_qps/2017_1.pdf) | Q45 — limit of an integral-defined function. |
-| [2017 Paper 2](https://jeeadv.ac.in/archive.html) | Q50 — bounds for a sum of definite integrals; the question was cross-checked against a parallel paper scan and its B/D answer record ([paper scan](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_278.pdf#page=26)). |
-| [2016 Paper 1](https://jeeadv.ac.in/past_qps/2016_1.pdf) | Q52 — number of solutions of an integral equation; the printed answer table gives 1. |
+| [2017 Paper 2](https://jeeadv.ac.in/archive.html) | Q50 — bounds for a sum of definite integrals; [parallel paper scan](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_278.pdf#page=26). |
+| [2016 Paper 1](https://jeeadv.ac.in/past_qps/2016_1.pdf) | Q52 — number of solutions of an integral equation. |
 | [2016 Paper 2](https://jeeadv.ac.in/past_qps/2016_2.pdf) | Q40 — symmetric-limit exponential-denominator integral. |
+| [2015 Paper 1](https://jeeadv.ac.in/past_qps/2015_1.pdf) | Q47 — Leibniz rule and a variable-limit integral; area-function condition is explicitly marked cross-topic. |
+| [2015 Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf) | Q16 — periodic integral ratio; Q46, Q55 and Q56 as above. |
+| [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Integral of a second derivative; no question number is asserted without a matching official locator. |
+| [2014 Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf) | Q42 and Q44. |
+| [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit-of-sum question; the official paper archive is linked, and question-level wording/key is cross-checked at the MolSynapse locator. |
 | [2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) | Q48 — indefinite integral. |
-| [2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) | Q57 — periodicity of an antiderivative. |
+| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q46 — symmetric definite integral. |
+| [2011 Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf) | Definite-integral reflection after $t=x^2$; no official question number is asserted. |
+| [2010 Paper 1](https://jeeadv.ac.in/past_qps/2010_1.pdf) | Q41 — rational definite integral. |
+| [2008 Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf) | Riemann-sum bounds; [question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/limit-of-a-sum-as-a-definite-integral/). |
+| [2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) | Q57 — periodicity of an antiderivative; Q66 — matching definite integrals. |
 | [2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) | Q52 — repeated composition followed by integration. |
 
-The chapter-wise review covers 39 tagged Integral Calculus questions from 2016–2026; this page deliberately retains the definite-integral, limit-of-sum, repeated-integration and integral-defined-function material while excluding the separately classified Area Under Curves and unrelated calculus topics ([question-by-question topic index](https://previousyearquestions.app/jee-advanced/chapters/integral-calculus/)). | 2015 Paper 2 | Periodic ratio of definite integrals; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-029/), [official paper](https://jeeadv.ac.in/past_qps/2015_2.pdf). |
-| 2012 Paper 2 | Symmetric-limit integral with an odd logarithmic term; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-017/), [official paper](https://jeeadv.ac.in/past_qps/2012_2.pdf). |
-| 2011 Paper 1 | Definite-integral reflection after the substitution $t=x^2$; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-014/), [official paper](https://jeeadv.ac.in/past_qps/2011_1.pdf). |
-| 2008 Paper 1 | Fundamental theorem of calculus and odd implicit branch; [question locator and solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-005/), [official paper](https://jeeadv.ac.in/past_qps/2008_1.pdf). |
-
-The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the paper source of truth.
+The question-by-question [Integral Calculus index](https://test.shiwamsclass.com/past-papers/jee-advanced/mathematics/integrals) and the [Definite Integration index](https://www.molsynapse.com/maths/jee-advanced/definite-integration/) were used to discover additional years and sessions. Each retained problem was checked for chapter fit and solution; items belonging to Area Under Curves, AOD or general Limits/Continuity were not copied into this bank. The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the source of truth for original paper identity and question format.
 
 ## Approved Hindi / English revision videos
 

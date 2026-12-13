@@ -1,6 +1,6 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "28 JEE Advanced PYQs covering definite-integral properties, limit-of-sums and repeated integration techniques."
+description: "39 JEE Advanced PYQs covering definite integrals, FTC, Leibniz rule, limit-of-sums and integral identities."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -917,6 +917,368 @@ $
 $
 </details>
 
+
+<details class="entrance-question">
+<summary>JEE Advanced 2015 · Paper 1 · Q47 · variable-limit integral and FTC</summary>
+
+**Verified PYQ · cross-topic · Leibniz rule / fundamental theorem of calculus** ([paper and worked solution](https://www.vidyalankar.org/iitjee/assets/docs/iitjee-advanced-2015-question-paper-1-with-solutions.pdf#page=27))
+
+Let
+$
+F(x)=\int_x^{x^2+\pi/6}2\cos^2t\,dt
+$
+and let $f:[0,\frac12]\to[0,\infty)$ be continuous. If, for every $a\in[0,\frac12]$, $F'(a)+2$ equals the area under $y=f(x)$ from $x=0$ to $x=a$, find $f(0)$.
+
+**Answer: $3$**
+
+By the Leibniz rule,
+$
+F'(x)=4x\cos^2\left(x^2+\frac\pi6\right)-2\cos^2x.
+$
+Differentiate the given equality
+$
+\int_0^a f(x)\,dx=F'(a)+2
+$
+with respect to $a$:
+$
+f(a)=F''(a).
+$
+At $a=0$,
+$
+\begin{aligned}
+f(0)&=F''(0)\\\\
+&=4\cos^2\frac\pi6+2\sin0\\\\
+&=3.
+\end{aligned}
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2015 · Paper 2 · Q46 · exponential derivative integral</summary>
+
+**Verified PYQ · numerical response** ([official Paper 2, answer key](https://jeeadv.ac.in/past_qps/2015_2.pdf#page=23))
+
+If
+$
+\alpha=\int_0^1
+e^{9x+3\tan^{-1}x}
+\frac{12+9x^2}{1+x^2}\,dx,
+$
+evaluate
+$
+\ln|1+\alpha|-\frac{3\pi}{4}.
+$
+
+**Answer: $9$**
+
+Since
+$
+\frac{d}{dx}(9x+3\tan^{-1}x)
+=9+\frac{3}{1+x^2}
+=\frac{12+9x^2}{1+x^2},
+$
+the integrand is
+$
+\frac{d}{dx}e^{9x+3\tan^{-1}x}.
+$
+Therefore
+$
+\alpha=e^{9+3\pi/4}-1,
+$
+and
+$
+\boxed{\ln|1+\alpha|-\frac{3\pi}{4}=9}.
+$
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2015-p2-q55" title="JEE Advanced 2015 · Paper 2 · Q55">
+**Verified PYQ · multiple correct · trigonometric substitution and integration by parts** ([official Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf#page=27))
+
+Let
+$
+f(x)=7\tan^8x+7\tan^6x-3\tan^4x-3\tan^2x,
+\quad -\frac\pi2<x<\frac\pi2.
+$
+Which statements are correct?
+
+- [x] $\displaystyle\int_0^{\pi/4}xf(x)\,dx=\frac1{12}$
+- [x] $\displaystyle\int_0^{\pi/4}f(x)\,dx=0$
+- [ ] $\displaystyle\int_0^{\pi/4}xf(x)\,dx=\frac16$
+- [ ] $\displaystyle\int_0^{\pi/4}f(x)\,dx=1$
+
+---
+
+Put $t=\tan x$. Since
+$
+f(x)=(1+\tan^2x)(7\tan^6x-3\tan^2x),
+$
+we obtain
+$
+\int_0^{\pi/4}f(x)\,dx
+=\int_0^1(7t^6-3t^2)\,dt
+=1-1=0.
+$
+For the weighted integral, use integration by parts with
+$
+u=\tan^{-1}t,\qquad
+dv=(7t^6-3t^2)\,dt.
+$
+Then $v=t^7-t^3$, whose endpoint values at $0$ and $1$ are both zero:
+$
+\begin{aligned}
+\int_0^{\pi/4}xf(x)\,dx
+&=-\int_0^1\frac{t^7-t^3}{1+t^2}\,dt\\\\
+&=\int_0^1(t^3-t^5)\,dt\\\\
+&=\frac14-\frac16=\frac1{12}.
+\end{aligned}
+$
+The correct options are $\boxed{A,B}$.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2015-p2-q56" title="JEE Advanced 2015 · Paper 2 · Q56">
+**Verified PYQ · single correct · bounding an integral from derivative bounds** ([official Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf#page=27))
+
+Let
+$
+f'(x)=\frac{192x^3}{2+\sin^4(\pi x)},\qquad
+f\left(\frac12\right)=0.
+$
+If
+$
+m\le\int_{1/2}^{1}f(x)\,dx\le M,
+$
+which pair $(m,M)$ is valid?
+
+- [ ] $(13,24)$
+- [ ] $(\frac14,\frac12)$
+- [ ] $(-11,0)$
+- [x] $(1,12)$
+
+---
+
+Since $0\le\sin^4(\pi x)\le1$,
+$
+64x^3\le f'(x)\le96x^3.
+$
+Integrate from $1/2$ to $x$:
+$
+16\left(x^4-\frac1{16}\right)
+\le f(x)\le
+24\left(x^4-\frac1{16}\right).
+$
+Integrating again over $[1/2,1]$ gives
+$
+\frac{13}{5}
+\le\int_{1/2}^{1}f(x)\,dx
+\le\frac{39}{10}.
+$
+Both bounds lie inside $[1,12]$, so option D is valid.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2014-p2-q42" title="JEE Advanced 2014 · Paper 2 · Q42">
+**Verified PYQ · single correct · hyperbolic substitution** ([official Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf#page=29))
+
+The integral
+$
+\int_{\pi/4}^{\pi/2}(2\csc x)^{17}\,dx
+$
+equals which expression?
+
+- [x] $\displaystyle\int_0^{\ln(1+\sqrt2)}2(e^u+e^{-u})^{16}\,du$
+- [ ] $\displaystyle\int_0^{\ln(1+\sqrt2)}(e^u+e^{-u})^{17}\,du$
+- [ ] $\displaystyle\int_0^{\ln(1+\sqrt2)}(e^u-e^{-u})^{17}\,du$
+- [ ] $\displaystyle\int_0^{\ln(1+\sqrt2)}2(e^u-e^{-u})^{16}\,du$
+
+---
+
+Put
+$
+u=\ln(\csc x+\cot x).
+$
+Then
+$
+e^u+e^{-u}=2\csc x,\qquad du=-\csc x\,dx.
+$
+The limits $x=\pi/4,\pi/2$ become $u=\ln(1+\sqrt2),0$. Hence
+$
+\begin{aligned}
+\int_{\pi/4}^{\pi/2}(2\csc x)^{17}\,dx
+&=\int_{\ln(1+\sqrt2)}^0
+(e^u+e^{-u})^{16}(-2\,du)\\\\
+&=\boxed{\int_0^{\ln(1+\sqrt2)}2(e^u+e^{-u})^{16}\,du}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2014-p2-q44" title="JEE Advanced 2014 · Paper 2 · Q44">
+**Verified PYQ · single correct · integral-defined function and FTC** ([official Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf#page=29))
+
+Let $f:[0,2]\to\mathbb R$ be continuous on $[0,2]$, differentiable on $(0,2)$, and $f(0)=1$. Define
+$
+F(x)=\int_0^{x^2}f(\sqrt t)\,dt.
+$
+If $F'(x)=f'(x)$ for all $x\in(0,2)$, find $F(2)$.
+
+- [ ] $e^2-1$
+- [x] $e^4-1$
+- [ ] $e-1$
+- [ ] $e^4$
+
+---
+
+By the chain rule and the FTC,
+$
+F'(x)=2x f(x).
+$
+Thus $f'(x)=2xf(x)$ with $f(0)=1$, giving
+$
+f(x)=e^{x^2}.
+$
+Therefore
+$
+F(2)=\int_0^4 f(\sqrt t)\,dt
+=\int_0^4e^t\,dt
+=\boxed{e^4-1}.
+$
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2014 · Paper 1 · definite integral with a second derivative</summary>
+
+**Verified PYQ · numerical response** ([question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-019/) · [official Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf))
+
+Evaluate
+$
+I=\int_0^1 4x^3\frac{d^2}{dx^2}(1-x^2)^5\,dx.
+$
+
+**Answer: $2$**
+
+Integrate by parts twice. The endpoint terms vanish:
+$
+\begin{aligned}
+I
+&=-12\int_0^1x^2\frac{d}{dx}(1-x^2)^5\,dx\\\\
+&=24\int_0^1x(1-x^2)^5\,dx\\\\
+&=24\left[-\frac{(1-x^2)^6}{12}\right]_0^1\\\\
+&=\boxed2.
+\end{aligned}
+$
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2010-p1-q41" title="JEE Advanced 2010 · Paper 1 · Q41">
+**Verified PYQ · single correct · polynomial division** ([official-paper question record and worked solution](https://cracku.in/jee-advanced-2010-paper-1-question-paper-solved?page=4))
+
+Evaluate
+$
+I=\int_0^1\frac{x^4(1-x)^4}{1+x^2}\,dx.
+$
+
+- [x] $\displaystyle\frac{22}{7}-\pi$
+- [ ] $\displaystyle\frac{2}{105}$
+- [ ] $0$
+- [ ] $\displaystyle\frac{71}{15}-\frac{3\pi}{2}$
+
+---
+
+Polynomial division gives
+$
+\frac{x^4(1-x)^4}{1+x^2}
+=x^6-4x^5+5x^4-4x^2+4-\frac4{1+x^2}.
+$
+Therefore
+$
+\begin{aligned}
+I&=\left[\frac{x^7}{7}-\frac{2x^6}{3}+x^5-\frac{4x^3}{3}
++4x-4\tan^{-1}x\right]_0^1\\\\
+&=\boxed{\frac{22}{7}-\pi}.
+\end{aligned}
+$
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2013 · Paper 2 · limit of a sum as a definite integral</summary>
+
+**Verified PYQ · multiple correct · Riemann-sum limit** ([question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/) · official [Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf))
+
+For $a\in\mathbb R$, $a\ne-1$, suppose
+$
+\lim_{n\to\infty}
+\frac{\displaystyle\sum_{r=1}^{n}r^a}
+{(n+1)^{a-1}\displaystyle\sum_{r=1}^{n}(na+r)}
+=\frac1{60}.
+$
+Which values of $a$ satisfy the equation?
+
+**Answer: $a=7$ and $a=-\frac{17}{2}$ (original options B and D).**
+
+The numerator, scaled by $n^{a+1}$, tends to
+$
+\int_0^1x^a\,dx=\frac1{a+1},
+$
+while the denominator has limiting Riemann integral
+$
+\int_0^1(a+x)\,dx=a+\frac12.
+$
+Thus
+$
+\frac{1/(a+1)}{a+1/2}
+=\frac{2}{(a+1)(2a+1)}
+=\frac1{60}.
+$
+So
+$
+2a^2+3a-119=0,
+$
+giving
+$
+\boxed{a=7,\quad a=-\frac{17}{2}}.
+$
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2008-p1-riemann-sums" title="JEE Advanced 2008 · Paper 1 · Riemann-sum bounds">
+**Verified PYQ · multiple correct · Riemann sums** ([question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/limit-of-a-sum-as-a-definite-integral/) · official [Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf))
+
+For $n=1,2,\ldots$, let
+$
+S_n=\sum_{k=1}^{n}\frac{n}{n^2+kn+k^2},
+\qquad
+T_n=\sum_{k=0}^{n-1}\frac{n}{n^2+kn+k^2}.
+$
+Which statements are true?
+
+- [x] $S_n<\dfrac{\pi}{3\sqrt3}$
+- [ ] $S_n>\dfrac{\pi}{3\sqrt3}$
+- [ ] $T_n<\dfrac{\pi}{3\sqrt3}$
+- [x] $T_n>\dfrac{\pi}{3\sqrt3}$
+
+---
+
+Both sums approximate
+$
+\int_0^1\frac{dx}{1+x+x^2}
+=\frac{\pi}{3\sqrt3}.
+$
+The integrand is decreasing on $[0,1]$. $S_n$ is the right-endpoint sum, hence smaller; $T_n$ is the left-endpoint sum, hence larger. The correct options are $\boxed{A,D}$.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2007-p1-q66" title="JEE Advanced 2007 · Paper 1 · Q66">
+**Verified PYQ · matching type · definite-integral evaluation** ([official Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf))
+
+Match Column I with Column II.
+
+| Column I | Column II |
+|---|---|
+| **A.** $\displaystyle\int_{-1}^{1}\frac{dx}{1+x^2}$ | **p.** $\frac12\ln\frac23$ |
+| **B.** $\displaystyle\int_0^1\frac{dx}{\sqrt{1-x^2}}$ | **q.** $2\ln\frac23$ |
+| **C.** $\displaystyle\int_2^3\frac{dx}{1-x^2}$ | **r.** $\frac\pi3$ |
+| **D.** $\displaystyle\int_1^2\frac{dx}{x\sqrt{x^2-1}}$ | **s.** $\frac\pi2$ |
+
+**Answer:** A–s, B–s, C–p, D–r.
+
+The values follow from $\tan^{-1}x$, $\sin^{-1}x$, logarithmic partial fractions, and the substitution $u=\sec^{-1}x$, respectively.
+</Quiz>
+
 <QuizResults />
 
-**Count:** 28 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.
+**Count:** 39 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.
