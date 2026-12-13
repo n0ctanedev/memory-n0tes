@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
+<title id="title">Four equipotential layouts from 10 volts to 40 volts</title>
+<desc id="desc">Four panels show different equipotential curve shapes. In each panel A lies on the 10 volt equipotential and B lies on the 40 volt equipotential, with intermediate 20 and 30 volt curves.</desc>
+<g fill="none" stroke="currentColor" stroke-width="1.8">
+<rect x="12" y="12" width="356" height="170" rx="8" opacity=".2"/><rect x="392" y="12" width="356" height="170" rx="8" opacity=".2"/>
+<rect x="12" y="202" width="356" height="170" rx="8" opacity=".2"/><rect x="392" y="202" width="356" height="170" rx="8" opacity=".2"/>
+<!-- (a) parallel straight contours -->
+<path d="M86 43V143M145 43V143M204 43V143M263 43V143"/>
+<!-- (b) gently curved contours -->
+<path d="M466 43C438 70 438 116 466 143M525 43C497 70 497 116 525 143M584 43C556 70 556 116 584 143M643 43C615 70 615 116 643 143"/>
+<!-- (c) unevenly spaced straight contours -->
+<path d="M86 233V333M112 233V333M190 233V333M263 233V333"/>
+<!-- (d) concentric/curved contours -->
+<path d="M443 233C493 248 493 318 443 333M493 233C543 248 543 318 493 333M543 233C593 248 593 318 543 333M593 233C643 248 643 318 593 333"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="14">
+<text x="38" y="31">(a)</text><text x="418" y="31">(b)</text><text x="38" y="221">(c)</text><text x="418" y="221">(d)</text>
+<text x="86" y="39" text-anchor="middle">10 V</text><text x="145" y="39" text-anchor="middle">20 V</text><text x="204" y="39" text-anchor="middle">30 V</text><text x="263" y="39" text-anchor="middle">40 V</text>
+<text x="466" y="39" text-anchor="middle">10 V</text><text x="525" y="39" text-anchor="middle">20 V</text><text x="584" y="39" text-anchor="middle">30 V</text><text x="643" y="39" text-anchor="middle">40 V</text>
+<text x="86" y="229" text-anchor="middle">10 V</text><text x="112" y="229" text-anchor="middle">20 V</text><text x="190" y="229" text-anchor="middle">30 V</text><text x="263" y="229" text-anchor="middle">40 V</text>
+<text x="443" y="229" text-anchor="middle">10 V</text><text x="493" y="229" text-anchor="middle">20 V</text><text x="543" y="229" text-anchor="middle">30 V</text><text x="593" y="229" text-anchor="middle">40 V</text>
+</g>
+<g stroke="currentColor" stroke-width="1.4" fill="none" stroke-dasharray="4 4">
+<path d="M86 94H263M466 94H643M86 284H263M443 284H593"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="16" font-weight="600">
+<text x="68" y="99" text-anchor="end">A</text><text x="278" y="99">B</text>
+<text x="448" y="99" text-anchor="end">A</text><text x="658" y="99">B</text>
+<text x="68" y="289" text-anchor="end">A</text><text x="278" y="289">B</text>
+<text x="425" y="289" text-anchor="end">A</text><text x="608" y="289">B</text>
+</g>
+</svg>
