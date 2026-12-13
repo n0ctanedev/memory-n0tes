@@ -18,7 +18,7 @@ sidebar:
 
 The CHSE Board bank uses independently worded, syllabus-mapped questions and does not claim the workbook variants as PYQs or future-paper predictions.
 
-## JEE Main — 20 question entries
+## JEE Main — 23 distinct question entries
 
 The Main bank contains **20 distinct paper questions**. There are no publisher-sample or original-practice fillers. Five January-session entries are retained from third-party paper records because NTA did not publish the full original shift papers; the question page labels them as third-party records rather than official-paper-verified PYQs. The remaining entries have paper locators and answer-key cross-checks.
 
@@ -44,7 +44,11 @@ The Main bank contains **20 distinct paper questions**. There are no publisher-s
 | 2024 · 04 Apr · Shift 1 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-04-shift-1/q25) |
 | 2024 · 05 Apr · Shift 2 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-05-shift-2/q25) |
 | 2024 · 31 Jan · Shift 1 · Q27 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/jan-31-shift-1/q27) |
+| 2023 · 13 Apr · Morning shift · Q32 · third-party record | [ExamArc question and worked record](https://jee.examarc.in/jee-main/q/let-for-x-in-mathbb-r-s-0-x-x-s-k-x-jee-main-2023-9fc3ad68) — numerical recurrence involving iterated integrals. |
+| 2023 · 11 Apr · Morning shift · Q31 · third-party record | [ExamArc question and worked record](https://jee.examarc.in/jee-main/q/for-let-alpha-m-n-int-limit-jee-main-2023-2ded4bc7) — parameter integral and integration-by-parts reduction. |
+| 2023 · 13 Apr · Evening shift · question number unconfirmed · third-party record | [ExamArc question and worked record](https://jee.examarc.in/jee-main/q/the-value-of-e-pi-over-4-int-l-1lgoxpnhf) — tangent-power integral; archive item ID is not used as an exam question number. |
 
+These three older entries are explicitly third-party paper records. ExamArc supplies paper/session locators and worked records; the full original NTA shift PDFs were not independently inspected for these additions in this follow-up. They are therefore not described as separately official-paper-verified.
 NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
 ## JEE Advanced — 39 distinct question stems

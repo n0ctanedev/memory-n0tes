@@ -23,9 +23,9 @@ sidebar:
 
 The Board probable set is written as practice, not as a prediction. Its items are not claimed to be verbatim future-paper questions.
 
-## JEE Main — 20 paper questions
+## JEE Main — 24 distinct paper questions
 
-The bank contains **20 distinct source-located questions**: **16 questions whose principal skill is Applications of Derivatives** and **4 clearly labelled cross-topic PYQs** that test optimisation/extrema through another syllabus unit. There are no publisher-sample or original-practice quota fillers.
+The bank contains **24 distinct source-located questions**: **16 questions whose principal skill is Applications of Derivatives** and **4 clearly labelled cross-topic PYQs** that test optimisation/extrema through another syllabus unit. There are no publisher-sample or original-practice quota fillers.
 
 | Paper identity | Skill / source record |
 |---|---|
@@ -47,8 +47,15 @@ The bank contains **20 distinct source-located questions**: **16 questions whose
 | 2024 · 09 Apr · Shift 1 · Q27 | Local-minimum condition and parameter interval; [NTA 2024 public-notices archive](https://jeemain.nta.nic.in/document-category/2024-public-notices/). |
 | [2024 · 08 Apr · Shift 2 · Q24](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-2/q24) | Maximum-area rectangle in a parabolic region. |
 | [2024 · 30 Jan · Shift 2 · Q52](https://www.lumineet.com/past-papers/jee-main/2024/jan-30-shift-2/q52) | Global extrema on a closed interval. |
-| 2023 · 13 Apr · Shift 1 · Q62 | Trigonometric maximum with stationary-point and endpoint comparison; use the [NTA documents archive](https://jeemain.nta.nic.in/documents/) for the official session record. |
+| 2023 · 10 Apr · Shift 2 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-10-shift-2/q9) — monotonicity of $f(x)+f(1-x)$. |
+| 2023 · 12 Apr · Shift 1 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-12-shift-1/q9) — local maximum of a variable-base exponential. |
+| 2022 · 25 Jul · Shift 1 · Maths Q7 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2022/jul-25-shift-1/q7) — cubic constrained by tangency and derivative data. |
+| 2022 · 26 Jul · Shift 1 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2022/jul-26-shift-1/q9) — maximum at a piecewise-function junction. |
+| 2023 · 13 Apr · Shift 1 · Maths Q10 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-13-shift-1/q10) — trigonometric maximum with stationary-point and endpoint comparison. |
 
+Four additional older entries are labelled third-party paper records. LumiPrep identifies the exam, date, shift and Maths question number and reports the NTA final-key choice; the specific full NTA PDFs were not independently compared during this focused follow-up, so these are not described as separately official-paper-verified.
+
+The four cross-topic items are intentionally identified as such;
 The four cross-topic items are intentionally identified as such; they are not falsely represented as NTA chapter classifications. Current syllabus boundaries: [official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
 
 ## JEE Advanced — 23 distinct stems

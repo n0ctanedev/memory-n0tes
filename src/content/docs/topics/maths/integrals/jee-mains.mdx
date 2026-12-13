@@ -639,6 +639,65 @@ $
 $
 </details>
 
+<details class="entrance-question">
+<summary>JEE Main 2023 · 13 April · Morning shift · Q32</summary>
+
+**Third-party paper record · numerical response** ([question and worked record](https://jee.examarc.in/jee-main/q/let-for-x-in-mathbb-r-s-0-x-x-s-k-x-jee-main-2023-9fc3ad68))
+
+Let $S_0(x)=x$ and, for $k\ge1$, let
+$S_k(x)=C_kx+k\int_0^xS_{k-1}(t)\,dt$, where $C_0=1$ and $C_k=1-\int_0^1S_{k-1}(x)\,dx$.
+
+Find $S_2(3)+6C_3$.
+
+**Solution.** First,
+$C_1=1-\int_0^1x\,dx=\frac12$, so $S_1(x)=\frac{x}{2}+\frac{x^2}{2}$.
+
+Then
+$C_2=1-\int_0^1S_1(x)\,dx=\frac7{12}$ and
+$S_2(x)=\frac{7x}{12}+\frac{x^2}{2}+\frac{x^3}{3}$.
+
+Hence
+$C_3=1-\int_0^1S_2(x)\,dx=1-\left(\frac7{24}+\frac16+\frac1{12}\right)=\frac{11}{24}$,
+while $S_2(3)=\frac{61}{4}$. Therefore
+$\boxed{S_2(3)+6C_3=18}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2023 · 11 April · Morning shift · Q31</summary>
+
+**Third-party paper record · numerical response** ([question and worked record](https://jee.examarc.in/jee-main/q/for-let-alpha-m-n-int-limit-jee-main-2023-2ded4bc7))
+
+For $m,n>0$, define
+$\alpha(m,n)=\int_0^2t^m(1+3t)^n\,dt$.
+If $11\alpha(10,6)+18\alpha(11,5)=p\,14^6$, find $p$.
+
+**Solution.** Integration by parts gives
+$(m+1)\alpha(m,n)=2^{m+1}7^n-3n\alpha(m+1,n-1)$.
+Putting $m=10$ and $n=6$,
+$11\alpha(10,6)+18\alpha(11,5)=2^{11}7^6=32\cdot14^6$.
+Thus $\boxed{p=32}$.
+</details>
+
+<Quiz id="math-integrals-jee-main-2023-apr13-s2-tan-integral" title="JEE Main 2023 · 13 April · Evening shift · question number unconfirmed">
+**Third-party paper record · single-correct** ([question and worked record](https://jee.examarc.in/jee-main/q/the-value-of-e-pi-over-4-int-l-1lgoxpnhf)). The archive's internal item ID is not treated as an exam question number.
+
+The value of
+$\displaystyle\frac{e^{-\pi/4}+\int_0^{\pi/4}e^{-x}\tan^{50}x\,dx}{\int_0^{\pi/4}e^{-x}(\tan^{49}x+\tan^{51}x)\,dx}$
+is:
+
+- [ ] $51$
+- [x] $50$
+- [ ] $25$
+- [ ] $49$
+
+**Solution.** Differentiate $e^{-x}\tan^{50}x$:
+$\frac{d}{dx}(e^{-x}\tan^{50}x)=e^{-x}\left(50\tan^{49}x+50\tan^{51}x-\tan^{50}x\right)$.
+
+Integrating from $0$ to $\pi/4$ gives
+$e^{-\pi/4}=50\int_0^{\pi/4}e^{-x}(\tan^{49}x+\tan^{51}x)\,dx-\int_0^{\pi/4}e^{-x}\tan^{50}x\,dx$.
+The requested numerator is therefore $50$ times the denominator, so the answer is $\boxed{50}$.
+</Quiz>
+
 <QuizResults />
 
-**Count:** 20 distinct paper questions. No publisher-sample or independently authored quota fillers remain.
+**Count:** 23 distinct paper questions: the 20 existing entries plus three older 2023 third-party paper records. No publisher-sample or independently authored quota fillers are used.
