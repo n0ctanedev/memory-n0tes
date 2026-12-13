@@ -34,7 +34,7 @@ sidebar:
 ## Revision-video audit — 14 December 2026
 
 - **Quick Revision (under 30 min): not sourced.** No verified complete-chapter rapid recap under the strict 30-minute maximum was found from the preferred Next Toppers source.
-- **Chapter One-Shot (60–90 min): not sourced.** The approved [Next Toppers / Tapur Ma'am full chapter one-shot](https://www.youtube.com/watch?v=dSkvQBNT9NA) is outside the required range at 2:34:52; the link is intentionally not included here because a verified video ID was not returned by the source audit.
+- **Chapter One-Shot (60–90 min): not sourced.** The Next Toppers / Tapur Ma'am full chapter one-shot is 2:34:52, outside the required range. Its video ID was not independently verified in this audit, so no embed or guessed link is supplied.
 - **Focused Revision (15–20 min, optional): selected.** [Next Toppers — Collision Theory and Arrhenius Equation in 15 Min](https://www.youtube.com/watch?v=VmZXkdJeq2I), 15:38. This is a focused extension recap, not a complete chapter recap.
 - **Extended Chapter One-Shot (120–150 min, optional): not sourced.** The approved full chapter session is 154:52, 4:52 beyond the maximum.
 
