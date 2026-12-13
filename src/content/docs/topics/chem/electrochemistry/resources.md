@@ -45,3 +45,14 @@ The Boards Questions page contains 30 independently worded **Probable** question
 - An original qualitative graph shows conductivity and molar conductivity trends on dilution; it is illustrative, not a reproduced examination-paper figure.
 - JEE Main includes verified 2026 PYQs with dates / shifts and locators. JEE Advanced includes official 2007 Paper 1 Q41 and 2009 Paper 2 Q5. NEET includes PYQs matched to NTA final-key locators for 2026 Re-NEET and 2025.
 - Remaining entrance questions are labelled Practice and are not represented as PYQs.
+
+
+## NEET question-bank research and provenance audit
+
+- Current syllabus basis: [NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/), Chemistry Unit 7 (Redox Reactions and Electrochemistry).
+- Discovery archive: [Turron — NEET Electrochemistry PYQs, 2014–2026](https://www.turron.in/neet/pyq/chemistry/electrochemistry). The archive lists 34 records across 18 NEET/AIPMT papers.
+- This refactor selects 23 distinct in-scope records from NEET 2016–2026. The 2022 nickel–silver item with no single option in the archive is excluded rather than assigning a forced answer. Corrosion questions are excluded because corrosion is not listed in the 2026 NEET Unit 7.
+- Every selected item is labelled **Third-party paper record** because the chapter-wise archive is a discovery/transcription source; the original official booklet was not independently inspected for each question. Answers have been independently recomputed. The archive reports NTA final-key answers for selected years, but the archive’s report is not represented as direct inspection of the NTA key.
+- Count: 23 third-party paper records; 0 official-paper-verified records; 0 publisher/sample questions; 0 original questions. All questions use native Quiz blocks; no hidden question accordions/details.
+- Duplicate check: each selected item has a distinct paper/year/question locator. The Re-NEET and regular NEET 2026 papers are treated as separate sittings.
+- Visual audit: the selected 2018 Latimer-sequence problem retains all four potential steps and values in the visible stem. No selected graph or circuit question has been omitted.

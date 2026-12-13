@@ -41,3 +41,14 @@ sidebar:
 - The concentration-time figure is an original schematic comparing zero- and first-order profiles; it is explanatory, not an official paper image.
 - The activation-energy figure is an original schematic comparing catalysed and uncatalysed energy pathways; it is not a reproduced publisher diagram.
 - JEE Main, JEE Advanced and NEET banks are independently authored practice, not copied question compilations. All items are labelled Practice, not PYQ. Verify official papers and final keys before adding historical questions in a later update.
+
+
+## NEET question-bank research and provenance audit
+
+- Current syllabus basis: [NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/), Chemistry Unit 8.
+- Discovery archive: [Turron — NEET Chemical Kinetics PYQs, 2014–2026](https://www.turron.in/neet/pyq/chemistry/chemical-kinetics). The archive lists 34 records across 18 NEET/AIPMT papers.
+- This refactor selects 25 distinct in-scope records from NEET 2017–2026. Ambiguous Arrhenius-expression transcription and graph-option questions whose option artwork could not be inspected are excluded. The Re-NEET Arrhenius plot is represented by its equivalent intercept/slope relation so the numerical information is retained.
+- Every selected item is labelled **Third-party paper record** because the chapter-wise archive is a discovery/transcription source; the original official booklet was not independently inspected for each question. Answers have been independently recomputed. The archive reports NTA final-key answers for selected years; that report is not presented as direct inspection of the official paper/key.
+- Count: 25 third-party paper records; 0 official-paper-verified records; 0 publisher/sample questions; 0 original questions. All questions use native Quiz blocks; no hidden question accordions/details.
+- Duplicate check: distinct year/paper/question locators are used; NEET 2023 Manipur and the main NEET 2023 paper are separate sittings.
+- Visual audit: graph-based records are represented with their complete mathematical information in visible text (Arrhenius intercept and relation; concentration–time straight-line slope; concentration-independence plots). The source’s original visual alternatives are not reproduced or implied to be official artwork.
