@@ -960,9 +960,11 @@ $
 
 If
 $
+\begin{gathered}
 \alpha=\int_0^1
 e^{9x+3\tan^{-1}x}
 \frac{12+9x^2}{1+x^2}\,dx,
+\end{gathered}
 $
 evaluate
 $
@@ -973,9 +975,11 @@ $
 
 Since
 $
+\begin{aligned}
 \frac{d}{dx}(9x+3\tan^{-1}x)
-=9+\frac{3}{1+x^2}
-=\frac{12+9x^2}{1+x^2},
+&=9+\frac{3}{1+x^2}\\
+&=\frac{12+9x^2}{1+x^2}.
+\end{aligned}
 $
 the integrand is
 $
@@ -996,8 +1000,10 @@ $
 
 Let
 $
-f(x)=7\tan^8x+7\tan^6x-3\tan^4x-3\tan^2x,
-\quad -\frac\pi2<x<\frac\pi2.
+\begin{gathered}
+f(x)=7\tan^8x+7\tan^6x-3\tan^4x-3\tan^2x,\\
+-\frac\pi2<x<\frac\pi2.
+\end{gathered}
 $
 Which statements are correct?
 
@@ -1014,14 +1020,18 @@ f(x)=(1+\tan^2x)(7\tan^6x-3\tan^2x),
 $
 we obtain
 $
+\begin{aligned}
 \int_0^{\pi/4}f(x)\,dx
-=\int_0^1(7t^6-3t^2)\,dt
-=1-1=0.
+&=\int_0^1(7t^6-3t^2)\,dt\\
+&=1-1=0.
+\end{aligned}
 $
 For the weighted integral, use integration by parts with
 $
-u=\tan^{-1}t,\qquad
+\begin{gathered}
+u=\tan^{-1}t,\qquad\\
 dv=(7t^6-3t^2)\,dt.
+\end{gathered}
 $
 Then $v=t^7-t^3$, whose endpoint values at $0$ and $1$ are both zero:
 $
@@ -1040,8 +1050,10 @@ The correct options are $\boxed{A,B}$.
 
 Let
 $
-f'(x)=\frac{192x^3}{2+\sin^4(\pi x)},\qquad
+\begin{gathered}
+f'(x)=\frac{192x^3}{2+\sin^4(\pi x)},\\
 f\left(\frac12\right)=0.
+\end{gathered}
 $
 If
 $
@@ -1062,15 +1074,19 @@ $
 $
 Integrate from $1/2$ to $x$:
 $
-16\left(x^4-\frac1{16}\right)
-\le f(x)\le
+\begin{gathered}
+16\left(x^4-\frac1{16}\right)\\
+\le f(x)\le\\
 24\left(x^4-\frac1{16}\right).
+\end{gathered}
 $
 Integrating again over $[1/2,1]$ gives
 $
-\frac{13}{5}
-\le\int_{1/2}^{1}f(x)\,dx
+\begin{gathered}
+\frac{13}{5}\\
+\le\int_{1/2}^{1}f(x)\,dx\\
 \le\frac{39}{10}.
+\end{gathered}
 $
 Both bounds lie inside $[1,12]$, so option D is valid.
 </Quiz>
@@ -1136,9 +1152,11 @@ f(x)=e^{x^2}.
 $
 Therefore
 $
-F(2)=\int_0^4 f(\sqrt t)\,dt
-=\int_0^4e^t\,dt
-=\boxed{e^4-1}.
+\begin{aligned}
+F(2)&=\int_0^4 f(\sqrt t)\,dt\\
+&=\int_0^4e^t\,dt\\
+&=\boxed{e^4-1}.
+\end{aligned}
 $
 </Quiz>
 
@@ -1183,8 +1201,10 @@ $
 
 Polynomial division gives
 $
+\begin{aligned}
 \frac{x^4(1-x)^4}{1+x^2}
-=x^6-4x^5+5x^4-4x^2+4-\frac4{1+x^2}.
+&=x^6-4x^5+5x^4-4x^2+4-\frac4{1+x^2}.
+\end{aligned}
 $
 Therefore
 $
@@ -1203,10 +1223,12 @@ $
 
 For $a\in\mathbb R$, $a\ne-1$, suppose
 $
+\begin{gathered}
 \lim_{n\to\infty}
 \frac{\displaystyle\sum_{r=1}^{n}r^a}
 {(n+1)^{a-1}\displaystyle\sum_{r=1}^{n}(na+r)}
 =\frac1{60}.
+\end{gathered}
 $
 Which values of $a$ satisfy the equation?
 
@@ -1222,9 +1244,11 @@ $
 $
 Thus
 $
+\begin{aligned}
 \frac{1/(a+1)}{a+1/2}
-=\frac{2}{(a+1)(2a+1)}
-=\frac1{60}.
+&=\frac{2}{(a+1)(2a+1)}\\
+&=\frac1{60}.
+\end{aligned}
 $
 So
 $
@@ -1241,9 +1265,10 @@ $
 
 For $n=1,2,\ldots$, let
 $
-S_n=\sum_{k=1}^{n}\frac{n}{n^2+kn+k^2},
-\qquad
+\begin{gathered}
+S_n=\sum_{k=1}^{n}\frac{n}{n^2+kn+k^2},\\
 T_n=\sum_{k=0}^{n-1}\frac{n}{n^2+kn+k^2}.
+\end{gathered}
 $
 Which statements are true?
 
@@ -1256,8 +1281,10 @@ Which statements are true?
 
 Both sums approximate
 $
+\begin{aligned}
 \int_0^1\frac{dx}{1+x+x^2}
-=\frac{\pi}{3\sqrt3}.
+&=\frac{\pi}{3\sqrt3}.
+\end{aligned}
 $
 The integrand is decreasing on $[0,1]$. $S_n$ is the right-endpoint sum, hence smaller; $T_n$ is the left-endpoint sum, hence larger. The correct options are $\boxed{A,D}$.
 </Quiz>
