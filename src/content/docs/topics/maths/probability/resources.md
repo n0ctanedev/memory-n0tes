@@ -26,7 +26,7 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 - [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) and [Wegenz Probability archive](https://pyq.wegenz.in/main/maths/probability/) — secondary question-level discovery sources for the linked Main records from 2022–2026.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
 
-The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
+The JEE Main bank contains **29 third-party paper records** from 2022–2026; none is presented as official-paper-verified. Their reported dates/shifts and individual source locators are retained, and answers are independently recalculated. No publisher/sample material or original filler is mixed into this PYQ set.
 
 ## JEE Advanced
 
@@ -37,7 +37,13 @@ The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2
 - [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multiple-correct Probability question.
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this bank. Bernoulli/binomial-distribution archive entries are excluded because the detailed syllabus does not list that distribution. Recheck against the 2027 detailed syllabus when published.
 
-The JEE Advanced bank contains **25 distinct PYQ stems** (27 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
+The JEE Advanced bank contains **25 distinct stems** (27 response cards, with two linked shared-stem passages counted once): **1 official-paper-verified PYQ** (2017 Paper 2 Q43) and **24 third-party paper records**. Official paper question numbers are used only where checked; chapter-bank sequence numbers are never passed off as exam question numbers.
+
+## Diagram and visual-question audit
+
+- JEE Main's 4×4 board probability question is accompanied by a theme-adaptive redraw in `assets/four-by-four-board.svg`. Its source is the linked third-party paper record; the diagram is not presented as an official-paper scan.
+- JEE Advanced's 6×6 lattice question is accompanied by `assets/six-by-six-lattice.svg`. The 7×7 intersection-point geometry is preserved in a palette-adaptive schematic. The item remains a third-party paper record because the original official paper was not independently matched.
+- The figures are rendered through `ThemeSvg`, use N0ct palette variables, and include accessible titles/descriptions.
 
 ## Revision videos
 

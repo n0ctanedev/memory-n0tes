@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 360" role="img" aria-labelledby="title desc">
+<rect width="100%" height="100%" fill="var(--n0ct-base)" opacity="0.04"/>
+
+<title id="title">Two-chamber liquid dielectric capacitor</title>
+<desc id="desc">Two horizontal metal plates M1 and M2 form a capacitor around an insulating container split into equal chambers. Liquid with relative permittivity 15 is 1.25 metres high in the left chamber; air with relative permittivity 1 sits above it. The right chamber has liquid 0.75 metres high and air above. The total height is 2 metres and each chamber is 1 metre wide.</desc>
+<g stroke="var(--n0ct-text-primary)" stroke-width="2.2" fill="none">
+<path d="M75 58H500M75 300H500" stroke-width="4"/>
+<path d="M125 58V300M275 58V300M425 58V300"/>
+<path d="M275 285V300" stroke-dasharray="4 3"/>
+<path d="M130 150H270V300H130Z" fill="var(--n0ct-text-primary)" opacity=".15"/>
+<path d="M280 210H420V300H280Z" fill="var(--n0ct-text-primary)" opacity=".15"/>
+<path d="M130 150H270M280 210H420"/>
+<path d="M103 58V300M95 58H111M95 300H111"/>
+<path d="M130 326H275M130 319V333M275 319V333"/>
+<path d="M280 326H425M280 319V333M425 319V333"/>
+<path d="M275 275H292" stroke-dasharray="3 4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="17">
+<text x="45" y="55">M₁</text><text x="45" y="307">M₂</text><text x="85" y="183" text-anchor="end">2 m</text><text x="202" y="229" text-anchor="middle">εᵣ = 15</text><text x="202" y="136" text-anchor="middle">air (εᵣ = 1)</text><text x="350" y="266" text-anchor="middle">εᵣ = 15</text><text x="350" y="190" text-anchor="middle">air (εᵣ = 1)</text><text x="202" y="352" text-anchor="middle">1 m</text><text x="350" y="352" text-anchor="middle">1 m</text><text x="216" y="169">hL = 1.25 m</text><text x="355" y="227">hR = 0.75 m</text>
+</g>
+<path d="M275 285Q282 285 282 277" stroke="var(--n0ct-text-primary)" stroke-width="2" fill="none"/>
+</svg>

@@ -1,22 +1,94 @@
 ---
 title: "Probability — JEE Advanced"
-description: "JEE Advanced Probability PYQs with worked solutions and source locators."
+description: "25 JEE Advanced Probability paper stems: one official-paper-verified question and 24 third-party records, with worked solutions."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import sixBySixLatticeSvg from './assets/six-by-six-lattice.svg?raw';
 
 # Probability — JEE Advanced
 
 **Coverage:** classical probability, conditional probability, independence, Bayes' theorem, repeated experiments and random variables (including expectation). The Bernoulli/binomial-distribution questions in some chapter-wise archives are deliberately excluded: that distribution is not listed in the latest complete JEE Advanced syllabus reviewed for this bank. The 2027 detailed syllabus should be checked when published.
 
-## Previous-year questions
 
-This bank contains **25 distinct PYQ stems** from 2013–2026. The 2021 and 2018 shared paragraphs each have two linked subquestions, but each paragraph counts once toward the quota. Question numbers are the printed mathematics-paper numbers where verified; no chapter-bank sequence number is presented as an exam question number. The linked question records are secondary transcriptions; official paper archives are linked separately below.
+This bank contains **25 distinct paper-record stems** from 2013–2026. Shared 2021/2018 passages keep their linked subquestions together and count once. One item is linked to its inspected official paper; the remaining records are secondary transcriptions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Shared stem — JEE Advanced 2021 Paper 1, Questions 5–6:** Three numbers are chosen independently with replacement from $\{1,2,\ldots,100\}$.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Shared stem — JEE Advanced 2018 Paper 1, Questions 17–18:** Five students $S_1,\ldots,S_5$ are randomly assigned five seats $R_1,\ldots,R_5$ in a row; initially $S_i$ has seat $R_i$.
+
+## Official-paper-verified PYQs
+
+The original official paper was inspected for each item. Answer-key verification is identified separately in the question label and chapter Resources.
+
+<Quiz id="math-adv-prob-pyq-2017-p2-q43" title="2017 · Paper 2 · Q43">
+**Verified PYQ · official paper checked; solution independently checked**
+
+**JEE Advanced 2017 · Paper 2 · Q43 · Single correct**
+
+Three non-negative integers $x,y,z$ are chosen at random subject to $x+y+z=10$. Find the probability that $z$ is even.
+
+- [ ] $5/11$
+- [x] $6/11$
+- [ ] $1/2$
+- [ ] $36/55$
+
+---
+
+The total number of ordered triples is $\binom{12}{2}=66$. For even $z=0,2,4,6,8,10$, the numbers of possible $(x,y)$ pairs are $11,9,7,5,3,1$. There are $36$ favourable triples, so the probability is $36/66=\boxed{6/11}$.
+
+[Official paper](https://jeeadv.ac.in/past_qps/2017_2.pdf)
+</Quiz>
+
+## Third-party paper records (not official-paper-verified)
+
+These are secondary paper transcriptions or scans. The original official paper was not independently inspected for question identity; answer verification is described in chapter Resources.
 
 <Quiz id="math-adv-prob-pyq-2026-p1-q21" title="2026 · Paper 1 · Q5">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2026 · Paper 1 · Q5 · Multiple correct**
 
 Box I contains 6 red and 9 green balls; Box II contains 8 red and 12 green balls. All balls are mixed and one is selected. Let $E_1,E_2$ denote selection from Box I and II, and $F_1,F_2$ denote red and green selection. Which statements are true?
@@ -33,28 +105,42 @@ Both boxes have red fraction $2/5$ and green fraction $3/5$. The overall red fra
 [Question record](https://www.getmarks.app/exams/questions/suppose-that-box-i-contains-red-balls-and-6a0be50c44d287c9361e5c7c) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2025 · Paper 1 · Q2</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2025 · Paper 1 · Q2**
 
 **JEE Advanced 2025 · Paper 1 · Q2 · Numerical**
 
 Three students $S_1,S_2,S_3$ are given a problem. Assume their solving events are independent. Let $U$ be the event that at least one solves it; $V$ that $S_1$ solves it given neither $S_2$ nor $S_3$ solves it; and $W$ that $S_2$ solves it while $S_3$ does not. If $P(U)=1/2$, $P(V)=1/10$ and $P(W)=1/12$, find the probability that $S_3$ solves it.
+
+[Question record](https://www.getmarks.app/exams/questions/three-students-and-are-given-a-problem-to-685102bd6bba689a3eb09c70) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 0.361111
 
 ---
 
 $P(V)=P(S_1)$ by independence, so $P(S_1)=1/10$. Also $(1-p_1)(1-p_2)(1-p_3)=1/2$ and $p_2(1-p_3)=1/12$. Substituting $p_1=1/10$ gives $(1-p_2)(1-p_3)=5/9$. Dividing the two relations yields $p_2/(1-p_2)=3/20$, so $p_2=3/23$. Then $1-p_3=23/36$, hence $\boxed{p_3=13/36}$.
-
-[Question record](https://www.getmarks.app/exams/questions/three-students-and-are-given-a-problem-to-685102bd6bba689a3eb09c70) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-<details class="entrance-question">
-<summary>2025 · Paper 2 · Q11</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2025 · Paper 2 · Q11**
 
 **JEE Advanced 2025 · Paper 2 · Q11 · Numerical**
 
 Three independent units $M_1,M_2,M_3$ produce bulbs in the ratio $2:2:1$. Overall, 20% are defective; 15% of $M_1$'s bulbs are defective. Given that a randomly selected defective bulb came from $M_2$ with probability $2/5$, find the defect probability for a bulb selected from $M_3$.
+
+[Question record](https://www.getmarks.app/exams/questions/a-factory-has-a-total-of-three-manufacturing-685102c26bba689a3eb09ca9) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 0.30
 
@@ -64,11 +150,11 @@ Let the defect probabilities be $d_1,d_2,d_3$. By Bayes' theorem,
 $\frac{(2/5)d_2}{1/5}=2/5$, so $d_2=1/5$. The total-defect equation is
 $1/5=(2/5)(3/20)+(2/5)(1/5)+(1/5)d_3$.
 Solving gives $d_3=\boxed{0.30}$.
-
-[Question record](https://www.getmarks.app/exams/questions/a-factory-has-a-total-of-three-manufacturing-685102c26bba689a3eb09ca9) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
 <Quiz id="math-adv-prob-pyq-2024-p1-q19" title="2024 · Paper 1 · Q2">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2024 · Paper 1 · Q2 · Single correct**
 
 A student answers true-false questions, always correctly when they know the answer and guessing otherwise. A guess is correct with probability $1/2$. Given that an answer is correct, the probability it was guessed is $1/6$. Find the probability that the student knows the answer.
@@ -85,12 +171,20 @@ Let $g=P(\text{guess})$. Then $P(\text{guessed and correct})=g/2$. Bayes' condit
 [Question record](https://www.getmarks.app/exams/questions/a-student-appears-for-a-quiz-consisting-of-66965dc9d603121f43a3d541) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2024 · Paper 2 · Q9</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2024 · Paper 2 · Q9**
 
 **JEE Advanced 2024 · Paper 2 · Q9 · Numerical**
 
 A bag contains 3 white, 6 green and the remaining blue balls, for a total of $N$. Three balls are drawn successively without replacement. If $P(W_1\cap G_2\cap B_3)=2/(5N)$ and $P(B_3\mid W_1\cap G_2)=2/9$, find $N$.
+
+[Question record](https://www.getmarks.app/exams/questions/a-bag-contains-balls-out-of-which-3-66965deed603121f43a45b89) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 11
 
@@ -99,11 +193,11 @@ A bag contains 3 white, 6 green and the remaining blue balls, for a total of $N$
 $P(B_3\mid W_1\cap G_2)=\dfrac{P(W_1\cap G_2\cap B_3)}{P(W_1\cap G_2)}$. Since $P(W_1\cap G_2)=\frac3N\frac6{N-1}$, substitution gives
 $\frac{2/(5N)}{18/[N(N-1)]}=2/9$.
 Solving gives $N-1=10$, so $\boxed{11}$.
-
-[Question record](https://www.getmarks.app/exams/questions/a-bag-contains-balls-out-of-which-3-66965deed603121f43a45b89) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
 <Quiz id="math-adv-prob-pyq-2023-p2-q19" title="2023 · Paper 2 · Q2">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2023 · Paper 2 · Q2 · Single correct**
 
 A coin is tossed repeatedly until two consecutive outcomes are equal. Each toss gives a head with probability $1/3$. Find the probability that the experiment stops with a head.
@@ -122,12 +216,22 @@ Grouping successive pairs gives a geometric series with sum $\boxed{5/21}$.
 [Question record](https://www.getmarks.app/exams/questions/consider-an-experiment-of-tossing-a-coin-repeatedly-64b16aaaf23ac7d519f9b678) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2023 · Paper 2 · Q16</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2023 · Paper 2 · Q16**
 
 **JEE Advanced 2023 · Paper 2 · Q16 · Numerical**
 
+<ThemeSvg svg={sixBySixLatticeSvg} />
+
 A $6\times6$ square grid has 49 intersection points. Each point is equally likely to be chosen. Two points are friends if adjacent in a row or column. Let $X$ be the number of friends of the chosen point. Find $7E(X)$.
+
+[Question record](https://www.getmarks.app/exams/questions/consider-the-6-6-square-in-the-figure-64b16aabf23ac7d519f9b686) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 24
 
@@ -135,12 +239,13 @@ A $6\times6$ square grid has 49 intersection points. Each point is equally likel
 
 Among the 49 points there are 4 corners of degree 2, 20 non-corner boundary points of degree 3 and 25 interior points of degree 4. Thus
 $E(X)=\dfrac{4(2)+20(3)+25(4)}{49}=\dfrac{24}{7}$, so $\boxed{7E(X)=24}$.
-
-[Question record](https://www.getmarks.app/exams/questions/consider-the-6-6-square-in-the-figure-64b16aabf23ac7d519f9b686) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-<details class="entrance-question">
-<summary>2022 · Paper 1 · Q16</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2022 · Paper 1 · Q16**
 
 **JEE Advanced 2022 · Paper 1 · Q16 · Match the following**
 
@@ -158,16 +263,21 @@ with P: $3/8$, Q: $11/16$, R: $5/16$, S: $355/864$, T: $77/432$.
 - I–P, II–R, III–Q, IV–S
 - I–P, II–R, III–Q, IV–T
 
+[Question record](https://www.getmarks.app/exams/questions/two-players-p-1-and-p-2-64b16a9af23ac7d519f9b5e7) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
+
 **Answer:** I–Q, II–R, III–T, IV–S (Option A).
 
 ---
 
 Per round, $P(\text{win})=P(\text{loss})=5/12$ and $P(\text{draw})=1/6$. For two rounds, $P(X_2>Y_2)=5/16$, $P(X_2=Y_2)=3/8$, so $P(X_2\ge Y_2)=11/16$. For three rounds, $P(X_3=Y_3)=77/432$ and symmetry gives $P(X_3>Y_3)=\frac12(1-77/432)=355/864$. Hence option A.
-
-[Question record](https://www.getmarks.app/exams/questions/two-players-p-1-and-p-2-64b16a9af23ac7d519f9b5e7) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
 <Quiz id="math-adv-prob-pyq-2022-p2-q35" title="2022 · Paper 2 · Q17">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2022 · Paper 2 · Q17 · Single correct**
 
 Box I has 8 red, 3 blue and 5 green balls; Box II has 24 red, 9 blue and 15 green; Box III has 1 blue, 12 green and 3 yellow; Box IV has 10 green, 16 orange and 6 white. Select a ball from Box I. If it is red, select from Box II; if blue, from Box III; if green, from Box IV. Find the probability of selecting a white ball given that at least one of the two selected balls is green.
@@ -185,6 +295,8 @@ A white ball can only be drawn from Box IV, which is selected when the first bal
 </Quiz>
 
 <Quiz id="math-adv-prob-pyq-2021-p1-q22" title="2021 · Paper 1 · Q3">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2021 · Paper 1 · Q3 · Single correct**
 
 Let $E_1=\{1,2,3\}$, $F_1=\{1,3,4\}$ and $G_1=\{2,3,4,5\}$. Choose two elements from $E_1$ to form $S_1$, set $E_2=E_1-S_1$, $F_2=F_1\cup S_1$; choose two elements uniformly without replacement from $F_2$ to form $S_2$, set $G_2=G_1\cup S_2$; choose two elements uniformly without replacement from $G_2$ to form $S_3$ and set $E_3=E_2\cup S_3$. Given $E_1=E_3$, find $P(S_1=\{1,2\}\mid E_1=E_3)$.
@@ -205,14 +317,20 @@ The first divided by their sum is $\boxed{1/5}$.
 [Question record](https://www.getmarks.app/exams/questions/consider-three-sets-e-1-1-64b16a8cf23ac7d519f9b56a) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-**Shared stem — JEE Advanced 2021 Paper 1, Questions 5–6:** Three numbers are chosen independently with replacement from $\{1,2,\ldots,100\}$.
+**Third-party paper record · not official-paper-verified**
 
-<details class="entrance-question">
-<summary>2021 · Paper 1 · Q5</summary>
+{/* entrance-question */}
+
+**2021 · Paper 1 · Q5**
 
 **JEE Advanced 2021 · Paper 1 · Q5 · Numerical**
 
  Let $p_1$ be the probability that their maximum is at least 81. Find $\frac{625}{4}p_1$.
+
+[Question record](https://www.getmarks.app/exams/questions/three-numbers-are-chosen-at-random-one-after-64b16a8cf23ac7d519f9b56c) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 76.25
 
@@ -221,16 +339,22 @@ The first divided by their sum is $\boxed{1/5}$.
 The complement is that all three numbers lie in $\{1,\ldots,80\}$. Hence
 $p_1=1-(80/100)^3=61/125$ and
 $\frac{625}{4}p_1=\boxed{76.25}$.
-
-[Question record](https://www.getmarks.app/exams/questions/three-numbers-are-chosen-at-random-one-after-64b16a8cf23ac7d519f9b56c) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-<details class="entrance-question">
-<summary>2021 · Paper 1 · Q6</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2021 · Paper 1 · Q6**
 
 **JEE Advanced 2021 · Paper 1 · Q6 · Numerical**
 
 Let $p_2$ be the probability that the minimum is at most 40. Find $\frac{125}{4}p_2$.
+
+[Question record](https://www.getmarks.app/exams/questions/three-numbers-are-chosen-at-random-one-after-64b16a8cf23ac7d519f9b56d) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 24.5
 
@@ -239,11 +363,11 @@ Let $p_2$ be the probability that the minimum is at most 40. Find $\frac{125}{4}
 The complement is that all three numbers lie in $\{41,\ldots,100\}$. Thus
 $p_2=1-(60/100)^3=98/125$, and
 $\frac{125}{4}p_2=\boxed{24.5}$.
-
-[Question record](https://www.getmarks.app/exams/questions/three-numbers-are-chosen-at-random-one-after-64b16a8cf23ac7d519f9b56d) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
 <Quiz id="math-adv-prob-pyq-2021-p1-q32" title="2021 · Paper 1 · Q13">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2021 · Paper 1 · Q13 · Multiple correct**
 
 Given $P(E)=1/8$, $P(F)=1/6$, $P(G)=1/4$ and $P(E\cap F\cap G)=1/10$, which statements must be true?
@@ -260,23 +384,31 @@ Use $P(E\cap F\cap G^c)\le P(E)-P(EFG)=1/40$ and $P(E^c\cap F\cap G)\le P(F)-P(E
 [Question record](https://www.getmarks.app/exams/questions/let-e-f-and-g-be-three-64b16a8df23ac7d519f9b574) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2021 · Paper 2 · Q17</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2021 · Paper 2 · Q17**
 
 **JEE Advanced 2021 · Paper 2 · Q17 · Numerical**
 
 A number is chosen uniformly from $\{1,2,\ldots,2000\}$. Let p be the probability that it is a multiple of 3 or 7. Find $500p$.
+
+[Question record](https://www.getmarks.app/exams/questions/a-number-is-chosen-at-random-from-the-64b16a94f23ac7d519f9b5b1) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 214
 
 ---
 
 By inclusion-exclusion, the count is $\lfloor2000/3\rfloor+\lfloor2000/7\rfloor-\lfloor2000/21\rfloor=666+285-95=856$. Thus $p=856/2000=214/500$ and $\boxed{500p=214}$.
-
-[Question record](https://www.getmarks.app/exams/questions/a-number-is-chosen-at-random-from-the-64b16a94f23ac7d519f9b5b1) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
 <Quiz id="math-adv-prob-pyq-2020-p1-q23" title="2020 · Paper 1 · Q5">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2020 · Paper 1 · Q5 · Single correct**
 
 Coin $C_1$ has head probability $2/3$ and is tossed twice; coin $C_2$ has head probability $1/3$ and is tossed twice. Let $\alpha,\beta$ be their respective head counts. Find the probability that $x^2-\alpha x+\beta$ has equal real roots.
@@ -296,23 +428,31 @@ Total $=\boxed{20/81}$.
 [Question record](https://www.getmarks.app/exams/questions/let-c-1-and-c-2-be-two-64b16a80f23ac7d519f9b4fe) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2020 · Paper 2 · Q15</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2020 · Paper 2 · Q15**
 
 **JEE Advanced 2020 · Paper 2 · Q15 · Numerical**
 
 Two fair dice are rolled repeatedly until the sum is either prime or a perfect square. Given that a perfect square occurs before a prime, find $14p$, where p is the probability that this first perfect square is odd.
+
+[Question record](https://www.getmarks.app/exams/questions/two-fair-dice-each-with-faces-numbered-1-64b16a87f23ac7d519f9b53e) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 8
 
 ---
 
 The square sums are 4 and 9, with 7 outcomes total; the odd square sum 9 has 4 outcomes. The non-stopping sums are 6, 8, 10 and 12, giving 14 outcomes. Repeated non-stopping rolls form the same geometric factor in numerator and denominator, so $p=(4/36)/(7/36)=4/7$. Hence $\boxed{14p=8}$.
-
-[Question record](https://www.getmarks.app/exams/questions/two-fair-dice-each-with-faces-numbered-1-64b16a87f23ac7d519f9b53e) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
 <Quiz id="math-adv-prob-pyq-2019-p1-q28" title="2019 · Paper 1 · Q17">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2019 · Paper 1 · Q17 · Multiple correct**
 
 Bags $B_1,B_2,B_3$ contain respectively (5 red,5 green), (3 red,5 green), and (5 red,3 green). Their selection probabilities are $3/10,3/10,4/10$. A ball is selected from the chosen bag. Which statements are true?
@@ -329,42 +469,55 @@ $P(G)=\frac3{10}\frac5{10}+\frac3{10}\frac5{8}+\frac4{10}\frac3{8}=39/80$. Also 
 [Question record](https://www.getmarks.app/exams/questions/there-are-three-bags-b-1-b-64b16a75f23ac7d519f9b497) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2019 · Paper 1 · Q18</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2019 · Paper 1 · Q18**
 
 **JEE Advanced 2019 · Paper 1 · Q18 · Numerical**
 
 Choose uniformly from all $3\times3$ matrices with entries in $\{0,1\}$. Let $E_1$ be the event $\det A=0$ and $E_2$ the event that the sum of all entries is 7. Find $P(E_1\mid E_2)$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-s-be-the-sample-space-of-all-64b16a75f23ac7d519f9b49b) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 0.5
 
 ---
 
 Given a sum of 7, each matrix has exactly two zero entries. There are $\binom92=36$ placements. The determinant is zero exactly when the two zeros share a row or a column: 6 choices of row/column and 3 placements within it, giving 18 matrices. Thus the conditional probability is $18/36=\boxed{1/2}$.
-
-[Question record](https://www.getmarks.app/exams/questions/let-s-be-the-sample-space-of-all-64b16a75f23ac7d519f9b49b) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-<details class="entrance-question">
-<summary>2019 · Paper 2</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2019 · Paper 2**
 
 **JEE Advanced 2019 · Paper 2 · Numerical**
 
 Let $S=\{1,2,3,4,5,6\}$ with equally likely outcomes. If events A and B are independent and $1\le|B|<|A|$, find the number of ordered pairs $(A,B)$.
+
+[Question record](https://www.getmarks.app/exams/questions/let-x-denote-the-number-of-elements-in-64b16a7bf23ac7d519f9b4ce) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** 422
 
 ---
 
 Independence requires $|S||A\cap B|=|A||B|$, i.e. $6|A\cap B|=|A||B|$. Enumerating the admissible size pairs with $1\le|B|<|A|\le6$ and choosing the intersection and remaining elements gives the total $\boxed{422}$ ordered pairs.
-
-[Question record](https://www.getmarks.app/exams/questions/let-x-denote-the-number-of-elements-in-64b16a7bf23ac7d519f9b4ce) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-**Shared stem — JEE Advanced 2018 Paper 1, Questions 17–18:** Five students $S_1,\ldots,S_5$ are randomly assigned five seats $R_1,\ldots,R_5$ in a row; initially $S_i$ has seat $R_i$.
+**Third-party paper record · not official-paper-verified**
 
-<details class="entrance-question">
-<summary>2018 · Paper 1 · Q17</summary>
+{/* entrance-question */}
+
+**2018 · Paper 1 · Q17**
 
 **JEE Advanced 2018 · Paper 1 · Q17 · Single correct**
 
@@ -375,17 +528,21 @@ Independence requires $|S||A\cap B|=|A||B|$, i.e. $6|A\cap B|=|A||B|$. Enumerati
 - $7/40$
 - $1/5$
 
----
+[Question record](https://www.getmarks.app/exams/questions/paragraph-there-are-five-students-s-1-64b16a69f23ac7d519f9b432) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 Fix $S_1$ in the first seat. The remaining four must form a derangement. The derangement count is
 $4!(1/2!-1/3!+1/4!)=9$.
 Out of $5!=120$ assignments, the probability is $9/120=\boxed{3/40}$.
-
-[Question record](https://www.getmarks.app/exams/questions/paragraph-there-are-five-students-s-1-64b16a69f23ac7d519f9b432) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-<details class="entrance-question">
-<summary>2018 · Paper 1 · Q18</summary>
+**Third-party paper record · not official-paper-verified**
+
+{/* entrance-question */}
+
+**2018 · Paper 1 · Q18**
 
 **JEE Advanced 2018 · Paper 1 · Q18 · Single correct**
 
@@ -396,31 +553,17 @@ For each adjacent original pair $(S_i,S_{i+1})$, let $T_i$ be the event that the
 - $7/60$
 - $1/5$
 
----
+[Question record](https://www.getmarks.app/exams/questions/paragraph-there-are-five-students-s-1-64b16a6af23ac7d519f9b433) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 By inclusion-exclusion on the four forbidden adjacency events, the number of permutations with none of the four original adjacent pairs remaining adjacent is 14. Therefore the probability is $14/5!=\boxed{7/60}$.
-
-[Question record](https://www.getmarks.app/exams/questions/paragraph-there-are-five-students-s-1-64b16a6af23ac7d519f9b433) · [Official JEE Advanced archive](https://jeeadv.ac.in/past_qps.html)
 </details>
 
-<Quiz id="math-adv-prob-pyq-2017-p2-q43" title="2017 · Paper 2 · Q43">
-**JEE Advanced 2017 · Paper 2 · Q43 · Single correct**
-
-Three non-negative integers $x,y,z$ are chosen at random subject to $x+y+z=10$. Find the probability that $z$ is even.
-
-- [ ] $5/11$
-- [x] $6/11$
-- [ ] $1/2$
-- [ ] $36/55$
-
----
-
-The total number of ordered triples is $\binom{12}{2}=66$. For even $z=0,2,4,6,8,10$, the numbers of possible $(x,y)$ pairs are $11,9,7,5,3,1$. There are $36$ favourable triples, so the probability is $36/66=\boxed{6/11}$.
-
-[Official paper](https://jeeadv.ac.in/past_qps/2017_2.pdf)
-</Quiz>
-
 <Quiz id="math-prob-adv-pyq-2016-p1-q23" title="2016 · Paper 1 · Q23">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2016 · Paper 1 · Q23 · Single correct**
 
 A factory has two plants $T_1,T_2$. They produce 20% and 80% of the computers, respectively. Overall, 7% are defective, and
@@ -443,6 +586,8 @@ $P(T_2\mid \overline D)= \frac{0.8(39/40)}{0.2(30/40)+0.8(39/40)} =\boxed{78/93}
 </Quiz>
 
 <Quiz id="math-prob-adv-pyq-2016-p2-q33" title="2016 · Paper 2 · Q33">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2016 · Paper 2 · Q33 · Single correct**
 
 Football teams $T_1,T_2$ play two independent games. In each game, the probabilities that $T_1$ wins, draws or loses are $1/2,1/6,1/3$. A win gives 3 points, a draw 1 point and a loss 0 points. If $X,Y$ are their total points after two games, find $P(X>Y)$.
@@ -461,6 +606,8 @@ $P(X>Y)=(1/2)^2+2(1/2)(1/6)=\boxed{5/12}$.
 </Quiz>
 
 <Quiz id="math-prob-adv-pyq-2015-p2-q37" title="2015 · Paper 2 · Q37">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2015 · Paper 2 · Q37 · Multiple correct**
 
 Let $n_1,n_2$ be the numbers of red and black balls in Box I, and $n_3,n_4$ the numbers of red and black balls in Box II. A box is selected at random and a ball is drawn from it. Given that the ball is red, the probability it came from Box II is $1/3$. Which choices are possible?
@@ -480,6 +627,8 @@ For A this is $(1/4)/(1/2+1/4)=1/3$; for B it is $(1/6)/(1/3+1/6)=1/3$. C gives 
 </Quiz>
 
 <Quiz id="math-prob-adv-pyq-2014-p2-q31" title="2014 · Paper 2 · Q31">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2014 · Paper 2 · Q31 · Single correct**
 
 Box 1 contains cards numbered $1,2,3$; Box 2 contains $1,2,3,4,5$; Box 3 contains $1,2,3,4,5,6,7$. One card is drawn from each box. Find the probability that the sum of the three numbers is odd.
@@ -498,6 +647,8 @@ $P(\text{odd sum})=(29+24)/(3\cdot5\cdot7)=\boxed{53/105}$.
 </Quiz>
 
 <Quiz id="math-prob-adv-pyq-2013-p1-q24" title="2013 · Paper 1 · Q24">
+**Third-party paper record · not official-paper-verified**
+
 **JEE Advanced 2013 · Paper 1 · Q24 · Single correct**
 
 Four persons independently solve a problem correctly with probabilities $1/2,3/4,1/4,1/8$. Find the probability that at least one solves it correctly.

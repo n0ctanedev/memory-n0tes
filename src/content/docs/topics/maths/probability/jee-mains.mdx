@@ -1,6 +1,6 @@
 ---
 title: "Probability — JEE Main"
-description: "JEE Main Probability PYQs with worked solutions and source locators."
+description: "Secondary JEE Main Probability paper records from 2022–2026, with worked solutions and question-level source locators."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -8,17 +8,22 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import fourByFourBoardSvg from './assets/four-by-four-board.svg?raw';
 
 # Probability — JEE Main
 
 **Syllabus boundary:** probability of an event; addition and multiplication theorems; conditional probability and independence; Bayes' theorem; probability distribution of a random variable. Questions whose main requirement is an excluded topic are not included merely because they contain the word probability.
 
-## Previous-year questions
 
-This bank contains **29 third-party paper transcriptions** from JEE Main 2022–2026. Each item carries its reported exam date and shift and links to an individual source record. These are secondary locators, not NTA-hosted question-paper files; solutions have been recalculated, and the linked source's answer-key claim is not represented as an NTA document.
+The Main bank contains **29 third-party paper records** from 2022–2026. Their reported dates/shifts and question-level archive links are retained; none is presented as official-paper-verified. Answers are independently recalculated.
+
+## Third-party paper records (not official-paper-verified)
+
+These are secondary paper transcriptions or scans. The original official paper was not independently inspected for question identity; answer verification is described in chapter Resources.
 
 <Quiz id="math-prob-main-pyq-01" title="2026 · 6 April · Evening Shift">
-**Third-party paper record · JEE Main 2026 · 6 April · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2026 · 6 April · Evening Shift**
 
 A bag contains 6 blue and 6 green balls. Pairs are drawn without replacement until the bag is empty. Find the probability that every pair contains one blue and one green ball.
 
@@ -38,7 +43,7 @@ $\prod_{k=1}^{6}\dfrac{k}{2k-1}=\dfrac{6\cdot5\cdot4\cdot3\cdot2\cdot1}{11\cdot9
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-02" title="2026 · 2 April · Evening Shift">
-**Third-party paper record · JEE Main 2026 · 2 April · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2026 · 2 April · Evening Shift**
 
 A fair coin is tossed repeatedly. Each head gives 10 points and each tail gives 5 points. If the probability of obtaining exactly 30 points is $m/n$ in lowest terms, find $m+n$.
 
@@ -56,7 +61,7 @@ $P=43/64$, so $m+n=43+64=\boxed{107}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-03" title="2026 · 22 January · Morning Shift">
-**Third-party paper record · JEE Main 2026 · 22 January · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2026 · 22 January · Morning Shift**
 
 Two distinct numbers are selected at random from $1,2,\ldots,50$. Find the probability that their product is divisible by 3.
 
@@ -74,7 +79,7 @@ $P=1-\dfrac{\binom{34}{2}}{\binom{50}{2}}=1-\dfrac{561}{1225}=\boxed{664/1225}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-04" title="2026 · 21 January · Morning Shift">
-**Third-party paper record · JEE Main 2026 · 21 January · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2026 · 21 January · Morning Shift**
 
 The mean and variance of $2,4,10,x,12,14,y$ are 8 and 16, with $x>y$. Two numbers are selected without replacement from $\{1,2,3,x-4,y,5\}$. Find the probability that the smaller selected number is less than 4.
 
@@ -92,7 +97,7 @@ $P(\text{smaller}<4)=1-\dfrac{\binom32}{\binom62}=1-\dfrac15=\boxed{4/5}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-05" title="2025 · 4 April · Morning Shift">
-**Third-party paper record · JEE Main 2025 · 4 April · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2025 · 4 April · Morning Shift**
 
 A 12-person committee is formed from 4 engineers, 2 doctors and 10 professors. Find the probability that it contains at least 3 engineers and at least 1 doctor.
 
@@ -111,7 +116,7 @@ Total committees $=\binom{16}{12}=1820$. Thus $P=1290/1820=\boxed{129/182}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-06" title="2025 · 28 January · Morning Shift">
-**Third-party paper record · JEE Main 2025 · 28 January · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2025 · 28 January · Morning Shift**
 
 Two natural numbers $k_1,k_2$ are chosen randomly. Find the probability that $i^{k_1}+i^{k_2}\ne0$.
 
@@ -128,7 +133,7 @@ The powers of $i$ are equally distributed among $1,i,-1,-i$. Of the 16 ordered r
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-07" title="2025 · 28 January · Evening Shift">
-**Third-party paper record · JEE Main 2025 · 28 January · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2025 · 28 January · Evening Shift**
 
 All letters of GARDEN are arranged randomly. Find the probability that the two vowels are not in alphabetical order.
 
@@ -145,7 +150,7 @@ The two vowels A and E occupy two of the six positions. Their relative order is 
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-08" title="2025 · 23 January · Morning Shift">
-**Third-party paper record · JEE Main 2025 · 23 January · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2025 · 23 January · Morning Shift**
 
 One die has faces marked $1,1,2,2,3,4$ and another has faces marked $1,2,2,3,3,4$. Find the probability that their sum is 4 or 5.
 
@@ -162,7 +167,9 @@ There are 36 equally likely face-pairs. Sum 4 occurs in $4+4+1=9$ ways; sum 5 oc
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-09" title="2025 · 23 January · Evening Shift">
-**Third-party paper record · JEE Main 2025 · 23 January · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2025 · 23 January · Evening Shift**
+
+<ThemeSvg svg={fourByFourBoardSvg} />
 
 A board has 16 squares arranged in a $4\times4$ grid. Two squares are chosen at random. Find the probability that they have no side in common.
 
@@ -179,7 +186,7 @@ There are $\binom{16}{2}=120$ pairs. Side-adjacent pairs number $4(3)+4(3)=24$. 
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-10" title="2024 · 9 April · Evening Shift">
-**Third-party paper record · JEE Main 2024 · 9 April · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 9 April · Evening Shift**
 
 An unbiased die is rolled three times. Find the probability that the number on each roll is greater than the number on the preceding roll.
 
@@ -197,7 +204,7 @@ $P=\binom63/216=20/216=\boxed{5/54}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-11" title="2024 · 8 April · Morning Shift">
-**Third-party paper record · JEE Main 2024 · 8 April · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 8 April · Morning Shift**
 
 The sum of two positive integers is 24. If the probability that their product is at least $3/4$ of its greatest possible value is $m/n$ in lowest terms, find $n-m$.
 
@@ -215,7 +222,7 @@ $a(24-a)\ge108$, or $(a-6)(a-18)\le0$. There are 13 favourable values, so $P=13/
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-12" title="2024 · 6 April · Evening Shift">
-**Third-party paper record · JEE Main 2024 · 6 April · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 6 April · Evening Shift**
 
 Three letters are each posted to one of 5 different addresses. Find the probability that exactly two addresses are used.
 
@@ -233,7 +240,7 @@ $P=\dfrac{10\cdot6}{125}=\boxed{12/25}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-13" title="2024 · 5 April · Morning Shift">
-**Third-party paper record · JEE Main 2024 · 5 April · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 5 April · Morning Shift**
 
 The coefficients $a,b,c$ of $ax^2+bx+c=0$ are chosen from $\{1,2,3,4,5,6,7,8\}$. Find the probability that the equation has repeated roots.
 
@@ -250,7 +257,7 @@ There are $8^3=512$ ordered triples. Repeated roots require $b^2=4ac$. For $b=2,
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-14" title="2024 · 5 April · Evening Shift">
-**Third-party paper record · JEE Main 2024 · 5 April · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 5 April · Evening Shift**
 
 The coefficients $a,b,c$ of $ax^2+bx+c=0$ are chosen from $\{1,2,3,4,5,6\}$. If p is the probability of two distinct real roots, find $216p$.
 
@@ -267,7 +274,7 @@ There are $6^3=216$ triples. Distinct real roots require $b^2>4ac$. Counting adm
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-15" title="2024 · 1 February · Evening Shift">
-**Third-party paper record · JEE Main 2024 · 1 February · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 1 February · Evening Shift**
 
 Ajay does not appear in the exam with probability $2/7$, while the probability that both Ajay and Vijay appear is $1/5$. Find the probability that Ajay appears and Vijay does not.
 
@@ -285,7 +292,7 @@ $P(A\cap V')=P(A)-P(A\cap V)=5/7-1/5=\boxed{18/35}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-16" title="2024 · 30 January · Morning Shift">
-**Third-party paper record · JEE Main 2024 · 30 January · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 30 January · Morning Shift**
 
 Two integers x and y are selected independently with replacement from $\{0,1,2,\ldots,10\}$. Find $P(|x-y|>5)$.
 
@@ -302,7 +309,7 @@ There are $11^2=121$ ordered pairs. For differences 6,7,8,9,10, the numbers of o
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-17" title="2024 · 29 January · Evening Shift">
-**Third-party paper record · JEE Main 2024 · 29 January · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 29 January · Evening Shift**
 
 An integer is chosen at random from 1 to 50. Find the probability that it is a multiple of at least one of 4, 6 and 7.
 
@@ -321,7 +328,7 @@ The probability is $\boxed{21/50}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-18" title="2023 · 11 April · Morning Shift">
-**Third-party paper record · JEE Main 2023 · 11 April · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2023 · 11 April · Morning Shift**
 
 A $2\times2$ matrix has each entry independently selected from $\{0,1,2\}$. Find the probability that the matrix is invertible.
 
@@ -338,7 +345,7 @@ There are $3^4=81$ matrices. For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, singu
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-19" title="2023 · 10 April · Morning Shift">
-**Third-party paper record · JEE Main 2023 · 10 April · Morning Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2023 · 10 April · Morning Shift**
 
 Two fair dice are rolled and N is the sum. If $P(2N<N!)=m/n$ in lowest terms, find $4m-3n$.
 
@@ -355,7 +362,7 @@ For N=2,3 the inequality fails; it holds for every N=4,5,\ldots,12. The only fai
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-20" title="2023 · 6 April · Evening Shift">
-**Third-party paper record · JEE Main 2023 · 6 April · Evening Shift**
+**Third-party paper record · not official-paper-verified · JEE Main 2023 · 6 April · Evening Shift**
 
 Three fair dice are rolled. If the probability of obtaining three different numbers is $p/q$ in lowest terms, find q-p.
 
@@ -373,7 +380,7 @@ $P=\dfrac{6\cdot5\cdot4}{6^3}=\dfrac{5}{9}$, so $q-p=9-5=\boxed4$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-2024-06-04-s1-q56" title="2024 · 6 April · Shift 1">
-**Third-party paper record · JEE Main 2024 · 6 April · Shift 1 · Single correct**
+**Third-party paper record · not official-paper-verified · JEE Main 2024 · 6 April · Shift 1 · Single correct**
 
 A company has two plants A and B. Plant A manufactures 60% of the motorcycles and plant B manufactures the rest. Of the motorcycles from A, 80% are standard quality; from B, 90% are standard quality. A randomly selected motorcycle is standard quality. If $p$ is the probability that it came from plant B, find $126p$.
 
@@ -391,7 +398,7 @@ Thus $126p=126\cdot\frac37=\boxed{54}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-2023-04-15-s1-q65" title="2023 · 15 April · Shift 1">
-**Third-party paper record · JEE Main 2023 · 15 April · Shift 1 · Single correct**
+**Third-party paper record · not official-paper-verified · JEE Main 2023 · 15 April · Shift 1 · Single correct**
 
 A bag contains 6 white and 4 black balls. A die is rolled once and the number of balls equal to the number shown is drawn at random from the bag. Find the probability that all drawn balls are white.
 
@@ -409,7 +416,7 @@ $P=\frac16\sum_{k=1}^{6}\frac{\binom6k}{\binom{10}k} =\frac16\left(\frac35+\frac
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-2023-04-13-s1-q67" title="2023 · 13 April · Shift 1">
-**Third-party paper record · JEE Main 2023 · 13 April · Shift 1 · Single correct**
+**Third-party paper record · not official-paper-verified · JEE Main 2023 · 13 April · Shift 1 · Single correct**
 
 A coin is biased so that a head is three times as likely as a tail. It is tossed until a head or three tails occur. If $X$ is the number of tosses, find $E(X)$.
 
@@ -426,12 +433,18 @@ $E(X)=1(3/4)+2(3/16)+3(4/64)=\boxed{21/16}$.
 [Source record](https://pyq.wegenz.in/main/maths/probability/67/)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2023 · 25 January · Shift 2 · Numerical</summary>
+{/* entrance-question */}
 
-**Third-party paper record · JEE Main 2023 · 25 January · Shift 2 · Numerical**
+**2023 · 25 January · Shift 2 · Numerical**
+
+**Third-party paper record · not official-paper-verified · JEE Main 2023 · 25 January · Shift 2 · Numerical**
 
 25% of a population are smokers. A smoker is 27 times as likely to develop lung cancer as a non-smoker. If a person diagnosed with lung cancer is a smoker with probability $k/10$, find $k$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/69/)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** $9$
 
@@ -440,12 +453,10 @@ $E(X)=1(3/4)+2(3/16)+3(4/64)=\boxed{21/16}$.
 Let $P(C\mid N)=p$ and $P(C\mid S)=27p$. With $P(S)=1/4$ and $P(N)=3/4$,
 $P(S\mid C)=\frac{(1/4)27p}{(1/4)27p+(3/4)p}=\frac9{10}.$
 Thus $k=\boxed9$.
-
-[Source record](https://pyq.wegenz.in/main/maths/probability/69/)
 </details>
 
 <Quiz id="math-prob-main-pyq-2022-07-29-s2-q89" title="2022 · 29 July · Shift 2">
-**Third-party paper record · JEE Main 2022 · 29 July · Shift 2 · Single correct**
+**Third-party paper record · not official-paper-verified · JEE Main 2022 · 29 July · Shift 2 · Single correct**
 
 Bag I contains 3 red, 4 black and 3 white balls; Bag II contains 2 red, 5 black and 2 white balls. One ball is transferred from Bag I to Bag II, then a ball is drawn from Bag II. Given that the drawn ball is black, find the probability that the transferred ball was red.
 
@@ -464,12 +475,18 @@ $P(R\mid K)=\frac{(3/10)(1/2)}{(3/10)(1/2)+(4/10)(3/5)+(3/10)(1/2)} =\boxed{\fra
 [Source record](https://pyq.wegenz.in/main/maths/probability/89/)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2022 · 24 June · Shift 2 · Numerical</summary>
+{/* entrance-question */}
 
-**Third-party paper record · JEE Main 2022 · 24 June · Shift 2 · Numerical**
+**2022 · 24 June · Shift 2 · Numerical**
+
+**Third-party paper record · not official-paper-verified · JEE Main 2022 · 24 June · Shift 2 · Numerical**
 
 An examination has 10 true/false questions. A student guesses 4 questions correctly with probability $3/4$ each and the remaining 6 correctly with probability $1/4$ each, independently. If the probability of exactly 8 correct answers is $27k/4^{10}$, find $k$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/90/)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** $479$
 
@@ -478,16 +495,20 @@ An examination has 10 true/false questions. A student guesses 4 questions correc
 Let $X\sim\operatorname{Bin}(4,3/4)$ and $Y\sim\operatorname{Bin}(6,1/4)$. Then
 $P(X+Y=8)=\frac{54+1944+10935}{4^{10}} =\frac{27\cdot479}{4^{10}}.$
 Hence $\boxed{k=479}$.
-
-[Source record](https://pyq.wegenz.in/main/maths/probability/90/)
 </details>
 
-<details class="entrance-question">
-<summary>2022 · 28 July · Shift 2 · Numerical</summary>
+{/* entrance-question */}
 
-**Third-party paper record · JEE Main 2022 · 28 July · Shift 2 · Numerical**
+**2022 · 28 July · Shift 2 · Numerical**
+
+**Third-party paper record · not official-paper-verified · JEE Main 2022 · 28 July · Shift 2 · Numerical**
 
 A bag contains 4 white and 6 black balls. Three balls are drawn at random without replacement. If $X$ is the number of white balls drawn and $\sigma^2$ is its variance, find $100\sigma^2$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/92/)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer:** $56$
 
@@ -496,12 +517,10 @@ A bag contains 4 white and 6 black balls. Three balls are drawn at random withou
 $X$ is hypergeometric with $N=10$, $K=4$, $n=3$. Thus
 $\sigma^2=n\frac KN\left(1-\frac KN\right)\frac{N-n}{N-1} =3\cdot\frac25\cdot\frac35\cdot\frac79 =\frac{14}{25}.$
 Therefore $100\sigma^2=\boxed{56}$.
-
-[Source record](https://pyq.wegenz.in/main/maths/probability/92/)
 </details>
 
 <Quiz id="math-prob-main-pyq-2022-07-28-s1-q100" title="2022 · 28 July · Shift 1">
-**Third-party paper record · JEE Main 2022 · 28 July · Shift 1 · Single correct**
+**Third-party paper record · not official-paper-verified · JEE Main 2022 · 28 July · Shift 1 · Single correct**
 
 Of the candidates appearing in an examination, 60% are female and 40% are male. Overall, 60% qualify. The number of females who qualify is twice the number of males who qualify. A qualified candidate is selected at random. Find the probability that the candidate is female.
 
@@ -519,7 +538,7 @@ $P(\text{female}\mid\text{qualified})=40/60=\boxed{2/3}$.
 </Quiz>
 
 <Quiz id="math-prob-main-pyq-2022-07-26-s1-q102" title="2022 · 26 July · Shift 1">
-**Third-party paper record · JEE Main 2022 · 26 July · Shift 1 · Single correct**
+**Third-party paper record · not official-paper-verified · JEE Main 2022 · 26 July · Shift 1 · Single correct**
 
 Let $E_1,E_2,E_3$ be mutually exclusive events with
 $P(E_1)=\frac{2+3p}{6}$,

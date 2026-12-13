@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — JEE Advanced"
-description: "JEE Advanced PYQs plus multi-step practice on Coulomb interaction, dipoles, electric fields, flux and Gauss law."
+description: "Nine official-paper-verified JEE Advanced electrostatics PYQs, one third-party paper record and 20 original multi-step practice questions."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -9,19 +9,26 @@ sidebar:
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import fieldLinesSvg from './assets/field-lines.svg?raw';
+import coaxialCylindersSvg from './assets/coaxial-cylinders.svg?raw';
+import dipolePairsSvg from './assets/dipole-pairs.svg?raw';
+import hexagonChargesSvg from './assets/hexagon-charges.svg?raw';
+import hemisphereConeSvg from './assets/hemisphere-cone.svg?raw';
+import dipoleSphericalShellSvg from './assets/dipole-spherical-shell.svg?raw';
+import cylinderFluxSvg from './assets/cylinder-flux.svg?raw';
 
 # Electric Charges and Fields — JEE Advanced
 
-The questions are original **Practice**, not claimed PYQs. They test multi-step reasoning, vector symmetry, approximations and Gauss-law selection. JEE Advanced 2027's syllabus page has not yet published its syllabus; recheck this bank when the official syllabus is released. The present content is based on the established electrostatics topic set.
+The bank presents **9 official-paper-verified JEE Advanced PYQs**, **1 third-party paper record**, and **20 original Practice questions**. The topic boundary follows the established electrostatics syllabus; recheck it when the official JEE Advanced 2027 syllabus is published.
 
-## Verified JEE Advanced PYQs
 
 Paper identities and answer keys: [JEE Advanced official archive](https://jeeadv.ac.in/archive.html); chapter locator and cross-check list: [PreviousYearQuestions — Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/). Every item below is paraphrased from an official paper, with its paper/question identity retained.
 
+## Official-paper-verified PYQs
 
+The original official paper was inspected for each item. Answer-key verification is identified separately in the question label and chapter Resources.
 
 <Quiz id="ecf-adv-pyq-2026-p2-q08" title="JEE Advanced 2026 · Paper 2 · Q8">
-**Verified PYQ · electric-dipole rotation · multiple correct**
+**Verified PYQ · official paper checked; solution independently checked · electric-dipole rotation · multiple correct**
 
 A rigid dipole consists of charges $+q$ and $-q$, each of mass $m$, separated by distance $d$. It starts from rest with $\vec p$ along $\hat i$. A uniform field $E\hat j$ is switched on, then switched off when $\vec p$ makes angle $\theta_f$ with $\hat i$. Select the correct statements.
 
@@ -37,10 +44,17 @@ $
 \frac12I\omega_f^2=qdE\sin\theta_f.
 $
 The stated angular speed gives $\sin\theta_f=1/2$, hence $\theta_f=\pi/6$. At $\pi/3$, the kinetic-energy gain is $\sqrt3qdE/2$, not the value in C. After switch-off, torque is zero and angular speed remains constant. Correct: **B, D**.
+
+
+
+
+**Official paper:** [JEE Advanced 2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf)
 </Quiz>
 
 <Quiz id="ecf-adv-pyq-2025-p2-q02" title="JEE Advanced 2025 · Paper 2 · Q2">
-**Verified PYQ · coaxial cylinders and electric flux · single correct**
+**Verified PYQ · official paper checked; solution independently checked · coaxial cylinders and electric flux · single correct**
+
+<ThemeSvg svg={coaxialCylindersSvg} />
 
 Two long coaxial conducting cylinders have radii $\sqrt2R$ and $2R$. The inner cylinder carries charge $Q$ and the outer cylinder is grounded. The annular region is filled with dielectric $\kappa=5$. A rectangular plane of length $\ell$, parallel to the axes and at perpendicular distance $R$ from the common axis, cuts the dielectric region. Neglect edge effects. Find the electric flux through the part of the plane in the dielectric.
 
@@ -67,10 +81,15 @@ $
 &=\boxed{\frac{Q}{60\varepsilon_0}}.
 \end{aligned}
 $
+
+
+
+
+**Official paper:** [JEE Advanced 2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf)
 </Quiz>
 
 <Quiz id="ecf-adv-pyq-2024-p1-q03" title="JEE Advanced 2024 · Paper 1 · Q3">
-**Verified PYQ · charged beads on a circular hoop · single correct**
+**Verified PYQ · official paper checked; solution independently checked · charged beads on a circular hoop · single correct**
 
 Two beads, each of charge $q$ and mass $m$, lie on a horizontal frictionless non-conducting circular hoop of radius $R$. One bead is fixed to the hoop; the other can move along it. Find the square of the angular frequency of small oscillations about equilibrium.
 
@@ -89,11 +108,17 @@ The moving bead has kinetic energy $\frac12mR^2\dot\phi^2$. Comparing the quadra
 $
 \omega^2=\frac{kq^2}{8mR^3} \quad =\boxed{\frac{q^2}{32\pi\varepsilon_0mR^3}}.
 $
+
+
+
+
+**Official paper:** [JEE Advanced 2024 Paper 1](https://jeeadv.ac.in/past_qps/2024_1_English.pdf)
 </Quiz>
 
-
 <Quiz id="ecf-adv-pyq-2022-p1-q13" title="JEE Advanced 2022 · Paper 1 · Q13">
-**Verified PYQ · six charges around a regular hexagon · multiple correct**
+**Verified PYQ · official paper checked; solution independently checked · six charges around a regular hexagon · multiple correct**
+
+<ThemeSvg svg={hexagonChargesSvg} />
 
 Six charges occupy the six positions around a regular hexagon of side $a$: five carry $q$ and the remaining one carries $x$. The perpendicular from each charge to its nearest side passes through the centre and is bisected by that side. Which statements are correct?
 
@@ -113,14 +138,27 @@ $
 V=\frac1{4\pi\varepsilon_0}\frac{7q}{\sqrt3a} \quad =\frac{7q}{4\sqrt3\pi\varepsilon_0a}.
 $
 For $x=-3q$, the total charge is $2q$, giving $V=q/(2\sqrt3\pi\varepsilon_0a)$, not option D. Correct: **A, B, C**.
+
+
+
+
+**Official paper:** [JEE Advanced 2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf)
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Advanced 2022 · Paper 2 · Q6 — numerical response</summary>
+{/* entrance-question */}
 
-**Verified PYQ · flux through a conical surface**
+**JEE Advanced 2022 · Paper 2 · Q6 — numerical response**
+
+**Verified PYQ · official paper checked; solution independently checked · flux through a conical surface**
+
+<ThemeSvg svg={hemisphereConeSvg} />
 
 A point charge $q$ is at the centre of the common circular base of a hemisphere and an inverted cone. The hemisphere and cone together form a closed surface; the cone has base radius equal to the hemisphere radius. If the flux through the conical curved surface is $nq/(6\varepsilon_0)$, find $n$.
+
+**Official paper:** [JEE Advanced 2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer: $3$**
 
@@ -135,12 +173,18 @@ $
 Thus $\boxed{n=3}$.
 </details>
 
-<details class="entrance-question">
-<summary>JEE Advanced 2020 · Paper 1 · Q18 — numerical response</summary>
+{/* entrance-question */}
 
-**Verified PYQ · non-uniformly charged disc and enclosed flux**
+**JEE Advanced 2020 · Paper 1 · Q18 — numerical response**
+
+**Verified PYQ · official paper checked; solution independently checked · non-uniformly charged disc and enclosed flux**
 
 A disc of radius $R$ has surface charge density $\sigma(r)=\sigma_0(1-r/R)$. A large sphere encloses the entire disc and has flux $\Phi_0$. A concentric sphere of radius $R/4$ has flux $\Phi$. Find $\Phi_0/\Phi$.
+
+**Official paper:** [JEE Advanced 2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer: $32/5$**
 
@@ -158,39 +202,10 @@ $
 $
 </details>
 
-
-<Quiz id="ecf-adv-pyq-2022-p2-q09" title="JEE Advanced 2022 · Paper 2 · Q9">
-**Verified PYQ · radially varying volume charge density · multiple correct**
-
-A spherical region A of radius $r_A=1$ has volume charge density $\rho_A=kr$. The surrounding spherical shell B, from $r=1$ to outer radius $r_B$, has density $\rho_B=2k/r$, with $k>0$. Which statements are correct?
-
-- [ ] If $r_B=\sqrt{3/2}$, the electric field is zero everywhere outside B.
-- [x] If $r_B=3/2$, the potential just outside B is $k/\varepsilon_0$.
-- [ ] If $r_B=2$, the total charge is $15\pi k$.
-- [ ] If $r_B=5/2$, the electric-field magnitude just outside B is $13\pi k/\varepsilon_0$.
-
----
-
-The inner-region charge is
-$
-Q_A=4\pi\int_0^1kr^3dr=\pi k.
-$
-For the shell,
-$
-Q_B=4\pi\int_1^{r_B}\frac{2k}{r}r^2dr \quad =4\pi k(r_B^2-1).
-$
-For $r_B=3/2$, $Q=\pi k+5\pi k=6\pi k$, so
-$
-V=\frac{1}{4\pi\varepsilon_0}\frac{6\pi k}{3/2} \quad =\frac{k}{\varepsilon_0}.
-$
-For A, $r_B^2=3/2$ gives $Q=3\pi k\ne0$. For C, $r_B=2$ gives $Q=13\pi k$, not $15\pi k$. For D, $r_B=5/2$ gives $E=Q/(4\pi\varepsilon_0r_B^2)=22k/(25\varepsilon_0)$, not the stated value. Correct: **B only**.
-
-Source: [JEE Advanced 2022 · Paper 2 · Q9](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/).
-</Quiz>
-
-
 <Quiz id="ecf-adv-pyq-2025-p1-q14" title="JEE Advanced 2025 · Paper 1 · Q14">
-**Verified PYQ · resultant field of two dipoles · matching**
+**Verified PYQ · official paper checked; solution independently checked · resultant field of two dipoles · matching**
+
+<ThemeSvg svg={dipolePairsSvg} />
 
 Two ideal dipoles, each of moment magnitude $p$, are separated by $2r$ along the x-axis; X is their midpoint. Match each configuration to its resultant field at X.
 
@@ -221,10 +236,15 @@ At X, each dipole is observed at distance $r$. An equatorial dipole contributes 
 - S: two axial fields $2kp/r^3\,\hat i$ → option 5.
 
 Source: [JEE Advanced 2025 · Paper 1 · Physics Q14](https://jeeneetai.com/pyq/jee-advanced-2025-paper-1/4828-list-i-shows-four-configurations-each-consisting-of).
+
+
+**Official paper:** [JEE Advanced 2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf)
 </Quiz>
 
 <Quiz id="ecf-adv-pyq-2024-p2-q05" title="JEE Advanced 2024 · Paper 2 · Q5">
-**Verified PYQ · dipole near a charged spherical shell · multiple correct**
+**Verified PYQ · official paper checked; solution independently checked · dipole near a charged spherical shell · multiple correct**
+
+<ThemeSvg svg={dipoleSphericalShellSvg} />
 
 A small dipole of moment $p_0$ and moment of inertia $I$ is held at distance $r$ from the centre of a spherical shell of radius $R$, uniformly charged with surface density $\sigma$. It is free to rotate about its centre and is initially at a small angular displacement from stable equilibrium. Which statements are correct?
 
@@ -242,14 +262,27 @@ $
 The small-oscillation frequency is $\omega=\sqrt{p_0E/I}$. At $r=2R$, this gives $\omega=\sqrt{\sigma p_0/(4\varepsilon_0I)}$, not C. At $r=10R$ it gives the value in D. Correct: **B, D**.
 
 Source: [JEE Advanced 2024 · Paper 2 · Physics Q5](https://www.jee-advanced.com/2024-P2.html); [official 2024 Paper 2](https://jeeadv.ac.in/documents/JEEAdv2024_Paper2_English.pdf).
+
+
+**Official paper:** [JEE Advanced 2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf)
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Advanced 2024 · Paper 2 · Physics Q10 — numerical response</summary>
+{/* entrance-question */}
 
-**Verified PYQ · flux through the curved surface of a cylinder**
+**JEE Advanced 2024 · Paper 2 · Physics Q10 — numerical response**
+
+**Verified PYQ · official paper checked; solution independently checked · flux through the curved surface of a cylinder**
+
+<ThemeSvg svg={cylinderFluxSvg} />
 
 A charge is at the centre P of a cylindrical Gaussian surface. The circular edges subtend half-angle $\theta$ at P. When $\theta=30^\circ$, the flux through the curved surface is $\Phi$. When $\theta=60^\circ$, it is $\Phi/\sqrt n$. Find $n$.
+
+Source: [JEE Advanced 2024 · Paper 2 · Physics Q10](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point).
+
+**Official paper:** [JEE Advanced 2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf)
+
+<details class="entrance-answer">
+<summary>Worked solution</summary>
 
 **Answer: $3$**
 
@@ -262,10 +295,41 @@ $
 \frac{\Phi_{60^\circ}}{\Phi_{30^\circ}} \quad =\frac{\cos60^\circ}{\cos30^\circ} \quad =\frac1{\sqrt3} \quad =\frac1{\sqrt n},
 $
 giving $\boxed{n=3}$.
-
-Source: [JEE Advanced 2024 · Paper 2 · Physics Q10](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point).
 </details>
 
+## Third-party paper records (not official-paper-verified)
+
+The 2022 Paper 2 Q9 entry remains a third-party paper record: its secondary locator is retained, but this audit did not independently match its identity to the official paper.
+
+<Quiz id="ecf-adv-pyq-2022-p2-q09" title="JEE Advanced 2022 · Paper 2 · Q9">
+**Third-party paper record · not official-paper-verified · radially varying volume charge density · multiple correct**
+
+A spherical region A of radius $r_A=1$ has volume charge density $\rho_A=kr$. The surrounding spherical shell B, from $r=1$ to outer radius $r_B$, has density $\rho_B=2k/r$, with $k>0$. Which statements are correct?
+
+- [ ] If $r_B=\sqrt{3/2}$, the electric field is zero everywhere outside B.
+- [x] If $r_B=3/2$, the potential just outside B is $k/\varepsilon_0$.
+- [ ] If $r_B=2$, the total charge is $15\pi k$.
+- [ ] If $r_B=5/2$, the electric-field magnitude just outside B is $13\pi k/\varepsilon_0$.
+
+---
+
+The inner-region charge is
+$
+Q_A=4\pi\int_0^1kr^3dr=\pi k.
+$
+For the shell,
+$
+Q_B=4\pi\int_1^{r_B}\frac{2k}{r}r^2dr \quad =4\pi k(r_B^2-1).
+$
+For $r_B=3/2$, $Q=\pi k+5\pi k=6\pi k$, so
+$
+V=\frac{1}{4\pi\varepsilon_0}\frac{6\pi k}{3/2} \quad =\frac{k}{\varepsilon_0}.
+$
+For A, $r_B^2=3/2$ gives $Q=3\pi k\ne0$. For C, $r_B=2$ gives $Q=13\pi k$, not $15\pi k$. For D, $r_B=5/2$ gives $E=Q/(4\pi\varepsilon_0r_B^2)=22k/(25\varepsilon_0)$, not the stated value. Correct: **B only**.
+
+Source: [JEE Advanced 2022 · Paper 2 · Q9](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/).
+
+</Quiz>
 
 ## Charge configurations and Coulomb interaction — Practice
 

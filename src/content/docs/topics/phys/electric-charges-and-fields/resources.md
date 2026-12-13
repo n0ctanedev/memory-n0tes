@@ -39,7 +39,20 @@ The Boards Questions page contains one paraphrased annual-paper PYQ (2025(A), Gr
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative question papers and final keys. Examples checked for this page include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), [2025 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and the official archive's 2024, 2022 and 2020 papers.
 - [2022 Paper 1 electrostatics solution record](https://cdn1.byjus.com/wp-content/uploads/2022/08/August-28-JEE-Main-Advanced-2022-Paper-1-Physics-Solution.pdf) and [2022 Paper 2 electrostatics solution record](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2022/Solutions/Paper-2/Physics.pdf) were used as independent solution checks; official papers remain the provenance authority.
 
-The JEE Main page now separates publicly paper-verified April questions from January 2026 third-party paper records. The JEE Advanced page contains paraphrased official-paper questions, not copied scans. Original Practice questions remain clearly separated after the PYQ sections; no sample-paper or authored item is labelled a PYQ.
+The JEE Main bank contains **27 paper-sourced questions**: **2 official-paper-verified** (original papers and NTA final keys checked) and **25 third-party paper records** not independently matched to the original NTA paper. The JEE Advanced bank contains **9 official-paper-verified PYQs**, **1 third-party paper record** (2022 Paper 2 Q9; secondary locator not independently matched to the official paper), and **20 original Practice questions**. Practice remains a separate tier; no authored item is labelled a PYQ.
+
+## Diagram and visual-question audit
+
+The JEE Advanced page restores the figure-dependent source questions with accessible, theme-adaptive SVG redraws. These are redrawn schematics, not official-paper image extracts:
+
+- **Coaxial cylinders and intersecting plane** — JEE Advanced 2025 Paper 2 Q2; [official paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf).
+- **Four dipole-pair configurations** — JEE Advanced 2025 Paper 1 Q14; [official paper](https://jeeadv.ac.in/past_qps/2025_1_English.pdf).
+- **External charges around a regular hexagon** — JEE Advanced 2022 Paper 1 Q13; [official paper](https://jeeadv.ac.in/past_qps/2022_1_English.pdf).
+- **Hemisphere and inverted-cone Gaussian surface** — JEE Advanced 2022 Paper 2 Q6; [official paper](https://jeeadv.ac.in/past_qps/2022_2_English.pdf).
+- **Dipole outside a uniformly charged spherical shell** — JEE Advanced 2024 Paper 2 Q5; [official paper](https://jeeadv.ac.in/past_qps/2024_2_English.pdf).
+- **Point charge and cylindrical Gaussian surface** — JEE Advanced 2024 Paper 2 numerical Q10; [official paper](https://jeeadv.ac.in/past_qps/2024_2_English.pdf).
+
+Each redraw preserves the geometry/labels needed by its stem and is rendered via `ThemeSvg` with accessible labels and N0ct palette tokens. The 2022 Paper 2 Q9 candidate remains in the third-party tier and is not included in this official-figure list.
 
 ## Verified CHSE PYQ and paper-scope audit
 
@@ -66,7 +79,7 @@ The included item is paraphrased rather than reproduced verbatim. The 2025(A) sc
 
 ### Provenance split
 
-The page contains **22 historical NEET/AIPMT question records** and **20 original Practice questions**. Only the NEET UG 2026 Re-Examination conductor-cavity item is labelled as an NTA final-key-verified question in the page. The remaining historical items are explicitly marked as third-party paper records; their calculations have been independently recomputed. Do not treat a chapter-archive locator as an official NTA answer key.
+The NEET bank contains **22 third-party paper records** and **20 original Practice questions**. One secondary record has an NTA final-answer-key cross-check, but its question identity remains secondary-source because the original official paper was not independently matched; the remaining 21 records have independently recomputed solutions.
 
 The PYQ selections span the current-syllabus themes of point charges and superposition, dipoles, fields and potential, Gauss's law, flux, conductors and charge sharing. Older AIPMT questions are retained only when the concept remains within the 2026 Unit 11 scope. Original Practice questions are independently authored and are not described as past-year or probable future questions.
 
