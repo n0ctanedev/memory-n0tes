@@ -1,6 +1,6 @@
 ---
 title: "Probability — JEE Main"
-description: "One verified JEE Main Probability PYQ and nineteen original syllabus-aligned practice questions."
+description: "JEE Main Probability PYQs with worked solutions and source locators."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -11,297 +11,542 @@ import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 # Probability — JEE Main
 
-This bank contains **20 distinct questions**: one verified PYQ and nineteen original practice problems. The scope follows the NTA JEE Main 2027 Probability unit: event probability, addition and multiplication theorems, Bayes' theorem and probability distributions of random variables.
+**Syllabus boundary:** probability of an event; addition and multiplication theorems; conditional probability and independence; Bayes' theorem; probability distribution of a random variable. Questions whose main requirement is an excluded topic are not included merely because they contain the word probability.
 
-## Verified previous-year question
+## Previous-year questions
 
-<Quiz id="math-main-prob-pyq-2026-apr08-shift2-q06" title="JEE Main 2026 · 08 Apr · Shift 2 · Q6">
-**Verified PYQ · JEE Main 2026 · 08 Apr · Shift 2 · Restated**
+This bank contains **29 third-party paper transcriptions** from JEE Main 2022–2026. Each item carries its reported exam date and shift and links to an individual source record. These are secondary locators, not NTA-hosted question-paper files; solutions have been recalculated, and the linked source's answer-key claim is not represented as an NTA document.
 
-A candidate chooses exactly one mode of transport: bus, scooter or car, with respective probabilities $2/5$, $1/5$ and $2/5$. The respective probabilities of arriving late are $1/5$, $1/3$ and $1/4$. Given that the candidate arrived late, find the probability that the bus was used.
+<Quiz id="math-prob-main-pyq-01" title="2026 · 6 April · Evening Shift">
+**Third-party paper record · JEE Main 2026 · 6 April · Evening Shift**
 
-- [ ] $11/37$
-- [x] $12/37$
-- [ ] $13/37$
-- [ ] $14/37$
+A bag contains 6 blue and 6 green balls. Pairs are drawn without replacement until the bag is empty. Find the probability that every pair contains one blue and one green ball.
 
----
-
-Let $L$ denote arriving late. By total probability,
-
-$
-\begin{aligned}
-P(L)&=\frac25\frac15+\frac15\frac13+\frac25\frac14\\
-&=\frac{2}{25}+\frac1{15}+\frac1{10}\\
-&=\frac{37}{150}.
-\end{aligned}
-$
-
-Bayes' theorem gives
-
-$
-\begin{aligned}
-P(B\mid L)&=\frac{(2/5)(1/5)}{37/150}\\
-&=\frac{2/25}{37/150}\\
-&=\boxed{\frac{12}{37}}.
-\end{aligned}
-$
-
-**Source locator and NTA final-key record:** [JEE Main 2026 · 08 April · Shift 2 · Probability](https://www.lumineet.com/past-papers/jee-main/2026/apr-08-shift-2/q6).
-</Quiz>
-
-## Original practice — not PYQs
-
-<Quiz id="math-main-prob-practice-02" title="Addition theorem">
-Two events have $P(A)=0.55$, $P(B)=0.40$ and $P(A\cap B)=0.15$. Find $P(A\cup B)$.
-
-- [ ] $0.65$
-- [x] $0.80$
-- [ ] $0.95$
-- [ ] $1.10$
+- [ ] $63/925$
+- [ ] $17/231$
+- [x] $16/231$
+- [ ] $64/925$
 
 ---
 
-$P(A\cup B)=0.55+0.40-0.15=0.80$.
+When $k$ balls of each colour remain, the probability that the next pair is mixed is
+$\dfrac{\binom{k}{1}\binom{k}{1}}{\binom{2k}{2}}=\dfrac{k}{2k-1}$.
+Thus
+$\prod_{k=1}^{6}\dfrac{k}{2k-1}=\dfrac{6\cdot5\cdot4\cdot3\cdot2\cdot1}{11\cdot9\cdot7\cdot5\cdot3\cdot1}=\boxed{16/231}$.
+
+[Source record](https://pyqside.com/pyq/q/Q044350C07B974A9-a-bag-contains-6-blue-and-6-green-balls-pairs-of-balls-are-drawn-with)
 </Quiz>
 
-<Quiz id="math-main-prob-practice-03" title="Mutually exclusive union">
-Events $A$ and $B$ are mutually exclusive with probabilities $0.28$ and $0.37$. Find the probability that at least one occurs.
+<Quiz id="math-prob-main-pyq-02" title="2026 · 2 April · Evening Shift">
+**Third-party paper record · JEE Main 2026 · 2 April · Evening Shift**
 
-- [ ] $0.09$
-- [x] $0.65$
-- [ ] $0.1036$
-- [ ] $0.72$
+A fair coin is tossed repeatedly. Each head gives 10 points and each tail gives 5 points. If the probability of obtaining exactly 30 points is $m/n$ in lowest terms, find $m+n$.
+
+- [ ] 53
+- [ ] 55
+- [x] 107
+- [ ] 105
 
 ---
 
-Their intersection is zero, so $P(A\cup B)=0.28+0.37=0.65$.
+At the first time the score reaches 30, the numbers $(h,t)$ of heads and tails satisfy $2h+t=6$. The possible pairs are $(0,6),(1,4),(2,2),(3,0)$. Their sequence counts are $1,5,6,1$, and their probabilities are respectively $1/64,5/32,6/16,1/8$. Hence
+$P=43/64$, so $m+n=43+64=\boxed{107}$.
+
+[Source record](https://pyqside.com/pyq/q/Q03854275EC5D465-a-man-throws-a-fair-coin-repeatedly-he-gets-10-points-for-each-head-h)
 </Quiz>
 
-<Quiz id="math-main-prob-practice-04" title="Conditional probability">
-If $P(A\cap B)=0.21$ and $P(B)=0.7$, calculate $P(A\mid B)$.
+<Quiz id="math-prob-main-pyq-03" title="2026 · 22 January · Morning Shift">
+**Third-party paper record · JEE Main 2026 · 22 January · Morning Shift**
 
-- [ ] $0.21$
-- [ ] $0.49$
-- [x] $0.30$
-- [ ] $0.70$
+Two distinct numbers are selected at random from $1,2,\ldots,50$. Find the probability that their product is divisible by 3.
+
+- [ ] $272/1225$
+- [ ] $561/1225$
+- [x] $664/1225$
+- [ ] $8/25$
 
 ---
 
-$P(A\mid B)=0.21/0.7=0.30$.
+There are $\binom{50}{2}=1225$ pairs. Exactly 16 numbers are multiples of 3, so 34 are not. The product is not divisible by 3 only when both selected numbers are non-multiples of 3. Therefore
+$P=1-\dfrac{\binom{34}{2}}{\binom{50}{2}}=1-\dfrac{561}{1225}=\boxed{664/1225}$.
+
+[Source record](https://pyqside.com/pyq/q/Q8FD69D7A4DCA46D-two-distinct-numbers-a-and-b-are-selected-at-random-from-1-2-3-50)
 </Quiz>
 
-<Quiz id="math-main-prob-practice-05" title="Multiplication without replacement">
-A container has 5 red and 4 blue balls. Two balls are drawn without replacement. Find the probability that both are blue.
+<Quiz id="math-prob-main-pyq-04" title="2026 · 21 January · Morning Shift">
+**Third-party paper record · JEE Main 2026 · 21 January · Morning Shift**
 
-- [ ] $1/9$
-- [x] $1/6$
-- [ ] $2/9$
-- [ ] $1/4$
+The mean and variance of $2,4,10,x,12,14,y$ are 8 and 16, with $x>y$. Two numbers are selected without replacement from $\{1,2,3,x-4,y,5\}$. Find the probability that the smaller selected number is less than 4.
 
----
-
-$P(B_1\cap B_2)=(4/9)(3/8)=1/6$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-06" title="Independent events and union">
-Events $A$ and $B$ are independent, with $P(A)=0.6$ and $P(B)=0.25$. Find $P(A\cup B)$.
-
-- [ ] $0.15$
-- [x] $0.70$
-- [ ] $0.75$
-- [ ] $0.85$
-
----
-
-$P(A\cap B)=0.6(0.25)=0.15$. Hence $P(A\cup B)=0.6+0.25-0.15=0.70$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-07" title="Total probability">
-A device is supplied by factories $F_1,F_2$ with probabilities $0.7,0.3$. Their failure probabilities are $0.02,0.06$. Find the overall probability of failure.
-
-- [ ] $0.02$
-- [ ] $0.06$
-- [x] $0.032$
-- [ ] $0.08$
-
----
-
-$P(D)=0.7(0.02)+0.3(0.06)=0.014+0.018=0.032$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-08" title="Bayes' theorem">
-Using the previous data, given that a device failed, find the probability it came from $F_2$.
-
-- [ ] $0.3$
-- [x] $\frac{9}{16}$
-- [ ] $\frac38$
-- [ ] $\frac{7}{16}$
-
----
-
-$P(F_2\mid D)=0.3(0.06)/0.032=0.018/0.032=9/16$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-09" title="Bayes from two bags">
-A bag is chosen with $P(A)=1/3$ and $P(B)=2/3$. Bag $A$ has red probability $1/2$; bag $B$ has red probability $1/4$. Given a red ball, find $P(A\mid R)$.
-
-- [ ] $2/3$
-- [ ] $1/3$
-- [x] $1/2$
-- [ ] $3/4$
-
----
-
-$P(R)=(1/3)(1/2)+(2/3)(1/4)=1/3$. Thus $P(A\mid R)=(1/6)/(1/3)=1/2$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-10" title="Conditional complement">
-If $P(A\mid B)=0.72$, find $P(A'\mid B)$.
-
-- [ ] $0.72$
-- [ ] $0.72P(B)$
-- [x] $0.28$
-- [ ] $1.28$
-
----
-
-$P(A'\mid B)=1-0.72=0.28$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-11" title="Conditional card selection">
-A card is drawn from a standard deck. Given that it is a face card, what is the probability that it is a queen?
-
-- [ ] $1/13$
-- [x] $1/3$
-- [ ] $1/4$
-- [ ] $1/2$
-
----
-
-There are 12 face cards and 4 queens. The conditional probability is $4/12=1/3$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-12" title="Two dice conditional">
-Two fair dice are rolled. Given that the sum is even, find the probability that both dice show even numbers.
-
-- [ ] $1/4$
-- [x] $1/2$
-- [ ] $1/3$
-- [ ] $2/3$
-
----
-
-There are 18 even-sum ordered outcomes. Nine have both dice even, so the probability is $9/18=1/2$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-13" title="Validate a distribution">
-A variable takes values $-1,0,2$ with probabilities $0.2,0.5,0.3$. Is the table a valid probability distribution?
-
-- [x] Yes
-- [ ] No, because a value is negative
-- [ ] No, because one probability is zero
-- [ ] No, because the probabilities sum to 2
-
----
-
-The variable values may be negative. All probabilities are non-negative and $0.2+0.5+0.3=1$, so the distribution is valid.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-14" title="Expected value">
-A random variable takes $-1,0,2$ with probabilities $0.2,0.5,0.3$. Find its mean.
-
-- [ ] $0.2$
-- [x] $0.4$
-- [ ] $0.6$
-- [ ] $0.8$
-
----
-
-$E(X)=(-1)(0.2)+0(0.5)+2(0.3)=-0.2+0.6=0.4$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-15" title="Normalise a distribution">
-A random variable takes values $0,1,2$ with probabilities $k,2k,5k$. Find $k$.
-
-- [ ] $1/6$
-- [x] $1/8$
-- [ ] $1/5$
-- [ ] $1/4$
-
----
-
-$k+2k+5k=1$, so $8k=1$ and $k=1/8$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-16" title="Cumulative probability">
-For the distribution $P(X=0)=0.1$, $P(X=1)=0.2$, $P(X=2)=0.4$, $P(X=3)=0.3$, find $P(X>1)$.
-
-- [ ] $0.3$
-- [ ] $0.4$
-- [x] $0.7$
-- [ ] $0.9$
-
----
-
-Values greater than 1 are 2 and 3. Their probabilities add to $0.4+0.3=0.7$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-17" title="At least one head">
-Two fair coins are tossed. Given that at least one head occurs, what is the probability of two heads?
-
-- [ ] $1/4$
-- [x] $1/3$
-- [ ] $1/2$
-- [ ] $2/3$
-
----
-
-The restricted outcomes are $HH,HT,TH$. Only one of the three is $HH$, so the conditional probability is $1/3$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-18" title="Successive conditional draw">
-A box has 3 green and 5 yellow balls. Two are drawn without replacement. Given that the first is green, find the probability that the second is yellow.
-
-- [ ] $3/8$
-- [ ] $4/7$
-- [x] $5/7$
-- [ ] $5/8$
-
----
-
-After a green draw, 5 yellow balls remain among 7 balls, so the probability is $5/7$.
-</Quiz>
-
-<Quiz id="math-main-prob-practice-19" title="Partition and Bayes">
-A source $A$ supplies 25% of items with a 4% defect rate. Source $B$ supplies the rest with a 2% defect rate. Given a defective item, find the probability it came from $A$.
-
-- [ ] $1/4$
-- [x] $\frac25$
-- [ ] $1/2$
+- [x] $4/5$
 - [ ] $3/5$
+- [ ] $2/5$
+- [ ] $1/3$
 
 ---
 
-$P(D)=0.25(0.04)+0.75(0.02)=0.025$. Thus $P(A\mid D)=0.01/0.025=2/5$.
+From the mean, $x+y=14$. From the variance, $x^2+y^2=100$, giving $xy=48$ and hence $(x,y)=(8,6)$. The set becomes $\{1,2,3,4,5,6\}$. The smaller number is at least 4 only if both are selected from $\{4,5,6\}$:
+$P(\text{smaller}<4)=1-\dfrac{\binom32}{\binom62}=1-\dfrac15=\boxed{4/5}$.
+
+[Source record](https://pyqside.com/pyq/q/Q94803D846F734FF-let-the-mean-and-variance-of-7-observations-2-4-10-x-12-14-y-x)
 </Quiz>
 
-<Quiz id="math-main-prob-practice-20" title="Expected value from a table">
-A random variable $X$ takes values $1,2,4$ with probabilities $0.2,0.5,0.3$. Find $E(X)$.
+<Quiz id="math-prob-main-pyq-05" title="2025 · 4 April · Morning Shift">
+**Third-party paper record · JEE Main 2025 · 4 April · Morning Shift**
 
-- [ ] $2.0$
-- [ ] $2.2$
-- [x] $2.4$
-- [ ] $2.6$
+A 12-person committee is formed from 4 engineers, 2 doctors and 10 professors. Find the probability that it contains at least 3 engineers and at least 1 doctor.
+
+- [x] $129/182$
+- [ ] $17/26$
+- [ ] $19/26$
+- [ ] $103/182$
 
 ---
 
-$E(X)=1(0.2)+2(0.5)+4(0.3)=0.2+1+1.2=2.4$.
+Favourable committees are counted by $(e,d)=(3,1),(3,2),(4,1),(4,2)$:
+$\binom43\binom21\binom{10}8+\binom43\binom22\binom{10}7+\binom44\binom21\binom{10}7+\binom44\binom22\binom{10}6=1290$.
+Total committees $=\binom{16}{12}=1820$. Thus $P=1290/1820=\boxed{129/182}$.
+
+[Source record](https://pyqside.com/pyq/q/Q62B3C8E31CF84EC-the-probability-of-forming-a-12-persons-committee-from-4-engineers-2)
 </Quiz>
 
-## Results and marking
+<Quiz id="math-prob-main-pyq-06" title="2025 · 28 January · Morning Shift">
+**Third-party paper record · JEE Main 2025 · 28 January · Morning Shift**
+
+Two natural numbers $k_1,k_2$ are chosen randomly. Find the probability that $i^{k_1}+i^{k_2}\ne0$.
+
+- [x] $3/4$
+- [ ] $1/2$
+- [ ] $1/4$
+- [ ] $2/3$
+
+---
+
+The powers of $i$ are equally distributed among $1,i,-1,-i$. Of the 16 ordered residue pairs, the sum is zero only for $(1,-1),(-1,1),(i,-i),(-i,i)$: 4 cases. Hence the required probability is $1-4/16=\boxed{3/4}$.
+
+[Source record](https://pyqside.com/pyq/q/Q796EF0CE8E07421-two-numbers-k1-and-k2-are-randomly-chosen-from-the-set-of-natural-numb)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-07" title="2025 · 28 January · Evening Shift">
+**Third-party paper record · JEE Main 2025 · 28 January · Evening Shift**
+
+All letters of GARDEN are arranged randomly. Find the probability that the two vowels are not in alphabetical order.
+
+- [ ] $1/4$
+- [x] $1/2$
+- [ ] $1/3$
+- [ ] $2/3$
+
+---
+
+The two vowels A and E occupy two of the six positions. Their relative order is equally likely to be AE or EA. Exactly one of these is alphabetical, so the probability of the other order is $\boxed{1/2}$.
+
+[Source record](https://pyqside.com/pyq/q/Q94AE71A2202D409-let-s-be-the-set-of-all-the-words-that-can-be-formed-by-arranging-all)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-08" title="2025 · 23 January · Morning Shift">
+**Third-party paper record · JEE Main 2025 · 23 January · Morning Shift**
+
+One die has faces marked $1,1,2,2,3,4$ and another has faces marked $1,2,2,3,3,4$. Find the probability that their sum is 4 or 5.
+
+- [ ] $2/3$
+- [x] $1/2$
+- [ ] $4/9$
+- [ ] $1/4$
+
+---
+
+There are 36 equally likely face-pairs. Sum 4 occurs in $4+4+1=9$ ways; sum 5 occurs in $2+4+2+1=9$ ways. Therefore $P=(9+9)/36=\boxed{1/2}$.
+
+[Source record](https://pyqside.com/pyq/q/Q336B3DF08E4D470-one-die-has-two-faces-marked-1-two-faces-marked-2-one-face-marked)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-09" title="2025 · 23 January · Evening Shift">
+**Third-party paper record · JEE Main 2025 · 23 January · Evening Shift**
+
+A board has 16 squares arranged in a $4\times4$ grid. Two squares are chosen at random. Find the probability that they have no side in common.
+
+- [ ] $3/5$
+- [x] $4/5$
+- [ ] $23/30$
+- [ ] $7/10$
+
+---
+
+There are $\binom{16}{2}=120$ pairs. Side-adjacent pairs number $4(3)+4(3)=24$. Thus 96 pairs have no common side, and the probability is $96/120=\boxed{4/5}$.
+
+[Source record](https://pyqside.com/pyq/q/Q9A7C34001D9C40D-a-board-has-16-squares-as-shown-in-the-figure-figure-out-of-these)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-10" title="2024 · 9 April · Evening Shift">
+**Third-party paper record · JEE Main 2024 · 9 April · Evening Shift**
+
+An unbiased die is rolled three times. Find the probability that the number on each roll is greater than the number on the preceding roll.
+
+- [x] $5/54$
+- [ ] $2/54$
+- [ ] $1/54$
+- [ ] $3/54$
+
+---
+
+There are $6^3=216$ ordered outcomes. A strictly increasing triple is determined by choosing 3 distinct faces, and only one order works for each choice. Thus
+$P=\binom63/216=20/216=\boxed{5/54}$.
+
+[Source record](https://pyqside.com/pyq/q/Q2609969C1F0346D-if-an-unbiased-dice-is-rolled-thrice-then-the-probability-of-getting)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-11" title="2024 · 8 April · Morning Shift">
+**Third-party paper record · JEE Main 2024 · 8 April · Morning Shift**
+
+The sum of two positive integers is 24. If the probability that their product is at least $3/4$ of its greatest possible value is $m/n$ in lowest terms, find $n-m$.
+
+- [x] 10
+- [ ] 11
+- [ ] 9
+- [ ] 8
+
+---
+
+The maximum product is $12\cdot12=144$. Let the integers be $a,24-a$, $a=1,\ldots,23$. The condition is
+$a(24-a)\ge108$, or $(a-6)(a-18)\le0$. There are 13 favourable values, so $P=13/23$ and $n-m=23-13=\boxed{10}$.
+
+[Source record](https://pyqside.com/pyq/q/Q565FFBA9F9EA49D-let-the-sum-of-two-positive-integers-be-24-if-the-probability-that-t)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-12" title="2024 · 6 April · Evening Shift">
+**Third-party paper record · JEE Main 2024 · 6 April · Evening Shift**
+
+Three letters are each posted to one of 5 different addresses. Find the probability that exactly two addresses are used.
+
+- [ ] $18/25$
+- [x] $12/25$
+- [ ] $6/25$
+- [ ] $4/25$
+
+---
+
+Total assignments $=5^3=125$. Choose the two used addresses in $\binom52$ ways, then assign the three letters surjectively to them in $2^3-2=6$ ways. Hence
+$P=\dfrac{10\cdot6}{125}=\boxed{12/25}$.
+
+[Source record](https://pyqside.com/pyq/q/Q234EBE768B724C0-if-three-letters-can-be-posted-to-any-one-of-the-5-different-addresses)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-13" title="2024 · 5 April · Morning Shift">
+**Third-party paper record · JEE Main 2024 · 5 April · Morning Shift**
+
+The coefficients $a,b,c$ of $ax^2+bx+c=0$ are chosen from $\{1,2,3,4,5,6,7,8\}$. Find the probability that the equation has repeated roots.
+
+- [ ] $1/128$
+- [x] $1/64$
+- [ ] $3/256$
+- [ ] $3/128$
+
+---
+
+There are $8^3=512$ ordered triples. Repeated roots require $b^2=4ac$. For $b=2,4,6,8$, the possible $(a,c)$ pairs number $1,3,1,3$, respectively: 8 cases. Thus $P=8/512=\boxed{1/64}$.
+
+[Source record](https://pyqside.com/pyq/q/Q41190E46BA764F9-the-coefficients-a-b-c-in-the-quadratic-equation-ax2-bx-c-0-ar)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-14" title="2024 · 5 April · Evening Shift">
+**Third-party paper record · JEE Main 2024 · 5 April · Evening Shift**
+
+The coefficients $a,b,c$ of $ax^2+bx+c=0$ are chosen from $\{1,2,3,4,5,6\}$. If p is the probability of two distinct real roots, find $216p$.
+
+- [x] 38
+- [ ] 76
+- [ ] 57
+- [ ] 19
+
+---
+
+There are $6^3=216$ triples. Distinct real roots require $b^2>4ac$. Counting admissible ordered pairs $(a,c)$ for each $b=1,\ldots,6$ gives $0,0,3,5,14,16$, totalling 38. Therefore $216p=\boxed{38}$.
+
+[Source record](https://pyqside.com/pyq/q/QE8B9A1E58D9C473-the-coefficients-a-b-c-in-the-quadratic-equation-ax2-bx-c-0-ar)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-15" title="2024 · 1 February · Evening Shift">
+**Third-party paper record · JEE Main 2024 · 1 February · Evening Shift**
+
+Ajay does not appear in the exam with probability $2/7$, while the probability that both Ajay and Vijay appear is $1/5$. Find the probability that Ajay appears and Vijay does not.
+
+- [ ] $9/35$
+- [ ] $3/35$
+- [ ] $24/35$
+- [x] $18/35$
+
+---
+
+Let A and V denote their appearances. Then $P(A)=1-2/7=5/7$. The required event is $A\cap V'$, so
+$P(A\cap V')=P(A)-P(A\cap V)=5/7-1/5=\boxed{18/35}$.
+
+[Source record](https://pyqside.com/pyq/q/QE320C4EC9F18436-let-ajay-will-not-appear-in-jee-exam-with-probability-p-27-while-bot)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-16" title="2024 · 30 January · Morning Shift">
+**Third-party paper record · JEE Main 2024 · 30 January · Morning Shift**
+
+Two integers x and y are selected independently with replacement from $\{0,1,2,\ldots,10\}$. Find $P(|x-y|>5)$.
+
+- [ ] $31/121$
+- [ ] $60/121$
+- [ ] $62/121$
+- [x] $30/121$
+
+---
+
+There are $11^2=121$ ordered pairs. For differences 6,7,8,9,10, the numbers of ordered pairs are $2(5+4+3+2+1)=30$. Thus the probability is $\boxed{30/121}$.
+
+[Source record](https://pyqside.com/pyq/q/Q54CD224136C041D-two-integers-x-and-y-are-chosen-with-replacement-from-the-set-0-1-2-3)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-17" title="2024 · 29 January · Evening Shift">
+**Third-party paper record · JEE Main 2024 · 29 January · Evening Shift**
+
+An integer is chosen at random from 1 to 50. Find the probability that it is a multiple of at least one of 4, 6 and 7.
+
+- [ ] $8/25$
+- [ ] $9/50$
+- [ ] $14/25$
+- [x] $21/50$
+
+---
+
+By inclusion-exclusion, the count is
+$\lfloor50/4\rfloor+\lfloor50/6\rfloor+\lfloor50/7\rfloor-\lfloor50/12\rfloor-\lfloor50/28\rfloor-\lfloor50/42\rfloor=12+8+7-4-1-1=21$.
+The probability is $\boxed{21/50}$.
+
+[Source record](https://pyqside.com/pyq/q/Q7F3032CE6DE14D1-an-integer-is-chosen-at-random-from-the-integers-1-2-3-50-the-proba)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-18" title="2023 · 11 April · Morning Shift">
+**Third-party paper record · JEE Main 2023 · 11 April · Morning Shift**
+
+A $2\times2$ matrix has each entry independently selected from $\{0,1,2\}$. Find the probability that the matrix is invertible.
+
+- [ ] $47/81$
+- [ ] $49/81$
+- [x] $50/81$
+- [ ] $16/27$
+
+---
+
+There are $3^4=81$ matrices. For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, singularity requires $ad=bc$. The numbers of ordered factor pairs in $\{0,1,2\}^2$ with products $0,1,2,4$ are $5,1,2,1$, respectively. Thus the singular count is $5^2+1^2+2^2+1^2=31$, so the invertible count is $81-31=50$. Therefore $P(\det A\ne0)=\boxed{50/81}$.
+
+[Source record](https://pyqside.com/pyq/q/Q678DF0EFFF394D0-let-s-m-aij-aij-0-1-2-1-i-j-2-be-a-sample-space-and)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-19" title="2023 · 10 April · Morning Shift">
+**Third-party paper record · JEE Main 2023 · 10 April · Morning Shift**
+
+Two fair dice are rolled and N is the sum. If $P(2N<N!)=m/n$ in lowest terms, find $4m-3n$.
+
+- [ ] 12
+- [ ] 6
+- [x] 8
+- [ ] 10
+
+---
+
+For N=2,3 the inequality fails; it holds for every N=4,5,\ldots,12. The only failing sums are N=2 (1 outcome) and N=3 (2 outcomes). Thus 33 of 36 outcomes satisfy the inequality, so $P=11/12$ and $4m-3n=4(11)-3(12)=\boxed8$.
+
+[Source record](https://pyqside.com/pyq/q/Q0F8C444A5314498-let-n-denote-the-sum-of-the-numbers-obtained-when-two-dice-are-rolled)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-20" title="2023 · 6 April · Evening Shift">
+**Third-party paper record · JEE Main 2023 · 6 April · Evening Shift**
+
+Three fair dice are rolled. If the probability of obtaining three different numbers is $p/q$ in lowest terms, find q-p.
+
+- [x] 4
+- [ ] 3
+- [ ] 1
+- [ ] 2
+
+---
+
+The first die has 6 choices, the second 5 remaining choices, and the third 4 remaining choices. Thus
+$P=\dfrac{6\cdot5\cdot4}{6^3}=\dfrac{5}{9}$, so $q-p=9-5=\boxed4$.
+
+[Source record](https://pyqside.com/pyq/q/Q9CB74F8756FE469-three-dice-are-rolled-if-the-probability-of-getting-different-numbers)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2024-06-04-s1-q56" title="2024 · 6 April · Shift 1">
+**Third-party paper record · JEE Main 2024 · 6 April · Shift 1 · Single correct**
+
+A company has two plants A and B. Plant A manufactures 60% of the motorcycles and plant B manufactures the rest. Of the motorcycles from A, 80% are standard quality; from B, 90% are standard quality. A randomly selected motorcycle is standard quality. If $p$ is the probability that it came from plant B, find $126p$.
+
+- [x] $54$
+- [ ] $66$
+- [ ] $64$
+- [ ] $56$
+
+---
+
+$P(B\mid S)=\dfrac{0.4(0.9)}{0.6(0.8)+0.4(0.9)}=\dfrac{0.36}{0.84}=\dfrac37$.
+Thus $126p=126\cdot\frac37=\boxed{54}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/56/)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2023-04-15-s1-q65" title="2023 · 15 April · Shift 1">
+**Third-party paper record · JEE Main 2023 · 15 April · Shift 1 · Single correct**
+
+A bag contains 6 white and 4 black balls. A die is rolled once and the number of balls equal to the number shown is drawn at random from the bag. Find the probability that all drawn balls are white.
+
+- [ ] $1/4$
+- [ ] $11/50$
+- [x] $1/5$
+- [ ] $9/50$
+
+---
+
+If the die shows $k$, the conditional probability is $\binom6k/\binom{10}k$. Hence
+$P=\frac16\sum_{k=1}^{6}\frac{\binom6k}{\binom{10}k} =\frac16\left(\frac35+\frac13+\frac16+\frac1{14}+\frac1{42}+\frac1{210}\right) =\boxed{\frac15}.$
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/65/)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2023-04-13-s1-q67" title="2023 · 13 April · Shift 1">
+**Third-party paper record · JEE Main 2023 · 13 April · Shift 1 · Single correct**
+
+A coin is biased so that a head is three times as likely as a tail. It is tossed until a head or three tails occur. If $X$ is the number of tosses, find $E(X)$.
+
+- [ ] $38/16$
+- [ ] $15/16$
+- [x] $21/16$
+- [ ] $81/64$
+
+---
+
+$P(H)=3/4$, $P(T)=1/4$. The stopping outcomes are $H$, $TH$, $TTH$ and $TTT$, with probabilities $3/4$, $3/16$, $3/64$ and $1/64$. Therefore
+$E(X)=1(3/4)+2(3/16)+3(4/64)=\boxed{21/16}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/67/)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2023 · 25 January · Shift 2 · Numerical</summary>
+
+**Third-party paper record · JEE Main 2023 · 25 January · Shift 2 · Numerical**
+
+25% of a population are smokers. A smoker is 27 times as likely to develop lung cancer as a non-smoker. If a person diagnosed with lung cancer is a smoker with probability $k/10$, find $k$.
+
+**Answer:** $9$
+
+---
+
+Let $P(C\mid N)=p$ and $P(C\mid S)=27p$. With $P(S)=1/4$ and $P(N)=3/4$,
+$P(S\mid C)=\frac{(1/4)27p}{(1/4)27p+(3/4)p}=\frac9{10}.$
+Thus $k=\boxed9$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/69/)
+</details>
+
+<Quiz id="math-prob-main-pyq-2022-07-29-s2-q89" title="2022 · 29 July · Shift 2">
+**Third-party paper record · JEE Main 2022 · 29 July · Shift 2 · Single correct**
+
+Bag I contains 3 red, 4 black and 3 white balls; Bag II contains 2 red, 5 black and 2 white balls. One ball is transferred from Bag I to Bag II, then a ball is drawn from Bag II. Given that the drawn ball is black, find the probability that the transferred ball was red.
+
+- [ ] $4/9$
+- [x] $5/18$
+- [ ] $1/6$
+- [ ] $3/10$
+
+---
+
+Let $R,B,W$ denote the transferred colour and $K$ the event that the second draw is black. Then
+$P(K\mid R)=\frac12,\quad P(K\mid B)=\frac35,\quad P(K\mid W)=\frac12.$
+Therefore
+$P(R\mid K)=\frac{(3/10)(1/2)}{(3/10)(1/2)+(4/10)(3/5)+(3/10)(1/2)} =\boxed{\frac5{18}}.$
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/89/)
+</Quiz>
+
+<details class="entrance-question">
+<summary>2022 · 24 June · Shift 2 · Numerical</summary>
+
+**Third-party paper record · JEE Main 2022 · 24 June · Shift 2 · Numerical**
+
+An examination has 10 true/false questions. A student guesses 4 questions correctly with probability $3/4$ each and the remaining 6 correctly with probability $1/4$ each, independently. If the probability of exactly 8 correct answers is $27k/4^{10}$, find $k$.
+
+**Answer:** $479$
+
+---
+
+Let $X\sim\operatorname{Bin}(4,3/4)$ and $Y\sim\operatorname{Bin}(6,1/4)$. Then
+$P(X+Y=8)=\frac{54+1944+10935}{4^{10}} =\frac{27\cdot479}{4^{10}}.$
+Hence $\boxed{k=479}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/90/)
+</details>
+
+<details class="entrance-question">
+<summary>2022 · 28 July · Shift 2 · Numerical</summary>
+
+**Third-party paper record · JEE Main 2022 · 28 July · Shift 2 · Numerical**
+
+A bag contains 4 white and 6 black balls. Three balls are drawn at random without replacement. If $X$ is the number of white balls drawn and $\sigma^2$ is its variance, find $100\sigma^2$.
+
+**Answer:** $56$
+
+---
+
+$X$ is hypergeometric with $N=10$, $K=4$, $n=3$. Thus
+$\sigma^2=n\frac KN\left(1-\frac KN\right)\frac{N-n}{N-1} =3\cdot\frac25\cdot\frac35\cdot\frac79 =\frac{14}{25}.$
+Therefore $100\sigma^2=\boxed{56}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/92/)
+</details>
+
+<Quiz id="math-prob-main-pyq-2022-07-28-s1-q100" title="2022 · 28 July · Shift 1">
+**Third-party paper record · JEE Main 2022 · 28 July · Shift 1 · Single correct**
+
+Of the candidates appearing in an examination, 60% are female and 40% are male. Overall, 60% qualify. The number of females who qualify is twice the number of males who qualify. A qualified candidate is selected at random. Find the probability that the candidate is female.
+
+- [x] $2/3$
+- [ ] $11/16$
+- [ ] $23/32$
+- [ ] $13/16$
+
+---
+
+Let the qualified male and female counts be $m$ and $f$. Then $f=2m$ and $f+m=60$ per 100 candidates, so $f=40$, $m=20$. Hence
+$P(\text{female}\mid\text{qualified})=40/60=\boxed{2/3}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/100/)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2022-07-26-s1-q102" title="2022 · 26 July · Shift 1">
+**Third-party paper record · JEE Main 2022 · 26 July · Shift 1 · Single correct**
+
+Let $E_1,E_2,E_3$ be mutually exclusive events with
+$P(E_1)=\frac{2+3p}{6}$,
+$P(E_2)=\frac{2-p}{8}$ and
+$P(E_3)=\frac{1-p}{2}$.
+If $p_1,p_2$ are the maximum and minimum possible values of $p$, find $p_1+p_2$.
+
+- [ ] $2/3$
+- [x] $5/3$
+- [ ] $5/4$
+- [ ] $1$
+
+---
+
+Non-negativity gives $p\ge-2/3$ and $p\le1$. Mutual exclusivity requires
+$P(E_1)+P(E_2)+P(E_3) =\frac{26-3p}{24}\le1,$
+so $p\ge2/3$. Thus $p\in[2/3,1]$ and
+$p_1+p_2=\boxed{5/3}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/102/)
+</Quiz>
+
+## Results
 
 <QuizResults />
 <ExamScoreSummary schemeLabel="JEE Main raw marking · +4 correct · −1 incorrect · 0 unanswered" />
 
-The raw score is derived from native quiz progress. It is not a percentile, rank or normalisation estimate.
+The source records are secondary transcriptions. NTA is the authority for official papers, recorded responses and final answer keys.
+
+**Further source coverage:** [PYQSide Probability bank (2022–2026)](https://pyqside.com/pyq/jee-main/mathematics/probability) · [GetMarks Probability archive (2002–2026)](https://www.getmarks.app/exams/jee-main-chapter-wise-pyq/mathematics/probability) · [ExamSIDE Probability archive (2002–2026)](https://questions.examside.com/past-years/jee/jee-main/mathematics/probability) · [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/).

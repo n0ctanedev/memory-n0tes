@@ -37,11 +37,19 @@ The Elements book continues with Exercise 12(d). Those triple-product/coplanarit
 
 ## JEE syllabus and papers
 
-- [Official JEE Main syllabus and documents](https://jeemain.nta.nic.in/documents/) — the current JEE Main vector unit covers components, vector addition, scalar multiplication, dot product and cross product. Triple products are not added to the JEE Main bank.
-- [Official JEE Advanced paper archive](https://jeeadv.ac.in/archive.html) — use the original Paper 1 and Paper 2 and their official final answer records for PYQ verification.
-- [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for the Advanced extension at this release. The JEE Advanced 2027 syllabus page was still marked as coming soon at the time of refactor.
-- [JEE Main Vector Algebra PYQ locator](https://www.molsynapse.com/maths/jee-main/vector-algebra/) — secondary chapter-wise locator for the historical JEE Main questions included in the bank; the original NTA paper and answer record remain authoritative.
-- [JEE Advanced Vector Algebra PYQ locator](https://pyqside.com/pyq/jee-advanced/mathematics/vector-algebra) — secondary locator for the 2024 and 2026 items; use the official JEE Advanced archive as the source of record.
+- [Official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) and [NTA JEE Main portal](https://jeemain.nta.nic.in/) — the current Main vector unit covers components, vector addition, scalar multiplication, dot product and cross product. Triple products are not added to the JEE Main bank.
+- [Wegenz JEE Main Vector Algebra archive](https://pyq.wegenz.in/main/maths/vector-algebra/) — secondary question-level discovery source for the 29 date/shift-labelled Main records linked from the page. The archive has many more records; only questions whose central task is genuinely vector algebra are retained.
+- [Official JEE Advanced past-paper archive](https://jeeadv.ac.in/past_qps.html) and [older-paper archive](https://jeeadv.ac.in/archive.html) — original Paper 1/Paper 2 papers and answer documents.
+- [PreviousYearQuestions.app — JEE Advanced Vector Algebra](https://previousyearquestions.app/jee-advanced/chapters/vector-algebra/) — secondary question-level locator for recent Advanced questions.
+- [MARKS JEE Advanced chapter-wise papers](https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/vector-algebra) — secondary discovery index; its sequence numbers are not used as paper question numbers.
+- [JEE Advanced 2015 Paper 1 question paper](https://jeeadv.ac.in/past_qps/2015_1.pdf) — source locator for Paper 1 Q49.
+- [JEE Advanced 2017 Paper 2 question paper](https://jeeadv.ac.in/past_qps/2017_2.pdf) — source locator for Paper 2 Q50 and Q51.
+- [JEE Advanced 2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1.pdf) and [Paper 2](https://jeeadv.ac.in/past_qps/2018_2.pdf).
+- [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for the Advanced extension; recheck against the 2027 detailed syllabus when published.
+
+The JEE Main bank contains **29 third-party paper records** from 2024–2026, with reported dates/shifts and individual source links. One non-vector-centered trigonometric item and one incomplete source record were excluded; a verified vector-product PYQ was used instead. The JEE Advanced bank contains **25 PYQs from 2011–2026**. Paper question numbers are corrected against the original subject papers where verified; the 2019 Paper 2 item is labelled by year/paper only because secondary locators conflict on its printed number.
+
+**Visual audit:** the cube and triangle-direction questions include all coordinates or directed-side definitions needed to solve them. No answer depends on an omitted source-only diagram.
 
 ## Revision videos
 
