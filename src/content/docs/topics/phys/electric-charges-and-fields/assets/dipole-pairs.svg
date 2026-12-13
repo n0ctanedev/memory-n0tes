@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-labelledby="title desc">
+<rect width="100%" height="100%" fill="var(--n0ct-base)" opacity="0.04"/>
+
 <title id="title">Four pairs of electric dipoles</title>
 <desc id="desc">Four configurations P to S show two dipoles separated by 2r along the x direction, with midpoint X. P has both moments upward; Q upward and downward; R upward and rightward; S both rightward.</desc>
-<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="currentColor"/></marker></defs>
-<g fill="currentColor" font-family="sans-serif" font-size="18" font-weight="600"><text x="28" y="93">P</text><text x="28" y="185">Q</text><text x="28" y="277">R</text><text x="28" y="369">S</text></g>
-<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 5" opacity=".55">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="var(--n0ct-text-primary)"/></marker></defs>
+<g fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="18" font-weight="600"><text x="28" y="93">P</text><text x="28" y="185">Q</text><text x="28" y="277">R</text><text x="28" y="369">S</text></g>
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.6" stroke-dasharray="5 5" opacity=".55">
 <path d="M105 90H335M105 182H335M105 274H335M105 366H335"/>
 </g>
-<g fill="currentColor"><circle cx="155" cy="90" r="5"/><circle cx="275" cy="90" r="5"/><circle cx="155" cy="182" r="5"/><circle cx="275" cy="182" r="5"/><circle cx="155" cy="274" r="5"/><circle cx="275" cy="274" r="5"/><circle cx="155" cy="366" r="5"/><circle cx="275" cy="366" r="5"/></g>
-<g stroke="currentColor" stroke-width="2.8" fill="none" marker-end="url(#arr)">
+<g fill="var(--n0ct-text-primary)"><circle cx="155" cy="90" r="5"/><circle cx="275" cy="90" r="5"/><circle cx="155" cy="182" r="5"/><circle cx="275" cy="182" r="5"/><circle cx="155" cy="274" r="5"/><circle cx="275" cy="274" r="5"/><circle cx="155" cy="366" r="5"/><circle cx="275" cy="366" r="5"/></g>
+<g stroke="var(--n0ct-text-primary)" stroke-width="2.8" fill="none" marker-end="url(#arr)">
 <!-- P: both upward -->
 <path d="M155 84V48M275 84V48"/>
 <!-- Q: left up, right down -->
@@ -17,15 +19,15 @@
 <!-- S: both right -->
 <path d="M161 366H207M281 366H327"/>
 </g>
-<g fill="currentColor" font-family="sans-serif" font-size="17" font-style="italic">
+<g fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="17" font-style="italic">
 <text x="210" y="80">X</text><text x="210" y="172">X</text><text x="210" y="264">X</text><text x="210" y="356">X</text>
 </g>
-<g stroke="currentColor" stroke-width="1.4" fill="none">
+<g stroke="var(--n0ct-text-primary)" stroke-width="1.4" fill="none">
 <path d="M155 35V20H275V35" stroke-dasharray="4 3"/>
 <path d="M155 20H275"/>
 </g>
-<text x="215" y="14" text-anchor="middle" fill="currentColor" font-family="sans-serif" font-size="14">2r</text>
-<g fill="currentColor" font-family="sans-serif" font-size="15"><text x="380" y="94">P: ↑  ↑</text><text x="380" y="186">Q: ↑  ↓</text><text x="380" y="278">R: ↑  →</text><text x="380" y="370">S: →  →</text></g>
-<g stroke="currentColor" stroke-width="1.2" fill="none"><path d="M90 410H330M90 410V400M330 410V400"/><path d="M90 410H330" marker-end="url(#arr)"/></g>
-<text x="340" y="416" fill="currentColor" font-family="sans-serif" font-size="14">x</text>
+<text x="215" y="14" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="14">2r</text>
+<g fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="15"><text x="380" y="94">P: ↑  ↑</text><text x="380" y="186">Q: ↑  ↓</text><text x="380" y="278">R: ↑  →</text><text x="380" y="370">S: →  →</text></g>
+<g stroke="var(--n0ct-text-primary)" stroke-width="1.2" fill="none"><path d="M90 410H330M90 410V400M330 410V400"/><path d="M90 410H330" marker-end="url(#arr)"/></g>
+<text x="340" y="416" fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="14">x</text>
 </svg>
