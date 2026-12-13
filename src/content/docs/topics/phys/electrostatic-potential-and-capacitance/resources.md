@@ -53,6 +53,11 @@ The JEE Main bank contains **15 paper-sourced questions**: **2 official-paper-ve
 - The Advanced bank's potential-gradient question uses an original, labelled $V$ versus $x$ graph in `assets/potential-vs-position.svg`. The plotted slope at P is $+40\ \mathrm{V/m}$, so the electric-field component is $-40\ \mathrm{N/C}$.
 - The electrostatics question in the Advanced bank remains the verified JEE Advanced 2026 Paper 2 Q7. The official final solutions give A, B and C; see the linked official final-solutions PDF above.
 
+- The JEE Advanced capacitor question includes a theme-adaptive redraw in `assets/two-chamber-capacitor.svg`: two dielectric-liquid chambers with their stated heights, widths and plate labels. Source: JEE Advanced 2026 Paper 2 Q16; [official paper](https://jeeadv.ac.in/past_qps/2026_2_English.pdf). The existing potential-gradient question retains its labelled `assets/potential-vs-position.svg` graph.
+- The NEET four-equipotential-layout item includes `assets/equipotential-paths.svg`, a palette-adaptive schematic redrawn from the third-party question record. It is not claimed to be an official-paper figure because the original paper image was not independently verified.
+
+All figures use `ThemeSvg`, N0ct palette tokens, accessible titles/descriptions and are placed beside the questions they support.
+
 ## NEET UG syllabus, PYQ research and source ledger
 
 ### Current syllabus boundary
