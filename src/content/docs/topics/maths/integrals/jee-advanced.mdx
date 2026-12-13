@@ -1,6 +1,6 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "20 JEE Advanced PYQs covering definite-integral properties, integral equations, area and limit-of-sums."
+description: "24 JEE Advanced PYQs covering definite-integral properties, limit-of-sums and repeated integration techniques."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -8,10 +8,7 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import ellipsesCommonAreaSvg from './assets/ellipses-common-area.svg?raw';
 import zigzagIntegralGraphSvg from './assets/zigzag-integral-graph.svg?raw';
-import unitSquareAreaSplitSvg from './assets/unit-square-area-split.svg?raw';
-import exponentialTrigonometricGapSvg from './assets/exponential-trigonometric-gap.svg?raw';
 import semicircleWeightedIntegralSvg from './assets/semicircle-weighted-integral.svg?raw';
 
 # Integrals — JEE Advanced
@@ -102,35 +99,6 @@ where $u=1+nx^n$.
 
 ## Additional verified previous-year questions
 
-<details class="entrance-question">
-<summary>JEE Advanced 2026 · Paper 2 · Q15–Q16 · shared exponential–trigonometric stem</summary>
-
-**Verified PYQ · two numeric subparts, one counted stem**
-
-The curves are
-$
-C_1:y=e^{-x},\qquad C_2:y=e^{-x}(\sin x+\cos x),\quad 0\le x\le10\pi.
-$
-Let $\alpha_1<\cdots<\alpha_n$ be their intersection abscissae.
-
-<figure><ThemeSvg svg={exponentialTrigonometricGapSvg} /><figcaption>Redrawn exponential–trigonometric gap; curve equations and interval are exact.</figcaption></figure>
-
-**Q15.** Find $n$.
-
-**Q16.** If $\beta$ is the area enclosed by the curves and the vertical lines at $\alpha_1,\alpha_4$, find $-\frac1\pi\ln(\beta-2e^{-\pi/2})$.
-
-Intersections satisfy $\sin x+\cos x=1$. They occur at $x=2k\pi$ for $k=0,\ldots,5$ and $x=\pi/2+2k\pi$ for $k=0,\ldots,4$. Hence $n=\boxed{11}$.
-
-The signed difference has primitive $F(x)=e^{-x}(1-\cos x)$. Splitting the first three alternating lobes yields
-$
-\beta=2e^{-\pi/2}+e^{-5\pi/2}.
-$
-Thus the requested value is
-$
--\frac1\pi\ln(e^{-5\pi/2})=\boxed{\frac52}.
-$
-
-</details>
 
 <details class="entrance-question">
 <summary>JEE Advanced 2024 · Paper 2 · Q16–Q17 · shared weighted-area stem</summary>
@@ -179,62 +147,15 @@ $
 
 Put $u=3^x$:
 $
-\frac1{\ln3}\int_1^9\frac{du}{u(u+3)}
-=\frac1{3\ln3}\left[\ln\frac{u}{u+3}\right]_1^9
-=\boxed{\frac13}.
+\begin{aligned}
+\frac1{\ln3}\int_1^9\frac{du}{u(u+3)}\\
+&=\frac1{3\ln3}\left[\ln\frac{u}{u+3}\right]_1^9\\
+&=\boxed{\frac13}.
+\end{aligned}
 $
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Advanced 2026 · Paper 2 · Q18 · common area of two ellipses</summary>
 
-**Verified PYQ · numerical response · geometry and definite integral**
-
-For the ellipses
-$
-x^2+4y^2=1,\qquad4x^2+y^2=1,
-$
-let $\alpha$ be the area of their common region. Find $\cot\alpha$.
-
-<figure><ThemeSvg svg={ellipsesCommonAreaSvg} /><figcaption>Faithful redraw of the ellipse boundaries and common lens.</figcaption></figure>
-
-The curves intersect in the first quadrant at $(1/\sqrt5,1/\sqrt5)$. By symmetry,
-$
-\alpha=4\left[
-\int_0^{1/\sqrt5}\frac12\sqrt{1-x^2}\,dx
-+\int_{1/\sqrt5}^{1/2}\sqrt{1-4x^2}\,dx
-\right].
-$
-Evaluation gives $\alpha=2\sin^{-1}(1/\sqrt5)$. As $\tan(\sin^{-1}(1/\sqrt5))=1/2$, the double-angle identity gives
-$
-\boxed{\cot\alpha=\frac34}.
-$
-
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2025 · Paper 1 · Q11 · limiting integral expansion</summary>
-
-**Verified PYQ · numerical response**
-
-For constants $\alpha,\beta$, suppose
-$
-\lim_{x\to0}\frac1{x^3}
-\left\{\frac{\alpha}{2}\int_0^x\frac{dt}{1-t^2}+\beta x\cos x\right\}=2.
-$
-Find $\alpha+\beta$.
-
-Use
-$
-\int_0^x\frac{dt}{1-t^2}=x+\frac{x^3}{3}+O(x^5),\quad
-x\cos x=x-\frac{x^3}{2}+O(x^5).
-$
-The $x$ coefficient gives $\alpha/2+\beta=0$, while the $x^3$ coefficient gives $\alpha/6-\beta/2=2$. Thus $\alpha=24/5,\beta=-12/5$, and
-$
-\boxed{\alpha+\beta=\frac{12}{5}}.
-$
-
-</details>
 
 <details class="entrance-question">
 <summary>JEE Advanced 2025 · Paper 2 · Q16 · reciprocal symmetry</summary>
@@ -249,8 +170,10 @@ Evaluate $\sqrt7\tan(2\alpha\sqrt7/\pi)$.
 
 Under $x\mapsto1/x$, the kernel is invariant and $\tan^{-1}(1/x)=\pi/2-\tan^{-1}x$. Hence
 $
-2\alpha=\frac\pi2\int_{1/2}^{2}\frac{dx}{2x^2-3x+2}
-=\frac{\pi}{\sqrt7}\tan^{-1}(3\sqrt7).
+\begin{aligned}
+2\alpha&=\frac\pi2\int_{1/2}^{2}\frac{dx}{2x^2-3x+2}\\
+&=\frac{\pi}{\sqrt7}\tan^{-1}(3\sqrt7).
+\end{aligned}
 $
 Therefore the required value is $\boxed{21}$.
 
@@ -281,77 +204,8 @@ The signed area on each complete two-unit interval is zero, so $g$ returns to ze
 
 </details>
 
-<Quiz id="math-integrals-adv-pyq-2023-p1-q3" title="JEE Advanced 2023 · Paper 1 · Q3">
-**Verified PYQ · multiple-correct · area under a curve**
 
-In the unit square $S=[0,1]^2$, let
-$
-f(x)=\frac{x^3}{3}-x^2+\frac59x+\frac{17}{36}.
-$
-Call the region above $y=f(x)$ green and below it red. For a horizontal line $L_h:y=h$, with $h\in[1/4,2/3]$, which equal-area conditions occur for at least one such $h$?
 
-A. Green area above $L_h$ equals green area below it.
-
-B. Red area above $L_h$ equals red area below it.
-
-C. Green area above $L_h$ equals red area below it.
-
-D. Red area above $L_h$ equals green area below it.
-
-<figure><ThemeSvg svg={unitSquareAreaSplitSvg} /><figcaption>Faithful cubic and region redraw; the cut lines are illustrative.</figcaption></figure>
-
-- [ ] A
-- [x] B
-- [x] C
-- [x] D
-
----
-
-The red area is $\int_0^1f(x)dx=1/2$, so green area is also $1/2$. Each equality is a continuous area-difference function of $h$. Checking its signs at $h=1/4$ and $h=2/3$ gives sign changes for B, C and D, but not A. The official answer is $\boxed{B,C,D}$.
-</Quiz>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2023 · Paper 1 · Q4 · squeeze theorem</summary>
-
-**Verified PYQ · numerical response**
-
-For $n\in\mathbb N$, define
-$
-f(x)=\sqrt n,\qquad \frac1{n+1}\le x<\frac1n,\quad0<x<1.
-$
-A function $g$ satisfies
-$
-\int_{x^2}^{x}\sqrt{\frac{1-t}{t}}\,dt<g(x)<2\sqrt x.
-$
-Find $\lim_{x\to0^+}f(x)g(x)$.
-
-For the index corresponding to $x$, $nx\to1$, so $f(x)\sqrt x\to1$. Also
-$
-\int_{x^2}^{x}\sqrt{\frac{1-t}{t}}dt
-\sim\int_{x^2}^{x}\frac{dt}{\sqrt t}
-=2(\sqrt x-x)\sim2\sqrt x.
-$
-The squeeze theorem gives $\boxed2$.
-
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2023 · Paper 2 · Q8 · integral with variable upper limit</summary>
-
-**Verified PYQ · numerical response**
-
-For real $x$, define
-$
-F(x)=\int_0^{x\tan^{-1}x}\frac{e^{t-\cos t}}{1+t^{2023}}\,dt.
-$
-Find the minimum value of $F$.
-
-The upper limit $u(x)=x\tan^{-1}x$ is non-negative and equals zero at $x=0$. The integrand is positive for $t\ge0$, so $F(x)\ge0$, with equality at $x=0$. Thus
-$
-\boxed{\min F=0}.
-$
-
-</details>
 
 <Quiz id="math-integrals-adv-pyq-2022-p1-q9" title="JEE Advanced 2022 · Paper 1 · Q9">
 **Verified PYQ · multiple-correct · parameter in a definite integral**
@@ -379,8 +233,10 @@ D. More than one $a$ satisfies the equation.
 
 Put $u=(\ln x)^{3/2}$; then $(\ln x)^{1/2}dx/x=(2/3)du$. Hence
 $
-\frac23\int_0^1\frac{du}{(a-u)^2}
-=\frac{2}{3a(a-1)}=1.
+\begin{aligned}
+\frac23\int_0^1\frac{du}{(a-u)^2}\\
+&=\frac{2}{3a(a-1)}=1.
+\end{aligned}
 $
 Thus $3a^2-3a-2=0$, so
 $
@@ -396,8 +252,10 @@ Both roots are admissible and irrational. Answer: $\boxed{C,D}$.
 
 Find the greatest integer not exceeding
 $
-I=\int_1^2\log_2(x^3+1)\,dx+
+\begin{gathered}
+I=\int_1^2\log_2(x^3+1)\,dx+\\
 \int_1^{\log_2 9}(2^x-1)^{1/3}\,dx.
+\end{gathered}
 $
 The two integrands are inverse functions. For an increasing function and its inverse,
 $
@@ -416,8 +274,10 @@ so $\boxed{\lfloor I\rfloor=5}$.
 
 For positive integer $n$, define
 $
-f(n)=n+\sum_{r=1}^{n}
+\begin{gathered}
+f(n)=n+\sum_{r=1}^{n}\\
 \frac{16r+(9-4r)n-3n^2}{4rn+3n^2}.
+\end{gathered}
 $
 Find $\lim_{n\to\infty}f(n)$.
 
@@ -430,15 +290,19 @@ Find $\lim_{n\to\infty}f(n)$.
 
 Combining the initial $n$ with the $-1$ contribution in each summand gives
 $
-f(n)=\sum_{r=1}^{n}
+\begin{gathered}
+f(n)=\sum_{r=1}^{n}\\
 \frac{16(r/n)+9}{4(r/n)+3}\frac1n.
+\end{gathered}
 $
 This is a Riemann sum, so
 $
-\lim_{n\to\infty}f(n)
-=\int_0^1\frac{16x+9}{4x+3}\,dx
-=\left[4x-\frac34\ln(4x+3)\right]_0^1
-=\boxed{4-\frac34\ln\frac73}.
+\begin{aligned}
+\lim_{n\to\infty}f(n)\\
+&=\int_0^1\frac{16x+9}{4x+3}\,dx\\
+&=\left[4x-\frac34\ln(4x+3)\right]_0^1\\
+&=\boxed{4-\frac34\ln\frac73}.
+\end{aligned}
 $
 </Quiz>
 
@@ -468,8 +332,10 @@ D. $\displaystyle\lim_{x\to0}\frac{\sin x\int_0^xf(t)\,dt}{x^2}=-1$.
 
 The integrals of the expressions in A and B over $[0,\pi/3]$ are zero, so continuity forces an interior zero. Also
 $
-\frac1x\int_0^xf(t)dt\to f(0)=1,\qquad
+\begin{gathered}
+\frac1x\int_0^xf(t)dt\to f(0)=1,\qquad\\
 \frac{1-e^{x^2}}{x^2}\to-1.
+\end{gathered}
 $
 Thus C is $-1$, whereas D is $+1$. Answer: $\boxed{A,B,C}$.
 </Quiz>
@@ -568,6 +434,365 @@ $
 The correct options are $\boxed{A,B,D}$.
 </Quiz>
 
+
+<details class="entrance-question">
+<summary>JEE Advanced 2020 · Paper 2 · Q17 · integral-defined function</summary>
+
+**Verified PYQ · numerical response · official Paper 2**
+
+Let $f:\mathbb R\to\mathbb R$ be differentiable, with $f'$ continuous and $f(\pi)=-6$. Define
+$
+F(x)=\int_0^x f(t)\,dt,\qquad 0\le x\le\pi.
+$
+If
+$
+\int_0^\pi(f'(x)+F(x))\cos x\,dx=2,
+$
+find $f(0)$.
+
+**Answer: $4$**
+
+Since $F'=f$ and $F''=f'$, observe
+$
+\begin{aligned}
+\frac{d}{dx}\left(F'(x)\cos x+F(x)\sin x\right)\\
+&=(F''(x)+F(x))\cos x.
+\end{aligned}
+$
+Therefore
+$
+\begin{aligned}
+2&=\left[F'(x)\cos x+F(x)\sin x\right]_0^\pi\\
+&=-f(\pi)-f(0)\\
+&=6-f(0).
+\end{aligned}
+$
+Hence $\boxed{f(0)=4}$.
+
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2019-p2-q6" title="JEE Advanced 2019 · Paper 2 · Q6">
+**Verified PYQ · multiple correct · limit of sums**
+
+For $|a|>1$, suppose
+$
+\begin{aligned}
+\lim_{n\to\infty}\\
+\frac{1+\sqrt[3]{2}+\cdots+\sqrt[3]{n}}\\
+{n^{7/3}\displaystyle\sum_{r&=1}^{n}\frac{1}{(an+r)^2}}\\
+&=54.
+\end{aligned}
+$
+Which values of $a$ are possible?
+
+- [x] $-9$
+- [ ] $-6$
+- [ ] $7$
+- [x] $8$
+
+---
+
+Divide the numerator and denominator sums by their Riemann-sum scales:
+$
+\begin{gathered}
+\frac{1}{n^{4/3}}\sum_{r=1}^n r^{1/3}\\
+\longrightarrow \int_0^1x^{1/3}\,dx=\frac34,
+\end{gathered}
+$
+and
+$
+\begin{aligned}
+n\sum_{r&=1}^n\frac{1}{(an+r)^2}\\
+\longrightarrow \int_0^1\frac{dx}{(a+x)^2}\\
+&=\frac{1}{a(a+1)}.
+\end{aligned}
+$
+Thus the given limit is
+$
+\begin{gathered}
+\frac34a(a+1)=54\\
+\quad\Longrightarrow\quad\\
+a^2+a-72=0.
+\end{gathered}
+$
+So $a=8$ or $a=-9$, and the correct options are $\boxed{A,D}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2019 · Paper 2 · Q13 · definite integral with trigonometric radicals</summary>
+
+**Verified PYQ · numerical response**
+
+Evaluate
+$
+\begin{gathered}
+I=\int_0^{\pi/2}\\
+\frac{3\sqrt{\cos\theta}}\\
+{(\sqrt{\cos\theta}+\sqrt{\sin\theta})^5}\,d\theta.
+\end{gathered}
+$
+
+**Answer: $0.50$**
+
+Apply $\theta\mapsto\pi/2-\theta$ and add the two expressions:
+$
+\begin{gathered}
+2I=3\int_0^{\pi/2}\\
+\frac{d\theta}{(\sqrt{\cos\theta}+\sqrt{\sin\theta})^4}.
+\end{gathered}
+$
+Put $t=\sqrt{\tan\theta}$. Then
+$
+\begin{gathered}
+\cos\theta=\frac1{\sqrt{1+t^4}},\quad\\
+\sin\theta=\frac{t^2}{\sqrt{1+t^4}},\quad\\
+d\theta=\frac{2t}{1+t^4}\,dt.
+\end{gathered}
+$
+Hence
+$
+\begin{aligned}
+2I&=6\int_0^\infty\frac{t}{(1+t)^4}\,dt\\
+&=6\left(\frac12-\frac13\right)=1.
+\end{aligned}
+$
+Therefore $\boxed{I=\frac12}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2018 · Paper 2 · Q7 · fractional-power definite integral</summary>
+
+**Verified PYQ · numerical response**
+
+Evaluate
+$
+\begin{gathered}
+I=\int_0^{1/2}\\
+\frac{1+\sqrt3}\\
+{\left((x+1)^2(1-x)^6\right)^{1/4}}\,dx.
+\end{gathered}
+$
+
+**Answer: $2$**
+
+Put
+$
+u=\sqrt{\frac{1+x}{1-x}}.
+$
+Then
+$
+du=\frac{dx}{\sqrt{1+x}(1-x)^{3/2}},
+$
+which is exactly the reciprocal of the fourth-root factor. The limits $x=0$ and $x=1/2$ become $u=1$ and $u=\sqrt3$. Thus
+$
+\begin{aligned}
+I&=(1+\sqrt3)\int_1^{\sqrt3}du\\
+&=(1+\sqrt3)(\sqrt3-1)=\boxed2.
+\end{aligned}
+$
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2018 · Paper 1 · Q11 · limit as a sum</summary>
+
+**Verified PYQ · numerical response**
+
+For positive integer $n$, define
+$
+y_n=\frac1n\left((n+1)(n+2)\cdots(2n)\right)^{1/n}.
+$
+If $L=\lim_{n\to\infty}y_n$, find $\lfloor L\rfloor$.
+
+**Answer: $1$**
+
+Take logarithms:
+$
+\begin{aligned}
+\ln y_n
+&=\frac1n\sum_{k=1}^n\ln\left(1+\frac{k}{n}\right)\\
+&\longrightarrow\int_0^1\ln(1+x)\,dx\\
+&=2\ln2-1.
+\end{aligned}
+$
+Hence $L=e^{2\ln2-1}=4/e\approx1.47$, so
+$\boxed{\lfloor L\rfloor=1}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2017 · Paper 1 · Q45 · integral-defined function</summary>
+
+**Verified PYQ · integer response**
+
+A differentiable function $f$ satisfies $f(0)=0$, $f(\pi/2)=3$ and $f'(0)=1$. For $0<x\le\pi/2$, define
+$
+\begin{gathered}
+g(x)=\int_x^{\pi/2}\\
+\left(f'(t)\csc t-\cot t\,\csc t\,f(t)\right)\,dt.
+\end{gathered}
+$
+Find $\displaystyle\lim_{x\to0^+}g(x)$.
+
+**Answer: $2$**
+
+The integrand is the derivative
+$
+\begin{aligned}
+\frac{d}{dt}(f(t)\csc t)\\
+&=f'(t)\csc t-\cot t\,\csc t\,f(t).
+\end{aligned}
+$
+Therefore
+$
+g(x)=3-\frac{f(x)}{\sin x}.
+$
+Using $f(0)=0$ and $f'(0)=1$,
+$
+\begin{aligned}
+\lim_{x\to0^+}\frac{f(x)}{\sin x}\\
+&=\frac{f'(0)}{\cos0}=1.
+\end{aligned}
+$
+Thus $\boxed{\lim_{x\to0^+}g(x)=2}$.
+
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2017-p2-q50" title="JEE Advanced 2017 · Paper 2 · Q50">
+**Verified PYQ · multiple correct · bounds for a sum of definite integrals**
+
+Let
+$
+\begin{gathered}
+I=\sum_{k=1}^{98}\int_k^{k+1}\\
+\frac{k+1}{x(x+1)}\,dx.
+\end{gathered}
+$
+Which statements are correct?
+
+- [ ] $I>\ln99$
+- [x] $I<\ln99$
+- [ ] $I<\dfrac{49}{50}$
+- [x] $I>\dfrac{49}{50}$
+
+---
+
+For $k<x<k+1$,
+$
+\frac1{x+1}<\frac{k+1}{x(x+1)}<\frac1x.
+$
+Integrating on each interval and summing gives
+$
+\ln50<I<\ln99.
+$
+Since $\ln50>49/50$, we obtain
+$
+\boxed{\frac{49}{50}<I<\ln99}.
+$
+The correct options are $\boxed{B,D}$.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2016-p2-q40" title="JEE Advanced 2016 · Paper 2 · Q40">
+**Verified PYQ · single correct · definite integral**
+
+Evaluate
+$
+\begin{gathered}
+I=\int_{-\pi/2}^{\pi/2}\\
+\frac{x^2\cos x}{1+e^x}\,dx.
+\end{gathered}
+$
+
+- [x] $\dfrac{\pi^2}{4}-2$
+- [ ] $\dfrac{\pi^2}{4}+2$
+- [ ] $\pi^2-e^{\pi/2}$
+- [ ] $\pi^2+e^{\pi/2}$
+
+---
+
+Pair the integrand at $x$ and $-x$, using
+$
+\frac1{1+e^x}+\frac1{1+e^{-x}}=1.
+$
+Then
+$
+\begin{aligned}
+2I&=\int_{-\pi/2}^{\pi/2}x^2\cos x\,dx\\
+&=2\int_0^{\pi/2}x^2\cos x\,dx\\
+&=2\left[\;x^2\sin x+2x\cos x-2\sin x\;\right]_0^{\pi/2}\\
+&=\frac{\pi^2}{2}-4.
+\end{aligned}
+$
+Therefore $\boxed{I=\frac{\pi^2}{4}-2}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2019 · Paper 1 · Q17 · definite integral with exponential symmetry</summary>
+
+**Verified PYQ · numerical response**
+
+If
+$
+\begin{gathered}
+I=\frac2\pi\int_{-\pi/4}^{\pi/4}\\
+\frac{dx}{(1+e^{\sin x})(2-\cos2x)},
+\end{gathered}
+$
+find $27I^2$.
+
+**Answer: $4$**
+
+Pair $x$ and $-x$, using
+$
+\frac1{1+e^{\sin x}}+\frac1{1+e^{-\sin x}}=1.
+$
+Since $2-\cos2x$ is even,
+$
+\begin{aligned}
+I&=\frac2\pi\int_0^{\pi/4}\frac{dx}{2-\cos2x}\\
+&=\frac2\pi\int_0^1\frac{dt}{1+3t^2}
+\qquad(t=\tan x)\\
+&=\frac2\pi\cdot\frac1{\sqrt3}
+\left[\tan^{-1}(\sqrt3t)\right]_0^1\\
+&=\frac{2}{3\sqrt3}.
+\end{aligned}
+$
+Thus $\boxed{27I^2=4}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2016 · Paper 1 · Q52 · integral equation and monotonicity</summary>
+
+**Verified PYQ · integer response**
+
+Find the number of distinct $x\in[0,1]$ satisfying
+$
+\int_0^x\frac{t^2}{1+t^4}\,dt=2x-1.
+$
+
+**Answer: $1$**
+
+Define
+$
+h(x)=\int_0^x\frac{t^2}{1+t^4}\,dt-2x+1.
+$
+Then
+$
+\begin{gathered}
+h'(x)=\frac{x^2}{1+x^4}-2<0\\
+\qquad(0\le x\le1),
+\end{gathered}
+$
+because $x^2/(1+x^4)\le1/2$. Hence $h$ is strictly decreasing. Also $h(0)=1>0$, while
+$
+h(1)=\int_0^1\frac{t^2}{1+t^4}\,dt-1<0.
+$
+By continuity and strict monotonicity, there is exactly one root in $[0,1]$: $\boxed1$.
+
+</details>
+
 <QuizResults />
 
-**Count:** 20 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.
+**Count:** 24 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.

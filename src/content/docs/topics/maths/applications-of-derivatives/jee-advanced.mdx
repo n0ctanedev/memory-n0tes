@@ -414,9 +414,11 @@ so D is false. Answer: $\boxed{A,B}$.
 
 Let
 $
-\alpha=\sum_{k=1}^{\infty}\sin^{2k}\left(\frac\pi6\right),
-\qquad
+\begin{gathered}
+\alpha=\sum_{k=1}^{\infty}\sin^{2k}\left(\frac\pi6\right),\\
+\qquad\\
 g(x)=2^{\alpha x}+2^{\alpha(1-x)},\quad 0\le x\le1.
+\end{gathered}
 $
 Which statements are true?
 
@@ -457,8 +459,10 @@ Among all circles contained in $R$ whose centres lie on the $x$-axis, let $C$ be
 
 Let the centre be $(h,0)$. The largest circle with this centre has radius $h$, due to the boundary $x=0$. Tangency with the parabola gives
 $
-(x-h)^2+(4-x)=h^2
+\begin{gathered}
+(x-h)^2+(4-x)=h^2\\
 \Rightarrow x^2-(2h+1)x+4=0.
+\end{gathered}
 $
 At tangency the discriminant vanishes: $(2h+1)^2=16$, so $h=3/2$. The double root is $x=2$, hence $\alpha=2$.
 
@@ -607,7 +611,7 @@ $
 $
 </details>
 
-<Quiz id="math-aod-adv-2019-p1-q2-ellipse-sequence" title="JEE Advanced 2019 · Paper 1 · Q2">
+<Quiz id="math-aod-adv-2019-p1-q9-ellipse-sequence" title="JEE Advanced 2019 · Paper 1 · Q9">
 **Verified PYQ · multiple correct · ellipse/rectangle sequence and optimisation** ([official Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf))
 
 Start with
@@ -618,18 +622,18 @@ Let $R_1$ be the largest-area axis-parallel rectangle in $E_1$. Recursively, $E_
 
 A. The eccentricities of $E_{18}$ and $E_{19}$ are not equal.
 
-B. The distance of a focus from the centre in $E_9$ is $\sqrt5/32$.
+B. $\sum_{n=1}^{N}\operatorname{Area}(R_n)<24$ for every positive integer $N$.
 
 C. The length of the latus rectum of $E_9$ is $1/6$.
 
-D. $\sum_{n=1}^{N}\operatorname{Area}(R_n)<24$ for every positive integer $N$.
+D. The distance of a focus from the centre in $E_9$ is $\sqrt5/32$.
 
 <figure><ThemeSvg svg={aodAdvEllipseSvg} /><figcaption>Nested ellipse/rectangle construction; each ellipse's semiaxes shrink by $1/\sqrt2$ per step.</figcaption></figure>
 
 - [ ] A
-- [ ] B
+- [x] B
 - [x] C
-- [x] D
+- [ ] D
 
 ---
 
@@ -639,8 +643,10 @@ A_R=4ab\sin\theta\cos\theta=2ab\sin2\theta.
 $
 The maximum occurs at $\theta=\pi/4$. The rectangle's half-width and half-height become the next ellipse's semiaxes, so
 $
-a_n=\frac3{(\sqrt2)^{n-1}},\qquad
+\begin{gathered}
+a_n=\frac3{(\sqrt2)^{n-1}},\qquad\\
 b_n=\frac2{(\sqrt2)^{n-1}}.
+\end{gathered}
 $
 Their ratio is constant, so all ellipses have the same eccentricity: A is false.
 
@@ -650,25 +656,31 @@ c_9=\sqrt{a_9^2-b_9^2}=\frac{\sqrt5}{16},
 $
 not $\sqrt5/32$; B is false. Its latus rectum is
 $
-\frac{2b_9^2}{a_9}
-=\frac{2(1/8)^2}{3/16}
-=\frac16,
+\begin{aligned}
+\frac{2b_9^2}{a_9}\\
+&=\frac{2(1/8)^2}{3/16}\\
+&=\frac16,
+\end{aligned}
 $
-so C is true.
+so C is true. Statement D is false because the focus distance is $\sqrt5/16$, not $\sqrt5/32$.
 
 The maximum rectangle area is
 $
-\operatorname{Area}(R_n)=4\left(\frac{a_n}{\sqrt2}\right)
-\left(\frac{b_n}{\sqrt2}\right)
-=\frac{12}{2^{n-1}}.
+\begin{aligned}
+\operatorname{Area}(R_n)&=4\left(\frac{a_n}{\sqrt2}\right)\\
+\left(\frac{b_n}{\sqrt2}\right)\\
+&=\frac{12}{2^{n-1}}.
+\end{aligned}
 $
 Therefore
 $
-\sum_{n=1}^{N}\operatorname{Area}(R_n)
-=12\sum_{k=0}^{N-1}\left(\frac12\right)^k
-=24\left(1-2^{-N}\right)<24.
+\begin{aligned}
+\sum_{n&=1}^{N}\operatorname{Area}(R_n)\\
+&=12\sum_{k=0}^{N-1}\left(\frac12\right)^k\\
+&=24\left(1-2^{-N}\right)<24.
+\end{aligned}
 $
-Hence D is true and the correct response is $\boxed{C,D}$.
+Hence B and C are true; the correct response is $\boxed{B,C}$.
 </Quiz>
 
 <QuizResults />
