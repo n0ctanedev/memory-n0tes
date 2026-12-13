@@ -66,7 +66,7 @@ The Advanced bank contains **20 distinct paper stems: 19 verified PYQs and one c
 | [2021 Paper 1](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) | Q12 monotonicity and range of a rational function. |
 | [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q7–Q8 shared circle-region stem; Q10 stationary-point classification. |
 | [2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf) | Q2 bijectivity; Q6 maximum-perimeter rectangle; Q17 minimum distinct-root count. |
-| [2019 Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf) | Q2 nested ellipse/rectangle sequence; Q4 piecewise derivative graph. |
+| [2019 Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf) | Q9 nested ellipse/rectangle sequence; Q4 piecewise derivative graph. |
 | [2019 Paper 2](https://jeeadv.ac.in/past_qps/2019_2_English.pdf) | Q5 oscillatory extrema. |
 | [2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1_English.pdf) | Q4 bounded differentiable function and mean-value arguments. |
 | [2017 Paper 1 archive](https://jeeadv.ac.in/archive.html) | Q52 retained only as **Adapted PYQ**, not verbatim. |
