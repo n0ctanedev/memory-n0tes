@@ -13,6 +13,30 @@ This file is the persistent execution plan and checkpoint ledger for the entire 
 
 # 0. Execution and checkpoint protocol
 
+## Mandatory one-step, one-commit execution loop
+
+**This section is mandatory for every agent and takes precedence over any older wording in this plan that could permit batching multiple checklist items into one commit.** A commit is the durable checkpoint. No successful commit means no next item.
+
+For every incomplete checklist item, repeat this exact loop:
+
+1. **Read the checklist:** Re-read the current checkpoint ledger and the relevant plan section. Identify the first incomplete item in plan order. Do not skip ahead to a more convenient task.
+2. **Execute one item only:** Work exclusively on that one checklist item. Do not start, partially implement, or bundle any subsequent checklist item before committing the current one.
+3. **Verify the item:** Run the checks and inspect the changed files/evidence needed to establish that this specific item is complete. A change being written is not proof of completion.
+4. **Update this plan:** Only after verification succeeds, mark that item complete using the plan's status convention. Add concrete evidence, changed paths, validation output, and the resulting commit reference. Update the current checkpoint and last-updated date.
+5. **Commit immediately:** Create exactly one Git commit containing the implementation for that item and its corresponding checklist/status update. Do not make a separate implementation commit followed by a later checkbox commit.
+6. **Confirm the commit:** Fetch the new branch head and commit; verify that the intended implementation paths and the plan update are both included in that commit. Confirm the branch moved by a fast-forward on `refactor/syllabus-driven-content`.
+7. **Only then continue:** Return to step 1 and re-read the checklist before selecting the next incomplete item.
+
+### Strict handling
+
+- **One checklist item = one implementation step = one commit.** Do not batch two or more independently verifiable checklist items, phases, or sub-items in one commit.
+- Never mark an item complete before its implementation and verification succeed.
+- Never begin the next item until the previous item's commit has been confirmed on the existing branch.
+- If verification fails, keep the item incomplete and fix only that same item. Do not move on.
+- If an item is genuinely blocked, record **Blocked**, the precise evidence/reason, and the next action in this plan, commit that blocker record on the existing branch, then stop for maintainer intervention.
+- Progress-only commits are not a substitute for the required implementation-plus-status commit. A documentation-only commit is allowed when the plan itself explicitly requires a policy or planning change before implementation.
+- Keep the PR open and unmerged. Never commit to `main`, create another branch/PR, deploy the website, or publish npm packages unless the maintainer explicitly changes those restrictions.
+
 ## Mandatory resume procedure
 
 At the beginning of every work session, including after a connection loss, context reset, or agent handoff:
@@ -61,7 +85,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P6 | Add/update validators and run complete validation | **Not started** | |
 | P7 | Final review and report | **Not started** | |
 
-**Last updated:** 2026-12-13  
+**Last updated:** 2026-12-14  
 **Current checkpoint:** P5 — audit and refactor every existing chapter.
 
 ---
