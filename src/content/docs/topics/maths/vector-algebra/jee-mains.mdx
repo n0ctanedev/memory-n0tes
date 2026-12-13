@@ -371,6 +371,208 @@ The angle bound gives $0<\lambda<3$, since $\cos\theta=\lambda/\sqrt{\lambda^2+3
 [Source record](https://pyq.wegenz.in/main/maths/vector-algebra/20/)
 </details>
 
+<Quiz id="math-vector-main-pyq-2026-04-02-s1-q22" title="2026 · 2 April · Shift 1">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Single correct**
+
+If $|\vec a|=2$ and $|\vec b|=3$, find the maximum value of
+$3|3\vec a+2\vec b|+4|3\vec a-2\vec b|$.
+
+- [ ] $30$
+- [ ] $36$
+- [x] $60$
+- [ ] $72$
+
+---
+
+Let $\vec u=3\vec a+2\vec b$ and $\vec v=3\vec a-2\vec b$. The parallelogram identity gives
+$|\vec u|^2+|\vec v|^2=2(9|\vec a|^2+4|\vec b|^2)=144$.
+By Cauchy–Schwarz,
+$3|\vec u|+4|\vec v|\le\sqrt{3^2+4^2}\sqrt{144}=60$.
+Equality is attainable for a feasible angle between $\vec a$ and $\vec b$, so the maximum is $\boxed{60}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/22/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2026-01-22-s1-q23" title="2026 · 22 January · Shift 1">
+**Third-party paper record · JEE Main 2026 · 22 January · Shift 1 · Single correct**
+
+In parallelogram $ABCD$, let $\overrightarrow{AB}=2\hat i+4\hat j-5\hat k$ and $\overrightarrow{AD}=\hat i+2\hat j+\lambda\hat k$. The projection of $\vec v=\hat i+\hat j+\hat k$ on diagonal $AC$ has length one. If $\alpha>\beta$ are the roots of $\lambda^2x^2-6\lambda x+5=0$, find $2\alpha-\beta$.
+
+- [x] $3$
+- [ ] $4$
+- [ ] $1$
+- [ ] $6$
+
+---
+
+$\overrightarrow{AC}=(3,6,\lambda-5)$. The projection condition gives
+$(\lambda+4)^2=45+(\lambda-5)^2$, hence $\lambda=3$.
+The quadratic becomes $9x^2-18x+5=0$, with roots $5/3$ and $1/3$. Thus
+$2\alpha-\beta=\boxed3$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/23/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2026-04-08-s2-q24" title="2026 · 8 April · Shift 2">
+**Third-party paper record · JEE Main 2026 · 8 April · Shift 2 · Single correct**
+
+Let $\vec a=4\hat i-\hat j+3\hat k$, $\vec b=10\hat i+2\hat j-\hat k$ and $2(\vec a\times\vec b)+3(\vec b\times\vec c)=\vec0$. If $\vec a\cdot\vec c=15$, find $\vec c\cdot(\hat i+\hat j-3\hat k)$.
+
+- [ ] $-6$
+- [x] $-5$
+- [ ] $-4$
+- [ ] $-3$
+
+---
+
+$\vec b\times(3\vec c-2\vec a)=0$, so $3\vec c-2\vec a=t\vec b$.
+Now $|\vec a|^2=26$ and $\vec a\cdot\vec b=35$. Dotting with $\vec a$:
+$45-52=35t$, hence $t=-1/5$ and
+$\vec c=\frac23\vec a-\frac1{15}\vec b$.
+With $\vec a\cdot(1,1,-3)=-6$ and $\vec b\cdot(1,1,-3)=15$, the answer is $\boxed{-5}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/24/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2025-04-02-s2-q26" title="2025 · 2 April · Shift 2">
+**Third-party paper record · JEE Main 2025 · 2 April · Shift 2 · Single correct**
+
+Let $\vec a=2\hat i-3\hat j+\hat k$, $\vec b=3\hat i+2\hat j+5\hat k$ and $\vec c$ satisfy
+$(\vec a-\vec c)\times\vec b=-18\hat i-3\hat j+12\hat k$ and $\vec a\cdot\vec c=3$.
+If $\vec d=\vec b\times\vec c$, find $|\vec a\cdot\vec d|$.
+
+- [ ] $18$
+- [ ] $12$
+- [ ] $9$
+- [x] $15$
+
+---
+
+$\vec a\times\vec b=(-17,-7,13)$, so
+$\vec c\times\vec b=\vec a\times\vec b-(\vec a-\vec c)\times\vec b=(1,-4,1)$.
+Thus $\vec d=\vec b\times\vec c=(-1,4,-1)$ and
+$|\vec a\cdot\vec d|=|{-2-12-1}|=\boxed{15}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/26/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2025-01-28-s2-q27" title="2025 · 28 January · Shift 2">
+**Third-party paper record · JEE Main 2025 · 28 January · Shift 2 · Single correct**
+
+The components of $\vec a$ parallel and perpendicular to $\vec b=3\hat i+\hat j-\hat k$ are respectively
+$\frac{16}{11}(3\hat i+\hat j-\hat k)$ and
+$\frac1{11}(-4\hat i-5\hat j-17\hat k)$.
+Find $|\vec a|^2$.
+
+- [x] $26$
+- [ ] $18$
+- [ ] $23$
+- [ ] $16$
+
+---
+
+The parallel and perpendicular components are orthogonal. Therefore
+\[
+|\vec a|^2=\frac{256}{121}|\vec b|^2+
+\frac{16+25+289}{121}
+=\frac{256}{11}+\frac{330}{121}
+=\boxed{26}.
+\]
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/27/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2025-04-04-s1-q28" title="2025 · 4 April · Shift 1">
+**Third-party paper record · JEE Main 2025 · 4 April · Shift 1 · Single correct**
+
+Let $\vec u=3\hat i-\hat j$ and $\vec v=2\hat i+\hat j-\lambda\hat k$, $\lambda>0$. The angle between them is
+$\cos^{-1}\left(\frac{\sqrt5}{2\sqrt7}\right)$.
+Write $\vec v=\vec v_1+\vec v_2$, where $\vec v_1\parallel\vec u$ and $\vec v_2\perp\vec u$. Find $|\vec v_1|^2+|\vec v_2|^2$.
+
+- [ ] $23/2$
+- [x] $14$
+- [ ] $25/2$
+- [ ] $10$
+
+---
+
+Since $\vec v_1\perp\vec v_2$, the required sum is $|\vec v|^2=5+\lambda^2$.
+Using the angle,
+$\frac5{\sqrt{10}\sqrt{5+\lambda^2}}=\frac{\sqrt5}{2\sqrt7}$,
+so $\lambda^2=9$. Hence the answer is $\boxed{14}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/28/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2025-04-08-s2-q29" title="2025 · 8 April · Shift 2">
+**Third-party paper record · JEE Main 2025 · 8 April · Shift 2 · Single correct**
+
+Let $\vec a=\hat i+2\hat j+\hat k$ and $\vec b=2\hat i+\hat j-\hat k$. A unit vector $\hat c$ lies in the plane of $\vec a,\vec b$ and is perpendicular to $\vec a$. Which option gives $\hat c$?
+
+- [ ] $\frac1{\sqrt5}(\hat j-2\hat k)$
+- [ ] $\frac1{\sqrt3}(-\hat i+\hat j-\hat k)$
+- [ ] $\frac1{\sqrt3}(\hat i-\hat j+\hat k)$
+- [x] $\frac1{\sqrt2}(-\hat i+\hat k)$
+
+---
+
+The component of $\vec b$ perpendicular to $\vec a$ is
+$\vec b-\frac{\vec a\cdot\vec b}{|\vec a|^2}\vec a
+=\vec b-\frac12\vec a=\frac32(\hat i-\hat k)$.
+The listed unit direction is its negative:
+$\boxed{\hat c=\frac1{\sqrt2}(-\hat i+\hat k)}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/29/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2025-04-07-s1-q31" title="2025 · 7 April · Shift 1">
+**Third-party paper record · JEE Main 2025 · 7 April · Shift 1 · Single correct**
+
+The angle $\theta$ between unit vectors $\hat a,\hat b$ satisfies
+$\sin\theta=\sqrt{65}/9$, $0<\theta<\pi/2$. If
+$\vec c=3\hat a+6\hat b+9(\hat a\times\hat b)$, find
+$9(\vec c\cdot\hat a)-3(\vec c\cdot\hat b)$.
+
+- [ ] $31$
+- [ ] $27$
+- [x] $29$
+- [ ] $24$
+
+---
+
+$\cos\theta=4/9$. Since $\hat a\times\hat b$ is perpendicular to both,
+$\vec c\cdot\hat a=3+6(4/9)=17/3$ and
+$\vec c\cdot\hat b=3(4/9)+6=22/3$.
+Thus $9(17/3)-3(22/3)=\boxed{29}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/31/)
+</Quiz>
+
+<Quiz id="math-vector-main-pyq-2025-01-24-s2-q33" title="2025 · 24 January · Shift 2">
+**Third-party paper record · JEE Main 2025 · 24 January · Shift 2 · Single correct**
+
+Let $\vec a=3\hat i-\hat j+2\hat k$,
+$\vec b=\vec a\times(\hat i-2\hat k)$ and
+$\vec c=\vec b\times\hat k$. Find the scalar projection of
+$\vec c-2\hat j$ on $\vec a$.
+
+- [x] $2\sqrt{14}$
+- [ ] $\sqrt{14}$
+- [ ] $3\sqrt7$
+- [ ] $2\sqrt7$
+
+---
+
+Successive cross products give $\vec b=(2,8,1)$ and $\vec c=(8,-2,0)$.
+Thus $\vec c-2\hat j=(8,-4,0)$ and
+\[
+\frac{(8,-4,0)\cdot(3,-1,2)}{|\vec a|}
+=\frac{28}{\sqrt{14}}=\boxed{2\sqrt{14}}.
+\]
+
+[Source record](https://pyq.wegenz.in/main/maths/vector-algebra/33/)
+</Quiz>
+
 ## Results
 
 <QuizResults />
