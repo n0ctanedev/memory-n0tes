@@ -242,9 +242,11 @@ f(t)=(t-1)^2+5(t-1)+2=t^2+3t-2.
 $
 Hence
 $
-\int_0^3(t^2+3t-2)\,dt
-=\left[\frac{t^3}{3}+\frac{3t^2}{2}-2t\right]_0^3
-=\boxed{\frac{33}{2}}.
+\begin{aligned}
+\int_0^3(t^2+3t-2)\,dt\\
+&=\left[\frac{t^3}{3}+\frac{3t^2}{2}-2t\right]_0^3\\
+&=\boxed{\frac{33}{2}}.
+\end{aligned}
 $
 </Quiz>
 
@@ -314,9 +316,11 @@ F(x)=-\pi x\cos(\pi x)+\sin(\pi x).
 $
 The integrand is non-negative on $[-1,1]$ and non-positive on $[1,3/2]$. Therefore
 $
-I=[F(1)-F(-1)]-[F(3/2)-F(1)]
-=2\pi-(-1-\pi)
-=\boxed{1+3\pi}.
+\begin{aligned}
+I&=[F(1)-F(-1)]-[F(3/2)-F(1)]\\
+&=2\pi-(-1-\pi)\\
+&=\boxed{1+3\pi}.
+\end{aligned}
 $
 </Quiz>
 
@@ -350,8 +354,10 @@ $
 
 Functions $f$ and $g$ satisfy
 $
-f(x)+2f(1/x)=x^2+5,\qquad
+\begin{gathered}
+f(x)+2f(1/x)=x^2+5,\qquad\\
 2g(x)-3g(1/2)=x.
+\end{gathered}
 $
 For $\alpha=\int_1^2f(x)\,dx$ and $\beta=\int_1^2g(x)\,dx$, find $9\alpha+\beta$.
 
@@ -364,9 +370,11 @@ For $\alpha=\int_1^2f(x)\,dx$ and $\beta=\int_1^2g(x)\,dx$, find $9\alpha+\beta$
 
 Solving the reciprocal pair gives
 $
-f(x)=\frac{2x^{-2}-x^2+5}{3},
-\qquad
+\begin{gathered}
+f(x)=\frac{2x^{-2}-x^2+5}{3},\\
+\qquad\\
 \alpha=\frac{11}{9}.
+\end{gathered}
 $
 The second relation gives $g(x)=x/2-3/4$, hence $\beta=0$. Therefore
 $
@@ -404,8 +412,10 @@ $
 
 Evaluate
 $
-80\int_0^{\pi/4}
+\begin{gathered}
+80\int_0^{\pi/4}\\
 \frac{\sin\theta+\cos\theta}{9+16\sin2\theta}\,d\theta.
+\end{gathered}
 $
 
 - [ ] $2\ln3$
@@ -417,9 +427,11 @@ $
 
 Put $u=\sin\theta-\cos\theta$. Then $du=(\sin\theta+\cos\theta)d\theta$ and $\sin2\theta=1-u^2$. The limits become $-1,0$:
 $
-80\int_{-1}^0\frac{du}{25-16u^2}
-=80\left[\frac1{40}\ln\left|\frac{5+4u}{5-4u}\right|\right]_{-1}^0
-=\boxed{4\ln3}.
+\begin{aligned}
+80\int_{-1}^0\frac{du}{25-16u^2}\\
+&=80\left[\frac1{40}\ln\left|\frac{5+4u}{5-4u}\right|\right]_{-1}^0\\
+&=\boxed{4\ln3}.
+\end{aligned}
 $
 </Quiz>
 
@@ -428,8 +440,10 @@ $
 
 If
 $
-\int_{-\pi/2}^{\pi/2}\frac{96x^2\cos^2x}{1+e^x}\,dx
-=\pi(\alpha\pi^2+\beta),\qquad \alpha,\beta\in\mathbb Z,
+\begin{aligned}
+\int_{-\pi/2}^{\pi/2}\frac{96x^2\cos^2x}{1+e^x}\,dx\\
+&=\pi(\alpha\pi^2+\beta),\qquad \alpha,\beta\in\mathbb Z,
+\end{aligned}
 $
 find $(\alpha+\beta)^2$.
 
@@ -442,9 +456,11 @@ find $(\alpha+\beta)^2$.
 
 Pair $x$ and $-x$, using $(1+e^x)^{-1}+(1+e^{-x})^{-1}=1$. Then
 $
-I=48\int_{-\pi/2}^{\pi/2}x^2\cos^2x\,dx
-=48\left(\frac{\pi^3}{24}-\frac\pi4\right)
-=2\pi^3-12\pi.
+\begin{aligned}
+I&=48\int_{-\pi/2}^{\pi/2}x^2\cos^2x\,dx\\
+&=48\left(\frac{\pi^3}{24}-\frac\pi4\right)\\
+&=2\pi^3-12\pi.
+\end{aligned}
 $
 Thus $\alpha=2,\beta=-12$, and $\boxed{(\alpha+\beta)^2=100}$.
 </Quiz>
@@ -470,9 +486,11 @@ I=4\int_0^\pi\frac{y\sin y}{1+\cos^2y}\,dy.
 $
 Reflect $y\mapsto\pi-y$:
 $
-2\int_0^\pi\frac{y\sin y}{1+\cos^2y}\,dy
-=\pi\int_0^\pi\frac{\sin y}{1+\cos^2y}\,dy
-=\frac{\pi^2}{2}.
+\begin{aligned}
+2\int_0^\pi\frac{y\sin y}{1+\cos^2y}\,dy\\
+&=\pi\int_0^\pi\frac{\sin y}{1+\cos^2y}\,dy\\
+&=\frac{\pi^2}{2}.
+\end{aligned}
 $
 Hence $\boxed{I=\pi^2}$.
 </Quiz>
@@ -495,9 +513,11 @@ which of the following is a value of $\alpha$?
 
 Pair $x$ and $-x$:
 $
-\int_{-1}^{1}\frac{\cos(\alpha x)}{1+3^x}\,dx
-=\frac12\int_{-1}^{1}\cos(\alpha x)\,dx
-=\frac{\sin\alpha}{\alpha}.
+\begin{aligned}
+\int_{-1}^{1}\frac{\cos(\alpha x)}{1+3^x}\,dx\\
+&=\frac12\int_{-1}^{1}\cos(\alpha x)\,dx\\
+&=\frac{\sin\alpha}{\alpha}.
+\end{aligned}
 $
 At $\alpha=\pi/2$, this equals $2/\pi$, so one valid value is $\boxed{\pi/2}$.
 </Quiz>
@@ -523,9 +543,11 @@ $
 $
 Also $\sin^42x+\cos^42x=(1+\cos^24x)/2$, so
 $
-\int_0^{\pi/4}h(x)\,dx
-=2\int_0^{\pi/4}\frac{dx}{1+\cos^24x}
-=\frac\pi{2\sqrt2}.
+\begin{aligned}
+\int_0^{\pi/4}h(x)\,dx\\
+&=2\int_0^{\pi/4}\frac{dx}{1+\cos^24x}\\
+&=\frac\pi{2\sqrt2}.
+\end{aligned}
 $
 Therefore $\boxed{I=\frac{\sqrt2\pi^2}{32}}$.
 </Quiz>
@@ -537,16 +559,20 @@ Therefore $\boxed{I=\frac{\sqrt2\pi^2}{32}}$.
 
 If
 $
-\int_0^{\pi/4}\frac{\sin^2x}{1+\sin x\cos x}\,dx
-=\frac1a\ln\left(\frac a3\right)+\frac{\pi}{b\sqrt3},
+\begin{aligned}
+\int_0^{\pi/4}\frac{\sin^2x}{1+\sin x\cos x}\,dx\\
+&=\frac1a\ln\left(\frac a3\right)+\frac{\pi}{b\sqrt3},\\
 \qquad a,b\in\mathbb N,
+\end{aligned}
 $
 find $a+b$.
 
 **Solution.** Put $t=\tan x$:
 $
-I=\int_0^1\frac{t^2}{(t^2+1)(t^2+t+1)}\,dt
-=\int_0^1\left(\frac{t}{t^2+1}-\frac{t}{t^2+t+1}\right)dt.
+\begin{aligned}
+I&=\int_0^1\frac{t^2}{(t^2+1)(t^2+t+1)}\,dt\\
+&=\int_0^1\left(\frac{t}{t^2+1}-\frac{t}{t^2+t+1}\right)dt.
+\end{aligned}
 $
 The result is $I=\frac12\ln(2/3)+\pi/(6\sqrt3)$. Thus $a=2,b=6$ and
 $
@@ -570,14 +596,18 @@ $
 
 **Solution.** Pair $x$ and $\pi-x$:
 $
-f(t)=\pi\int_0^\pi\frac{dx}{1-\cos^2t\sin^2x}
-=\frac{\pi^2}{\sin t}
+\begin{aligned}
+f(t)&=\pi\int_0^\pi\frac{dx}{1-\cos^2t\sin^2x}\\
+&=\frac{\pi^2}{\sin t}
+\end{aligned}
 $
 for $0<t<\pi/2$. Therefore
 $
-\int_0^{\pi/2}\frac{\pi^2}{f(t)}dt
-=\int_0^{\pi/2}\sin t\,dt
-=\boxed1.
+\begin{aligned}
+\int_0^{\pi/2}\frac{\pi^2}{f(t)}dt\\
+&=\int_0^{\pi/2}\sin t\,dt\\
+&=\boxed1.
+\end{aligned}
 $
 </details>
 
@@ -588,16 +618,20 @@ $
 
 If
 $
-525\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx
-=n\sqrt2-64,
+\begin{aligned}
+525\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx\\
+&=n\sqrt2-64,
+\end{aligned}
 $
 find $n$.
 
 **Solution.** Put $u=\cos^{5/2}x$. Then $du=-(5/2)\cos^{3/2}x\sin x\,dx$ and
 $
-\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx
-=\frac45\int_0^1u^2\sqrt{1+u}\,du
-=\frac{44\sqrt2-16}{105}.
+\begin{aligned}
+\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx\\
+&=\frac45\int_0^1u^2\sqrt{1+u}\,du\\
+&=\frac{44\sqrt2-16}{105}.
+\end{aligned}
 $
 Multiplying by $525$ gives $176\sqrt2-64$, hence
 $
