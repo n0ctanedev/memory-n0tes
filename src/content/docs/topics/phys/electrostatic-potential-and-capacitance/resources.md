@@ -77,8 +77,23 @@ The remaining selected records are labelled **third-party paper record**: the ca
 
 The bank retains historical response formats and paraphrases question wording rather than reproducing paper text. Visual circuit context is stated in the stem where needed; no unavailable or conflicting diagram is silently reconstructed as an official image. The 20 Practice questions are independently authored to test multi-step potential, field-gradient, energy, conductor and capacitor reasoning; they are not labelled PYQs or publisher samples.
 
-## Revision videos
+## Revision-video audit — 14 December 2026
 
-- [Electrostatic Potential and Capacitance rapid revision](https://www.youtube.com/watch?v=mXmj3SvINFk) — 24 min.
-- [Electrostatic Potential and Capacitance — Next Toppers SWAHA](https://www.youtube.com/watch?v=UaDP8yQ_nDU) — 86 min.
-- [Electrostatic Potential and Capacitance one-shot](https://www.youtube.com/watch?v=IhJSYCxnfRY) — 158 min.
+**Required — Quick Revision (under 30 min)**
+
+- [Electrostatic Potential and Capacitance Class 12 Rapid Revision](https://www.youtube.com/watch?v=mXmj3SvINFk) — Ravi Sir, verified official Next Toppers 12th Science channel; 24 min 03 sec (tab label rounded to 24 min). Published 16 January 2026. Used as the overview's Quick Revision.
+
+**Required — Chapter One-Shot (60–90 min)**
+
+- **Not yet sourced.** [The 86-minute Next Toppers SWAHA session](https://www.youtube.com/watch?v=UaDP8yQ_nDU) is an introductory lesson: its published description lists potential, potential difference, equipotential surfaces, potential energy and only an introduction to capacitance. It does not verify full treatment of capacitor combinations, parallel-plate capacitance and stored energy, so it is not used as a complete chapter one-shot.
+- [The full Next Toppers Class 12 one-shot](https://www.youtube.com/watch?v=wKBMy5jPXxs) covers the full chapter but runs approximately 4 h 51 min, outside the required 60–90-minute band.
+
+**Optional — Focused Revision (15–20 min)**
+
+- No approved, verified 15–20-minute subtopic recap was identified in this pass.
+
+**Optional — Extended Chapter One-Shot (120–150 min)**
+
+- No full-chapter candidate within the strict 120–150-minute range was verified. [NCERT Wallah's full-chapter session](https://www.youtube.com/watch?v=nNhivhwHSRo) runs 2 h 36 min 18 sec (156 min 18 sec), which exceeds the maximum by 6 min 18 sec and is not used as an eligible extended slot.
+
+The rapid recap and excluded candidates are recorded separately so a short lesson or over-length lecture is not misrepresented as a compliant full-chapter resource.

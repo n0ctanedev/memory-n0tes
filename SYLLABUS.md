@@ -352,7 +352,7 @@ No Physics chapter-wise marks are published by CHSE in the cited document. The f
 
 ### P2. Electrostatic Potential and Capacitance
 
-**CHSE Odisha**
+**CHSE Odisha — rationalised PCMB 2024**
 - Electric potential and potential difference; potential due to a point charge.
 - Potential energy of a system of two point charges and of an electric dipole in an electric field.
 - Conductors and insulators; free and bound charges inside a conductor.
@@ -360,13 +360,30 @@ No Physics chapter-wise marks are published by CHSE in the cited document. The f
 - Energy stored in a capacitor: **formulae only; no derivation**.
 - Capacitor colour code.
 
-**JEE Main 2027**
-- Unit 11: electric potential, potential difference and potential energy; equipotential surfaces; potential energy of a system of charges and dipoles; conductors, dielectrics and polarisation; capacitors, combinations and stored energy.
-- **JEE-only/expanded topics:** equipotential surfaces, dielectric behaviour and polarisation where not stated in the CHSE chapter description.
+Do not import the broader topics from the older CHSE Physics 2023–24 subject document into this rationalised Board core unless a later applicable CHSE notice restores them.
 
-**NEET UG 2026**
-- Unit 11: electric potential and potential difference; potential due to point charges and dipole; equipotential surfaces; potential energy; conductors and insulators; dielectrics and polarisation; capacitors, combinations and stored energy.
-- **NEET-only/expanded topics:** equipotential surfaces, dielectrics and polarisation where not stated by CHSE.
+**JEE Main 2027 — Physics Unit 11: Electrostatics**
+- Potential due to a point charge, electric dipole and system of charges; potential difference; equipotential surfaces.
+- Potential energy of a system of two point charges and of an electric dipole in an electrostatic field.
+- Conductors and insulators; dielectrics and electric polarisation.
+- Capacitors and capacitance; series/parallel combinations; parallel-plate capacitance with and without a dielectric medium; energy stored in a capacitor.
+
+**NEET UG 2026 — Physics Unit 11: Electrostatics**
+- Potential and its calculation for a point charge, electric dipole and system of charges; potential difference; equipotential surfaces.
+- Potential energy of a system of two point charges and of an electric dipole in an electrostatic field.
+- Conductors and insulators; dielectrics and electric polarisation.
+- Capacitors and capacitance; series/parallel combinations; parallel-plate capacitance with and without a dielectric medium; energy stored in a capacitor.
+
+**JEE Advanced 2026 — Electricity and Magnetism (latest published reference)**
+- Electric potential; electrical potential energy of a system of point charges and of electric dipoles in a uniform electrostatic field.
+- Capacitance; parallel-plate capacitors with and without dielectrics; capacitors in series and parallel; energy stored in a capacitor.
+- The official JEE Advanced 2027 syllabus page still stated “Coming soon” on the audit date. Use the 2026 syllabus only as a labelled reference, not as confirmed 2027 scope.
+
+**Scope boundary**
+- Multi-charge/dipole potential, equipotential surfaces, dielectrics/polarisation and parallel-plate capacitors with/without dielectrics are entrance-syllabus additions relative to the rationalised CHSE 2024 chapter list.
+- The potential-energy terms for two point charges and for a dipole in a uniform field, the basic conductor/insulator and free/bound charge concepts, capacitance, combinations and the capacitor-energy formula remain CHSE core.
+- A partially filled dielectric slab, isolated conducting-sphere capacitance and energy-density formula are retained as useful derived/NCERT practice; do not present them as separately named CHSE syllabus items.
+- NEET 2027 syllabus was not published on the audit date; use the 2026 document only until the next official syllabus is released.
 
 ### P3. Current Electricity
 
