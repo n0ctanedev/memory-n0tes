@@ -10,14 +10,14 @@ sidebar:
 
 **32 distinct questions · CHSE-pattern probable practice · worked answers**
 
-These are not claimed as annual CHSE PYQs. The questions are independently worded from the CHSE Odisha syllabus, the official CHSE Zoology Question Bank 2023 and NCERT Class XII coverage. Source details are recorded in [Resources](./resources/).
+These are not claimed as annual CHSE PYQs. The questions are independently worded from the CHSE Odisha syllabus, the official CHSE Zoology Question Bank 2023 and NCERT Class XII coverage. Source details are recorded in [Resources](/topics/biology/human-reproduction/resources/).
 
 ## Quick navigation
 
 - [A · Short answers and definitions](#a--short-answers-and-definitions)
 - [B · Differentiate / compare](#b--differentiate--compare)
 - [C · Long answers](#c--long-answers)
-- [D · Long answers](#d--long-answers)
+- [D · Long answers](#c--long-answers)
 
 ## A · Short answers and definitions
 
