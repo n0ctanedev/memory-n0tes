@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — JEE Advanced"
-description: "20 multi-step and multi-select practice problems on electrostatic fields, dipoles, flux and Gauss-law symmetry."
+description: "JEE Advanced PYQs plus multi-step practice on Coulomb interaction, dipoles, electric fields, flux and Gauss law."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -13,6 +13,82 @@ import fieldLinesSvg from './assets/field-lines.svg?raw';
 # Electric Charges and Fields — JEE Advanced
 
 The questions are original **Practice**, not claimed PYQs. They test multi-step reasoning, vector symmetry, approximations and Gauss-law selection. JEE Advanced 2027's syllabus page has not yet published its syllabus; recheck this bank when the official syllabus is released. The present content is based on the established electrostatics topic set.
+
+## Verified JEE Advanced PYQs
+
+<Quiz id="ecf-adv-pyq-2026-p2-q08" title="JEE Advanced 2026 · Paper 2 · Q8">
+**Verified PYQ · electric-dipole rotation · multiple correct**
+
+A rigid dipole consists of charges $+q$ and $-q$, each of mass $m$, separated by distance $d$. It starts from rest with $\vec p$ along $\hat i$. A uniform field $E\hat j$ is switched on, then switched off when $\vec p$ makes angle $\theta_f$ with $\hat i$. Select the correct statements.
+
+- [ ] The centre of mass accelerates along $\hat j$ while the field is on.
+- [x] If $\omega_f=\sqrt{2qE/(md)}$, then $\theta_f=\pi/6$.
+- [ ] At $\theta_f=\pi/3$, the kinetic-energy gain is $2\sqrt3qEd$.
+- [x] If the field is switched off at $\theta_f=\pi/4$, the dipole continues rotating with constant angular velocity.
+
+---
+
+The net force on the two charges is zero, so the centre of mass does not accelerate. The torque is $\tau=qdE\cos\theta$; the work from $0$ to $\theta_f$ is $qdE\sin\theta_f$. With $I=md^2/2$,
+$
+\frac12I\omega_f^2=qdE\sin\theta_f.
+$
+The stated angular speed gives $\sin\theta_f=1/2$, hence $\theta_f=\pi/6$. At $\pi/3$, the kinetic-energy gain is $\sqrt3qdE/2$, not the value in C. After switch-off, torque is zero and angular speed remains constant. Correct: **B, D**.
+</Quiz>
+
+<Quiz id="ecf-adv-pyq-2025-p2-q02" title="JEE Advanced 2025 · Paper 2 · Q2">
+**Verified PYQ · coaxial cylinders and electric flux · single correct**
+
+Two long coaxial conducting cylinders have radii $\sqrt2R$ and $2R$. The inner cylinder carries charge $Q$ and the outer cylinder is grounded. The annular region is filled with dielectric $\kappa=5$. A rectangular plane of length $\ell$, parallel to the axes and at perpendicular distance $R$ from the common axis, cuts the dielectric region. Neglect edge effects. Find the electric flux through the part of the plane in the dielectric.
+
+- [ ] $Q/(30\varepsilon_0)$
+- [ ] $Q/(15\varepsilon_0)$
+- [x] $Q/(60\varepsilon_0)$
+- [ ] $Q/(120\varepsilon_0)$
+
+---
+
+In the dielectric,
+$
+E(r)=\frac{Q}{2\pi\kappa\varepsilon_0\ell r}.
+$
+For the plane $x=R$, $r^2=R^2+y^2$. It intersects the annulus only for $R<|y|<\sqrt3R$. The normal field component is $E_x=E(R/r)$, so
+$
+\begin{aligned}
+\Phi&=2\int_R^{\sqrt3R}
+\frac{QR}{2\pi\kappa\varepsilon_0(R^2+y^2)}\,dy\\
+&=\frac{Q}{\pi\kappa\varepsilon_0}
+\left[\tan^{-1}\frac yR\right]_R^{\sqrt3R}\\
+&=\frac{Q}{5\pi\varepsilon_0}
+\left(\frac\pi3-\frac\pi4\right)
+=\boxed{\frac{Q}{60\varepsilon_0}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="ecf-adv-pyq-2024-p1-q03" title="JEE Advanced 2024 · Paper 1 · Q3">
+**Verified PYQ · charged beads on a circular hoop · single correct**
+
+Two beads, each of charge $q$ and mass $m$, lie on a horizontal frictionless non-conducting circular hoop of radius $R$. One bead is fixed to the hoop; the other can move along it. Find the square of the angular frequency of small oscillations about equilibrium.
+
+- [ ] $\dfrac{q^2}{4\pi\varepsilon_0mR^3}$
+- [x] $\dfrac{q^2}{32\pi\varepsilon_0mR^3}$
+- [ ] $\dfrac{q^2}{8\pi\varepsilon_0mR^3}$
+- [ ] $\dfrac{q^2}{16\pi\varepsilon_0mR^3}$
+
+---
+
+At equilibrium the beads are diametrically opposite. Let the moving bead's small angular displacement from this position be $\phi$. Their separation is $2R\cos(\phi/2)$, so
+$
+U=\frac{kq^2}{2R\cos(\phi/2)}
+\approx\frac{kq^2}{2R}+\frac{kq^2}{16R}\phi^2.
+$
+The moving bead has kinetic energy $\frac12mR^2\dot\phi^2$. Comparing the quadratic potential term with $\frac12mR^2\omega^2\phi^2$ gives
+$
+\omega^2=\frac{kq^2}{8mR^3}
+=\boxed{\frac{q^2}{32\pi\varepsilon_0mR^3}}.
+$
+</Quiz>
+
 
 ## Charge configurations and Coulomb interaction
 
