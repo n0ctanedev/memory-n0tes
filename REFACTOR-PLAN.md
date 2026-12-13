@@ -1,0 +1,749 @@
+# Memory-N0tes Refactor Plan
+
+**Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
+
+**Repository:** n0ctanedev/memory-n0tes  
+**Base branch:** main  
+**Working branch:** refactor/syllabus-driven-content  
+**Plan file:** REFACTOR-PLAN.md
+
+This file is the persistent execution plan and checkpoint ledger for the entire refactor. It is not merely a one-time handoff. Every agent continuing this work must read this file and inspect the current branch before making changes.
+
+---
+
+# 0. Execution and checkpoint protocol
+
+## Mandatory resume procedure
+
+At the beginning of every work session, including after a connection loss, context reset, or agent handoff:
+
+1. Read this entire REFACTOR-PLAN.md.
+2. Inspect the current branch, recent commits, open PR, changed files, and CI state.
+3. Compare actual repository progress with the checkpoint table below. Do not trust a status label without checking the files and commits.
+4. Identify the first incomplete or blocked checkpoint.
+5. Continue from that point on the existing working branch. Do not create another branch or restart completed work.
+6. Do not repeat completed work unless validation shows it is incomplete or has regressed.
+7. Before editing, read the applicable project guidelines and the relevant subject/chapter syllabus entry.
+
+## Checkpoint update requirements
+
+After completing each phase or meaningful sub-phase:
+
+- Update the status in this file immediately.
+- Add a short completion note with the actual files/chapters changed and validation evidence.
+- Record the commit SHA or PR comparison link when available.
+- Update the last-updated date and current checkpoint.
+- Make the plan update in the same commit as the corresponding implementation work whenever practical. Do not create commits that only change the checkpoint unless a progress-only update is genuinely necessary.
+- If work is blocked, mark it **Blocked**, explain the concrete reason, and record the next action. Do not mark unfinished work complete.
+- If a later validation invalidates a completed checkpoint, reopen it and explain why.
+
+Use only these statuses:
+
+- **Not started**
+- **In progress**
+- **Blocked**
+- **Complete**
+
+A checkbox alone is not sufficient evidence. A completed checkpoint needs a concise evidence note.
+
+## Current checkpoint ledger
+
+| ID | Checkpoint | Status | Evidence / notes |
+|---|---|---|---|
+| P0.1 | Create the working branch from the latest main | **Complete** | Branch refactor/syllabus-driven-content created from main. |
+| P0.2 | Open the PR targeting main | **In progress** | Create the PR after this plan file is committed. Keep it open and unmerged. |
+| P1 | Reconcile guidelines and enforce Quiz-only question banks | **Not started** | |
+| P2 | Research and create the complete root syllabus | **Not started** | |
+| P3 | Make all agent workflows syllabus-aware | **Not started** | |
+| P4 | Rebuild root Formula Sheets and establish incremental registration | **Not started** | |
+| P5 | Audit and refactor existing chapter content | **Not started** | |
+| P5.BIO | Apply Biology content, diagram, Mermaid, and question-quality standards | **Not started** | |
+| P6 | Add/update validators and run complete validation | **Not started** | |
+| P7 | Final review and report | **Not started** | |
+
+**Last updated:** 2026-12-13  
+**Current checkpoint:** P0.2 — open the PR; then begin P1.
+
+---
+
+# 1. Objective and scope
+
+Make Memory-N0tes syllabus-driven. The syllabus must become the source of truth for:
+
+- Chapter Notes.
+- Chapter Formula Sheets.
+- Root-level Formula Sheets.
+- General question banks.
+- CHSE Board question banks.
+- JEE Main and JEE Advanced banks.
+- NEET banks.
+- Video selections and chapter content classification.
+- AI-agent generation and refactoring workflows.
+
+Every chapter must clearly distinguish CHSE Odisha Board syllabus content from JEE/NEET-only extensions.
+
+This work includes:
+
+1. Correcting the question-bank rules so every question is a native Starlight Quiz.
+2. Separating CHSE content from entrance-exam extensions.
+3. Establishing preferred video sources.
+4. Creating a complete, source-backed Class 12 syllabus for Mathematics, Physics, Chemistry, and Biology.
+5. Making every agent consult that syllabus before writing or changing academic content.
+6. Rebuilding root Formula Sheets and making their contents incremental.
+7. Improving Biology explanation quality, scientific imagery, Mermaid diagrams, and question difficulty progression.
+8. Auditing and refactoring existing chapters wherever needed.
+9. Enforcing the requirements with validators and CI.
+
+## Repository and change constraints
+
+- Work only on **refactor/syllabus-driven-content** for this PR.
+- The PR base must be **main**.
+- Start from the latest main snapshot used to create this branch.
+- Never commit directly to main.
+- Do not create a second branch for this work.
+- Do not merge the PR.
+- Do not deploy the site.
+- Do not publish any npm package.
+- Preserve existing Starlight-N0ct integrations, conventions, and valid content.
+- Do not perform unrelated redesigns.
+- This is an existing-site refactor, not a request to regenerate every page unnecessarily.
+
+---
+
+# 2. Phase P1 — Guidelines and question-bank standards
+
+Inspect and reconcile all relevant instruction files, including:
+
+- GUIDELINES.md
+- AGENTS.md
+- guidelines/04-question-banks.md
+- guidelines/06-generation-workflow.md
+- guidelines/07-validation-and-release.md
+- Any other relevant guideline files or nested AGENTS.md files.
+
+Remove obsolete wording and resolve contradictions. Do not merely append new instructions alongside conflicting old instructions. All applicable instructions must agree.
+
+## 2.1 Every question must be a native Quiz block
+
+Every question in every question bank must use the native Starlight Quiz integration.
+
+This includes:
+
+- General MCQ.
+- Boards Questions.
+- JEE Main.
+- JEE Advanced.
+- NEET.
+- Any future question-bank category.
+
+No complete question may be placed in a details element. No question may use a visible stem with its answer or explanation hidden in details. Do not implement custom HTML question interfaces, hidden question entries, or parallel quiz systems.
+
+Use the installed Starlight Quiz integration and verify its actual supported syntax before conversion.
+
+### Supported response formats
+
+Use native formats supported by the installed plugin:
+
+- Single-choice MCQ.
+- Multiple-choice MCQ.
+- Fill-in-the-blank using the plugin's double-bracket answer syntax.
+
+For numerical questions, use fill-in-the-blank when the required answer can be represented deterministically. State the expected answer format in the question where needed, for example:
+
+- Enter an integer.
+- Round to two decimal places.
+- Include the specified unit.
+- Use the specified sign convention.
+
+Do not invent distractors or change a question's original response format just to make it fit the Quiz component.
+
+Respect the plugin's actual answer-matching behaviour. Do not assume it supports numerical tolerance, arbitrary alternative answers, or symbolic equivalence unless verified against the installed implementation and documentation.
+
+For an apparently incompatible response format, investigate a faithful supported representation first. Never silently fall back to details or another hidden-question implementation. Record a genuine technical limitation for review if no faithful representation exists.
+
+### Solutions and explanations
+
+Put explanations and worked solutions in the Quiz's native post-submission content section, using the separator supported by the installed plugin.
+
+This section may contain:
+
+- Correct-answer explanation.
+- Worked numerical solution.
+- Relevant formula and reasoning.
+- Important source/provenance information.
+- Supporting Markdown content and supported diagrams.
+
+Do not put answers or explanations in separate hidden HTML containers.
+
+### Question sourcing and existing subject rules
+
+Preserve and follow the repository's existing sourcing, PYQ, sample-paper, quota, and provenance requirements. Do not weaken them while changing presentation.
+
+In particular:
+
+- Maths Board Questions must be direct questions from Elements / the CHSE Odisha Class 12 Mathematics textbook. Do not invent, curate, or substitute questions and falsely present them as textbook questions.
+- Physics, Chemistry, and Biology Board Questions must follow their existing CHSE Board question-type and PYQ rules.
+- Preserve genuine PYQ wording and source details.
+- Never fabricate a PYQ label, source, exam year, question number, or publication.
+- Do not force a question outside the selected examination's syllabus into that bank.
+
+All these questions must still use native Quiz blocks.
+
+### Validator enforcement
+
+Update scripts/check-content.mjs and related tests/validators so they:
+
+1. Count actual native Quiz blocks only.
+2. Never count details wrappers as questions.
+3. Reject details used for questions, answers, or explanations in question banks.
+4. Reject legacy entrance-question wrappers and obsolete custom question implementations.
+5. Enforce question quotas using Quiz blocks only.
+6. Preserve existing QuizResults requirements.
+7. Detect malformed or incomplete Quiz blocks wherever practical.
+8. Fail CI when a question bank violates the rule.
+
+Do not merely document this requirement. CI must enforce it.
+
+---
+
+# 3. Phase P1 — CHSE content versus JEE/NEET extensions
+
+This rule applies to both Notes and Formula Sheets.
+
+Any topic, concept, derivation, technique, or formula that is outside the applicable CHSE Odisha Board syllabus but relevant to JEE or NEET must appear in a clearly separated section at the **very end** of the relevant Notes page or Formula Sheet.
+
+Do not mix entrance-only material into the normal CHSE explanation.
+
+Use the project's supported callout component, following the existing Starlight Aside/callout convention, to introduce the section with a warning equivalent to:
+
+> **Outside CHSE Odisha Board syllabus:** This content is included as additional preparation for JEE/NEET. It is not prescribed for the CHSE Board examination.
+
+Apply this to:
+
+- Chapter Notes.
+- Chapter Formula Sheets.
+- Additional derivations.
+- Special methods and techniques.
+- Additional concepts and their associated formulas.
+
+### Example
+
+General reduction formulae for quadratic forms in Integration, if verified as outside the applicable CHSE syllabus but relevant to JEE, must appear in the separate JEE extension section at the end of both Integration Notes and its Formula Sheet.
+
+### Classification rules
+
+- Verify the topic against the applicable official CHSE syllabus before classifying it as an extension.
+- Do not classify a topic as an extension merely because it is difficult.
+- Do not delete useful JEE/NEET content simply because it is outside the Board syllabus. Separate it properly.
+- Do not interrupt the CHSE learning sequence with entrance-only material.
+- Where a topic belongs to more than one examination, identify its applicability accurately.
+- If inclusion is uncertain, research it and record the uncertainty instead of guessing.
+
+---
+
+# 4. Phase P1 — Preferred educational video sources
+
+Use these preferences when selecting chapter videos:
+
+| Subject | Preferred source |
+|---|---|
+| Mathematics | NextToppers |
+| Physics | NextToppers |
+| Chemistry | NextToppers |
+| Biology | Physics Wallah (PW) |
+
+These are source preferences, not permission to insert an unsuitable video.
+
+- Check the preferred source first.
+- Verify that the video genuinely covers the chapter/topic.
+- Prefer clear, relevant explanations from an identifiable educator.
+- Use another reliable source if the preferred source has no suitable video.
+- Never fabricate channel names, educator names, publication dates, or video metadata.
+- Preserve the project's existing video-tab formatting requirements.
+- Do not add filler text, verification notes, or agent commentary to video tabs.
+
+---
+
+# 5. Phase P2 — Create the complete root syllabus
+
+Create a root-level syllabus file named **SYLLABUS.md**, unless repository inspection reveals an established equivalent that should be extended rather than duplicated.
+
+Cover the complete relevant Class 12 curriculum for:
+
+- Mathematics.
+- Physics.
+- Chemistry.
+- Biology.
+
+List **all chapters in the applicable curriculum**, including chapters that have not yet been generated in Memory-N0tes. Do not limit the syllabus to existing site chapters.
+
+Use official CHSE Odisha, JEE, and NEET syllabus documents as the primary sources. Record original source links and the applicable academic year/session.
+
+## 5.1 Main chapter-wise examination tables
+
+Create a separate chapter-wise table for each subject. Compare:
+
+| Chapter | CHSE Odisha Board | JEE | NEET |
+|---|---|---|---|
+| Chapter name | Applicability/status and marks where officially specified | Applicability/status and evidence-based weightage | Applicability/status and evidence-based weightage |
+
+Requirements:
+
+1. Include every relevant chapter.
+2. Mark each examination's scope as included, excluded, or partially included.
+3. Record chapter-wise marks or weightage only when supported by reliable evidence.
+4. Clearly distinguish official weightage from historical/estimated weightage.
+5. Never present estimated JEE/NEET distributions as official fixed marks.
+6. State "Not officially specified" where no authoritative chapter-wise distribution exists.
+7. Cite the source, year/session, and methodology for estimates.
+8. Show official examination totals and marking schemes where relevant.
+9. Do not invent numbers to fill empty cells.
+
+Use official CHSE blueprints/marking schemes where available. For JEE and NEET, distinguish official syllabus inclusion from estimated chapter frequency derived from past papers.
+
+## 5.2 Chapter names become links when overviews exist
+
+In each main syllabus table:
+
+- If a chapter overview exists, link the chapter name directly to that overview.
+- If the overview does not exist yet, display the chapter name as plain text.
+- When the chapter overview is added, update its syllabus entry to become a link.
+- Use actual repository paths. Never guess URLs.
+- Link to the chapter overview, not a Formula Sheet or question-bank page.
+- Update the syllabus entry in the same change set whenever a chapter is added.
+
+Avoid a separate manually curated chapter-link list that can drift out of sync with the main tables.
+
+## 5.3 Detailed chapter-wise tagged syllabus
+
+Below the main tables, add a detailed syllabus section organized by subject and chapter.
+
+For every chapter, include separate examination-specific sections.
+
+### CHSE Odisha Board
+
+- Officially prescribed subtopics.
+- Required methods, results, and scope.
+- Verified exclusions or limitations where documented.
+
+### JEE
+
+- Applicable JEE syllabus topics.
+- Additional methods or subtopics not prescribed for CHSE, identified explicitly.
+
+### NEET
+
+- Applicable NEET syllabus topics only.
+- Explicitly mark not applicable where appropriate.
+
+Repeat for every chapter across all four subjects. If a topic belongs to multiple examinations, map it accurately rather than misclassifying or unnecessarily duplicating it.
+
+This detailed syllabus is the authoritative guide for deciding what belongs in Board notes and what belongs in entrance-exam extensions.
+
+## 5.4 Source quality and maintenance
+
+- Prefer official CHSE Odisha documents for Board coverage.
+- Prefer official NTA/JEE and NTA/NMC documents for entrance-exam coverage.
+- Coaching websites must not determine official syllabus inclusion.
+- Coaching publications and past papers may support historical estimates, not override official syllabus documents.
+- Record source URLs and the applicable syllabus year/session.
+- When an official syllabus changes, update SYLLABUS.md and identify affected chapter content.
+- Do not silently mix different academic sessions in one table.
+
+---
+
+# 6. Phase P3 — Make all AI agents syllabus-aware
+
+Update AGENTS.md and relevant workflow instructions so every agent must consult the corresponding SYLLABUS.md entry before creating or modifying academic content. This is mandatory, not optional.
+
+## Before writing Notes
+
+The agent must:
+
+1. Open the relevant subject and chapter entry in SYLLABUS.md.
+2. Read the CHSE syllabus scope.
+3. Read the relevant JEE and/or NEET scope when producing entrance-exam material.
+4. Identify Board content versus entrance-only extensions.
+5. Structure Notes accordingly.
+6. Put all non-CHSE extensions at the end with the required warning callout.
+7. Avoid unrelated or out-of-syllabus material in the Board section.
+
+## Before creating Formula Sheets
+
+The agent must:
+
+1. Consult the chapter's syllabus entry.
+2. Verify each formula's relevance to the applicable examinations.
+3. Separate CHSE formulas from JEE/NEET-only formulas.
+4. Put extensions at the end with the warning callout.
+5. Cross-check the sheet against chapter Notes and the prescribed syllabus.
+6. Check completeness before registering the chapter in a root Formula Sheet.
+
+## Before creating Questions
+
+The agent must:
+
+1. Consult the corresponding syllabus entry.
+2. Confirm chapter and topic relevance to the selected examination.
+3. Respect the examination's actual scope and response format.
+4. Never present an extension-only topic as a CHSE Board question.
+5. Follow the established source, provenance, PYQ, quota, and native Quiz requirements.
+
+## Before refactoring existing content
+
+Agents must consult the syllabus, classify existing material, and then decide what needs to change. Do not generate content solely from memory or an assumed NCERT outline when the repository syllabus specifies the applicable scope.
+
+---
+
+# 7. Phase P4 — Rebuild root-level Formula Sheets
+
+The existing root-level Formula Sheets are incomplete. Identify and remove/replace the existing root-level Formula Sheet contents, then establish a correct incremental structure.
+
+Do not delete chapter-level Formula Sheets merely because root-level sheets are being rebuilt.
+
+## 7.1 Root Formula Sheet contents
+
+A root-level Formula Sheet must contain **only chapters whose content has actually been generated and whose chapter Formula Sheet has been created and checked**.
+
+- Do not prepopulate formulas for every syllabus chapter.
+- Do not add formulas for chapters that have not been generated.
+- Do not treat syllabus inclusion alone as evidence that a Formula Sheet exists.
+- Do not list an incomplete or unverified chapter as completed.
+
+## 7.2 Incremental chapter registration
+
+Whenever a chapter is generated or brought up to the required standard:
+
+1. Create or update its chapter Formula Sheet.
+2. Verify formulas against Notes and the syllabus.
+3. Add the chapter to its subject's root Formula Sheet in the same change set.
+4. Link the chapter entry using the repository's established navigation convention.
+5. Separate Board formulas from JEE/NEET extensions.
+6. Confirm that the chapter sheet is complete before registering it.
+
+Update root sheets chapter by chapter as chapters are created or completed. Do not wait for all chapters to be generated.
+
+## 7.3 Formula completeness
+
+For every generated chapter:
+
+- Include all relevant formulas, not merely the most common ones.
+- Include necessary conditions and restrictions.
+- Define symbols wherever ambiguity is possible.
+- Include units and sign conventions where relevant.
+- Preserve important identities, special cases, and results.
+- Avoid unnecessary duplication.
+- Separate Board-syllabus formulas from entrance-only extensions.
+- Cross-check completeness against Notes and the official syllabus.
+
+The root sheet is a revision index of verified chapter formulas, not a place for unverified or speculative content.
+
+## 7.4 Safe replacement
+
+- Identify every existing root-level Formula Sheet.
+- Replace incomplete contents with the new structure.
+- Preserve expected paths and navigation conventions where practical.
+- Check and repair inbound links.
+- Preserve chapter-level Formula Sheets unless an individual sheet genuinely needs correction.
+
+---
+
+# 8. Phase P5 — Audit and refactor all existing chapters
+
+Begin this phase only after the syllabus structure and agent instructions are implemented.
+
+Scan all existing chapters across all subjects. Inspect:
+
+- Chapter overview/index pages.
+- Notes.
+- Chapter Formula Sheets.
+- General MCQ banks.
+- Boards Questions.
+- JEE Main banks.
+- JEE Advanced banks.
+- NEET banks.
+- Video tabs.
+- Mermaid diagrams.
+- SVG and image assets.
+- Links and navigation.
+
+## 8.1 Apply syllabus classification
+
+For every chapter:
+
+1. Compare current content against its syllabus entry.
+2. Identify CHSE Board-syllabus content.
+3. Identify JEE/NEET-only extensions.
+4. Move extensions to the end of Notes and Formula Sheets.
+5. Add the required warning callout.
+6. Identify missing prescribed topics.
+7. Identify unrelated or incorrectly classified topics.
+8. Update its syllabus link when the overview exists.
+9. Ensure its root Formula Sheet entry exists only when its chapter sheet is verified.
+
+Do not delete useful entrance-exam material solely because it is outside the Board syllabus; separate it properly.
+
+## 8.2 Biology quality overhaul
+
+Existing Biology Notes are below the required standard. Apply all of the following.
+
+### Concept clarity and compression
+
+Biology Notes must be concise without sacrificing scientific completeness.
+
+Require:
+
+- Accurate definitions and terminology.
+- Logical progression of concepts.
+- Clear explanations of mechanisms and biological processes.
+- Correct sequences and relationships.
+- Compact comparison tables where they improve revision.
+- Clear distinction between commonly confused concepts.
+- High information density without filler.
+
+Avoid textbook-style padding, repetition, vague one-line descriptions of complex processes, and oversimplifications that become inaccurate. The goal is strong conceptual clarity plus revision efficiency, not brevity at the expense of accuracy.
+
+### Scientific diagrams — use existing assets only
+
+Scientific accuracy is a high-priority requirement.
+
+**Do not draw, redraw, invent, or AI-generate substitute scientific diagrams.** Find existing scientifically accurate assets.
+
+Preferred order:
+
+1. Find an appropriate existing SVG.
+2. Verify its scientific accuracy and relevance.
+3. Download and include it locally.
+4. Recolour its visual styling to match the Memory-N0tes theme.
+5. Preserve its scientific content exactly.
+
+When recolouring an SVG:
+
+- Adjust suitable fills, strokes, backgrounds, and theme accents.
+- Maintain contrast and legibility.
+- Preserve labels, annotations, arrows, connections, proportions, orientation, and structures.
+- Do not change scientific meaning.
+- Do not remove important scientific detail for decoration or simplification.
+
+If no suitable SVG exists, do not draw one. Search for an existing high-quality static image instead, such as PNG, JPEG/JPG, WebP, or another suitable format.
+
+Use an accurate, sufficiently high-resolution image from a reliable original source. A correct unmodified image is better than an inaccurately recoloured one.
+
+### Source and licensing
+
+Prioritize reputable educational institutions, open educational resources, academic publications permitting reuse, public-domain assets, and appropriately licensed scientific illustrations.
+
+Google Images may be used to discover candidate assets, but it is not the original source or proof of reuse permission. Verify the original source and licence/usage conditions before copying an asset. Preserve required attribution and licence information.
+
+Store assets locally using existing project conventions. Do not rely on fragile external hotlinks.
+
+### Missing asset policy
+
+If neither a suitable SVG nor an accurate static image can be found:
+
+- Do not invent a replacement.
+- Do not draw a simplified substitute.
+- Do not use a misleading illustration.
+- Omit the diagram and report the topic and sources checked.
+
+Scientific accuracy takes priority over diagram quantity and theme consistency.
+
+### Mermaid diagrams, flowcharts, and mindmaps
+
+Use Mermaid for biological relationships and processes wherever appropriate, including:
+
+- Biological process flowcharts.
+- Life-cycle and developmental sequences.
+- Hormonal/regulatory pathways.
+- Cause-and-effect relationships.
+- Classification and relationship maps.
+- Compact chapter mindmaps.
+- Revision-oriented process diagrams.
+
+Mermaid should explain relationships and sequences; it does not replace detailed anatomical or microscopic illustrations.
+
+Diagrams must be scientifically accurate, logically connected, correctly labelled, compact, readable, and compatible with the project's actual Mermaid integration. Prefer appropriate direction/layouts and avoid oversized or unreadably wide diagrams.
+
+Test that diagrams compile and render in the built site. A diagram that looks plausible in source but fails in production is not acceptable.
+
+### Biology question difficulty progression
+
+Biology question banks must follow a deliberate, non-linear difficulty curve from accessible to challenging. Do not use a monotonically increasing list or a random mixture.
+
+Example progression:
+
+| Position | Intended level |
+|---|---|
+| 1–2 | Easy |
+| 3–4 | Easy to moderate |
+| 5–6 | Moderate |
+| 7–8 | Difficult |
+| 9 | Moderate |
+| 10–12 | Difficult |
+| 13 | Moderate to difficult |
+| 14–16 | Very difficult |
+| 17 | Difficult |
+| 18–20 | Very difficult / highest challenge |
+
+This is illustrative, not a rigid template. The requirements are:
+
+- Start accessible.
+- Progress toward more challenging concepts and applications.
+- Introduce occasional easier questions after difficult stretches.
+- Finish with high-level questions.
+- Ensure difficulty is genuine, not merely relabelled.
+- Test recall, conceptual understanding, application, interpretation, and challenging edge cases.
+- Avoid repetitive questions testing the same fact with trivial wording changes.
+
+Use suitable PYQs and sourced sample questions wherever available. Preserve provenance and never fabricate PYQ labels. All questions must use native Quiz blocks.
+
+## 8.3 Question-bank audit
+
+Search every existing question bank for:
+
+- Details question wrappers.
+- Answers or explanations hidden in details.
+- Legacy entrance-question structures.
+- Non-Quiz question implementations.
+- Incorrect quotas or missing QuizResults.
+- Missing provenance/source information.
+- Questions outside the selected examination's syllabus.
+- Incorrect difficulty or topic classification.
+
+Convert affected questions into faithful native Quiz blocks. Preserve original source, wording, diagrams, response format, and explanations.
+
+If an original question cannot be represented faithfully, investigate the installed plugin's supported formats and record the exact limitation instead of silently changing the question.
+
+Preserve all existing PYQ sourcing and question quota standards.
+
+## 8.4 Formula Sheet audit
+
+Compare each chapter Formula Sheet against its Notes and syllabus entry, including applicable entrance extensions. Verify completeness and classification before adding the chapter to the root Formula Sheet.
+
+## 8.5 Avoid unnecessary regeneration
+
+Keep content that already meets the new standards. Refactor only where there is a real issue: accuracy, completeness, compression, syllabus classification, sourcing, diagrams, question format, or presentation.
+
+---
+
+# 9. Phase P6 — Validation and CI
+
+Update validators and tests where required to enforce these standards.
+
+## Syllabus validation
+
+- All relevant Class 12 chapters are represented.
+- CHSE, JEE, and NEET classifications are present.
+- Weightage is sourced or explicitly identified as unavailable/estimated.
+- Official and estimated weightage are distinguished.
+- Chapter links resolve wherever overview pages exist.
+- New chapter additions update their syllabus entries.
+
+## Notes and Formula Sheets
+
+- CHSE content and entrance-only extensions are separated.
+- Extension sections appear at the end.
+- Required warning callouts are present.
+- Root Formula Sheets contain only generated, verified chapters.
+- Chapter additions update root Formula Sheets incrementally.
+- Chapter Formula Sheets are complete and correctly classified.
+
+## Question banks
+
+- Every question uses native Quiz.
+- No details element is used for a question, answer, or explanation.
+- Entrance quotas count Quiz blocks only.
+- Existing quotas and QuizResults requirements remain satisfied.
+- Syllabus relevance and provenance are preserved.
+
+## Biology
+
+- Mermaid diagrams compile and render.
+- Images have traceable original sources and suitable quality.
+- SVG recolouring has not changed scientific meaning.
+- Missing scientific assets are reported rather than fabricated.
+- Biology question banks follow the intended non-linear difficulty progression.
+
+## Project-wide validation
+
+- Run relevant unit/content tests.
+- Run the production build.
+- Verify navigation and chapter links.
+- Fix regressions introduced by this refactor.
+- Resolve CI failures before declaring completion.
+
+Do not report completion while CI is failing.
+
+---
+
+# 10. Phase P7 — PR delivery and final review
+
+Open a PR targeting **main** with the title:
+
+**refactor: introduce syllabus-driven notes and content standards**
+
+The PR description must summarize:
+
+1. Updated project guidelines and agent instructions.
+2. Native Quiz-only question-bank enforcement and validator changes.
+3. CHSE versus JEE/NEET extension separation.
+4. Preferred educational video sources.
+5. Complete root syllabus and examination mappings.
+6. Incrementally maintained root Formula Sheets.
+7. Biology content, diagram, Mermaid, and question-quality standards.
+8. Existing chapter audits and refactors.
+9. Validation and CI results.
+
+Include an audit summary identifying affected chapters/pages. List unresolved syllabus uncertainties, unavailable scientific images, and genuine technical limitations.
+
+**Do not merge. Do not deploy. Do not publish npm packages.**
+
+---
+
+# 11. Definition of done
+
+- [ ] Branch is based on main and all work stays on the designated branch.
+- [ ] PR is open against main and remains unmerged.
+- [ ] Guidelines and agent instructions are consistent.
+- [ ] Every question-bank question uses native Quiz.
+- [ ] Details cannot be used for questions, answers, or explanations.
+- [ ] Validators enforce Quiz-only question banks.
+- [ ] CHSE content and JEE/NEET extensions are separated in Notes and Formula Sheets.
+- [ ] Extension warning callouts appear at the end.
+- [ ] Preferred video-source rules are documented and applied.
+- [ ] Root SYLLABUS.md covers all relevant chapters across all four subjects.
+- [ ] CHSE, JEE, and NEET scope and weightage are represented accurately.
+- [ ] Official and estimated weightage are clearly distinguished.
+- [ ] Existing chapter overviews are linked from syllabus tables.
+- [ ] New chapter creation updates the syllabus entry.
+- [ ] Detailed chapter-wise tagged syllabus is present.
+- [ ] Agents consult the syllabus before writing Notes, Formula Sheets, or Questions.
+- [ ] Biology content-quality standards are applied.
+- [ ] Biology diagrams use verified existing scientific assets only.
+- [ ] SVGs are recoloured without changing scientific meaning.
+- [ ] Other diagrams use accurate, high-quality existing static images.
+- [ ] Mermaid flowcharts, process diagrams, and mindmaps compile correctly.
+- [ ] Biology questions follow the non-linear easy-to-hard progression.
+- [ ] Existing root Formula Sheets are rebuilt.
+- [ ] Root Formula Sheets contain only generated and verified chapters.
+- [ ] Chapter additions update root Formula Sheets incrementally.
+- [ ] All existing chapters have been audited and refactored where needed.
+- [ ] Tests and production build pass.
+- [ ] CI is green.
+- [ ] No merge, deployment, or package publication has occurred.
+
+## Final reporting
+
+At completion, report:
+
+- PR link and branch.
+- Checkpoint status summary.
+- Chapters and files changed.
+- Question-bank conversion counts.
+- Syllabus coverage and source notes.
+- Root Formula Sheet registration status.
+- Biology diagram sources added and any missing assets.
+- Test/build/CI results.
+- Any remaining blocked items.
+
+The refactor is complete only when the work is implemented, validated, the checkpoint ledger is updated, and all Definition of Done items are satisfied.
