@@ -91,11 +91,20 @@ The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stem
 
 The question-by-question [Integral Calculus index](https://test.shiwamsclass.com/past-papers/jee-advanced/mathematics/integrals) and the [Definite Integration index](https://www.molsynapse.com/maths/jee-advanced/definite-integration/) were used to discover additional years and sessions. Each retained problem was checked for chapter fit and solution; items belonging to Area Under Curves, AOD or general Limits/Continuity were not copied into this bank. The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the source of truth for original paper identity and question format.
 
-## Approved Hindi / English revision videos
+## Revision-video audit — 14 December 2026
 
-- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min. Compact recap for students who have already studied the chapter.
-- [Science & Fun Education — Integration One Shot, Ushank Sir](https://www.youtube.com/watch?v=yY2oUKVAkdY) — approximately 6 h 6 min. NCERT-oriented full-chapter session.
-- [PW JEE English — Indefinite Integration one-shot, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) — approximately 2 h 17 min, English medium; covers indefinite integration only.
-- [JEE Wallah (official PW) — Indefinite Integration one-shot, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) — approximately 6 h 12 min; covers indefinite integration and JEE PYQs, not the full definite-integral portion.
+**Required — Quick Revision (under 30 min)**
 
-Only approved PW, Next Toppers and Science & Fun channels are included. Use the CHSE scope on the chapter overview as the authority for Board coverage.
+- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min; compact full-chapter recap for students who have already studied the chapter. Publication date not listed. Used in the overview's Quick Revision slot.
+
+**Required — Chapter One-Shot (60–90 min)**
+
+- **Not yet sourced.** The approved full-chapter candidates checked do not meet the required runtime. [Science & Fun Education's full-chapter session](https://www.youtube.com/watch?v=yY2oUKVAkdY) is approximately 6 h 6 min, so it is not suitable for the 60–90-minute slot. A combined multi-chapter recap was also excluded because it does not teach only the Integrals chapter.
+
+**Optional — Focused Revision (15–20 min)**
+
+- No suitable 15–20-minute Integrals-specific subtopic recap was verified. [PW JEE English — Indefinite Integration, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) is approximately 2 h 17 min and covers only indefinite integration, so it does not qualify for this slot.
+
+**Optional — Extended Chapter One-Shot (120–150 min)**
+
+- No suitable full-chapter session in the 120–150-minute range was verified. [JEE Wallah — Indefinite Integration, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) is approximately 6 h 12 min and does not cover the complete definite-integral portion.

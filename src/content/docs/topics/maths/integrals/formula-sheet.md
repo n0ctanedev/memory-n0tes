@@ -191,67 +191,6 @@ $
 \boxed{\int\frac{px+q}{Q}\,dx=\frac{p}{2a}\ln|Q|+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}
 $
 
-## General radical quadratic forms
-
-<Aside type="note">
-  **Scope limitation:** The CHSE rationalised syllabus names square roots of quadratic expressions but the exact typeset list is ambiguous. Treat the fully parameterised cases below as supplementary until the matching prescribed Elements exercise is verified.
-</Aside>
-
-
-Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$:
-
-<!-- formula-result -->
-$
-\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
-$
-
-<!-- formula-result -->
-$
-\boxed{\int\sqrt Q\,dx=\frac{(2ax+b)\sqrt Q}{4a}+\frac{4ac-b^2}{8a^{3/2}}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
-$
-
-For $a>0$ and $D=0$, put $h=-\frac{b}{2a}$, so $Q=a(x-h)^2$.
-
-On $x>h$:
-
-<!-- formula-result -->
-$
-\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln|x-h|+C}
-$
-
-On $x<h$:
-
-<!-- formula-result -->
-$
-\boxed{\int\frac{dx}{\sqrt Q}=-\frac1{\sqrt a}\ln|x-h|+C}
-$
-
-For either side of $h$:
-
-<!-- formula-result -->
-$
-\boxed{\int\sqrt Q\,dx=\frac{\sqrt a}{2}(x-h)|x-h|+C}
-$
-
-For $a<0$, put $A=-a>0$, $h=-\frac{b}{2a}$ and $B=c+\frac{b^2}{4A}$. Require $B>0$ and $|x-h|<\sqrt{B/A}$, so $Q=B-A(x-h)^2$.
-
-<!-- formula-result -->
-$
-\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
-$
-
-<!-- formula-result -->
-$
-\boxed{\int\sqrt Q\,dx=\frac{x-h}{2}\sqrt Q+\frac{B}{2\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
-$
-
-For any $a\ne0$, the linear-numerator radical form is:
-
-<!-- formula-result -->
-$
-\boxed{\int\frac{px+q}{\sqrt Q}\,dx=\frac pa\sqrt Q+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}
-$
-
 ## Partial fractions
 
 These are decomposition setups, not final antiderivatives.
@@ -340,11 +279,70 @@ $
 - When changing variable in a definite integral, change both limits.
 - Test odd/even symmetry before calculating.
 
-## Supplementary entrance identity
+## Elements textbook extension: scope-sensitive radical forms and derivative-pattern identity
 
 <Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam or textbook preparation. Use it only where the applicable JEE/NEET session syllabus or prescribed textbook includes it; it is not prescribed CHSE Class XII Board content.
+  **Outside the explicitly confirmed CHSE Odisha Class XII core:** The following material is retained as wider Elements textbook practice. The rationalised CHSE syllabus names standard square-root-of-quadratic integral families, but its typeset list is ambiguous; the fully parameterised cases below are not individually asserted as Board requirements until checked against the prescribed Elements exercise. General reduction formulae and the derivative-pattern shortcut are not separately named in the current CHSE syllabus.
 </Aside>
+
+### General radical quadratic forms — scope-sensitive Elements practice
+
+
+Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt Q\,dx=\frac{(2ax+b)\sqrt Q}{4a}+\frac{4ac-b^2}{8a^{3/2}}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
+$
+
+For $a>0$ and $D=0$, put $h=-\frac{b}{2a}$, so $Q=a(x-h)^2$.
+
+On $x>h$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln|x-h|+C}
+$
+
+On $x<h$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=-\frac1{\sqrt a}\ln|x-h|+C}
+$
+
+For either side of $h$:
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt Q\,dx=\frac{\sqrt a}{2}(x-h)|x-h|+C}
+$
+
+For $a<0$, put $A=-a>0$, $h=-\frac{b}{2a}$ and $B=c+\frac{b^2}{4A}$. Require $B>0$ and $|x-h|<\sqrt{B/A}$, so $Q=B-A(x-h)^2$.
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt Q\,dx=\frac{x-h}{2}\sqrt Q+\frac{B}{2\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
+$
+
+For any $a\ne0$, the linear-numerator radical form is:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{px+q}{\sqrt Q}\,dx=\frac pa\sqrt Q+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}
+$
+
+### Derivative-pattern integration identity
 
 The following compact identity is useful for selected integration problems but is not separately named in the CHSE rationalised syllabus:
 
