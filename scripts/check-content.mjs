@@ -102,7 +102,7 @@ function checkEntrancePage(data, label) {
   }
 
   // Visible Markdown stems use an explicit marker; only the worked solution is collapsed.
-  const visibleMarkers = [...data.matchAll(/<!--\s*entrance-question\s*-->/g)];
+  const visibleMarkers = [...data.matchAll(/\{\s*\/\*\s*entrance-question\s*\*\/\}/g)];
   for (const [index, marker] of visibleMarkers.entries()) {
     const start = marker.index + marker[0].length;
     const nextMarker = visibleMarkers[index + 1]?.index ?? data.length;
