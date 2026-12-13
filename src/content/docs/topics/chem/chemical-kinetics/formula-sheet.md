@@ -65,8 +65,6 @@ $
 |---:|---|
 | Zero | $\mathrm{mol\,L^{-1}\,s^{-1}}$ |
 | First | $\mathrm{s^{-1}}$ |
-| Second | $\mathrm{L\,mol^{-1}\,s^{-1}}$ |
-| Third | $\mathrm{L^2\,mol^{-2}\,s^{-1}}$ |
 
 ## Zero-order reaction
 
@@ -104,7 +102,15 @@ $
 
 For a first-order plot, slope of $\ln[A]$ vs $t$ is $-k$; slope of $\log_{10}[A]$ vs $t$ is $-k/2.303$.
 
-## Pseudo-first-order reaction
+## Entrance-syllabus extension — temperature dependence and pseudo-first-order reactions
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
+</Aside>
+
+The CHSE rationalised Class XII Kinetics entry explicitly prescribes zero- and first-order integrated rate equations and half-life. Arrhenius/activation-energy/collision-theory and pseudo-first-order content is retained for entrance preparation where the target session syllabus includes it.
+
+### Pseudo-first-order reaction
 
 When reactant B is in large excess and its concentration is effectively constant:
 
@@ -115,7 +121,7 @@ $
 
 The observed rate law then depends only on the concentration of the reactant whose concentration changes appreciably.
 
-## Arrhenius equation
+### Arrhenius equation
 
 <!-- formula-result -->
 $
@@ -145,3 +151,4 @@ $
 $
 
 Use $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$ when $E_a$ is in joules per mole, or use a consistent energy unit throughout.
+

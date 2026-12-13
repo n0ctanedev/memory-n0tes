@@ -10,7 +10,6 @@ tags:
   - "Electrode potential"
   - "Nernst equation"
   - "Gibbs energy"
-  - "Equilibrium constant"
   - "Conductance"
   - "Conductivity"
   - "Cell constant"
@@ -52,20 +51,6 @@ $
 <!-- formula-result -->
 $
 \boxed{\Delta G^\circ=-nFE^\circ_{\mathrm{cell}}}
-$
-
-**Equilibrium constant**
-
-<!-- formula-result -->
-$
-\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
-$
-
-At 298 K:
-
-<!-- formula-result -->
-$
-\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
 $
 
 ## Nernst equation
@@ -159,3 +144,23 @@ $
 $
 
 $M$ is molar mass; $n$ is the electrons required per formula unit in the electrode half-reaction; time is in seconds when current is in amperes.
+
+## Supplementary relation
+
+<Aside type="note">
+  **Scope note:** The CHSE syllabus explicitly lists the Nernst equation and the relation between Gibbs energy change and cell EMF. The equilibrium-constant form below is retained as a useful derived relation; do not treat it as a separately listed Board topic.
+</Aside>
+
+For a balanced cell reaction:
+
+<!-- formula-result -->
+$
+\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
+$
+
+At 298 K:
+
+<!-- formula-result -->
+$
+\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
+$

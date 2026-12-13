@@ -9,7 +9,6 @@ tags:
   - "Mole fraction"
   - "Molarity"
   - "Molality"
-  - "Henry"
   - "Raoult"
   - "Relative lowering of vapour pressure"
   - "Boiling-point elevation"
@@ -22,7 +21,7 @@ tags:
 
 # Solutions · Formula Sheet
 
-This sheet follows the regular CHSE Odisha +2 Science Class XII (2023–24) Solutions scope. The separate BFC-PCMB Rationalised 2024 syllabus is narrower. Detailed deviations and azeotropes are supplementary question-bank enrichment.
+This sheet follows the official BFC-PCMB Rationalised 2024 Class XII CHSE syllabus entry recorded in `SYLLABUS.md`. The Board core is limited to concentration expressions for solutions of solids in liquids, Raoult's law and colligative properties used for molecular-mass determination. Henry's law belongs to the Class XI Equilibrium context, not this Class XII Solutions chapter, so it is not included here.
 
 ## Concentration — CHSE core
 
@@ -97,13 +96,6 @@ $
 \boxed{P=x_1p_1^0+x_2p_2^0}
 $
 
-**Vapour-phase mole fraction**
-
-<!-- formula-result -->
-$
-\boxed{y_i=\frac{p_i}{P}}
-$
-
 **Relative lowering of vapour pressure** — one non-volatile solute:
 
 <!-- formula-result -->
@@ -116,15 +108,6 @@ For a dilute solution, $n_2\ll n_1$:
 <!-- formula-result -->
 $
 \boxed{\frac{p_1^0-p_1}{p_1^0}\approx\frac{w_2M_1}{M_2w_1}}
-$
-
-## Henry’s law — CHSE core
-
-**Henry’s law** — gas partial pressure $p$, dissolved mole fraction $x$:
-
-<!-- formula-result -->
-$
-\boxed{p=K_Hx}
 $
 
 ## Colligative properties — CHSE core
@@ -173,7 +156,15 @@ $
 
 Use consistent units for $R$, pressure and volume; use temperature in kelvin.
 
-## Abnormal molar mass and van’t Hoff factor — CHSE core
+## Entrance-syllabus extension — abnormal molar mass and van’t Hoff factor
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
+</Aside>
+
+The JEE Main 2027 and NEET UG 2026 Solutions units explicitly include abnormal molar mass and the van’t Hoff factor. These are not part of the CHSE rationalised Class XII Solutions topic list used for the Board core above.
+
+### van’t Hoff factor
 
 **van’t Hoff factor**
 
@@ -219,3 +210,4 @@ $
 $
 \boxed{\Delta T_b=iK_bm,\quad\Delta T_f=iK_fm,\quad\Pi=iCRT}
 $
+
