@@ -1,6 +1,6 @@
 ---
 title: "Solutions — JEE Main"
-description: "Verified JEE Main PYQs and syllabus-matched original practice questions"
+description: "JEE Main PYQ records with source provenance and syllabus-matched original practice"
 sidebar:
   label: "JEE Main"
   order: 5
@@ -8,6 +8,7 @@ sidebar:
 
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import idealVapourPressureCompositionSvg from './assets/ideal-vapour-pressure-composition.svg?raw';
+import osmoticChambersSvg from './assets/jee-main-2026-apr-06-s2-q55-osmosis.svg?raw';
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
@@ -61,6 +62,153 @@ Which of the following statements are **not correct**? A. For water, $K_b>K_f$. 
 ---
 
 For water, $K_b=0.52$ and $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$, so A is false. At equal molality, $\Delta T_b<\Delta T_f$, so B is false. Osmotic pressure is useful for macromolecules, so C is true. Benzoic acid forms a cyclic dimer with two hydrogen bonds; D is false. The incorrect set is **A, B and D**. [Question locator](https://jeeprep.app/pyq/2026-apr-8-shift-2/chemistry).
+</Quiz>
+
+
+<Quiz id="chem-solutions-main-pyq-2026-04-06-s2-q55" title="JEE Main 2026 · 06 April · Shift 2 · Q55" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Two aqueous glucose solutions are separated by a semipermeable membrane. Chamber 1 contains 18 g glucose in 100 mL solution; chamber 2 contains 30 g glucose in 250 mL solution.
+
+<figure><ThemeSvg svg={osmoticChambersSvg} /><figcaption>Osmosis between the two glucose solutions; schematic redraw.</figcaption></figure>
+
+Statement I: Water molecules move from chamber 1 to chamber 2.
+
+Statement II: The osmotic pressure of a solution prepared by dissolving 50 mg of K₂SO₄ (molar mass 174 g mol⁻¹) in 2 L of water at 27 °C is 0.0107 bar. Assume complete dissociation. Given R = 0.083 dm³ bar K⁻¹ mol⁻¹.
+
+Choose the correct combination.
+
+- [ ] Both statements are true.
+- [ ] Both statements are false.
+- [ ] Statement I is true but Statement II is false.
+- [x] Statement I is false but Statement II is true.
+
+---
+
+The glucose concentrations are $0.100/0.100=1.00$ M and $(30/180)/0.250=0.667$ M. Water moves towards the higher osmotic pressure, so it moves from chamber 2 to chamber 1. Thus I is false. For K₂SO₄, $i=3$ and $C=(0.050/174)/2=1.437\times10^{-4}$ M; $\Pi=iCRT=3(1.437\times10^{-4})(0.083)(300)=0.0107$ bar. II is true. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 05 April · Shift 2 · osmotic-pressure numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+A solution contains 20 g of haemoglobin in 1 L of aqueous solution at 300 K. It is separated from pure water by a semipermeable membrane. At equilibrium, the solution column stands 80.0 mm above the water column. Find the molar mass of haemoglobin in kg mol⁻¹ (nearest integer).
+
+Given: $g=10$ m s⁻², $R=8.3$ kPa dm³ K⁻¹ mol⁻¹ and solution density $1000$ kg m⁻³.
+
+**Answer: 62 kg mol⁻¹**
+
+The hydrostatic pressure is $\Pi=\rho gh=1000(10)(0.080)=800$ Pa $=0.8$ kPa. The mass concentration is $20$ g dm⁻³. From $\Pi=cRT/M$, $M=20(8.3)(300)/0.8=62250$ g mol⁻¹ $=62.25$ kg mol⁻¹, hence 62. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/).
+</details>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 04 April · Shift 1 · colligative-properties numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+A non-volatile, non-electrolyte solute is dissolved in 40 g of a solvent. The solvent vapour pressure falls from 760 to 750 mm Hg. The solution boils at 320 K; the pure solvent boils at 319.5 K and has $K_b=0.3$ K kg mol⁻¹. Find the number of moles of solvent in the solution.
+
+**Answer: 5 mol**
+
+The elevation is $0.5$ K, so the solute molality is $0.5/0.3=5/3$ mol kg⁻¹. In 0.040 kg solvent, $n_2=1/15$ mol. From Raoult's law, $(p^\circ-p)/p=n_2/n_1=10/750=1/75$, giving $n_1=75/15=5$ mol. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
+</details>
+
+<Quiz id="chem-solutions-main-pyq-2026-01-28-s2" title="JEE Main 2026 · 28 January · Shift 2" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Four aqueous solutions are prepared:
+
+I. 2.2 g glucose in 125 mL solution  
+II. 1.9 g CaCl₂ in 250 mL solution  
+III. 9.0 g urea in 500 mL solution  
+IV. 20.5 g Al₂(SO₄)₃ in 750 mL solution
+
+Arrange them in increasing order of boiling point. Assume complete dissociation of the electrolytes.
+
+- [ ] III < I < II < IV
+- [x] I < II < III < IV
+- [ ] II < III < I < IV
+- [ ] II < III < IV < I
+
+---
+
+For dilute solutions, $\Delta T_b\propto iC$. The effective particle concentrations are approximately 0.098, 0.206, 0.300 and 0.400 mol L⁻¹ for I–IV, respectively. Hence I < II < III < IV. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 21 January · Shift 2 · relative-lowering numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+1.5 g of a non-electrolyte X is dissolved in 150 g of solvent Y (molar mass 300 g mol⁻¹). The boiling point rises by 0.5 K and $K_b=5.0$ K kg mol⁻¹. Find the relative lowering of vapour pressure in units of $10^{-2}$ (nearest integer).
+
+**Answer: 3**
+
+$m=0.5/5=0.1$ mol kg⁻¹, so $n_X=0.1(0.150)=0.015$ mol. The solvent amount is $150/300=0.5$ mol. Thus $x_X=0.015/(0.515)=0.0291\approx3\times10^{-2}$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
+</details>
+
+<Quiz id="chem-solutions-main-pyq-2025-04-03-s1" title="JEE Main 2025 · 03 April · Shift 1" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Two moles each of ethylene glycol and glucose are dissolved in 500 g of water. Find the boiling point of the solution. For water, $K_b=0.52$ K kg mol⁻¹.
+
+- [ ] 379.2 K
+- [x] 377.3 K
+- [ ] 375.3 K
+- [ ] 277.3 K
+
+---
+
+Both solutes are non-electrolytes. The total amount is 4 mol in 0.5 kg water, so $m=8$ mol kg⁻¹ and $\Delta T_b=0.52(8)=4.16$ K. Therefore $T_b=373.15+4.16=377.31$ K. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
+</Quiz>
+
+
+<Quiz id="chem-solutions-main-pyq-2026-01-21-s1" title="JEE Main 2026 · 21 January · Shift 1" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Elements P and Q form non-volatile, non-ionising compounds PQ and PQ₂. Dissolving 1 g of PQ in 50 g solvent A raises its boiling point by 1.176 K. Dissolving 1 g of PQ₂ in 50 g of A raises it by 0.689 K. Given $K_b(A)=5$ K kg mol⁻¹, find the atomic masses of P and Q, respectively.
+
+- [ ] 70, 110
+- [ ] 65, 145
+- [x] 25, 60
+- [ ] 60, 25
+
+---
+
+For PQ, $M=K_bw(1000)/(ΔT_bW)=5(1)(1000)/(1.176(50))≈85$ g mol⁻¹. For PQ₂, $M≈5(1)(1000)/(0.689(50))≈145$ g mol⁻¹. Thus $P+Q=85$ and $P+2Q=145$, giving $Q=60$ and $P=25$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2025 · 02 April · Shift 2 · numerical response</summary>
+
+**PYQ · third-party paper record; answer independently recomputed.**
+
+One gram each of compounds AB and AB₂ is separately dissolved in 15 g water. The boiling-point elevations are 2.7 K and 1.5 K, respectively. Given $K_b=0.5$ K kg mol⁻¹, the atomic mass of A is $x×10^{-1}$ amu. Find x (nearest integer).
+
+**Answer: 25**
+
+For AB, $M_{AB}=0.5(1)(1000)/(2.7(15))=12.35$. For AB₂, $M_{AB₂}=0.5(1)(1000)/(1.5(15))=22.22$. Therefore $B=22.22-12.35=9.87$ and $A=12.35-9.87=2.48$ amu. Thus $A≈25×10^{-1}$ amu to the required precision. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
+</details>
+
+<Quiz id="chem-solutions-main-pyq-2025-01-22-s1" title="JEE Main 2025 · 22 January · Shift 1" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; answer independently recomputed.**
+
+Arrange these dilute aqueous solutions in increasing order of boiling point:
+
+(i) $10^{-4}$ M NaCl  
+(ii) $10^{-4}$ M urea  
+(iii) $10^{-3}$ M NaCl  
+(iv) $10^{-2}$ M NaCl
+
+- [ ] (i) < (ii) < (iii) < (iv)
+- [ ] (iv) < (iii) < (i) < (ii)
+- [ ] (ii) < (i) = (iii) < (iv)
+- [x] (ii) < (i) < (iii) < (iv)
+
+---
+
+For dilute solutions, $ΔT_b∝iC$. The effective particle concentrations are $1×10^{-4}$ for urea and $2×10^{-4}$, $2×10^{-3}$ and $2×10^{-2}$ for the three NaCl solutions. Hence (ii) < (i) < (iii) < (iv). [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/).
 </Quiz>
 
 ## Original practice — not PYQs
