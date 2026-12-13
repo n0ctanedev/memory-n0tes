@@ -21,6 +21,11 @@ Before a PR, confirm:
 - Each question bank covers the full applicable syllabus, with varied question types and a progressive spread of difficulty.
 - CHSE PYQs are not confused with probable/sample questions; PYQ year/paper/shift and official answer record are verified.
 - Entrance PYQs carry the correct year/paper/session and worked explanations.
+- Every entrance bank uses separate, ordered source tiers: Official-paper-verified PYQs → Third-party paper records (not official-paper-verified) → Published sample/publisher practice → Original practice (not PYQs). Empty tiers are omitted; official and third-party records are never mixed under one generic PYQ heading.
+- Every non-original question has an accurate, visible provenance label and a question-level source locator. The resources ledger distinguishes official paper verification from official final-key verification and reports counts for each source tier.
+- No question stem, options/response format, source label/link or essential diagram is hidden in `<details>` or another collapsed container. For unsupported numeric/matching formats, only the worked answer may be collapsed; the question itself remains visible.
+- Numeric and other unsupported response formats preserve the actual paper response type; no artificial options are added. Shared stems and linked subparts remain together and count once.
+- A visual-source audit is documented. Relevant source diagrams and graph-dependent questions are retained faithfully; figures are visible beside the questions they support and use accessible, palette-aware assets where appropriate.
 - General MCQ and entrance pages use native Quiz components without parallel quiz UI.
 - No duplicate variants, fabricated provenance, unsupported filler, empty sections or placeholder files were added.
 - Every internal link, sidebar entry, image reference and video embed resolves.
