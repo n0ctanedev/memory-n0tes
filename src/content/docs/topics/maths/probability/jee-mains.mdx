@@ -475,6 +475,94 @@ P(R\mid K)=\frac{(3/10)(1/2)}{(3/10)(1/2)+(4/10)(3/5)+(3/10)(1/2)}
 [Source record](https://pyq.wegenz.in/main/maths/probability/89/)
 </Quiz>
 
+<details>
+<summary>2022 · 24 June · Shift 2 · Numerical</summary>
+
+**Third-party paper record · JEE Main 2022 · 24 June · Shift 2 · Numerical**
+
+An examination has 10 true/false questions. A student guesses 4 questions correctly with probability $3/4$ each and the remaining 6 correctly with probability $1/4$ each, independently. If the probability of exactly 8 correct answers is $27k/4^{10}$, find $k$.
+
+**Answer:** $479$
+
+---
+
+Let $X\sim\operatorname{Bin}(4,3/4)$ and $Y\sim\operatorname{Bin}(6,1/4)$. Then
+\[
+P(X+Y=8)=\frac{54+1944+10935}{4^{10}}
+=\frac{27\cdot479}{4^{10}}.
+\]
+Hence $\boxed{k=479}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/90/)
+</details>
+
+<details>
+<summary>2022 · 28 July · Shift 2 · Numerical</summary>
+
+**Third-party paper record · JEE Main 2022 · 28 July · Shift 2 · Numerical**
+
+A bag contains 4 white and 6 black balls. Three balls are drawn at random without replacement. If $X$ is the number of white balls drawn and $\sigma^2$ is its variance, find $100\sigma^2$.
+
+**Answer:** $56$
+
+---
+
+$X$ is hypergeometric with $N=10$, $K=4$, $n=3$. Thus
+\[
+\sigma^2=n\frac KN\left(1-\frac KN\right)\frac{N-n}{N-1}
+=3\cdot\frac25\cdot\frac35\cdot\frac79
+=\frac{14}{25}.
+\]
+Therefore $100\sigma^2=\boxed{56}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/92/)
+</details>
+
+<Quiz id="math-prob-main-pyq-2022-07-28-s1-q100" title="2022 · 28 July · Shift 1">
+**Third-party paper record · JEE Main 2022 · 28 July · Shift 1 · Single correct**
+
+Of the candidates appearing in an examination, 60% are female and 40% are male. Overall, 60% qualify. The number of females who qualify is twice the number of males who qualify. A qualified candidate is selected at random. Find the probability that the candidate is female.
+
+- [x] $2/3$
+- [ ] $11/16$
+- [ ] $23/32$
+- [ ] $13/16$
+
+---
+
+Let the qualified male and female counts be $m$ and $f$. Then $f=2m$ and $f+m=60$ per 100 candidates, so $f=40$, $m=20$. Hence
+$P(\text{female}\mid\text{qualified})=40/60=\boxed{2/3}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/100/)
+</Quiz>
+
+<Quiz id="math-prob-main-pyq-2022-07-26-s1-q102" title="2022 · 26 July · Shift 1">
+**Third-party paper record · JEE Main 2022 · 26 July · Shift 1 · Single correct**
+
+Let $E_1,E_2,E_3$ be mutually exclusive events with
+$P(E_1)=\frac{2+3p}{6}$,
+$P(E_2)=\frac{2-p}{8}$ and
+$P(E_3)=\frac{1-p}{2}$.
+If $p_1,p_2$ are the maximum and minimum possible values of $p$, find $p_1+p_2$.
+
+- [ ] $2/3$
+- [x] $5/3$
+- [ ] $5/4$
+- [ ] $1$
+
+---
+
+Non-negativity gives $p\ge-2/3$ and $p\le1$. Mutual exclusivity requires
+\[
+P(E_1)+P(E_2)+P(E_3)
+=\frac{26-3p}{24}\le1,
+\]
+so $p\ge2/3$. Thus $p\in[2/3,1]$ and
+$p_1+p_2=\boxed{5/3}$.
+
+[Source record](https://pyq.wegenz.in/main/maths/probability/102/)
+</Quiz>
+
 ## Results
 
 <QuizResults />
