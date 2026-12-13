@@ -23,7 +23,7 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 ## JEE Main
 
 - [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Probability under Unit 13 includes event probability, addition and multiplication theorems, Bayes' theorem and probability distribution of a random variable.
-- [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) — secondary question-level discovery source for the 2023–2026 records linked from the JEE Main page.
+- [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) and [Wegenz Probability archive](https://pyq.wegenz.in/main/maths/probability/) — secondary question-level discovery sources for the linked Main records from 2022–2026.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
 
 The JEE Main bank contains **20 third-party paper transcriptions** from 2023–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
