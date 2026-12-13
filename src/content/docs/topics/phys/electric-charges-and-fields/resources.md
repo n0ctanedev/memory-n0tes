@@ -66,7 +66,7 @@ The included item is paraphrased rather than reproduced verbatim. The 2025(A) sc
 
 ### Provenance split
 
-The NEET bank contains **1 NTA-final-key-verified PYQ**, **21 third-party paper records**, and **20 original Practice questions**. Only the NEET UG 2026 Re-Examination conductor-cavity item is labelled as NTA-final-key-verified; the remaining historical items are secondary paper records with independently recomputed solutions. A chapter-archive locator is not an official NTA answer key.
+The NEET bank contains **22 third-party paper records** and **20 original Practice questions**. One secondary record has an NTA final-answer-key cross-check, but its question identity remains secondary-source because the original official paper was not independently matched; the remaining 21 records have independently recomputed solutions.
 
 The PYQ selections span the current-syllabus themes of point charges and superposition, dipoles, fields and potential, Gauss's law, flux, conductors and charge sharing. Older AIPMT questions are retained only when the concept remains within the 2026 Unit 11 scope. Original Practice questions are independently authored and are not described as past-year or probable future questions.
 
