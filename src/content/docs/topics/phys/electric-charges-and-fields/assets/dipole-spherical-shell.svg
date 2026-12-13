@@ -1,21 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 390" role="img" aria-labelledby="title desc">
-<rect width="100%" height="100%" fill="var(--n0ct-base)" opacity="0.04"/>
-
 <title id="title">Dipole outside a uniformly charged spherical shell</title>
-<desc id="desc">A uniformly charged spherical shell of radius R is centred at O. A dipole is located outside the shell at distance r from O, with its dipole moment p zero tilted by a small angle theta from the radial direction.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="var(--n0ct-text-primary)"/></marker></defs>
-<g stroke="var(--n0ct-text-primary)" stroke-width="2.2" fill="none">
+<desc id="desc">A uniformly charged spherical shell of radius R is centred at O. A dipole is located outside the shell at radial distance r greater than R, with its dipole moment p zero tilted by a small angle theta from the radial direction.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="currentColor"/></marker></defs>
+<g stroke="currentColor" stroke-width="2.2" fill="none">
 <circle cx="245" cy="260" r="92"/>
-<path d="M245 260V55" stroke-dasharray="6 5" opacity=".8"/>
-<path d="M245 260L245 168" stroke-dasharray="4 4"/>
-<path d="M245 260L245 55" stroke-width="1.6"/>
-<path d="M245 168L282 130" stroke-width="2.6" marker-end="url(#arrow)"/>
-<path d="M245 148A20 20 0 0 1 259 154"/>
+<path d="M245 260V72" stroke-dasharray="6 5" opacity=".8"/>
+<path d="M245 260L245 105" stroke-width="1.7"/>
+<path d="M245 105L282 67" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M245 84A21 21 0 0 1 260 90"/>
 <path d="M245 260L311 194" stroke-width="1.6" marker-end="url(#arrow)"/>
 </g>
-<circle cx="245" cy="260" r="4.5" fill="var(--n0ct-text-primary)"/>
-<circle cx="245" cy="168" r="3.5" fill="var(--n0ct-text-primary)"/>
-<g fill="var(--n0ct-text-primary)" font-family="sans-serif" font-size="18">
-<text x="258" y="270">O</text><text x="288" y="212">R</text><text x="287" y="125">p₀</text><text x="265" y="151">θ</text><text x="209" y="75">r</text><text x="245" y="378" text-anchor="middle">uniform surface charge density σ</text>
+<circle cx="245" cy="260" r="4.5" fill="currentColor"/>
+<circle cx="245" cy="105" r="3.5" fill="currentColor"/>
+<g fill="currentColor" font-family="sans-serif" font-size="18">
+<text x="258" y="270">O</text><text x="288" y="212">R</text><text x="290" y="63">p₀</text><text x="265" y="88">θ</text><text x="208" y="71">r</text><text x="245" y="378" text-anchor="middle">uniform surface charge density σ</text>
 </g>
 </svg>
