@@ -36,7 +36,7 @@ These archives are used to discover question identities, locate paper scans and 
 - **Dronacharya** — JEE Advanced topic-wise PYQ locators and solution cross-checks: https://dronacharya.ai/exams/jee-advanced/
 - **JEE Visionary** — session-wise question discovery and worked-solution cross-checks: https://jeevisionary.in/previous-year-papers/jee-main/
 
-- **ExamArc / JEE Arc** — chapter-wise JEE Main question and paper records with worked-solution locators; used as third-party discovery/cross-check material, not as a substitute for inspecting original NTA papers and final keys: https://jee.examarc.in/topics/integral-calculus
+- **ExamArc / JEE Arc** — chapter-wise JEE Main question and paper records with worked-solution locators; used as third-party discovery/cross-check material, not as a substitute for inspecting original NTA papers and final keys: https://examarc.in/jee-main/topics/integral-calculus
 
 ## Educators and revision-video references
 
