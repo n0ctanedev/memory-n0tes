@@ -26,7 +26,7 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 - [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) and [Wegenz Probability archive](https://pyq.wegenz.in/main/maths/probability/) — secondary question-level discovery sources for the linked Main records from 2022–2026.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
 
-The JEE Main bank contains **25 third-party paper transcriptions** from 2022–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
+The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
 
 ## JEE Advanced
 
