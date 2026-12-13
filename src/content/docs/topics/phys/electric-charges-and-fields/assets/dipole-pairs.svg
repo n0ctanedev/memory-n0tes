@@ -1,35 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-labelledby="title desc">
 <title id="title">Four pairs of electric dipoles</title>
-<desc id="desc">Four configurations P through S show two dipoles separated by distance two r along the x direction, with midpoint X. The dipole directions are upward-upward, upward-downward, upward-right, and right-right.</desc>
+<desc id="desc">Four configurations P to S show two dipoles separated by 2r along the x direction, with midpoint X. P has both moments upward; Q upward and downward; R upward and rightward; S both rightward.</desc>
 <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="currentColor"/></marker></defs>
-<g stroke="currentColor" fill="none" stroke-width="2">
-<path d="M80 84H340M80 176H340M80 268H340M80 360H340" stroke-dasharray="5 6" opacity=".4"/>
-<path d="M145 30V75M275 30V75M145 122V167M275 214V259M145 214V259M275 306V351" marker-end="url(#arr)"/>
-<path d="M145 122V167" marker-end="url(#arr)"/>
-<path d="M275 122V167" marker-end="url(#arr)"/>
-<path d="M145 214V259" marker-end="url(#arr)"/>
-<path d="M275 260H318" marker-end="url(#arr)"/>
-<path d="M145 352H190M275 352H320" marker-end="url(#arr)"/>
-<path d="M145 30V75M275 30V75" marker-end="url(#arr)"/>
-<path d="M145 122V167M275 167V122" marker-end="url(#arr)"/>
+<g fill="currentColor" font-family="sans-serif" font-size="18" font-weight="600"><text x="28" y="93">P</text><text x="28" y="185">Q</text><text x="28" y="277">R</text><text x="28" y="369">S</text></g>
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 5" opacity=".55">
+<path d="M105 90H335M105 182H335M105 274H335M105 366H335"/>
 </g>
-<g fill="currentColor" font-family="sans-serif" font-size="19" font-weight="600">
-<text x="28" y="57">P</text><text x="28" y="149">Q</text><text x="28" y="241">R</text><text x="28" y="333">S</text>
+<g fill="currentColor"><circle cx="155" cy="90" r="5"/><circle cx="275" cy="90" r="5"/><circle cx="155" cy="182" r="5"/><circle cx="275" cy="182" r="5"/><circle cx="155" cy="274" r="5"/><circle cx="275" cy="274" r="5"/><circle cx="155" cy="366" r="5"/><circle cx="275" cy="366" r="5"/></g>
+<g stroke="currentColor" stroke-width="2.8" fill="none" marker-end="url(#arr)">
+<!-- P: both upward -->
+<path d="M155 84V48M275 84V48"/>
+<!-- Q: left up, right down -->
+<path d="M155 176V140M275 188V224"/>
+<!-- R: left up, right right -->
+<path d="M155 268V232M281 274H327"/>
+<!-- S: both right -->
+<path d="M161 366H207M281 366H327"/>
 </g>
-<g fill="currentColor" stroke="none">
-<circle cx="145" cy="84" r="7"/><circle cx="275" cy="84" r="7"/>
-<circle cx="145" cy="176" r="7"/><circle cx="275" cy="176" r="7"/>
-<circle cx="145" cy="268" r="7"/><circle cx="275" cy="268" r="7"/>
-<circle cx="145" cy="360" r="7"/><circle cx="275" cy="360" r="7"/>
+<g fill="currentColor" font-family="sans-serif" font-size="17" font-style="italic">
+<text x="210" y="80">X</text><text x="210" y="172">X</text><text x="210" y="264">X</text><text x="210" y="356">X</text>
 </g>
-<g fill="currentColor" font-family="sans-serif" font-size="17">
-<text x="210" y="73" font-style="italic">X</text><text x="210" y="165" font-style="italic">X</text><text x="210" y="257" font-style="italic">X</text><text x="210" y="349" font-style="italic">X</text>
-<text x="345" y="90">P: ↑  ↑</text><text x="345" y="182">Q: ↑  ↓</text><text x="345" y="274">R: ↑  →</text><text x="345" y="366">S: →  →</text>
-<text x="520" y="28" text-anchor="middle" font-size="15">dipoles at x = ±r</text>
+<g stroke="currentColor" stroke-width="1.4" fill="none">
+<path d="M155 35V20H275V35" stroke-dasharray="4 3"/>
+<path d="M155 20H275"/>
 </g>
-<g stroke="currentColor" stroke-width="1.5" fill="none">
-<path d="M145 45V18H275V45" stroke-dasharray="4 4"/>
-<path d="M145 18H275"/>
-</g>
-<text x="210" y="12" fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle">2r</text>
+<text x="215" y="14" text-anchor="middle" fill="currentColor" font-family="sans-serif" font-size="14">2r</text>
+<g fill="currentColor" font-family="sans-serif" font-size="15"><text x="380" y="94">P: ↑  ↑</text><text x="380" y="186">Q: ↑  ↓</text><text x="380" y="278">R: ↑  →</text><text x="380" y="370">S: →  →</text></g>
+<g stroke="currentColor" stroke-width="1.2" fill="none"><path d="M90 410H330M90 410V400M330 410V400"/><path d="M90 410H330" marker-end="url(#arr)"/></g>
+<text x="340" y="416" fill="currentColor" font-family="sans-serif" font-size="14">x</text>
 </svg>
