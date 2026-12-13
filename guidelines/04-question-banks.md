@@ -73,6 +73,23 @@ General MCQ may use any reliable, checkable source; it does not share the same s
 
 Use the existing exam-page filenames and the native Starlight Quiz for choice-based questions. Create a page only when the chapter belongs to that exam's current syllabus.
 
+### Required page order, provenance labels and visibility
+
+Every JEE Main, JEE Advanced and NEET page must present question sources in this exact order. Use a separate heading for each tier that actually contains questions; omit empty headings rather than creating placeholders.
+
+1. **Official-paper-verified PYQs** — first. The original official NTA/JEE Advanced paper has been inspected and the question's year, paper/date, shift and printed question number (where present) have been matched to it. State answer-key status separately: for example, “official paper verified; NTA final key checked” or “official paper verified; answer independently recomputed because no final key was available”.
+2. **Third-party paper records (not official-paper-verified)** — second. The item is reported as a past-paper question by a coaching site, chapter-wise index, publisher, third-party scan or archive, but the original official paper was not inspected/available for independent identity matching. This remains a third-party paper record even when the archive claims an official key or the solution has been independently recomputed. Do not present a secondary archive's claim as an NTA/IIT verification.
+3. **Published sample/publisher practice** — third. Use a traceable pre-made sample paper, mock, textbook/publisher question bank or coaching test paper. Record exact title, publisher, edition/year and stable URL/page where available. Do not label these items PYQ, verified PYQ or “probable”.
+4. **Original practice — not a PYQ** — last. Use only when the relevant PYQ pool and pre-made published pool have been searched and still leave a genuine coverage/minimum gap. Label clearly as independently authored practice. The problem must meet the target exam's real difficulty and should test a skill not already adequately represented.
+
+Do not mix official-paper-verified questions and third-party paper records under one generic “Previous-year questions” heading. Do not use bare “PYQ” as the only provenance label. Distinguish “Verified PYQ” from “Third-party paper record”; mark material changes as “Adapted PYQ” and disclose the adaptation. An adapted item belongs with its underlying source tier, not with original practice. When source status is uncertain, choose the less-assertive classification.
+
+A question's **entire stem must remain visible on the page**. Never wrap the whole question, its provenance, source link, options or essential diagram inside `<details>`, an accordion or another collapsed component. For numerical-answer, matching, shared-stem or other formats that the native Quiz cannot represent faithfully, render the title, question text, response format and source label normally; only the answer and worked solution may be collapsed under a concise “Worked solution” summary. Keep the solution adjacent to its question. Native Starlight Quiz remains the preferred format for supported choice-based items. Do not invent options for a numeric question.
+
+Show the source-tier label and a question-level source locator beside every non-original question. Keep the detailed paper/key audit in `resources.md`; avoid long research commentary between questions. The question page should open with a concise scope/count note, then the ordered source tiers, followed by one `QuizResults` component after the choice-based questions. Preserve shared stems as one visible question and count them once. Put a figure directly beside the relevant visible question; do not hide or detach a diagram from the stem it explains.
+
+The source ledger in `resources.md` must report separate counts for official-paper-verified PYQs, third-party paper records, adapted PYQs (with their underlying source tier), sample/publisher practice and original practice. For verified items, link the inspected official paper and final key when available. For third-party records, name and link the secondary locator and explicitly say the original official paper was not independently verified. Record the syllabus year, searches performed, exclusions, duplicate/shared-stem decisions, visual audit and remaining gaps. Never inflate the official count with secondary transcriptions.
+
 ### Source hierarchy and authentication
 
 - Start with the current official syllabus and information bulletin. Record the syllabus year and any provisional boundary when the new syllabus is not yet published.

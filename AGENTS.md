@@ -18,3 +18,7 @@
 - Keep question pages uncluttered, but maintain truthful source acknowledgement in SOURCE-DISCLOSURE.md and chapter-level source/verification records in resources.md where useful. Credits do not grant reproduction rights.
 - Run npm run check and npm run build. Report actual results; never claim checks passed if they did not.
 - Do not merge pull requests unless explicitly requested by the maintainer.
+
+- **Mandatory visible entrance-bank order:** official-paper-verified PYQs → third-party paper records (explicitly not official-paper-verified) → published sample/publisher practice → original practice (not PYQs). Use separate headings for each populated tier; never mix official and secondary records under one generic “PYQs” heading.
+- Never place a complete question inside `<details>` or another collapsed container. Keep its identity, provenance label, source locator, stem, options/response format and meaningful diagram visible. For numerical or unsupported formats, only the worked answer/solution may be collapsed under “Worked solution”; keep the source locator visible beside the question.
+- Official-paper verification requires inspecting the original official paper and matching the question identity. State official final-key verification separately. A secondary archive's claim about an NTA/IIT key is not itself an official key; independently recomputing the answer does not verify the paper identity. See [guidelines/04-question-banks.md](guidelines/04-question-banks.md) for the full rules.
