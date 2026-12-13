@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 430" role="img" aria-labelledby="title desc">
+<title id="title">Charges around a regular hexagon</title>
+<desc id="desc">A regular hexagon centred at O has five external charges q placed on perpendiculars through the midpoints of five sides and one external charge x below the lower horizontal side. The side length is a.</desc>
+<g stroke="currentColor" fill="none" stroke-width="2.5">
+<path d="M170 125L270 125L320 212L270 299L170 299L120 212Z"/>
+<path d="M220 20V212" stroke-dasharray="5 5" stroke-width="1.5"/>
+<path d="M220 62V125" stroke-width="1.5"/>
+<path d="M212 62H228M212 125H228" stroke-width="1.5"/>
+<path d="M220 125H220" />
+<path d="M250 299L270 299" stroke-width="1.5"/>
+<path d="M270 212L351 165M320 212L351 165" stroke-dasharray="4 4" opacity=".0"/>
+</g>
+<g fill="currentColor">
+<circle cx="220" cy="20" r="4.5"/><circle cx="351" cy="165" r="4.5"/><circle cx="351" cy="259" r="4.5"/><circle cx="220" cy="380" r="4.5"/><circle cx="89" cy="259" r="4.5"/><circle cx="89" cy="165" r="4.5"/><circle cx="220" cy="212" r="3.5"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="19">
+<text x="234" y="18">q</text><text x="366" y="168">q</text><text x="366" y="264">q</text><text x="234" y="389">x</text><text x="62" y="264">q</text><text x="62" y="168">q</text><text x="232" y="217">O</text>
+<text x="286" y="267" font-style="italic">a</text>
+</g>
+<g stroke="currentColor" fill="none" stroke-width="1.5">
+<path d="M220 62L220 125" stroke-dasharray="3 4"/>
+<path d="M220 125L220 212" stroke-dasharray="3 4"/>
+<path d="M220 124L220 133"/>
+</g>
+<text x="236" y="98" fill="currentColor" font-family="sans-serif" font-size="14">90°</text>
+</svg>
