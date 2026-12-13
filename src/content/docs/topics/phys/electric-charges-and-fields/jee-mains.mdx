@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — JEE Main"
-description: "21 JEE Main questions: 20 original Practice items and one verified 2026 PYQ on perpendicular electric dipoles."
+description: "JEE Main PYQs from 2025–2026 plus challenging practice on electrostatic fields, dipoles, flux and Gauss law."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -13,6 +13,213 @@ import jeeMainPerpendicularDipolesSvg from './assets/jee-main-perpendicular-dipo
 # Electric Charges and Fields — JEE Main
 
 The bank follows the published NTA JEE Main 2027 electrostatics syllabus. All items below are independently authored **Practice** questions, not claimed PYQs. The syllabus should be rechecked if NTA issues a later correction.
+
+## Additional verified JEE Main PYQs
+
+<Quiz id="ecf-main-pyq-2026-apr08-s2-q41" title="JEE Main 2026 · 08 April · Shift 2 · Q41">
+**PYQ · JEE Main 2026 · 08 April · Shift 2 · Physics Q41**
+
+Charges $q_1=3\,\mu\mathrm C$ and $q_2=-4\,\mu\mathrm C$ are at position vectors $(2,3,3)\,\mathrm m$ and $(1,1,1)\,\mathrm m$. Find the force on $q_2$, using $k=9\times10^9$ SI.
+
+- [ ] $(12\hat i+24\hat j+24\hat k)\times10^{-3}\,\mathrm N$
+- [x] $(4\hat i+8\hat j+8\hat k)\times10^{-3}\,\mathrm N$
+- [ ] $(3\hat i+6\hat j+6\hat k)\times10^{-3}\,\mathrm N$
+- [ ] $-(4\hat i+8\hat j+8\hat k)\times10^{-3}\,\mathrm N$
+
+---
+
+The separation is $3\,\mathrm m$. Since the charges are unlike, the force on $q_2$ points from $q_2$ towards $q_1$, along $(1,2,2)/3$. Its magnitude is
+$
+F=\frac{k|q_1q_2|}{3^2}=0.012\,\mathrm N.
+$
+Therefore
+$
+\boxed{\vec F=(4\hat i+8\hat j+8\hat k)\times10^{-3}\,\mathrm N}.
+$
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 06 April · Shift 1 · Physics Q38 — numerical response</summary>
+
+**PYQ · half-ring field**
+
+A uniformly charged semicircular wire of radius $0.35\,\mathrm m$ produces a field of magnitude $100\,\mathrm{N/C}$ at its centre. Find its total charge in nC.
+
+**Answer: $2.14\,\mathrm{nC}$**
+
+For a uniformly charged semicircle, horizontal components cancel and vertical components add:
+$
+E=\frac{2k\lambda}{R}=\frac{Q}{2\pi^2\varepsilon_0R^2}.
+$
+Thus
+$
+Q=2\pi^2\varepsilon_0ER^2
+=2\pi^2(8.85\times10^{-12})(100)(0.35)^2
+\approx\boxed{2.14\,\mathrm{nC}}.
+$
+</details>
+
+<Quiz id="ecf-main-pyq-2026-apr04-s2-q36" title="JEE Main 2026 · 04 April · Shift 2 · Q36">
+**PYQ · dipole oscillations in a resultant field**
+
+A rigid dipole oscillates through small angles in a uniform field $E_0\hat i$. A second field $2E_0(\hat j+\hat k)$ is added. What is the approximate percentage increase in its oscillation frequency?
+
+- [ ] $53\%$
+- [ ] $63\%$
+- [x] $73\%$
+- [ ] $83\%$
+
+---
+
+The resultant field magnitude is
+$
+E=E_0\sqrt{1+4+4}=3E_0.
+$
+For small oscillations, $\omega\propto\sqrt E$. Hence
+$
+\frac{\omega'}{\omega}=\sqrt3,
+\qquad
+\%\Delta\omega=(\sqrt3-1)100\%\approx\boxed{73\%}.
+$
+</Quiz>
+
+<Quiz id="ecf-main-pyq-2026-apr02-s2-q40" title="JEE Main 2026 · 02 April · Shift 2 · Q40">
+**PYQ · Gauss's law and nested spheres**
+
+Charges $+8\,\mu\mathrm C$ and $-2\,\mu\mathrm C$ lie on the x-axis at $2\,\mathrm{cm}$ and $4\,\mathrm{cm}$ from the origin. Find the ratio of outward fluxes through concentric spheres of radii $3\,\mathrm{cm}$ and $5\,\mathrm{cm}$.
+
+- [ ] $4:1$
+- [ ] $3:4$
+- [x] $4:3$
+- [ ] $4:5$
+
+---
+
+The smaller sphere encloses only $+8\,\mu\mathrm C$; the larger encloses net charge $+6\,\mu\mathrm C$. By Gauss's law, the flux ratio is $8:6=\boxed{4:3}$.
+</Quiz>
+
+<Quiz id="ecf-main-pyq-2026-jan28-s2-q36" title="JEE Main 2026 · 28 January · Shift 2 · Q36">
+**PYQ · electrostatic-field properties · multiple statements**
+
+Consider the statements:
+
+A. Electrostatic field lines form closed loops.  
+B. Field lines point radially outward from a positive point charge.  
+C. Gauss's law follows from an inverse-square field law.  
+D. Work by an electrostatic field around a closed path is zero.  
+E. Motion under a central Coulomb force is planar.
+
+Which set is correct?
+
+- [ ] A, C, E only
+- [ ] A, B, D, E only
+- [x] B, C, D, E only
+- [ ] A, B, C, D only
+
+---
+
+A is false: electrostatic field lines begin on positive charge and end on negative charge (or at infinity); they do not form closed loops. B, C, D and E are true. The correct set is **B, C, D, E**.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Main 2026 · 24 January · Shift 2 · Physics Q47 — numerical response</summary>
+
+**PYQ · force between a point charge and a uniformly charged finite wire**
+
+A point charge $q=1\,\mu\mathrm C$ is $2\,\mathrm{cm}$ from the near end of a uniformly charged wire of length $10\,\mathrm{cm}$ carrying $Q=24\,\mu\mathrm C$. Find the force magnitude.
+
+**Answer: $90\,\mathrm N$**
+
+With $\lambda=Q/L$, integrate the contribution of an element at distance $x$:
+$
+F=kq\lambda\int_{0.02}^{0.12}\frac{dx}{x^2}
+=kq\lambda\left(\frac1{0.02}-\frac1{0.12}\right).
+$
+Substitution gives
+$
+F=9\times10^9(10^{-6})(2.4\times10^{-4})(50-8.333)
+\approx\boxed{90\,\mathrm N}.
+$
+</details>
+
+<Quiz id="ecf-main-pyq-2026-jan24-s1-q42" title="JEE Main 2026 · 24 January · Shift 1 · Q42">
+**PYQ · resultant dipole moment**
+
+Charges $+2q$, $+3q$ and $-4q$ are at $(0,-3a)$, $(2a,0)$ and $(-2a,0)$ respectively. Find the dipole moment about the origin.
+
+- [x] $2qa(7\hat i-3\hat j)$
+- [ ] $2qa(3\hat j-7\hat i)$
+- [ ] $2qa(3\hat i-7\hat j)$
+- [ ] $2qa(3\hat j-\hat i)$
+
+---
+
+For a neutral charge system's dipole moment, sum $q_i\vec r_i$:
+$
+\vec p=2q(0,-3a)+3q(2a,0)-4q(-2a,0)
+=14qa\hat i-6qa\hat j.
+$
+Thus $\boxed{\vec p=2qa(7\hat i-3\hat j)}$.
+</Quiz>
+
+<Quiz id="ecf-main-pyq-2026-jan23-s1-q36" title="JEE Main 2026 · 23 January · Shift 1 · Q36">
+**PYQ · flux through a cube with boundary charges**
+
+A cube has charge $2q$ at one vertex and charge $q$ at the centre of one face. Find the net outward flux through the cube.
+
+- [ ] $3q/(2\varepsilon_0)$
+- [x] $3q/(4\varepsilon_0)$
+- [ ] $q/\varepsilon_0$
+- [ ] $3q/\varepsilon_0$
+
+---
+
+A charge at a vertex contributes one-eighth of its flux to the cube; a charge at a face centre contributes one-half:
+$
+\Phi=\frac{2q}{8\varepsilon_0}+\frac{q}{2\varepsilon_0}
+=\boxed{\frac{3q}{4\varepsilon_0}}.
+$
+</Quiz>
+
+<Quiz id="ecf-main-pyq-2025-ap08-s2-q36" title="JEE Main 2025 · 08 April · Shift 2 · Q36">
+**PYQ · flux through a cube pierced by a line charge**
+
+An infinite line charge of density $2\,\mathrm{nC/m}$ passes through two opposite vertices of a cube of side $\sqrt3\,\mathrm{cm}$. Find the net flux through the cube.
+
+- [ ] $0.72\pi\,\mathrm{N\,m^2/C}$
+- [ ] $6.48\pi\,\mathrm{N\,m^2/C}$
+- [ ] $1.44\pi\,\mathrm{N\,m^2/C}$
+- [x] $2.16\pi\,\mathrm{N\,m^2/C}$
+
+---
+
+The line segment inside the cube is its body diagonal, $L=\sqrt3(\sqrt3\,\mathrm{cm})=3\,\mathrm{cm}$. Hence
+$
+\Phi=\frac{\lambda L}{\varepsilon_0}
+=\frac{(2\times10^{-9})(0.03)}{8.85\times10^{-12}}
+\approx\boxed{2.16\pi\,\mathrm{N\,m^2/C}}.
+$
+</Quiz>
+
+<Quiz id="ecf-main-pyq-2025-ap02-s1-q57" title="JEE Main 2025 · 02 April · Shift 1 · Q57">
+**PYQ · zero-field point between like charges**
+
+Charges $+q$ and $+9q$ are fixed at $x=0$ and $x=d$. The zero-field point between them is at:
+
+- [x] $x=d/4$
+- [ ] $x=d/3$
+- [ ] $x=d/2$
+- [ ] $x=3d/4$
+
+---
+
+At a point $x$ from the smaller charge, the field magnitudes oppose and must be equal:
+$
+\frac{kq}{x^2}=\frac{9kq}{(d-x)^2}.
+$
+Thus $d-x=3x$, so $\boxed{x=d/4}$.
+</Quiz>
+
 
 ## Charge and Coulomb interaction
 
