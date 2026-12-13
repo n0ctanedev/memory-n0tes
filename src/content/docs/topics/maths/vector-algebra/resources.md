@@ -38,7 +38,7 @@ The Elements book continues with Exercise 12(d). Those triple-product/coplanarit
 ## JEE syllabus and papers
 
 - [Official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) and [NTA JEE Main portal](https://jeemain.nta.nic.in/) — the current Main vector unit covers components, vector addition, scalar multiplication, dot product and cross product. Triple products are not added to the JEE Main bank.
-- [Wegenz JEE Main Vector Algebra archive](https://pyq.wegenz.in/main/maths/vector-algebra/) — secondary question-level discovery source for the 20 date/shift-labelled Main records linked from the page. The archive has many more records; only questions whose central task is genuinely vector algebra are retained.
+- [Wegenz JEE Main Vector Algebra archive](https://pyq.wegenz.in/main/maths/vector-algebra/) — secondary question-level discovery source for the 29 date/shift-labelled Main records linked from the page. The archive has many more records; only questions whose central task is genuinely vector algebra are retained.
 - [Official JEE Advanced past-paper archive](https://jeeadv.ac.in/past_qps.html) and [older-paper archive](https://jeeadv.ac.in/archive.html) — original Paper 1/Paper 2 papers and answer documents.
 - [PreviousYearQuestions.app — JEE Advanced Vector Algebra](https://previousyearquestions.app/jee-advanced/chapters/vector-algebra/) — secondary question-level locator for recent Advanced questions.
 - [MARKS JEE Advanced chapter-wise papers](https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/vector-algebra) — secondary discovery index; its sequence numbers are not used as paper question numbers.
