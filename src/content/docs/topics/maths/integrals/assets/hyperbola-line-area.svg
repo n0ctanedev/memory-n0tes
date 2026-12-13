@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+<title id="title">Region between a right branch of a hyperbola and a line</title>
+<desc id="desc">The right branch of x squared over nine minus y squared over sixteen equals one and the line eight x minus three y equals twenty-four meet at (3,0) and (5, sixteen thirds). The enclosed region is shaded.</desc>
+<rect width="760" height="430" rx="18" fill="var(--n0ct-base)"/>
+<g stroke="var(--n0ct-border)" stroke-width="1">
+<path d="M120 80H680M120 145H680M120 210H680M120 275H680M120 340H680"/>
+<path d="M120 60V365M245 60V365M370 60V365M495 60V365M620 60V365"/>
+</g>
+<g stroke="var(--n0ct-text-primary)" stroke-width="2.5" fill="none"><path d="M75 340H700M120 380V48"/><path d="M692 333l10 7-10 7M113 56l7-10 7 10"/></g>
+<!-- x = 3 maps to 120; x = 5 maps to 620. y = 0 maps to 340; y = 16/3 maps to 73. -->
+<path d="M120 340 C155 240 220 186 300 162 C405 125 515 95 620 73 L120 340Z" fill="var(--n0ct-primary)" opacity=".22"/>
+<path d="M120 340 C155 240 220 186 300 162 C405 125 515 95 620 73" fill="none" stroke="var(--n0ct-primary)" stroke-width="5"/>
+<path d="M120 340L620 73" fill="none" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+<g fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)" stroke-width="2"><circle cx="120" cy="340" r="6"/><circle cx="620" cy="73" r="6"/></g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
+<text x="112" y="365" text-anchor="middle">(3, 0)</text><text x="620" y="52" text-anchor="middle">(5, 16/3)</text>
+<text x="705" y="346">x</text><text x="130" y="43">y</text>
+<text x="380" y="396" text-anchor="middle">x²/9 − y²/16 = 1</text>
+<text x="460" y="220" fill="var(--n0ct-secondary)">8x − 3y = 24</text>
+<text x="325" y="185" fill="var(--n0ct-primary)" font-weight="700">Enclosed region</text>
+</g>
+</svg>

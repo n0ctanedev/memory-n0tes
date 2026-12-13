@@ -4,8 +4,8 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 
 ## 1. Confirm chapter and optional pages
 
-- Identify the exact subject and chapter.
-- Work on that chapter only. Do not touch another chapter, even when unrelated problems are visible.
+- Identify the exact subject and requested scope.
+- Default to one chapter at a time. If the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
 - Decide whether derivations/diagrams, a formula sheet and a rule sheet are appropriate from the curriculum and topic.
 - If optional-page usefulness cannot be determined confidently, ask the maintainer which optional pages to include. Do not assume.
 
@@ -57,18 +57,23 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 - Vary the tested skill and difficulty. Do not pad counts with duplicates, cosmetic number changes or unsupported filler.
 - Do not label invented practice as a sourced probable or PYQ. Preserve source locators and verification notes in chapter resources/disclosure.
 
-## 8. Create JEE/NEET pages
+## 8. Curate JEE/NEET banks
 
-- Create only the exam pages relevant to the chapter's current official syllabus.
-- JEE Main: **minimum 20 distinct questions**.
-- JEE Advanced: **minimum 20 distinct questions**.
-- NEET: **minimum 20 distinct questions**.
-- These minimums apply separately to each applicable exam page, not as a combined entrance total.
-- Use verified PYQs plus source-grounded probable/practice questions where necessary. Preserve paper/year/shift identity and check original question papers and official answer keys for every PYQ.
-- Provide complete worked explanations for every item.
-- Include a real progression in difficulty and a variety of formats actually supported by the exam and Quiz component.
-- Do not invent question provenance, fabricate PYQs, repeat questions or add out-of-syllabus filler to reach the count.
+- Create an entrance page only where the current official exam syllabus includes the chapter. Never create a NEET Mathematics page.
+- Enforce at least 20 distinct questions on every applicable JEE Main, JEE Advanced and NEET page. The minimum is separate per exam page and cannot be met by counting subparts, duplicates or variants.
+- Research the maximum relevant PYQ pool before drafting; do not stop when 20 are found. Search official archives and final keys first, then several chapter-wise PYQ indexes, paper archives and available shift/session scans to discover additional non-duplicate questions. Verify every retained question against its original paper and answer key wherever available; inspect the actual page image and visual. Clearly distinguish official-paper verification from a third-party paper record when NTA/IIT has not published the full paper.
+- Build a compact source ledger in chapter resources: exam/year/paper/date/shift/question number, official paper URL, answer-key source and a short topic/skill label. Mark unverified leads separately.
+- Classify every item accurately: **Verified PYQ**, **Adapted PYQ** (materially altered), **Original practice — not a PYQ**, or **Probable** only when the source basis is recorded. Never invent provenance.
+- After exhausting the PYQ search, inspect pre-made sample papers, mocks and publisher question collections (PW, Next Toppers, Cengage, Arihant and other credible publishers) to fill any remaining places. Record the title/edition/year/URL and label these items Sample paper practice or Publisher practice, never PYQ.
+- Only when the PYQ pool and sample-paper pool have both been searched and still leave a shortfall may original questions be authored. These must match real JEE/NEET difficulty: multi-step, non-routine, concept-combining, parameter-sensitive, graph/diagram-driven or optimisation-heavy. Never fill the quota with easy 2-mark board-level questions or routine one-step substitutions. Document the sources searched and the remaining original items.
+- Audit syllabus coverage by skill and question family. Preserve authentic PYQs, remove duplicates and number-swapped clones, and record genuine coverage gaps rather than inventing filler.
+- Match response formats to the paper. For JEE Main, distinguish single-correct MCQs from numerical-answer questions. For JEE Advanced, preserve the actual year's single/multiple-correct, numerical, matching and shared-stem formats. Do not convert a numeric response into an MCQ just because the Quiz component expects options.
+- Use native Starlight Quiz for supported choice-based items. Use a concise Markdown question with a collapsible worked answer for numeric/shared-stem or unsupported formats. Do not build a parallel quiz interface or fake options.
+- Provide an independently checked worked explanation for every item. For multiple-correct, explain each correct/incorrect statement; for numerical items, show the calculation to the accepted response.
+- Never ignore a suitable question because it has a graph/diagram. Audit all official papers and sample papers for visual questions, preserve their meaningful data and labels, and redraw in a faithful, accessible palette-aware SVG where necessary. Use ThemeSvg. Label independently created visuals Original practice and do not present them as source figures.
+- In chapter resources, report the actual verified-PYQ / adapted-PYQ / sample-paper / publisher-practice / original-practice split, sources searched, actual syllabus source and any gaps. Verify that the page contains at least 20 distinct counted questions.
+- Keep NEET content confined to Physics, Chemistry and Biology as present in the current NEET syllabus; never add NEET Maths or JEE Biology.
 
 ## 9. Final audit, publication and PR
 
-Check source alignment, coverage matrix, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the minimum counts mechanically and by manual review. Before publishing a new chapter or a substantial chapter update, add its chapter-only announcement and verify the PWA notification manifest according to [Publication and notification channels](07-validation-and-release.md#publication-and-notification-channels). Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, notification changes, verification gaps and actual check results. Never merge unless the maintainer asks.
+Check source alignment, syllabus coverage, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Before publishing a new chapter or a substantial chapter update, add its chapter-only announcement and verify the PWA notification manifest according to [Publication and notification channels](07-validation-and-release.md#publication-and-notification-channels). Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, notification changes, verification gaps and actual check results. Never merge unless the maintainer asks.

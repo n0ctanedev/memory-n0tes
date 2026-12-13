@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">Semicircular weight function for the JEE Advanced 2024 shared integral</title>
+  <desc id="desc">The graph of g of x equals the square root of pi x over two minus x squared is the upper semicircle of radius pi over four, centred at x equals pi over four. Its area is shaded and the vertical symmetry axis is marked.</desc>
+  <rect width="760" height="430" rx="18" fill="var(--n0ct-base)"/>
+  <g stroke="var(--n0ct-border)" stroke-width="1">
+    <path d="M100 70H665M100 130H665M100 190H665M100 250H665M100 310H665"/>
+    <path d="M100 55V335M220 55V335M340 55V335M460 55V335M580 55V335"/>
+  </g>
+  <g stroke="var(--n0ct-text-primary)" stroke-width="2.5" fill="none">
+    <path d="M70 310H690M100 350V45"/>
+    <path d="M682 303l10 7-10 7M93 53l7-10 7 10"/>
+  </g>
+  <!-- Baseline x=0..pi/2; semicircle radius pi/4, with vertical scale chosen for legibility. -->
+  <path d="M100 310 A240 240 0 0 1 580 310 Z" fill="var(--n0ct-primary)" opacity=".2"/>
+  <path d="M100 310 A240 240 0 0 1 580 310" stroke="var(--n0ct-primary)" stroke-width="5" fill="none"/>
+  <path d="M340 310V70" stroke="var(--n0ct-warning)" stroke-width="2.5" stroke-dasharray="8 7"/>
+  <path d="M340 70H580" stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
+    <text x="100" y="340" text-anchor="middle">0</text>
+    <text x="340" y="340" text-anchor="middle">π/4</text>
+    <text x="580" y="340" text-anchor="middle">π/2</text>
+    <text x="700" y="316">x</text>
+    <text x="115" y="50">g(x)</text>
+    <text x="353" y="62" fill="var(--n0ct-warning)">axis of symmetry</text>
+    <text x="353" y="95" fill="var(--n0ct-text-muted)">radius π/4</text>
+    <text x="342" y="285" text-anchor="middle" fill="var(--n0ct-primary)" font-weight="700">g(x)</text>
+  </g>
+  <circle cx="340" cy="70" r="6" fill="var(--n0ct-warning)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
+  <text x="380" y="395" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="14">The integrand also contains f(x) = sin²x; use f(x) + f(π/2 − x) = 1.</text>
+</svg>

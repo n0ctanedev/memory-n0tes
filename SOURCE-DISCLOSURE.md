@@ -24,6 +24,20 @@ These publishers/material collections may be evaluated for chapter-wise practice
 - **Usha Publications** — possible board-practice reference; verify an Odisha CHSE-specific edition before use.
 - **Lumineet** — chapter-wise JEE Main PYQ archive used as a question locator; verify each item against the original paper and official NTA answer key: https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-2/q12
 
+## Entrance-paper discovery and question locators
+
+These archives are used to discover question identities, locate paper scans and cross-check topic/answer details. They are not treated as official exam authorities; authenticate a PYQ against the original paper and NTA/JEE Advanced final key wherever available.
+
+- **Lumineet / LumiPrep** — chapter-wise JEE Main question locators with paper/session/shift identifiers and NTA final-key references: https://www.lumineet.com/past-papers/jee-main/ and https://www.lumiprep.com/past-papers/jee-main/
+- **FIITJEE** — archived JEE Main paper/solution PDFs used as discovery and working references: https://cms.fiitjee.com/Resources/DownloadCentre/
+- **PrepWiser** — JEE Main session-wise question-paper PDFs and question numbering cross-checks: https://prepwiser.in/pyq-pdfs/jee-main/
+- **Jarvis OS** — JEE Main session-wise question locators and question-number cross-checks: https://www.jarvisos.net/jee-main/
+- **Aakash Institute** — archived JEE Main question papers and solution PDFs: https://www.aakash.ac.in/
+- **Dronacharya** — JEE Advanced topic-wise PYQ locators and solution cross-checks: https://dronacharya.ai/exams/jee-advanced/
+- **JEE Visionary** — session-wise question discovery and worked-solution cross-checks: https://jeevisionary.in/previous-year-papers/jee-main/
+
+- **ExamArc / JEE Arc** — chapter-wise JEE Main question and paper records with worked-solution locators; used as third-party discovery/cross-check material, not as a substitute for inspecting original NTA papers and final keys: https://examarc.in/jee-main/topics/integral-calculus
+
 ## Educators and revision-video references
 
 Hindi revision videos may be selected from established educators/channels after checking the actual video's language, teacher, chapter coverage and relevance.

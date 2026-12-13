@@ -1,21 +1,23 @@
 ---
 title: "Applications of Derivatives — JEE Advanced"
-description: "Twenty-one JEE Advanced PYQ and practice problems spanning monotonicity, extrema, Rolle's theorem, MVT, tangents, normals, optimisation and derivative graphs."
+description: "20 JEE Advanced paper questions on derivatives, extrema, optimisation and graph behaviour."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import aodRepeatedRootGraph from './assets/fprime-touch-and-cross.svg?raw';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import aodAdvCircleSvg from './assets/aod-adv-2021-circle-region.svg?raw';
+import aodAdvEllipseSvg from './assets/aod-adv-2019-ellipse-sequence.svg?raw';
+import aodAdvPiecewiseDerivativeSvg from './assets/aod-adv-2019-piecewise-derivative.svg?raw';
+import advancedConicTangentsSvg from './assets/advanced-conic-tangents.svg?raw';
 
 # Applications of Derivatives — JEE Advanced
 
-Ten paper-identified previous-year problems are followed by eleven harder syllabus-aligned practice problems. A graph-reading multiple-correct item tests a repeated zero of the derivative without a sign change. Multiple-correct questions retain multiple keyed options. Read every worked solution after attempting the item.
+20 distinct paper questions/stems. The adapted 2017 item remains explicitly labelled as adapted; all other additions are paper-located PYQs. Graphs and geometry use faithful SVG redraws.
 
-## A · Previous-year questions
+## Verified previous-year questions
 
 <Quiz id="math-aod-jee-advanced-2026-p1-q1" title="JEE Advanced 2026 · Paper 1 · Q1">
 **Verified PYQ · JEE Advanced 2026 · Paper 1 · Q1**
@@ -46,6 +48,39 @@ $
 $
 
 Thus $f'$ increases on $(0,1)$ and decreases on $(1,\infty)$, so its global maximum occurs at $x=1$. Since $f'(1)=0$, we have $f'(x)\le0$ for all $x>0$, with equality only at $1$. The derivative does not change sign, so $f$ is strictly decreasing and has no local extremum.
+</Quiz>
+
+<Quiz id="math-aod-adv-pyq-2026-p1-q2-conic-tangents" title="JEE Advanced 2026 · Paper 1 · Q2">
+**Verified PYQ · JEE Advanced 2026 · Paper 1 · Q2 · Geometry with tangents**
+
+Let $P$ lie on the parabola $y=x^2$, $Q$ lie in the first quadrant on the circle $x^2+y^2=2$, and $R$ lie in the first quadrant on the ellipse $x^2+4y^2=8$. The tangents at $P,Q,R$ have slopes $4,-1,-1/2$, respectively. Find the radius of the circumcircle of $\triangle PQR$.
+
+<figure>
+  <ThemeSvg svg={advancedConicTangentsSvg} />
+  <figcaption>The conics and the three tangent-defined points are shown; the tangent slopes determine the coordinates.</figcaption>
+</figure>
+
+- [ ] $\sqrt{10}$
+- [ ] $\sqrt5$
+- [x] $\sqrt{\frac52}$
+- [ ] $2\sqrt5$
+
+---
+
+For the parabola, $dy/dx=2x=4$, so $P=(2,4)$.
+
+For the circle, implicit differentiation gives $dy/dx=-x/y=-1$. In the first quadrant this gives $Q=(1,1)$.
+
+For the ellipse, $dy/dx=-x/(4y)=-1/2$, so $x=2y$. Substitution into $x^2+4y^2=8$ gives $R=(2,1)$.
+
+Thus $PR=3$, $QR=1$, and $PR\perp QR$. The triangle is right-angled at $R$, so its circumradius is half the hypotenuse:
+$
+\begin{aligned}
+R_c&=\frac12\sqrt{PR^2+QR^2}
+&=\frac12\sqrt{10}
+&=\boxed{\sqrt{\frac52}}.
+\end{aligned}
+$
 </Quiz>
 
 <Quiz id="math-aod-jee-advanced-2025-p1-q3" title="JEE Advanced 2025 · Paper 1 · Q3">
@@ -339,295 +374,412 @@ $
 Thus $f'$ is strictly decreasing on $(0,\infty)$. Also $f'(1)=1>0$ and $f'(e)=1/e-1<0$, so by continuity it has exactly one zero in $(1,e)$.
 </Quiz>
 
-## B · Advanced practice
 
-<Quiz id="math-aod-jee-advanced-practice-q21-repeated-root-graph" title="Practice · A repeated zero on the derivative graph">
-**Original graphical practice — not a PYQ.**
 
-The curve shown is $y=f'(x)$. Select all correct statements about $f$.
+## Additional verified previous-year questions
 
-<figure>
-  <ThemeSvg svg={aodRepeatedRootGraph} />
-  <figcaption>Illustrative graph of the derivative; note the touch at $x=0$ and the crossing at $x=2$.</figcaption>
-</figure>
+<Quiz id="math-aod-adv-2023-p2-q6" title="JEE Advanced 2023 · Paper 2 · Q6">
+**Verified PYQ · multiple-correct · floor function, continuity and differentiability**
 
-- [ ] $f$ has a local maximum at $x=0$.
-- [x] $f$ is decreasing on both $(-\infty,0)$ and $(0,2)$.
-- [x] $f$ has a local minimum at $x=2$.
-- [ ] $f$ is increasing on $(-\infty,2)$.
+Let $f:(0,1)\to\mathbb R$ be
+$
+f(x)=[4x]\left(x-\frac14\right)^2\left(x-\frac12\right),
+$
+where $[\,\cdot\,]$ is the greatest-integer function. Which statements are true?
+
+A. $f$ is discontinuous at exactly one point in $(0,1)$.
+
+B. There is exactly one point where $f$ is continuous but not differentiable.
+
+C. $f$ is not differentiable at more than three points.
+
+D. The minimum value of $f$ is $-1/512$.
+
+- [x] A
+- [x] B
+- [ ] C
+- [ ] D
 
 ---
 
-The derivative stays negative on both sides of $x=0$, so touching zero there does not change the monotonicity and gives no local extremum. At $x=2$, $f'$ changes from negative to positive, so $f$ has a local minimum. The point $x=0$ is stationary but is not a local maximum or minimum.
+The jump of $[4x]$ at $x=3/4$ is not cancelled, so this is the only discontinuity. At $x=1/4$, the squared factor cancels the jump smoothly. At $x=1/2$, the left and right derivatives differ, giving exactly one continuous non-differentiable point. Between $1/4$ and $1/2$, minimise $(x-1/4)^2(x-1/2)$: its stationary point is $x=5/12$ and
+$
+f(5/12)=\frac1{36}\left(-\frac1{12}\right)=\boxed{-\frac1{432}},
+$
+so D is false. Answer: $\boxed{A,B}$.
 </Quiz>
 
+<Quiz id="math-aod-adv-2022-p2-q10" title="JEE Advanced 2022 · Paper 2 · Q10">
+**Verified PYQ · multiple-correct · parameterised global extrema**
 
+Let
+$
+\begin{gathered}
+\alpha=\sum_{k=1}^{\infty}\sin^{2k}\left(\frac\pi6\right),\\
+\qquad\\
+g(x)=2^{\alpha x}+2^{\alpha(1-x)},\quad 0\le x\le1.
+\end{gathered}
+$
+Which statements are true?
 
-<Quiz id="math-aod-jee-advanced-practice-q11" title="Practice · Tangent and normal to an implicit curve">
-**Probable · Tangent and normal**
+A. The minimum value is $2^{7/6}$.
 
-For the curve $x^2+xy+y^2=7$, find the slope of the normal at $(1,2)$.
+B. The maximum value is $1+2^{1/3}$.
 
-- [ ] $-4/5$
-- [x] $5/4$
-- [ ] $-5/4$
-- [ ] $4/5$
+C. The maximum is attained at more than one point.
+
+D. The minimum is attained at more than one point.
+
+- [x] A
+- [x] B
+- [x] C
+- [ ] D
 
 ---
 
-Differentiate implicitly:
-
+Since $\alpha=\sum(1/4)^k=1/3$,
 $
-2x+y+x\frac{dy}{dx}+2y\frac{dy}{dx}=0.
+g'(x)=\frac{\ln2}{3}\left(2^{x/3}-2^{(1-x)/3}\right).
 $
-
-At $(1,2)$,
-
-$
-\frac{dy}{dx}=-\frac{2x+y}{x+2y}=-\frac45.
-$
-
-The normal is perpendicular to the tangent, so its slope is
-
-$
-\boxed{\frac54}.
-$
+The unique stationary point $x=1/2$ is the minimum, with value $2^{7/6}$. Convexity places the maximum at both endpoints, where the value is $1+2^{1/3}$. Hence $\boxed{A,B,C}$.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q12" title="Practice · Rolle's theorem">
-**Probable · Rolle's theorem**
+<details class="entrance-question">
+<summary>JEE Advanced 2021 · Paper 2 · Q7–Q8 · shared circle-region stem</summary>
 
-Let $f(x)=x^3-3x$ on $[-\sqrt3,\sqrt3]$. Which values of $c$ satisfy the conclusion of Rolle's theorem?
+**Verified PYQ · two numerical subparts, one counted stem · geometry/optimisation**
 
-- [ ] $c=0$ only
-- [ ] $c=\pm\sqrt3$
-- [x] $c=-1$ and $c=1$
-- [ ] No such value exists
+Let
+$
+R=\{(x,y)\in\mathbb R^2:x\ge0,\ y^2\le4-x\}.
+$
+Among all circles contained in $R$ whose centres lie on the $x$-axis, let $C$ be the circle with greatest radius. If $(\alpha,\beta)$ is a point where $C$ meets $y^2=4-x$, find the radius of $C$ and $\alpha$.
+
+<figure><ThemeSvg svg={aodAdvCircleSvg} /><figcaption>Largest admissible circle tangent to the vertical boundary and to the parabolic arc.</figcaption></figure>
+
+Let the centre be $(h,0)$. The largest circle with this centre has radius $h$, due to the boundary $x=0$. Tangency with the parabola gives
+$
+\begin{gathered}
+(x-h)^2+(4-x)=h^2\\
+\Rightarrow x^2-(2h+1)x+4=0.
+\end{gathered}
+$
+At tangency the discriminant vanishes: $(2h+1)^2=16$, so $h=3/2$. The double root is $x=2$, hence $\alpha=2$.
+
+**Q7.** Radius: $\boxed{3/2}$.
+
+**Q8.** $\boxed{\alpha=2}$.
+
+</details>
+
+<Quiz id="math-aod-adv-2019-p2-q5" title="JEE Advanced 2019 · Paper 2 · Q5">
+**Verified PYQ · multiple-correct · oscillatory extrema**
+
+Let
+$
+f(x)=\frac{\sin\pi x}{x^2},\quad x>0,
+$
+and let $x_1<x_2<\cdots$ be all local maxima and $y_1<y_2<\cdots$ all local minima. Which statements are true?
+
+A. $x_1<y_1$.
+
+B. $|x_n-y_n|>1$ for every $n$.
+
+C. $x_n\in(2n,2n+\tfrac12)$ for every $n$.
+
+D. $x_{n+1}-x_n>2$ for every $n$.
+
+- [ ] A
+- [x] B
+- [x] C
+- [x] D
 
 ---
 
-The function is continuous on the closed interval, differentiable inside it, and
-
+Differentiating gives
 $
-f(-\sqrt3)=f(\sqrt3)=0.
+f'(x)=\frac{\pi x\cos\pi x-2\sin\pi x}{x^3}.
 $
-
-Rolle's theorem guarantees at least one point with $f'(c)=0$. Here
-
-$
-f'(x)=3x^2-3=3(x-1)(x+1),
-$
-
-so the two values are $c=-1$ and $c=1$.
+Stationary points satisfy $\tan\pi x=\pi x/2$ (the zeros of $\cos\pi x$ do not change the sign of $f'$). Comparing the successive intersections of $y=\tan\pi x$ and $y=\pi x/2$ places the maxima in $(2n,2n+1/2)$ and minima between successive maxima with the stated separation. The verified answer is $\boxed{B,C,D}$.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q13" title="Practice · Lagrange mean value theorem">
-**Probable · Lagrange mean value theorem**
+<Quiz id="math-aod-adv-2019-p1-q4" title="JEE Advanced 2019 · Paper 1 · Q4">
+**Verified PYQ · multiple-correct · piecewise function and derivative graph**
 
-For $f(x)=\ln x$ on $[1,e^2]$, find the point $c$ guaranteed by the Lagrange mean value theorem.
+Let $f:\mathbb R\to\mathbb R$ be
+$
+f(x)=
+\begin{cases}
+(x+1)^5-2x,&x<0,\\
+x^2-x+1,&0\le x<1,\\
+\frac23x^3-4x^2+7x-\frac83,&1\le x<3,\\
+(x-2)\ln(x-2)-x+\frac{10}{3},&x\ge3.
+\end{cases}
+$
+Which statements are correct?
 
-- [ ] $c=1$
-- [ ] $c=e$
-- [x] $c=\dfrac{e^2-1}{2}$
-- [ ] $c=\dfrac{2}{e^2-1}$
+A. $f'$ has a local maximum at $x=1$.
+
+B. $f$ is onto.
+
+C. $f$ is increasing on $(-\infty,0)$.
+
+D. $f'$ is not differentiable at $x=1$.
+
+<figure><ThemeSvg svg={aodAdvPiecewiseDerivativeSvg} /><figcaption>Derivative branches on $[0,3]$ around the local maximum at $x=1$.</figcaption></figure>
+
+- [x] A
+- [x] B
+- [ ] C
+- [x] D
 
 ---
 
-The theorem gives
+For $x<0$, $f'(x)=5(x+1)^4-2$, which changes sign, so $f$ is not increasing there. The negative branch covers $(-\infty,1)$; the $x\ge3$ branch covers $[1/3,\infty)$, so the full range is $\mathbb R$. On $[0,1)$, $f'=2x-1$; on $[1,3)$, $f'=2x^2-8x+7$. Both meet at $f'(1)=1$, but their slopes are $2$ and $-4$. Thus $f'$ has a local maximum and is not differentiable at $1$. Answer: $\boxed{A,B,D}$.
+</Quiz>
 
+<Quiz id="math-aod-adv-2018-p1-q4" title="JEE Advanced 2018 · Paper 1 · Q4">
+**Verified PYQ · multiple-correct · bounded function and mean value theorem**
+
+For every twice-differentiable $f:\mathbb R\to[-2,2]$ with
+$
+f(0)^2+f'(0)^2=85,
+$
+which statements are true?
+
+A. There exists an open interval on which $f$ is one-one.
+
+B. There exists $x_0\in(-4,0)$ such that $|f'(x_0)|\le1$.
+
+C. $\lim_{x\to\infty}f(x)=1$.
+
+D. There exists $\alpha\in(-4,4)$ such that $f(\alpha)+f''(\alpha)=0$ and $f'(\alpha)\ne0$.
+
+- [x] A
+- [x] B
+- [ ] C
+- [x] D
+
+---
+
+Since $|f(0)|\le2$, the equation gives $|f'(0)|\ge9$. Continuity of $f'$ makes it nonzero on a neighbourhood of zero, so A holds. By the mean value theorem on $[-4,0]$, some $x_0$ has $|f'(x_0)|=|f(0)-f(-4)|/4\le1$, proving B. C is false, for example $f(x)=2\sin(\sqrt{85}x/2)$.
+
+Apply the same mean-value argument on $[0,4]$. There are points $x_0<0<x_1$ where $|f'|\le1$. For $g(x)=f(x)^2+f'(x)^2$, $g(x_0),g(x_1)\le5$ but $g(0)=85$. Its maximum on $[x_0,x_1]$ occurs at an interior $\alpha$, where
+$
+g'(\alpha)=2f'(\alpha)(f(\alpha)+f''(\alpha))=0.
+$
+Since $|f(\alpha)|\le2$ and $g(\alpha)\ge85$, $f'(\alpha)\ne0$, hence $f(\alpha)+f''(\alpha)=0$. Answer $\boxed{A,B,D}$.
+</Quiz>
+
+<Quiz id="math-aod-adv-2020-p1-q2" title="JEE Advanced 2020 · Paper 1 · Q2">
+**Verified PYQ · single-correct · monotonicity and range**
+
+For $f:\mathbb R\to\mathbb R$ defined by
+$
+f(x)=|x|(x-\sin x),
+$
+which statement is true?
+
+- [ ] A. One-one but not onto.
+- [ ] B. Onto but not one-one.
+- [x] C. Both one-one and onto.
+- [ ] D. Neither one-one nor onto.
+
+---
+
+The function is continuous and odd. For $x>0$,
+$
+f'(x)=(x-\sin x)+x(1-\cos x)>0.
+$
+For $x<0$, odd symmetry gives the same positive monotonicity. Thus $f$ is strictly increasing. Also $f(x)\to\infty$ as $x\to\infty$ and $f(x)\to-\infty$ as $x\to-\infty$, so its range is $\mathbb R$. Therefore $f$ is bijective: $\boxed C$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2020 · Paper 1 · Q17 · minimum distinct-root count</summary>
+
+**Verified PYQ · minimum over a polynomial family**
+
+Let $m_g$ denote the number of distinct real roots of a real polynomial $g$. Consider
+$
+S=\{(x^2-1)^2(a_0+a_1x+a_2x^2+a_3x^3):a_i\in\mathbb R\}.
+$
+Find the minimum possible value of $m_{f'}+m_{f''}$ for $f\in S$.
+
+Write $f(x)=(x^2-1)^2p(x)$. Both $x=1$ and $x=-1$ are double roots of $f$, so they are roots of $f'$. Rolle's theorem gives at least one more root of $f'$ in $(-1,1)$: $m_{f'}\ge3$. Applying Rolle between these three ordered roots gives at least two distinct roots of $f''$: $m_{f''}\ge2$. Equality is attained by $p(x)=1$, where $f=(x^2-1)^2$, $f'=4x(x^2-1)$ has three distinct roots and $f''=12x^2-4$ has two. Thus
+$
+\boxed{\min(m_{f'}+m_{f''})=5}.
+$
+</details>
+
+<Quiz id="math-aod-adv-2019-p1-q9-ellipse-sequence" title="JEE Advanced 2019 · Paper 1 · Q9">
+**Verified PYQ · multiple correct · ellipse/rectangle sequence and optimisation** ([official Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf))
+
+Start with
+$
+E_1:\frac{x^2}{9}+\frac{y^2}{4}=1.
+$
+Let $R_1$ be the largest-area axis-parallel rectangle in $E_1$. Recursively, $E_n$ is the largest-area ellipse inscribed in $R_{n-1}$, and $R_n$ is the largest-area axis-parallel rectangle inscribed in $E_n$. Which statements are correct?
+
+A. The eccentricities of $E_{18}$ and $E_{19}$ are not equal.
+
+B. $\sum_{n=1}^{N}\operatorname{Area}(R_n)<24$ for every positive integer $N$.
+
+C. The length of the latus rectum of $E_9$ is $1/6$.
+
+D. The distance of a focus from the centre in $E_9$ is $\sqrt5/32$.
+
+<figure><ThemeSvg svg={aodAdvEllipseSvg} /><figcaption>Nested ellipse/rectangle construction; each ellipse's semiaxes shrink by $1/\sqrt2$ per step.</figcaption></figure>
+
+- [ ] A
+- [x] B
+- [x] C
+- [ ] D
+
+---
+
+For an ellipse with semiaxes $a,b$, an axis-parallel rectangle with one vertex $(a\cos\theta,b\sin\theta)$ has area
+$
+A_R=4ab\sin\theta\cos\theta=2ab\sin2\theta.
+$
+The maximum occurs at $\theta=\pi/4$. The rectangle's half-width and half-height become the next ellipse's semiaxes, so
+$
+\begin{gathered}
+a_n=\frac3{(\sqrt2)^{n-1}},\qquad\\
+b_n=\frac2{(\sqrt2)^{n-1}}.
+\end{gathered}
+$
+Their ratio is constant, so all ellipses have the same eccentricity: A is false.
+
+For $E_9$, $a_9=3/16$ and $b_9=1/8$. Thus the focus distance is
+$
+c_9=\sqrt{a_9^2-b_9^2}=\frac{\sqrt5}{16},
+$
+not $\sqrt5/32$. Its latus rectum is
 $
 \begin{aligned}
-&f'(c)=\frac{f(e^2)-f(1)}{e^2-1} \\
-&=\frac{2}{e^2-1}.
+\frac{2b_9^2}{a_9}\\
+&=\frac{2(1/8)^2}{3/16}\\
+&=\frac16,
 \end{aligned}
 $
+so C is true. Statement D is false because the focus distance is $\sqrt5/16$, not $\sqrt5/32$.
 
-Since $f'(c)=1/c$,
-
-$
-\boxed{c=\frac{e^2-1}{2}}.
-$
-
-This value lies strictly between $1$ and $e^2$.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q14" title="Practice · Parameter for global monotonicity">
-**Probable · Parameter and monotonicity**
-
-Find the condition on real $a,b$ for $f(x)=x^3+ax^2+bx$ to be increasing on all of $\mathbb R$.
-
-- [ ] $b\le a^2/3$
-- [x] $b\ge a^2/3$
-- [ ] $b>a^2$
-- [ ] $b$ must be positive and $a=0$
-
----
-
-$
-f'(x)=3x^2+2ax+b.
-$
-
-For this quadratic to be non-negative for every real $x$, its discriminant must be non-positive:
-
+The maximum rectangle area is
 $
 \begin{aligned}
-&4a^2-12b\le0 \\
-&\quad\Longrightarrow\quad \\
-&\boxed{b\ge\frac{a^2}{3}}.
+\operatorname{Area}(R_n)
+&=4\left(\frac{a_n}{\sqrt2}\right)
+\left(\frac{b_n}{\sqrt2}\right)\\
+&=\frac{12}{2^{n-1}}.
 \end{aligned}
 $
-
-The leading coefficient is positive, so this condition is also sufficient.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q15" title="Practice · Global minimum on positive domain">
-**Probable · Monotonicity and absolute minimum**
-
-For $x>0$, the function $f(x)=x+\dfrac1x+\ln x$ has its global minimum at which point?
-
-- [ ] $x=1$
-- [x] $x=\dfrac{\sqrt5-1}{2}$
-- [ ] $x=\dfrac{\sqrt5+1}{2}$
-- [ ] It has no minimum.
-
----
-
+Therefore
 $
 \begin{aligned}
-&f'(x)=1-\frac1{x^2}+\frac1x \\
-&=\frac{x^2+x-1}{x^2}.
+\sum_{n=1}^{N}\operatorname{Area}(R_n)
+&=12\sum_{k=0}^{N-1}\left(\frac12\right)^k\\
+&=24\left(1-2^{-N}\right)<24.
 \end{aligned}
 $
-
-The only positive root is $x=(\sqrt5-1)/2$. Since the numerator is negative before this root and positive after it, $f$ decreases and then increases. Also $f(x)\to\infty$ at both ends of the positive domain, so this is the global minimum.
+Hence B and C are true; the correct response is $\boxed{B,C}$.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q16" title="Practice · Absolute extrema of a quartic">
-**Probable · Absolute maximum and minimum**
 
-Find the absolute maximum value of $f(x)=x^4-4x^3+4x^2$ on $[-1,3]$.
+<Quiz id="math-aod-adv-2014-p1-q41-accumulated-integral" title="JEE Advanced 2014 · Paper 1 · Q41">
+**Verified PYQ · multiple correct · integral-defined function and differentiability** ([official-paper solution scan](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2014/papers/JEE-Advanced-2014-Solution-Paper-1-Code-8.pdf#page=37))
 
-- [ ] $0$
-- [ ] $1$
-- [x] $9$
-- [ ] $16$
+Let $f:[a,b]\to[1,\infty)$ be continuous and define $g:\mathbb R\to\mathbb R$ by
+$
+g(x)=
+\begin{cases}
+0,&x<a,\\\\
+\displaystyle\int_a^x f(t)\,dt,&a\le x\le b,\\\\
+\displaystyle\int_a^b f(t)\,dt,&x>b.
+\end{cases}
+$
+Which statements are correct?
+
+- [x] **A.** $g$ is continuous but not differentiable at $a$.
+- [ ] **B.** $g$ is differentiable on $\mathbb R$.
+- [x] **C.** $g$ is continuous but not differentiable at $b$.
+- [ ] **D.** $g$ is continuous and differentiable at either $a$ or $b$, but not both.
 
 ---
 
+The accumulated integral tends to zero as $x\to a^+$, so $g$ is continuous at $a$. At the endpoints the one-sided derivatives are
 $
-f'(x)=4x(x-1)(x-2).
+g'_-(a)=0,\quad g'_+(a)=f(a)>0,
 $
-
-The critical points in the interval are $0,1,2$. Compare the function at the critical points and endpoints:
-
+and
 $
-f(-1)=9,\quad f(0)=0,\quad f(1)=1,
+g'_-(b)=f(b)>0,\quad g'_+(b)=0.
 $
-
-$
-f(2)=0,\quad f(3)=9.
-$
-
-Hence
-
-$
-\boxed{f_{\max}=9}.
-$
+Thus $g$ is continuous everywhere, but fails to be differentiable at both endpoints. The correct options are $\boxed{A,C}$.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q17" title="Practice · Optimisation under a parabola">
-**Probable · Maximum-area rectangle**
+<Quiz id="math-aod-adv-2014-p1-q47-integral-symmetry" title="JEE Advanced 2014 · Paper 1 · Q47">
+**Verified PYQ · multiple correct · monotonicity and reciprocal symmetry** ([official-paper solution scan](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2014/papers/JEE-Advanced-2014-Solution-Paper-1-Code-8.pdf#page=45))
 
-A rectangle is symmetric about the $y$-axis, has its base on the $x$-axis and its upper vertices on $y=12-x^2$. Find its maximum area.
+For $x>0$, define
+$
+f(x)=\int_{1/x}^{x}e^{-(t+1/t)}\frac{dt}{t}.
+$
+Which statements are correct?
 
-- [ ] $16$
-- [ ] $24$
-- [x] $32$
-- [ ] $36$
+- [x] **A.** $f$ is monotonically increasing on $[1,\infty)$.
+- [ ] **B.** $f$ is monotonically decreasing on $(0,1)$.
+- [x] **C.** $f(x)+f(1/x)=0$ for all $x>0$.
+- [x] **D.** $f(2^x)$ is an odd function of $x$ on $\mathbb R$.
 
 ---
 
-Let the upper-right vertex be $(x,12-x^2)$, with $0\le x\le\sqrt{12}$. The rectangle's width is $2x$ and its height is $12-x^2$.
-
+By the Leibniz rule,
 $
-A(x)=2x(12-x^2)=24x-2x^3.
+\begin{gathered}
+f'(x)=\frac{2e^{-(x+1/x)}}{x}>0\\
+\qquad(x>0),
+\end{gathered}
 $
-
+so A is true and B false. Swapping the limits gives
 $
-\begin{aligned}
-&A'(x)=24-6x^2=0 \\
-&\quad\Longrightarrow\quad x=2.
-\end{aligned}
+f(1/x)=-f(x),
 $
-
-Since $A''(x)=-12x<0$ for $x>0$, the maximum area is
-
+so C is true. Therefore
 $
-\boxed{A_{\max}=4(12-4)=32}.
+f(2^{-x})=-f(2^x),
 $
+and D is true. The correct options are $\boxed{A,C,D}$.
 </Quiz>
 
-<Quiz id="math-aod-jee-advanced-practice-q18" title="Practice · Local extrema of a non-smooth function">
-**Probable · First derivative and corner points**
+<Quiz id="math-aod-adv-2012-p2-q54-integral-defined-extrema" title="JEE Advanced 2012 · Paper 2 · Q54">
+**Verified PYQ · multiple correct · integral-defined function and extrema** ([official Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf))
 
-How many local extrema does $f(x)=|x^2-1|$ have on $\mathbb R$?
+For $x>0$, let
+$
+f(x)=\int_0^x e^{t^2}(t-2)(t-3)\,dt.
+$
+Which statements are correct?
 
-- [ ] $0$
-- [ ] $1$
-- [x] $3$
-- [ ] $4$
+- [x] **A.** $f$ has a local maximum at $x=2$.
+- [x] **B.** $f$ is decreasing on $(2,3)$.
+- [x] **C.** There exists $c>0$ such that $f''(c)=0$.
+- [x] **D.** $f$ has a local minimum at $x=3$.
 
 ---
 
-For $|x|>1$, $f=x^2-1$; for $|x|<1$, $f=1-x^2$. The function has local maxima at $x=0$ (value $1$) and local minima at $x=\pm1$ (value $0$). Thus it has three local extrema in total.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q19" title="Practice · Number of real roots">
-**Probable · Roots from monotonicity and extrema**
-
-How many distinct real roots does $x^3-3x+1=0$ have?
-
-- [ ] $1$
-- [ ] $2$
-- [x] $3$
-- [ ] $0$
-
----
-
-Let $f(x)=x^3-3x+1$. Then $f'(x)=3(x^2-1)$, so the function increases on $(-\infty,-1)$, decreases on $(-1,1)$ and increases on $(1,\infty)$.
-
+By the fundamental theorem,
 $
-f(-1)=3>0,\qquad f(1)=-1<0.
+f'(x)=e^{x^2}(x-2)(x-3).
 $
+Its sign is positive on $(0,2)$, negative on $(2,3)$ and positive on $(3,\infty)$. Hence $x=2$ is a local maximum, $f$ decreases on $(2,3)$ and $x=3$ is a local minimum.
 
-Also $f(x)\to-\infty$ as $x\to-\infty$ and $f(x)\to\infty$ as $x\to\infty$. Each monotonic branch therefore contributes one root: there are exactly three distinct real roots.
-</Quiz>
-
-<Quiz id="math-aod-jee-advanced-practice-q20" title="Practice · Mean value theorem inequality">
-**Probable · MVT application**
-
-For real $a<b$, which inequality is always true?
-
-- [ ] $|\sin b-\sin a|>|b-a|$
-- [x] $|\sin b-\sin a|\le|b-a|$
-- [ ] $\sin b-\sin a=b-a$
-- [ ] $|\sin b-\sin a|\le1$ only when $b-a\le1$
-
----
-
-Apply the Lagrange mean value theorem to $f(x)=\sin x$ on $[a,b]$. There exists $c\in(a,b)$ such that
-
+Also,
 $
-\sin b-\sin a=(b-a)\cos c.
+f''(x)=e^{x^2}\left(2x(x-2)(x-3)+2x-5\right).
 $
-
-Since $|\cos c|\le1$,
-
-$
-\boxed{|\sin b-\sin a|\le|b-a|}.
-$
+The bracket is $-5$ at $x=0$ and $1$ at $x=1$, so continuity guarantees a zero in $(0,1)$. Thus C is true and all four statements are correct: $\boxed{A,B,C,D}$.
 </Quiz>
 
 <QuizResults />
 
-- [Official JEE Advanced question papers and answer keys](https://jeeadv.ac.in/archive.html)
+This bank contains 23 distinct question stems: 22 verified PYQs and one explicitly labelled Adapted PYQ (2017 Paper 1 Q52). Added integral-defined function PYQs from 2012 Paper 2 Q54 and 2014 Paper 1 Q41/Q47.

@@ -1,6 +1,6 @@
 ---
 title: "Integrals — Resources"
-description: "Official CHSE scope, Odisha workbook reference, JEE syllabus and verified entrance-paper records for Integrals."
+description: "CHSE scope, official NTA and JEE Advanced syllabus/papers, authenticated PYQ locators and curated question-bank provenance."
 sidebar:
   label: "Resources"
   order: 7
@@ -10,43 +10,92 @@ sidebar:
 
 ## CHSE Odisha syllabus and practice sources
 
-- [CHSE Mathematics syllabus (2023–24, rationalised)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — the Council's currently listed Class XII Mathematics syllabus. The Integrals unit specifies substitution, partial fractions, integration by parts, ten standard integral families, the Fundamental Theorem of Calculus (without proof), and basic definite-integral properties/evaluation.
-- [CHSE syllabus directory](https://chseodisha.nic.in/syllabus/) — check for later amendments. The Mathematics entry is still labelled **MATHEMATICS (RATIONALISED 2023)** in the directory checked for this refactor.
-- [Sikhya Jyoti CHSE Question Papers](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official portal with Subject/Year filters. At the time of this refactor, the page exposed the filters but did not return a retrievable recent Mathematics paper in its indexed view.
-- [Government of Odisha Class XII (CHSE) Mathematics Workbook-cum-Question Bank](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 8, Integrals. This is a 2022 workbook designed around the earlier 2021–22 pattern and is not a current paper or an official answer key for a recent examination. It was used as a topic/question-form reference only; the student-facing problems in this bank are independently worded and are not reproduced workbook questions.
+- [CHSE Mathematics syllabus (2023–24, rationalised)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — the Council's currently listed Class XII Mathematics syllabus. The Integrals unit specifies substitution, partial fractions, integration by parts, standard integral families, the Fundamental Theorem of Calculus (without proof), and basic definite-integral properties/evaluation.
+- [CHSE syllabus directory](https://chseodisha.nic.in/syllabus/) — check for later amendments.
+- [Sikhya Jyoti CHSE Question Papers](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official portal with Subject/Year filters.
+- [Government of Odisha Class XII Mathematics Workbook-cum-Question Bank](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 8, Integrals. This 2022 workbook is a problem-pattern reference, not a current paper or recent official answer key.
 - [Odisha State Bureau of Textbook Preparation and Production](https://textbookbureau.odisha.gov.in/) — source for the Elements of Mathematics Class XII textbook.
 
-### Board-bank provenance
+The CHSE Board bank uses independently worded, syllabus-mapped questions and does not claim the workbook variants as PYQs or future-paper predictions.
 
-The Boards Questions page contains 30 independently worded **Practice** questions mapped to the current published CHSE syllabus and the topic/form coverage of the Government workbook. They are not claimed to be CHSE PYQs, predictions, or verbatim workbook problems. No recent CHSE Mathematics paper with an independently checkable paper/section/question locator was available through the official source portal during this refactor. The older 2014 model-QA paper set was not mixed into this current-pattern bank.
+## JEE Main — 23 distinct question entries
 
-## JEE Main
+The Main bank contains **23 distinct paper questions** and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
 
-- [NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) — official notices, syllabus, papers/keys where publicly provided.
-- [JEE Main syllabus PDF (2026)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/10/202510311323551056.pdf) — Integral Calculus scope includes antiderivatives, standard forms, substitution, parts, partial fractions, definite-integral properties/evaluation and areas under simple curves.
-- The current official JEE Main 2027 syllabus destination was linked from the NTA document area, but the 2027 document was not available for direct inspection when this chapter was prepared. Recheck NTA before any future syllabus-specific update.
+| Paper identity | Source / verification record |
+|---|---|
+| 2026 · 02 Apr · Shift 2 · Q17 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-02-shift-2/q17) |
+| 2026 · 02 Apr · Shift 2 · Q19 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-02-shift-2/q19) |
+| 2026 · 02 Apr · Shift 2 · Q24 · numerical | [Question locator and answer verification](https://dronacharya.ai/exams/jee-main/2026/2-april/shift-2/maths/q24) |
+| 2026 · 04 Apr · Shift 1 · Q17 | [Full-shift question and NTA final key](https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-1/q17) |
+| 2026 · 28 Jan · Shift 1 · Q66 · third-party paper record | [Maths paper archive](https://rankrizz.com/jee-main/2026/question-paper/28-jan-2026-shift-1/maths). NTA did not publicly release the full shift paper. |
+| 2026 · 24 Jan · Shift 2 · integral equation · third-party paper record | [Shift-wise paper/worked record](https://www.molsynapse.com/maths/jee-main/2026/24-jan-shift-2/); a canonical question number was not available. |
+| 2026 · 21 Jan · Shift 1 · Maths Q05 / paper Q55 · third-party paper record | [Shift-wise paper/worked record](https://www.molsynapse.com/maths/jee-main/2026/21-jan-shift-1/). |
+| 2025 · 08 Apr · Shift 2 · Q19 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-08-shift-2/q19) |
+| 2025 · 07 Apr · Shift 1 · Q18 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-1/q18) |
+| 2025 · 04 Apr · Shift 2 · Q18 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q18) |
+| 2025 · 03 Apr · Shift 2 · Q18 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-03-shift-2/q18) |
+| 2025 · 29 Jan · Shift 1 · paper Q59 / Maths Q09 · third-party scan | [Shift paper and question record](https://www.molsynapse.com/maths/jee-main/2025/29-jan-shift-1/). NTA did not publish this shift's full paper. |
+| 2025 · 28 Jan · Shift 1 · Q20 · third-party scan | [Question-level paper record](https://dronacharya.ai/exams/jee-main/2025/28-january/shift-1/maths/q20). |
+| 2024 · 06 Apr · Shift 2 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-06-shift-2/q25) |
+| 2024 · 05 Apr · Shift 1 · Q10 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-05-shift-1/q10) |
+| 2024 · 04 Apr · Shift 2 · Q64 | [Paper scan and key cross-check](https://srichaitanya.net/wp-content/uploads/2024/04/2024_Jee-Main_04-Apr-2024_Shift-02.pdf#page=22) |
+| 2024 · 01 Feb · Shift 1 · Q10 | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/feb-01-shift-1/q10) |
+| 2024 · 04 Apr · Shift 1 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-04-shift-1/q25) |
+| 2024 · 05 Apr · Shift 2 · Q25 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-05-shift-2/q25) |
+| 2024 · 31 Jan · Shift 1 · Q27 · numerical | [Question locator and NTA final-key record](https://www.lumiprep.com/past-papers/jee-main/2024/jan-31-shift-1/q27) |
+| 2023 · 13 Apr · Morning shift · Q32 · third-party record | [ExamArc question and worked record](https://jee.examarc.in/jee-main/q/let-for-x-in-mathbb-r-s-0-x-x-s-k-x-jee-main-2023-9fc3ad68) — numerical recurrence involving iterated integrals. |
+| 2023 · 11 Apr · Morning shift · Q31 · third-party record | [ExamArc question and worked record](https://jee.examarc.in/jee-main/q/for-let-alpha-m-n-int-limit-jee-main-2023-2ded4bc7) — parameter integral and integration-by-parts reduction. |
+| 2023 · 13 Apr · Evening shift · question number unconfirmed · third-party record | [ExamArc question and worked record](https://jee.examarc.in/jee-main/q/the-value-of-e-pi-over-4-int-l-1lgoxpnhf) — tangent-power integral; archive item ID is not used as an exam question number. |
 
-### JEE Main bank provenance
+These three older entries are explicitly third-party paper records. ExamArc supplies paper/session locators and worked records; the full original NTA shift PDFs were not independently inspected for these additions in this follow-up. They are therefore not described as separately official-paper-verified.
+NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
-All 20 JEE Main quiz items in this refactor are labelled **Original practice — not a PYQ**. The previously listed third-party 2026 questions did not have a sufficiently verified original-paper/official-final-key record to retain as authenticated PYQs. The new items test the current Integral Calculus syllabus and are independently worded.
+## JEE Advanced — 39 distinct question stems
 
-## JEE Advanced
+The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**. Shared stems with multiple subparts count once. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
 
-- [Official JEE Advanced question-paper archive](https://jeeadv.ac.in/archive.html) — official paper PDFs, including 2007 and 2012.
-- [Official JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) — Paper 1, Question 57, indefinite integral of $\sin^2x$ and statements about periodicity.
-- [Official JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) — Paper 2, Question 52, composition of a rational function and an indefinite integral.
-- [Official JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Paper 1, Question 48, the integral involving $\sec^2x/(\sec x+\tan x)^{9/2}$.
-- [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest published syllabus used as the reference for this refactor. The official 2027 syllabus page stated that the new syllabus was coming soon when checked; verify it again when IIT Delhi publishes it.
+| Official paper | Integral Calculus questions included |
+|---|---|
+| [2026 Paper 2](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) | Q4 — rational definite integral. |
+| [2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) | Q47 — variable-limit integral and Leibniz rule (**cross-topic: area-function condition**). |
+| [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q16 — reciprocal symmetry; Q46 — exponential derivative integral; Q55 — trigonometric definite integrals; Q56 — integral bounds from derivative inequalities. |
+| [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Q57 — definite integral of a second derivative; [Q57 scan and worked solution](https://cms.careerpoint.ac.in/pdf/que_1733399586.pdf#page=42). Q41 and Q47 from this paper are classified in the AOD bank because they test accumulated-area differentiability and integral-defined monotonicity/symmetry. |
+| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q13 — piecewise function and integral zero count; Q16–Q17 — shared weighted-integral stem; Q42 — cosecant-power substitution; Q44 — integral-defined function and FTC. |
+| [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit of a sum as a definite integral; [question-level record and answer B/D](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/). |
+| [2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf) | Q9 — parameter in a definite-integral equation. |
+| [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q3 — inverse-function integral identity; Q18 — Riemann sum. |
+| [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q3 — integral constraints and limits; Q11–Q12 — shared weighted-integral stem; Q19 — greatest-integer integral. |
+| [2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf) | Q12 — inequalities for definite integrals. |
+| [2020 Paper 2](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) | Q17 — integral-defined function and endpoint condition. |
+| [2019 Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf) | Q17 — exponential-symmetry definite integral. |
+| [2019 Paper 2](https://jeeadv.ac.in/past_qps/2019_2_English.pdf) | Q6 — limit of sums; Q13 — trigonometric-radical definite integral. |
+| [2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1.pdf) | Q11 — limit as a sum. |
+| [2018 Paper 2](https://jeeadv.ac.in/past_qps/2018_2.pdf) | Q7 — fractional-power definite integral. |
+| [2017 Paper 1](https://jeeadv.ac.in/past_qps/2017_1.pdf) | Q45 — limit of an integral-defined function. |
+| [2017 Paper 2](https://jeeadv.ac.in/archive.html) | Q50 — bounds for a sum of definite integrals; [parallel paper scan](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_278.pdf#page=26). |
+| [2016 Paper 1](https://jeeadv.ac.in/past_qps/2016_1.pdf) | Q52 — number of solutions of an integral equation. |
+| [2016 Paper 2](https://jeeadv.ac.in/past_qps/2016_2.pdf) | Q40 — symmetric-limit exponential-denominator integral. |
+| [2015 Paper 1](https://jeeadv.ac.in/past_qps/2015_1.pdf) | Q47 — Leibniz rule and a variable-limit integral; area-function condition is explicitly marked cross-topic. |
+| [2015 Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf) | Q16 — periodic integral ratio; Q46, Q55 and Q56 as above. |
 
-### JEE Advanced bank provenance
+| [2014 Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf) | Q42 and Q44. |
 
-Three items are retained as **verified PYQs** with their true paper identifiers: 2007 Paper 1 Q57, 2007 Paper 2 Q52 and 2012 Paper 1 Q45. The other 17 items are clearly marked **Original practice — not a PYQ**. Their worked solutions are original and independently checked; they are not copied from a coaching solution set.
+| [2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) | Q48 — indefinite integral. |
+| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q54 — integral-defined function with extrema (classified in AOD); Q55 — symmetric definite integral. |
+| [2011 Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf) | Definite-integral reflection after $t=x^2$; no official question number is asserted. |
+| [2010 Paper 1](https://jeeadv.ac.in/past_qps/2010_1.pdf) | Q41 — rational definite integral. |
+| [2008 Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf) | Riemann-sum bounds; [question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/limit-of-a-sum-as-a-definite-integral/). |
+| [2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) | Q57 — periodicity of an antiderivative; Q66 — matching definite integrals. |
+| [2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) | Q52 — repeated composition followed by integration. |
+
+The question-by-question [Integral Calculus index](https://test.shiwamsclass.com/past-papers/jee-advanced/mathematics/integrals) and the [Definite Integration index](https://www.molsynapse.com/maths/jee-advanced/definite-integration/) were used to discover additional years and sessions. Each retained problem was checked for chapter fit and solution; items belonging to Area Under Curves, AOD or general Limits/Continuity were not copied into this bank. The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the source of truth for original paper identity and question format.
 
 ## Approved Hindi / English revision videos
 
-- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min. A compact recap for students who have already studied the chapter.
+- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min. Compact recap for students who have already studied the chapter.
 - [Science & Fun Education — Integration One Shot, Ushank Sir](https://www.youtube.com/watch?v=yY2oUKVAkdY) — approximately 6 h 6 min. NCERT-oriented full-chapter session.
-- [PW JEE English — Indefinite Integration one-shot, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) — approximately 2 h 17 min, English medium. Covers indefinite integration only.
-- [JEE Wallah (official PW) — Indefinite Integration one-shot, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) — approximately 6 h 12 min. Covers indefinite integration and JEE PYQs, not the full definite-integral portion.
+- [PW JEE English — Indefinite Integration one-shot, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) — approximately 2 h 17 min, English medium; covers indefinite integration only.
+- [JEE Wallah (official PW) — Indefinite Integration one-shot, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) — approximately 6 h 12 min; covers indefinite integration and JEE PYQs, not the full definite-integral portion.
 
-Only approved PW, Next Toppers and Science & Fun channels are included. Use the CHSE scope on the chapter overview as the authority for board coverage.
+Only approved PW, Next Toppers and Science & Fun channels are included. Use the CHSE scope on the chapter overview as the authority for Board coverage.

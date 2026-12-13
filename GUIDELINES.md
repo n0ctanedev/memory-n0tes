@@ -18,12 +18,12 @@ Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](S
 
 ## Non-negotiable rules
 
-- Default to exactly one explicitly requested chapter at a time. When the maintainer explicitly requests a site-wide maintenance/refactor sweep, limit changes to existing affected pages and do not create new chapters or filler content.
+- Default to exactly one explicitly requested chapter at a time. When the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or create new chapters/filler. A site-wide maintenance/refactor sweep remains a separate explicit scope and must touch only existing affected pages.
 - Do not create placeholder chapters, empty boilerplate pages, pending-content notices, fake sidebar entries or template-only files.
 - Register only chapters and pages that contain real content. Optional pages are created only when useful and appropriate.
 - Chapter overview pages use index.mdx so they can embed the synced Hindi-video tabs. Migrate older index.md chapter pages when that chapter is next refactored. Subject-level indexes may remain index.md.
 - Board scope follows the applicable CHSE Odisha curriculum. Entrance scope follows the applicable NTA/JEE Advanced syllabus and notices.
-- Prefer pre-composed, verifiable questions from suitable sources. Do not invent filler questions or arbitrary quotas.
+- Every applicable JEE Main, JEE Advanced and NEET chapter/exam bank must contain at least **20 distinct questions**; 20 is a minimum, not a stopping point. Research and include as many relevant, syllabus-valid, non-duplicate PYQs as can be verified. Only after the relevant PYQ pool is exhausted may pre-made sample papers and publisher question banks (including PW, Next Toppers, Cengage, Arihant and other credible sources) fill a shortfall. Only after those published pools are exhausted may original questions fill the remaining places; originals must be genuinely difficult JEE/NEET-level problems, never 2-mark board-style exercises. Label verified PYQs, third-party paper records, sample-paper questions and original material honestly; include a traceable source for every non-original item and verify every solution. Never invent paper/year/shift/question-number/key metadata or count duplicates. Do not ignore graph/diagram/visual questions: inspect the original and preserve its mathematical information in a faithful, accessible, palette-aware SVG redraw when required. NEET Maths and JEE Biology pages remain prohibited.
 - Board answers must be fully worked and explained; add a readable diagram when a question needs one.
 - Revision videos must be in Hindi and from trusted educators/channels.
 - Every mathematical expression must be correctly delimited and validated with KaTeX. Formula-sheet entries must be boxed individually.

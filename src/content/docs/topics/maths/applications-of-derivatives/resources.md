@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — Resources"
-description: "Syllabus, authenticated CHSE papers, entrance PYQ records, worked-solution locators, textbook and Hindi revision references."
+description: "CHSE scope, authenticated JEE Main and Advanced paper records, source locators and diagram/practice provenance."
 sidebar:
   label: "Resources"
   order: 7
@@ -10,55 +10,84 @@ sidebar:
 
 ## CHSE board syllabus and papers
 
-- [CHSE Odisha Class XII Mathematics syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — the examinable AOD core used here is rates of change, increasing/decreasing functions and maxima/minima, including simple applications.
+- [CHSE Odisha Class XII Mathematics syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — the Board core used here is rates of change, increasing/decreasing functions and maxima/minima, including simple applications.
 - [CHSE Odisha syllabus and notifications](https://chseodisha.nic.in/syllabus/) — verify the applicable cohort and examination year.
-- [CHSE Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — third-party-hosted scan. The question bank uses the printed question asking where $\ln x$ is increasing (Group A Q1(o)); the paper header identifies the 2025(A) Mathematics examination.
-- [CHSE Mathematics 2026 · Set A paper scan](https://docs.aglasem.com/view/63fc7c1c-aeab-11f1-a672-0aa932765c8b) — third-party-hosted scan. The question bank uses the item asking where an antiderivative of $e^x(x-1)(x-2)$ is decreasing (Group A Q1(h)); the scan identifies the 2026(A) Mathematics paper.
+- [CHSE Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — third-party-hosted scan. The Board bank uses the printed item asking where $\ln x$ is increasing (Group A Q1(o)).
+- [CHSE Mathematics 2026 · Set A paper scan](https://docs.aglasem.com/view/63fc7c1c-aeab-11f1-a672-0aa932765c8b) — third-party-hosted scan. The Board bank uses the item asking where an antiderivative of $e^x(x-1)(x-2)$ is decreasing (Group A Q1(h)).
 - [CHSE/Sikhya Jyoti question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official question-paper source portal.
-
-The two labelled CHSE PYQs were matched to identifiable scanned paper headers and their printed question text. The remaining 28 Board questions are labelled **Probable**: original practice questions written against the CHSE AOD syllabus and the kinds of monotonicity, related-rate, derivative-test and optimisation exercises used in CHSE preparation. They are not claims about questions that will appear in a future examination.
 
 ## Textbook and CHSE-pattern practice references
 
 - [Odisha State Bureau of Text Book Preparation and Production](https://textbookbureau.odisha.gov.in/) — primary Mathematics textbook reference: Elements of Mathematics.
-- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022 PDF)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — consulted for CHSE exercise/problem patterns, including monotonicity and optimisation. Its foreword describes a 2021–22 alternate semester/quarter examination context; use it as a source of practice patterns only, not as the current mark distribution or syllabus authority.
-- The Board probable set spans sign charts, proof of monotonicity, related rates, local and absolute extrema, and geometric/economic optimisation. Problems are written as practice rather than copied answer-key passages.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022 PDF)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — consulted for CHSE exercise/problem patterns. Its foreword describes a 2021–22 examination context; use it as a problem-pattern reference only, not as the current mark distribution or syllabus authority.
+
+The Board probable set is written as practice, not as a prediction. Its items are not claimed to be verbatim future-paper questions.
+
+## JEE Main — 24 distinct paper questions
+
+The bank contains **24 distinct source-located questions**: **20 questions whose principal skill is Applications of Derivatives** and **4 clearly labelled cross-topic PYQs** that test optimisation/extrema through another syllabus unit. There are no publisher-sample or original-practice quota fillers.
+
+| Paper identity | Skill / source record |
+|---|---|
+| [2026 · 05 Apr · Shift 1 · Q19](https://www.lumineet.com/past-papers/jee-main/2026/apr-05-shift-1/q19) | **Cross-topic:** differentiability functional equation leading to a minimum. |
+| [2026 · 04 Apr · Shift 2 · Q12](https://jeevisionary.in/previous-year-papers/jee-main/2026/4-apr-2026-s2/) | **Cross-topic:** trigonometric maximum on a closed interval. |
+| [2026 · 02 Apr · Shift 2 · Q18](https://www.lumineet.com/past-papers/jee-main/2026/apr-02-shift-2/q18) | Degree-five polynomial extrema with a limit constraint. |
+| [2024 · 27 Jan · Shift 2 · Maths Q7 / paper Q67](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_509.pdf#page=5) | Convexity and monotonicity of a function built from a strictly convex function. |
+| [2024 · 29 Jan · Shift 2 · Q61–Q62](https://prepwiser.in/pyq-pdfs/jee-main/2024/29-jan-shift-2/PrepWiser_JEE-Main-2024-29-Jan-Shift-2_Question-Paper.pdf#page=11) | Rational-function decreasing intervals; local maximum/minimum at a cusp and stationary point. |
+| [2024 · 30 Jan · Shift 1 · Maths Q7](https://www.lumineet.com/past-papers/jee-main/2024/jan-30-shift-1/q7) | Maximum-area triangle with vertices on a parabola. |
+| [2024 · 04 Apr · Shift 2 · Maths Q7](https://www.lumineet.com/past-papers/jee-main/2024/apr-04-shift-2/q7) | **Cross-topic:** radical-function optimisation; both official-key accepted values are keyed. |
+| [2024 · 08 Apr · Shift 1 · Q8](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-1/q8) | Critical-point count for a fractional-power function. |
+| [2024 · 08 Apr · Shift 1 · Q9](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-1/q9) | Local maxima count for a trigonometric function. |
+| 2025 · 03 Apr · Shift 2 | **Cross-topic:** absolute-value extrema; the available Aakash paper/solution copy does not show a question number, so none is invented. ([paper/solution PDF](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/JEE%20Main%202025%20April%2003%20Shift%202%20Maths%20Paper%20%26%20Solutions.pdf#page=3)) |
+| [2025 · 04 Apr · Shift 2 · Q17](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q17) | Cubic parameter problem using the product of local-extremum abscissae. |
+| 2025 · 23 Jan · Shift 2 · third-party paper record | Melting spherical shell and core surface area; independently recomputed. ([paper record](https://edurev.in/p/392258/previous-year-question-paper-jee-main-2025-jan-23-shift-2)) |
+| 2025 · 28 Jan · Shift 1 · Q14 · third-party paper scan | Piecewise graph; sum of local-minimum values. ([paper scan](https://www.ayjr.in/wp-content/uploads/JEE-Mains-28-January-2025-Paper-Shift-1.pdf#page=5)) |
+| 2025 · 24 Jan · Shift 1 · third-party paper record | Constrained rectangle optimisation with a line and parabolic boundary; no unverified question number is invented. ([shift record](https://www.molsynapse.com/maths/jee-main/2025/24-jan-shift-1/)) |
+| 2024 · 09 Apr · Shift 2 · parameter interval | Function with no critical point; paper/key record in the [NTA 2024 public-notices archive](https://jeemain.nta.nic.in/document-category/2024-public-notices/). |
+| 2024 · 09 Apr · Shift 1 · Q27 | Local-minimum condition and parameter interval; [NTA 2024 public-notices archive](https://jeemain.nta.nic.in/document-category/2024-public-notices/). |
+| [2024 · 08 Apr · Shift 2 · Q24](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-2/q24) | Maximum-area rectangle in a parabolic region. |
+| [2024 · 30 Jan · Shift 2 · Q52](https://www.lumineet.com/past-papers/jee-main/2024/jan-30-shift-2/q52) | Global extrema on a closed interval. |
+| 2023 · 10 Apr · Shift 2 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-10-shift-2/q9) — monotonicity of $f(x)+f(1-x)$. |
+| 2023 · 12 Apr · Shift 1 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-12-shift-1/q9) — local maximum of a variable-base exponential. |
+| 2022 · 25 Jul · Shift 1 · Maths Q7 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2022/jul-25-shift-1/q7) — cubic constrained by tangency and derivative data. |
+| 2022 · 26 Jul · Shift 1 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2022/jul-26-shift-1/q9) — maximum at a piecewise-function junction. |
+| 2023 · 13 Apr · Shift 1 · Maths Q10 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-13-shift-1/q10) — trigonometric maximum with stationary-point and endpoint comparison. |
+
+Four additional older entries are labelled third-party paper records. LumiPrep identifies the exam, date, shift and Maths question number and reports the NTA final-key choice; the specific full NTA PDFs were not independently compared during this focused follow-up, so these are not described as separately official-paper-verified.
+
+The four cross-topic items are intentionally identified as such;
+The four cross-topic items are intentionally identified as such; they are not falsely represented as NTA chapter classifications. Current syllabus boundaries: [official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
+
+## JEE Advanced — 23 distinct stems
+
+The Advanced bank contains **23 distinct paper stems: 22 verified PYQs and one clearly labelled Adapted PYQ** (2017 Paper 1 Q52). Shared-stem subparts count once. No publisher-sample or original-practice quota fillers are used.
+
+| Paper | Question identities and source |
+|---|---|
+| [2026 Paper 1](https://jeeadv.ac.in/past_qps/2026_1_English.pdf) | Q1 monotonicity without a local extremum; Q2 conic tangents/circumradius with a faithful SVG redraw. |
+| [2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) | Q3 oscillatory differentiability; Q15 matching on continuity, monotonicity and extrema. |
+| [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q8 multiple-correct extrema. |
+| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q10 count of real roots through monotonicity. |
+| [2023 Paper 2](https://jeeadv.ac.in/past_qps/2023_2_English.pdf) | Q6 floor-function continuity/differentiability; Q7 strict convexity and roots of a function-line intersection. |
+| [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q10 parameterised global extrema. |
+| [2021 Paper 1](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) | Q12 monotonicity and range of a rational function. |
+| [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q7–Q8 shared circle-region stem; Q10 stationary-point classification. |
+| [2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf) | Q2 bijectivity; Q6 maximum-perimeter rectangle; Q17 minimum distinct-root count. |
+| [2019 Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf) | Q4 piecewise derivative graph; Q9 nested ellipse/rectangle sequence. |
+| [2019 Paper 2](https://jeeadv.ac.in/past_qps/2019_2_English.pdf) | Q5 oscillatory extrema. |
+| [2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1_English.pdf) | Q4 bounded differentiable function and mean-value arguments. |
+| [2017 Paper 1 archive](https://jeeadv.ac.in/archive.html) | Q52 retained only as **Adapted PYQ**, not verbatim. |
+| [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Q41 accumulated-integral function, continuity/differentiability (A, C); Q47 integral-defined monotonicity and reciprocal symmetry (A, C, D). Both are verified against the [Paper 1 solution scan](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2014/papers/JEE-Advanced-2014-Solution-Paper-1-Code-8.pdf#page=37). |
+| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q54 integral-defined function: derivative sign, local extrema and existence of a zero of $f''$ (A–D). |
+
+The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) contains the original papers. The 2027 syllabus page was still marked “Coming soon” when checked; use the [2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) provisionally.
 
 ## Approved Hindi revision videos
 
-- [Science & Fun Education — Application of Derivatives: Maxima and Minima, Ushank Sir](https://www.youtube.com/watch?v=zeqTnCIG5QQ) — approximately 14 min 32 sec. Focused maxima/minima recap, not a complete chapter revision.
-- [Next Toppers — Applications of Derivatives rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=3czseEZaHss) — approximately 22 min. CBSE-oriented chapter recap; check the CHSE scope on the overview page.
-- [JEE Wallah (official PW) — Application of Derivatives one-shot, Tarun Khandelwal Sir](https://www.youtube.com/watch?v=jOVcucQLv38) — approximately 5 h 33 min. Includes broader JEE extensions beyond the CHSE core.
-
-
-## JEE Main
-
-- [Official NTA JEE Main documents](https://jeemain.nta.nic.in/documents/) — official question papers, information bulletins and final answer-key resources.
-- [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Unit 7 lists rate of change of quantities, increasing/decreasing functions and maxima/minima. Tangents/normals and Rolle/Lagrange MVT are not included in this unit's current Main scope, so they are intentionally excluded from the JEE Main bank. [Direct syllabus PDF](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf).
-- [JEE Main 2027 Information Bulletin](https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf) — Paper 1 raw marking: +4 correct, −1 incorrect, 0 unanswered.
-- [MolSynapse — JEE Main Applications of Derivatives PYQ index](https://www.molsynapse.com/maths/jee-main/application-of-derivatives/) — chapter/topic question locator and worked-solution cross-check. Its archive reports the question bank coverage and warns that it may not contain every shift.
-- [Competishun — JEE Main AOD PYQs, 2024–2026](https://competishun.com/jee-main-application-of-derivatives-pyq-2024-2025-2026/) — year/shift question locator and worked-method cross-check.
-- [JEE Main 2026 · 04 April · Shift 2 · Q12](https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-2/q12) — separate chapter-wise locator for the trigonometric maximum question.
-
-The entrance bank contains 17 PYQs labelled with their year and shift (where recorded) and three questions labelled **Probable**. The chapter-wise archives are locators, not substitutes for the original NTA paper or official final key. Where a shift-specific official document is available, use that document as the primary verification record.
-
-## JEE Advanced
-
-- [Official JEE Advanced paper archive](https://jeeadv.ac.in/archive.html) — original papers and official answer-key resources.
-- [Official JEE Advanced 2026 Paper 1](https://jeeadv.ac.in/documents/p1_english.pdf) and [official final answer key](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — source for 2026 Paper 1 Q1.
-- [Dronacharya — JEE Advanced Applications of Derivatives PYQ index](https://dronacharya.ai/exams/jee-advanced/maths/applications-of-derivatives) — question-number locator and worked-solution cross-check for 2026, 2025, 2024, 2023 and earlier papers.
-- [JEE Advanced 2025 Paper 1 Q3](https://dronacharya.ai/exams/jee-advanced/2025/paper-1/maths/q3) — oscillatory derivative/local-maximum PYQ.
-- [JEE Advanced 2025 Paper 1 Q15](https://dronacharya.ai/exams/jee-advanced/2025/paper-1/maths/q15) — matching question that combines monotonicity, local minima and non-differentiability.
-- [JEE Advanced 2025 Paper 2 Q8](https://dronacharya.ai/exams/jee-advanced/2025/paper-2/maths/q8) — multiple-correct extrema question involving $\sin x/x$.
-- [JEE Advanced 2024 Paper 2 Q10](https://dronacharya.ai/exams/jee-advanced/2024/paper-2/maths/q10) — monotonicity and real-root count.
-- [JEE Advanced 2023 Paper 2 Q7](https://dronacharya.ai/exams/jee-advanced/2023/paper-2/maths/q7) — strictly convex functions and root counts.
-- [JEE Advanced 2021 Paper 1 Q12](https://dronacharya.ai/exams/jee-advanced/2021/paper-1/maths/q12) — rational-function monotonicity.
-- [JEE Advanced 2021 Paper 2 question paper / solutions](https://cdn1.byjus.com/wp-content/uploads/2021/10/JEE-Advanced-2021-Paper-2-Maths-Question-Paper-and-Solutions.pdf) — Paper 2 Q10, local-extrema count.
-- [JEE Advanced 2020 Paper 1 question and solution](https://www.tayarionline.com/wp-content/uploads/2020/09/Paper-1-paper-with-Solution-Maths.pdf) — Paper 1 Q6, maximum-perimeter rectangle.
-- [JEE Advanced 2017 Paper 1 paper/solution](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_277.pdf) — Paper 1 Q52, monotonicity and derivative behaviour.
-
-The Advanced bank contains nine paper-question PYQs with identified paper/question numbers and one shortened **adapted PYQ** (2017 Paper 1 Q52), followed by ten **Probable** practice questions. The adapted item is labelled as adapted, not as a verbatim reproduction. Its practice section deliberately includes Advanced-only tangent/normal, Rolle's theorem, Lagrange's mean value theorem and more involved optimisation.
+- [Science & Fun Education — Application of Derivatives: Maxima and Minima, Ushank Sir](https://www.youtube.com/watch?v=zeqTnCIG5QQ) — approximately 14 min 32 sec; focused maxima/minima recap, not a complete chapter revision.
+- [Next Toppers — Applications of Derivatives rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=3czseEZaHss) — approximately 22 min; CBSE-oriented chapter recap. Check the CHSE scope on the overview page.
+- [JEE Wallah (official PW) — Application of Derivatives one-shot, Tarun Khandelwal Sir](https://www.youtube.com/watch?v=jOVcucQLv38) — approximately 5 h 33 min; includes broader JEE extensions beyond the CHSE core.
 
 ## Source and reproduction note
 
-Student-facing question labels stay compact (year/paper/shift, **Probable** or **Adapted PYQ**). Detailed question locators and source notes live here. Repository-wide publisher/educator acknowledgements are maintained in the root `SOURCE-DISCLOSURE.md`. Acknowledgement does not grant reproduction rights; only reusable, licensed, authorised or otherwise legally reviewed material should be reproduced. The student-facing banks use concise problem statements and independently written solutions rather than copying publisher explanations.
+Student-facing labels stay compact (year/paper/shift, **Probable**, **Adapted PYQ** or **Original practice — not a PYQ**). Detailed source locators and verification notes live here. Repository-wide publisher/educator acknowledgements are maintained in root SOURCE-DISCLOSURE.md. Acknowledgement does not grant reproduction rights; reproduce third-party question wording or artwork only when reuse is permitted. The original practice questions and diagrams in this bank are independently authored.

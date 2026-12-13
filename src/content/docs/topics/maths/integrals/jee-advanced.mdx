@@ -1,26 +1,26 @@
 ---
 title: "Integrals — JEE Advanced"
-description: "Twenty JEE Advanced Integral Calculus questions: three paper-verified PYQs and seventeen original worked practice items."
+description: "39 JEE Advanced PYQs covering definite integrals, FTC, Leibniz rule, limit-of-sums and integral identities."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import integralsSignedAreaGraph from './assets/piecewise-signed-area.svg?raw';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import zigzagIntegralGraphSvg from './assets/zigzag-integral-graph.svg?raw';
+import semicircleWeightedIntegralSvg from './assets/semicircle-weighted-integral.svg?raw';
 
 # Integrals — JEE Advanced
 
-This bank contains three verified paper questions and seventeen independently written practice items. The practice section covers substitution, partial fractions, standard and radical forms, definite-integral properties, and area under simple curves. **Original practice items are not PYQs.**
+20 distinct official-paper JEE Advanced PYQ stems. Shared passage subparts count once. Numerical questions keep their actual response format; graph and geometry questions are redrawn as accessible SVGs.
 
 ## Verified previous-year questions
 
-<Quiz id="math-integrals-adv-pyq-2012-p1-q45" title="JEE Advanced 2012 · Paper 1 · Q48">
+<Quiz id="math-integrals-adv-pyq-2012-p1-q48" title="JEE Advanced 2012 · Paper 1 · Q48">
 **[Verified PYQ · JEE Advanced 2012 · Paper 1 · Q48](https://jeeadv.ac.in/past_qps/2012_1.pdf)**
 
-Evaluate $\int \frac{\sec^2 x}{(\sec x+\tan x)^{9/2}}\,dx$.
+Put $t=\sec x+\tan x$. Evaluate $\int \frac{\sec^2 x}{t^{9/2}}\,dx$.
 
 - [ ] $-t^{-11/2}(1/11- t^2/7)+C$
 - [ ] $t^{-11/2}(1/11-t^2/7)+C$
@@ -54,301 +54,1252 @@ An antiderivative is $F(x)=x/2-\sin2x/4+C$. Hence $F(x+\pi)=F(x)+\pi/2$, so I is
 </Quiz>
 
 <Quiz id="math-integrals-adv-pyq-2007-p2-q52" title="JEE Advanced 2007 · Paper 2 · Q52">
-**[Verified PYQ · JEE Advanced 2007 · Paper 2 · Q52](https://jeeadv.ac.in/past_qps/2007_2.pdf)**
+**Verified PYQ · JEE Advanced 2007 · Paper 2 · Q52**
 
-For $n\ge2$, let $f(x)=\frac{x}{(1+x^n)^{1/n}}$, and let $g$ be the composition of $f$ with itself $n$ times. Evaluate $\int x^{n-2}g(x)\,dx$.
+For $n\ge2$, define
+$
+f(x)=\frac{x}{(1+x^n)^{1/n}},
+$
+and let $g$ be the composition of $f$ with itself $n$ times. Evaluate
+$
+\int x^{n-2}g(x)\,dx.
+$
 
-- [x] $\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
-- [ ] $\frac{(1+nx^n)^{1-1/n}}{n-1}+C$
-- [ ] $\frac{(1+nx^n)^{1+1/n}}{n(n+1)}+C$
-- [ ] $\frac{(1+nx^n)^{1+1/n}}{n+1}+C$
-
----
-
-One composition changes $x/(1+kx^n)^{1/n}$ to $x/(1+(k+1)x^n)^{1/n}$. Therefore $g(x)=x/(1+nx^n)^{1/n}$. Put $u=1+nx^n$, so $du=n^2x^{n-1}\,dx$. The integral becomes $\frac1{n^2}\int u^{-1/n}\,du=\frac{u^{1-1/n}}{n(n-1)}+C$.
-</Quiz>
-
-## Original practice — not PYQs
-
-<Quiz id="math-integrals-adv-practice-04" title="Partial fractions with quadratic factors">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{(x^2+1)(x^2+4)}$.
-
-- [x] $\frac13(\tan^{-1}x-\frac12\tan^{-1}(x/2))+C$
-- [ ] $\tan^{-1}x-\tan^{-1}(x/2)+C$
-- [ ] $\frac12(\tan^{-1}x-\tan^{-1}(x/2))+C$
-- [ ] $\frac13\ln\left|\frac{x^2+1}{x^2+4}\right|+C$
+- [x] $\dfrac{(1+nx^n)^{1-1/n}}{n(n-1)}+C$
+- [ ] $\dfrac{(1+nx^n)^{1-1/n}}{n-1}+C$
+- [ ] $\dfrac{(1+nx^n)^{1+1/n}}{n(n+1)}+C$
+- [ ] $\dfrac{(1+nx^n)^{1+1/n}}{n+1}+C$
 
 ---
 
-Use $\frac1{(x^2+1)(x^2+4)}=\frac13(\frac1{x^2+1}-\frac1{x^2+4})$. Integrate both inverse-tangent forms.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-05" title="Reflection property">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx$.
-
-- [ ] $\pi/8$
-- [x] $\pi/4$
-- [ ] $\pi/2$
-- [ ] (1)
-
----
-
-Under $x\mapsto\pi/2-x$, the integral is also $\int_0^{\pi/2}\frac{\cos x}{\sin x+\cos x}\,dx$. Adding both forms gives $2I=\pi/2$, hence $I=\pi/4$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-06" title="Quadratic denominator with a linear numerator">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{3x+2}{x^2+2x+5}\,dx$.
-
-- [x] $\frac32\ln(x^2+2x+5)-\frac12\tan^{-1}\frac{x+1}{2}+C$
-- [ ] $\frac32\ln(x^2+2x+5)+\frac12\tan^{-1}\frac{x+1}{2}+C$
-- [ ] $\ln(x^2+2x+5)-\tan^{-1}(x+1)+C$
-- [ ] $\frac32\ln(x^2+2x+5)-\tan^{-1}\frac{x+1}{2}+C$
-
----
-
-Write $3x+2=\frac32(2x+2)-1$. The first term gives $\frac32\ln Q$. For the remainder, $Q=(x+1)^2+4$, so $\int dx/Q=\frac12\tan^{-1}((x+1)/2)$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-07" title="Rational derivative with a repeated denominator">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{x}{(x^2+1)^2}\,dx$.
-
-- [ ] $\frac1{2(x^2+1)}+C$
-- [x] $-\frac1{2(x^2+1)}+C$
-- [ ] $\ln(x^2+1)+C$
-- [ ] $-\frac1{x^2+1}+C$
-
----
-
-Put $u=x^2+1$, $du=2x\,dx$. Then $\frac12\int u^{-2}\,du=-1/(2u)+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-08" title="Distinct real roots">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{dx}{x^2-1}$, for $|x|>1$.
-
-- [x] $\frac12\ln\left|\frac{x-1}{x+1}\right|+C$
-- [ ] $\ln|x^2-1|+C$
-- [ ] $\tan^{-1}x+C$
-- [ ] $\frac12\ln|x^2-1|+C$
-
----
-
-Factor $x^2-1=(x-1)(x+1)$. The decomposition is $\frac12(1/(x-1)-1/(x+1))$; integrate term by term.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-09" title="Definite integral by substitution">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^\pi\frac{\sin x}{1+\cos^2x}\,dx$.
-
-- [ ] $\pi/4$
-- [x] $\pi/2$
-- [ ] $\pi$
-- [ ] (1)
-
----
-
-Put $u=\cos x$, $du=-\sin x\,dx$. The limits change from $1$ to $-1$, giving $\int_{-1}^1du/(1+u^2)=\pi/2$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-10" title="Definite radical integral">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^1\frac{x}{\sqrt{1-x^2}}\,dx$.
-
-- [ ] (1/2)
-- [x] (1)
-- [ ] (pi/4)
-- [ ] (2)
-
----
-
-Put $u=1-x^2$, $du=-2x\,dx$. The integral is $-\frac12\int_1^0u^{-1/2}\,du=1$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-11" title="Practice · Signed and unsigned area from a graph">
-**Original graphical practice — not a PYQ.**
-
-The graph of a continuous, piecewise-linear function $f$ is shown. Let
-
+Define $f_k(x)=x/(1+kx^n)^{1/n}$. Direct composition gives
 $
 \begin{aligned}
-I&=\int_{-2}^{3}f(x)\,dx,\\
-J&=\int_{-2}^{3}|f(x)|\,dx.
+f\bigl(f_k(x)\bigr)
+&=\frac{x}{(1+(k+1)x^n)^{1/n}},
+\end{aligned}
+$
+so induction yields
+$
+g(x)=\frac{x}{(1+nx^n)^{1/n}}.
+$
+Therefore
+$
+\begin{aligned}
+\int x^{n-2}g(x)\,dx
+&=\int\frac{x^{n-1}}{(1+nx^n)^{1/n}}\,dx\\
+&=\frac1{n^2}\int u^{-1/n}\,du\\
+&=\boxed{\frac{(1+nx^n)^{1-1/n}}{n(n-1)}+C},
+\end{aligned}
+$
+where $u=1+nx^n$.
+</Quiz>
+
+
+
+## Additional verified previous-year questions
+
+
+<details class="entrance-question">
+<summary>JEE Advanced 2024 · Paper 2 · Q16–Q17 · shared weighted-area stem</summary>
+
+**Verified PYQ · two numerical subparts, one counted stem**
+
+On $[0,\pi/2]$, let
+$
+f(x)=\sin^2x,\qquad g(x)=\sqrt{\frac{\pi x}{2}-x^2}.
+$
+
+<figure><ThemeSvg svg={semicircleWeightedIntegralSvg} /><figcaption>Redrawn semicircular weight, symmetric about $x=\pi/4$.</figcaption></figure>
+
+**Q16.** Evaluate
+$
+2\int_0^{\pi/2}f(x)g(x)\,dx-\int_0^{\pi/2}g(x)\,dx.
+$
+
+**Q17.** Evaluate
+$
+\frac{16}{\pi^3}\int_0^{\pi/2}f(x)g(x)\,dx.
+$
+
+Since $g(\pi/2-x)=g(x)$ and $\sin^2(\pi/2-x)=1-\sin^2x$,
+$
+2\int_0^{\pi/2}f(x)g(x)dx=\int_0^{\pi/2}g(x)dx,
+$
+so Q16 is $\boxed0$. Also $g$ is a semicircle of radius $\pi/4$, so $\int_0^{\pi/2}g(x)dx=\pi^3/32$. Therefore $\int fg=\pi^3/64$ and Q17 is $\boxed{1/4}$.
+
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2026-p2-q4" title="JEE Advanced 2026 · Paper 2 · Q4">
+**Verified PYQ · single-correct · definite integration**
+
+Evaluate
+$
+\int_0^2\frac{dx}{3^x+3}.
+$
+
+- [ ] $\dfrac12$
+- [ ] $\dfrac{\ln3}{3}$
+- [ ] $\dfrac{\ln3}{2}$
+- [x] $\dfrac13$
+
+---
+
+Put $u=3^x$:
+$
+\begin{aligned}
+\frac1{\ln3}\int_1^9\frac{du}{u(u+3)}\\
+&=\frac1{3\ln3}\left[\ln\frac{u}{u+3}\right]_1^9\\
+&=\boxed{\frac13}.
+\end{aligned}
+$
+</Quiz>
+
+
+
+<details class="entrance-question">
+<summary>JEE Advanced 2025 · Paper 2 · Q16 · reciprocal symmetry</summary>
+
+**Verified PYQ · numerical response**
+
+Let
+$
+\alpha=\int_{1/2}^{2}\frac{\tan^{-1}x}{2x^2-3x+2}\,dx.
+$
+Evaluate $\sqrt7\tan(2\alpha\sqrt7/\pi)$.
+
+Under $x\mapsto1/x$, the kernel is invariant and $\tan^{-1}(1/x)=\pi/2-\tan^{-1}x$. Hence
+$
+\begin{aligned}
+2\alpha&=\frac\pi2\int_{1/2}^{2}\frac{dx}{2x^2-3x+2}\\
+&=\frac{\pi}{\sqrt7}\tan^{-1}(3\sqrt7).
+\end{aligned}
+$
+Therefore the required value is $\boxed{21}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2024 · Paper 2 · Q13 · piecewise-linear graph</summary>
+
+**Verified PYQ · numerical response · graph-based integral**
+
+On $[1,8]$, let $f$ be the continuous piecewise-linear function with
+$
+f(2n-1)=(-1)^{n+1}2,\qquad n=1,2,3,4,
+$
+and straight-line interpolation between successive prescribed points. Define
+$
+g(x)=\int_1^xf(t)\,dt.
+$
+If $\alpha$ is the number of zeros of $g$ in $(1,8]$ and
+$
+\beta=\lim_{x\to1^+}\frac{g(x)}{x-1},
+$
+find $\alpha+\beta$.
+
+<figure><ThemeSvg svg={zigzagIntegralGraphSvg} /><figcaption>Redrawn alternating linear graph; the final segment continues to $x=8$.</figcaption></figure>
+
+The signed area on each complete two-unit interval is zero, so $g$ returns to zero at $x=3,5,7$. There are no other zeros in $(1,8]$, hence $\alpha=3$. Also $\beta=g'(1^+)=f(1)=2$. Thus $\boxed{\alpha+\beta=5}$.
+
+</details>
+
+
+
+
+<Quiz id="math-integrals-adv-pyq-2022-p1-q9" title="JEE Advanced 2022 · Paper 1 · Q9">
+**Verified PYQ · multiple-correct · parameter in a definite integral**
+
+For $a\in(-\infty,0)\cup(1,\infty)$, suppose
+$
+\int_1^e\frac{(\ln x)^{1/2}}{x(a-(\ln x)^{3/2})^2}\,dx=1.
+$
+Which statements are true?
+
+A. No real $a$ satisfies the equation.
+
+B. An integer $a$ satisfies the equation.
+
+C. An irrational $a$ satisfies the equation.
+
+D. More than one $a$ satisfies the equation.
+
+- [ ] A
+- [ ] B
+- [x] C
+- [x] D
+
+---
+
+Put $u=(\ln x)^{3/2}$; then $(\ln x)^{1/2}dx/x=(2/3)du$. Hence
+$
+\begin{aligned}
+\frac23\int_0^1\frac{du}{(a-u)^2}\\
+&=\frac{2}{3a(a-1)}=1.
+\end{aligned}
+$
+Thus $3a^2-3a-2=0$, so
+$
+a=\frac{3\pm\sqrt{33}}6.
+$
+Both roots are admissible and irrational. Answer: $\boxed{C,D}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2022 · Paper 2 · Q3 · inverse-function area identity</summary>
+
+**Verified PYQ · numerical response**
+
+Find the greatest integer not exceeding
+$
+\begin{gathered}
+I=\int_1^2\log_2(x^3+1)\,dx+\\
+\int_1^{\log_2 9}(2^x-1)^{1/3}\,dx.
+\end{gathered}
+$
+The two integrands are inverse functions. For an increasing function and its inverse,
+$
+\int_a^bf(x)\,dx+\int_{f(a)}^{f(b)}f^{-1}(y)\,dy=bf(b)-af(a).
+$
+Here $a=1,b=2,f(1)=1,f(2)=\log_2 9$. Thus
+$
+I=2\log_2 9-1=\log_2(81/2)\approx5.34,
+$
+so $\boxed{\lfloor I\rfloor=5}$.
+
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2022-p2-q18" title="JEE Advanced 2022 · Paper 2 · Q18">
+**Verified PYQ · single-correct · Riemann sum**
+
+For positive integer $n$, define
+$
+\begin{gathered}
+f(n)=n+\sum_{r=1}^{n}\\
+\frac{16r+(9-4r)n-3n^2}{4rn+3n^2}.
+\end{gathered}
+$
+Find $\lim_{n\to\infty}f(n)$.
+
+- [ ] $3+\dfrac43\ln7$
+- [x] $4-\dfrac34\ln(7/3)$
+- [ ] $4-\dfrac43\ln(7/3)$
+- [ ] $3+\dfrac34\ln7$
+
+---
+
+Combining the initial $n$ with the $-1$ contribution in each summand gives
+$
+\begin{gathered}
+f(n)=\sum_{r=1}^{n}\\
+\frac{16(r/n)+9}{4(r/n)+3}\frac1n.
+\end{gathered}
+$
+This is a Riemann sum, so
+$
+\begin{aligned}
+\lim_{n\to\infty}f(n)\\
+&=\int_0^1\frac{16x+9}{4x+3}\,dx\\
+&=\left[4x-\frac34\ln(4x+3)\right]_0^1\\
+&=\boxed{4-\frac34\ln\frac73}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="math-integrals-adv-2021-p2-q3" title="JEE Advanced 2021 · Paper 2 · Q3">
+**Verified PYQ · multiple-correct · integral constraints and limits**
+
+Let $f:[-\pi/2,\pi/2]\to\mathbb R$ be continuous with
+$
+f(0)=1,\qquad\int_0^{\pi/3}f(t)\,dt=0.
+$
+Which statements must be true?
+
+A. $f(x)-3\cos3x=0$ has a solution in $(0,\pi/3)$.
+
+B. $f(x)-3\sin3x=-6/\pi$ has a solution in $(0,\pi/3)$.
+
+C. $\displaystyle\lim_{x\to0}\frac{x\int_0^xf(t)\,dt}{1-e^{x^2}}=-1$.
+
+D. $\displaystyle\lim_{x\to0}\frac{\sin x\int_0^xf(t)\,dt}{x^2}=-1$.
+
+- [x] A
+- [x] B
+- [x] C
+- [ ] D
+
+---
+
+The integrals of the expressions in A and B over $[0,\pi/3]$ are zero, so continuity forces an interior zero. Also
+$
+\begin{gathered}
+\frac1x\int_0^xf(t)dt\to f(0)=1,\qquad\\
+\frac{1-e^{x^2}}{x^2}\to-1.
+\end{gathered}
+$
+Thus C is $-1$, whereas D is $+1$. Answer: $\boxed{A,B,C}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2021 · Paper 2 · Q11–Q12 · shared weighted-integral stem</summary>
+
+**Verified PYQ · two numerical subparts, one counted stem**
+
+On $[\pi/8,3\pi/8]$, let
+$
+f(x)=\sin^2x,\quad g_1(x)=1,\quad g_2(x)=|4x-\pi|,
+$
+and
+$
+S_i=\int_{\pi/8}^{3\pi/8}f(x)g_i(x)\,dx,\quad i=1,2.
+$
+
+**Q11.** Find $16S_1/\pi$.
+
+**Q12.** Find $48S_2/\pi^2$.
+
+Direct integration gives
+$
+S_1=\int_{\pi/8}^{3\pi/8}\sin^2x\,dx=\frac\pi8,
+$
+so the first answer is $\boxed2$. For the second, put $u=x-\pi/4$ and pair $u$ with $-u$:
+$
+S_2=4\int_0^{\pi/8}u\,du=\frac{\pi^2}{32}.
+$
+Hence the second answer is $\boxed{3/2}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2021 · Paper 2 · Q19 · greatest-integer integral</summary>
+
+**Verified PYQ · numerical response**
+
+For
+$
+I=\int_0^{10}\left[\sqrt{\frac{10x}{x+1}}\right]dx,
+$
+where $[\,\cdot\,]$ denotes the floor function, find $9I$.
+
+The floor changes when the inner expression reaches $1,2,3$, at
+$
+x=\frac19,\quad\frac23,\quad9.
+$
+Thus
+$
+I=\left(\frac23-\frac19\right)+2\left(9-\frac23\right)+3(10-9)=\frac{182}{9},
+$
+so
+$
+\boxed{9I=182}.
+$
+
+</details>
+
+<Quiz id="math-integrals-adv-2020-p1-q12" title="JEE Advanced 2020 · Paper 1 · Q12">
+**Verified PYQ · multiple-correct · inequalities for definite integrals**
+
+Which of the following inequalities are true?
+
+A. $\displaystyle\int_0^1x\cos x\,dx\ge\frac38$
+
+B. $\displaystyle\int_0^1x\sin x\,dx\ge\frac3{10}$
+
+C. $\displaystyle\int_0^1x^2\cos x\,dx\ge\frac12$
+
+D. $\displaystyle\int_0^1x^2\sin x\,dx\ge\frac29$
+
+- [x] A
+- [x] B
+- [ ] C
+- [x] D
+
+---
+
+On $[0,1]$, use $\cos x\ge1-x^2/2$ and $\sin x\ge x-x^3/6$:
+$
+\int_0^1x\cos x\,dx\ge\int_0^1(x-x^3/2)dx=\frac38,
+$
+$
+\int_0^1x\sin x\,dx\ge\int_0^1(x^2-x^4/6)dx=\frac3{10},
+$
+and
+$
+\int_0^1x^2\sin x\,dx\ge\int_0^1(x^3-x^5/6)dx=\frac29.
+$
+For C,
+$
+\int_0^1x^2\cos x\,dx<\int_0^1x^2dx=\frac13<\frac12.
+$
+The correct options are $\boxed{A,B,D}$.
+</Quiz>
+
+
+<details class="entrance-question">
+<summary>JEE Advanced 2020 · Paper 2 · Q17 · integral-defined function</summary>
+
+**Verified PYQ · numerical response · official Paper 2**
+
+Let $f:\mathbb R\to\mathbb R$ be differentiable, with $f'$ continuous and $f(\pi)=-6$. Define
+$
+F(x)=\int_0^x f(t)\,dt,\qquad 0\le x\le\pi.
+$
+If
+$
+\int_0^\pi(f'(x)+F(x))\cos x\,dx=2,
+$
+find $f(0)$.
+
+**Answer: $4$**
+
+Since $F'=f$ and $F''=f'$, observe
+$
+\begin{aligned}
+\frac{d}{dx}\left(F'(x)\cos x+F(x)\sin x\right)\\
+&=(F''(x)+F(x))\cos x.
+\end{aligned}
+$
+Therefore
+$
+\begin{aligned}
+2&=\left[F'(x)\cos x+F(x)\sin x\right]_0^\pi\\
+&=-f(\pi)-f(0)\\
+&=6-f(0).
+\end{aligned}
+$
+Hence $\boxed{f(0)=4}$.
+
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2019-p2-q6" title="JEE Advanced 2019 · Paper 2 · Q6">
+**Verified PYQ · multiple correct · limit of sums**
+
+For $|a|>1$, suppose
+$
+\begin{aligned}
+\lim_{n\to\infty}\\
+\frac{1+\sqrt[3]{2}+\cdots+\sqrt[3]{n}}\\
+{n^{7/3}\displaystyle\sum_{r=1}^{n}\frac{1}{(an+r)^2}}\\
+&=54.
+\end{aligned}
+$
+Which values of $a$ are possible?
+
+- [x] $-9$
+- [ ] $-6$
+- [ ] $7$
+- [x] $8$
+
+---
+
+Divide the numerator and denominator sums by their Riemann-sum scales:
+$
+\begin{gathered}
+\frac{1}{n^{4/3}}\sum_{r=1}^n r^{1/3}\\
+\longrightarrow \int_0^1x^{1/3}\,dx=\frac34,
+\end{gathered}
+$
+and
+$
+\begin{aligned}
+n\sum_{r=1}^n\frac{1}{(an+r)^2}
+&\longrightarrow \int_0^1\frac{dx}{(a+x)^2}\\
+&=\frac{1}{a(a+1)}.
+\end{aligned}
+$
+Thus the given limit is
+$
+\begin{gathered}
+\frac34a(a+1)=54\\
+\quad\Longrightarrow\quad\\
+a^2+a-72=0.
+\end{gathered}
+$
+So $a=8$ or $a=-9$, and the correct options are $\boxed{A,D}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2019 · Paper 2 · Q13 · definite integral with trigonometric radicals</summary>
+
+**Verified PYQ · numerical response**
+
+Evaluate
+$
+\begin{gathered}
+I=\int_0^{\pi/2}\\
+\frac{3\sqrt{\cos\theta}}\\
+{(\sqrt{\cos\theta}+\sqrt{\sin\theta})^5}\,d\theta.
+\end{gathered}
+$
+
+**Answer: $0.50$**
+
+Apply $\theta\mapsto\pi/2-\theta$ and add the two expressions:
+$
+\begin{gathered}
+2I=3\int_0^{\pi/2}\\
+\frac{d\theta}{(\sqrt{\cos\theta}+\sqrt{\sin\theta})^4}.
+\end{gathered}
+$
+Put $t=\sqrt{\tan\theta}$. Then
+$
+\begin{gathered}
+\cos\theta=\frac1{\sqrt{1+t^4}},\quad\\
+\sin\theta=\frac{t^2}{\sqrt{1+t^4}},\quad\\
+d\theta=\frac{2t}{1+t^4}\,dt.
+\end{gathered}
+$
+Hence
+$
+\begin{aligned}
+2I&=6\int_0^\infty\frac{t}{(1+t)^4}\,dt\\
+&=6\left(\frac12-\frac13\right)=1.
+\end{aligned}
+$
+Therefore $\boxed{I=\frac12}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2018 · Paper 2 · Q7 · fractional-power definite integral</summary>
+
+**Verified PYQ · numerical response**
+
+Evaluate
+$
+\begin{gathered}
+I=\int_0^{1/2}\\
+\frac{1+\sqrt3}\\
+{\left((x+1)^2(1-x)^6\right)^{1/4}}\,dx.
+\end{gathered}
+$
+
+**Answer: $2$**
+
+Put
+$
+u=\sqrt{\frac{1+x}{1-x}}.
+$
+Then
+$
+du=\frac{dx}{\sqrt{1+x}(1-x)^{3/2}},
+$
+which is exactly the reciprocal of the fourth-root factor. The limits $x=0$ and $x=1/2$ become $u=1$ and $u=\sqrt3$. Thus
+$
+\begin{aligned}
+I&=(1+\sqrt3)\int_1^{\sqrt3}du\\
+&=(1+\sqrt3)(\sqrt3-1)=\boxed2.
 \end{aligned}
 $
 
-Find $J^2-I^2$.
+</details>
 
-<figure>
-  <ThemeSvg svg={integralsSignedAreaGraph} />
-  <figcaption>Positive and negative regions are shaded separately.</figcaption>
-</figure>
+<details class="entrance-question">
+<summary>JEE Advanced 2018 · Paper 1 · Q11 · limit as a sum</summary>
 
-- [ ] $4$
-- [x] $8$
-- [ ] $9$
-- [ ] $16$
+**Verified PYQ · numerical response**
 
----
-
-The positive triangular area is $A_+=\frac12(4)(2)=4$. The negative triangular area has magnitude $A_-=\frac12(1)(1)=\frac12$.
-
-Therefore $I=A_+-A_-=\frac72$ and $J=A_++A_-=\frac92$. Hence
-
+For positive integer $n$, define
 $
-J^2-I^2=(J-I)(J+I)=1\times8=\boxed{8}.
+y_n=\frac1n\left((n+1)(n+2)\cdots(2n)\right)^{1/n}.
+$
+If $L=\lim_{n\to\infty}y_n$, find $\lfloor L\rfloor$.
+
+**Answer: $1$**
+
+Take logarithms:
+$
+\begin{aligned}
+\ln y_n
+&=\frac1n\sum_{k=1}^n\ln\left(1+\frac{k}{n}\right)\\
+&\longrightarrow\int_0^1\ln(1+x)\,dx\\
+&=2\ln2-1.
+\end{aligned}
+$
+Hence $L=e^{2\ln2-1}=4/e\approx1.47$, so
+$\boxed{\lfloor L\rfloor=1}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2017 · Paper 1 · Q45 · integral-defined function</summary>
+
+**Verified PYQ · integer response**
+
+A differentiable function $f$ satisfies $f(0)=0$, $f(\pi/2)=3$ and $f'(0)=1$. For $0<x\le\pi/2$, define
+$
+\begin{gathered}
+g(x)=\int_x^{\pi/2}\\
+\left(f'(t)\csc t-\cot t\,\csc t\,f(t)\right)\,dt.
+\end{gathered}
+$
+Find $\displaystyle\lim_{x\to0^+}g(x)$.
+
+**Answer: $2$**
+
+The integrand is the derivative
+$
+\begin{aligned}
+\frac{d}{dt}(f(t)\csc t)\\
+&=f'(t)\csc t-\cot t\,\csc t\,f(t).
+\end{aligned}
+$
+Therefore
+$
+g(x)=3-\frac{f(x)}{\sin x}.
+$
+Using $f(0)=0$ and $f'(0)=1$,
+$
+\begin{aligned}
+\lim_{x\to0^+}\frac{f(x)}{\sin x}\\
+&=\frac{f'(0)}{\cos0}=1.
+\end{aligned}
+$
+Thus $\boxed{\lim_{x\to0^+}g(x)=2}$.
+
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2017-p2-q50" title="JEE Advanced 2017 · Paper 2 · Q50">
+**Verified PYQ · multiple correct · bounds for a sum of definite integrals**
+
+Let
+$
+\begin{gathered}
+I=\sum_{k=1}^{98}\int_k^{k+1}\\
+\frac{k+1}{x(x+1)}\,dx.
+\end{gathered}
+$
+Which statements are correct?
+
+- [ ] $I>\ln99$
+- [x] $I<\ln99$
+- [ ] $I<\dfrac{49}{50}$
+- [x] $I>\dfrac{49}{50}$
+
+---
+
+For $k<x<k+1$,
+$
+\frac1{x+1}<\frac{k+1}{x(x+1)}<\frac1x.
+$
+Integrating on each interval and summing gives
+$
+\ln50<I<\ln99.
+$
+Since $\ln50>49/50$, we obtain
+$
+\boxed{\frac{49}{50}<I<\ln99}.
+$
+The correct options are $\boxed{B,D}$.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2016-p2-q40" title="JEE Advanced 2016 · Paper 2 · Q40">
+**Verified PYQ · single correct · definite integral**
+
+Evaluate
+$
+\begin{gathered}
+I=\int_{-\pi/2}^{\pi/2}\\
+\frac{x^2\cos x}{1+e^x}\,dx.
+\end{gathered}
+$
+
+- [x] $\dfrac{\pi^2}{4}-2$
+- [ ] $\dfrac{\pi^2}{4}+2$
+- [ ] $\pi^2-e^{\pi/2}$
+- [ ] $\pi^2+e^{\pi/2}$
+
+---
+
+Pair the integrand at $x$ and $-x$, using
+$
+\frac1{1+e^x}+\frac1{1+e^{-x}}=1.
+$
+Then
+$
+\begin{aligned}
+2I&=\int_{-\pi/2}^{\pi/2}x^2\cos x\,dx\\
+&=2\int_0^{\pi/2}x^2\cos x\,dx\\
+&=2\left[\;x^2\sin x+2x\cos x-2\sin x\;\right]_0^{\pi/2}\\
+&=\frac{\pi^2}{2}-4.
+\end{aligned}
+$
+Therefore $\boxed{I=\frac{\pi^2}{4}-2}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2019 · Paper 1 · Q17 · definite integral with exponential symmetry</summary>
+
+**Verified PYQ · numerical response**
+
+If
+$
+\begin{gathered}
+I=\frac2\pi\int_{-\pi/4}^{\pi/4}\\
+\frac{dx}{(1+e^{\sin x})(2-\cos2x)},
+\end{gathered}
+$
+find $27I^2$.
+
+**Answer: $4$**
+
+Pair $x$ and $-x$, using
+$
+\frac1{1+e^{\sin x}}+\frac1{1+e^{-\sin x}}=1.
+$
+Since $2-\cos2x$ is even,
+$
+\begin{aligned}
+I&=\frac2\pi\int_0^{\pi/4}\frac{dx}{2-\cos2x}\\
+&=\frac2\pi\int_0^1\frac{dt}{1+3t^2}
+\qquad(t=\tan x)\\
+&=\frac2\pi\cdot\frac1{\sqrt3}
+\left[\tan^{-1}(\sqrt3t)\right]_0^1\\
+&=\frac{2}{3\sqrt3}.
+\end{aligned}
+$
+Thus $\boxed{27I^2=4}$.
+
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2016 · Paper 1 · Q52 · integral equation and monotonicity</summary>
+
+**Verified PYQ · integer response**
+
+Find the number of distinct $x\in[0,1]$ satisfying
+$
+\int_0^x\frac{t^2}{1+t^4}\,dt=2x-1.
+$
+
+**Answer: $1$**
+
+Define
+$
+h(x)=\int_0^x\frac{t^2}{1+t^4}\,dt-2x+1.
+$
+Then
+$
+\begin{gathered}
+h'(x)=\frac{x^2}{1+x^4}-2<0\\
+\qquad(0\le x\le1),
+\end{gathered}
+$
+because $x^2/(1+x^4)\le1/2$. Hence $h$ is strictly decreasing. Also $h(0)=1>0$, while
+$
+h(1)=\int_0^1\frac{t^2}{1+t^4}\,dt-1<0.
+$
+By continuity and strict monotonicity, there is exactly one root in $[0,1]$: $\boxed1$.
+
+</details>
+
+
+<Quiz id="math-integrals-adv-pyq-2015-p2-periodic-integral-ratio" title="JEE Advanced 2015 · Paper 2 · Periodic integral ratio">
+**Verified PYQ · multiple correct · definite integrals with periodic factors** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-029/) · [official Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf))
+
+Let
+$
+L=\frac{\int_0^{4\pi}e^t(\sin^6(at)+\cos^4(at))\,dt}{\int_0^\pi e^t(\sin^6(at)+\cos^4(at))\,dt}.
+$
+Which pairs $(a,L)$ are possible?
+
+- [x] $a=2,\quad L=\dfrac{e^{4\pi}-1}{e^\pi-1}$
+- [ ] $a=2,\quad L=\dfrac{e^{4\pi}+1}{e^\pi+1}$
+- [x] $a=4,\quad L=\dfrac{e^{4\pi}-1}{e^\pi-1}$
+- [ ] $a=4,\quad L=\dfrac{e^{4\pi}+1}{e^\pi+1}$
+
+---
+
+For $a=2$ and $a=4$, the periodic factor
+$
+P_a(t)=\sin^6(at)+\cos^4(at)
+$
+has period dividing $\pi$. Split the numerator into four intervals of length $\pi$ and put $t=u+k\pi$:
+$
+\begin{aligned}
+\int_0^{4\pi}e^tP_a(t)\,dt
+&=\sum_{k=0}^{3}e^{k\pi}
+\int_0^\pi e^uP_a(u)\,du\\\\
+&=\left(1+e^\pi+e^{2\pi}+e^{3\pi}\right)
+\int_0^\pi e^uP_a(u)\,du.
+\end{aligned}
+$
+Thus
+$
+\begin{aligned}
+L&=1+e^\pi+e^{2\pi}+e^{3\pi}\\
+&=\frac{e^{4\pi}-1}{e^\pi-1}.
+\end{aligned}
+$
+The correct options are $\boxed{A,C}$.
+</Quiz>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2012 · Paper 2 · Q55 · symmetric definite integral</summary>
+
+**Verified PYQ · single-correct** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-017/) · [official Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf))
+
+Evaluate
+$
+I=\int_{-\pi/2}^{\pi/2}\left(x^2+\ln\frac{\pi+x}{\pi-x}\right)\cos x\,dx.
+$
+
+- [ ] $0$
+- [x] $\dfrac{\pi^2}{2}-4$
+- [ ] $\dfrac{\pi^2}{2}+4$
+- [ ] $\pi^2$
+
+The logarithmic term is odd because
+$
+\ln\frac{\pi-x}{\pi+x}=-\ln\frac{\pi+x}{\pi-x},
+$
+while $\cos x$ is even. Its integral over symmetric limits vanishes. Hence
+$
+\begin{aligned}
+I&=2\int_0^{\pi/2}x^2\cos x\,dx\\\\
+&=2\left[x^2\sin x+2x\cos x-2\sin x\right]_0^{\pi/2}\\\\
+&=\boxed{\frac{\pi^2}{2}-4}.
+\end{aligned}
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2011 · Paper 1 · definite integral by reflection</summary>
+
+**Verified PYQ · single-correct** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-014/) · [official Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf))
+
+Evaluate
+$
+I=\int_{\sqrt{\ln2}}^{\sqrt{\ln3}}\frac{x\sin x^2}{\sin x^2+\sin(\ln6-x^2)}\,dx.
+$
+
+- [x] $\dfrac14\ln\dfrac32$
+- [ ] $\dfrac12\ln\dfrac32$
+- [ ] $\ln\dfrac32$
+- [ ] $\dfrac16\ln\dfrac32$
+
+Put $t=x^2$, so $x\,dx=dt/2$ and the bounds become $\ln2,\ln3$. Since these add to $\ln6$, the substitution $t\mapsto\ln6-t$ maps the interval to itself and interchanges the two sine terms. Adding the transformed integral gives
+$
+\begin{aligned}
+2I&=\frac12\int_{\ln2}^{\ln3}dt\\
+&=\frac12\ln\frac32.
+\end{aligned}
+$
+Therefore $\boxed{I=\frac14\ln\frac32}$.
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2008 · Paper 1 · fundamental theorem of calculus</summary>
+
+**Verified PYQ · single-correct** ([question locator](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-005/) · [official Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf))
+
+The equation
+$
+y^3-3y+x=0
+$
+defines a unique differentiable function $g(x)$ on $(-2,2)$ with $g(0)=0$. Which expression equals
+$
+\int_{-1}^{1}g'(x)\,dx?
+$
+
+- [ ] $2g(-1)$
+- [ ] $0$
+- [ ] $-2g(1)$
+- [x] $2g(1)$
+
+By the fundamental theorem,
+$
+\int_{-1}^{1}g'(x)\,dx=g(1)-g(-1).
+$
+If $y$ solves $y^3-3y+x=0$, then $-y$ solves the equation with $-x$. The branch through the origin is odd, so $g(-1)=-g(1)$. Therefore
+$
+\boxed{\int_{-1}^{1}g'(x)\,dx=2g(1)}.
+$
+</details>
+
+
+<details class="entrance-question">
+<summary>JEE Advanced 2015 · Paper 1 · Q47 · variable-limit integral and FTC</summary>
+
+**Verified PYQ · cross-topic · Leibniz rule / fundamental theorem of calculus** ([paper and worked solution](https://www.vidyalankar.org/iitjee/assets/docs/iitjee-advanced-2015-question-paper-1-with-solutions.pdf#page=27))
+
+Let
+$
+F(x)=\int_x^{x^2+\pi/6}2\cos^2t\,dt
+$
+and let $f:[0,\frac12]\to[0,\infty)$ be continuous. If, for every $a\in[0,\frac12]$, $F'(a)+2$ equals the area under $y=f(x)$ from $x=0$ to $x=a$, find $f(0)$.
+
+**Answer: $3$**
+
+By the Leibniz rule,
+$
+F'(x)=4x\cos^2\left(x^2+\frac\pi6\right)-2\cos^2x.
+$
+Differentiate the given equality
+$
+\int_0^a f(x)\,dx=F'(a)+2
+$
+with respect to $a$:
+$
+f(a)=F''(a).
+$
+At $a=0$,
+$
+\begin{aligned}
+f(0)&=F''(0)\\\\
+&=4\cos^2\frac\pi6+2\sin0\\\\
+&=3.
+\end{aligned}
+$
+</details>
+
+<details class="entrance-question">
+<summary>JEE Advanced 2015 · Paper 2 · Q46 · exponential derivative integral</summary>
+
+**Verified PYQ · numerical response** ([official Paper 2, answer key](https://jeeadv.ac.in/past_qps/2015_2.pdf#page=23))
+
+If
+$
+\begin{gathered}
+\alpha=\int_0^1
+e^{9x+3\tan^{-1}x}
+\frac{12+9x^2}{1+x^2}\,dx,
+\end{gathered}
+$
+evaluate
+$
+\ln|1+\alpha|-\frac{3\pi}{4}.
+$
+
+**Answer: $9$**
+
+Since
+$
+\begin{aligned}
+\frac{d}{dx}(9x+3\tan^{-1}x)
+&=9+\frac{3}{1+x^2}\\
+&=\frac{12+9x^2}{1+x^2}.
+\end{aligned}
+$
+the integrand is
+$
+\frac{d}{dx}e^{9x+3\tan^{-1}x}.
+$
+Therefore
+$
+\alpha=e^{9+3\pi/4}-1,
+$
+and
+$
+\boxed{\ln|1+\alpha|-\frac{3\pi}{4}=9}.
+$
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2015-p2-q55" title="JEE Advanced 2015 · Paper 2 · Q55">
+**Verified PYQ · multiple correct · trigonometric substitution and integration by parts** ([official Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf#page=27))
+
+Let
+$
+\begin{gathered}
+f(x)=7\tan^8x+7\tan^6x-3\tan^4x-3\tan^2x,\\
+-\frac\pi2<x<\frac\pi2.
+\end{gathered}
+$
+Which statements are correct?
+
+- [x] $\displaystyle\int_0^{\pi/4}xf(x)\,dx=\frac1{12}$
+- [x] $\displaystyle\int_0^{\pi/4}f(x)\,dx=0$
+- [ ] $\displaystyle\int_0^{\pi/4}xf(x)\,dx=\frac16$
+- [ ] $\displaystyle\int_0^{\pi/4}f(x)\,dx=1$
+
+---
+
+Put $t=\tan x$. Since
+$
+f(x)=(1+\tan^2x)(7\tan^6x-3\tan^2x),
+$
+we obtain
+$
+\begin{aligned}
+\int_0^{\pi/4}f(x)\,dx
+&=\int_0^1(7t^6-3t^2)\,dt\\
+&=1-1=0.
+\end{aligned}
+$
+For the weighted integral, use integration by parts with
+$
+\begin{gathered}
+u=\tan^{-1}t,\qquad\\
+dv=(7t^6-3t^2)\,dt.
+\end{gathered}
+$
+Then $v=t^7-t^3$, whose endpoint values at $0$ and $1$ are both zero:
+$
+\begin{aligned}
+\int_0^{\pi/4}xf(x)\,dx
+&=-\int_0^1\frac{t^7-t^3}{1+t^2}\,dt\\\\
+&=\int_0^1(t^3-t^5)\,dt\\\\
+&=\frac14-\frac16=\frac1{12}.
+\end{aligned}
+$
+The correct options are $\boxed{A,B}$.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2015-p2-q56" title="JEE Advanced 2015 · Paper 2 · Q56">
+**Verified PYQ · single correct · bounding an integral from derivative bounds** ([official Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf#page=27))
+
+Let
+$
+\begin{gathered}
+f'(x)=\frac{192x^3}{2+\sin^4(\pi x)},\\
+f\left(\frac12\right)=0.
+\end{gathered}
+$
+If
+$
+m\le\int_{1/2}^{1}f(x)\,dx\le M,
+$
+which pair $(m,M)$ is valid?
+
+- [ ] $(13,24)$
+- [ ] $(\frac14,\frac12)$
+- [ ] $(-11,0)$
+- [x] $(1,12)$
+
+---
+
+Since $0\le\sin^4(\pi x)\le1$,
+$
+64x^3\le f'(x)\le96x^3.
+$
+Integrate from $1/2$ to $x$:
+$
+\begin{gathered}
+16\left(x^4-\frac1{16}\right)\\
+\le f(x)\le\\
+24\left(x^4-\frac1{16}\right).
+\end{gathered}
+$
+Integrating again over $[1/2,1]$ gives
+$
+\begin{gathered}
+\frac{13}{5}\\
+\le\int_{1/2}^{1}f(x)\,dx\\
+\le\frac{39}{10}.
+\end{gathered}
+$
+Both bounds lie inside $[1,12]$, so option D is valid.
+</Quiz>
+
+<Quiz id="math-integrals-adv-pyq-2014-p2-q42" title="JEE Advanced 2014 · Paper 2 · Q42">
+**Verified PYQ · single correct · hyperbolic substitution** ([official Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf#page=29))
+
+The integral
+$
+\int_{\pi/4}^{\pi/2}(2\csc x)^{17}\,dx
+$
+equals which expression?
+
+- [x] $\displaystyle\int_0^{\ln(1+\sqrt2)}2(e^u+e^{-u})^{16}\,du$
+- [ ] $\displaystyle\int_0^{\ln(1+\sqrt2)}(e^u+e^{-u})^{17}\,du$
+- [ ] $\displaystyle\int_0^{\ln(1+\sqrt2)}(e^u-e^{-u})^{17}\,du$
+- [ ] $\displaystyle\int_0^{\ln(1+\sqrt2)}2(e^u-e^{-u})^{16}\,du$
+
+---
+
+Put
+$
+u=\ln(\csc x+\cot x).
+$
+Then
+$
+e^u+e^{-u}=2\csc x,\qquad du=-\csc x\,dx.
+$
+The limits $x=\pi/4,\pi/2$ become $u=\ln(1+\sqrt2),0$. Hence
+$
+\begin{aligned}
+\int_{\pi/4}^{\pi/2}(2\csc x)^{17}\,dx
+&=\int_{\ln(1+\sqrt2)}^0
+(e^u+e^{-u})^{16}(-2\,du)\\\\
+&=\boxed{\int_0^{\ln(1+\sqrt2)}2(e^u+e^{-u})^{16}\,du}.
+\end{aligned}
 $
 </Quiz>
 
-<Quiz id="math-integrals-adv-practice-12" title="Integration by parts with an endpoint">
-**Original practice — not a PYQ.**
+<Quiz id="math-integrals-adv-pyq-2014-p2-q44" title="JEE Advanced 2014 · Paper 2 · Q44">
+**Verified PYQ · single correct · integral-defined function and FTC** ([official Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf#page=29))
 
-Evaluate $\int_0^{\pi/2}x\cos x\,dx$.
+Let $f:[0,2]\to\mathbb R$ be continuous on $[0,2]$, differentiable on $(0,2)$, and $f(0)=1$. Define
+$
+F(x)=\int_0^{x^2}f(\sqrt t)\,dt.
+$
+If $F'(x)=f'(x)$ for all $x\in(0,2)$, find $F(2)$.
 
-- [ ] $\frac\pi2+1$
-- [x] $\frac\pi2-1$
-- [ ] (1)
-- [ ] (pi/2)
-
----
-
-By parts, $\int x\cos x\,dx=x\sin x+\cos x$. Evaluating from $0$ to $\pi/2$ gives $\pi/2-1$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-13" title="Improper logarithmic integral">
-**Original practice — not a PYQ.**
-
-Evaluate the convergent improper integral $\int_0^1\ln x\,dx$.
-
-- [ ] (0)
-- [x] (-1)
-- [ ] (1)
-- [ ] (-1/2)
+- [ ] $e^2-1$
+- [x] $e^4-1$
+- [ ] $e-1$
+- [ ] $e^4$
 
 ---
 
-An antiderivative is $x\ln x-x$. The limit $x\ln x\to0$ as $x\to0^+$, so the value is $-1$.
+By the chain rule and the FTC,
+$
+F'(x)=2x f(x).
+$
+Thus $f'(x)=2xf(x)$ with $f(0)=1$, giving
+$
+f(x)=e^{x^2}.
+$
+Therefore
+$
+\begin{aligned}
+F(2)&=\int_0^4 f(\sqrt t)\,dt\\
+&=\int_0^4e^t\,dt\\
+&=\boxed{e^4-1}.
+\end{aligned}
+$
 </Quiz>
 
-<Quiz id="math-integrals-adv-practice-14" title="Completed-square denominator">
-**Original practice — not a PYQ.**
+<details class="entrance-question">
+<summary>JEE Advanced 2014 · Paper 1 · Q57 · definite integral with a second derivative</summary>
 
-Evaluate $\int\frac{dx}{x^2+2x+2}$.
+**Verified PYQ · numerical response** ([question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-019/) · [Paper 1 Q57 scan](https://cms.careerpoint.ac.in/pdf/que_1733399586.pdf#page=42) · [official Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf))
 
-- [x] $\tan^{-1}(x+1)+C$
-- [ ] $\frac12\tan^{-1}(x+1)+C$
-- [ ] $\ln(x^2+2x+2)+C$
-- [ ] $\sin^{-1}(x+1)+C$
+Evaluate
+$
+I=\int_0^1 4x^3\frac{d^2}{dx^2}(1-x^2)^5\,dx.
+$
+
+**Answer: $2$**
+
+Integrate by parts twice. The endpoint terms vanish:
+$
+\begin{aligned}
+I
+&=-12\int_0^1x^2\frac{d}{dx}(1-x^2)^5\,dx\\\\
+&=24\int_0^1x(1-x^2)^5\,dx\\\\
+&=24\left[-\frac{(1-x^2)^6}{12}\right]_0^1\\\\
+&=\boxed2.
+\end{aligned}
+$
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2010-p1-q41" title="JEE Advanced 2010 · Paper 1 · Q41">
+**Verified PYQ · single correct · polynomial division** ([official-paper question record and worked solution](https://cracku.in/jee-advanced-2010-paper-1-question-paper-solved?page=4))
+
+Evaluate
+$
+I=\int_0^1\frac{x^4(1-x)^4}{1+x^2}\,dx.
+$
+
+- [x] $\displaystyle\frac{22}{7}-\pi$
+- [ ] $\displaystyle\frac{2}{105}$
+- [ ] $0$
+- [ ] $\displaystyle\frac{71}{15}-\frac{3\pi}{2}$
 
 ---
 
-Complete the square: $x^2+2x+2=(x+1)^2+1$. The integral is $\tan^{-1}(x+1)+C$.
+Polynomial division gives
+$
+\begin{aligned}
+\frac{x^4(1-x)^4}{1+x^2}
+&=x^6-4x^5+5x^4-4x^2+4-\frac4{1+x^2}.
+\end{aligned}
+$
+Therefore
+$
+\begin{aligned}
+I&=\left[\frac{x^7}{7}-\frac{2x^6}{3}+x^5-\frac{4x^3}{3}
++4x-4\tan^{-1}x\right]_0^1\\\\
+&=\boxed{\frac{22}{7}-\pi}.
+\end{aligned}
+$
 </Quiz>
 
-<Quiz id="math-integrals-adv-practice-15" title="Exponential substitution">
-**Original practice — not a PYQ.**
+<details class="entrance-question">
+<summary>JEE Advanced 2013 · Paper 2 · limit of a sum as a definite integral</summary>
 
-Evaluate $\int\frac{e^x}{1+e^x}\,dx$.
+**Verified PYQ · multiple correct · Riemann-sum limit** ([question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/) · official [Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf))
 
-- [ ] $\frac{e^x}{1+e^x}+C$
-- [x] $\ln(1+e^x)+C$
-- [ ] $\ln(e^x)+C$
-- [ ] $\tan^{-1}(e^x)+C$
+For $a\in\mathbb R$, $a\ne-1$, suppose
+$\displaystyle\lim_{n\to\infty}\frac{\sum_{r=1}^{n}r^a}{(n+1)^{a-1}\sum_{r=1}^{n}(na+r)}=\frac1{60}.$
+Which values of $a$ satisfy the equation?
+
+**Answer: $a=7$ and $a=-\frac{17}{2}$ (original options B and D).**
+
+The numerator, scaled by $n^{a+1}$, tends to
+$
+\int_0^1x^a\,dx=\frac1{a+1},
+$
+while the denominator has limiting Riemann integral
+$
+\int_0^1(a+x)\,dx=a+\frac12.
+$
+Thus
+$
+\begin{aligned}
+\frac{1/(a+1)}{a+1/2}
+&=\frac{2}{(a+1)(2a+1)}\\
+&=\frac1{60}.
+\end{aligned}
+$
+So
+$
+2a^2+3a-119=0,
+$
+giving
+$
+\boxed{a=7,\quad a=-\frac{17}{2}}.
+$
+</details>
+
+<Quiz id="math-integrals-adv-pyq-2008-p1-riemann-sums" title="JEE Advanced 2008 · Paper 1 · Riemann-sum bounds">
+**Verified PYQ · multiple correct · Riemann sums** ([question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/limit-of-a-sum-as-a-definite-integral/) · official [Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf))
+
+For $n=1,2,\ldots$, let
+$
+\begin{gathered}
+S_n=\sum_{k=1}^{n}\frac{n}{n^2+kn+k^2},\\
+T_n=\sum_{k=0}^{n-1}\frac{n}{n^2+kn+k^2}.
+\end{gathered}
+$
+Which statements are true?
+
+- [x] $S_n<\dfrac{\pi}{3\sqrt3}$
+- [ ] $S_n>\dfrac{\pi}{3\sqrt3}$
+- [ ] $T_n<\dfrac{\pi}{3\sqrt3}$
+- [x] $T_n>\dfrac{\pi}{3\sqrt3}$
 
 ---
 
-Put $u=1+e^x$, so $du=e^x\,dx$. The result is $\ln u+C=\ln(1+e^x)+C$.
+Both sums approximate
+$
+\begin{aligned}
+\int_0^1\frac{dx}{1+x+x^2}
+&=\frac{\pi}{3\sqrt3}.
+\end{aligned}
+$
+The integrand is decreasing on $[0,1]$. $S_n$ is the right-endpoint sum, hence smaller; $T_n$ is the left-endpoint sum, hence larger. The correct options are $\boxed{A,D}$.
 </Quiz>
 
-<Quiz id="math-integrals-adv-practice-16" title="Linear numerator under a radical">
-**Original practice — not a PYQ.**
+<details class="entrance-question">
+<summary>JEE Advanced 2007 · Paper 1 · Q66 · matching type</summary>
+**Verified PYQ · matching type · definite-integral evaluation** ([official Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf))
 
-Evaluate $\int\frac{2x+1}{\sqrt{x^2+x+1}}\,dx$.
+Match Column I with Column II.
 
-- [ ] $\sqrt{x^2+x+1}+C$
-- [x] $2\sqrt{x^2+x+1}+C$
-- [ ] $\ln|x^2+x+1|+C$
-- [ ] $\tan^{-1}(2x+1)+C$
+| Column I | Column II |
+|---|---|
+| **A.** $\displaystyle\int_{-1}^{1}\frac{dx}{1+x^2}$ | **p.** $\frac12\ln\frac23$ |
+| **B.** $\displaystyle\int_0^1\frac{dx}{\sqrt{1-x^2}}$ | **q.** $2\ln\frac23$ |
+| **C.** $\displaystyle\int_2^3\frac{dx}{1-x^2}$ | **r.** $\frac\pi3$ |
+| **D.** $\displaystyle\int_1^2\frac{dx}{x\sqrt{x^2-1}}$ | **s.** $\frac\pi2$ |
 
----
+**Answer:** A–s, B–s, C–p, D–r.
 
-The derivative of $Q=x^2+x+1$ is $2x+1$. Therefore $\int Q^{-1/2}\,dQ=2\sqrt Q+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-17" title="Simplifying a rational integrand">
-**Original practice — not a PYQ.**
-
-Evaluate $\int\frac{x^2+2}{x^2+1}\,dx$.
-
-- [ ] $x-\tan^{-1}x+C$
-- [x] $x+\tan^{-1}x+C$
-- [ ] $\ln(x^2+1)+C$
-- [ ] $2\tan^{-1}x+C$
-
----
-
-Divide or split the numerator: $(x^2+2)/(x^2+1)=1+1/(x^2+1)$. Integrate to obtain $x+\tan^{-1}x+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-18" title="Repeated integration by parts">
-**Original practice — not a PYQ.**
-
-Evaluate $\int x^2e^x\,dx$.
-
-- [x] $e^x(x^2-2x+2)+C$
-- [ ] $e^x(x^2+2x+2)+C$
-- [ ] $e^x(x^2-2)+C$
-- [ ] $e^x(x^2-x+1)+C$
-
----
-
-Use parts twice: $\int x^2e^x\,dx=x^2e^x-2\int xe^x\,dx=e^x(x^2-2x+2)+C$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-19" title="Definite integral by integration by parts">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^\pi x\sin x\,dx$.
-
-- [ ] (0)
-- [ ] (1)
-- [x] (pi)
-- [ ] (2pi)
-
----
-
-By parts, $\int x\sin x\,dx=-x\cos x+\sin x$. At $\pi$ this is $\pi$; at $0$ it is $0$.
-</Quiz>
-
-<Quiz id="math-integrals-adv-practice-20" title="Radical substitution with changed limits">
-**Original practice — not a PYQ.**
-
-Evaluate $\int_0^1\frac{dx}{\sqrt{x}(1+\sqrt{x})}$.
-
-- [ ] $2(1-\ln2)$
-- [ ] $\ln2$
-- [x] $2\ln2$
-- [ ] $1-\ln2$
-
----
-
-Put $t=\sqrt{x}$, so $x=t^2$, $dx=2t\,dt$, and the limits remain $0,1$. The integral is $2\int_0^1dt/(1+t)=2\ln2$, so the keyed choice is the third option.
-</Quiz>
-
-## Results
+The values follow from $\tan^{-1}x$, $\sin^{-1}x$, logarithmic partial fractions, and the substitution $u=\sec^{-1}x$, respectively.
+</details>
 
 <QuizResults />
 
-JEE Advanced marking schemes vary by paper and question type. These native results show correctness, not an official total or partial-credit estimate.
-
-**Official paper references:** [JEE Advanced 2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) · [JEE Advanced 2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) · [JEE Advanced 2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) · [Official archive](https://jeeadv.ac.in/archive.html).
+**Count:** 39 distinct paper questions/stems. Every shared passage is counted once, regardless of the number of subparts.
