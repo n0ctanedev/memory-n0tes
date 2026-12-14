@@ -66,12 +66,12 @@ The Advanced bank contains **23 distinct paper stems: 22 verified PYQs and one c
 | [2026 Paper 1](https://jeeadv.ac.in/past_qps/2026_1_English.pdf) | Q1 monotonicity without a local extremum; Q2 conic tangents/circumradius with a faithful SVG redraw. |
 | [2025 Paper 1](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) | Q3 oscillatory differentiability; Q15 matching on continuity, monotonicity and extrema. |
 | [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q8 multiple-correct extrema. |
-| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q10 count of real roots through monotonicity. |
+| [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q10 numerical-value response: number of real roots, answer 1 (Section 3). |
 | [2023 Paper 2](https://jeeadv.ac.in/past_qps/2023_2_English.pdf) | Q6 floor-function continuity/differentiability; Q7 strict convexity and roots of a function-line intersection. |
 | [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q10 parameterised global extrema. |
 | [2021 Paper 1](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) | Q12 monotonicity and range of a rational function. |
-| [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q7–Q8 shared circle-region stem; Q10 stationary-point classification. |
-| [2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf) | Q2 bijectivity; Q6 maximum-perimeter rectangle; Q17 minimum distinct-root count. |
+| [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q7–Q8 one shared circle-region stem with two ordered numerical responses; Q10 local-extremum count and numerical-value response. |
+| [2020 Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf) | Q2 bijectivity; Q6 maximum-perimeter rectangle (single-correct MCQ); Q17 minimum distinct-root count (numerical-value response). |
 | [2019 Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf) | Q4 piecewise derivative graph; Q9 nested ellipse/rectangle sequence. |
 | [2019 Paper 2](https://jeeadv.ac.in/past_qps/2019_2_English.pdf) | Q5 oscillatory extrema. |
 | [2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1_English.pdf) | Q4 bounded differentiable function and mean-value arguments. |
