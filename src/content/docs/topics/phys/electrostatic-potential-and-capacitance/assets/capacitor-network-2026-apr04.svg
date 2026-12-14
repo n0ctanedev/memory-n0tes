@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
 <title id="title">Capacitor network for JEE Main 2026 April 4 Shift 2 question 37</title>
-<desc id="desc">Four-capacitor bridge. C1 and C2 connect terminal A to midpoint M in parallel because a top wire connects A to the node after C2. C4 connects midpoint M to terminal B, and C3 directly connects A to B.</desc>
+<desc id="desc">A top bridge wire connects terminal A to node N. C1 connects A to midpoint M and C2 connects M to N, so C1 and C2 are in parallel. C4 connects M to terminal B; C3 connects N to terminal B.</desc>
 <defs>
   <style>
     .wire{fill:none;stroke:var(--n0ct-text-primary);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
@@ -11,34 +11,34 @@
     .note{font:600 22px system-ui,sans-serif;fill:var(--n0ct-primary)}
   </style>
 </defs>
-<rect x="12" y="12" width="876" height="476" rx="24" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
-<text x="450" y="54" class="label" text-anchor="middle">Capacitor bridge · top wire joins A to node N</text>
-<path class="wire" d="M110 155H230M282 155H380M432 155H555M555 155H760"/>
-<path class="wire" d="M110 155V350H760V155"/>
-<path class="wire" d="M380 155V350"/>
-<path class="wire" d="M555 155V350"/>
-<path class="wire" d="M110 155V95H555V155"/>
-<path class="wire" d="M230 155H245M267 155H282"/>
-<path class="wire" d="M380 155H395M417 155H432"/>
-<path class="wire" d="M555 155H570M592 155H607"/>
-<path class="wire" d="M380 350V395"/>
-<path class="wire" d="M555 350V395"/>
-<path class="wire" d="M110 350V395M760 350V395"/>
-<path class="wire" d="M380 350H395M417 350H432"/>
-<path class="wire" d="M555 350H570M592 350H607"/>
-<path class="plate" d="M245 132V178M267 132V178"/>
-<path class="plate" d="M395 132V178M417 132V178"/>
-<path class="plate" d="M570 132V178M592 132V178"/>
-<path class="plate" d="M395 327V373M417 327V373"/>
-<circle class="node" cx="110" cy="155" r="7"/><circle class="node" cx="380" cy="155" r="7"/><circle class="node" cx="555" cy="155" r="7"/><circle class="node" cx="760" cy="350" r="7"/>
-<text x="92" y="137" class="label" text-anchor="end">A</text>
-<text x="778" y="357" class="label">B</text>
-<text x="380" y="120" class="muted" text-anchor="middle">M</text>
-<text x="555" y="120" class="muted" text-anchor="middle">N</text>
-<text x="255" y="115" class="label" text-anchor="middle">C₁</text>
-<text x="406" y="115" class="label" text-anchor="middle">C₂</text>
-<text x="581" y="115" class="label" text-anchor="middle">C₃</text>
-<text x="435" y="420" class="label" text-anchor="middle">C₄</text>
-<text x="450" y="462" class="note" text-anchor="middle">C₁ = C₂ = C₃ = 1 μF · C₄ = 2 μF</text>
-<text x="450" y="225" class="muted" text-anchor="middle">The upper bridge wire makes N and A the same node.</text>
+<rect x="12" y="12" width="876" height="496" rx="24" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
+<text x="450" y="50" class="label" text-anchor="middle">Capacitor bridge · upper wire joins A to node N</text>
+<!-- Main capacitor path A — C1 — M — C2 — N -->
+<path class="wire" d="M125 175H230M270 175H390M430 175H675"/>
+<path class="plate" d="M230 148V202M270 148V202M390 148V202M430 148V202"/>
+<!-- Bridge wire A to N -->
+<path class="wire" d="M125 175V95H675V175"/>
+<!-- C4 branch M to B -->
+<path class="wire" d="M390 175V260M390 300V405H785"/>
+<path class="plate" d="M362 260H418M362 300H418"/>
+<!-- C3 branch N to B -->
+<path class="wire" d="M675 175V260M675 300V405"/>
+<path class="plate" d="M647 260H703M647 300H703"/>
+<!-- Terminal B and node dots -->
+<path class="wire" d="M390 405H785"/>
+<path class="wire" d="M785 405H825"/>
+<circle class="node" cx="125" cy="175" r="7"/>
+<circle class="node" cx="390" cy="175" r="7"/>
+<circle class="node" cx="675" cy="175" r="7"/>
+<circle class="node" cx="785" cy="405" r="7"/>
+<text x="105" y="162" class="label" text-anchor="end">A</text>
+<text x="840" y="414" class="label">B</text>
+<text x="390" y="132" class="muted" text-anchor="middle">M</text>
+<text x="675" y="132" class="muted" text-anchor="middle">N</text>
+<text x="250" y="125" class="label" text-anchor="middle">C₁</text>
+<text x="410" y="125" class="label" text-anchor="middle">C₂</text>
+<text x="730" y="282" class="label">C₃</text>
+<text x="445" y="282" class="label">C₄</text>
+<text x="450" y="460" class="note" text-anchor="middle">C₁ = C₂ = C₃ = 1 μF · C₄ = 2 μF</text>
+<text x="450" y="492" class="muted" text-anchor="middle">C₁ ∥ C₂, then series with C₄; that branch is parallel to C₃.</text>
 </svg>

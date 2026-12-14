@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
 <title id="title">Dielectric sheet of thickness one-third of plate separation</title>
-<desc id="desc">A dielectric slab of thickness d over 3 fills the full plate area in a parallel-plate capacitor with plate separation d. The two air gaps together occupy two-thirds of the separation.</desc>
+<desc id="desc">A dielectric slab of thickness d over 3 fills the full plate area in a parallel-plate capacitor with plate separation d. The upper and lower air gaps each have thickness d over 3.</desc>
 <defs>
   <style>
     .plate{fill:none;stroke:var(--n0ct-primary);stroke-width:14}
@@ -14,18 +14,18 @@
 </defs>
 <rect x="12" y="12" width="876" height="476" rx="24" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
 <text x="450" y="54" class="label" text-anchor="middle">Partially filled parallel-plate capacitor</text>
-<path class="plate" d="M180 130H690M180 370H690"/>
-<rect class="slab" x="220" y="250" width="430" height="80" rx="8"/>
-<text x="435" y="298" class="label" text-anchor="middle">Dielectric K</text>
-<text x="435" y="350" class="muted" text-anchor="middle">Thickness d/3</text>
-<path class="dim" d="M730 130V370" marker-start="url(#darr)" marker-end="url(#darr)"/>
-<text x="758" y="255" class="dimtext">d</text>
-<path class="dim" d="M130 130V250" marker-start="url(#darr)" marker-end="url(#darr)"/>
-<text x="105" y="200" class="dimtext" text-anchor="end">d/3</text>
-<path class="dim" d="M130 250V330" marker-start="url(#darr)" marker-end="url(#darr)"/>
-<path class="dim" d="M130 330V370" marker-start="url(#darr)" marker-end="url(#darr)"/>
-<text x="105" y="315" class="dimtext" text-anchor="end">d/3</text>
-<text x="435" y="105" class="muted" text-anchor="middle">Upper air gap = d/3</text>
-<text x="435" y="415" class="muted" text-anchor="middle">Lower air gap = d/3</text>
+<path class="plate" d="M180 140H690M180 380H690"/>
+<rect class="slab" x="220" y="220" width="430" height="80" rx="8"/>
+<text x="435" y="268" class="label" text-anchor="middle">Dielectric K</text>
+<path class="dim" d="M730 140V380" marker-start="url(#darr)" marker-end="url(#darr)"/>
+<text x="758" y="265" class="dimtext">d</text>
+<path class="dim" d="M130 140V220" marker-start="url(#darr)" marker-end="url(#darr)"/>
+<path class="dim" d="M130 220V300" marker-start="url(#darr)" marker-end="url(#darr)"/>
+<path class="dim" d="M130 300V380" marker-start="url(#darr)" marker-end="url(#darr)"/>
+<text x="105" y="188" class="dimtext" text-anchor="end">d/3</text>
+<text x="105" y="268" class="dimtext" text-anchor="end">d/3</text>
+<text x="105" y="348" class="dimtext" text-anchor="end">d/3</text>
+<text x="435" y="112" class="muted" text-anchor="middle">Upper air gap = d/3</text>
+<text x="435" y="420" class="muted" text-anchor="middle">Lower air gap = d/3</text>
 <text x="435" y="460" class="label" text-anchor="middle">deff = 2d/3 + d/(3K)</text>
 </svg>
