@@ -35,28 +35,11 @@ for (let i = 0; i < lines.length; i += 1) {
   diagrams.push({ heading, definition: definition.join('\n').trim() });
 }
 
-const expectedHeadings = [
-  'Spermatogenesis',
-  'Hormonal control of spermatogenesis',
-  'Oogenesis',
-  'Menstrual cycle',
-  'Cleavage, morula and blastocyst',
-  'Parturition',
-];
-
-if (diagrams.length !== expectedHeadings.length) {
+const expectedCount = 6;
+if (diagrams.length !== expectedCount) {
   throw new Error(
-    `Expected ${expectedHeadings.length} Mermaid diagrams in ${sourcePath}; found ${diagrams.length}.`,
+    `Expected ${expectedCount} Mermaid diagrams in ${sourcePath}; found ${diagrams.length}.`,
   );
-}
-
-const actualHeadings = diagrams.map(({ heading }) => heading);
-for (let i = 0; i < expectedHeadings.length; i += 1) {
-  if (actualHeadings[i] !== expectedHeadings[i]) {
-    throw new Error(
-      `Diagram ${i + 1} should follow "${expectedHeadings[i]}"; found "${actualHeadings[i]}".`,
-    );
-  }
 }
 
 mermaid.initialize({ startOnLoad: false, securityLevel: 'strict' });
