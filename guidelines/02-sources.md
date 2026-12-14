@@ -30,13 +30,13 @@ Other suitable publications/test papers may be evaluated, including Xam Idea and
 
 ### Selection rules
 
-- Include actual, verifiable CHSE PYQs and suitable CHSE-pattern probable questions sourced from real question banks, workbooks, test papers or books.
-- This applies to Mathematics too. The previous Elements-only restriction for Maths Boards Questions is removed.
-- Elements remains the main Mathematics textbook for notes and can be a source of board practice, but it is not the exclusive source for Maths board questions.
-- A probable question must be traceable to a suitable identifiable source or source set. Do not invent a question and label it probable.
-- Filter every question against the applicable CHSE syllabus, regardless of the material from which it was found.
-- Preserve the question's intent, values, conditions and subparts. Do not label a sample-paper question as a past-year exam question.
+- For Physics, Chemistry and Biology Boards Questions, include actual, verifiable CHSE PYQs and suitable CHSE-pattern probable questions sourced from real question banks, workbooks, test papers or books. Keep every item inside the applicable CHSE syllabus.
+- **Mathematics Boards Questions are an explicit exception:** use only direct, unmodified exercise questions from Elements of Mathematics, Class XII, accepted 2017 edition (ISBN 978-81-8005-397-9). Preserve exact exercise/section locators, original values, conditions and subparts. Do not substitute other books, generic CHSE PYQs, invented items, adaptations or paraphrases and label them as Elements questions.
+- The maintainer supplied a two-part scan mirror in [Itzzakb/Books-pdf](https://github.com/Itzzakb/Books-pdf/tree/main/%2B2%202nd%20yr%20science): [Math Part 1](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf) and [Math Part 2](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf). Use these links to locate and verify textbook material; the mirror declares no licence and does not establish permission to reproduce the book.
+- A probable question in non-Mathematics Board banks must be traceable to a suitable identifiable source or source set. Do not invent a question and label it probable.
+- Preserve each selected question's intent, values, conditions and subparts. Do not label a sample-paper question as a past-year exam question.
 - Do not invent years, sessions, question numbers, marks, keys or paper metadata.
+- A public link, educational context or non-commercial/zero-revenue use is not blanket permission to reproduce protected source material. Check the terms applicable to the particular source and proposed publication; record provenance and attribution. Where permission is unclear, do not reproduce verbatim content.
 
 ## JEE and NEET sources
 

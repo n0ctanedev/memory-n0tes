@@ -10,6 +10,7 @@ This file acknowledges organisations, educators and publishers referenced or con
 - **Sikhya Jyoti / Government of Odisha** — CHSE question-paper portal: https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper
 - **Government of Odisha, ST & SC Development Department / SCSTRTI** — Class XII CHSE-pattern Workbook-cum-Question Bank for Physics, Chemistry, Mathematics, Botany and Zoology: https://stsc.odisha.gov.in/en/scst-department-workbook-cum-question-bank
 - **Odisha State Bureau of Text Book Preparation and Production** — Elements of Mathematics and state textbook references: https://textbookbureau.odisha.gov.in/
+- **Itzzakb / Books-pdf** — third-party mirror containing the +2 Science 2nd Year textbook PDFs: [Mathematics Part 1](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf) and [Mathematics Part 2](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf). The repository describes itself as a Class 12 book collection but declares no licence; treat these files as a discovery/reference mirror, not as proof of public-domain status or republication permission.
 - **National Council of Educational Research and Training (NCERT)** — official textbooks: https://ncert.nic.in/textbook.php
 - **National Testing Agency (NTA)** — JEE Main and NEET syllabi, notices, papers and answer keys: https://jeemain.nta.nic.in/ and https://neet.nta.nic.in/
 - **JEE (Advanced) organising institutes** — official past-paper archive: https://jeeadv.ac.in/archive.html
@@ -53,6 +54,7 @@ Hindi revision videos may be selected from established educators/channels after 
 
 - Third-party names, books, videos, diagrams and source material remain the property of their respective owners unless their terms state otherwise.
 - This acknowledgement does not grant a licence or permission to reproduce copyrighted question sets, book pages, diagrams, answer keys or videos.
+- Public availability, educational purpose, non-commercial use, or the fact that a project earns no money does not by itself grant permission to republish protected material. Check the rights and reuse terms for the specific source and use.
 - Reproduce third-party material only when it is openly reusable under a compatible licence, expressly authorised, supplied by the maintainer for this purpose, or otherwise has a properly reviewed legal basis.
 - Where reproduction is not permitted, link to the source or omit the material. Do not remove legally required attribution, misrepresent copied questions as independently authored, or imply source endorsement.
 - Keep individual study pages free of unnecessary publisher branding as a layout choice, while maintaining truthful acknowledgements here and useful chapter references in resources.md.

@@ -177,8 +177,8 @@ A zero-visual bank is acceptable only after a deliberate audit of official paper
 
 ## Copyright and source integrity
 
-A public repository must not wholesale reproduce a publisher's or coaching provider's copyrighted question bank merely because the material is educational or a provider is credited elsewhere.
+A public repository must not wholesale reproduce a publisher's or coaching provider's copyrighted question bank merely because the material is educational or a provider is credited elsewhere. Public availability, educational intent, non-commercial status or zero revenue does not by itself grant permission to republish protected material.
 
 Include third-party question wording only when it is openly reusable under compatible terms, licensed, authorised, user-provided for this purpose, or otherwise has a properly reviewed legal basis. A central acknowledgement does not grant a licence. Do not remove required attribution or falsely present copied material as independently authored.
 
-Where full reproduction is not permitted, use a lawful source locator/link or write a genuinely independent problem that tests the sourced concept without copying the protected expression or distinctive problem construction. Label it as practice/probable, not as a PYQ. Keep truthful source and verification records in `resources.md` and `SOURCE-DISCLOSURE.md`; the student-facing question cards do not need unnecessary publisher branding.
+Where full reproduction is not permitted, use a lawful source locator/link or write a genuinely independent problem that tests the sourced concept without copying the protected expression or distinctive problem construction. Label it as practice/probable, not as a PYQ. Keep truthful source and verification records in `resources.md` and `SOURCE-DISCLOSURE.md`; the student-facing question cards do not need unnecessary publisher branding. **Mathematics Boards Questions are a special case:** the project requires direct, unchanged Elements questions, so do not replace them with paraphrases or invented substitutes; leave the affected page/item blocked until a compatible reuse basis is documented.
