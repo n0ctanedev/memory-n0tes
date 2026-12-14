@@ -19,6 +19,8 @@ This file is the persistent execution plan and checkpoint ledger for the entire 
 
 ### Pre-implementation documentation checkpoint
 
+**Reaffirmation record — 2026-12-14:** The maintainer explicitly reaffirmed this workflow for the current PR #51 continuation. This documentation-only acknowledgement is committed before implementation resumes. It changes no checklist status, does not reopen completed items, and does not override any source or validation blocker already recorded below.
+
 When a maintainer explicitly asks that this workflow be added or reaffirmed in the plan, make the plan change the first commit on the working branch before starting any implementation checklist item. That commit must contain only `REFACTOR-PLAN.md`; it must not include implementation changes or completed-item ticks. Confirm that the documentation commit is on the PR head before continuing. This is a one-time setup checkpoint for that instruction, not an exemption from the one-item/one-commit rule below.
 
 For every incomplete checklist item, repeat this exact loop:
