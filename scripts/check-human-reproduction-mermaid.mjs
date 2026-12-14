@@ -1,7 +1,28 @@
 // astro-mermaid transforms MDX fences for client rendering; Mermaid's own parser
 // provides a focused syntax check independent of the repository-wide content audit.
+// Mermaid's DOMPurify dependency needs a DOM at module initialisation time.
 import { readFile } from 'node:fs/promises';
-import mermaid from 'mermaid';
+import { JSDOM } from 'jsdom';
+
+const dom = new JSDOM('');
+globalThis.window = dom.window;
+globalThis.document = dom.window.document;
+globalThis.Node = dom.window.Node;
+globalThis.Element = dom.window.Element;
+globalThis.HTMLElement = dom.window.HTMLElement;
+globalThis.SVGElement = dom.window.SVGElement;
+globalThis.DOMParser = dom.window.DOMParser;
+
+const domPurifyExport = (await import('dompurify')).default;
+const DOMPurify = typeof domPurifyExport.addHook === 'function'
+  ? domPurifyExport
+  : domPurifyExport(dom.window);
+if (typeof DOMPurify.addHook !== 'function') {
+  throw new Error('DOMPurify did not initialise with the JSDOM window.');
+}
+globalThis.DOMPurify = DOMPurify;
+
+const { default: mermaid } = await import('mermaid');
 
 const sourcePath = 'src/content/docs/topics/biology/human-reproduction/index.mdx';
 const source = await readFile(sourcePath, 'utf8');
