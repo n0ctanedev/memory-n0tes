@@ -41,7 +41,7 @@ const expectedHeadings = [
   'Oogenesis',
   'Menstrual cycle',
   'Cleavage, morula and blastocyst',
-  'Parturition and lactation',
+  'Parturition',
 ];
 
 if (diagrams.length !== expectedHeadings.length) {
