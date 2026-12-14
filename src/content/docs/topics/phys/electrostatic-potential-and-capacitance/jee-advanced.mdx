@@ -1,25 +1,27 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Advanced"
-description: "JEE Advanced PYQs plus multi-step practice on potential, conductors, dielectric capacitors and energy."
+description: "Twenty official-paper JEE Advanced PYQs on potential, conductors, dielectrics and capacitor energy."
 sidebar:
   label: "JEE Advanced"
   order: 7
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import potentialVsPositionSvg from './assets/potential-vs-position.svg?raw';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import bridge22 from './assets/capacitor-bridge-2022.svg?raw';
+import displace22 from './assets/dielectric-displacement-2022.svg?raw';
+import circle21 from './assets/apollonius-circle-2021.svg?raw';
+import layered15 from './assets/layered-dielectric-2015.svg?raw';
+import area14 from './assets/partial-area-dielectric-2014.svg?raw';
+import network12 from './assets/series-parallel-2012.svg?raw';
 
 # Electrostatic Potential and Capacitance — JEE Advanced
 
-This bank contains one paraphrased, verified **JEE Advanced 2026 Paper 2 Q7** and 20 independently authored Practice questions. The official JEE Advanced 2027 syllabus page has not yet published its syllabus; recheck this page when it is released. The current topics follow the established electrostatics and capacitance scope.
+**Bank quota:** 20 distinct PYQs identified from official JEE Advanced question papers. No independently authored practice fillers or publisher sample questions are counted. Every stem is paraphrased and has a worked explanation. The official JEE Advanced 2027 syllabus page was marked “Coming soon” during this audit; the chapter boundary follows the latest published syllabus and official past-paper scope.
 
-## Verified JEE Advanced PYQ
+## Verified JEE Advanced PYQs
 
-Paper identities and answer keys: [JEE Advanced official archive](https://jeeadv.ac.in/archive.html); chapter locator: [PreviousYearQuestions — Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/). Every item below is paraphrased from an official paper, with its paper/question identity retained.
-
-
+Paper identities: [JEE Advanced official archive](https://jeeadv.ac.in/archive.html). Every item retains its year, paper and question number. Native Quiz results do not emulate historical partial-marking rules.
 
 <Quiz id="epc-adv-2026-p2-q07" title="JEE Advanced 2026 · Paper 2 · Q7 · multi-select">
 Charges $q$ and $mq$ are located at $P_1(a,b)$ and $P_2(ma,mb)$ respectively, where $a,b\ne0$ and $m\ne0,1$. Let $V_1$ and $V_2$ be their individual electric potentials at a point $(x,y)$. For the stated values of $m$, select every correct locus for which $|V_1|=|V_2|$.
@@ -60,37 +62,63 @@ which reduces to $x^2+y^2-4ax-4by=0$, a circle with centre $(2a,2b)$ and radius 
 For $m=-3$, the locus is a circle, not the stated straight line. The official 2026 Paper 2 final solutions give the correct set A, B and C.
 </Quiz>
 
-## Additional verified JEE Advanced PYQs
+<Quiz id="epc-adv-pyq-2026-p2-q16" title="JEE Advanced 2026 · Paper 2 · Q16">
+**Verified PYQ · dielectric liquid redistribution**
 
-<details class="entrance-question">
-<summary>JEE Advanced 2026 · Paper 2 · Q16 — numerical response</summary>
+Two equal-area chambers lie between plates separated by $2\,\mathrm m$. One chamber is initially full of liquid of relative permittivity $15$, and the other is empty. After liquid flows, their liquid heights are $1.25\,\mathrm m$ and $0.75\,\mathrm m$. If the capacitance decrease is $(8-n)\varepsilon_0A$, find $n$.
 
-**Verified PYQ · liquid transfer between dielectric capacitor chambers**
+Numerical answer: [[1.97]]
 
-A parallel-plate capacitor is formed by two large horizontal plates separated by $2\,\mathrm m$. An insulating container between them has two equal chambers. Initially, the left chamber is filled to the top with liquid of relative permittivity $15$ and the right chamber is empty. The liquid flows through a small opening; after $500\,\mathrm s$, the liquid heights are $1.25\,\mathrm m$ and $0.75\,\mathrm m$. If the decrease in capacitance is $(8-n)\varepsilon_0$, find $n$.
+---
 
-**Answer: $1.97$**
+Initially $C_0/(\varepsilon_0A)=15/2+1/2=8$. After transfer, air and liquid layers are in series within each chamber, and the chambers are parallel:
+$
+\frac{C_f}{\varepsilon_0A}=\frac1{0.75+1.25/15}+\frac1{1.25+0.75/15}
+=1.2+\frac{10}{13}\approx1.96923.
+$
+Thus $n\approx\boxed{1.97}$.
+</Quiz>
 
-Each chamber contributes a parallel-plate capacitance with air and liquid layers in series:
+<Quiz id="epc-adv-pyq-2025-p2-q05" title="JEE Advanced 2025 · Paper 2 · Q5">
+**Verified PYQ · grounded conducting sphere · multiple correct**
+
+A positive point charge $10^{-8}\,\mathrm C$ is $20\,\mathrm{cm}$ from the centre of a neutral conducting sphere of radius $10\,\mathrm{cm}$. The sphere is grounded, then disconnected from earth. The external charge is moved a further $10\,\mathrm{cm}$ away along the same radial line. Which statements are correct?
+
+- [x] Before grounding, the sphere potential is $450\,\mathrm V$.
+- [x] The magnitude of conventional charge transfer from the sphere to earth is $5\times10^{-9}\,\mathrm C$.
+- [x] After disconnection, the sphere retains charge $-5\times10^{-9}\,\mathrm C$.
+- [ ] The final sphere potential is $300\,\mathrm V$.
+
+---
+
+Before grounding, the neutral sphere's induced charges sum to zero, so their net contribution to the potential at its centre is zero:
 $
-C=\frac{\varepsilon_0A}{h_{\rm air}+h_{\rm liquid}/K}.
+V_i=\frac{kq}{0.2}=450\,\mathrm V.
 $
-At $t=0$,
+When grounded, $V=0$. Let $Q$ be the sphere's net charge:
 $
-C_0=\frac{15}{2}\varepsilon_0+\frac12\varepsilon_0 \quad =8\varepsilon_0
+\frac{kQ}{0.1}+\frac{kq}{0.2}=0 \quad \quad\Rightarrow\quad \quad Q=-q\frac{0.1}{0.2}=-5\times10^{-9}\,\mathrm C.
 $
-for unit chamber area. At $500\,\mathrm s$,
+This means electrons flow from earth onto the sphere; equivalently, conventional positive charge of magnitude $5\,\mathrm{nC}$ flows from sphere to earth. Disconnecting earth traps $Q$. After moving the external charge to $0.3\,\mathrm m$,
 $
-\begin{aligned}
-C_L/\varepsilon_0&=\frac1{0.75+1.25/15}=1.2,\\
-C_R/\varepsilon_0&=\frac1{1.25+0.75/15}=\frac{10}{13}.
-\end{aligned}
+V_f=\frac{kQ}{0.1}+\frac{kq}{0.3} \quad =-450+300 \quad =\boxed{-150\,\mathrm V}.
 $
-Thus $C_{500}\approx1.969\varepsilon_0$ and
-$
-8-1.969=8-n \quad \quad\Rightarrow\quad \quad \boxed{n\approx1.97}.
-$
-</details>
+So D is false. Correct: **A, B, C**.
+
+Source: [JEE Advanced 2025 · Paper 2 · Q5](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_566.pdf#page=17); [revised solution / answer key](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Answers-and-Solutions_JEE-Advanced-2025_Paper-2_Revised.pdf#page=24).
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2024-p2-q12" title="JEE Advanced 2024 · Paper 2 · Q12">
+**Verified PYQ · line charge and spherical-shell potential**
+
+An infinite line charge of density $5\,\mathrm{nC/m}$ passes through a uniformly charged spherical shell of radius $1\,\mathrm m$ and charge $10\,\mathrm{nC}$. Point P lies on the shell at perpendicular distance $0.5\,\mathrm m$ from the line; point R is outside at distance $2\,\mathrm m$. Find $|V_P-V_R|$. Use $k=9\times10^9$ and $\ln2=0.7$.
+
+Numerical answer in volts: [[171]]
+
+---
+
+The line-charge term is $2k\lambda\ln(2/0.5)=126\,\mathrm V$. The shell term is $kQ(1-1/2)=45\,\mathrm V$, since the shell potential is constant inside and $kQ/r$ outside. Hence $\boxed{171\,\mathrm V}$.
+</Quiz>
 
 <Quiz id="epc-adv-pyq-2024-p1-q15" title="JEE Advanced 2024 · Paper 1 · Q15">
 **Verified PYQ · four parallel conducting sheets · matching**
@@ -132,344 +160,267 @@ C&=\frac{\varepsilon_0}{d}(A_{\rm air}+KA_{\rm liquid})\\
 $
 </Quiz>
 
+<Quiz id="epc-adv-pyq-2022-p1-q03" title="JEE Advanced 2022 · Paper 1 · Physics Q3">
+**Verified PYQ · capacitor bridge**
 
-<details class="entrance-question">
-<summary>JEE Advanced 2024 · Paper 2 · Q12 — numerical response</summary>
+<ThemeSvg svg={bridge22} />
 
-**Verified PYQ · potential difference due to a line charge and a spherical shell**
+Given $C_1=12\,\mu\mathrm F$, $C_2=C_3=4\,\mu\mathrm F$, $C_4=C_5=2\,\mu\mathrm F$, and ideal sources of $6\,\mathrm V$ and $2\,\mathrm V$ as shown, find the charge on $C_3$ in $\mu\mathrm C$.
 
-An infinite line charge of density $5\,\mathrm{nC/m}$ passes through a uniformly charged spherical shell of radius $1\,\mathrm m$ carrying $10\,\mathrm{nC}$. Point P is on the shell at radial distance $0.5\,\mathrm m$ from the line; point R is at radial distance $2\,\mathrm m$ from the line and outside the shell. Find $|V_P-V_R|$. Use $k=9\times10^9$ and $\ln2=0.7$.
+Numerical answer: [[8]]
 
-**Answer: $171\,\mathrm V$**
+---
 
-For the line charge,
+The ideal $2\,\mathrm V$ source fixes the potential difference across the common rails. $C_3$ is directly across them:
 $
-|\Delta V|_{\rm line}=2k\lambda\ln\frac{2}{0.5} \quad =2(9\times10^9)(5\times10^{-9})(\ln4) \quad =126\,\mathrm V.
+Q_3=C_3V=4\times2=\boxed{8\,\mu\mathrm C}.
 $
-For the spherical shell, the potential is constant inside and equals $kQ/R$; at $r=2\,\mathrm m$ it is $kQ/2$. Thus
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2022-p1-q09" title="JEE Advanced 2022 · Paper 1 · Physics Q9">
+**Verified PYQ · dielectric capacitor with displaced plates**
+
+<ThemeSvg svg={displace22} />
+
+A parallel-plate capacitor of initial gap $d$ is filled with dielectric $K>1$ and remains connected to a battery of voltage $V$. Both plates move outwards by $d/2$, so the final gap is $2d$. Select the correct statement(s).
+
+- [ ] The field in the dielectric decreases by a factor $2K$.
+- [x] The final capacitance is $C_i/(K+1)$.
+- [ ] The plate voltage increases by a factor $K+1$.
+- [ ] The work done is independent of $K$.
+
+---
+
+The total air gap is $d$ and the dielectric thickness is $d$. The two layers are in series:
 $
-|\Delta V|_{\rm shell} \quad =kQ\left(1-\frac12\right) \quad =45\,\mathrm V.
+C_f=\frac{\varepsilon_0A}{d+d/K}=\frac{C_i}{K+1}.
 $
-The contributions add for these points:
+The battery remains connected, so voltage is fixed. Only B is correct.
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2021-p1-q09" title="JEE Advanced 2021 · Paper 1 · Q9">
+**Verified PYQ · zero-potential circle radius**
+
+<ThemeSvg svg={circle21} />
+
+Charges $-Q$ and $+Q/\sqrt3$ are fixed at $(0,0)$ and $(2,0)$. The zero-potential locus is a circle of radius $R$. Find $R$ to two decimal places.
+
+Numerical answer: [[1.73]]
+
+---
+
 $
-|V_P-V_R|=126+45=\boxed{171\,\mathrm V}.
+-\frac{kQ}{r_1}+\frac{kQ}{\sqrt3r_2}=0
+\Rightarrow r_1=\sqrt3r_2.
 $
-</details>
-
-
-<Quiz id="epc-adv-pyq-2025-p2-q05" title="JEE Advanced 2025 · Paper 2 · Q5">
-**Verified PYQ · grounded conducting sphere · multiple correct**
-
-A positive point charge $10^{-8}\,\mathrm C$ is $20\,\mathrm{cm}$ from the centre of a neutral conducting sphere of radius $10\,\mathrm{cm}$. The sphere is grounded, then disconnected from earth. The external charge is moved a further $10\,\mathrm{cm}$ away along the same radial line. Which statements are correct?
-
-- [x] Before grounding, the sphere potential is $450\,\mathrm V$.
-- [x] The magnitude of conventional charge transfer from the sphere to earth is $5\times10^{-9}\,\mathrm C$.
-- [x] After disconnection, the sphere retains charge $-5\times10^{-9}\,\mathrm C$.
-- [ ] The final sphere potential is $300\,\mathrm V$.
-
----
-
-Before grounding, the neutral sphere's induced charges sum to zero, so their net contribution to the potential at its centre is zero:
+Thus
 $
-V_i=\frac{kq}{0.2}=450\,\mathrm V.
+x^2+y^2=3[(x-2)^2+y^2]\Rightarrow(x-3)^2+y^2=3.
 $
-When grounded, $V=0$. Let $Q$ be the sphere's net charge:
+Therefore $R=\sqrt3\approx\boxed{1.73}$.
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2021-p1-q10" title="JEE Advanced 2021 · Paper 1 · Q10">
+**Verified PYQ · zero-potential circle centre**
+
+For the two-charge configuration in the preceding JEE Advanced 2021 Paper 1 question, the zero-potential circle has centre $(b,0)$. Find $b$.
+
+Numerical answer: [[3]]
+
+---
+
+The locus is $(x-3)^2+y^2=3$, so $\boxed{b=3}$.
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2019-p1-q02" title="JEE Advanced 2019 · Paper 1 · Q2">
+**Verified PYQ · small hole in a charged spherical shell**
+
+A thin insulating spherical shell of radius $R$ has a small circular hole with area fraction $\alpha$ of its complete surface. The rest carries uniform charge. Let $V_O$ be the potential at the centre and $V_P$ the potential at a point $R/2$ from the centre toward the hole. The ratio $V_O/V_P$ is:
+
+- [ ] $\dfrac{1-\alpha}{1-\alpha/2}$
+- [ ] $\dfrac{1-2\alpha}{1-\alpha}$
+- [x] $\dfrac{1-\alpha}{1-2\alpha}$
+- [ ] $\dfrac1{1-2\alpha}$
+
+---
+
+The missing patch accounts for charge fraction $\alpha$. It is twice as close to P as to the centre, so its removed potential contribution is doubled at P. The remaining potentials scale as $1-\alpha$ and $1-2\alpha$:
 $
-\frac{kQ}{0.1}+\frac{kq}{0.2}=0 \quad \quad\Rightarrow\quad \quad Q=-q\frac{0.1}{0.2}=-5\times10^{-9}\,\mathrm C.
+\boxed{\frac{V_O}{V_P}=\frac{1-\alpha}{1-2\alpha}}.
 $
-This means electrons flow from earth onto the sphere; equivalently, conventional positive charge of magnitude $5\,\mathrm{nC}$ flows from sphere to earth. Disconnecting earth traps $Q$. After moving the external charge to $0.3\,\mathrm m$,
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2019-p1-q16" title="JEE Advanced 2019 · Paper 1 · Q16">
+**Verified PYQ · continuously layered dielectric**
+
+A capacitor has $N$ layers of thickness $d/N$ with relative permittivity $K_m=K(1+m/N)$, for $m=1,\ldots,N$. In the limit $N\to\infty$,
 $
-V_f=\frac{kQ}{0.1}+\frac{kq}{0.3} \quad =-450+300 \quad =\boxed{-150\,\mathrm V}.
+C=\alpha\frac{K\varepsilon_0A}{d\ln2}.
 $
-So D is false. Correct: **A, B, C**.
+Find $\alpha$.
 
-Source: [JEE Advanced 2025 · Paper 2 · Q5](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_566.pdf#page=17); [revised solution / answer key](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Answers-and-Solutions_JEE-Advanced-2025_Paper-2_Revised.pdf#page=24).
-</Quiz>
-
-
-## Potential and energy — Practice
-
-<Quiz id="epc-adv-01" title="Field at a point of zero potential">
-Two identical positive point charges are fixed symmetrically about O. Which statements about O are correct?
-
-- [x] The electric field is zero.
-- [ ] The electric potential is zero.
-- [x] The electric potential is positive.
-- [ ] Both potential and field are necessarily zero.
+Numerical answer: [[1]]
 
 ---
 
-The field vectors cancel by symmetry, but scalar potentials add: $V=2kq/a>0$.
+The layers are in series:
+$
+\frac1C=\sum_{m=1}^{N}\frac{d/N}{K(1+m/N)\varepsilon_0A}
+\to\frac{d}{K\varepsilon_0A}\int_0^1\frac{dx}{1+x}
+=\frac{d\ln2}{K\varepsilon_0A}.
+$
+Thus $\boxed{\alpha=1}$.
 </Quiz>
 
-<Quiz id="epc-adv-02" title="Zero potential does not imply zero field">
-Two equal and opposite charges are placed at equal distances from a point P. Which conclusion is necessarily correct?
+<Quiz id="epc-adv-pyq-2018-p1-q11" title="JEE Advanced 2018 · Paper 1 · Q11">
+**Verified PYQ · switching a dielectric capacitor**
 
-- [x] Potential at P is zero.
-- [ ] Electric field at P is zero.
-- [ ] Both potential and field are zero.
-- [ ] Electric field is necessarily perpendicular to the line joining the charges.
+Three uncharged capacitors have $C_1=\varepsilon_r\,\mu\mathrm F$, $C_2=1\,\mu\mathrm F$, $C_3=1\,\mu\mathrm F$. First $C_3$ is charged to $8\,\mathrm V$ with $S_1$ closed and $S_2$ open. Then $S_1$ is opened and $S_2$ closed, connecting $C_3$ in parallel with the series pair $C_1,C_2$. The final charge on $C_3$ is $5\,\mu\mathrm C$. Find $\varepsilon_r$.
+
+Numerical answer: [[1.5]]
 
 ---
 
-Equal and opposite scalar potential contributions cancel. The electric-field vectors generally point in the same direction between the charges and do not cancel.
+The final voltage is $V_f=5\,\mathrm V$. The series branch receives $8-5=3\,\mu\mathrm C$, so its equivalent capacitance is $0.6\,\mu\mathrm F$:
+$
+\frac{\varepsilon_r}{\varepsilon_r+1}=0.6
+\Rightarrow\boxed{\varepsilon_r=1.5}.
+$
 </Quiz>
 
-<Quiz id="epc-adv-03" title="Dipole potential versus dipole field">
-For a short electric dipole at a distant axial point, the magnitudes of potential and electric field vary with distance as:
+<Quiz id="epc-adv-pyq-2017-p2-q15" title="JEE Advanced 2017 · Paper 2 · Q15">
+**Verified PYQ · stored energy and resistor heat**
 
-- [ ] $V\propto r^{-3}$ and $E\propto r^{-2}$
-- [x] $V\propto r^{-2}$ and $E\propto r^{-3}$
-- [ ] Both vary as $r^{-2}$
-- [ ] Both vary as $r^{-3}$
+A capacitor $C$ is charged from an ideal source through a resistor to final voltage $V_0$. If $E_C$ is its stored energy and $E_D$ the heat dissipated, then:
+
+- [x] $E_C=E_D$
+- [ ] $E_C=E_D\ln2$
+- [ ] $E_C=\frac12E_D$
+- [ ] $E_C=2E_D$
 
 ---
 
-The axial far-potential is $kp/r^2$ and the axial far-field magnitude is $2kp/r^3$.
+The source supplies $CV_0^2$; the capacitor stores $\frac12CV_0^2$ and the remaining $\frac12CV_0^2$ becomes heat. Hence $E_C=E_D$.
 </Quiz>
 
-<Quiz id="epc-adv-04" title="Potential gradient from a graph">
-<ThemeSvg svg={potentialVsPositionSvg} />
+<Quiz id="epc-adv-pyq-2017-p2-q16" title="JEE Advanced 2017 · Paper 2 · Q16">
+**Verified PYQ · staged RC charging**
 
+A capacitor is charged in three stages with source voltages $V_0/3$, $2V_0/3$, and $V_0$, each held long enough for equilibrium. The total heat dissipated is:
 
-
-The graph gives electric potential $V$ as a function of position $x$. At point P, determine the electric-field component $E_x$.
-
-- [ ] $+40\ \mathrm{N/C}$
-- [x] $-40\ \mathrm{N/C}$
-- [ ] Zero
-- [ ] $+1/40\ \mathrm{N/C}$
+- [ ] $\frac12CV_0^2$
+- [ ] $\frac32CV_0^2$
+- [x] $\frac13\left(\frac12CV_0^2\right)$
+- [ ] $3CV_0^2$
 
 ---
 
-The field is the negative potential gradient: $E_x=-dV/dx=-40\ \mathrm{N/C}$.
+A voltage step dissipates $H=\frac12C(V_f-V_i)^2$. Each of the three increments is $V_0/3$:
+$
+E_D=3\left[\frac12C\left(\frac{V_0}{3}\right)^2\right]
+=\frac16CV_0^2
+=\boxed{\frac13\left(\frac12CV_0^2\right)}.
+$
 </Quiz>
 
-<Quiz id="epc-adv-05" title="Work along an equipotential">
-A charge is moved along an equipotential surface. Which statements are correct?
+<Quiz id="epc-adv-pyq-2015-p2-q14" title="JEE Advanced 2015 · Paper 2 · Q14">
+**Verified PYQ · two dielectric regions**
 
-- [x] The work done by the electrostatic field is zero.
-- [x] The potential difference between the endpoints is zero.
-- [ ] The electric field must vanish at every point on the path.
-- [ ] The charge must be stationary.
+<ThemeSvg svg={layered15} />
 
----
-
-Since the endpoints have equal potential, $\Delta U=q\Delta V=0$ and work by the conservative electrostatic field is zero. The field can be non-zero and normal to the equipotential surface.
-</Quiz>
-
-<Quiz id="epc-adv-06" title="Dipole orientation and energy">
-A dipole of moment $p$ is rotated slowly in a uniform field from parallel to perpendicular orientation. The external work is:
-
-- [ ] $-pE$
-- [x] $+pE$
-- [ ] Zero
-- [ ] $+2pE$
-
----
-
-Initial energy is $-pE$ and final energy is zero. The external work in a slow rotation is $\Delta U=0-(-pE)=pE$.
-</Quiz>
-
-## Conductors and dielectrics — Practice
-
-<Quiz id="epc-adv-07" title="Conducting spheres connected by a wire">
-Two isolated conducting spheres of radii $R$ and $2R$ are connected by a thin wire. After equilibrium, the ratio of their surface charge densities $\sigma_R/\sigma_{2R}$ is:
-
-- [ ] $1/2$
-- [ ] $1$
-- [x] $2$
-- [ ] $4$
-
----
-
-Their potentials are equal: $kQ_R/R=kQ_{2R}/(2R)$, so $Q_R/Q_{2R}=1/2$. Surface density ratio is $(Q_R/4\pi R^2)/(Q_{2R}/16\pi R^2)=2$.
-</Quiz>
-
-<Quiz id="epc-adv-08" title="Charge redistribution between connected spheres">
-Two conducting spheres of radii $R$ and $3R$ are connected by a wire. Their final charges have ratio $Q_R:Q_{3R}$ equal to:
-
-- [x] $1:3$
-- [ ] $3:1$
-- [ ] $1:9$
-- [ ] $9:1$
-
----
-
-At equilibrium their potentials are equal, $kQ_R/R=kQ_{3R}/(3R)$, hence $Q_R:Q_{3R}=1:3$.
-</Quiz>
-
-<Quiz id="epc-adv-09" title="Potential of a conductor">
-A conductor in electrostatic equilibrium has net charge $Q$. Which statements are correct?
-
-- [x] Its entire body is at one potential.
-- [x] The electric field inside its conducting material is zero.
-- [ ] Its charge density must be uniform for every shape.
-- [x] Its external field is normal to a smooth surface.
-
----
-
-Electrostatic equilibrium makes the conductor equipotential, field-free internally, and gives a normal surface field. Uniform charge density is not guaranteed for arbitrary shapes.
-</Quiz>
-
-<Quiz id="epc-adv-10" title="Dielectric inserted into an isolated capacitor">
-An isolated charged capacitor is completely filled with a dielectric of relative permittivity $K$. Which statements are correct?
-
-- [x] Its capacitance increases by factor $K$.
-- [x] Its charge remains constant.
-- [x] Its potential difference decreases by factor $K$.
-- [x] Its stored energy decreases by factor $K$.
-
----
-
-With the battery disconnected, $Q$ is fixed. Since $C'=KC$, $V'=Q/C'=V/K$ and $U'=Q^2/(2KC)=U/K$.
-</Quiz>
-
-<Quiz id="epc-adv-11" title="Dielectric inserted with battery connected">
-A dielectric of relative permittivity $K$ completely fills a capacitor while it remains connected to an ideal battery. Which statements are correct?
-
-- [x] The capacitance becomes $KC$.
-- [x] The potential difference remains constant.
-- [x] The stored charge becomes $KQ$.
-- [x] The stored energy becomes $KU$.
-
----
-
-The battery fixes $V$. With $C'=KC$, we obtain $Q'=C'V=KQ$ and $U'=\frac12C'V^2=KU$.
-</Quiz>
-
-## Capacitor networks and energy — Practice
-
-<Quiz id="epc-adv-12" title="Two capacitors in series">
-Two capacitors $C$ and $2C$ are connected in series across voltage $V$. The ratio of potential differences across $C$ and $2C$ is:
-
-- [x] $2:1$
-- [ ] $1:2$
-- [ ] $1:1$
-- [ ] $4:1$
-
----
-
-The charge magnitudes are equal. Since $V_i=Q/C_i$, the smaller capacitor has twice the voltage: $V_C:V_{2C}=2:1$.
-</Quiz>
-
-<Quiz id="epc-adv-13" title="Energy redistribution after parallel connection">
-An uncharged capacitor $C$ is connected in parallel, with the same-polarity plates joined, to an identical capacitor initially charged to voltage $V$. Use ideal wires and no battery. The final common voltage is:
-
-- [ ] $V$
-- [ ] $V/4$
-- [x] $V/2$
-- [ ] $2V$
-
----
-
-Initial charge is $Q=CV$. Total capacitance after connection is $2C$ and charge is conserved, so $V_f=Q/(2C)=V/2$.
-</Quiz>
-
-<Quiz id="epc-adv-14" title="Energy lost after sharing charge">
-For the two identical capacitors in the preceding charge-sharing situation, the fraction of initial electrostatic energy lost is:
-
-- [ ] $1/4$
-- [x] $1/2$
-- [ ] $3/4$
-- [ ] Zero
-
----
-
-Initial energy is $U_i=\frac12CV^2$. Final energy is $\frac12(2C)(V/2)^2=CV^2/4=U_i/2$. Half the initial energy is dissipated in the idealised circuit's transient process.
-</Quiz>
-
-<Quiz id="epc-adv-15" title="Changing plate separation at fixed charge">
-An isolated parallel-plate capacitor has plate separation doubled. Neglect fringing. Which quantities change by a factor of two?
-
-- [x] Capacitance halves.
-- [x] Potential difference doubles.
-- [x] Stored energy doubles.
-- [ ] Charge doubles.
-
----
-
-At fixed plate area, $C\propto1/d$. With $Q$ fixed, $V=Q/C$ and $U=Q^2/(2C)$ both double; the charge remains unchanged.
-</Quiz>
-
-<Quiz id="epc-adv-16" title="Changing plate area at fixed voltage">
-A parallel-plate capacitor remains connected to a battery. Its plate area is doubled without changing the separation. Which statements are correct?
-
-- [x] Capacitance doubles.
-- [x] Charge doubles.
-- [x] Stored energy doubles.
-- [ ] Potential difference doubles.
-
----
-
-$C=\varepsilon_0A/d$ doubles. The battery fixes $V$, so both $Q=CV$ and $U=\frac12CV^2$ double.
-</Quiz>
-
-## Integrated Practice
-
-<Quiz id="epc-adv-17" title="Potential at the centre of a charged ring">
-A uniformly charged ring of radius $R$ and total charge $Q$ has potential at its centre:
-
-- [ ] Zero
-- [ ] $kQ/R^2$
-- [x] $kQ/R$
-- [ ] $2kQ/R$
-
----
-
-Every ring element is at distance $R$ from the centre. Potential contributions add to $k\int dq/R=kQ/R$.
-</Quiz>
-
-<Quiz id="epc-adv-18" title="Field at centre of a uniformly charged ring">
-For the same uniformly charged ring, the electric field at its centre is:
-
-- [x] Zero
-- [ ] $kQ/R^2$
-- [ ] $kQ/R$
-- [ ] Infinite
-
----
-
-By circular symmetry, opposite charge elements produce equal and opposite field contributions at the centre. The vector sum is zero, though the potential is non-zero.
-</Quiz>
-
-<Quiz id="epc-adv-19" title="Layered dielectric capacitor">
-A capacitor has dielectric layer thickness $d/3$ and relative permittivity $K=2$, with the remaining $2d/3$ filled by air. Relative to the all-air capacitance $C_0$, its capacitance is:
+A parallel-plate capacitor has area $S$ and gap $d$. Half the area is filled through the gap with dielectric constant $2$. The other half contains two dielectric layers, each $d/2$ thick, with relative permittivities $2$ and $4$. If $C_0=\varepsilon_0S/d$, the total capacitance is:
 
 - [ ] $C_0$
-- [ ] $2C_0$
-- [x] $6C_0/5$
-- [ ] $3C_0/2$
+- [ ] $\frac43C_0$
+- [x] $\frac73C_0$
+- [ ] $3C_0$
 
 ---
 
-The layers are series dielectric slabs:
-
+The fully filled half contributes $C_1=C_0$. In the layered half,
 $
-\begin{aligned}
-\frac1{C}&=\frac{d/3}{2\varepsilon_0A}+\frac{2d/3}{\varepsilon_0A}\\
-&=\frac{5d}{6\varepsilon_0A}
-\end{aligned}
+d_{\rm eff}=\frac{d/2}{2}+\frac{d/2}{4}=\frac{3d}{8},
+\quad C_2=\frac{\varepsilon_0(S/2)}{3d/8}=\frac43C_0.
 $
-
-Since $C_0=\varepsilon_0A/d$, $C=6C_0/5$.
+The two area regions are parallel, so $\boxed{C=7C_0/3}$.
 </Quiz>
 
-<Quiz id="epc-adv-20" title="Capacitor energy density">
-A parallel-plate capacitor in vacuum has uniform field magnitude $E$. If the field is doubled while the volume remains fixed, the energy density becomes:
+<Quiz id="epc-adv-pyq-2014-p1-q04" title="JEE Advanced 2014 · Paper 1 · Q4">
+**Verified PYQ · dielectric over one-third plate area**
 
-- [ ] Double
-- [ ] Half
-- [x] Four times
-- [ ] Eight times
+<ThemeSvg svg={area14} />
+
+A dielectric slab of relative permittivity $K$ fills the complete plate gap but covers one-third of the plate area. Let $C$ be total capacitance, $C_1$ the capacitance of the covered part, and $E_1,E_2$ the fields in dielectric and air regions. Neglect edge effects. Select the correct statements.
+
+- [x] $E_1/E_2=1$.
+- [ ] $E_1/E_2=1/K$.
+- [ ] $Q_1/Q_2=3/K$.
+- [x] $C/C_1=(K+2)/K$.
 
 ---
 
-Energy density is $u=\frac12\varepsilon_0E^2$. Doubling $E$ multiplies $u$ by $2^2=4$.
+The two regions are parallel, with the same gap and voltage, so the fields are equal. Also,
+$
+C_1=\frac{K\varepsilon_0A}{3d},
+\qquad C=\frac{(K+2)\varepsilon_0A}{3d}.
+$
+Correct: A and D.
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2013-p1-q15" title="JEE Advanced 2013 · Paper 1 · Q15">
+**Verified PYQ · sequential capacitor switching**
+
+Two identical capacitors $C_1,C_2$ are charged in sequence using the original switch arrangement. $C_1$ is first charged to $2V_0$ and isolated; $C_2$ is charged next. A final switch connects a battery of emf $V_0$ with reversed polarity. Which final upper-plate charges are correct?
+
+- [ ] $Q_{1,\rm upper}=-CV_0$.
+- [x] $Q_{1,\rm upper}=+CV_0$.
+- [ ] $Q_{2,\rm upper}=+CV_0$.
+- [x] $Q_{2,\rm upper}=-CV_0$.
+
+---
+
+Charge conservation at isolated nodes and the reversed final source polarity give $+CV_0$ on the upper plate of $C_1$ and $-CV_0$ on the upper plate of $C_2$. Correct: B and D.
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2012-p2-q04" title="JEE Advanced 2012 · Paper 2 · Q4">
+**Verified PYQ · series and parallel capacitor network**
+
+<ThemeSvg svg={network12} />
+
+A $4\,\mu\mathrm F$ capacitor is in series with a parallel pair of $2\,\mu\mathrm F$ and $3\,\mu\mathrm F$. The upper plate of the $4\,\mu\mathrm F$ capacitor has charge $+80\,\mu\mathrm C$. Find the charge on the upper plate of the $3\,\mu\mathrm F$ capacitor.
+
+Numerical answer in $\mu\mathrm C$: [[48]]
+
+---
+
+The parallel pair has $C_p=5\,\mu\mathrm F$ and voltage $V_p=80/5=16\,\mathrm V$. Thus
+$
+Q_3=C_3V_p=3\times16=\boxed{48\,\mu\mathrm C}.
+$
+</Quiz>
+
+<Quiz id="epc-adv-pyq-2008-p2-q34" title="JEE Advanced 2008 · Paper 2 · Q34">
+**Verified PYQ · Earth as zero-potential reference**
+
+Consider two statements:
+
+1. Earth is commonly used as the zero-potential reference in circuits.
+2. A uniformly charged thin spherical surface of radius $R$ and charge $Q$ has potential $Q/(4\pi\varepsilon_0R)$ relative to infinity.
+
+Choose the correct relation.
+
+- [x] Both statements are true, and statement 2 explains the practical use of Earth as a zero-potential reference.
+- [ ] Both statements are true, but statement 2 does not explain statement 1.
+- [ ] Statement 1 is true, but statement 2 is false.
+- [ ] Statement 1 is false, but statement 2 is true.
+
+---
+
+A spherical shell has potential $Q/(4\pi\varepsilon_0R)$. Earth's enormous radius gives it enormous capacitance, so ordinary charge transfers produce negligible potential change relative to circuit voltages. Both statements are true, and statement 2 explains the practical convention.
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-Native results require the complete correct set for multi-select questions. They do not emulate JEE Advanced section-specific partial-marking rules.
+All items are paraphrased PYQs linked to their locator in [Resources](./resources). Numerical answers are rounded only where the original exam required it. Multi-select items require the complete correct set; the native score is not a JEE Advanced marks simulation.

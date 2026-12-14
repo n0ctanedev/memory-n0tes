@@ -81,11 +81,42 @@ The Boards Questions page contains 30 independently worded written-response Prac
 
 The JEE Main bank's detailed provenance, question locators, answer-key scope, source conflicts, exclusions and visual audit are recorded in the following audit section.
 
+### JEE Advanced EPC PYQ ledger — 14 December 2026
+
+The Advanced page contains **20 paraphrased PYQs identified from original JEE Advanced question papers**. No independently authored practice fillers or publisher sample questions are counted. Official solutions/keys were checked where available; otherwise the answer is recomputed and the paper identity checked against the original.
+
+| Quiz ID | Official paper locator | Topic / answer check |
+|---|---|---|
+| `epc-adv-2026-p2-q07` | 2026 · Paper 2 · Q7 | Potential-equality loci; final answer set A, B, C. |
+| `epc-adv-pyq-2026-p2-q16` | 2026 · Paper 2 · Q16 | Dielectric liquid redistribution; n≈1.97. |
+| `epc-adv-pyq-2025-p2-q05` | 2025 · Paper 2 · Q5 | Grounded conducting sphere; revised solution checked. |
+| `epc-adv-pyq-2024-p2-q12` | 2024 · Paper 2 · Q12 | Line charge and spherical shell; 171 V recomputed. |
+| `epc-adv-pyq-2024-p1-q15` | 2024 · Paper 1 · Q15 | Four conducting sheets; matching encoded as one choice. |
+| `epc-adv-pyq-2023-p1-q05` | 2023 · Paper 1 · Q5 | Partially filled dielectric; 63 pF recomputed. |
+| `epc-adv-pyq-2022-p1-q03` | 2022 · Paper 1 · Physics Q3 | Five-capacitor network; Q3=8 μC. |
+| `epc-adv-pyq-2022-p1-q09` | 2022 · Paper 1 · Physics Q9 | Symmetric plate displacement; only B. |
+| `epc-adv-pyq-2021-p1-q09` | 2021 · Paper 1 · Q9 | Zero-potential circle radius √3. |
+| `epc-adv-pyq-2021-p1-q10` | 2021 · Paper 1 · Q10 | Shared stem; centre coordinate b=3. |
+| `epc-adv-pyq-2019-p1-q02` | 2019 · Paper 1 · Q2 | Hole in charged sphere; potential ratio derived. |
+| `epc-adv-pyq-2019-p1-q16` | 2019 · Paper 1 · Q16 | Continuous dielectric layers; α=1. |
+| `epc-adv-pyq-2018-p1-q11` | 2018 · Paper 1 · Q11 | Switched dielectric capacitor; εr=1.5. |
+| `epc-adv-pyq-2017-p2-q15` | 2017 · Paper 2 · Q15 | Single-step RC charging; stored energy equals heat. |
+| `epc-adv-pyq-2017-p2-q16` | 2017 · Paper 2 · Q16 | Three-step RC charging; heat is one-third of ½CV0². |
+| `epc-adv-pyq-2015-p2-q14` | 2015 · Paper 2 · Q14 | Layered dielectric regions; C/C0=7/3. |
+| `epc-adv-pyq-2014-p1-q04` | 2014 · Paper 1 · Q4 | One-third dielectric area; options A and D. |
+| `epc-adv-pyq-2013-p1-q15` | 2013 · Paper 1 · Q15 | Sequential switching; options B and D. |
+| `epc-adv-pyq-2012-p2-q04` | 2012 · Paper 2 · Q4 | Series-parallel network; +48 μC. |
+| `epc-adv-pyq-2008-p2-q34` | 2008 · Paper 2 · Q34 | Earth reference potential and spherical-shell potential. |
+
+**Primary source index:** [JEE Advanced official archive](https://jeeadv.ac.in/archive.html). Paper references: [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), [2025 Paper 2 revised solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Answers-and-Solutions_JEE-Advanced-2025_Paper-2_Revised.pdf), [2024 Paper 1](https://jeeadv.ac.in/past_qps/2024_1_English.pdf), [2023 Paper 1](https://jeeadv.ac.in/past_qps/2023_1_English.pdf), [2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf), [2021 Paper 1](https://jeeadv.ac.in/past_qps/2021_1_English.pdf), [2019 Paper 1](https://jeeadv.ac.in/past_qps/2019_1_English.pdf), [2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1_English.pdf), [2017 Paper 2](https://jeeadv.ac.in/past_qps/2017_2.pdf), [2015 Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf), [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf), [2013 Paper 1](https://jeeadv.ac.in/past_qps/2013_1.pdf), [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf), and [2008 Paper 2](https://jeeadv.ac.in/past_qps/2008_2.pdf).
+
+**Format and visual notes:** multi-statement responses are native multi-select Quiz blocks; matching items use a single correct combination. These do not simulate partial or negative marking. The two 2021 shared-stem questions are retained as distinct paper items. Added SVGs are original schematic redraws, not copies of IIT artwork.
+
 ## Diagram and visual-question audit
 
 
-- The Advanced bank's potential-gradient question uses an original, labelled $V$ versus $x$ graph in `assets/potential-vs-position.svg`. The plotted slope at P is $+40\ \mathrm{V/m}$, so the electric-field component is $-40\ \mathrm{N/C}$.
-- The electrostatics question in the Advanced bank remains the verified JEE Advanced 2026 Paper 2 Q7. The official final solutions give A, B and C; see the linked official final-solutions PDF above.
+- The Advanced page now uses original schematic redraws for capacitor networks, dielectric layouts and equipotential geometry.
+- The Advanced bank's 2026 Paper 2 Q7 official final solutions give A, B and C; see the linked official final-solutions PDF above.
 
 ## NEET UG syllabus, PYQ research and source ledger
 
