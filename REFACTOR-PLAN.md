@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Physics / Electric Charges and Fields / `general-mcq.mdx` (Board Questions completed; proceed to the existing interactive banks).
+**Current checkpoint:** P5 — Physics / Electric Charges and Fields / `jee-mains.mdx` (Board Questions and General MCQ completed; continue through the entrance banks).
 
 ---
 
@@ -636,7 +636,7 @@ Each unchecked entry below is an independent checklist item and requires its own
 - [x] `src/content/docs/topics/maths/vector-algebra/jee-mains.mdx` — Converted the three legacy numerical disclosures to native exact-match Quiz fill-ins and preserved the 26 existing choice-based questions. The 29-question bank now has 29 unique native Quiz IDs: 26 MCQs and 3 numerical responses, each with a visible source record and worked explanation; no details/summary wrappers remain and one final QuizResults is retained. Updated source-status wording to keep all 29 as third-party paper records, not official-paper-verified.
 - [x] `src/content/docs/topics/maths/vector-algebra/jee-advanced.mdx` — Converted all 13 numerical disclosures to native exact-match Quiz blocks; retained all 10 existing single-/multiple-correct choice questions and their keyed-answer counts. Final bank: 23 supported question stems/23 unique native Quiz IDs (10 choice + 13 numerical), each with a question-level source record and worked explanation, no details/summary wrappers and one final QuizResults. Excluded the 2025 Paper 1 Q16 and 2013 Paper 2 Q39 matching-type items because the installed Quiz has no faithful matching response; recorded the exclusions in resources.
 - [x] `src/content/docs/topics/phys/electric-charges-and-fields/boards-questions.md` — Audited all 31 written-response questions and retained the existing CHSE scope/source split (one verified 2025(A) PYQ plus 30 independently worded, source-grounded practice items). Reclassified six short practice prompts from one-mark objective-style labels into two-mark written responses with explanatory requirements. Expanded Q19 into a five-mark derivation/application of the point-charge field, including direction and inverse-square comparison. The verified PYQ's official one-mark allocation was preserved. The bank has 31 unique numbered headings, worked answers, no Quiz/detail wrappers, and a balanced 2-/3-/5-mark practice mix.
-- [ ] `src/content/docs/topics/phys/electric-charges-and-fields/general-mcq.mdx`
+- [x] `src/content/docs/topics/phys/electric-charges-and-fields/general-mcq.mdx` — Audited and retained the existing 25-question bank. Verified 25 native Quiz blocks, 25 unique IDs, four options and exactly one keyed answer per item, visible worked explanations, no duplicate stems or legacy disclosure wrappers, and one final QuizResults. Manually checked charge quantisation/conservation, Coulomb scaling and dielectric effect, field direction, dipole torque/equilibrium, flux, Gauss-law symmetry and conductor boundary field calculations.
 - [ ] `src/content/docs/topics/phys/electric-charges-and-fields/jee-mains.mdx`
 - [ ] `src/content/docs/topics/phys/electric-charges-and-fields/jee-advanced.mdx`
 - [ ] `src/content/docs/topics/phys/electric-charges-and-fields/neet.mdx`
