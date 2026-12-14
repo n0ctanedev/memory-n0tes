@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Boards Questions"
-description: "32 CHSE-scope questions: two verified PYQs from 2024(A) and 2025(A), plus 30 fully worked Practice questions."
+description: "30 CHSE-syllabus practice questions in 2-, 3- and 5-mark written-response styles, plus two separately identified CHSE PYQs."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -10,424 +10,306 @@ sidebar:
 
 ## Sections
 
-[Potential and potential difference](#potential-and-potential-difference) · [Potential energy](#potential-energy) · [Conductors and dielectrics](#conductors-and-dielectrics) · [Capacitance and combinations](#capacitance-and-combinations) · [Stored energy and colour code](#stored-energy-and-colour-code)
+[Potential and potential difference](#potential-and-potential-difference) · [Potential energy](#potential-energy) · [Conductors and insulators](#conductors-and-insulators) · [Capacitance and combinations](#capacitance-and-combinations) · [Stored energy and colour code](#stored-energy-and-colour-code) · [Verified CHSE PYQs](#verified-chse-pyqs)
 
-Q28 and Q29 are paraphrased **CHSE PYQs** from 2024(A), Set B, Group A Q1(d), and 2025(A), Group A Q1(c), respectively. The other 30 questions are independently worded Practice items. Their topic coverage was cross-checked against the CHSE Odisha Physics Question Bank (2023 upload) and the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), then filtered against the rationalised CHSE 2024 theory outline. Marks on Practice items are guidance.
+The **Practice** section contains 30 independently worded written-response questions: 15 in a 2-mark style, 10 in a 3-mark style and 5 in a 5-mark style. These mark values guide answer depth; they are not claims about an official allocation for each practice question. The final two questions are paraphrased CHSE Odisha annual-paper questions and retain their actual 1-mark format. Practice items were grounded in the CHSE Physics Question Bank and the Government of Odisha Class XII Physics Workbook-cum-Question Bank, then filtered to the rationalised CHSE 2024 theory scope.
 
-## Potential and potential difference
+## Practice questions
 
-### Q01 — Definition of electric potential
+### Potential and potential difference
 
-**Practice · 2 marks**
+### Q01 — Electric potential
 
-Define electric potential at a point in an electrostatic field.
+**Practice · 2-mark style**
 
-**Answer:** Electric potential at a point is the work done by an external agent per unit positive test charge in bringing the test charge from infinity to that point without changing its kinetic energy. Taking potential at infinity as zero,
+Define electric potential at a point. State its SI unit and whether it is a scalar or vector quantity.
 
-$
-V=\frac{W_{\mathrm{ext}}}{q_0}
-$
+**Answer:** Electric potential at a point is the work done by an external agent per unit positive test charge in bringing the charge from infinity to that point without changing its kinetic energy. Taking potential at infinity as zero, $V=W_{\mathrm{ext}}/q_0$. Its SI unit is the volt, where $1\,\mathrm V=1\,\mathrm{J\,C^{-1}}$. Potential is a scalar quantity.
 
-Its SI unit is the volt.
+### Q02 — Work and potential difference
 
-### Q02 — SI unit of potential
+**Practice · 2-mark style**
 
-**Practice · 1 mark**
+A charge of $+4\,\mathrm C$ is moved slowly from A to B. The potential difference is $V_B-V_A=+5\,\mathrm V$. Calculate the work done by the external agent and the work done by the electric field.
 
-State the SI unit of electric potential and express it in fundamental energy/charge units.
+**Answer:** For slow transfer, $W_{\mathrm{ext}}=q(V_B-V_A)=4(5)=20\,\mathrm J$. The work done by the field is equal and opposite: $W_{\mathrm{field}}=-20\,\mathrm J$.
 
-**Answer:** The SI unit is volt (V).
+### Q03 — Potential due to a point charge
 
-$
-1\ \mathrm V=1\ \mathrm{J\,C^{-1}}
-$
+**Practice · 2-mark style**
 
-### Q03 — Potential difference and work
+Calculate the electric potential at a distance of $0.30\,\mathrm m$ from a point charge of $+2\,\mu\mathrm C$ in vacuum. Use $k=9\times10^9\,\mathrm{N\,m^2\,C^{-2}}$.
 
-**Practice · 2 marks**
+**Answer:** $V=kq/r=(9\times10^9)(2\times10^{-6})/0.30=+6.0\times10^4\,\mathrm V$.
 
-A charge of $2\ \mathrm C$ is moved between two points with a potential difference of $6\ \mathrm V$. Find the magnitude of work associated with the transfer.
+### Q04 — Potential at the midpoint of opposite charges
 
-**Answer:**
+**Practice · 2-mark style**
 
-$
-|W|=|q\Delta V|=2\times6=12\ \mathrm J
-$
+Two point charges $+Q$ and $-Q$ are separated by $40\,\mathrm{cm}$. Find the electric potential at the midpoint of the line joining them.
 
-The magnitude of work is $12\ \mathrm J$. The sign depends on whether the work is done by the field or by an external agent.
+**Answer:** The midpoint is $0.20\,\mathrm m$ from each charge. The algebraic sum is $V=kQ/0.20-kQ/0.20=0$. The potential at the midpoint is zero.
 
-### Q04 — Potential difference in a uniform field
+### Q05 — Superposition of potential
 
-**Practice · 2 marks**
+**Practice · 2-mark style**
 
-A positive test charge is displaced by $0.20\ \mathrm m$ parallel to a uniform electric field of magnitude $400\ \mathrm{N\,C^{-1}}$. Find the potential difference between its initial and final positions.
+Charges $+2\,\mu\mathrm C$ and $-1\,\mu\mathrm C$ are each at a distance of $0.30\,\mathrm m$ from point P. Find the resultant potential at P in vacuum.
 
-**Answer:** The potential decreases along the field.
+**Answer:** Potential is a scalar, so the contributions add algebraically: $V=k(2\times10^{-6}-1\times10^{-6})/0.30=(9\times10^9)(10^{-6})/0.30=+3.0\times10^4\,\mathrm V$.
 
-$
-V_B-V_A=-Ed=-400(0.20)=-80\ \mathrm V
-$
+### Q06 — Potential from charges at unequal distances
 
-### Q05 — Potential due to a point charge
+**Practice · 3-mark style**
 
-**Practice · 2 marks**
+A point P is $0.20\,\mathrm m$ from a charge $+4\,\mu\mathrm C$ and $0.40\,\mathrm m$ from a charge $-2\,\mu\mathrm C$. Calculate the resultant potential at P in vacuum.
 
-Write the expression for potential at distance $r$ from a point charge $q$, taking potential at infinity as zero. State how the sign of potential is determined.
+**Answer:** Given $q_1=+4\times10^{-6}\,\mathrm C$, $r_1=0.20\,\mathrm m$, $q_2=-2\times10^{-6}\,\mathrm C$ and $r_2=0.40\,\mathrm m$.
 
-**Answer:**
+$V_P=k\left(q_1/r_1+q_2/r_2\right)$.
 
-$
-V=k\frac qr=\frac{1}{4\pi\varepsilon_0}\frac qr
-$
+$V_P=9\times10^9\left(4\times10^{-6}/0.20-2\times10^{-6}/0.40\right)$.
 
-The potential is positive for a positive source charge and negative for a negative source charge. Potential is a scalar.
+$V_P=9\times10^9(20-5)\times10^{-6}=\boxed{1.35\times10^5\,\mathrm V}$.
 
-### Q06 — Potential due to a positive charge
+### Q07 — Path independence of electrostatic work
 
-**Practice · 2 marks**
+**Practice · 3-mark style**
 
-Calculate the potential at a point $0.30\ \mathrm m$ from a point charge $+2\ \mu\mathrm C$ in vacuum.
+State the path-independence property of work done by an electrostatic field. Write the relation between work done by the field and the potential difference between A and B.
 
-**Answer:**
+**Answer:** The electrostatic force is conservative. Therefore, the work done in moving a charge between fixed endpoints is independent of the path followed and depends only on the endpoint positions. For charge $q$, $W_{\mathrm{field},\,A\to B}=q(V_A-V_B)=-q(V_B-V_A)$. Hence, the work done around any closed path is zero.
 
-$
-\begin{aligned}
-V&=9\times10^9\frac{2\times10^{-6}}{0.30}\\
-&=6.0\times10^4\ \mathrm V
-\end{aligned}
-$
+### Q08 — Potential due to a point charge: derivation
 
-The potential is $+6.0\times10^4\ \mathrm V$.
+**Practice · 5-mark style**
 
-### Q07 — Potential due to a negative charge
+Starting from the work done in bringing a test charge from infinity, derive the expression for the electric potential at distance $r$ from a point charge $Q$. State the sign of the result and calculate the potential at $r=0.20\,\mathrm m$ for $Q=+4\,\mu\mathrm C$.
 
-**Practice · 2 marks**
+**Answer:** Let a small positive test charge $q_0$ be brought slowly from infinity to distance $r$. At an intermediate distance $x$, the external force is opposite to the Coulomb force: $F_{\mathrm{ext}}=-kQq_0/x^2$ along the radial coordinate. The external work is
 
-Find the potential at a point $0.20\ \mathrm m$ from a charge $-4\ \mathrm{nC}$ in vacuum.
+$W_{\mathrm{ext}}=\displaystyle\int_{\infty}^{r}-\frac{kQq_0}{x^2}\,dx=\frac{kQq_0}{r}$.
 
-**Answer:**
+Taking $V(\infty)=0$, the potential is $V=W_{\mathrm{ext}}/q_0=kQ/r=Q/(4\pi\varepsilon_0r)$. It is positive for $Q>0$ and negative for $Q<0$.
 
-$
-\begin{aligned}
-V&=9\times10^9\frac{-4\times10^{-9}}{0.20}\\
-&=-180\ \mathrm V
-\end{aligned}
-$
+For $Q=4\times10^{-6}\,\mathrm C$ and $r=0.20\,\mathrm m$, $V=(9\times10^9)(4\times10^{-6})/0.20=\boxed{1.8\times10^5\,\mathrm V}$.
 
-### Q08 — Dependence on distance
+### Potential energy
 
-**Practice · 1 mark**
+### Q09 — Potential energy of two point charges
 
-If the distance from a point charge is doubled, what happens to the magnitude of the electric potential?
+**Practice · 2-mark style**
 
-**Answer:** It becomes half because $V=kq/r$, so potential varies inversely with distance.
+Write the expression for the electrostatic potential energy of two point charges $q_1$ and $q_2$ separated by distance $r$. Explain what the sign tells you.
 
-### Q09 — Potential due to multiple charges
+**Answer:** $U=kq_1q_2/r=q_1q_2/(4\pi\varepsilon_0r)$, taking zero potential energy at infinite separation. Like-signed charges give $U>0$; oppositely signed charges give $U<0$.
 
-**Practice · 2 marks**
+### Q10 — Energy of two equal negative charges
 
-Two point charges $+2\ \mu\mathrm C$ and $-1\ \mu\mathrm C$ are each $0.30\ \mathrm m$ from point P. Find the resultant potential at P.
+**Practice · 2-mark style**
 
-**Answer:** Potential contributions add algebraically:
+Two equal negative charges of magnitude $2\,\mu\mathrm C$ each are held $1\,\mathrm m$ apart in air. Find their electrostatic potential energy.
 
-$
-V=k\left(\frac{2\times10^{-6}}{0.30}-\frac{1\times10^{-6}}{0.30}\right)
-$
+**Answer:** Both charges are $-2\times10^{-6}\,\mathrm C$, so their product is positive. $U=kq_1q_2/r=(9\times10^9)(4\times10^{-12})/1=\boxed{+0.036\,\mathrm J}$.
 
-$
-\begin{aligned}
-V&=9\times10^9\frac{1\times10^{-6}}{0.30}\\
-&=3.0\times10^4\ \mathrm V
-\end{aligned}
-$
+### Q11 — Energy of unlike charges
 
-### Q10 — Scalar nature of potential
+**Practice · 2-mark style**
 
-**Practice · 2 marks**
+A $+2\,\mu\mathrm C$ charge and a $-3\,\mu\mathrm C$ charge are separated by $0.30\,\mathrm m$ in vacuum. Calculate their potential energy.
 
-Why is electric potential added algebraically, whereas electric-field intensity is added vectorially?
+**Answer:** $U=kq_1q_2/r=(9\times10^9)(2\times10^{-6})(-3\times10^{-6})/0.30=\boxed{-0.18\,\mathrm J}$. The negative sign corresponds to an attractive pair.
 
-**Answer:** Potential is a scalar and has magnitude with sign but no spatial direction. Electric field is a vector with both magnitude and direction. Therefore potential contributions are added algebraically, while field contributions are added using vector addition.
+### Q12 — Potential energy of a charge at a point
 
-## Potential energy
+**Practice · 3-mark style**
 
-### Q11 — Potential energy of two point charges
+A point in an external electrostatic field is at potential $+300\,\mathrm V$ relative to infinity. Find the potential energy of a $+2\,\mu\mathrm C$ charge placed there. State the relation used.
 
-**Practice · 2 marks**
+**Answer:** The potential energy of a charge $q$ at potential $V$ is $U=qV$. Thus $U=(2\times10^{-6})(300)=\boxed{6.0\times10^{-4}\,\mathrm J}$.
 
-Write the expression for the electrostatic potential energy of two point charges $q_1$ and $q_2$ separated by distance $r$, taking zero energy at infinite separation.
+### Q13 — Potential energy of a two-charge system: derivation
 
-**Answer:**
+**Practice · 5-mark style**
 
-$
-U=k\frac{q_1q_2}{r}
-$
+Derive the expression for the electrostatic potential energy of a system of two point charges $q_1$ and $q_2$ separated by $r$. Explain why the expression changes sign when one charge changes sign.
 
-The algebraic signs of the charges must be retained. Like-charge interaction energy is positive; unlike-charge interaction energy is negative.
+**Answer:** Bring $q_1$ from infinity first. As no other charge is present, the work for this step is zero. Its potential at the position where $q_2$ will be placed is $V_1=kq_1/r$. Bringing $q_2$ from infinity to that position requires external work $W_{\mathrm{ext}}=q_2V_1$. Therefore $U=W_{\mathrm{ext}}=kq_1q_2/r$.
 
-### Q12 — Potential energy of like charges
+If $q_1$ and $q_2$ have the same sign, their product is positive and $U>0$. If their signs are opposite, the product is negative and $U<0$. The final expression is $U=q_1q_2/(4\pi\varepsilon_0r)$.
 
-**Practice · 2 marks**
+### Q14 — Potential energy of an electric dipole
 
-Two charges $+2\ \mu\mathrm C$ and $+3\ \mu\mathrm C$ are separated by $0.30\ \mathrm m$. Calculate their electrostatic potential energy.
+**Practice · 2-mark style**
 
-**Answer:**
+Write the expression for the potential energy of an electric dipole of moment $p$ in a uniform electric field $E$, when the angle between them is $\theta$. State its SI unit.
 
-$
-\begin{aligned}
-U&=9\times10^9\frac{(2\times10^{-6})(3\times10^{-6})}{0.30}\\
-&=0.18\ \mathrm J
-\end{aligned}
-$
+**Answer:** $U=-pE\cos\theta$. The SI unit is joule (J).
 
-The energy is positive because the charges are like charges.
+### Q15 — Dipole potential energy: numerical
 
-### Q13 — Potential energy of unlike charges
+**Practice · 3-mark style**
 
-**Practice · 2 marks**
+An electric dipole of moment $4\times10^{-8}\,\mathrm{C\,m}$ is placed in a uniform field of $2\times10^5\,\mathrm{N\,C^{-1}}$ at an angle of $60^\circ$ to the field. Calculate its potential energy.
 
-Two charges $+2\ \mu\mathrm C$ and $-3\ \mu\mathrm C$ are separated by $0.30\ \mathrm m$. Find their electrostatic potential energy.
+**Answer:** $U=-pE\cos60^\circ=-(4\times10^{-8})(2\times10^5)(1/2)=\boxed{-4.0\times10^{-3}\,\mathrm J}$.
 
-**Answer:**
+### Q16 — Work in rotating a dipole
 
-$
-\begin{aligned}
-U&=9\times10^9\frac{(2\times10^{-6})(-3\times10^{-6})}{0.30}\\
-&=-0.18\ \mathrm J
-\end{aligned}
-$
+**Practice · 3-mark style**
 
-The negative sign indicates an attractive interaction relative to zero energy at infinite separation.
+A dipole of moment $2\times10^{-6}\,\mathrm{C\,m}$ is rotated slowly from parallel to antiparallel to a uniform electric field of $3\times10^5\,\mathrm{N\,C^{-1}}$. Calculate the increase in potential energy and the external work done.
 
-### Q14 — Potential energy of a dipole
+**Answer:** Initially, $\theta_i=0^\circ$ and $U_i=-pE$. Finally, $\theta_f=180^\circ$ and $U_f=+pE$. Thus $\Delta U=U_f-U_i=2pE=2(2\times10^{-6})(3\times10^5)=\boxed{1.2\,\mathrm J}$. For slow rotation, the external work equals this increase: $W_{\mathrm{ext}}=+1.2\,\mathrm J$.
 
-**Practice · 2 marks**
+### Conductors and insulators
 
-Write the expression for potential energy of a dipole of moment $p$ placed in a uniform electric field $E$ at angle $\theta$.
+### Q17 — Conductors and insulators
 
-**Answer:**
+**Practice · 2-mark style**
 
-$
-U=-\vec p\cdot\vec E=-pE\cos\theta
-$
+Distinguish between a conductor and an insulator on the basis of the mobility of charge carriers. Give one example of each.
 
-The zero of potential energy is chosen at $\theta=90^\circ$.
+**Answer:** In a conductor, mobile charge carriers can move through the material under an electric influence; copper is an example. In an insulator, charges are strongly bound and do not move freely through the material; glass is an example.
 
-### Q15 — Dipole orientation and energy
+### Q18 — Free and bound charges in a conductor
 
-**Practice · 2 marks**
+**Practice · 3-mark style**
 
-A dipole is placed parallel to a uniform electric field. State its potential energy and whether this orientation is stable or unstable.
+What are free charges and bound charges in a metallic conductor? Describe their microscopic roles.
 
-**Answer:** For parallel alignment, $\theta=0$:
+**Answer:** In a metal, some outer electrons are delocalised and can move through the material; these are the free charge carriers. The positive ion cores remain bound to their lattice positions and are not free to drift through the solid. The mobile electrons redistribute when an electric influence is applied, while the bound ion cores provide the fixed positive lattice.
 
-$
-U=-pE\cos0=-pE
-$
+### Q19 — Charging an isolated conducting sphere
 
-This is the minimum potential energy, so the parallel orientation is stable equilibrium.
+**Practice · 3-mark style**
 
-## Conductors and dielectrics
+An isolated solid metal sphere is given an excess positive charge. State where the excess charge resides in electrostatic equilibrium and what the electric field is inside the conducting material. Give the reason.
 
-### Q16 — Conductor and insulator
+**Answer:** The excess charge resides on the outer surface of the sphere. The electric field within the conducting material is zero in electrostatic equilibrium. If a non-zero internal field remained, free electrons would continue to move; their redistribution continues until the interior field vanishes.
 
-**Practice · 2 marks**
+### Q20 — Charge mobility in a conductor and an insulator
 
-Distinguish between a conductor and an insulator in terms of charge mobility.
+**Practice · 5-mark style**
 
-**Answer:** A conductor has mobile charge carriers, such as free electrons in a metal, that can move through the material. In an insulator, charges are bound to atoms or molecules and cannot move freely through the material.
+The same type of charging process leaves a metal sphere and a glass sphere with excess charge. Compare how the charge behaves in the two materials. In your answer, identify the free and bound charges in a metal and explain the equilibrium distribution on an isolated conducting sphere.
 
-### Q17 — Free and bound charges
+**Answer:** A metal contains mobile, delocalised electrons and positive ion cores fixed to the lattice. The mobile electrons can redistribute over the conductor; the positive ion cores remain bound. In an insulator such as glass, charges are bound to atoms or molecules and cannot move freely through the material, so charge deposited at a location remains comparatively localised.
 
-**Practice · 2 marks**
+For an isolated conducting sphere, mobile charges redistribute until electrostatic equilibrium is reached. The field inside the conducting material is zero and the conductor is at one potential. The net excess charge is found on its outer surface. Thus the key difference is the availability of mobile charge carriers, not a different kind of electric charge.
 
-What are free charges and bound charges in the context of a dielectric?
+### Capacitance and combinations
 
-**Answer:** Free charges are charges supplied to or placed on conductors or capacitor plates and can move through a conducting path. Bound charges arise from the displacement of bound positive and negative charges when a dielectric polarises. They do not move freely through the dielectric as conduction charges do.
+### Q21 — Capacitance
 
-### Q18 — Electric field inside a conductor
+**Practice · 2-mark style**
 
-**Practice · 2 marks**
+Define the capacitance of a conductor or capacitor. Write its defining relation and SI unit.
 
-State the electric-field condition inside the material of a conductor in electrostatic equilibrium. Give the reason.
+**Answer:** Capacitance is the charge stored per unit potential difference: $C=Q/V$. Its SI unit is the farad (F), where $1\,\mathrm F=1\,\mathrm{C\,V^{-1}}$.
 
-**Answer:** The electric field inside the conducting material is zero. If a non-zero field remained, free charges would continue to move. They redistribute until the internal field vanishes and electrostatic equilibrium is established.
+### Q22 — Calculating capacitance
 
-### Q19 — Charge on a conductor
+**Practice · 2-mark style**
 
-**Practice · 2 marks**
+A capacitor stores $60\,\mu\mathrm C$ of charge when the potential difference across it is $12\,\mathrm V$. Find its capacitance.
 
-Where does excess charge reside on an isolated conductor in electrostatic equilibrium?
+**Answer:** $C=Q/V=(60\,\mu\mathrm C)/(12\,\mathrm V)=\boxed{5\,\mu\mathrm F}$.
 
-**Answer:** Excess charge resides on the outer surface of an isolated conductor. The conductor is an equipotential body in electrostatic equilibrium.
+### Q23 — Charge and capacitance
 
-### Q20 — Dielectric polarisation
+**Practice · 3-mark style**
 
-**Practice · 2 marks**
+A capacitor has capacitance $10\,\mu\mathrm F$ and is connected across a $50\,\mathrm V$ supply. Calculate the charge stored. If the charge on the same capacitor is doubled while its geometry and dielectric remain unchanged, state what happens to its capacitance and potential difference.
 
-Explain briefly what happens when a dielectric is placed in an external electric field.
+**Answer:** Initially $Q=CV=(10\,\mu\mathrm F)(50\,\mathrm V)=500\,\mu\mathrm C$. For a fixed capacitor, capacitance is set by its construction and insulating medium; it does not increase merely because more charge is stored. If $Q$ doubles, $C$ remains $10\,\mu\mathrm F$ and $V=Q/C$ doubles to $100\,\mathrm V$.
 
-**Answer:** The external field slightly displaces bound positive and negative charges in the atoms or molecules. This produces polarisation and bound surface charges. The induced field opposes part of the applied field within the dielectric.
+### Q24 — Three identical capacitors in series
 
-### Q21 — Conductors as equipotentials
+**Practice · 3-mark style**
 
-**Practice · 2 marks**
+Three identical capacitors, each of capacitance $2\,\mu\mathrm F$, are connected in series across a $12\,\mathrm V$ source. Find the equivalent capacitance, charge on each capacitor and potential difference across each capacitor.
 
-Why is a conductor in electrostatic equilibrium an equipotential body?
-
-**Answer:** The electric field inside the conducting material is zero. There is no potential difference between points within the conductor or along its surface in electrostatic equilibrium; otherwise charges would move. Therefore the conductor is at one potential.
-
-## Capacitance and combinations
-
-### Q22 — Definition and SI unit of capacitance
-
-**Practice · 2 marks**
-
-Define capacitance and state its SI unit.
-
-**Answer:** Capacitance is the magnitude of charge on either plate divided by the potential difference between the plates:
-
-$
-C=\frac QV
-$
-
-The SI unit is farad (F), equal to coulomb per volt.
-
-### Q23 — Capacitance calculation
-
-**Practice · 2 marks**
-
-A capacitor stores $24\ \mu\mathrm C$ when the potential difference is $12\ \mathrm V$. Find its capacitance.
-
-**Answer:**
-
-$
-\begin{aligned}
-C&=\frac QV=\frac{24\ \mu\mathrm C}{12\ \mathrm V}\\
-&=2\ \mu\mathrm F
-\end{aligned}
-$
-
-### Q24 — Capacitors in series
-
-**Practice · 2 marks**
-
-Two capacitors of $3\ \mu\mathrm F$ and $6\ \mu\mathrm F$ are connected in series. Calculate the equivalent capacitance.
-
-**Answer:**
-
-$
-\frac1{C_{\mathrm{eq}}}=\frac13+\frac16=\frac12
-$
-
-Hence $C_{\mathrm{eq}}=2\ \mu\mathrm F$.
+**Answer:** For three in series, $1/C_{\mathrm{eq}}=1/2+1/2+1/2=3/2\,\mu\mathrm F^{-1}$, so $C_{\mathrm{eq}}=2/3\,\mu\mathrm F$. The series charge is $Q=C_{\mathrm{eq}}V=(2/3)(12)=8\,\mu\mathrm C$ on each capacitor. Each has $V_i=Q/C_i=8/2=\boxed{4\,\mathrm V}$.
 
 ### Q25 — Capacitors in parallel
 
-**Practice · 2 marks**
+**Practice · 2-mark style**
 
-Two capacitors of $3\ \mu\mathrm F$ and $6\ \mu\mathrm F$ are connected in parallel. Find their equivalent capacitance.
+Capacitors of $2\,\mu\mathrm F$, $3\,\mu\mathrm F$ and $6\,\mu\mathrm F$ are connected in parallel. Find the equivalent capacitance.
 
-**Answer:**
+**Answer:** $C_{\mathrm{eq}}=C_1+C_2+C_3=2+3+6=\boxed{11\,\mu\mathrm F}$.
 
-$
-C_{\mathrm{eq}}=C_1+C_2=3+6=9\ \mu\mathrm F
-$
+### Q26 — Series and parallel combinations: derivation
 
-### Q26 — Charge in a series combination
+**Practice · 5-mark style**
 
-**Practice · 2 marks**
-
-State the charge condition for capacitors connected in series and explain it briefly.
-
-**Answer:** Each capacitor in an ideal series combination carries the same magnitude of charge. The isolated intermediate conductor between adjacent capacitors acquires equal and opposite charges on its two faces, so the series charge magnitude is common.
-
-### Q27 — Potential difference in a parallel combination
-
-**Practice · 2 marks**
-
-What quantity is common to all capacitors connected in parallel? Explain.
-
-**Answer:** The potential difference is the same across every capacitor connected in parallel because each is connected between the same two circuit nodes. Their stored charges may differ according to their capacitances.
-
-## Stored energy and colour code
-
-### Q28 — Equal-capacitor series/parallel ratio
-
-**CHSE PYQ · 2024(A) · Set B · Group A Q1(d) · 1 mark**
-
-Two identical capacitors, each of capacitance $C$, are connected separately in series and in parallel. Find the ratio of the equivalent capacitance in series, $C_s$, to that in parallel, $C_p$.
+Derive the expressions for the equivalent capacitance of two capacitors connected (i) in series and (ii) in parallel.
 
 **Answer:**
 
-For two identical capacitors,
+**(i) Series:** The magnitude of charge $Q$ is the same on each capacitor. The total potential difference is $V=V_1+V_2=Q/C_1+Q/C_2$. Since $V=Q/C_{\mathrm{eq}}$, $1/C_{\mathrm{eq}}=1/C_1+1/C_2$, so $C_{\mathrm{eq}}=C_1C_2/(C_1+C_2)$.
 
-$
-C_s=\frac{C}{2},\qquad C_p=2C
-$
+**(ii) Parallel:** The potential difference $V$ is the same across both capacitors. The total charge is $Q=Q_1+Q_2=C_1V+C_2V$. Since $Q=C_{\mathrm{eq}}V$, $C_{\mathrm{eq}}=C_1+C_2$.
 
-Therefore,
+### Q27 — Charge and voltage in a series pair
 
-$
-\frac{C_s}{C_p}=\frac{C/2}{2C}=\frac14
-$
+**Practice · 3-mark style**
 
-### Q29 — Capacitance of two identical capacitors
+Capacitors of $2\,\mu\mathrm F$ and $3\,\mu\mathrm F$ are connected in series across a $10\,\mathrm V$ battery. Find the charge on each capacitor and the potential difference across each.
 
-**CHSE PYQ · 2025(A) · Group A Q1(c) · 1 mark**
+**Answer:** $C_{\mathrm{eq}}=C_1C_2/(C_1+C_2)=(2\times3)/(2+3)=1.2\,\mu\mathrm F$. Thus the common series charge is $Q=C_{\mathrm{eq}}V=1.2(10)=12\,\mu\mathrm C$. The voltage across the $2\,\mu\mathrm F$ capacitor is $V_1=Q/C_1=6\,\mathrm V$; across the $3\,\mu\mathrm F$ capacitor it is $V_2=Q/C_2=4\,\mathrm V$. The voltages add to $10\,\mathrm V$.
 
-Two identical capacitors connected in series have an equivalent capacitance of $3\ \mu\mathrm F$. When connected in parallel, their equivalent capacitance is $12\ \mu\mathrm F$. Calculate the capacitance of each capacitor.
+### Q28 — Capacitor colour code
 
-**Answer:** Let the capacitance of each capacitor be $C$.
+**Practice · 2-mark style**
 
-For two identical capacitors in series,
+For a legacy colour-coded polyester capacitor, the first three bands are brown, black and orange. Using the colour-digit convention (brown = 1, black = 0, orange multiplier = $10^3$), decode its capacitance in picofarads and nanofarads.
 
-$
-C_s=\frac C2=3\ \mu\mathrm F
-$
+**Answer:** The first two bands give the digits 1 and 0. The third band gives the multiplier $10^3$. Therefore $C=10\times10^3\,\mathrm{pF}=10\,000\,\mathrm{pF}=\boxed{10\,\mathrm{nF}}$. This older colour-band system is not a universal marking system for all modern capacitors; check the component's own marking convention.
 
-Hence $C=6\ \mu\mathrm F$. Checking the parallel combination,
+### Stored energy and colour code
 
-$
-C_p=2C=12\ \mu\mathrm F
-$
+### Q29 — Energy stored in a capacitor
 
-which agrees with the given value. Each capacitor has capacitance $6\ \mu\mathrm F$.
+**Practice · 2-mark style**
 
-### Q30 — Formulae for capacitor energy
+Write the three equivalent formulae for the energy stored in a charged capacitor. Do not derive them.
 
-**Practice · 2 marks**
+**Answer:** $U=\frac12 QV=\frac12 CV^2=\frac{Q^2}{2C}$. The energy is measured in joules (J). These formulae are stated for use; no derivation is required in the rationalised CHSE Board scope.
 
-Write the three equivalent expressions for energy stored in a capacitor. No derivation is required for this CHSE syllabus item.
+### Q30 — Energy stored: multi-step numerical
+
+**Practice · 5-mark style**
+
+A $24\,\mu\mathrm F$ capacitor is charged to $500\,\mathrm V$. Calculate (i) the charge stored, (ii) the energy stored, and (iii) the new charge and energy if the potential difference is reduced to half while the same capacitor is used. Use formulae only; do not derive the energy relation.
 
 **Answer:**
 
-$
-U=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}
-$
+(i) $Q=CV=(24\times10^{-6})(500)=\boxed{12\times10^{-3}\,\mathrm C=12\,\mathrm{mC}}$.
 
-### Q31 — Numerical capacitor energy
+(ii) $U=\frac12CV^2=\frac12(24\times10^{-6})(500)^2=\boxed{3.0\,\mathrm J}$.
 
-**Practice · 2 marks**
+(iii) The new voltage is $250\,\mathrm V$. The capacitance is unchanged, so $Q'=CV'=(24\times10^{-6})(250)=\boxed{6.0\,\mathrm{mC}}$. The new energy is $U'=\frac12C(V')^2=\frac12(24\times10^{-6})(250)^2=\boxed{0.75\,\mathrm J}$, one quarter of the original energy because $U\propto V^2$ for fixed $C$.
 
-A $4\ \mu\mathrm F$ capacitor is charged to $100\ \mathrm V$. Calculate the energy stored.
+## Verified CHSE PYQs
 
-**Answer:**
+### Q31 — CHSE 2024(A), Set B, Group A Q1(d)
 
-$
-\begin{aligned}
-U&=\frac12CV^2\\
-&=\frac12(4\times10^{-6})(100)^2\\
-&=0.02\ \mathrm J
-\end{aligned}
-$
+**CHSE PYQ · 1 mark · paraphrased from the scanned paper**
 
-The stored energy is $2.0\times10^{-2}\ \mathrm J$.
+Two identical capacitors are connected in series and then in parallel. Find the ratio of their equivalent capacitances, $C_s/C_p$.
 
-### Q32 — Capacitor colour code
+**Answer:** For each capacitor of capacitance $C$, $C_s=C/2$ and $C_p=2C$. Hence $C_s/C_p=(C/2)/(2C)=\boxed{1/4}$.
 
-**Practice · 2 marks**
+Source identity: 2024(A), Set B, code 603 R/E, printed page 4, Group A Q1(d). The PDF cover and question page were inspected; the hosting mirror is third-party, not the CHSE website.
 
-Why should the colour or alphanumeric marking on a capacitor be read using the correct capacitor code or manufacturer's information rather than automatically applying resistor colour bands?
+### Q32 — CHSE 2025(A), Group A Q1(c)
 
-**Answer:** Capacitor marking conventions vary with capacitor type and manufacturer; many components use alphanumeric or type-specific markings rather than resistor-style bands. The value should be decoded using the identified capacitor standard or the component datasheet. A value must not be guessed from an unrelated resistor code.
+**CHSE PYQ · 1 mark · paraphrased from the scanned paper**
+
+Two identical capacitors have a series equivalent capacitance of $3\,\mu\mathrm F$ and a parallel equivalent capacitance of $12\,\mu\mathrm F$. Find the capacitance of each capacitor.
+
+**Answer:** If each has capacitance $C$, the series combination gives $C/2=3\,\mu\mathrm F$, so $C=6\,\mu\mathrm F$. The parallel combination gives $2C=12\,\mu\mathrm F$, confirming $\boxed{C=6\,\mu\mathrm F}$ for each capacitor.
+
+Source identity: 2025(A), Group A Q1(c), printed page 3. The scanned question page was inspected; the hosting mirror is third-party, not the CHSE website.
