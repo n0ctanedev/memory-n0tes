@@ -4,7 +4,7 @@
 import { readFile } from 'node:fs/promises';
 import { JSDOM } from 'jsdom';
 
-const dom = new JSDOM('');
+const dom = new JSDOM('', { pretendToBeVisual: true });
 globalThis.window = dom.window;
 globalThis.document = dom.window.document;
 globalThis.Node = dom.window.Node;
@@ -12,6 +12,9 @@ globalThis.Element = dom.window.Element;
 globalThis.HTMLElement = dom.window.HTMLElement;
 globalThis.SVGElement = dom.window.SVGElement;
 globalThis.DOMParser = dom.window.DOMParser;
+globalThis.getComputedStyle = dom.window.getComputedStyle.bind(dom.window);
+globalThis.requestAnimationFrame = dom.window.requestAnimationFrame.bind(dom.window);
+globalThis.cancelAnimationFrame = dom.window.cancelAnimationFrame.bind(dom.window);
 
 // DOMPurify resolves to an instance when it sees the installed global window,
 // and to a factory otherwise; support either module shape without weakening sanitization.
@@ -72,7 +75,15 @@ for (const [index, diagram] of diagrams.entries()) {
   if (!result || typeof result.diagramType !== 'string') {
     throw new Error(`Mermaid did not recognise diagram ${index + 1}: ${diagram.heading}`);
   }
-  process.stdout.write(`✓ ${diagram.heading} (${result.diagramType})\n`);
+
+  const rendered = await mermaid.render(`human-reproduction-diagram-${index + 1}`, diagram.definition);
+  if (typeof rendered.svg !== 'string' || !/<svg(?:\\s|>)/i.test(rendered.svg)) {
+    throw new Error(`Mermaid did not produce SVG output for diagram ${index + 1}: ${diagram.heading}`);
+  }
+
+  process.stdout.write(
+    `✓ ${diagram.heading} (${result.diagramType}; rendered ${rendered.svg.length} SVG characters)\n`,
+  );
 }
 
-process.stdout.write(`Validated all ${diagrams.length} Human Reproduction Mermaid diagrams.\n`);
+process.stdout.write(`Parsed and rendered all ${diagrams.length} Human Reproduction Mermaid diagrams.\n`);
