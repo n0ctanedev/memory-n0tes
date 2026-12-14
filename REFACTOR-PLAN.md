@@ -76,7 +76,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 |---|---|---|---|
 | P0.1 | Create the working branch from the latest main | **Complete** | Branch refactor/syllabus-driven-content created from main. |
 | P0.2 | Open the PR targeting main | **Complete** | PR #51 is open against main on refactor/syllabus-driven-content; it remains unmerged. Initial PR-head workflow confirmed `npm run check` and `npm run build` success; deploy job was skipped on pull_request as intended. |
-| P1 | Reconcile guidelines and enforce Quiz-only question banks | **Complete** | Reconciled GUIDELINES.md, AGENTS.md and guidelines/03–07: native Quiz for every bank question, source-faithful choice/fill-in formats, no disclosure/plain-Markdown fallbacks, syllabus-first CHSE/JEE/NEET classification, final extension sections and video source preferences. scripts/check-content.mjs now counts Quiz blocks only, rejects details/legacy wrappers, validates IDs/answers/explanations/QuizResults and removes legacy exemptions. Existing bank content violating the new standard remains P5 migration work; final CI validation follows P5/P6. |
+| P1 | Reconcile question-bank formats and validation | **Complete** | Updated GUIDELINES.md, AGENTS.md and guidelines/04, 06 and 07 to distinguish written-response Boards Questions from interactive banks. Board pages retain numbered Markdown questions and worked answers in 2/3/5-mark styles; native Starlight Quiz requirements apply only to General MCQ and entrance banks. Updated scripts/check-content.mjs to count Board Q01-style headings and require a marked worked Answer/Solution, while retaining the 30-question minimum and no-disclosure rule. Existing Board pages remain in their accepted format. |
 | P2 | Research and create the complete root syllabus | **Complete** | Added and source-audited root SYLLABUS.md: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology chapter entries; CHSE rationalised Class XII topics/official unit or chapter marks; JEE Main 2027 and NEET UG 2026 topic mappings; JEE Advanced 2027 explicitly pending with 2026 marked reference only. Includes official totals/marking, no invented per-chapter JEE/NEET weightage, detailed CHSE/JEE/NEET tags, source ambiguities, and links only to existing overview files. |
 | P3 | Make all agent workflows syllabus-aware | **Complete** | Added mandatory syllabus gates to AGENTS.md, GUIDELINES.md and guidelines/06-generation-workflow.md. Explicitly requires chapter/session scope checks before Notes, Formula Sheets, questions and existing-content refactors; distinguishes CHSE Board core from JEE/NEET extensions; requires final warning section; specifies uncertainty handling and formula-sheet cross-check before registration. |
 | P4 | Rebuild root Formula Sheets and establish incremental registration | **Complete** | Replaced the Mathematics, Physics and Chemistry root Formula Sheets with incremental indexes containing only chapter sheets that actually exist in this repository (Maths: AOD, Integrals, Vectors, Probability; Physics: Electric Charges and Fields, Electrostatic Potential and Capacitance; Chemistry: Solutions, Electrochemistry, Chemical Kinetics). Confirmed all nine linked chapter-level sheets exist. No Biology root sheet was created because no Biology chapter Formula Sheet exists. Root indices now document the same-set registration rule; detailed syllabus-extension audits remain in P5. |
@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Mathematics / Applications of Derivatives / `boards-questions.md` (blocked: Elements source reproduction permission and exact source verification).
+**Current checkpoint:** P5 — Mathematics / Applications of Derivatives / `boards-questions.md` (2017/18 Elements edition accepted; exact source text/reproduction basis still needs confirmation).
 
 ---
 
@@ -108,7 +108,7 @@ Every chapter must clearly distinguish CHSE Odisha Board syllabus content from J
 
 This work includes:
 
-1. Correcting the question-bank rules so every question is a native Starlight Quiz.
+1. Correcting the question-bank rules so Boards Questions remain written-response 2/3/5-mark solved questions, while General MCQ and entrance banks use native Starlight Quiz.
 2. Separating CHSE content from entrance-exam extensions.
 3. Establishing preferred video sources.
 4. Creating a complete, source-backed Class 12 syllabus for Mathematics, Physics, Chemistry, and Biology.
@@ -147,86 +147,31 @@ Inspect and reconcile all relevant instruction files, including:
 
 Remove obsolete wording and resolve contradictions. Do not merely append new instructions alongside conflicting old instructions. All applicable instructions must agree.
 
-## 2.1 Every question must be a native Quiz block
+## 2.1 Distinguish Board written-response banks from interactive Quiz banks
 
-Every question in every question bank must use the native Starlight Quiz integration.
+**Boards Questions are not MCQ banks.** They use the established numbered Markdown question-and-worked-answer format and contain 2-, 3- and 5-mark written-response styles. Keep question stems and complete worked answers visible in normal page flow. Do not convert Board questions to native Quiz blocks, invent options, or use one-mark objective/MCQ fillers.
 
-This includes:
+Every completed Boards Questions page must:
 
-- General MCQ.
-- Boards Questions.
-- JEE Main.
-- JEE Advanced.
-- NEET.
-- Any future question-bank category.
+- Start with a compact section index/quick-navigation list.
+- Contain at least 30 distinct numbered headings (`### Q01`, `### Q02`, …).
+- Present the full written-response question followed by a clearly labelled **Answer** or **Solution**.
+- Cover the complete CHSE syllabus using an appropriate mixture of 2-, 3- and 5-mark response depth.
+- Keep all answers worked and visible; no details/summary/accordion/collapsible answer containers or legacy wrappers.
+- Use mark values only as guidance for independently authored/practice items unless a mark allocation is verified from an official paper. Never invent official mark metadata.
 
-No complete question may be placed in a details element. No question may use a visible stem with its answer or explanation hidden in details. Do not implement custom HTML question interfaces, hidden question entries, or parallel quiz systems.
+**Mathematics source rule:** Board questions must be direct, unmodified exercise questions from Elements of Mathematics, Class XII. The accepted reference is the Odisha State Bureau's **2017 edition, ISBN 978-81-8005-397-9**, prescribed for CHSE from 2018 onwards. The maintainer confirms that the later two-part presentation contains the same textbook content; treat it as a split presentation, not a changed edition, unless evidence of revision is supplied. Preserve exact exercise/section locators, original values, conditions and subparts. Never author, adapt, paraphrase or substitute a problem and present it as an Elements question.
 
-Use the installed Starlight Quiz integration and verify its actual supported syntax before conversion.
+For Applications of Derivatives, first classify textbook questions against CHSE M6. Exercises 8(a), 8(c) and 8(d) cover the Board-listed rate-of-change, increasing/decreasing and maxima/minima topics. Exercises 8(b), 8(e) and 8(f) are outside the listed M6 Board core and must not be included as Board questions.
 
-### Supported response formats
+**Native Quiz is reserved for interactive banks:** General MCQ, JEE Main, JEE Advanced and NEET use the installed Starlight Quiz integration. Use only faithfully supported single-choice, multiple-choice and exact-match fill-in-the-blank formats. Never fabricate options or change an original question's response type. Put worked explanations in the plugin's post-submission content. Each interactive bank has stable unique Quiz IDs and exactly one QuizResults after the final Quiz.
 
-Use native formats supported by the installed plugin:
+### Supported interactive response formats
 
-- Single-choice MCQ.
-- Multiple-choice MCQ.
-- Fill-in-the-blank using the plugin's double-bracket answer syntax.
-
-For numerical questions, use fill-in-the-blank when the required answer can be represented deterministically. State the expected answer format in the question where needed, for example:
-
-- Enter an integer.
-- Round to two decimal places.
-- Include the specified unit.
-- Use the specified sign convention.
-
-Do not invent distractors or change a question's original response format just to make it fit the Quiz component.
-
-Respect the plugin's actual answer-matching behaviour. Do not assume it supports numerical tolerance, arbitrary alternative answers, or symbolic equivalence unless verified against the installed implementation and documentation.
-
-For an apparently incompatible response format, investigate a faithful supported representation first. Never silently fall back to details or another hidden-question implementation. Record a genuine technical limitation for review if no faithful representation exists.
-
-### Solutions and explanations
-
-Put explanations and worked solutions in the Quiz's native post-submission content section, using the separator supported by the installed plugin.
-
-This section may contain:
-
-- Correct-answer explanation.
-- Worked numerical solution.
-- Relevant formula and reasoning.
-- Important source/provenance information.
-- Supporting Markdown content and supported diagrams.
-
-Do not put answers or explanations in separate hidden HTML containers.
-
-### Question sourcing and existing subject rules
-
-Preserve and follow the repository's existing sourcing, PYQ, sample-paper, quota, and provenance requirements. Do not weaken them while changing presentation.
-
-In particular:
-
-- Maths Board Questions must be direct questions from Elements / the CHSE Odisha Class 12 Mathematics textbook. Do not invent, curate, or substitute questions and falsely present them as textbook questions.
-- Physics, Chemistry, and Biology Board Questions must follow their existing CHSE Board question-type and PYQ rules.
-- Preserve genuine PYQ wording and source details.
-- Never fabricate a PYQ label, source, exam year, question number, or publication.
-- Do not force a question outside the selected examination's syllabus into that bank.
-
-All these questions must still use native Quiz blocks.
-
-### Validator enforcement
-
-Update scripts/check-content.mjs and related tests/validators so they:
-
-1. Count actual native Quiz blocks only.
-2. Never count details wrappers as questions.
-3. Reject details used for questions, answers, or explanations in question banks.
-4. Reject legacy entrance-question wrappers and obsolete custom question implementations.
-5. Enforce question quotas using Quiz blocks only.
-6. Preserve existing QuizResults requirements.
-7. Detect malformed or incomplete Quiz blocks wherever practical.
-8. Fail CI when a question bank violates the rule.
-
-Do not merely document this requirement. CI must enforce it.
+- Single-choice and multiple-choice use the plugin's native checkbox-list syntax (`- [x]` / `- [ ]`).
+- Exact-response questions may use `[[answer]]` only when the original response is deterministically graded by the plugin's exact-match behaviour.
+- Do not assume numerical tolerance, aliases or symbolic equivalence.
+- If a question cannot be represented faithfully, record the exact limitation and block that item/bank. Do not fall back to details or custom quiz interfaces.
 
 ---
 
@@ -668,9 +613,9 @@ Each unchecked entry below is an independent checklist item and requires its own
 - [x] Chemistry — Chemical Kinetics: `index.mdx`, `formula-sheet.md`, `resources.md` and two existing SVG assets audited. Rechecked CHSE BFC-PCMB Rationalised 2024 against JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 (reference only). Kept CHSE core to reaction rates, concentration/temperature/catalyst factors, order/molecularity, rate law/specific rate constant and zero-/first-order integrated equations/half-lives. Moved Arrhenius, activation energy and collision theory to JEE Main/NEET extension; detailed catalysis to JEE Advanced 2026; pseudo-first-order to NCERT textbook context; pressure to JEE Main/NEET; other broader factors to textbook context. Retained and checked both existing theme-adaptive SVGs; activation-energy figure moved with its extension. Video audit: no compliant full-chapter rapid (<30m), one-shot (60–90m) or extended (120–150m); selected verified Next Toppers 15:38 collision/Arrhenius focused recap. Removed unverified embeds and updated source register. A post-commit structural pass demoted moved H2 sections under the final extension, replaced the stale 2023–24 Board-scope paragraph with BFC-PCMB 2024 scope, removed Arrhenius/collision rows from the CHSE rapid-revision table, and removed an unverified video URL from the resource audit.
 - [x] Biology — Human Reproduction: `index.mdx`, `resources.md`, existing male/female reproductive SVGs and Mermaid process diagrams audited. Rechecked CHSE Class XII Biology Rationalised 2023 Unit VI and NEET UG 2026 Unit 6; all listed reproductive-system, gametogenesis, menstrual-cycle, fertilisation/blastocyst, implantation, pregnancy/placenta, parturition and lactation topics remain in the shared core. Corrected the puberty/oogenesis timing sentence. Retained the two labelled 1200 × 900 local SVGs after checking titles/descriptions, labels, leader lines and theme variables. Added compact Mermaid maps for spermatogenesis, its hormonal control, oogenesis, menstrual-cycle feedback, early development/implantation and parturition/lactation. Documented that the existing SVGs have no external source/licence metadata; reviewed but did not import unlabelled or unmaterialised Wikimedia candidates. Video: approved Next Toppers 25:13 rapid recap retained; no compliant 60–90-minute full one-shot found. CI verification: Mermaid 12 parsed all six overview diagrams as `flowchart-v2` under the strict JSDOM/DOMPurify check, and Astro's integration transformed all six overview fences (run `49214318199`).
 
-**Human Reproduction verification note:** The implementation is in commit `4013edf`; CI run `49214318199` at head `8cba2d0` independently validated all six overview diagrams with Mermaid 12 (`flowchart-v2`) using strict DOMPurify sanitisation, and Astro's production-build log recorded six Mermaid transformations from `human-reproduction/index.mdx`. This verifies Mermaid syntax and Astro integration transformation; visual SVG rendering in a real browser was not smoke-tested (the optional Node/JSDOM `mermaid.render()` experiment stopped because JSDOM does not provide `CSSStyleSheet`). Repository `npm run check` remains failed on the existing content-audit debt: the Human Reproduction Board bank is 0/30 native Quiz blocks pending its later checklist item, and other Chemistry/Maths/Physics banks have quota and legacy-wrapper failures. The independent production build is also blocked by an unrelated MDX parse error at `phys/electrostatic-potential-and-capacitance/index.mdx:82:1` (raw HTML comment syntax). The workflow continues to keep content validation mandatory, runs the build independently after dependency installation, and skips PR artifact upload/deployment.
+**Human Reproduction verification note:** The implementation is in commit `4013edf`; CI run `49214318199` at head `8cba2d0` independently validated all six overview diagrams with Mermaid 12 (`flowchart-v2`) using strict DOMPurify sanitisation, and Astro's production-build log recorded six Mermaid transformations from `human-reproduction/index.mdx`. This verifies Mermaid syntax and Astro integration transformation; visual SVG rendering in a real browser was not smoke-tested (the optional Node/JSDOM `mermaid.render()` experiment stopped because JSDOM does not provide `CSSStyleSheet`). The Human Reproduction Board page already has 32 numbered written-response questions with worked answers; under the corrected rules it is no longer a native-Quiz quota failure. Other outstanding validation debt concerns interactive-bank Quiz wrappers/quotas and the independent MDX parse error at `phys/electrostatic-potential-and-capacitance/index.mdx:82:1` (raw HTML comment syntax). The workflow continues to keep interactive-bank validation mandatory, runs the build independently after dependency installation, and skips PR artifact upload/deployment.
 
-**Applications of Derivatives — Boards Questions blocker note:** This checklist item remains unchecked. The Mathematics-specific rule requires direct, unmodified questions from Elements / the CHSE Odisha Class XII Mathematics textbook only; invented, adapted, substituted or generic PYQ/probable questions cannot replace them. The accessible English Elements scan is the 2017 edition (ISBN 978-81-8005-397-9) and its front matter states that copyright is reserved by the Odisha State Bureau; no compatible public-reproduction licence or authorisation is supplied with that scan. The official Textbook Bureau catalogue surfaced an Elements of Math-XII 2022 Odia listing, but no matching English edition or reuse permission. No maintainer-provided textbook copy or written reproduction permission was found in the available project/file sources for this task. The current page's PYQ/probable set is not a compliant substitute, and it also has zero native Quiz blocks under the validator. Reproducing 30 textbook questions and solutions without a reviewed legal basis would conflict with `SOURCE-DISCLOSURE.md` and `guidelines/04-question-banks.md`; authoring substitutes would violate the Mathematics-only-Elements rule. Do not modify the bank or mark it complete until an authorised/reusable source or maintainer-provided permission is available. The scan's page images could not be independently inspected in this pass, so exact wording/diagrams are not verified.
+**Applications of Derivatives — Boards Questions source note:** The maintainer confirms that Boards Questions must remain written-response 2/3/5-mark solved questions, not MCQs/native Quiz blocks, and that existing Board-page Markdown formatting is accepted. The accepted Mathematics textbook source is Elements of Mathematics, Class XII, Odisha State Bureau, 2017 edition (ISBN 978-81-8005-397-9), prescribed from CHSE 2018 onwards; the later two-part presentation is treated by the maintainer as the same unchanged content. The accessible textbook text identifies Chapter 8 Exercises 8(a), 8(c) and 8(d) as the M6-relevant sections; 8(b), 8(e) and 8(f) are outside the listed M6 Board core. Exercises 8(a), 8(c) and 8(d) contain 4, 4 and 23 numbered stems respectively (31 total before checking individual subparts and syllabus scope). The current bank's PYQ/probable set is not the required Elements exercise set and must be replaced for this item. The accessible Bureau scan indicates copyright is reserved; exact reproduction in the public repository still requires a maintainer-provided copy/pages or another reviewed legal basis. Do not paraphrase or invent substitutes. Keep this item unchecked until the direct-source question set and worked solutions are verified.
 
 ### Existing question-bank pages — one file per checklist item
 

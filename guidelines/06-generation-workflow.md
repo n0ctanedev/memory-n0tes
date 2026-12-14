@@ -12,7 +12,7 @@ Open the chapter entry in root `SYLLABUS.md` before drafting or editing. Record 
 |---|---|
 | Notes | Read CHSE subtopics and verified exclusions; inspect JEE and/or NEET tags; keep Board sequence separate from entrance-only material and add the warning callout at the very end. |
 | Formula Sheet | Check every formula/method/condition against CHSE; classify entrance-only formulas by exam; cross-check with Notes; keep extensions last; register in the root sheet only after the chapter sheet is complete and checked. |
-| Question bank | Verify selected exam/session and topic inclusion; never classify entrance-only material as a Board question; retain the applicable response type, native Quiz requirement, provenance and quota. Maths Board items must be direct Elements textbook questions only. |
+| Question bank | Verify the selected exam/session and topic inclusion; keep entrance-only material out of Board scope. Boards Questions use 2/3/5-mark written-response questions with worked answers in Markdown; native Quiz is reserved for General MCQ and entrance banks. Maths Board items must be direct questions from the accepted Elements 2017 edition only. |
 | Existing-content refactor | Audit every section/question/formula against the chapter entry first; retain and relocate useful entrance material, repair omissions and remove only genuinely out-of-scope/incorrect content. |
 
 For an uncertain topic, inspect the cited official syllabus document. Record the ambiguity and avoid placing it in the CHSE core until resolved. Update `SYLLABUS.md` and affected content together when an official session document changes.
@@ -64,10 +64,10 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 ## 7. Create Boards Questions and General MCQ
 
-- Boards Questions must contain **at least 30 distinct questions**, with complete worked answers. Cover the full CHSE chapter scope, include identifiable CHSE PYQs wherever available and fill topic/format gaps with source-grounded CHSE-pattern probables. Every question must be a native Starlight Quiz using a faithful supported response type; never use plain Markdown, `<details>`, `<summary>` or custom question wrappers. Preserve the actual response format. If a proof/essay/matching response cannot be represented faithfully, record the exact technical limitation and block the affected item/bank rather than changing its format.
+- Boards Questions must contain **at least 30 distinct numbered written-response questions**, with complete worked answers in the established Markdown question/answer format. Use a balanced range of 2-, 3- and 5-mark styles; do not use MCQs or native Quiz blocks. Cover the full CHSE chapter scope and include verified CHSE PYQs where available. Mathematics Board questions must be direct, unmodified Elements of Mathematics Class XII 2017-edition exercise questions; preserve exact exercise locators and original data/conditions; never substitute invented or adapted items.
 - General MCQ must contain **at least 25 distinct native Quiz questions**, each with a checked answer and explanation. Cover the chapter progressively from foundational understanding to challenging application/synthesis.
 - Audit every JEE Main and JEE Advanced question source for graphs/diagrams; include a few genuine graph/diagram-dependent items where relevant, using verified source diagrams for PYQs or original SVGs for clearly labelled Practice.
-- Use stable question numbering for Boards Questions (Q01, Q02, …) and stable unique Quiz IDs for MCQs.
+- Use stable Q01/Q02/... headings for Boards Questions and stable unique Quiz IDs for General MCQ and entrance banks.
 - Vary the tested skill and difficulty. Do not pad counts with duplicates, cosmetic number changes or unsupported filler.
 - Do not label invented practice as a sourced probable or PYQ. Preserve source locators and verification notes in chapter resources/disclosure.
 

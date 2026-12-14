@@ -24,43 +24,52 @@ Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics p
 - A question duplicated across sections or pages does not increase the count.
 - Every counted question must have a complete, checked answer. Board questions need full worked answers; entrance questions need a worked explanation, not just an answer key.
 
-## Native Quiz requirement — all question banks
+## Native Quiz requirement — interactive question banks
 
-Every question in **General MCQ, Boards Questions, JEE Main, JEE Advanced and NEET** must be one native Starlight Quiz block. A question only counts toward its page quota when it is represented by a valid Quiz block.
+Native Starlight Quiz blocks are required for **General MCQ, JEE Main, JEE Advanced and NEET**. Boards Questions are intentionally different: they are written-response board practice with worked answers, not MCQs or interactive quizzes.
+
+### Interactive Quiz banks
+
+Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question only counts toward its page quota when it is represented by a valid Quiz block.
 
 - Single-correct and multiple-correct questions use the plugin's native checkbox-list syntax (`- [x]` / `- [ ]`). Multiple correct answers are represented by multiple checked choices.
 - Exact-response questions may use the plugin's fill-in-the-blank syntax (`[[answer]]`) only when the original response can be faithfully and deterministically graded by its exact-match behaviour. State any required unit, sign and rounding format in the stem. Do not assume numerical tolerance, aliases or symbolic equivalence.
 - For choice questions, put the explanation after the answer options in the Quiz's post-submission content. For fill-in-the-blank questions, use the plugin's `---` separator before the post-submission explanation.
 - Preserve the original question type, source identity, values, conditions, options and figures. Never invent distractors or change a numerical/free-response question into an MCQ just to fit the component.
-- Do not use `<details>`, `<summary>`, accordions, HTML disclosure containers, custom question components or plain-Markdown question fallbacks anywhere in a question-bank page. This prohibition includes worked answers and explanations.
-- If a question's response type cannot be represented faithfully by the installed Quiz integration (for example, a proof/essay response or a matching format without native support), record the exact question, source and technical limitation in the chapter's resources/audit record. Mark the item and the affected bank as **Blocked** until an approved faithful representation exists. Do not silently omit it, count it outside Quiz, or alter its response type.
-- Keep exactly one `QuizResults` component after all question Quiz blocks on a bank page. Use stable unique Quiz IDs and retain existing IDs when the underlying question is unchanged.
+- Do not use `<details>`, `<summary>`, accordions, HTML disclosure containers or custom question components anywhere in a question-bank page. Interactive banks must not use plain-Markdown fallbacks for questions, answers or explanations.
+- If a question's response type cannot be represented faithfully by the installed Quiz integration (for example, a proof/essay response or a matching format without native support), record the exact question, source and technical limitation in the chapter's resources/audit record. Mark the item and affected bank as **Blocked** until an approved faithful representation exists.
+- Keep exactly one `QuizResults` component after all question Quiz blocks on each interactive bank page. Use stable unique Quiz IDs and retain existing IDs when the underlying question is unchanged.
 
-The installed `starlight-quiz` integration supports single-choice, multiple-choice and fill-in-the-blank questions. Verify the project's locked package version and the upstream component documentation before relying on any additional response type.
+The installed `starlight-quiz` integration supports single-choice, multiple-choice and fill-in-the-blank questions. Verify the project's locked package version and upstream documentation before relying on any additional response type.
 
 ## Boards Questions — boards-questions.md
 
-This page contains questions **and their answers**. It is not a source-policy essay.
+Boards Questions are **written-response board-exam practice**, not MCQ banks. Preserve the established, uncluttered Markdown question-and-solution format used by the existing Board pages. Do not convert Board questions into Starlight Quiz blocks.
 
-### Page layout
+### Page layout and response type
 
 - Begin with a compact section index / quick-navigation list linking to the real question sections below.
 - Organise the bank by examinable chapter topic and/or question type.
 - Number each distinct question with a stable heading such as `### Q01 — Increasing functions`. The question count is based on these numbered question headings.
+- Put the complete question stem immediately under its heading, followed by a clearly marked **Answer** or **Solution** with a complete worked response.
+- Use written-response questions in **2-mark, 3-mark and 5-mark styles**. Include a balanced mix of short, medium and long answers according to the subject and chapter; do not pad the bank with one-mark objective items or MCQs.
+- A mark label on a practice question is guidance, not an official CHSE allocation, unless the mark value is verified from an actual Board paper. Never invent official marks or imply a sourced textbook exercise carries an official CHSE mark allocation.
+- Do not use native `<Quiz>` or `<QuizResults>` in Boards Questions. Native Quiz IDs, choice syntax and post-submission content rules do not apply to these written-response pages.
+- Do not use `<details>`, `<summary>`, accordions, disclosure widgets or legacy question wrappers. Keep the question and worked answer visible in the normal page flow.
 - Keep the page direct and uncluttered. No long preamble, source-rule essay, repeated syllabus explanation or publisher branding beside each question.
-- Use only compact identifiers where relevant, for example **CHSE PYQ · 2025** or **Probable**.
-- Put source records, direct paper links and additional reading in `resources.md` where that page is useful. Maintain repository-wide acknowledgements in `SOURCE-DISCLOSURE.md`.
+- Use compact provenance labels where relevant, such as **CHSE PYQ · 2025**, **Probable**, **Practice · 2 marks** or **Practice · 5 marks**. Keep source records and detailed verification notes in `resources.md` where useful; maintain repository-wide acknowledgements in `SOURCE-DISCLOSURE.md`.
 
 ### Coverage and question quality
 
 - Include at least **30 distinct questions** covering the full applicable CHSE chapter syllabus.
-- Cover every examinable subtopic, core skill and meaningful question form. Do not let one popular subtopic consume the entire bank.
-- Include verified CHSE Odisha PYQs wherever identifiable papers are available, then add source-grounded CHSE-pattern probable questions to achieve broad coverage.
-- A probable question must be grounded in an actual textbook exercise, official workbook, CHSE-style test paper or reputable Odisha/CHSE practice book. Do not label a self-invented problem as a sourced probable.
-- For Mathematics Boards Questions, use **only direct questions from the Elements / CHSE Odisha Class XII Mathematics textbook**. Do not invent, curate, adapt, or substitute a problem and present it as an Elements textbook question. Preserve the exact exercise/section locator and the question's original data and conditions.
-- Increase difficulty progressively and include variety: direct concept checks, short responses, proof/reasoning, calculations, multi-step problems, application/optimisation and diagrams/graphs wherever relevant. Use only formats supported by the current CHSE pattern.
-- Put a complete, independently checked answer immediately after every question.
-- Answers must match the applicable CHSE marks and depth. Show the method, reasoning, calculations, units, conditions and final result.
+- Cover every examinable subtopic, core skill and meaningful written-response form. Do not let one popular subtopic consume the entire bank.
+- Include verified CHSE Odisha PYQs wherever identifiable papers are available, then add source-grounded CHSE-pattern probable/practice questions where the subject rules permit them.
+- For non-Mathematics Board banks, probable questions must be grounded in an actual textbook exercise, official workbook, CHSE-style test paper or reputable Odisha/CHSE practice book. Do not label a self-invented problem as a sourced probable.
+- For Mathematics Boards Questions, use **only direct questions from Elements of Mathematics, Class XII**, the Odisha State Bureau textbook. Do not invent, curate, adapt, paraphrase, combine, or substitute a problem and present it as an Elements question. Preserve the exact exercise/section locator, original data, conditions, subparts and mathematical task.
+- Accepted Mathematics source edition: **Elements of Mathematics, Class XII, 2017 edition (ISBN 978-81-8005-397-9), prescribed for CHSE from 2018 onwards**. For this project, the later two-part presentation is treated as the same unchanged textbook content, not as a replacement edition, unless the maintainer later supplies evidence of a content revision.
+- Keep Mathematics Board questions inside the applicable CHSE chapter boundary even when the textbook contains additional sections. For Applications of Derivatives, the CHSE M6 core maps to Elements Chapter 8 Exercises 8(a), 8(c) and 8(d); do not include 8(b), 8(e) or 8(f) as CHSE Board questions because they cover topics outside the listed M6 core.
+- Increase difficulty progressively and include variety across 2-, 3- and 5-mark written responses: definitions with explanation, distinctions, reasoning/proofs, calculations, multi-step applications and optimisation where relevant. Use only formats supported by the current CHSE pattern.
+- Put a complete, independently checked worked answer immediately after every question. Answers must show the method, reasoning, calculations, units, conditions and final result at the depth appropriate to the question.
 - Numericals show given data, required quantity, governing relation, substitution, calculation and result.
 - Add a readable diagram, graph, structure or circuit when needed, placed beside the relevant question/answer.
 - Preserve the original question's intent, data, conditions, diagram and subparts. Do not silently alter an official question.

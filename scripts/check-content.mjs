@@ -96,17 +96,31 @@ function checkEntrancePage(data, label) {
 }
 
 function checkBoardsPage(data, label, minimum = 0) {
+  checkNoCollapsedQuestionContent(data, label);
   const hasIndex =
     /^##\s+(?:Sections|Quick navigation|Quick index|Contents)\b/im.test(data) ||
     /^\*\*Sections\*\*/im.test(data);
   if (!hasIndex) errors.push(label + ": Boards Questions must begin with a section index/quick navigation");
-  const count = checkQuizPage(data, label, minimum);
-  const questions = [...data.matchAll(/<Quiz\b([^>]*)>/g)];
-  for (const [index, match] of questions.entries()) {
-    const title = match[1].match(/\btitle\s*=\s*"([^"]+)"/)?.[1] ?? "";
-    if (!/^Q\d{2}\b/.test(title)) errors.push(label + ": Quiz " + (index + 1) + " must have a stable Q01-style title");
+
+  if (/<\s*\/?\s*Quiz(?:Results)?\b/i.test(data)) {
+    errors.push(label + ": Boards Questions must use written-response Markdown, not native Quiz blocks or QuizResults");
   }
-  return count;
+
+  const questions = [...data.matchAll(/^###\s+Q\d{2,3}\b[^\r\n]*$/gm)];
+  if (minimum > 0 && questions.length < minimum) {
+    errors.push(label + ": has " + questions.length + " numbered written-response questions; minimum is " + minimum);
+  }
+
+  for (const [index, question] of questions.entries()) {
+    const start = question.index + question[0].length;
+    const nextQuestion = questions[index + 1];
+    const section = data.slice(start, nextQuestion ? nextQuestion.index : data.length);
+    if (!/^\*\*(?:Answer|Solution)(?:[:.]?)\*\*/im.test(section)) {
+      errors.push(label + ": Q" + String(index + 1).padStart(2, "0") + " has no clearly marked worked Answer/Solution");
+    }
+  }
+
+  return questions.length;
 }
 
 async function checkFormulaSheet(file, label) {
