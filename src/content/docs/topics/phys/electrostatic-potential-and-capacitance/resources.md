@@ -136,11 +136,54 @@ The Advanced page contains **20 paraphrased PYQs identified from original JEE Ad
 
 ### Provenance split and verification
 
-The page contains **29 historical NEET/AIPMT question records** and **20 original Practice questions**. The NTA final-key-verified set is explicitly marked item by item: 2026 Re-Examination Q13, Q19 and Q25; NEET 2025 Q2 and Q42; NEET 2023 Q20 and Q46; NEET 2023 Manipur Q46; NEET 2022 Q25, Q35 and Q36; and NEET 2021 Q16, Q21 and Q42. These identities and keyed answers are cross-checked against Turron's NTA-key annotations and the official NTA final-key publications.
+The page contains **41 historical NEET/AIPMT paper-question records**: **18 with NTA final-key confirmation** and **23 third-party paper records** whose solutions are independently recomputed. No generic original-practice fillers or publisher sample questions remain. This selection covers all 41 chapter-tagged records indexed in the Turron 2014–2026 archive; it is not a claim that every question from every historical NEET/AIPMT paper has been exhausted.
 
-The remaining selected records are labelled **third-party paper record**: the cancelled NEET 2026 3 May paper's charge-sharing item; NEET 2024 Q17, Q19, Q22 and Q41; NEET 2020 Q95/Q113; NEET 2019 Odisha Q14; NEET 2018 Q5; NEET 2017 Q16; NEET 2016 Phase I Q22; AIPMT 2015 Q29 and 2015 Re-Test Q5; and AIPMT 2014 Q35/Q39. Their answers are recomputed in the page and are not described as NTA-key verified.
+The 18 NTA-final-key records are NEET 2026 Re-Examination Q13/Q19/Q25/Q41; NEET 2025 Q2/Q42; NEET 2023 Q20/Q46 and Manipur Q27/Q46; NEET 2022 Q25/Q35/Q36; NEET 2021 Q7/Q16/Q19/Q21/Q42. The remaining 23 entries are third-party paper records with independently recomputed answers. The May 2026 cancelled-paper sharing item appears as Q31 in Turron and Q23 in VocoStudy; the page omits that disputed question number.
 
-The bank retains historical response formats and paraphrases question wording rather than reproducing paper text. Visual circuit context is stated in the stem where needed; no unavailable or conflicting diagram is silently reconstructed as an official image. The 20 Practice questions are independently authored to test multi-step potential, field-gradient, energy, conductor and capacitor reasoning; they are not labelled PYQs or publisher samples.
+| Page Quiz ID | Paper locator | Provenance |
+|---|---|---|
+| `epc-neet-pyq-2026-reexam-q13` | NEET 2026 Re-Examination Q13 | NTA final-key record |
+| `epc-neet-pyq-2026-reexam-q19` | NEET 2026 Re-Examination Q19 | NTA final-key record |
+| `epc-neet-pyq-2026-reexam-q25` | NEET 2026 Re-Examination Q25 | NTA final-key record |
+| `epc-neet-pyq-2026-reexam-q41` | NEET 2026 Re-Examination Q41 | NTA final-key record |
+| `epc-neet-pyq-2025-q2` | NEET 2025 Q2 | NTA final-key record |
+| `epc-neet-pyq-2025-q42` | NEET 2025 Q42 | NTA final-key record |
+| `epc-neet-pyq-2023-q20` | NEET 2023 Q20 | NTA final-key record |
+| `epc-neet-pyq-2023-q46` | NEET 2023 Q46 | NTA final-key record |
+| `epc-neet-pyq-2023-manipur-q27` | NEET 2023 Manipur Q27 | NTA final-key record |
+| `epc-neet-pyq-2023-manipur-q46` | NEET 2023 Manipur Q46 | NTA final-key record |
+| `epc-neet-pyq-2022-q25` | NEET 2022 Q25 | NTA final-key record |
+| `epc-neet-pyq-2022-q35` | NEET 2022 Q35 | NTA final-key record |
+| `epc-neet-pyq-2022-q36` | NEET 2022 Q36 | NTA final-key record |
+| `epc-neet-pyq-2021-q7` | NEET 2021 Q7 | NTA final-key record |
+| `epc-neet-pyq-2021-q16` | NEET 2021 Q16 | NTA final-key record |
+| `epc-neet-pyq-2021-q19` | NEET 2021 Q19 | NTA final-key record |
+| `epc-neet-pyq-2021-q21` | NEET 2021 Q21 | NTA final-key record |
+| `epc-neet-pyq-2021-q42` | NEET 2021 Q42 | NTA final-key record |
+| `epc-neet-pyq-2026-may03-q15` | NEET 2026 03 May cancelled paper Q15 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2026-may03-sharing` | NEET 2026 03 May cancelled paper · sharing item (Turron Q31 / VocoStudy Q23) | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2026-may03-q41` | NEET 2026 03 May cancelled paper Q41 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2024-q17` | NEET 2024 Q17 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2024-q19` | NEET 2024 Q19 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2024-q22` | NEET 2024 Q22 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2024-q41` | NEET 2024 Q41 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2020-q95` | NEET 2020 Q95 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2020-q113` | NEET 2020 Q113 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2020-q127` | NEET 2020 Q127 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2019-odisha-q14` | NEET 2019 Odisha Q14 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2019-odisha-q23` | NEET 2019 Odisha Q23 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2018-q5` | NEET 2018 Q5 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2017-q16` | NEET 2017 Q16 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2017-q40` | NEET 2017 Q40 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2016-phase2-q17` | NEET 2016 Phase II Q17 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2016-phase1-q22` | NEET 2016 Phase I Q22 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2015-retest-q5` | AIPMT 2015 Re-Test Q5 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2015-retest-q22` | AIPMT 2015 Re-Test Q22 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2015-q29` | AIPMT 2015 Q29 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2014-q18` | AIPMT 2014 Q18 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2014-q35` | AIPMT 2014 Q35 | Third-party paper copy; answer recomputed |
+| `epc-neet-pyq-2014-q39` | AIPMT 2014 Q39 | Third-party paper copy; answer recomputed |
+
 
 ## JEE Main bank — question provenance and verification (14 December 2026)
 
