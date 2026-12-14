@@ -1,3 +1,5 @@
+// astro-mermaid transforms MDX fences for client rendering; Mermaid's own parser
+// provides a focused syntax check independent of the repository-wide content audit.
 import { readFile } from 'node:fs/promises';
 import mermaid from 'mermaid';
 
