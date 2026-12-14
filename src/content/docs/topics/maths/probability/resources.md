@@ -26,7 +26,7 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 - [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) and [Wegenz Probability archive](https://pyq.wegenz.in/main/maths/probability/) — secondary question-level discovery sources for the linked Main records from 2022–2026.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
 
-The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
+The JEE Main bank contains **41 third-party paper records** from 2022–2026: 34 choice-based questions and 7 numerical-response questions. Twenty-nine existing records were retained (including the three formerly collapsed numerical questions converted to native exact-match inputs), and 12 additional 2025–2026 records were added after duplicate and syllabus checks. Every item has a question-level source locator and a recalculated solution. None is represented as independently verified against the original NTA paper; secondary records are labelled as such. No publisher/sample questions or invented fillers are mixed into this set.
 
 ## JEE Advanced
 
@@ -36,6 +36,23 @@ The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2
 - [JEE Advanced 2025 Paper 1 question paper](https://jeeadv.ac.in/past_qps/2025_1_English.pdf) and [Paper 2 question paper](https://jeeadv.ac.in/past_qps/2025_2_English.pdf).
 - [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multiple-correct Probability question.
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this bank. Bernoulli/binomial-distribution archive entries are excluded because the detailed syllabus does not list that distribution. Recheck against the 2027 detailed syllabus when published.
+
+### Additional question-level source records (secondary; not official-paper-verified)
+
+| Exam and locator | Question family and source |
+|---|---|
+| JEE Main 2025 · 2 April · Shift 2 · Maths Q9 | Three-bag conditional probability. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-02-shift-2/q9). |
+| JEE Main 2025 · 3 April · Shift 1 · Maths Q22 | Dictionary-rank probability distribution over five-letter words; cross-topic with permutations and geometric progression. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-03-shift-1/q22). |
+| JEE Main 2025 · 3 April · Shift 2 · Maths Q8 | Discrete random-variable distribution and tail probability. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-03-shift-2/q8). |
+| JEE Main 2025 · 4 April · Shift 2 · Maths Q23 | Lost-card Bayes problem with numerical response. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q23). |
+| JEE Main 2025 · 7 April · Shift 2 · Maths Q9 | Discrete random-variable distribution with a moment condition. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-2/q9). |
+| JEE Main 2025 · 7 April · Shift 2 · Maths Q10 | Bayes' theorem with a double-headed coin. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-2/q10). |
+| JEE Main 2025 · 8 April · Shift 2 · Maths Q9 | Conditional probability on a union with a complement. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-08-shift-2/q9). |
+| JEE Main 2026 · 4 April · Shift 1 · Maths Q21 | Overlapping coin-toss window constraints; numerical response. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-1/q21). |
+| JEE Main 2026 · 4 April · Shift 2 · Maths Q21 | Selecting an increasing arithmetic progression from 31 dates; numerical response. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q21). |
+| JEE Main 2026 · 5 April · Shift 1 · Maths Q7 | Bayes' theorem from partial word evidence; intended equal-origin/uniform visible-pair model stated in solution. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-1/q7). |
+| JEE Main 2026 · 5 April · Shift 2 · Maths Q8 | Law of total probability from captain selection and win rates. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-2/q8). |
+| JEE Main 2026 · 8 April · Shift 2 · Maths Q6 | Bayes' theorem with three modes of transport and lateness. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-08-shift-2/q6). |
 
 The JEE Advanced bank contains **25 distinct PYQ stems** (27 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
 
