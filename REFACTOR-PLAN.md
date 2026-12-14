@@ -92,7 +92,9 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Physics / Electrostatic Potential and Capacitance / `jee-mains.mdx` (General MCQ is complete: 28 distinct native Quiz questions; 10 NCERT Exemplar adaptations and 18 original practice, with source tiers recorded).
+**Current checkpoint:** P5 — **Blocked:** Mathematics / Applications of Derivatives / `boards-questions.md`. This is the first unchecked implementation item. Do not skip it or begin a later checklist item until the maintainer supplies a documented compatible reuse permission (or an openly licensed source) and readable pages that allow exact exercise verification.
+
+**Latest PR-head CI baseline (2026-12-14; run [49258247899](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49258247899), head `e51782b`):** Human Reproduction Mermaid validation passed. The content check failed on legacy collapsed-question wrappers in Chemistry Chemical Kinetics, Electrochemistry and Solutions JEE banks, plus Physics Electrostatic Potential and Capacitance JEE/NEET banks. The independent production build failed at `src/content/docs/topics/maths/integrals/jee-mains.mdx:195:8` with an MDX expression parse error (`Cannot assign to this expression`). The documentation-only head commit did not modify those implementation files; these failures remain open validation debt and are not being addressed while the first checklist item is blocked.
 
 ---
 
