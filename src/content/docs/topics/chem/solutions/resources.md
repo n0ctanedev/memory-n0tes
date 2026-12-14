@@ -17,7 +17,55 @@ sidebar:
 - [Government of Odisha Class XII CHSE Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — older pattern-practice reference; filter each item against the rationalised 2024 syllabus before use.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — conceptual reference and examples; supplementary textbook material is separated below.
 
-The existing 36 Boards Questions are independently written **Probable** practice, not CHSE PYQs. Their earlier source basis included the older 2023–24 Chemistry syllabus and CHSE Chemistry Question Bank 2023. Each item must be rechecked against the BFC-PCMB Rationalised 2024 scope before being counted as a current-syllabus Board question. Henry's law, solid solutions, ideal/non-ideal deviations, azeotropes and abnormal molar mass/van't Hoff topics are outside the current CHSE Board theory core. The separate Boards Questions migration is tracked in its own later P5 checklist item.
+The Boards Questions page contains 30 independently worded **Probable** practice questions aligned to the BFC-PCMB Rationalised 2024 Solutions core. It asserts 0 independently verified annual CHSE PYQs: the accessible 2024/2025 annual-paper previews did not expose enough complete question pages for Solutions question identity matching, and the 2026 paper page still labels its download as coming soon at the time of this audit. Do not relabel a question-bank prompt or independently worded variant as an annual PYQ. The older CHSE Chemistry Question Bank 2023 remains a practice source, not an annual paper or a syllabus amendment. The former Q31–Q36 content on Henry's law, detailed solid solutions, abnormal molar mass/van't Hoff factor, non-ideal deviations and azeotropes was removed because it is outside the current Board core.
+
+## Boards Questions — scope, source and verification audit
+
+**Governing Board scope:** [CHSE BFC-PCMB Rationalised 2024, Class XII Chemistry, Unit I — Solutions](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf). Solutions is allocated 10 periods and 7 marks at unit level. The Board core names types of solutions; concentration expressions for solutions of solids in liquids; Raoult's law; relative lowering of vapour pressure; elevation of boiling point; depression of freezing point; osmotic pressure; and molecular-mass determination using colligative properties. The rationalised syllabus applies from academic session 2024–25. Older subject-specific syllabi and question-bank prompts must not enlarge this core.
+
+**Selection result:** 30 written-response practice questions: **15 × 2-mark style, 10 × 3-mark style and 5 × 5-mark style**. These labels describe intended answer depth only; they are not asserted as official marks for individual questions. All 30 items are independently worded, worked **Probable** questions grounded in the references below. The page contains **0 annual CHSE PYQs verified from an inspectable question page** and no one-mark MCQ fillers.
+
+### Question-level source map
+
+| Page item | Source basis | Use in this bank |
+|---|---|---|
+| Q01 | NCERT Class XII Chemistry, Part I, Solutions, opening definitions | Defines a solution and binary solution. |
+| Q02 | NCERT Class XII Chemistry, Part I, Solutions, types-of-solutions table | Classifies standard solute/solvent physical-state examples. |
+| Q03 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q9 | Independent mass-by-mass percentage numerical with changed data. |
+| Q04 | NCERT Class XII Chemistry, Part I, Solutions, concentration expressions | Mass-by-volume percentage of a solid solute. |
+| Q05 | CHSE Chemistry Question Bank 2023, Unit I, one-mark Q14 | Converts the ppm definition into a worked written numerical. |
+| Q06 | CHSE Chemistry Question Bank 2023, Unit I, one-mark Q13 | Calculates solute and solvent mole fractions. |
+| Q07 | CHSE Chemistry Question Bank 2023, Unit I, one-mark Q9 | Extends the molarity definition to a written calculation. |
+| Q08 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q10 | Independent molality numerical with changed values. |
+| Q09 | NCERT Class XII Chemistry, Part I, Solutions, concentration conversion | Converts solution mass/density data to molarity. |
+| Q10 | NCERT Class XII Chemistry, Part I, Solutions, molarity/molality relation | Calculates molality using density and solvent mass. |
+| Q11 | CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q3; NCERT Raoult's law | Derives the total-pressure expression for an ideal binary solution. |
+| Q12 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q17 and 7-mark Q3 | Independent Raoult's-law partial- and total-pressure calculation. |
+| Q13 | NCERT Class XII Chemistry, Part I, Solutions, vapour composition and Dalton's law | Calculates vapour-phase mole fractions from partial pressures. |
+| Q14 | CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q3; NCERT RLVP | Defines relative lowering for a non-volatile solute. |
+| Q15 | CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q3 | Independent solute-mole-fraction / RLVP calculation. |
+| Q16 | NCERT Class XII Chemistry, Part I, Solutions, RLVP and molecular-mass determination | Derives the dilute-solution molar-mass relation from RLVP. |
+| Q17 | NCERT Class XII Chemistry, Part I, Solutions, ideal binary pressure/composition graph | Uses an original labelled redraw and explicitly illustrative pure-component pressures. |
+| Q18 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q18 and Q19 | Defines colligative properties and lists the four properties. |
+| Q19 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q19 | Calculates boiling-point elevation from molality and $K_b$. |
+| Q20 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q19 | Extends molar-mass-from-$\Delta T_b$ into a full derivation and independent data. |
+| Q21 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q20 | Calculates freezing-point depression from molality and $K_f$. |
+| Q22 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q20 | Independent molar-mass calculation using freezing-point depression. |
+| Q23 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q22 | Defines osmotic pressure and writes its dilute-solution relation. |
+| Q24 | NCERT Class XII Chemistry, Part I, Solutions, osmotic-pressure relation | Numerical osmotic-pressure application for a non-electrolyte. |
+| Q25 | CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q8(b); NCERT osmotic-pressure molar-mass method | Independent polymer molar-mass calculation and reason for using osmotic pressure. |
+| Q26 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q22 | Defines isotonic solutions. |
+| Q27 | NCERT Class XII Chemistry, Part I, Solutions, $\Delta T_b=K_bm$ | Compares boiling-point elevations in one solvent. |
+| Q28 | CHSE Chemistry Question Bank 2023, Unit I, 2/3-mark Q23 | Derives $\Pi V=nRT$. Here “van't Hoff equation” refers to the dilute-solution osmotic-pressure relation, not the separate van't Hoff factor. |
+| Q29 | CHSE Chemistry Question Bank 2023, Unit I, Q17; NCERT Raoult's law | Independent inverse calculation of liquid mole fractions from total pressure. |
+| Q30 | CHSE Chemistry Question Bank 2023, Unit I, 7-mark Q3 | Independent RLVP and solution-vapour-pressure numerical. |
+
+### Annual-paper search and exclusions
+
+- [ExamSiri — Odisha Class 12 Chemistry papers](https://www.examsiri.com/board/odisha/class12/chemistry) lists seven paper records across 2025, 2024, 2023 and 2020. [AglaSem 2025 paper viewer](https://docs.aglasem.com/view/d7e0336a-2429-11f1-ae69-0a5e36bc6706) exposes a 12-page document; its accessible first-page image identifies Set B, code 605 R/E, 2025(A), but the remaining question pages were not available for checking in this audit. [AglaSem 2024 paper viewer](https://docs.aglasem.com/view/e0aacc66-d887-11ee-9419-0a5e36bc6706) exposes a six-page document, but the accessible image was its cover only. The [Careers360 2026 paper page](https://school.careers360.com/boards/boards/chse-odisha/odisha-board-class-12-chemistry-question-paper-2026) still labels its 2026 paper download “Coming Soon”. These are discovery references, not proof that any selected item appeared in an annual paper.
+- The official [CHSE Chemistry Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) is a practice bank, not an annual examination paper or syllabus amendment. Its Solutions unit also contains older prompts outside the current rationalised Board core; those were excluded.
+- Removed from the former 36-question page: Henry's law and gas-solubility dependence; detailed solid-solution classifications; abnormal molar mass and van't Hoff factor; degree-of-dissociation numericals; positive/negative deviations from Raoult's law; and azeotropes.
+- Visual audit: Q17 retains the existing original, theme-aware SVG redraw of an ideal binary pressure/composition graph. It uses illustrative pure-component pressures of 100 and 40 mm Hg; it is not represented as an annual-paper figure.
 
 ## Entrance scope and official references
 
