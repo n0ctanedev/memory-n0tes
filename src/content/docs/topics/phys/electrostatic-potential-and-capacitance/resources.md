@@ -14,6 +14,24 @@ sidebar:
 - [NCERT textbooks](https://ncert.nic.in/textbook.php) — Class XII Physics Part I, Chapter 2, used for the broader conceptual notes and entrance preparation.
 - [CHSE Odisha syllabus and notifications](https://chseodisha.nic.in/syllabus/) — check for later cohort-specific revisions.
 
+## General MCQ research and provenance
+
+The General MCQ page contains **28 distinct native Quiz questions**: **10 NCERT Exemplar adaptations** and **18 independently written practice questions**. None is represented as a CHSE, JEE Main, JEE Advanced or NEET previous-year question.
+
+### Exemplar source and adaptation notes
+
+- [NCERT Exemplar Problems — official Physics index](https://www.ncert.nic.in/exemplar-problems.php?ln=en) lists Physics Unit 2, **Electrostatic Potential and Capacitance**.
+- [Exemplar Problems — Physics, Chapter Two, Electrostatic Potential and Capacitance (PDF mirror)](https://cdn1.byjus.com/wp-content/uploads/2018/11/ncert-exemplar-class-12-physics-chapter-2.pdf) — the mirrored document carries the NCERT Exemplar title and original printed Chapter Two numbering. The relevant pages were inspected: printed pages 11–13 for MCQ I / MCQ II and the short-answer items. The copy is hosted by a third party; it is not represented as a PDF downloaded from the NCERT domain.
+- Exemplar adaptations: Q2.2 (positive particle released in a uniform field; bank Q07), Q2.3 (same endpoint potentials in three equipotential arrangements; Q08), Q2.4 (charged conducting sphere and interior potential; Q09), Q2.5 (far-field equipotential shape; Q10), Q2.7 (uniform z-directed field; Q11), Q2.8 (equipotential spacing; Q12), Q2.9 (work along an equipotential; Q13), Q2.14 (surface charge density of equal-potential spheres; Q15), Q2.15 (electron motion toward higher potential; Q16), and Q2.13 (battery-connected/disconnected capacitor plate movement; Q20). The items are paraphrased and preserve the source concept/response type; they are not called PYQs.
+- The Q2.3 source depends on a diagram comparing equal endpoint potentials. The original figure is not reproduced; its endpoint-potential comparison is stated in words and no official redraw is claimed.
+- An Exemplar question on two dielectric blocks in series (Q2.6) was reviewed but not adapted because the mirrored option denominator appears inconsistent with the physical series-layer derivation under the labels shown. Bank Q19 is original practice and uses the independently derived expression $K_{\rm eff}=(d_1+d_2)/(d_1/K_1+d_2/K_2)$, with the derivation shown in its explanation.
+
+### Syllabus and quality audit
+
+The General MCQ bank is broader than the rationalised CHSE Board bank and covers Class XII concepts also present in the entrance syllabi: point-charge and dipole potential, potential energy, equipotentials, conductor equilibrium, dielectric polarisation, parallel-plate capacitance, series/parallel combinations and capacitor-energy changes. This is not a Board prediction set; the CHSE Board boundary is documented in the curriculum section above and in SYLLABUS.md.
+
+The 28 items progress from foundational potential calculations to potential-energy systems, equipotential geometry, conductor reasoning, dielectric/capacitor conditions, network reduction and charge-sharing energy. Repetitive unit/definition drills were removed. Multi-select questions use native Quiz keys. All 10 Exemplar adaptations are identified within their Quiz blocks; all 18 original questions are labelled “Original practice — not a PYQ”.
+
 ## CHSE question-bank sources
 
 - [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — Chapter 2 includes fill-in-the-blank and objective questions on potential, potential difference, capacitors, combinations and dielectric concepts. It is a question bank, not an annual examination paper.
