@@ -67,14 +67,15 @@ The Boards Questions page contains 30 independently worded written-response Prac
 
 ## JEE Main / JEE Advanced PYQ research and provenance
 
-- [Accelerate Physics — Electrostatic Potential and Capacitance JEE Main PYQs](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) — chapter-wise locator for 2021–2026 with shift, question number, answers and solution checks. April 2025/2026 entries are cross-checked against public NTA papers and final keys; January-session records are marked as third-party paper records, not as publicly paper-verified NTA questions.
-- [JEE Prep Master — Capacitance JEE Main PYQs](https://jeeprepmaster.com/jee-main-pyq/physics/capacitance/) — 2024–2026 capacitance question locator with individual records; used to discover additional question identities and verify calculations, not as an official NTA archive.
-- [JEE Prep Master — Electrostatics JEE Main PYQs](https://jeeprepmaster.com/jee-main-pyq/physics/electrostatics/) — broader cross-chapter locator for potential, conductor and electrostatic-energy questions.
-- [PreviousYearQuestions — JEE Advanced Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/) — 37-question locator covering 22 official papers from 2016–2026. Potential, capacitance, dielectric and conductor questions were assigned to this chapter; dipole, Coulomb and Gauss-law questions remain in Electric Charges and Fields.
-- [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative papers and keys. Cross-checks include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), the [2025 official solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and official 2024/2023 paper records.
-- [JEE Advanced 2024 Paper 1 revised solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Qs%20%26%20Ans_JEE%20%28Advanced%29-2024_Paper-1_Revised.pdf) and [JEE Advanced 2023 Paper 1 Physics solutions](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2023/solutions/cbt/paper-1/physics-v2.pdf) were used as independent working checks; official papers and final keys remain the provenance authority.
+- [Accelerate Physics — Electrostatic Potential and Capacitance JEE Main archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) — chapter-wise question discovery and solution cross-checks.
+- [PrepWiser — JEE Main Electrostatics II: Potential and Capacitance](https://prepwiser.in/pyq-pdfs/jee-main/electrostatics-ii-potential-and-capacitance/) — paper scans, shift/question locators and visual discovery.
+- [PYQSide — Electrostatic Potential and Capacitance](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance) — secondary topic archive and solution cross-checks.
+- [LumiPrep — JEE Main Electrostatic Potential and Capacitance](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance) — topic/idea index updated in October 2026; not all historical shifts are indexed.
+- [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) and [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf) — retained for the Advanced bank, not treated as JEE Main evidence.
 
-The JEE Main bank distinguishes publicly paper-verified April 2024–2026 questions from any January-session third-party records. JEE Advanced items are paraphrased from official papers, with original response formats preserved where supported. The remaining Practice section is separate; no publisher sample or independently authored item is labelled as a PYQ.
+The JEE Main bank's detailed provenance, question locators, answer-key scope, source conflicts, exclusions and visual audit are recorded in the following audit section.
+
+## Diagram and visual-question audit
 
 ## Diagram and visual-question audit
 
@@ -104,6 +105,66 @@ The page contains **29 historical NEET/AIPMT question records** and **20 origina
 The remaining selected records are labelled **third-party paper record**: the cancelled NEET 2026 3 May paper's charge-sharing item; NEET 2024 Q17, Q19, Q22 and Q41; NEET 2020 Q95/Q113; NEET 2019 Odisha Q14; NEET 2018 Q5; NEET 2017 Q16; NEET 2016 Phase I Q22; AIPMT 2015 Q29 and 2015 Re-Test Q5; and AIPMT 2014 Q35/Q39. Their answers are recomputed in the page and are not described as NTA-key verified.
 
 The bank retains historical response formats and paraphrases question wording rather than reproducing paper text. Visual circuit context is stated in the stem where needed; no unavailable or conflicting diagram is silently reconstructed as an official image. The 20 Practice questions are independently authored to test multi-step potential, field-gradient, energy, conductor and capacitor reasoning; they are not labelled PYQs or publisher samples.
+
+## JEE Main bank — question provenance and verification (14 December 2026)
+
+The JEE Main page contains **24 adapted PYQs reported in third-party paper archives**. For this pass:
+
+| Provenance tier | Count | Treatment |
+|---|---:|---|
+| Official-paper-verified PYQs | 0 | No original NTA paper was independently inspected end-to-end for this page. |
+| Third-party paper records | 24 | Each item is tied to a dated paper/shift/question locator where the archive provides one; all are paraphrased into native Quiz blocks. |
+| Adapted PYQs | 24 | These are adaptations of the 24 third-party records above, not a separate additive count. |
+| Published sample/publisher practice | 0 | No sample-paper filler was added. |
+| Original practice | 0 | No independently authored quota filler was added. |
+
+**Answer-key limits:** the previous audit cross-checked the reported answers for 2 April 2026 Shift 1 Physics Q32 and Q34 against the NTA final-answer-key reference linked above. This does not independently authenticate the complete paper text or its reproduction in a secondary archive; both remain labelled third-party paper records. Other solutions in the page were recomputed from the reported stems. Do not upgrade a record to official-paper-verified unless the original NTA PDF page and its question identity are inspected directly.
+
+### Search sources and question-level locators
+
+The question pool was searched across the following chapter-wise and paper-specific archives. They are discovery/working sources, not a substitute for an inspected original NTA question paper.
+
+- [Accelerate Physics — Electrostatic Potential and Capacitance JEE Main archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) — 2024–2026 records and worked-solution cross-checks.
+- [PrepWiser — JEE Main Electrostatics II: Potential and Capacitance](https://prepwiser.in/pyq-pdfs/jee-main/electrostatics-ii-potential-and-capacitance/) — paper scans, shift/question locators and visual discovery.
+- [PYQSide — Electrostatic Potential and Capacitance](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance) — secondary topic archive and answer cross-checks.
+- [LumiPrep — JEE Main Electrostatic Potential and Capacitance](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance) — topic/idea index updated in October 2026. The archive reports analysis of 108 of 174 shifts, so its coverage is not exhaustive.
+- [NTA JEE Main portal](https://jeemain.nta.nic.in/) — primary authority for original papers, notices and final answer keys. The [NTA final answer-key reference for the 2026 April session](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf) was retained for the two 2 April 2026 records already noted above.
+
+| Page Quiz ID | Paper locator | Secondary locator / verification note |
+|---|---|---|
+| \`epc-main-pyq-2026-apr08-s2-q46\` | 08 Apr 2026 · Shift 2 · Q46 | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/); [PrepWiser archive](https://prepwiser.in/pyq-pdfs/jee-main/electrostatics-ii-potential-and-capacitance/). |
+| \`epc-main-pyq-2026-apr06-s2-q37\` | 06 Apr 2026 · Shift 2 · Q37 | [LumiPrep paper record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-06-shift-2/q37). |
+| \`epc-main-pyq-2026-apr06-s2-q40\` | 06 Apr 2026 · Shift 2 · Q40 | [LumiPrep paper record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-06-shift-2/q40); numerical result converted to the MCQ response format after checking the reported paper options. |
+| \`epc-main-pyq-2026-apr04-s2-q37\` | 04 Apr 2026 · Shift 2 · Q37 | [Accelerate paper/solution page](https://acceleratephysics.in/jee-main-2026-4-april-shift-2-physics-question-paper/) and [PrepWiser paper scan](https://prepwiser.in/pyq-pdfs/jee-main/electrostatics-ii-potential-and-capacitance/); source circuit visually inspected and redrawn in the chapter SVG. |
+| \`epc-main-pyq-2026-apr04-s2-q38\` | 04 Apr 2026 · Shift 2 · Q38 | [LumiPrep paper record](https://www.lumineet.com/past-papers/jee-main/2026/apr-04-shift-2/q38). |
+| \`epc-main-pyq-2026-apr04-s1-q40\` | 04 Apr 2026 · Shift 1 · Q40 | [LumiPrep archive](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-1/q40). |
+| \`epc-main-pyq-2026-apr02-s2-q39\` | 02 Apr 2026 · Shift 2 · Q39 | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) and [PrepWiser archive](https://prepwiser.in/pyq-pdfs/jee-main/electrostatics-ii-potential-and-capacitance/). |
+| \`epc-main-2026-apr02-s1-q32\` | 02 Apr 2026 · Shift 1 · Q32 | [NTA final-answer-key reference](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf) and the chapter's secondary question archives. Answer-key cross-check only; the question remains third-party classified. |
+| \`epc-main-2026-apr02-s1-q34\` | 02 Apr 2026 · Shift 1 · Q34 | [NTA final-answer-key reference](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf) and the chapter's secondary question archives. Answer-key cross-check only; the question remains third-party classified. |
+| \`epc-main-pyq-2026-jan28-s2-q35\` | 28 Jan 2026 · Shift 2 · Q35 | [LumiPrep chapter archive](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance) and [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance). |
+| \`epc-main-pyq-2026-jan28-s1-q41\` | 28 Jan 2026 · Shift 1 · Q41 | [PYQSide chapter archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance) and [LumiPrep chapter archive](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance); triangle geometry redrawn from the reported equal-side data. |
+| \`epc-main-pyq-2026-jan24-s1-radial-potential\` | 24 Jan 2026 · Shift 1 · radial-potential item; printed question number omitted because secondary indexes disagree | [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance) and [JEE Prep Master question record](https://jeeprepmaster.com/jee-main-pyq/q/the-electrostatic-potential-in-a-charged-spherical-region-of-jee-main-2026-24-jan-s1-q40). |
+| \`epc-main-pyq-2026-jan24-s1-q41\` | 24 Jan 2026 · Shift 1 · Q41 | [LumiPrep chapter archive](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance) and [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance). |
+| \`epc-main-pyq-2026-jan22-s2-q48\` | 22 Jan 2026 · Shift 2 · Q48 | [LumiPrep chapter archive](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance) and [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance). |
+| \`epc-main-pyq-2026-jan22-s1-q29\` | 22 Jan 2026 · Shift 1 · Q29 | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) and [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance). |
+| \`epc-main-pyq-2026-jan21-s1-q33\` | 21 Jan 2026 · Shift 1 · Q33 | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) and [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance); slab geometry redrawn with the original thickness ratio. |
+| \`epc-main-pyq-2026-jan21-s1-q35\` | 21 Jan 2026 · Shift 1 · Q35 | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) and [PYQSide archive](https://pyqside.com/pyq/jee-main/physics/electrostatic-potential-and-capacitance). |
+| \`epc-main-pyq-2024-feb01-s1-q40\` | 01 Feb 2024 · Shift 1 · Q40 | [LumiPrep charge-sharing index](https://www.lumiprep.com/past-papers/jee-main/chapters/electrostatic-potential-and-capacitance). The paper locator corrects the former Q11 label. |
+| \`epc-main-pyq-2024-apr09-s1-q40\` | 09 Apr 2024 · Shift 1 · Q40 | [LumiPrep paper record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-09-shift-1/q40); three-step plate figure redrawn with equal area sections and original gaps. |
+| \`epc-main-pyq-2024-apr05-s1-q55\` | 05 Apr 2024 · Shift 1 · Q55 | [NDLI question record](https://www.ndl.iitkgp.ac.in/se_document/ndli_tutor_jee_main/123456789_iitjeemain/03_JEE_Main_24_0504_P1_PH_Q055). Corrected the former Q25 label to Q55 from the indexed paper-question identity. |
+| \`epc-main-pyq-2024-apr05-s1-q54\` | 05 Apr 2024 · Shift 1 · Q54 | [LumiPrep paper record](https://www.lumiprep.com/past-papers/jee-main/2024/apr-05-shift-1/q54). The reported numerical answer is independently recomputed as 86. |
+| \`epc-main-pyq-2025-ap03-s1-shell\` | 03 Apr 2025 · Shift 1; printed question number omitted | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/). The previous page ID included Q39, but no question number is asserted in the rewritten page. |
+| \`epc-main-pyq-2025-ap02-s2-potential-difference\` | 02 Apr 2025 · Shift 2; printed question number omitted | [Accelerate archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/). The previous page ID included Q42, but no question number is asserted in the rewritten page. |
+| \`epc-main-pyq-2022-jul26-s1-q41\` | 26 Jul 2022 · Shift 1 · Q41 | [LumiPrep paper record](https://www.lumiprep.com/past-papers/jee-main/2022/jul-26-shift-1/q41). |
+
+### Source conflicts, exclusions and visual audit
+
+- **Excluded — 06 Apr 2026 Shift 1 work-integral record:** a third-party chapter archive reports the endpoint $B(5,1,2)$ and answer $186\,\mathrm J$, while the opened memory-based Aakash solution PDF shows $B(2,1,3)$ and answer $135\,\mathrm J$. Because the coordinates and keyed answer conflict, this record is not included until the original NTA paper/final key is directly inspected. The available Aakash scan page was visually checked; it does not resolve the conflict in favour of the alternate archive transcription.
+- **Excluded — 28 Jan 2025 Shift 2 energy-density record:** energy density is not expressly listed in the current JEE Main 2027 Unit 11 scope. The item is not used to pad this current-syllabus bank.
+- **Excluded — 28 Jan 2025 Shift 1 capacitor charge-time graph record:** the item depends on a charge/time graph in the source PDF. The PDF page screenshot could not be obtained in this audit, so the original graph could not be checked and the record is not used.
+- Additional older network questions (2020–2023) surfaced in the idea index, but their circuit figures were unavailable or insufficiently clear in the inspected records. They were not reconstructed from incomplete descriptions.
+- The 04 Apr 2026 Shift 2 capacitor-network figure, 09 Apr 2024 Shift 1 stepped-plate geometry, 21 Jan 2026 Shift 1 dielectric-sheet geometry and 28 Jan 2026 Shift 1 equilateral-triangle geometry are redrawn as original SVGs from the source-reported dimensions, connections and labels. These are not presented as the original NTA artwork.
+- The source archive indexed 108 of 174 shifts, not the full historical JEE Main archive. This bank exceeds the 20-question minimum, but the overall PYQ pool is not claimed to be exhausted; future audits may add verified, syllabus-valid records and figures without changing this page's provenance labels.
 
 ## Revision-video audit — 14 December 2026
 

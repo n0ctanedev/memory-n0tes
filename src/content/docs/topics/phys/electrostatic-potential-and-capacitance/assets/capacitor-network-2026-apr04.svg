@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Capacitor network for JEE Main 2026 April 4 Shift 2 question 37</title>
+<desc id="desc">Four-capacitor bridge. C1 and C2 connect terminal A to midpoint M in parallel because a top wire connects A to the node after C2. C4 connects midpoint M to terminal B, and C3 directly connects A to B.</desc>
+<defs>
+  <style>
+    .wire{fill:none;stroke:var(--n0ct-text-primary);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    .plate{stroke:var(--n0ct-primary);stroke-width:8;stroke-linecap:round}
+    .node{fill:var(--n0ct-text-primary)}
+    .label{font:600 25px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
+    .muted{font:500 20px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
+    .note{font:600 22px system-ui,sans-serif;fill:var(--n0ct-primary)}
+  </style>
+</defs>
+<rect x="12" y="12" width="876" height="476" rx="24" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
+<text x="450" y="54" class="label" text-anchor="middle">Capacitor bridge · top wire joins A to node N</text>
+<path class="wire" d="M110 155H230M282 155H380M432 155H555M555 155H760"/>
+<path class="wire" d="M110 155V350H760V155"/>
+<path class="wire" d="M380 155V350"/>
+<path class="wire" d="M555 155V350"/>
+<path class="wire" d="M110 155V95H555V155"/>
+<path class="wire" d="M230 155H245M267 155H282"/>
+<path class="wire" d="M380 155H395M417 155H432"/>
+<path class="wire" d="M555 155H570M592 155H607"/>
+<path class="wire" d="M380 350V395"/>
+<path class="wire" d="M555 350V395"/>
+<path class="wire" d="M110 350V395M760 350V395"/>
+<path class="wire" d="M380 350H395M417 350H432"/>
+<path class="wire" d="M555 350H570M592 350H607"/>
+<path class="plate" d="M245 132V178M267 132V178"/>
+<path class="plate" d="M395 132V178M417 132V178"/>
+<path class="plate" d="M570 132V178M592 132V178"/>
+<path class="plate" d="M395 327V373M417 327V373"/>
+<circle class="node" cx="110" cy="155" r="7"/><circle class="node" cx="380" cy="155" r="7"/><circle class="node" cx="555" cy="155" r="7"/><circle class="node" cx="760" cy="350" r="7"/>
+<text x="92" y="137" class="label" text-anchor="end">A</text>
+<text x="778" y="357" class="label">B</text>
+<text x="380" y="120" class="muted" text-anchor="middle">M</text>
+<text x="555" y="120" class="muted" text-anchor="middle">N</text>
+<text x="255" y="115" class="label" text-anchor="middle">C₁</text>
+<text x="406" y="115" class="label" text-anchor="middle">C₂</text>
+<text x="581" y="115" class="label" text-anchor="middle">C₃</text>
+<text x="435" y="420" class="label" text-anchor="middle">C₄</text>
+<text x="450" y="462" class="note" text-anchor="middle">C₁ = C₂ = C₃ = 1 μF · C₄ = 2 μF</text>
+<text x="450" y="225" class="muted" text-anchor="middle">The upper bridge wire makes N and A the same node.</text>
+</svg>
