@@ -67,6 +67,29 @@ The Boards Questions page contains 30 independently worded **Probable** practice
 - Removed from the former 36-question page: Henry's law and gas-solubility dependence; detailed solid-solution classifications; abnormal molar mass and van't Hoff factor; degree-of-dissociation numericals; positive/negative deviations from Raoult's law; and azeotropes.
 - Visual audit: Q17 retains the existing original, theme-aware SVG redraw of an ideal binary pressure/composition graph. It uses illustrative pure-component pressures of 100 and 40 mm Hg; it is not represented as an annual-paper figure.
 
+## General MCQ — question-quality and scope audit
+
+**Final bank:** 35 native Starlight Quiz questions, all independently authored original practice and **0 PYQs**. The bank retains 33 useful existing stable question IDs after removing repetitive recall items and adds two new multi-step synthesis questions. Each item has four options, one keyed answer and a worked post-submission explanation. Exactly one QuizResults component follows the final item. Original MCQ wording and distractors are not copied from annual papers or publisher banks.
+
+| Section | Count | Scope / source basis |
+|---|---:|---|
+| A · Components and concentration | 5 | CHSE BFC-PCMB Rationalised 2024 core; NCERT concentration definitions and examples. |
+| B · Raoult's law and vapour composition | 5 | CHSE core; Raoult's law, Dalton's law and NCERT vapour-composition concepts. |
+| C · Ideal/non-ideal solutions | 4 | NCERT concept and examples; JEE Main 2027 / NEET UG 2026 extension, not the rationalised CHSE theory list. Azeotrope is NCERT enrichment, not asserted as a separate current Board-syllabus item. |
+| D · Colligative properties | 7 | CHSE core; particle-count basis, boiling/freezing relations, molar-mass calculation and osmotic pressure. |
+| E · Osmosis and osmotic pressure | 4 | CHSE core; osmosis, reverse osmosis, tonicity and macromolecular molar-mass method. |
+| F · Henry's law | 5 | JEE Advanced 2026 Solutions reference. JEE Main 2027 and NEET UG 2026 classify Henry's law under Equilibrium, not Solutions. |
+| G · Abnormal molar masses / van't Hoff factor | 3 | JEE Main 2027 and NEET UG 2026 Solutions extension; outside CHSE BFC-PCMB Rationalised 2024 Board core. |
+| H · Multi-step synthesis | 2 | Q52 combines mole fraction, Raoult's law and Dalton's law (CHSE core); Q53 combines molality, dissociation and boiling-point elevation (entrance extension). |
+
+**Retained existing Quiz IDs:** chem-solutions-q01, chem-solutions-q04, chem-solutions-q05, chem-solutions-q06, chem-solutions-q08, chem-solutions-q16, chem-solutions-q17, chem-solutions-q19, chem-solutions-q21, chem-solutions-q22, chem-solutions-q23, chem-solutions-q25, chem-solutions-q26, chem-solutions-q30, chem-solutions-q33, chem-solutions-q34, chem-solutions-q35, chem-solutions-q37, chem-solutions-q38, chem-solutions-q39, chem-solutions-q40, chem-solutions-q41, chem-solutions-q42, chem-solutions-q43, chem-solutions-q45, chem-solutions-q10, chem-solutions-q11, chem-solutions-q13, chem-solutions-q14, chem-solutions-q20, chem-solutions-q46, chem-solutions-q48, chem-solutions-q50.
+
+**New Quiz IDs:** chem-solutions-q52 combines liquid composition, Raoult's law and vapour composition using original numerical values. chem-solutions-q53 compares boiling-point elevations for a non-electrolyte and a completely dissociated electrolyte, with all quantities and assumptions stated.
+
+**Coverage decisions:** removed duplicate or overly elementary items on solvent-state classification, repeated Henry-law applications, overlapping Raoult's-law definitions/examples, redundant deviation/azeotrope recall, repeated colligative-property definitions and near-identical van't Hoff-factor recall. Retained one distinct question for each important Board-core relationship and clearly separated the entrance extensions.
+
+**Primary concept/syllabus references:** [NCERT Class XII Chemistry textbook portal](https://ncert.nic.in/textbook.php); [CHSE BFC-PCMB Rationalised 2024 syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf); [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/); [NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/); [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The official JEE Advanced 2027 syllabus was not yet published during this audit.
+
 ## Entrance scope and official references
 
 - [JEE Main 2027 syllabus — NTA](https://jeemain.nta.nic.in/document/syllabus-2027/) — Chemistry Unit 5, Solutions. It includes ideal/non-ideal solutions and abnormal molar mass/van't Hoff factor; Henry's law is in Unit 6, Equilibrium, not Solutions.
