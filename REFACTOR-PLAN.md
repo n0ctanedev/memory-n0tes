@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Mathematics / Integrals / `jee-mains.mdx` (General MCQ verified; Integrals Boards Questions remains Blocked pending a compatible Elements reuse basis).
+**Current checkpoint:** P5 — Mathematics / Integrals / `jee-advanced.mdx` (General MCQ and JEE Main completed; Integrals Boards Questions remains Blocked pending a compatible Elements reuse basis).
 
 ---
 
@@ -625,7 +625,7 @@ Each unchecked entry below is an independent checklist item and requires its own
 - [x] `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx` — Converted both legacy disclosure stems to native Quiz blocks; preserved the 2021 Paper 2 shared Q7–Q8 stem as one Quiz with two ordered numerical blanks (1.50, 2.00), and the 2020 Paper 1 Q17 response as a numerical fill-in (5). Corrected response types for 2021 Paper 2 Q10 and 2024 Paper 2 Q10 to numerical fill-ins; corrected 2020 Paper 1 Q6 to single-correct MCQ. Improved the Q7–Q8 containment/tangency solution and updated official paper-source records. Focused validation: 23 unique Quiz IDs, no details/summary wrappers, 19 MCQs with original single/multiple-key counts preserved, four numerical fill-in Quiz blocks, correct two-answer shared stem, and one final QuizResults.
 - [ ] `src/content/docs/topics/maths/integrals/boards-questions.md` (**Blocked** — Mathematics Board banks must contain direct, unchanged Elements Class XII exercise questions only. The available source carries an all-rights-reserved notice and no compatible public-reuse permission is documented. Leave this file unchanged; sprint continues with the next unblocked Integrals bank.)
 - [x] `src/content/docs/topics/maths/integrals/general-mcq.mdx` — Audited the existing 30-question bank; no source-page changes were needed. Focused validation: 30 native Quiz blocks, 30 unique IDs, four options and exactly one keyed answer per question, complete visible post-submission explanations on all 30, no details/summary wrappers, no repeated question stems, and one final QuizResults. Manually checked the integral evaluations and method explanations; Q19 remains explicitly labelled as wider Elements reduction-formula practice and its extra tab states the CHSE scope boundary.
-- [ ] `src/content/docs/topics/maths/integrals/jee-mains.mdx`
+- [x] `src/content/docs/topics/maths/integrals/jee-mains.mdx` — Converted the nine numerical-response questions from legacy answer disclosures/plain stems into native exact-match Quiz fill-ins, retaining their integer answers, source labels and worked solutions. Corrected the 2024 Jan 31 Q27 substitution solution's missing `4/5` multiplier; the final answer remains `176`. The 23 distinct paper questions are now 23 native Quiz blocks: 14 original choice-based MCQs and nine numerical-response fill-ins, with unique IDs, no details/summary wrappers, complete explanations and one final QuizResults. The eight third-party paper records remain explicitly identified in the bank/resources; no sample/original quota fillers were added.
 - [ ] `src/content/docs/topics/maths/integrals/jee-advanced.mdx`
 - [ ] `src/content/docs/topics/maths/probability/boards-questions.md`
 - [ ] `src/content/docs/topics/maths/probability/general-mcq.mdx`
