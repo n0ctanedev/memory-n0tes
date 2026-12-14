@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Mathematics / Applications of Derivatives / `jee-mains.mdx` (General MCQ completed; the preceding Boards Questions item remains Blocked pending a compatible public-reuse basis).
+**Current checkpoint:** P5 — Mathematics / Applications of Derivatives / `jee-advanced.mdx` (General MCQ and JEE Main completed; Boards Questions remains Blocked pending a compatible public-reuse basis).
 
 ---
 
@@ -621,7 +621,7 @@ Each unchecked entry below is an independent checklist item and requires its own
 
 - [ ] `src/content/docs/topics/maths/applications-of-derivatives/boards-questions.md`
 - [x] `src/content/docs/topics/maths/applications-of-derivatives/general-mcq.mdx` — Audited all 25 interactive questions; preserved stable unique Quiz IDs, four options, one keyed answer and visible post-submission explanation per question, plus a single final QuizResults. Removed the duplicate cubic monotonicity item (Q10 duplicated Q08) and replaced it with a distinct rational-function derivative-sign question; checked the derivative and interval `(-1,1)`. Focused validation: 25 Quiz blocks, 25 unique IDs, 100 options, exactly one key and a non-empty explanation for every question.
-- [ ] `src/content/docs/topics/maths/applications-of-derivatives/jee-mains.mdx`
+- [x] `src/content/docs/topics/maths/applications-of-derivatives/jee-mains.mdx` — Converted all seven legacy disclosure questions into native Quiz blocks without changing response mode: four MCQs and three exact-integer fill-ins. The 24-question bank now contains 24 native Quiz blocks, no details/summary wrappers, one final QuizResults, unique stable IDs and complete post-submission explanations. Corrected source locators for JEE Main 2025 28 Jan Shift 1 (Maths Q16), 2025 24 Jan Shift 1 (Maths Q17 / paper Q69), and 2024 30 Jan Shift 2 (Maths Q9); updated paper-source and verification-tier records in `resources.md`. Focused validation: 24 unique Quiz IDs; 21 choice blocks with four options and one or two source-keyed correct answers; three exact-answer fill-ins with `---` explanations; all 24 questions include worked explanations.
 - [ ] `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx`
 - [ ] `src/content/docs/topics/maths/integrals/boards-questions.md`
 - [ ] `src/content/docs/topics/maths/integrals/general-mcq.mdx`

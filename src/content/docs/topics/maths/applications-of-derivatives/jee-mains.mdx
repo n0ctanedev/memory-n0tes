@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — JEE Main"
-description: "20 JEE Main paper questions on monotonicity, extrema, optimisation and related rates, including visual PYQs."
+description: "24 source-located JEE Main questions covering derivatives, extrema and optimisation, with original response types preserved."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -16,9 +16,11 @@ import aod2024TriangleSvg from './assets/aod-2024-jan30-parabolic-triangle.svg?r
 
 # Applications of Derivatives — JEE Main
 
-20 sourced paper questions are retained or added. Cross-topic PYQs are clearly labelled where the principal skill involves a derivative or optimisation argument; original practice fillers have been removed.
+24 distinct source-located questions are retained. Cross-topic PYQs are identified in their labels, official-paper-verified material appears before third-party paper scans/records, and every question uses its original supported response type.
 
-## Verified previous-year questions
+## Official-paper-verified PYQs
+
+
 
 <Quiz id="math-aod-jee-main-2026-apr05-s1-q01" title="JEE Main 2026 · 05 April · Shift 1 · Q19">
 **Verified cross-topic PYQ · JEE Main 2026 · 05 April · Shift 1 · Q19 · Functional equation + minimum**
@@ -324,9 +326,128 @@ a+x_1+x_2=3+6+9=\boxed{18}.
 $
 </Quiz>
 
+## Additional official-paper-verified PYQs
 
+<Quiz id="math-aod-jee-main-2024-apr09-s1-q27" title="JEE Main 2024 · 09 April · Shift 1 · Maths Q27 · Numerical Value">
+**Official-paper-verified PYQ · JEE Main 2024 · 09 April · Shift 1 · Q27 · Numerical Value**
 
-## Additional verified previous-year questions
+Let the set of all positive values of \(\lambda\) for which the point of local minimum of
+\[
+g(x)=1+x(\lambda^2-x^2)
+\]
+satisfies
+\[
+\frac{x^2+x+2}{x^2+5x+6}<0
+\]
+be \((\alpha,\beta)\). Find \(\alpha^2+\beta^2\).
+
+Enter the exact integer: [[39]]
+
+---
+
+\[
+g'(x)=\lambda^2-3x^2=0
+\quad\Longrightarrow\quad
+x=\pm\frac{\lambda}{\sqrt3}.
+\]
+Since \(g''(x)=-6x\), the local minimum occurs at \(x=-\lambda/\sqrt3\). Also \(x^2+x+2>0\) for all real \(x\); hence
+\[
+(x+2)(x+3)<0
+\quad\Longrightarrow\quad
+-3<-\frac{\lambda}{\sqrt3}<-2.
+\]
+Therefore \(2\sqrt3<\lambda<3\sqrt3\), so
+\[
+\alpha^2+\beta^2=12+27=\boxed{39}.
+\]
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-apr08-s2-q24" title="JEE Main 2024 · 08 April · Shift 2 · Maths Q24 · Numerical Value">
+**Official-paper-verified PYQ · JEE Main 2024 · 08 April · Shift 2 · Q24 · Numerical Value**
+
+Let \(A\) be the region enclosed by the parabola \(y^2=2x\) and the line \(x=24\). Find the maximum area of a rectangle inscribed in \(A\).
+
+<figure><ThemeSvg svg={aod2024ParabolaRectangleSvg} /><figcaption>Parabolic cap and its maximum-area axis-parallel rectangle.</figcaption></figure>
+
+Enter the exact integer area in square units: [[128]]
+
+---
+
+Let \(y\) be the half-height of the rectangle. Its full width is \(24-y^2/2\). Thus
+\[
+A(y)=2y\left(24-\frac{y^2}{2}\right)=48y-y^3.
+\]
+Then \(A'(y)=48-3y^2=0\), giving \(y=4\) for \(y>0\). Since \(A''(y)=-6y<0\), the area is maximal:
+\[
+A_{\max}=2(4)(24-8)=\boxed{128}.
+\]
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2024-jan30-s2-q09" title="JEE Main 2024 · 30 January · Shift 2 · Maths Q9">
+**Official-paper-verified PYQ · JEE Main 2024 · 30 January · Shift 2 · Maths Q9 · Closed-interval extrema**
+
+Let
+\[
+f(x)=(x+3)^2(x-2)^3,\qquad x\in[-4,4].
+\]
+If \(M\) and \(m\) are the maximum and minimum values of \(f\), respectively, in \([-4,4]\), then \(M-m\) is:
+
+- [ ] \(600\)
+- [ ] \(392\)
+- [x] \(608\)
+- [ ] \(108\)
+
+---
+
+\[
+f'(x)=5(x+3)(x-2)^2(x+1).
+\]
+The critical points in the interval are \(-3,-1,2\). Comparing them with the endpoints:
+\[
+\begin{array}{c|rrrrr}
+x&-4&-3&-1&2&4\\ \hline
+f(x)&-216&0&-108&0&392
+\end{array}
+\]
+Thus \(M=392\), \(m=-216\), and
+\[
+\boxed{M-m=392-(-216)=608}.
+\]
+</Quiz>
+
+<Quiz id="math-aod-jee-main-2023-apr13-s1-q10" title="JEE Main 2023 · 13 April · Shift 1 · Maths Q10">
+**Official-paper-verified PYQ · JEE Main 2023 · 13 April · Shift 1 · Maths Q10 · Closed-interval maximum**
+
+Find
+\[
+\max_{0\le x\le\pi}\left(x-2\sin x\cos x+\frac13\sin3x\right).
+\]
+
+- [ ] \(\dfrac{\pi+2-3\sqrt3}{6}\)
+- [x] \(\dfrac{5\pi+2+3\sqrt3}{6}\)
+- [ ] \(\pi\)
+- [ ] \(0\)
+
+---
+
+Let
+\[
+f(x)=x-2\sin x\cos x+\frac13\sin3x.
+\]
+Then
+\[
+f'(x)=1-2\cos2x+\cos3x
+=(\cos x-1)(4\cos^2x-3).
+\]
+Inside \((0,\pi)\), the stationary points are \(x=\pi/6\) and \(x=5\pi/6\). The derivative changes from negative to positive at \(\pi/6\), and positive to negative at \(5\pi/6\), so the maximum occurs at \(5\pi/6\). The endpoint values are \(f(0)=0\) and \(f(\pi)=\pi\), both smaller than the interior maximum:
+\[
+f\left(\frac{5\pi}{6}\right)
+=\frac{5\pi}{6}+\frac{\sqrt3}{2}+\frac13
+=\boxed{\frac{5\pi+2+3\sqrt3}{6}}.
+\]
+</Quiz>
+
+## Third-party paper scans and paper records
 
 <Quiz id="math-aod-jee-main-2025-jan23-s2-q15" title="JEE Main 2025 · 23 January · Shift 2 · Q15">
 **PYQ · third-party paper record · JEE Main 2025 · 23 January · Shift 2 · related rates · spherical shell**
@@ -352,159 +473,101 @@ $
 $
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2025 · 28 January · Shift 1 · Q14 · piecewise graph</summary>
+<Quiz id="math-aod-jee-main-2025-jan28-s1-q16" title="JEE Main 2025 · 28 January · Shift 1 · Maths Q16">
+**Third-party paper scan · JEE Main 2025 · 28 January · Shift 1 · Maths Q16 · Piecewise extrema**
 
-**PYQ · third-party paper scan · JEE Main 2025 · 28 January · Shift 1 · Q14 · sum of local-minimum values · graph-based**
-
-The function is
-$
+The sum of all local-minimum values of
+\[
 f(x)=
 \begin{cases}
 1-2x,&x<-1,\\
-(7+2|x|)/3,&-1\le x\le2,\\
-\frac{11}{18}(x-4)(x-5),&x>2.
+\dfrac{7+2|x|}{3},&-1\le x\le2,\\
+\dfrac{11}{18}(x-4)(x-5),&x>2
 \end{cases}
-$
-Find the sum of all its local-minimum values.
+\]
+is:
 
-<figure><ThemeSvg svg={aod2025PiecewiseSvg} /><figcaption>Faithful redraw of the piecewise branches and the two local minima.</figcaption></figure>
+<figure><ThemeSvg svg={aod2025PiecewiseSvg} /><figcaption>Piecewise graph reconstructed from the paper's three branches.</figcaption></figure>
 
-The middle branch has a local minimum at $x=0$ with value $7/3$. The final branch is an upward parabola with vertex at $x=9/2$, where $f=-11/72$. Hence
-$
+- [ ] \(\dfrac{167}{72}\)
+- [ ] \(\dfrac{131}{72}\)
+- [x] \(\dfrac{157}{72}\)
+- [ ] \(\dfrac{171}{72}\)
+
+---
+
+The middle branch has a local minimum at \(x=0\), with value \(7/3\). For the final branch, the upward-opening quadratic has its minimum at \(x=9/2\):
+\[
+f\left(\frac92\right)=\frac{11}{18}\left(\frac12\right)\left(-\frac12\right)=-\frac{11}{72}.
+\]
+The sum of the local-minimum values is
+\[
 \boxed{\frac73-\frac{11}{72}=\frac{157}{72}}.
-$
-</details>
+\]
+</Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2025 · 24 January · Shift 1 · Q17 · constrained rectangle</summary>
+<Quiz id="math-aod-jee-main-2025-jan24-s1-q17" title="JEE Main 2025 · 24 January · Shift 1 · Maths Q17 / Paper Q69">
+**Third-party paper record · JEE Main 2025 · 24 January · Shift 1 · Maths Q17 / paper Q69 · Rectangle optimisation**
 
-**PYQ · third-party paper record · JEE Main 2025 · 24 January · Shift 1 · constrained rectangle optimisation · graph-based**
+Consider the region
+\[
+R=\left\{(x,y):x\le y\le9-\frac{11}{3}x^2,\ x\ge0\right\}.
+\]
+The area of the largest rectangle with sides parallel to the coordinate axes and inscribed in \(R\) is:
 
-In
-$
-R=\{(x,y):0\le x,\ x\le y\le9-\tfrac{11}{3}x^2\},
-$
-find the maximum area of an axis-parallel rectangle inscribed in $R$.
+<figure><ThemeSvg svg={aod2025RectangleSvg} /><figcaption>Axis-parallel rectangle between the line and parabolic boundary.</figcaption></figure>
 
-<figure><ThemeSvg svg={aod2025RectangleSvg} /><figcaption>Inscribed rectangle between the line and the downward-opening parabolic boundary.</figcaption></figure>
+- [x] \(\dfrac{567}{121}\)
+- [ ] \(\dfrac{625}{111}\)
+- [ ] \(\dfrac{730}{119}\)
+- [ ] \(\dfrac{821}{123}\)
 
-Let the right edge be at $x=t$. Width $t$ and height $9-\frac{11}{3}t^2-t$ give
-$
+---
+
+At the optimum, the rectangle has width \(t\), lower edge \(y=t\), and upper edge \(y=9-\frac{11}{3}t^2\). Thus
+\[
 A(t)=t\left(9-t-\frac{11}{3}t^2\right).
-$
-Then $A'(t)=9-2t-11t^2=0$ gives $t=9/11$ (the other root is negative). Therefore
-$
-\begin{aligned}
-A_{\max}&=\frac9{11}\cdot\frac{63}{11}\\
-&=\boxed{\frac{567}{121}}.
-\end{aligned}
-$
-</details>
+\]
+\[
+A'(t)=9-2t-11t^2=0
+\quad\Longrightarrow\quad
+t=\frac9{11}
+\]
+(the other root is negative). Substitution gives
+\[
+A_{\max}=\frac9{11}\left(9-\frac9{11}-\frac{297}{121}\right)
+=\boxed{\frac{567}{121}}.
+\]
+</Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2024 · 09 April · Shift 2 · parameter interval · no critical point</summary>
-
-**Verified PYQ · derivative range and parameter restriction**
+<Quiz id="math-aod-jee-main-2024-apr09-s2-q81" title="JEE Main 2024 · 09 April · Shift 2 · Maths Q81 · Numerical Value">
+**Third-party paper scan · JEE Main 2024 · 09 April · Shift 2 · Numerical Value · Q81**
 
 For
-$
-f(x)=(p^2-6p+8)(\sin^22x-\cos^22x)+2(2-p)x+7,
-$
-the set of parameter values for which $f$ has no critical point is $(a,b)$. Find $16ab$.
+\[
+f(x)=(p^2-6p+8)(\sin^2 2x-\cos^2 2x)+2(2-p)x+7,
+\]
+let the set of all values of \(p\) for which \(f\) has no critical point be the interval \((a,b)\). Find \(16ab\).
 
-Since $\sin^22x-\cos^22x=-\cos4x$,
-$
+Enter the exact integer: [[252]]
+
+---
+
+Since \(\sin^2 2x-\cos^2 2x=-\cos4x\),
+\[
 f'(x)=2(p-2)\left[2(p-4)\sin4x-1\right].
-$
-The case $p=2$ gives $f'\equiv0$ and is excluded. Otherwise, the bracket has no zero exactly when $|2(p-4)|<1$. Thus $(a,b)=(7/2,9/2)$ and
-$
-\boxed{16ab=252}.
-$
-</details>
-
-<details class="entrance-question">
-<summary>JEE Main 2024 · 09 April · Shift 1 · Q27 · local minimum and parameter interval</summary>
-
-**Verified PYQ · second-derivative test · numerical response**
-
-Let $g(x)=1+x(\lambda^2-x^2)$, $\lambda>0$. The point of local minimum must satisfy
-$
-\frac{x^2+x+2}{x^2+5x+6}<0.
-$
-If the set of eligible $\lambda$ is $(\alpha,\beta)$, find $\alpha^2+\beta^2$.
-
-$
-g'(x)=\lambda^2-3x^2,\qquad g''(x)=-6x.
-$
-The local minimum is at $x=-\lambda/\sqrt3$. The numerator is always positive, and the denominator is negative for $-3<x<-2$. Hence
-$
-2\sqrt3<\lambda<3\sqrt3
-$
-and $\boxed{\alpha^2+\beta^2=39}$.
-</details>
-
-<details class="entrance-question">
-<summary>JEE Main 2024 · 08 April · Shift 2 · Q24 · rectangle in a parabola</summary>
-
-**Verified PYQ · constrained geometric optimisation · numerical response**
-
-Let $A$ be the region enclosed by $y^2=2x$ and $x=24$. Find the maximum area of an axis-parallel rectangle inscribed in $A$.
-
-<figure><ThemeSvg svg={aod2024ParabolaRectangleSvg} /><figcaption>Parabolic cap and symmetric rectangle; the maximum occurs at half-height four.</figcaption></figure>
-
-Let $y$ be the half-height. The rectangle's left edge lies on the parabola at $x=y^2/2$ and its right edge at $x=24$. Thus
-$
-A(y)=2y\left(24-\frac{y^2}{2}\right)=48y-y^3.
-$
-The derivative vanishes at $y=4$, giving the maximum
-$
-\boxed{A_{\max}=2(4)(24-8)=128}.
-$
-</details>
-
-<details class="entrance-question">
-<summary>JEE Main 2024 · 30 January · Shift 2 · Q52 · absolute extrema</summary>
-
-**Verified PYQ · global extrema on a closed interval**
-
-For
-$
-f(x)=(x+3)^2(x-2)^3,\qquad -4\le x\le4,
-$
-find $M-m$, where $M$ and $m$ are its maximum and minimum values.
-
-$
-f'(x)=5(x+3)(x-2)^2(x+1).
-$
-Evaluate at the critical points $-3,-1,2$ and the endpoints:
-$
-\begin{array}{c|rrrrr}
-x&-4&-3&-1&2&4\\ \hline
-f(x)&-216&0&-108&0&392
-\end{array}
-$
-Thus $M=392$, $m=-216$, so $\boxed{M-m=608}$.
-</details>
-
-<details class="entrance-question">
-<summary>JEE Main 2023 · 13 April · Shift 1 · Maths Q10 · trigonometric maximum</summary>
-
-**Third-party paper record · trigonometric derivative and endpoint comparison** ([question and key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-13-shift-1/q10))
-
-Find the maximum of
-$
-f(x)=x-2\sin x\cos x+\frac13\sin3x,\qquad 0\le x\le\pi.
-$
-Differentiating,
-$
-f'(x)=1-2\cos2x+\cos3x.
-$
-Writing $\cos x=t$ factors the stationary equation as $(t-1)(4t^2-3)=0$. The interior points are $x=\pi/6,5\pi/6$. The second derivative $f''(x)=4\sin2x-3\sin3x$ is negative at $5\pi/6$ and positive at $\pi/6$. Comparing the local maximum with the endpoints gives
-$
-\boxed{f_{\max}=\frac{5\pi}{6}+\frac{\sqrt3}{2}+\frac13}.
-$
-</details>
+\]
+The case \(p=2\) gives \(f'\equiv0\), so it is excluded. Otherwise, the bracket has no zero exactly when
+\[
+|2(p-4)|<1
+\quad\Longrightarrow\quad
+(a,b)=\left(\frac72,\frac92\right).
+\]
+Hence
+\[
+\boxed{16ab=16\cdot\frac72\cdot\frac92=252}.
+\]
+</Quiz>
 
 <Quiz id="math-aod-jee-main-2023-apr10-s2-q9" title="JEE Main 2023 · 10 April · Shift 2 · Maths Q9">
 **Third-party paper record · single-correct** ([question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2023/apr-10-shift-2/q9))
@@ -591,4 +654,4 @@ $\boxed{b\in[-6,-2)\cup(2,6]}$.
 
 <QuizResults />
 
-The sheet contains 24 distinct source-located questions: the original 20 plus four older 2022–2023 third-party paper records. Numeric-answer PYQs retain their numeric response format; no publisher-sample or original practice fillers are used.
+All 24 distinct source-located questions are represented by native Quiz blocks. Official-paper-verified PYQs appear before third-party scans and paper records; numerical-answer questions retain exact-response fill-ins. No publisher-sample or original-practice quota fillers are used.
