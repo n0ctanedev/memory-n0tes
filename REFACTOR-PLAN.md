@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Mathematics / Probability / `general-mcq.mdx` (Probability Boards Questions remains Blocked pending a compatible Elements reuse basis).
+**Current checkpoint:** P5 — Mathematics / Probability / `jee-mains.mdx` (General MCQ verified; Probability Boards Questions remains Blocked pending a compatible Elements reuse basis).
 
 ---
 
@@ -628,7 +628,7 @@ Each unchecked entry below is an independent checklist item and requires its own
 - [x] `src/content/docs/topics/maths/integrals/jee-mains.mdx` — Converted the nine numerical-response questions from legacy answer disclosures/plain stems into native exact-match Quiz fill-ins, retaining their integer answers, source labels and worked solutions. Corrected the 2024 Jan 31 Q27 substitution solution's missing `4/5` multiplier; the final answer remains `176`. The 23 distinct paper questions are now 23 native Quiz blocks: 14 original choice-based MCQs and nine numerical-response fill-ins, with unique IDs, no details/summary wrappers, complete explanations and one final QuizResults. The eight third-party paper records remain explicitly identified in the bank/resources; no sample/original quota fillers were added.
 - [x] `src/content/docs/topics/maths/integrals/jee-advanced.mdx` — Converted all 21 legacy disclosures to native Quiz blocks while retaining 39 distinct stems. Shared 2024 Q16–Q17 and 2021 Q11–Q12 passages each remain a single Quiz with two numerical answers. The 2012 P2 Q46, 2011 P1 Q49 and 2008 P1 Q19 single-correct items preserve their four original choices; corrected the 2013 P2 limit-of-sums item to single-correct option B, excluding inadmissible root -17/2; converted the 2015 P1 Q48 integer response and 2007 P1 Q66 matching question to exact-match fields. Final bank: 39 unique Quiz IDs, no details/summary wrappers, one final QuizResults, 22 choice blocks preserving multiple-key counts and 17 numerical/matching fill-in blocks with visible worked explanations. Updated resource references and response types.
 - [ ] `src/content/docs/topics/maths/probability/boards-questions.md` (**Blocked** — Mathematics Board banks require direct, unchanged Elements Class XII exercise questions. The available edition carries an all-rights-reserved notice and no compatible public-reuse permission is documented. Keep the existing file unchanged; continue with Probability General MCQ.)
-- [ ] `src/content/docs/topics/maths/probability/general-mcq.mdx`
+- [x] `src/content/docs/topics/maths/probability/general-mcq.mdx` — Verified the existing 25-question interactive bank; 25 native Quiz blocks, unique stable IDs, four options and exactly one keyed answer per item, visible post-submission explanations, no legacy disclosure wrappers or duplicate stems, and one final QuizResults. No source-page changes were needed.
 - [ ] `src/content/docs/topics/maths/probability/jee-mains.mdx`
 - [ ] `src/content/docs/topics/maths/probability/jee-advanced.mdx`
 - [ ] `src/content/docs/topics/maths/vector-algebra/boards-questions.md`
