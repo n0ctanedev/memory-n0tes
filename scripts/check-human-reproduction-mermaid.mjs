@@ -40,7 +40,7 @@ const expectedHeadings = [
   'Hormonal control of spermatogenesis',
   'Oogenesis',
   'Menstrual cycle',
-  'Fertilisation and early development',
+  'Cleavage, morula and blastocyst',
   'Parturition and lactation',
 ];
 
