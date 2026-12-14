@@ -45,12 +45,22 @@ The Boards Questions page contains one paraphrased annual-paper PYQ (2025(A), Gr
 | JEE Main 2024 · 5 April · Shift 2 · Physics Q27 / Paper Q52 · numerical | Axial/equatorial dipole field ratio; answer 16. [Question record](https://www.dronacharya.ai/exams/jee-main/2024/5-april/shift-2/physics/q52). |
 | JEE Main 2025 · 7 April · Shift 2 · numerical | Area of a plane parallel to the x-z plane from electric flux; answer 15 cm². [Question record](https://www.lumineet.com/past-papers/jee-main/2025/apr-07-shift-2/q50). |
 
+### JEE Advanced numerical-response records
+
+| Exam and locator | Question family and source |
+|---|---|
+| JEE Advanced 2022 · Paper 2 · Q6 | Flux through a conical curved surface; numerical answer 3. [Official Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf). |
+| JEE Advanced 2020 · Paper 1 · Q18 | Non-uniformly charged disc and enclosed flux ratio; numerical answer 32/5. [Official Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf). |
+| JEE Advanced 2024 · Paper 2 · Q10 | Flux through a cylindrical curved surface; numerical answer 3. Third-party record, not official-paper-verified. [Question record](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point). |
+
 ## JEE Main / JEE Advanced PYQ research and provenance
 
 - [Accelerate Physics — Electric Charges and Fields JEE Main PYQs](https://acceleratephysics.in/electrostatics-jee-main-physics-pyq/) — chapter-wise locator for 2021–2026 with dates, shifts, question numbers and answer cross-checks. Only the 2026, 2 April, Shift 1, Physics Q36 item is counted as official-paper-verified on this page, with the NTA paper and final key checked. All other dated items are identified as secondary paper records unless independently verified against the original official paper.
 - [JEE Prep Master — Electrostatics JEE Main PYQs](https://jeeprepmaster.com/jee-main-pyq/physics/electrostatics/) — additional 2024–2026 question locator and question-level records. Used for discovery and cross-checking only; not described as an official NTA archive.
 - [PreviousYearQuestions — JEE Advanced Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/) — chapter-level locator covering 37 electrostatics questions from 22 official JEE Advanced papers (2016–2026). It separates Electric Charges and Fields topics (Coulomb force, fields, dipoles, flux/Gauss law) from potential/capacitance topics. Each retained item is labelled by year, paper and question number and checked against the official paper/final key where available.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative question papers and final keys. Examples checked for this page include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), [2025 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and the official archive's 2024, 2022 and 2020 papers.
+
+**Electric Charges and Fields — JEE Advanced provenance split:** 9 official-paper-verified PYQs (7 existing choice-based items plus 2022 Paper 2 Q6 and 2020 Paper 1 Q18 converted to numerical Quiz responses), 1 third-party paper record (2024 Paper 2 Q10 numerical response), and 20 independently authored Original Practice questions. The 2025 Paper 1 Q14 matching-list item is a single-correct question with four complete mapping combinations, so its actual choice response is preserved as a native single-choice Quiz. The 2022 Paper 2 Q9 remains a multiple-correct Quiz even though only option B is true.
 - [2022 Paper 1 electrostatics solution record](https://cdn1.byjus.com/wp-content/uploads/2022/08/August-28-JEE-Main-Advanced-2022-Paper-1-Physics-Solution.pdf) and [2022 Paper 2 electrostatics solution record](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2022/Solutions/Paper-2/Physics.pdf) were used as independent solution checks; official papers remain the provenance authority.
 
 **Electric Charges and Fields — JEE Main provenance split:** 1 official-paper-verified PYQ (2026, 2 April, Shift 1, Physics Q36; NTA paper and final key checked); 27 third-party paper records, not independently authenticated against the original NTA paper in this pass; and 20 original Practice questions. No publisher/sample questions are included. The JEE Main page orders these tiers as official → third-party → original practice. The JEE Advanced page is documented separately.
