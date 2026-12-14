@@ -1,6 +1,6 @@
 ---
 title: "Vector Algebra — JEE Main"
-description: "JEE Main Vector Algebra PYQs with worked solutions and source locators."
+description: "29 JEE Main Vector Algebra paper records with worked solutions and source locators."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -13,9 +13,9 @@ import ExamScoreSummary from '../../../../../components/ExamScoreSummary.astro';
 
 **Syllabus boundary:** vectors and scalars, components in two and three dimensions, addition, scalar multiplication, dot product and cross product. Scalar and vector triple products are not introduced as standalone JEE Main syllabus topics. Questions involving nested cross products are retained only where the original item can be solved using the stated vector-product operations.
 
-## Previous-year questions
+## Third-party paper records (not official-paper-verified)
 
-This bank contains **29 third-party paper records** from JEE Main 2024–2026. Each entry gives the reported exam date/shift and an individual source link; the linked records report NTA answer-key mappings but are not NTA-hosted question-paper files. Questions are retained only when vector operations are central. The archive sequence number is not presented as the printed paper question number.
+This bank contains **29 third-party paper records** from JEE Main 2024–2026: 26 choice-based questions and 3 numerical-response questions, all represented by native Quiz blocks. Each entry gives its reported exam date/shift and an individual source link. The linked records are secondary transcriptions, not NTA-hosted question-paper files; the original paper identity has not been independently checked against NTA papers in this bank. Questions are retained only when vector operations are central.
 
 <Quiz id="math-vector-main-pyq-01" title="2026 · 21 January · Shift 2">
 **Third-party paper record · JEE Main 2026 · 21 January · Shift 2**
@@ -109,22 +109,27 @@ From $a\cdot b=|a||b|\cos(\pi/4)$, $3\sqrt2=|a|\sqrt3$, so $|a|^2=6$ and $\alpha
 [Source record](https://hive.pracbee.com/jee-main/questions/2024/mathematics/vector-algebra/1lsg4dytc)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2026 · 28 January · Shift 1</summary>
-
-**Third-party paper record · JEE Main 2026 · 28 January · Shift 1**
+<Quiz id="math-vector-main-pyq-2026-01-28-s1-numeric" title="JEE Main 2026 · 28 January · Shift 1 · Numerical Value">
+**Third-party paper record · JEE Main 2026 · 28 January · Shift 1 · Numerical Value**
 
 In triangle PQR, $\overrightarrow{PQ}=-2\hat i-\hat j+2\hat k$ and $\overrightarrow{PR}=a\hat i+b\hat j-4\hat k$, where $a,b\in\mathbb Z$. Point S lies on QR and is equidistant from lines PQ and PR. If $|\overrightarrow{PR}|=9$ and $\overrightarrow{PS}=\hat i-7\hat j+2\hat k$, find $3a-4b$.
 
-**Answer:** 37
+Enter the exact integer: [[37]]
 
 ---
 
-S lies on the internal angle bisector, so $\vec{PS}$ is parallel to
-$\vec{PQ}/|PQ|+\vec{PR}/|PR|$. Since $|PQ|=3$ and $|PR|=9$, comparison with $(1,-7,2)$ gives $a=7$ and $b=-4$. Hence $3a-4b=\boxed{37}$.
+Since $|\overrightarrow{PQ}|=3$ and $|\overrightarrow{PR}|=9$, the internal angle-bisector direction is
+\[
+\frac{\overrightarrow{PQ}}3+\frac{\overrightarrow{PR}}9
+=\frac19\big((a-6)\hat i+(b-3)\hat j+2\hat k\big).
+\]
+It is parallel to $\overrightarrow{PS}=\hat i-7\hat j+2\hat k$. Comparing components gives $a-6=1$ and $b-3=-7$, hence $a=7,b=-4$ and
+\[
+\boxed{3a-4b=37}.
+\]
 
 [Source record](https://pyq.wegenz.in/main/maths/vector-algebra/6/)
-</details>
+</Quiz>
 
 <Quiz id="math-vector-main-pyq-07" title="2026 · 2 April · Shift 2">
 **Third-party paper record · JEE Main 2026 · 2 April · Shift 2**
@@ -215,22 +220,22 @@ Expanding the first condition gives $\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\
 [Source record](https://pyq.wegenz.in/main/maths/vector-algebra/11/)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2026 · 6 April · Shift 1</summary>
-
-**Third-party paper record · JEE Main 2026 · 6 April · Shift 1**
+<Quiz id="math-vector-main-pyq-2026-04-06-s1-numeric" title="JEE Main 2026 · 6 April · Shift 1 · Numerical Value">
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 1 · Numerical Value**
 
 If $\vec a=\hat i+\hat j+\hat k$, $\vec b=\hat j-\hat k$, and $\vec a\times\vec c=\vec b$, $\vec a\cdot\vec c=3$, find $\vec c\cdot(\vec a-2\vec b)$.
 
-**Answer:** 3
+Enter the exact integer: [[3]]
 
 ---
 
-Since $\vec b=\vec a\times\vec c$, $\vec b\perp\vec c$. Therefore
-$\vec c\cdot(\vec a-2\vec b)=\vec c\cdot\vec a=\boxed3$.
+Since $\vec b=\vec a\times\vec c$, $\vec b$ is perpendicular to $\vec c$, so $\vec c\cdot\vec b=0$. Therefore
+\[
+\vec c\cdot(\vec a-2\vec b)=\vec c\cdot\vec a-2\vec c\cdot\vec b=3-0=\boxed3.
+\]
 
 [Source record](https://pyq.wegenz.in/main/maths/vector-algebra/12/)
-</details>
+</Quiz>
 
 <Quiz id="math-vector-main-pyq-13" title="2026 · 23 January · Shift 2">
 **Third-party paper record · JEE Main 2026 · 23 January · Shift 2**
@@ -355,21 +360,30 @@ $c=(-2-\lambda,-4,2\lambda)$. The magnitude condition gives $(\lambda+2)^2+16+4\
 [Source record](https://pyq.wegenz.in/main/maths/vector-algebra/19/)
 </Quiz>
 
-<details class="entrance-question">
-<summary>2026 · 22 January · Shift 2</summary>
+<Quiz id="math-vector-main-pyq-2026-01-22-s2-numeric" title="JEE Main 2026 · 22 January · Shift 2 · Numerical Value">
+**Third-party paper record · JEE Main 2026 · 22 January · Shift 2 · Numerical Value**
 
-**Third-party paper record · JEE Main 2026 · 22 January · Shift 2**
+Let $\vec a=\sqrt2\hat i-\hat j+\lambda\hat k$, $\lambda>0$, make an obtuse angle with $\vec b=-\lambda^2\hat i+4\sqrt2\hat j+4\sqrt2\hat k$ and an angle $\theta$ with the positive $z$-axis, where $\pi/6<\theta<\pi/2$. If the possible values of $\lambda$ are $(\alpha,\beta)-\{\gamma\}$, find $\alpha+\beta+\gamma$.
 
-Let $a=\sqrt2\hat i-\hat j+\lambda\hat k$, $\lambda>0$, make an obtuse angle with $b=-\lambda^2\hat i+4\sqrt2\hat j+4\sqrt2\hat k$ and an angle $\theta$ with the positive z-axis, where $\pi/6<\theta<\pi/2$. If the possible values of $\lambda$ are $(\alpha,\beta)-\{\gamma\}$, find $\alpha+\beta+\gamma$.
-
-**Answer:** 5
+Enter the exact integer: [[5]]
 
 ---
 
-The angle bound gives $0<\lambda<3$, since $\cos\theta=\lambda/\sqrt{\lambda^2+3}<\sqrt3/2$. The obtuse-angle condition $a\cdot b<0$ becomes $-\sqrt2(\lambda-2)^2<0$ with equality excluded at $\lambda=2$. Thus the set is $(0,3)-\{2\}$ and the requested sum is $\boxed5$.
+The angle with the positive $z$-axis satisfies
+\[
+\cos\theta=\frac{\lambda}{\sqrt{\lambda^2+3}}.
+\]
+The condition $\pi/6<\theta<\pi/2$ gives $0<\lambda<3$. Also,
+\[
+\vec a\cdot\vec b=-\sqrt2(\lambda-2)^2<0
+\]
+for all $\lambda\ne2$. Hence the set is $(0,3)-\{2\}$, so $\alpha=0,\beta=3,\gamma=2$ and
+\[
+\boxed{\alpha+\beta+\gamma=5}.
+\]
 
 [Source record](https://pyq.wegenz.in/main/maths/vector-algebra/20/)
-</details>
+</Quiz>
 
 <Quiz id="math-vector-main-pyq-2026-04-02-s1-q22" title="2026 · 2 April · Shift 1">
 **Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Single correct**
