@@ -13,6 +13,8 @@ globalThis.HTMLElement = dom.window.HTMLElement;
 globalThis.SVGElement = dom.window.SVGElement;
 globalThis.DOMParser = dom.window.DOMParser;
 
+// DOMPurify resolves to an instance when it sees the installed global window,
+// and to a factory otherwise; support either module shape without weakening sanitization.
 const domPurifyExport = (await import('dompurify')).default;
 const DOMPurify = typeof domPurifyExport.addHook === 'function'
   ? domPurifyExport
