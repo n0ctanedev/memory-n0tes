@@ -76,23 +76,41 @@ The included item is paraphrased rather than reproduced verbatim. The 2025(A) sc
 
 ### Current syllabus boundary
 
-- [NTA/NMC NEET UG 2026 syllabus notice](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest officially published syllabus checked for this refactor. Physics Unit 11, **Electrostatics**, includes charge/conservation, Coulomb's law and superposition, continuous charge distribution, electric field and field lines, dipole/torque, electric flux and the specified Gauss-law applications.
-- [Official 2026 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) — direct curriculum reference.
-- [NTA NEET documents and public notices](https://neet.nta.nic.in/documents/) — official examination notices, answer-key notices and examination records. The official NEET 2026 re-examination final-key notice is listed [here](https://neet.nta.nic.in/final-answer-keys-for-neet-ug-2026-re-examination/).
-- No official NEET UG 2027 syllabus was available in the NTA sources checked. Re-audit this page when NMC publishes the 2027 syllabus; do not infer its scope from coaching predictions.
+- [NTA/NMC NEET UG 2026 syllabus notice](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest officially published syllabus checked for this refactor. Physics Unit 11, **Electrostatics**, includes electric charge and conservation, Coulomb's law and superposition, continuous charge distribution, electric field and field lines, electric dipole and torque in a uniform field, electric flux and the specified Gauss-law applications.
+- [Official NEET UG 2026 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) — direct curriculum reference. The official NEET UG 2027 syllabus was not available in the NTA sources checked; re-audit when it is published.
+- [NTA NEET documents and public notices](https://neet.nta.nic.in/documents/) — official examination notices, final answer keys and other public records.
 
-### PYQ discovery and cross-check archives
+### Paper sources and answer-key verification
 
-- [NEETCoaching — Electric Charges and Fields PYQ archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields/) — chapter-wise archive covering AIPMT/NEET records; used as a discovery and solution cross-check source.
-- [Parth Goyal — Electric Charges and Fields PYQs](https://parthgoyal.in/neet/pyq/physics/electric-charges-and-fields/) — additional question locator, including recent re-examination questions.
-- [VocoStudy — Electric Charges and Fields PYQs](https://www.vocostudy.com/neet/physics/electric-charges-and-fields/pyq) — chapter-wise question locator and worked-solution cross-check.
-- [PYQSide — Electric Charges and Fields](https://pyqside.com/pyq/neet/physics/electric-charges-and-fields) — older AIPMT/NEET question discovery archive.
+- **Provenance limit:** no original NTA question booklet was independently retrieved and inspected for this bank. An NTA final key can check an answer for a paper code, but does not by itself authenticate that a secondary transcription faithfully reproduces the original question. Accordingly, **all 31 entries are third-party paper records (not official-paper-verified)**.
+- [Turron — Electric Charges and Fields NEET PYQs](https://www.turron.in/neet/pyq/physics/electric-charges-and-fields) — chapter-wise discovery and option/answer cross-check; secondary archive, not an NTA booklet.
+- [NEETCoaching — Electric Charges and Fields PYQ archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields) — secondary discovery archive with transcription/option-order inconsistencies; do not use its snippet alone to authenticate a question.
+- [VocoStudy — Electric Charges and Fields PYQs](https://www.vocostudy.com/neet/physics/electric-charges-and-fields/pyq) and [Parth Goyal — NEET Physics PYQs](https://parthgoyal.in/neet/pyq/physics/electric-charges-and-fields) — additional secondary locators and solution cross-checks.
+- [NTA final answer key — NEET UG 2026 Re-Examination](https://neet.nta.nic.in/final-answer-keys-for-neet-ug-2026-re-examination/) — Code 70 Q41 answer-key value cross-checked. The question itself remains a third-party Aakash Code 70 paper/solution record: [Aakash solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Answers%26Solutions_ReNEET-2026_%28Code-70%29.pdf).
+- [Aakash — NEET UG 2019 Code Q1 solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_answers/2019-05/NEET-2019%20%28Code-Q1%29_Solutions.pdf) — paper-copy cross-check for Q157–Q158. This copy and Turron identify Q157 as opposite line charges $+\lambda$ and $-\lambda$ separated by $2R$, with midpoint field $\lambda/(\pi\varepsilon_0R)$. One NEETCoaching transcription instead states two positive lines and gives zero; the conflicting transcription was rejected.
+- [BYJU'S — NEET UG 2018 paper copy](https://cdn1.byjus.com/neet/wp-content/uploads/2018/05/07121158/NEET-UG-2018-TEST-PAPER-1.pdf) — paper-copy cross-check for the charged-car problem; [Lumi — 2018 Code AA Q22](https://www.lumineet.com/past-papers/neet/2018/q/22) and [Accelerate Physics — electron/proton fall-time question](https://acceleratephysics.in/fall-time-of-an-electron-against-a-proton-in-a-field-neet-question) cross-check the charged-particle question.
+- [Accelerate Physics — 2016 Phase I leaking-spheres question](https://acceleratephysics.in/how-the-approach-speed-varies-as-charge-leaks-from-two-spheres-neet-question) — question locator and worked relation check.
+- [AskIITians — AIPMT 2013 paper solution](https://files.askiitians.com/emedicalprep/past-year-papers/neet-aipmt/paper-solution-2013.pdf) and [NEETprep — AIPMT 2013 pith-ball question](https://www.neetprep.com/questions/1952-Physics-Past-Year-Questions/9199-Electric-Charges-Fields?questionId=91437-Two-pith-balls-carrying-equal-charges-suspended-common-point-bystrings-equal-length-equilibrium-separation-r-asshown-Fig-shown-Fig-II-strings-rigidly-clamped-athalf-height-equilibrium-separation-balls-becomesdfracrsqrtdfracrsqrtdfracrnone-above&testId=8994219-Past-Year-MCQs) — pith-ball setup, figure and year.
+- [PYQSide — AIPMT 2011–2012 records](https://pyqside.com/pyq/neet/physics/electric-charges-and-fields) and [RankUp — AIPMT 2010 Prelims Physics Q25](https://www.rankupp.in/neet-pyq/aipmt-2010-prelims/q23-positive-ions-carrying-charge-separated-distance) — older Gauss-law and ion-charge questions.
+- [Entrance Physics — AIPMT 2008 electrostatics records](https://entrancephysics.blogspot.com/2008/07/all-india-pre-medicalpre-dental.html) — conducting-ring arc question and complementary-arc field solution.
+- [Education Observer — AIPMT 2007 paper and solutions](https://www.educationobserver.com/forum/attachment.php?aid=16512#page=50) — hollow-cylinder flux (Q24) and three-charge dipole moment (Q25); the paper's figures and geometry were reviewed.
 
-### Provenance split
+### Bank composition, selection and exclusions
 
-The page contains **22 historical NEET/AIPMT question records** and **20 original Practice questions**. Only the NEET UG 2026 Re-Examination conductor-cavity item is labelled as an NTA final-key-verified question in the page. The remaining historical items are explicitly marked as third-party paper records; their calculations have been independently recomputed. Do not treat a chapter-archive locator as an official NTA answer key.
+The NEET page contains **31 distinct native Quiz questions**, all in the third-party-paper-record tier. There are no official-paper-verified items, publisher/sample questions or independently authored quota fillers. NTA final-key cross-checks are separately identified; they do not convert a secondary question record into an official-paper-verified item. The bank exceeds the 20-question minimum using past-paper records alone.
 
-The PYQ selections span the current-syllabus themes of point charges and superposition, dipoles, fields and potential, Gauss's law, flux, conductors and charge sharing. Older AIPMT questions are retained only when the concept remains within the 2026 Unit 11 scope. Original Practice questions are independently authored and are not described as past-year or probable future questions.
+Coverage includes charge quantisation and transfer; force, acceleration and equilibrium of charges; field superposition and line/sheet/spherical distributions; dipoles and their field/torque; conductors; electric flux and Gauss's law; and symmetry-based applications. The repeated NEET 2016 Phase II / 2023 dipole-torque stem is retained once, not counted twice.
+
+Syllabus and duplicate exclusions:
+- A 2021 dipole in a non-uniform field / translational-force item was excluded because the current NEET UG 2026 Unit 11 wording specifies dipole torque in a uniform field.
+- Dipole potential-energy/rotation questions and potential-from-charge-system questions were routed to Electrostatic Potential and Capacitance.
+- Metal mean-free-path/conduction questions were excluded because they do not belong to the current Unit 11 Electrostatics scope.
+- Repeated stems and paper-code variants were screened. The matching 2016 Phase II / 2023 torque item is included once. Low-information repeated elementary plane-surface zero-flux variants were not used as fillers.
+- Historical AIPMT/NEET questions were retained only where their tested concept remains inside the latest published 2026 syllabus. Re-audit when the 2027 syllabus is published.
+
+### Visual-source audit
+
+The selected diagram-dependent records were reviewed at source: the 2008 conducting-ring arc, 2007 hollow-cylinder Gaussian surface and 2007 three-charge dipole geometry. Their essential geometry is described in the Quiz stems: complementary ring arcs, two plane cylinder ends plus the curved surface, and the three Cartesian charge coordinates. The AIPMT 2013 pith-ball setup retains the common suspension point and rigid clamp at half height. No original paper diagram is reproduced or represented as an official image.
 
 ## Revision-video audit — 14 December 2026
 
