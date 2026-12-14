@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Mathematics / Vector Algebra / `jee-advanced.mdx` (General MCQ and JEE Main completed; Vector Algebra Boards Questions remains Blocked pending a compatible Elements reuse basis).
+**Current checkpoint:** P5 — Physics / Electric Charges and Fields / `boards-questions.md` (Vector Algebra General MCQ, JEE Main and JEE Advanced completed; Vector Algebra Boards Questions remains Blocked pending a compatible Elements reuse basis).
 
 ---
 
@@ -634,7 +634,7 @@ Each unchecked entry below is an independent checklist item and requires its own
 - [ ] `src/content/docs/topics/maths/vector-algebra/boards-questions.md` (**Blocked** — Mathematics Boards Questions must use direct, unchanged Elements Class XII questions only. The accepted Elements edition is identified, but a compatible reuse basis for verbatim public reproduction has not been documented. Leave the existing Board bank unchanged; proceed with General MCQ and entrance banks.)
 - [x] `src/content/docs/topics/maths/vector-algebra/general-mcq.mdx` — Audited all 25 questions and retained the page unchanged. Verified 25 native Quiz blocks, 25 unique stable IDs, four options and exactly one keyed answer per question, visible worked explanations after every option set, no duplicate stems, no details/summary wrappers and one final QuizResults. Manually checked the vector component, direction-cosine, section-formula, dot/cross product, projection, scalar-triple-product, volume and BAC–CAB calculations; the last five questions remain explicitly separated as Elements extension.
 - [x] `src/content/docs/topics/maths/vector-algebra/jee-mains.mdx` — Converted the three legacy numerical disclosures to native exact-match Quiz fill-ins and preserved the 26 existing choice-based questions. The 29-question bank now has 29 unique native Quiz IDs: 26 MCQs and 3 numerical responses, each with a visible source record and worked explanation; no details/summary wrappers remain and one final QuizResults is retained. Updated source-status wording to keep all 29 as third-party paper records, not official-paper-verified.
-- [ ] `src/content/docs/topics/maths/vector-algebra/jee-advanced.mdx`
+- [x] `src/content/docs/topics/maths/vector-algebra/jee-advanced.mdx` — Converted all 13 numerical disclosures to native exact-match Quiz blocks; retained all 10 existing single-/multiple-correct choice questions and their keyed-answer counts. Final bank: 23 supported question stems/23 unique native Quiz IDs (10 choice + 13 numerical), each with a question-level source record and worked explanation, no details/summary wrappers and one final QuizResults. Excluded the 2025 Paper 1 Q16 and 2013 Paper 2 Q39 matching-type items because the installed Quiz has no faithful matching response; recorded the exclusions in resources.
 - [ ] `src/content/docs/topics/phys/electric-charges-and-fields/boards-questions.md`
 - [ ] `src/content/docs/topics/phys/electric-charges-and-fields/general-mcq.mdx`
 - [ ] `src/content/docs/topics/phys/electric-charges-and-fields/jee-mains.mdx`
