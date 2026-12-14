@@ -33,6 +33,8 @@ jobs:
       - name: Install dependencies
         id: install_dependencies
         run: npm install --no-audit --no-fund
+      - name: Validate Human Reproduction Mermaid syntax
+        run: npm run check:mermaid
       - name: Type and content checks
         run: npm run check
       # Keep the production build independent from content-audit failures.
