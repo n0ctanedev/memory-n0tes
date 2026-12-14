@@ -18,7 +18,7 @@ Q31 is a paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**. The other 30 ques
 
 ### Q01 — Elementary charge and quantisation
 
-**Practice · 1 mark**
+**Practice · 2 marks**
 
 What is the magnitude of the smallest freely observed charge, and how is the charge on an ordinary body expressed in terms of it?
 
@@ -52,7 +52,7 @@ Therefore, $1\ \mathrm C$ corresponds to a charge magnitude equal to approximate
 
 ### Q03 — Sign of charge after electron transfer
 
-**Practice · 1 mark**
+**Practice · 2 marks**
 
 A neutral metal sphere loses electrons during charging. State the sign of its final charge and explain why.
 
@@ -175,9 +175,9 @@ The charges have opposite signs, so the force is attractive.
 
 ### Q10 — Effect of doubling separation
 
-**Practice · 1 mark**
+**Practice · 2 marks**
 
-If the separation of two stationary point charges is doubled, what happens to the Coulomb-force magnitude?
+If the separation of two stationary point charges is doubled, state the new force magnitude as a fraction of the original and show the inverse-square reasoning.
 
 **Answer:** It becomes one-fourth of the original value because
 
@@ -297,32 +297,44 @@ $
 
 For $q>0$, the field is radially outward. For $q<0$, it is radially inward. The magnitude is $E=k|q|/r^2$.
 
-### Q19 — Numerical field calculation
+### Q19 — Deriving and applying the point-charge field
 
-**Practice · 2 marks**
+**Practice · 5 marks**
 
-Find the electric-field magnitude at a point $0.30\ \mathrm m$ from a point charge $+5\ \mathrm{nC}$ in vacuum.
+Starting from Coulomb's law, obtain the expression for the electric-field intensity due to an isolated point charge. Then calculate the field magnitude at $0.30\ \mathrm m$ from a charge $+5\ \mathrm{nC}$ in vacuum, state its direction, and find its magnitude at $0.60\ \mathrm m$.
 
 **Answer:**
 
-$
-\begin{aligned}
-E&=k\frac{|q|}{r^2}\\
-&=9\times10^9\frac{5\times10^{-9}}{(0.30)^2}
-\end{aligned}
-$
-
-$
-E=\frac{45}{0.09}=500\ \mathrm{N\,C^{-1}}
-$
-
-The field is $500\ \mathrm{N\,C^{-1}}$, directed away from the positive charge.
+By definition, electric-field intensity is the force per unit positive test charge:
+\[
+\vec E=\lim_{q_0\to0}\frac{\vec F}{q_0}.
+\]
+For a source charge $q$, Coulomb's law gives
+\[
+\vec F=k\frac{qq_0}{r^2}\hat r.
+\]
+Dividing by $q_0$ gives the point-charge field:
+\[
+\boxed{\vec E=k\frac{q}{r^2}\hat r}.
+\]
+For $q=+5\times10^{-9}\ \mathrm C$ and $r=0.30\ \mathrm m$,
+\[
+E=9\times10^9\frac{5\times10^{-9}}{(0.30)^2}
+=\frac{45}{0.09}
+=500\ \mathrm{N\,C^{-1}}.
+\]
+The field is radially outward because the source charge is positive. At twice the distance,
+\[
+E_{0.60}=E_{0.30}\left(\frac{0.30}{0.60}\right)^2
+=\frac{500}{4}
+=\boxed{125\ \mathrm{N\,C^{-1}}}.
+\]
 
 ### Q20 — Direction for a negative source
 
-**Practice · 1 mark**
+**Practice · 2 marks**
 
-A point P is located to the left of a negative point charge. In which direction does the electric field at P point?
+A point P is located to the left of a negative point charge. State the direction of the electric field at P and explain how the sign of the source charge determines that direction.
 
 **Answer:** To the right, towards the negative source charge.
 
@@ -373,9 +385,9 @@ Therefore $E_1:E_2=1:3$.
 
 ### Q24 — Direction of field of a positive source
 
-**Practice · 1 mark**
+**Practice · 2 marks**
 
-A point charge is positive. State the direction of the electric field at every point around it.
+A point charge is positive. State the direction of its electric field at an arbitrary point and explain the direction using the force on a positive test charge.
 
 **Answer:** The field is radially outward from the positive point charge.
 
@@ -407,9 +419,9 @@ Distinguish between Coulomb force and electric field in terms of what each descr
 
 ### Q27 — Meaning of a field-line tangent
 
-**Practice · 1 mark**
+**Practice · 2 marks**
 
-What does the tangent to an electric-field line at a point represent?
+What does the tangent to an electric-field line at a point represent, and what does the arrow direction along the line indicate?
 
 **Answer:** It gives the direction of the electric field at that point.
 
