@@ -86,7 +86,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-14  
-**Current checkpoint:** P5 — Mathematics / Probability / `jee-advanced.mdx` (General MCQ and JEE Main completed; Probability Boards Questions remains Blocked pending a compatible Elements reuse basis).
+**Current checkpoint:** P5 — Mathematics / Vector Algebra / `boards-questions.md` (Probability General MCQ, JEE Main and JEE Advanced completed; Mathematics Board banks remain blocked pending compatible Elements reuse permissions).
 
 ---
 
@@ -630,7 +630,7 @@ Each unchecked entry below is an independent checklist item and requires its own
 - [ ] `src/content/docs/topics/maths/probability/boards-questions.md` (**Blocked** — Mathematics Board banks require direct, unchanged Elements Class XII exercise questions. The available edition carries an all-rights-reserved notice and no compatible public-reuse permission is documented. Keep the existing file unchanged; continue with Probability General MCQ.)
 - [x] `src/content/docs/topics/maths/probability/general-mcq.mdx` — Verified the existing 25-question interactive bank; 25 native Quiz blocks, unique stable IDs, four options and exactly one keyed answer per item, visible post-submission explanations, no legacy disclosure wrappers or duplicate stems, and one final QuizResults. No source-page changes were needed.
 - [x] `src/content/docs/topics/maths/probability/jee-mains.mdx` — Converted all three legacy numerical disclosures to native exact-match Quiz fill-ins and added 12 distinct 2025–2026 records after duplicate/syllabus screening. The bank now has 41 native Quiz blocks: 34 choice-based items and 7 numerical responses. All IDs are unique; every question has a visible secondary source record and worked explanation; no details/summary wrappers remain; one final QuizResults is preserved. Reclassified the page as third-party paper records (not official-paper-verified), and updated resources with the new question-level references and source status.
-- [ ] `src/content/docs/topics/maths/probability/jee-advanced.mdx`
+- [x] `src/content/docs/topics/maths/probability/jee-advanced.mdx` — Converted 10 supported numerical stems from legacy disclosures, including JEE Advanced 2021 Paper 1 Q5–Q6 as one shared Quiz with two answer fields; retained all 14 existing native single-/multiple-correct quizzes and their answer-key counts. Added JEE Advanced 2024 Paper 1 Q13 (random-variable distribution, answer 42). Final bank: 24 unique native Quiz blocks (14 choice + 10 numerical), visible worked explanations, question-level secondary locators, no details/summary wrappers and one final QuizResults. Documented exclusions: 2022 Paper 1 Q16 matching response; 2018 Paper 1 Q17–Q18 shared stem with two independent MCQ submissions; 2026 Paper 2 Q11 accepted numerical range incompatible with exact-match checking.
 - [ ] `src/content/docs/topics/maths/vector-algebra/boards-questions.md`
 - [ ] `src/content/docs/topics/maths/vector-algebra/general-mcq.mdx`
 - [ ] `src/content/docs/topics/maths/vector-algebra/jee-mains.mdx`

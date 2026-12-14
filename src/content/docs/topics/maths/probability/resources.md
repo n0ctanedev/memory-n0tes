@@ -54,7 +54,15 @@ The JEE Main bank contains **41 third-party paper records** from 2022–2026: 34
 | JEE Main 2026 · 5 April · Shift 2 · Maths Q8 | Law of total probability from captain selection and win rates. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-2/q8). |
 | JEE Main 2026 · 8 April · Shift 2 · Maths Q6 | Bayes' theorem with three modes of transport and lateness. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-08-shift-2/q6). |
 
-The JEE Advanced bank contains **25 distinct PYQ stems** (27 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
+### Additional question-level source record
+
+| Exam and locator | Question family and source |
+|---|---|
+| JEE Advanced 2024 · Paper 1 · Maths Q13 | Discrete random variable with linearly increasing probability mass; third-party paper record reports answer 42. The original paper was not independently inspected in this audit. [Question record](https://www.dronacharya.ai/exams/jee-advanced/2024/paper-1/maths/q13). |
+
+The JEE Advanced bank now contains **24 supported third-party paper stems**, represented by 24 native Quiz blocks (14 choice-based and 10 numerical-response). Shared 2021 Paper 1 Q5–Q6 remains one stem with two answer fields. All entries have question-level secondary locators and checked solutions; no question is described as official-paper-verified without direct inspection.
+
+**Source-format exclusions:** JEE Advanced 2022 Paper 1 Q16 is matching type; the installed Starlight Quiz has no matching response widget, so it is not reproduced in a false format. JEE Advanced 2018 Paper 1 Q17–Q18 shares one seating passage but requires two independent single-correct responses; the Quiz component accepts one response per block, so the shared passage cannot be retained faithfully without splitting or duplicating the stem. A 2026 Paper 2 Q11 random-variable record was also reviewed but not added: its reported accepted answer is a tolerance interval (99–101), while the installed numerical Quiz checker uses exact matching. These are deliberate format-preserving exclusions, not a claim that the PYQ pool is exhausted.
 
 ## Revision videos
 
