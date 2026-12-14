@@ -101,6 +101,57 @@ The Boards Questions page contains 30 independently worded **Probable** practice
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official past-paper archive and source of the referenced Advanced papers.
 - [Aakash Solutions — JEE Advanced 2025 Paper 2 answers and solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/chemistry-Answers-and-Solutions_JEE-Advanced-2025_Paper-2.pdf) — cross-check locator for Paper 2 Question 13; answer independently recomputed as $2.49$.
 
+## JEE Main Solutions — research and provenance audit
+
+**Current syllabus boundary:** [NTA JEE Main 2027 Chemistry syllabus, Unit 5 — Solutions](https://jeemain.nta.nic.in/document/syllabus-2027/). The official 2027 syllabus was published in October 2026. Unit 5 includes concentration expressions, vapour pressure and Raoult's law, ideal/non-ideal solutions, colligative properties, molecular-mass determination, abnormal molar mass and the van't Hoff factor. **Henry's law is in Unit 6 — Equilibrium**, so it is excluded from this page. The official unit boundary is visible in the [NTA syllabus PDF](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf).
+
+**Selection result:** 23 distinct paper-question records — **8 official-paper-verified PYQs** (the original NTA paper and final key were checked) and **15 third-party paper records** (secondary transcription; answer checked or recomputed, but the original paper was not independently inspected in this pass). There are 0 publisher/sample questions and 0 original-practice fillers. All stems are paraphrased with worked solutions. A secondary archive's assertion of an NTA key does not upgrade a record into the official-paper-verified tier.
+
+### Official-paper-verified PYQs
+
+| Quiz ID | Original NTA paper locator | Answer check |
+|---|---|---|
+| `chem-solutions-main-pyq-2026-04-06-s1-q56` | 2026 · 06 April · Shift 1 · Chemistry Q56 | Relative lowering of vapour pressure; final key gives 80% of pure-solvent vapour pressure. |
+| `chem-solutions-main-pyq-2026-04-08-s2-q52` | 2026 · 08 April · Shift 2 · Chemistry Q52 | Methanol / CCl₄ mole fraction and positive deviation; both statements true. |
+| `chem-solutions-main-pyq-2026-04-08-s2-q54` | 2026 · 08 April · Shift 2 · Chemistry Q54 | Incorrect colligative-property statements A, B and D. |
+| `chem-solutions-main-pyq-2026-04-02-s1-q55` | 2026 · 02 April · Shift 1 · Chemistry Q55 | Ka from freezing-point depression of fluoroacetic acid; option 4. |
+| `chem-solutions-main-pyq-2026-04-05-s2-q73` | 2026 · 05 April · Shift 2 · Chemistry Q73 | Haemoglobin molar mass from hydrostatic osmotic pressure; 62 kg mol⁻¹. |
+| `chem-solutions-main-pyq-2026-04-04-s2-q54` | 2026 · 04 April · Shift 2 · Chemistry Q54 | K₄[Fe(CN)₆] / FeCl₃ osmosis; side y hypotonic, option 3. |
+| `chem-solutions-main-pyq-2026-04-05-s1-q54` | 2026 · 05 April · Shift 1 · Chemistry Q54 | Mole fraction of water in 10% w/w urea; option 4. |
+| `chem-solutions-main-pyq-2026-04-04-s1-q75` | 2026 · 04 April · Shift 1 · Chemistry Q75 | Moles of solvent from Raoult's law and boiling-point elevation; answer 5 mol. |
+
+**Primary sources:** [NTA 2026 question-paper archive](https://jeemain.nta.nic.in/2026/) and [NTA 2026 final-answer-key archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/). Direct original-paper checks include [02 April 2026 Shift 1](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf) and [04 April 2026 Shift 2](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409432593766.pdf); the remaining April 2026 items were also checked against the corresponding original NTA paper/response and final-key records.
+
+### Third-party paper records — not independently paper-verified
+
+| Quiz ID | Secondary paper locator | Question / audit note |
+|---|---|---|
+| `chem-solutions-main-pyq-2026-01-28-s2` | 2026 · 28 January · Shift 2 | Ranking four aqueous solutions by boiling point. |
+| `chem-solutions-main-pyq-2025-04-03-s1` | 2025 · 03 April · Shift 1 | Boiling point after mixing ethylene glycol and glucose. |
+| `chem-solutions-main-pyq-2026-01-21-s1` | 2026 · 21 January · Shift 1 | Atomic masses from two boiling-point elevations. |
+| `chem-solutions-main-pyq-2025-01-22-s1` | 2025 · 22 January · Shift 1 | Ordering dilute electrolyte / non-electrolyte solutions by boiling point. |
+| `chem-solutions-main-pyq-2026-01-21-s2` | 2026 · 21 January · Shift 2 | Relative lowering from boiling-point elevation. |
+| `chem-solutions-main-pyq-2025-04-02-s2-q72` | 2025 · 02 April · Shift 2 · Q72 | Atomic mass from two boiling-point elevations. |
+| `chem-solutions-main-pyq-2024-04-09-s2-q90` | 2024 · 09 April · Shift 2 · Q90 | Vapour-phase mole fraction in ideal benzene / methylbenzene. |
+| `chem-solutions-main-pyq-2024-04-08-s1-q86` | 2024 · 08 April · Shift 1 · Q86 | Degree of ionisation from boiling-point elevation. |
+| `chem-solutions-main-pyq-2024-04-04-s1-q81` | 2024 · 04 April · Shift 1 · Q81 | Solution vapour pressure from boiling-point elevation. |
+| `chem-solutions-main-pyq-2024-02-01-s2-q82` | 2024 · 01 February · Shift 2 · Q82 | Ethylene glycol mass for freezing-point protection. |
+| `chem-solutions-main-pyq-2024-01-29-s1-q90` | 2024 · 29 January · Shift 1 · Q90 | Osmotic pressure at changed absolute temperature. |
+| `chem-solutions-main-pyq-2024-04-08-s2-q85` | 2024 · 08 April · Shift 2 · Q85 | Urea mole fraction from molality; secondary source reports NTA key 74. |
+| `chem-solutions-main-pyq-2025-01-28-s1-q29` | 2025 · 28 January · Shift 1 · Chemistry Q29 | Freezing-point depression constant; answer cross-checked against published solutions. |
+| `chem-solutions-main-pyq-2024-01-27-s1-q67` | 2024 · 27 January · Shift 1 · Q67 | Consequences of negative deviation from Raoult's law. |
+| `chem-solutions-main-pyq-2024-01-30-s1-q68` | 2024 · 30 January · Shift 1 · Q68 | Freezing-point depression when naphthalene is added to benzene. |
+
+**Discovery and cross-check sources:** [PaperYodha — JEE Main Solutions archive](https://paperyodha.com/pyq/jee-main/topics/chemistry/solutions?year=2024) lists 115 Solutions-tagged questions across 16 exam years (2002–2026); it is a discovery index, not a claim that all 115 were checked or selected. [Molsynapse — JEE Main Solutions / colligative-properties archive](https://www.molsynapse.com/pyq/jee-main/solutions/colligative-properties/) supplied additional 2025–2026 shift records. [LumiPrep — 08 April 2024 Shift 2 Q85](https://www.lumineet.com/past-papers/jee-main/2024/apr-08-shift-2/q85) reports answer 74 as NTA-final-key checked; it remains third-party tier here because the original paper/key pair was not independently inspected in this pass. [60MinutesToJEE — 28 January 2025 Shift 1](https://60minutestojee.in/jee-main-previous-year-papers/jee-main-2025-28-january-shift-1.html) and [Aakash's published solutions](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Answers-and-Solutions_JEE_Main-2025_Ph-1_28-01-2025_Mor.pdf) cross-check the 2025 Q29 freezing-point-constant answer.
+
+### Exclusions and integrity notes
+
+- **Excluded false attribution:** the earlier third-party entry labelled “06 April 2026 Shift 2 Q55” described two glucose chambers separated by a semipermeable membrane. That stem does not match the original NTA paper's Q55, so it has been removed and is not counted.
+- Do not infer an official question number from a chapter archive alone. The glucose-chamber stem is not retained under a corrected question number because its source identity was not resolved.
+- The 2026 04 April Shift 2 membrane/osmosis question is Q54, not Q55. Side y is hypotonic; the answer compares effective particle concentrations $iC$ (0.4 M on y versus 0.5 M on x).
+- A third-party item may report an answer key; without independent inspection of the original paper/key pair, retain the third-party classification.
+- Page audit: 23 unique Quiz IDs; eight official and 15 third-party records; no sample or original-practice fillers; four-option MCQs have one keyed answer; numerical responses use exact-match fields; zero disclosure wrappers; one QuizResults and one ExamScoreSummary.
+
 ## Verified PYQ locators
 
 - **JEE Main 2026, 6 April, Shift 1, Chemistry Q56:** relative lowering of vapour pressure; the official final key gives 80% of the pure solvent vapour pressure. [Question locator](https://www.lumineet.com/past-papers/jee-main/2026/apr-06-shift-1/q56).
