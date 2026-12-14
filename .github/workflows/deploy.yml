@@ -38,7 +38,7 @@ jobs:
       # Keep the production build independent from content-audit failures.
       # The check step remains mandatory and still fails the job; this lets CI
       # report Markdown/MDX/Mermaid build errors instead of skipping the build.
-      - name: Build site
+      - name: Build site (independent of content-audit result)
         if: ${{ always() && !cancelled() && steps.install_dependencies.outcome == 'success' }}
         run: npm run build
         env:
