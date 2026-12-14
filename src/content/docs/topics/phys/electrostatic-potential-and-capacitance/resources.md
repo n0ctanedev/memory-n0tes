@@ -83,7 +83,6 @@ The JEE Main bank's detailed provenance, question locators, answer-key scope, so
 
 ## Diagram and visual-question audit
 
-## Diagram and visual-question audit
 
 - The Advanced bank's potential-gradient question uses an original, labelled $V$ versus $x$ graph in `assets/potential-vs-position.svg`. The plotted slope at P is $+40\ \mathrm{V/m}$, so the electric-field component is $-40\ \mathrm{N/C}$.
 - The electrostatics question in the Advanced bank remains the verified JEE Advanced 2026 Paper 2 Q7. The official final solutions give A, B and C; see the linked official final-solutions PDF above.
