@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Syllabus validation / chapter-link integrity. All chapter coverage, examination classifications and official weightage status are audited; verify every existing chapter overview link.
+**Current checkpoint:** P6 — Syllabus validation / new-chapter update workflow. Existing chapter links resolve; verify that the chapter-creation workflow requires updating the matching syllabus entry.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -682,7 +682,7 @@ Update validators and tests where required to enforce these standards.
 - [x] CHSE, JEE, and NEET classifications are present. — Audited all four chapter maps: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology rows. Each row contains a CHSE status and separate JEE/NEET status, including explicit Not included/Not applicable classifications for Mathematics in NEET and Biology in JEE; Physics entrance-only units are separately identified.
 - [x] Weightage is sourced or explicitly identified as unavailable/estimated. — Verified CHSE Mathematics unit, Physics grouped-unit, Chemistry chapter and Biology unit allocations against the official CHSE sources in the source register. JEE Main, JEE Advanced and NEET chapter-wise marks are explicitly recorded as Not officially specified. No estimates are inserted into the authoritative syllabus map.
 - [x] Official and estimated weightage are distinguished. — The authoritative SYLLABUS.md contains only source-backed CHSE official allocations and explicitly marks JEE Main, JEE Advanced and NEET chapter-wise weightage as Not officially specified. No coaching/historical estimates are inserted, so no estimate is presented as an official value.
-- Chapter links resolve wherever overview pages exist.
+- [x] Chapter links resolve wherever overview pages exist. — Compared all 10 chapter overview files in the repository tree with the 10 links in the four subject syllabus tables; all paths exist, every chapter overview is linked, and there are zero broken or unlinked chapter overview paths.
 - New chapter additions update their syllabus entries.
 
 ## Notes and Formula Sheets
