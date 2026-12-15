@@ -173,3 +173,9 @@ Current bank: 37 native Quiz items, comprising 20 paraphrased paper-record PYQs 
 - 2008 Paper 2: hydrogen evolution time = 19.3 x 10^4 s.
 
 All new stems are paraphrased, source year/paper is retained, and numerical answers were independently recalculated. Original response types are preserved: choice and multiple-correct questions retain native option selection; numerical-response PYQs use exact-response blanks. This is not a claim that every third-party transcript is an official IIT transcription.
+
+## NEET bank completion and syllabus-status checkpoint
+
+The NEET page contains 64 unique native Quiz blocks representing 65 paper appearances from NEET/AIPMT 2006–2026. The duplicate AIPMT 2011 / NEET 2016 Phase II stem is retained once with both paper locators. All 64 questions have a source locator, four options, one keyed answer and a worked explanation; there are no collapsed disclosure wrappers. The 2021 acetic-acid Ka explanation now explicitly distinguishes the official weak-acid approximation (1−alpha approximately 1, giving 1.75 x 10^-5) from the exact expression (1.84 x 10^-5), which still selects the same option.
+
+The official [NEET UG 2027 syllabus has not been published as of 15 December 2026]; the [NMC 2026 syllabus notice](https://nmc.org.in/whats-new/download/920) and [NTA notice](https://nta.ac.in/Download/Notice/Notice_20260108180635.pdf) confirm that the 2026 syllabus is the latest available. The bank therefore uses 2026 Unit 7 provisionally and excludes corrosion, which is not listed. Existing research audit records the discovery archives, 65 paper appearances, deduplication, and excluded off-syllabus/unclear candidates.
