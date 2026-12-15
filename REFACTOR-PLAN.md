@@ -105,7 +105,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Fix the newly exposed MDX parser error in `maths/integrals/jee-mains.mdx:560:8`, preserving the 2024-04-05 Shift 2 question, calculation and exact-integer response. The earlier Integrals `:271:8` stop is fixed and verified by run 49467228738; Probability Advanced `:68:12` remains queued afterwards.
+**Current checkpoint:** P6 — Fix the next exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`, preserving the original Bayes equation, question and numerical response. Integrals JEE Main `:271:8` and `:560:8` have been corrected in separate commits; run CI to verify the parser sequence.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -942,7 +942,7 @@ Each page passed its per-page quota, unique-ID check, no-disclosure check and si
 - [x] Rerun the full PR-head workflow after the AOD JEE Advanced parser fix and record the newly exposed diagnostics. — Run 49466949538 on head cf5e289: Mermaid validation passed; content checks failed on 441 legacy KaTeX delimiter/raw-TeX diagnostics across 16 documents; production build passed the AOD JEE Advanced parser stop and next failed at `maths/integrals/jee-mains.mdx:271:8` (`Cannot assign to this expression`).
 - [x] Fix the newly exposed MDX parser error in `maths/integrals/jee-mains.mdx:271:8`. Converted the 2026-01-24 Shift 2 shared-integral question, the definitions of `A` and `B`, and its worked result from legacy inline/display delimiters to MDX-safe single-dollar math. The integral equation, derivation, exact answer `2` and numerical Quiz input are unchanged.
 - [x] Rerun the full PR-head workflow after the Integrals JEE Main `:271:8` fix and record the newly exposed diagnostics. — Run 49467228738 on head 2985272: Mermaid validation passed; content checks failed on 432 legacy KaTeX delimiter/raw-TeX diagnostics across 16 documents; production build passed `integrals/jee-mains.mdx:271:8` and next failed at `integrals/jee-mains.mdx:560:8` (`Unexpected character after '<'`).
-- [ ] Fix the newly exposed MDX parser error in `maths/integrals/jee-mains.mdx:560:8`, preserving the 2024-04-05 Shift 2 question and answer response.
+- [x] Fix the newly exposed MDX parser error in `maths/integrals/jee-mains.mdx:560:8`. Converted the inline interval, integral definitions and King-property derivation in JEE Main 2024 05 April Shift 2 Q25 from legacy `\(...\)`/`\[...\]` to MDX-safe single-dollar math. Preserved the parameter range, integrals, symmetry calculation, exact result `1` and numerical Quiz response.
 - [ ] Fix the next MDX parser stop in `maths/probability/jee-advanced.mdx:68:12` after the Integrals parser stop at `:560:8` is resolved, preserving the original equation, question and response type.
 - [ ] Resolve remaining KaTeX lint diagnostics one document at a time, retaining each formula's mathematics and formatting it with supported aligned/gathered/cases/matrix environments.
 - [ ] Re-run production build after each build-blocking MDX fix; verify navigation, chapter links, SVG assets and Mermaid checks on the final head.
