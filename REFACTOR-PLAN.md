@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Notes and Formula Sheets / CHSE versus entrance-only separation. Syllabus coverage, classifications, weightage and chapter-link checks are complete; next audit content-scope separation.
+**Current checkpoint:** P6 — Notes and Formula Sheets / extension sections at the end. CHSE and entrance-only material are separated with warning callouts; verify extension placement and ensure no entrance-only block interrupts the Board sequence.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -687,7 +687,7 @@ Update validators and tests where required to enforce these standards.
 
 ## Notes and Formula Sheets
 
-- CHSE content and entrance-only extensions are separated.
+- [x] CHSE content and entrance-only extensions are separated. — Audited all 10 chapter overview Notes and 9 chapter Formula Sheets. Notes with JEE/NEET-only sections already keep them after CHSE core and use the required Starlight caution callout. Added the missing caution callouts to six Formula Sheets (Chemical Kinetics, Electrochemistry, Probability, Vector Algebra, Electric Charges and Fields, Electrostatic Potential and Capacitance); Solutions already had the callout, and AOD/Integrals have no JEE/NEET-only formula section. Biology Human Reproduction contains CHSE scope only.
 - Extension sections appear at the end.
 - Required warning callouts are present.
 - Root Formula Sheets contain only generated, verified chapters.
