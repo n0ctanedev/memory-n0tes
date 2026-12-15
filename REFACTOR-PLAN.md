@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Fix the newly exposed MDX parser error in maths/applications-of-derivatives/jee-advanced.mdx:208:8. The Probability JEE Main parser stop is resolved; the 548 KaTeX lint diagnostics across 16 documents remain open.
+**Current checkpoint:** P6 — Rerun full PR-head CI after the AOD JEE Advanced single-dollar display-math fix. The previous build stop at maths/applications-of-derivatives/jee-advanced.mdx:208:8 has been addressed; 548 KaTeX diagnostics across 16 documents remain open.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -918,7 +918,8 @@ Each page passed its per-page quota, unique-ID check, no-disclosure check and si
 - [x] Rerun the full PR-head workflow and record the exact remaining content, KaTeX and production-build diagnostics. — Run 49447369155 on head 02c4aa4: Mermaid passed; Astro/type and content-structure passed; KaTeX failed with 548 diagnostics across 16 files; production build now stops at maths/probability/jee-mains.mdx:440:25 after the Integrals parser fix.
 - [x] Fix the newly exposed MDX parser stop in maths/probability/jee-mains.mdx:440:25. Rewrote the Bayes fraction as an explicit ratio with unchanged value 9/10; retained the exact-response answer [[9]].
 - [x] Rerun the full PR-head workflow after the Probability parser fix and record the updated KaTeX/build diagnostics. — Run 49447937341 on head 0c70269: Mermaid, Astro/type and content structure passed; KaTeX still reports 548 diagnostics across 16 files; build advances past Probability and stops at maths/applications-of-derivatives/jee-advanced.mdx:208:8.
-- [ ] Fix the newly exposed MDX parser error in maths/applications-of-derivatives/jee-advanced.mdx:208:8, preserving the original JEE Advanced question and response format.
+- [x] Fix the MDX parser error in maths/applications-of-derivatives/jee-advanced.mdx:208:8. Converted the legacy display-math delimiters around the 2024 Paper 2 Q10 function into a one-line standalone single-dollar KaTeX display, preserving the function and the question's zero-count answer.
+- [ ] Rerun the full PR-head workflow after the AOD JEE Advanced delimiter fix and record updated diagnostics.
 - [ ] Resolve remaining KaTeX lint diagnostics one document at a time, retaining each formula's mathematics and formatting it with supported aligned/gathered/cases/matrix environments.
 - [ ] Re-run production build after each build-blocking MDX fix; verify navigation, chapter links, SVG assets and Mermaid checks on the final head.
 - [ ] Confirm all CI jobs pass before marking P6 complete.
