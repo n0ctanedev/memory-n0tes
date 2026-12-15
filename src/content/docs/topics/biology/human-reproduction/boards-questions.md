@@ -1,6 +1,6 @@
 ---
 title: "Human Reproduction — Boards Questions"
-description: "CHSE Odisha Class XII Human Reproduction probable questions with complete answers."
+description: "32 CHSE Odisha Human Reproduction probable questions in 2-, 3- and 5-mark written-response styles."
 sidebar:
   label: "Boards Questions"
   order: 6
@@ -10,6 +10,8 @@ sidebar:
 
 **32 distinct questions · CHSE-pattern probable practice · worked answers**
 
+Mark-style groupings are revision guidance, not official marks assigned to these independently worded questions.
+
 These are not claimed as annual CHSE PYQs. The questions are independently worded from the CHSE Odisha syllabus, the official CHSE Zoology Question Bank 2023 and NCERT Class XII coverage. Source details are recorded in [Resources](/topics/biology/human-reproduction/resources/).
 
 ## Quick navigation
@@ -17,13 +19,12 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 - [A · Short answers and definitions](#a--short-answers-and-definitions)
 - [B · Differentiate / compare](#b--differentiate--compare)
 - [C · Long answers](#c--long-answers)
-- [D · Long answers](#c--long-answers)
 
 ## A · Short answers and definitions
 
 ### Q01 — Puberty and gametogenesis
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** What is puberty? State its significance in human reproduction.
 
@@ -31,7 +32,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q02 — Sertoli cells
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Where are Sertoli cells found? Write two functions.
 
@@ -39,7 +40,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q03 — Leydig cells
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Identify Leydig cells and name their principal secretion.
 
@@ -47,7 +48,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q04 — Composition of semen
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** What is semen? Name the major components of seminal plasma.
 
@@ -55,7 +56,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q05 — Pathway of sperm
 
-**Probable · CHSE syllabus / NCERT sequence**
+**Probable · CHSE syllabus / NCERT sequence · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Trace the route followed by sperm from its site of formation to the outside of the male body.
 
@@ -63,7 +64,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q06 — Temperature of testes
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Why are testes located in the scrotum outside the abdominal cavity?
 
@@ -71,7 +72,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q07 — Oviduct pathway
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Name the three main parts of the fallopian tube in the order from the ovary towards the uterus.
 
@@ -79,7 +80,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q08 — Layers of the uterus
 
-**Probable · NCERT Class XII / CHSE scope**
+**Probable · NCERT Class XII / CHSE scope · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Name the three layers of the uterine wall and give one feature of each.
 
@@ -90,7 +91,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q09 — Site of fertilisation
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Where does fertilisation normally occur in humans?
 
@@ -98,7 +99,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q10 — Structure of a sperm
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Name the main regions of a human sperm and state the function of the acrosome.
 
@@ -106,7 +107,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q11 — Spermatogenesis
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Define spermatogenesis and state where it occurs.
 
@@ -114,7 +115,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q12 — Spermiogenesis and spermiation
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Distinguish between spermiogenesis and spermiation.
 
@@ -124,7 +125,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q13 — Hormonal control of spermatogenesis
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 2-mark style (practice guidance; not official marks)**
 
 **Question:** State the roles of LH and FSH in male reproduction.
 
@@ -132,7 +133,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q14 — Beginning of oogenesis
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** When does oogenesis begin? In which meiotic stage do primary oocytes remain arrested before puberty?
 
@@ -140,7 +141,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q15 — Completion of meiosis in the secondary oocyte
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 2-mark style (practice guidance; not official marks)**
 
 **Question:** At what stage is the secondary oocyte released during ovulation? When is meiosis II completed?
 
@@ -148,7 +149,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q16 — Follicular development
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Arrange the main stages of ovarian follicle development in the correct order.
 
@@ -156,7 +157,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q17 — Corpus luteum
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** What is the corpus luteum? Name its major hormone.
 
@@ -164,7 +165,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q18 — Menstrual cycle phases
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Name the four commonly described phases of the menstrual cycle.
 
@@ -172,7 +173,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q19 — LH surge
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** What is the role of the LH surge in the menstrual cycle?
 
@@ -180,7 +181,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q20 — Implantation
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 2-mark style (practice guidance; not official marks)**
 
 **Question:** Define implantation and name the uterine layer involved.
 
@@ -190,7 +191,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q21 — Testis: Sertoli cells and Leydig cells
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 3-mark style (practice guidance; not official marks)**
 
 **Question:** Differentiate between Sertoli cells and Leydig cells with respect to location and function.
 
@@ -205,7 +206,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q22 — Spermatogenesis and oogenesis
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 3-mark style (practice guidance; not official marks)**
 
 **Question:** Give four differences between spermatogenesis and oogenesis.
 
@@ -221,7 +222,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q23 — Follicular phase and luteal phase
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 3-mark style (practice guidance; not official marks)**
 
 **Question:** Compare the follicular and luteal phases of the ovarian cycle.
 
@@ -236,7 +237,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q24 — Sperm and ovum
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 3-mark style (practice guidance; not official marks)**
 
 **Question:** Compare the human sperm and ovum on the basis of size, movement and cytoplasm.
 
@@ -253,7 +254,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q25 — Male reproductive system
 
-**Probable · CHSE Zoology Question Bank long-answer topic family**
+**Probable · CHSE Zoology Question Bank long-answer topic family · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Describe the main parts of the human male reproductive system.
 
@@ -266,7 +267,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q26 — Female reproductive system
 
-**Probable · CHSE Zoology Question Bank long-answer topic family**
+**Probable · CHSE Zoology Question Bank long-answer topic family · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Describe the major organs of the human female reproductive system.
 
@@ -280,7 +281,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q27 — Spermatogenesis in sequence
 
-**Probable · CHSE Zoology Question Bank long-answer topic family**
+**Probable · CHSE Zoology Question Bank long-answer topic family · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Explain the stages of spermatogenesis from spermatogonia to spermatozoa.
 
@@ -293,7 +294,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q28 — Oogenesis in sequence
 
-**Probable · NCERT Class XII / CHSE syllabus**
+**Probable · NCERT Class XII / CHSE syllabus · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Explain the major stages of oogenesis and the meiotic arrests.
 
@@ -306,7 +307,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q29 — Fertilisation and cleavage
 
-**Probable · CHSE Zoology Question Bank long-answer topic family**
+**Probable · CHSE Zoology Question Bank long-answer topic family · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Describe fertilisation in humans and the early cleavage stages.
 
@@ -314,7 +315,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q30 — Blastocyst and implantation
 
-**Probable · CHSE syllabus / NCERT concept**
+**Probable · CHSE syllabus / NCERT concept · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Describe the structure of a blastocyst and explain implantation.
 
@@ -322,7 +323,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q31 — Placenta: structure and functions
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 5-mark style (practice guidance; not official marks)**
 
 **Question:** What is placenta? State its major functions.
 
@@ -334,7 +335,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 ### Q32 — Parturition and lactation
 
-**Probable · CHSE Zoology Question Bank topic family**
+**Probable · CHSE Zoology Question Bank topic family · 5-mark style (practice guidance; not official marks)**
 
 **Question:** Explain the roles of oxytocin, prolactin and colostrum in childbirth and lactation.
 

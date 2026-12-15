@@ -19,7 +19,7 @@ sidebar:
 - [CHSE Odisha Zoology Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Zoology%20Qn%20Bank.pdf) — official topic-wise practice source. Human Reproduction question prompts include male/female reproductive structures, puberty, semen, Sertoli/Leydig cells, gametogenesis, menstrual-cycle phases, fertilisation, implantation, placenta, lactation and reproductive structures. The bank is a question-bank resource, **not an annual examination paper**.
 - [Sikhya Jyoti CHSE question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official public question-paper entry point. No chapter-specific annual CHSE paper plus authoritative marking/key record was authenticated during this preparation pass.
 
-The 30 board questions are labelled **Probable** and are independently worded from the CHSE syllabus, CHSE Zoology Question Bank 2023 topic families and NCERT Class XII chapter coverage. They are not presented as CHSE past-year questions. Each has a checked answer; the probable label does not imply that a question is guaranteed to appear.
+The 32 board questions are labelled **Probable** and are independently worded from the CHSE syllabus, CHSE Zoology Question Bank 2023 topic families and NCERT Class XII chapter coverage. Q01–Q20 are short-answer/definition (2-mark style), Q21–Q24 are comparison (3-mark style), and Q25–Q32 are long-answer (5-mark style); these are practice-format estimates, not official marks. They are not presented as CHSE past-year questions. Each has a checked answer; the probable label does not imply that a question is guaranteed to appear.
 
 ## NEET syllabus and source audit
 
@@ -58,3 +58,13 @@ The 30 board questions are labelled **Probable** and are independently worded fr
 - Reproductive Health is a separate CHSE/NCERT chapter. This chapter intentionally excludes contraception, sexually transmitted infections, MTP, infertility and assisted reproductive technologies.
 - No JEE Biology page is created. NEET is the only entrance bank applicable to this Biology chapter.
 - Third-party and official exam questions are paraphrased/adapted; no commercial question-bank page or textbook figure has been copied. Sources and question identities are acknowledged for verification.
+
+### Boards Questions coverage and mark-style map
+
+- **Q01–Q04:** puberty/gametogenesis, Sertoli and Leydig cells, semen composition — short-answer CHSE Zoology Question Bank topic families.
+- **Q05–Q10:** male duct route, scrotal temperature, oviduct parts, uterine layers, fertilisation site, sperm structure — CHSE syllabus and NCERT chapter concepts.
+- **Q11–Q20:** spermatogenesis, spermiogenesis/spermiation, hormonal control, oogenesis and meiotic arrests, follicular stages, corpus luteum, menstrual cycle/LH surge, implantation — CHSE question-bank topic families and syllabus coverage.
+- **Q21–Q24:** Sertoli/Leydig comparison, spermatogenesis/oogenesis, follicular/luteal phases, sperm/ovum comparison — CHSE differentiate/compare question forms.
+- **Q25–Q32:** male and female reproductive systems, spermatogenesis and oogenesis sequences, fertilisation/cleavage, blastocyst/implantation, placenta, parturition/lactation — CHSE long-answer topic families.
+- Mark-style tags are practice guidance only: 2-mark style for Q01–Q20, 3-mark style for Q21–Q24, and 5-mark style for Q25–Q32. No official marks are asserted for the independently worded probable questions.
+- Annual CHSE papers and matching official marking keys were not authenticated in this source pass. Accordingly, all 32 remain Probable; none is falsely labelled PYQ.
