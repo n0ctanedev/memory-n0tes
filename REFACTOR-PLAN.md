@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Notes and Formula Sheets / extension sections at the end. CHSE and entrance-only material are separated with warning callouts; verify extension placement and ensure no entrance-only block interrupts the Board sequence.
+**Current checkpoint:** P6 — Notes and Formula Sheets / required warning callouts. Extension sections are at the end; verify the prescribed Starlight caution callout is present for every JEE/NEET-only section.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -688,7 +688,7 @@ Update validators and tests where required to enforce these standards.
 ## Notes and Formula Sheets
 
 - [x] CHSE content and entrance-only extensions are separated. — Audited all 10 chapter overview Notes and 9 chapter Formula Sheets. Seven Notes with JEE/NEET extensions and seven Formula Sheets with entrance extensions have the prescribed Starlight caution Aside immediately before the final extension section. AOD and Human Reproduction have no entrance-only section; Integrals contains only separately labelled Elements textbook extensions. No page changes were required for this check.
-- Extension sections appear at the end.
+- [x] Extension sections appear at the end. — Audited all 19 existing chapter Notes/Formula Sheets: 16 contain a labelled extension section, and all 16 occur after the CHSE core with no CHSE-core heading/content section after them. The two Physics pages and one Formula Sheet retain additional NCERT context only within the final out-of-CHSE region; AOD and Human Reproduction have no extension section.
 - Required warning callouts are present.
 - Root Formula Sheets contain only generated, verified chapters.
 - Chapter additions update root Formula Sheets incrementally.
