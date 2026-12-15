@@ -687,7 +687,7 @@ Update validators and tests where required to enforce these standards.
 
 ## Notes and Formula Sheets
 
-- [x] CHSE content and entrance-only extensions are separated. — Audited all 10 chapter overview Notes and 9 chapter Formula Sheets. Notes with JEE/NEET-only sections already keep them after CHSE core and use the required Starlight caution callout. Added the missing caution callouts to six Formula Sheets (Chemical Kinetics, Electrochemistry, Probability, Vector Algebra, Electric Charges and Fields, Electrostatic Potential and Capacitance); Solutions already had the callout, and AOD/Integrals have no JEE/NEET-only formula section. Biology Human Reproduction contains CHSE scope only.
+- [x] CHSE content and entrance-only extensions are separated. — Audited all 10 chapter overview Notes and 9 chapter Formula Sheets. Seven Notes with JEE/NEET extensions and seven Formula Sheets with entrance extensions have the prescribed Starlight caution Aside immediately before the final extension section. AOD and Human Reproduction have no entrance-only section; Integrals contains only separately labelled Elements textbook extensions. No page changes were required for this check.
 - Extension sections appear at the end.
 - Required warning callouts are present.
 - Root Formula Sheets contain only generated, verified chapters.
