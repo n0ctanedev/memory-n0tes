@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Notes and Formula Sheets / chapter additions update root Formula Sheets incrementally. Root indexes contain only 9 existing, resolved chapter sheets; next confirm that newly generated chapter Formula Sheets are registered in the same change set.
+**Current checkpoint:** P6 — Notes and Formula Sheets / chapter Formula Sheet completeness and classification. All three subject indexes list the 9 existing chapter sheets; next compare each sheet's formulas, scope labels and extensions with its corresponding Notes and `SYLLABUS.md`.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -691,7 +691,7 @@ Update validators and tests where required to enforce these standards.
 - [x] Extension sections appear at the end. — Audited all 19 existing chapter Notes/Formula Sheets: 16 contain a labelled extension section, and all 16 occur after the CHSE core with no CHSE-core heading/content section after them. The two Physics pages and one Formula Sheet retain additional NCERT context only within the final out-of-CHSE region; AOD and Human Reproduction have no extension section.
 - [x] Required warning callouts are present. — Verified all 16 extension-bearing chapter documents (8 Notes and 8 Formula Sheets): each has the prescribed Starlight `<Aside type="caution">` immediately before its final entrance/textbook-extension section. AOD and Human Reproduction Notes and the AOD Formula Sheet have no extension-only section and therefore need no warning. The remaining seven Notes and seven entrance-extension Formula Sheets, plus the Elements-only Integrals Note and Formula Sheet, are explicitly separated.
 - [x] Root Formula Sheets contain only generated, verified chapters. — Compared all three subject indexes with the recursive repository tree: Chemistry lists its 3 existing chapter sheets, Mathematics its 4, and Physics its 2. All 9 links resolve to real chapter Formula Sheet files; there are no placeholder or ungenerated links. No Biology chapter Formula Sheet exists, so no empty Biology index was created.
-- Chapter additions update root Formula Sheets incrementally.
+- [x] Chapter additions update root Formula Sheets incrementally. — Reconciled all three subject indexes against the current repository tree: Chemistry has 3 registered chapter sheets, Mathematics 4, and Physics 2. The Chemical Kinetics chapter Formula Sheet is present and is now included in the Chemistry root index after the index-rebuild checkpoint; Human Reproduction has no Formula Sheet, so no Biology root index or placeholder is created. Root index files retain the rule to add new generated sheets incrementally and omit ungenerated pages.
 - Chapter Formula Sheets are complete and correctly classified.
 
 ## Question banks
