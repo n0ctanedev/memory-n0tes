@@ -152,6 +152,63 @@ The Boards Questions page contains 30 independently worded **Probable** practice
 - A third-party item may report an answer key; without independent inspection of the original paper/key pair, retain the third-party classification.
 - Page audit: 23 unique Quiz IDs; eight official and 15 third-party records; no sample or original-practice fillers; four-option MCQs have one keyed answer; numerical responses use exact-match fields; zero disclosure wrappers; one QuizResults and one ExamScoreSummary.
 
+## JEE Advanced Solutions — research and provenance audit
+
+**Syllabus basis:** [JEE Advanced 2026 Information Brochure, Annexure I — Chemistry](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=63). The official Solutions unit includes Henry's law, Raoult's law, ideal solutions, lowering of vapour pressure, elevation of boiling point, depression of freezing point, osmotic pressure and the van't Hoff factor. Concentration in mole fraction, molarity, molality and normality is in General Topics. Surface Chemistry is separate, so adsorption and colloid items are excluded. Use 2026 as the latest complete published syllabus reference and recheck when the 2027 brochure is released.
+
+**Research result:** 28 distinct records: 17 original-paper-verified JEE Advanced questions, 3 third-party JEE Advanced paper records, and 8 pre-2013 legacy IIT-JEE records. The 17 official-paper items have their original question paper inspected; answers were independently recomputed, and the printed/final key was checked where available. The 11 secondary records are explicitly not represented as official-paper-verified. No publisher sample questions or original-practice fillers are included.
+
+**Response-type handling:** The native Quiz component uses exact-match numerical fields and cannot represent historical accepted ranges or graph-selection tasks directly. Therefore the following are explicitly adapted: 2026 P2 Q12 (exact solvent mass, 2 d.p.; official range 31.60–33.33), 2026 P2 Q15 (nearest integer; official range 1991–2053), 2025 P2 Q13 (2 d.p.; official range 2.40–2.55), 2021 P1 Q9/Q10 (1 d.p.; official ranges 100.09–100.11 and 2.49–2.51), 2020 P2 Q14 (1 d.p.; official range 0.19–0.21), 2019 P1 (2 d.p.; secondary accepted range 1.0156–1.0356), 2018 P1 Q14 (2 d.p.; accepted range 0.04–0.06), and 2017 P2 (original vapour-pressure graph choice converted to its numerical freezing point, 270 K). These are labelled at question level; no exact-match input is claimed to reproduce an original accepted interval.
+
+**Source-conflict resolutions:** The secondary transcription of JEE Advanced 2017 P1 Q20 swaps the C/D option order; the official paper and printed key give B and D, which the bank follows. The secondary transcription of JEE Advanced 2018 P1 Q12 displays the mole-fraction ratio in the wrong order in its stem; the official paper asks for $x_A/x_B$, and the bank follows the official stem and answer 19.
+
+**Historical naming:** JEE Advanced began in 2013. Pre-2013 papers are named IIT-JEE here, even where a modern chapter archive retroactively files them under a JEE Advanced category.
+
+**Exclusions:** 2018 P1 Q13 (weak-acid salt solubility) is an Ionic Equilibrium/Ksp question, not Solutions. Adsorption and colloid questions belong to the separate Surface Chemistry unit and are excluded even if third-party indexes group them with Solutions. The 2016 P1 Q32 concentration-ratio question is retained as a relevant General Topics concentration item, not mislabelled as a standalone Solutions subtopic.
+
+| Quiz ID | Paper identity | Provenance / answer check | Record |
+|---|---|---|---|
+| `chem-solutions-adv-pyq-2026-p2-q12` | JEE Advanced 2026 P2 Q12 | Official paper + final key; 2dp exact-mass normalisation | [Source](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) |
+| `chem-solutions-adv-pyq-2026-p2-q15` | JEE Advanced 2026 P2 Q15 | Official paper + final key; nearest-integer normalisation | [Source](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) |
+| `chem-solutions-adv-pyq-2026-p2-q16` | JEE Advanced 2026 P2 Q16 | Official paper + final key; exact numerical | [Source](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) |
+| `chem-solutions-adv-pyq-2025-p2-q13` | JEE Advanced 2025 P2 Q13 | Official paper + final key; 2dp normalisation | [Source](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) |
+| `chem-solutions-adv-pyq-2024-p2-q9` | JEE Advanced 2024 P2 Q9 | Official paper inspected; answer recomputed | [Source](https://jeeadv.ac.in/archive.html) |
+| `chem-solutions-adv-pyq-2023-p2-q12` | JEE Advanced 2023 P2 Q12 | Official paper inspected; answer recomputed | [Source](https://jeeadv.ac.in/archive.html) |
+| `chem-solutions-adv-pyq-2022-p2-q2` | JEE Advanced 2022 P2 Q2 | Official paper inspected; answer recomputed | [Source](https://jeeadv.ac.in/archive.html) |
+| `chem-solutions-adv-pyq-2021-p1-q9` | JEE Advanced 2021 P1 Q9 | Official paper inspected; answer recomputed; 1dp normalisation | [Source](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) |
+| `chem-solutions-adv-pyq-2021-p1-q10` | JEE Advanced 2021 P1 Q10 | Official paper inspected; answer recomputed; 1dp normalisation | [Source](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) |
+| `chem-solutions-adv-pyq-2020-p2-q14` | JEE Advanced 2020 P2 Q14 | Official paper inspected; answer recomputed; 1dp normalisation | [Source](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) |
+| `chem-solutions-adv-pyq-2018-p1-q12` | JEE Advanced 2018 P1 Q12 | Official paper and printed answer inspected; secondary fraction typo corrected from official stem | [Source](https://jeeadv.ac.in/past_qps/2018_1.pdf) |
+| `chem-solutions-adv-pyq-2018-p1-q14` | JEE Advanced 2018 P1 Q14 | Official graph inspected; answer recomputed; 2dp normalisation | [Source](https://jeeadv.ac.in/past_qps/2018_1.pdf) |
+| `chem-solutions-adv-pyq-2017-p1-q20` | JEE Advanced 2017 P1 Q20 | Official paper and printed answer inspected; secondary option-order discrepancy resolved | [Source](https://jeeadv.ac.in/past_qps/2017_1.pdf) |
+| `chem-solutions-adv-pyq-2016-p1-q32` | JEE Advanced 2016 P1 Q32 | Official paper and printed answer inspected | [Source](https://jeeadv.ac.in/past_qps/2016_1.pdf) |
+| `chem-solutions-adv-pyq-2016-p2-q26` | JEE Advanced 2016 P2 Q26 | Official paper and printed answer inspected | [Source](https://jeeadv.ac.in/past_qps/2016_2.pdf) |
+| `chem-solutions-adv-pyq-2015-p1-q28` | JEE Advanced 2015 P1 Q28 | Official paper and printed answer inspected | [Source](https://jeeadv.ac.in/past_qps/2015_1.pdf) |
+| `chem-solutions-adv-pyq-2014-p1-q40` | JEE Advanced 2014 P1 Q40 | Official paper and printed answer inspected | [Source](https://jeeadv.ac.in/past_qps/2014_1.pdf) |
+| `chem-solutions-adv-pyq-2019-p1` | JEE Advanced 2019 P1 | Third-party transcription; 2dp normalisation | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/) |
+| `chem-solutions-adv-pyq-2017-p2-freezing-plot` | JEE Advanced 2017 P2 | Third-party transcription; graph response adapted to numerical freezing point | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/) |
+| `chem-solutions-adv-pyq-2013-p1-ideal-mixing` | JEE Advanced 2013 P1 | Third-party transcription; MSQ answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/ideal-and-non-ideal-solutions-azeotropes/) |
+| `chem-solutions-iitjee-2012-p2-vapour-pressure` | IIT-JEE 2012 P2 | Third-party legacy record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/) |
+| `chem-solutions-iitjee-2011-p2-freezing-point` | IIT-JEE 2011 P2 | Third-party legacy record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/) |
+| `chem-solutions-iitjee-2009-p1-henry-law` | IIT-JEE 2009 P1 | Third-party legacy record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/henry-law-and-gas-solubility/) |
+| `chem-solutions-iitjee-2008-p1-vapour-pressure` | IIT-JEE 2008 P1 | Third-party legacy shared-stem record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/raoult-law-and-vapour-pressure/) |
+| `chem-solutions-iitjee-2008-p1-boiling-point` | IIT-JEE 2008 P1 | Third-party legacy shared-stem record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/) |
+| `chem-solutions-iitjee-2008-p1-freezing-point` | IIT-JEE 2008 P1 | Third-party legacy shared-stem record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/) |
+| `chem-solutions-iitjee-2007-p1-freezing-point` | IIT-JEE 2007 P1 | Third-party legacy record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/) |
+| `chem-solutions-iitjee-2006-freezing-point` | IIT-JEE 2006 | Third-party legacy record; answer recomputed | [Source](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/) |
+
+### Topic discovery and coverage
+
+- [Raoult's law and vapour pressure](https://www.molsynapse.com/pyq/jee-advanced/solutions/raoult-law-and-vapour-pressure/): 2026 (two linked questions), 2020, 2018 and the 2008 shared passage.
+- [Ideal and non-ideal solutions](https://www.molsynapse.com/pyq/jee-advanced/solutions/ideal-and-non-ideal-solutions-azeotropes/): 2017, 2016 and 2013.
+- [Colligative properties](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/): 2021 (two linked questions), 2019, 2017, 2012 and 2008 (two linked questions).
+- [van't Hoff factor and abnormal molar mass](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/): 2026, 2018, 2015, 2014, 2011, 2007 and 2006.
+- [Henry's law and gas solubility](https://www.molsynapse.com/pyq/jee-advanced/solutions/henry-law-and-gas-solubility/): 2009.
+- [Osmotic pressure](https://www.molsynapse.com/pyq/jee-advanced/solutions/osmotic-pressure/): 2025 and 2023.
+
+**Focused validation:** 28 unique Quiz IDs; 17 official-paper + 3 third-party JEE Advanced + 8 legacy IIT-JEE; 18 exact-match numeric fields and 10 four-option MCQs; all 10 MCQs have keyed answer(s); every question has a visible worked explanation and source record; zero disclosure wrappers; zero original-practice/sample fillers; one final QuizResults. Native quiz scoring is correctness-only and does not simulate historical year-specific partial/negative marking.
+
+
 ## Verified PYQ locators
 
 - **JEE Main 2026, 6 April, Shift 1, Chemistry Q56:** relative lowering of vapour pressure; the official final key gives 80% of the pure solvent vapour pressure. [Question locator](https://www.lumineet.com/past-papers/jee-main/2026/apr-06-shift-1/q56).
