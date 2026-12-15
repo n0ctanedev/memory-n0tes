@@ -105,7 +105,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Fix the newly exposed MDX parser error in `maths/applications-of-derivatives/jee-advanced.mdx:293:9`, preserving the original question, numerical value and response type. CI run 49467982695 confirms the Probability Advanced `:68:12` stop is fixed.
+**Current checkpoint:** P6 — Rerun the full PR-head workflow after the AOD JEE Advanced `:293:9` fix. Record the next parser stop and the current Mermaid, content-check and production-build results before beginning another fix.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -946,7 +946,7 @@ Each page passed its per-page quota, unique-ID check, no-disclosure check and si
 - [x] Rerun the full PR-head workflow after the Integrals JEE Main `:560:8` fix and record the next parser error and validation counts. — Run 49467601097 on head 7c79c99: Mermaid passed; 424 legacy KaTeX delimiter/raw-TeX diagnostics remain across 16 documents; production build passed both Integrals parser stops and next failed at `maths/probability/jee-advanced.mdx:68:12` (`Expected , or ) but found Identifier`).
 - [x] Fix the newly exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`. Replaced the three legacy display-math blocks in JEE Advanced 2025 Paper 2 Q11 with MDX-safe single-dollar expressions. Preserved Bayes' theorem, both defect-probability equations, the final value `0.30` and the numerical Quiz input `[[0.3]]`.
 - [x] Rerun the full PR-head workflow after the Probability Advanced `:68:12` fix and record the next parser stop and validation counts. — Run 49467982695 on head 7279f8c: Mermaid passed; 421 legacy KaTeX delimiter/raw-TeX diagnostics remain across 16 files; production build passed Probability Advanced `:68:12` and next failed at `maths/applications-of-derivatives/jee-advanced.mdx:293:9` (`Invalid characters after number`).
-- [ ] Fix the newly exposed MDX parser error in `maths/applications-of-derivatives/jee-advanced.mdx:293:9`, preserving the original question, numerical value and response type.
+- [x] Fix the newly exposed MDX parser error in `maths/applications-of-derivatives/jee-advanced.mdx:293:9`. Converted all legacy inline/display math in JEE Advanced 2021 Paper 2 Q10 to MDX-safe single-dollar expressions. Preserved the domain, polynomial, derivative sign analysis, extremum counts, result `6` and exact numerical Quiz input `[[6]]`.
 - [ ] Resolve remaining KaTeX lint diagnostics one document at a time, retaining each formula's mathematics and formatting it with supported aligned/gathered/cases/matrix environments.
 - [ ] Re-run production build after each build-blocking MDX fix; verify navigation, chapter links, SVG assets and Mermaid checks on the final head.
 - [ ] Confirm all CI jobs pass before marking P6 complete.
