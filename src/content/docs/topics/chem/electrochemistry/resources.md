@@ -58,6 +58,36 @@ All 30 are probable questions, not annual-paper PYQs. The official CHSE Chemistr
 
 **Out-of-syllabus items removed:** primary/secondary batteries, lead accumulator, fuel cells, corrosion and galvanisation. These appear in the older 2023–24 syllabus/question bank but are not in the current BFC-PCMB Rationalised 2024 Electrochemistry unit.
 
+## General MCQ — quality, source and syllabus audit
+
+**Final bank:** 30 unique native Starlight Quiz MCQs. All are independently authored practice questions and **0 are represented as PYQs**. Every question has four options, one keyed answer and a worked post-submission explanation. The bank retains the original 25 Quiz IDs and adds five multi-step applications (Q26–Q30).
+
+### Scope split
+
+| Page questions | Scope | Content |
+|---|---|---|
+| Q01–Q21 | CHSE BFC-PCMB Rationalised 2024 core | Redox, cells, electrode potentials, EMF, Nernst equation, Gibbs-energy relation, conductance, molar conductivity, Kohlrausch's law, electrolysis and Faraday's laws. |
+| Q22–Q24 | Entrance extension · NEET UG 2026 / JEE Advanced 2026 | Primary dry cell, lead accumulator and hydrogen–oxygen fuel cell. Not current CHSE Board-core requirements. |
+| Q25 | Entrance extension · JEE Advanced 2026 | Electrochemical corrosion of iron; not current CHSE Board core. |
+| Q26–Q30 | CHSE-core synthesis practice | Concentration cell, non-standard Daniell-cell EMF, conductivity-to-molar-conductivity calculation, Faraday deposition with current efficiency, and Kohlrausch limiting conductivity of a weak acid. |
+
+### Source basis
+
+- **Core theory and concept checking:** [NCERT Class XII Chemistry — Electrochemistry](https://ncert.nic.in/textbook.php), the [CHSE BFC-PCMB Rationalised 2024 syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf), and [CHSE Chemistry Question Bank 2023, Unit II](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf). These references inform the concepts and standard methods; MCQ stems and distractors are independently authored, not copied from past papers.
+- **Entrance extensions Q22–Q24:** the [NMC/NEET UG 2026 syllabus](https://nmc.org.in/whats-new/download/920) includes dry cell, lead accumulator and fuel cells in Unit 7. The [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=70) includes primary/secondary batteries and fuel cells.
+- **Entrance extension Q25:** corrosion is explicitly listed in the JEE Advanced 2026 Electrochemistry syllabus, but is outside the CHSE BFC-PCMB Rationalised 2024 Board core and NEET UG 2026 Unit 7 list.
+- **New numerical checks Q26–Q30:** each result was independently recalculated from the supplied data. Values are original practice data, not official-paper values.
+
+### Coverage and quality decisions
+
+- Q01–Q06 establish redox, electrode roles, galvanic polarity, Daniell-cell electron flow, salt bridge and standard-potential reference.
+- Q07–Q12 cover standard EMF, spontaneity, standard cell calculation, Nernst, Gibbs-energy sign and the equilibrium-constant relation.
+- Q13–Q19 cover conductance, cell constant, molar conductivity, dilution trends, weak-electrolyte dissociation and Kohlrausch's law.
+- Q20–Q21 introduce Faraday's constant and electron stoichiometry in copper deposition.
+- Q22–Q25 remain in a separate entrance-extension section and are not described as CHSE Board requirements.
+- Q26–Q30 add a harder multi-step tail instead of simple recall or number-swapped items. They integrate Nernst with concentration cells, non-standard EMF, conductance and molar-conductivity units, current efficiency with Faraday's law, and ionic additivity with Kohlrausch's law.
+- All 30 stems have four options, one keyed answer and a worked explanation. There are no PYQ claims, collapsed answer wrappers, custom scoring components or duplicate quiz interfaces.
+
 ## Entrance-exam syllabi and question papers
 
 - [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Electrochemistry unit, including cells, standard potentials, Nernst, Gibbs-energy relation, conductivity, Kohlrausch's law, electrolysis and batteries.

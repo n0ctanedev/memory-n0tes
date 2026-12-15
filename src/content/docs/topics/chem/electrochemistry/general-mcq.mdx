@@ -1,6 +1,6 @@
 ---
 title: "Electrochemistry — General MCQ"
-description: "Electrochemistry interactive practice questions with worked explanations."
+description: "Thirty progressive Electrochemistry MCQs covering the CHSE core and clearly labelled entrance extensions."
 sidebar:
   label: "General MCQ"
   order: 3
@@ -10,7 +10,7 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrochemistry — General MCQ
 
-25 distinct questions · concepts, cell calculations, conductance and electrolysis. These are original practice questions, not PYQs.
+30 distinct questions · all independently authored practice, not PYQs. Questions 01–21 and 26–30 cover the current CHSE core. Questions 22–25 are separately labelled NEET UG 2026 / JEE Advanced 2026 extensions and are not CHSE Board requirements.
 
 ## A · Redox and cell fundamentals
 
@@ -303,7 +303,7 @@ Kohlrausch's law states that at infinite dilution:
 At infinite dilution, ionic contributions are independent and add according to stoichiometric coefficients.
 </Quiz>
 
-## D · Electrolysis and applications
+## D · Electrolysis and Faraday's laws — CHSE core
 
 <Quiz id="chem-electrochem-general-20" title="Faraday constant" autoNumber={true} autoSubmit={true}>
 **Practice · not a PYQ.**
@@ -335,8 +335,12 @@ How many moles of electrons are required to deposit 1 mol of copper from Cu²⁺
 The cathode reaction is $\ce{Cu^{2+}+2e- -> Cu}$, so 2 mol electrons are needed per mole of copper.
 </Quiz>
 
+## E · Named cells and corrosion — entrance extensions, not CHSE Board core
+
+Questions 22–24 are included for NEET UG 2026 and JEE Advanced 2026. Question 25 (corrosion) is included as a JEE Advanced 2026 extension. They are not part of CHSE BFC-PCMB Rationalised 2024 Electrochemistry.
+
 <Quiz id="chem-electrochem-general-22" title="Primary cell" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+**Entrance extension · NEET UG 2026 / JEE Advanced 2026 · not CHSE Board core · not a PYQ.**
 
 Which is a primary cell?
 
@@ -351,7 +355,7 @@ The Leclanché dry cell is a primary cell and is not designed for normal recharg
 </Quiz>
 
 <Quiz id="chem-electrochem-general-23" title="Lead accumulator" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+**Entrance extension · NEET UG 2026 / JEE Advanced 2026 · not CHSE Board core · not a PYQ.**
 
 During discharge of a lead accumulator, the product formed at both plates is:
 
@@ -366,7 +370,7 @@ Both lead and lead dioxide plates are converted to lead sulfate during discharge
 </Quiz>
 
 <Quiz id="chem-electrochem-general-24" title="Fuel cell product" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+**Entrance extension · NEET UG 2026 / JEE Advanced 2026 · not CHSE Board core · not a PYQ.**
 
 The overall product of a hydrogen–oxygen fuel cell is:
 
@@ -381,7 +385,7 @@ Hydrogen and oxygen combine overall to form water, releasing electrical energy.
 </Quiz>
 
 <Quiz id="chem-electrochem-general-25" title="Corrosion" autoNumber={true} autoSubmit={true}>
-**Practice · not a PYQ.**
+**Entrance extension · JEE Advanced 2026 · not CHSE Board core · not a PYQ.**
 
 In the electrochemical rusting of iron, the anodic process is:
 
@@ -393,6 +397,134 @@ In the electrochemical rusting of iron, the anodic process is:
 ---
 
 Iron dissolves at anodic regions: $\ce{Fe -> Fe^{2+}+2e-}$. Oxygen reduction occurs at cathodic regions.
+</Quiz>
+
+## F · Multi-step CHSE-core applications
+
+<Quiz id="chem-electrochem-general-26" title="Silver concentration cell" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · CHSE core · not a PYQ.**
+
+At 298 K, a concentration cell is represented as $\ce{Ag(s)|Ag+(0.01 M)||Ag+(1.0 M)|Ag(s)}$. What are its EMF and anode location?
+
+- [ ] $0.0591$ V; right electrode
+- [x] $0.1182$ V; left electrode
+- [ ] $0.1182$ V; right electrode
+- [ ] $0$ V; neither electrode
+
+---
+
+For the cell reaction, $Q=[\ce{Ag+}]_{\mathrm{left}}/[\ce{Ag+}]_{\mathrm{right}}=0.01/1.0=0.01$. Since $E^\circ_{\mathrm{cell}}=0$ and $n=1$,
+
+$
+E=-0.0591\log(0.01)=\boxed{0.1182\ \mathrm V}.
+$
+
+Oxidation occurs in the dilute half-cell to increase its ion concentration, so the left electrode is the anode.
+</Quiz>
+
+<Quiz id="chem-electrochem-general-27" title="Daniell cell under non-standard conditions" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · CHSE core · not a PYQ.**
+
+For the cell $\ce{Zn(s)|Zn^{2+}(0.10 M)||Cu^{2+}(0.010 M)|Cu(s)}$, take $E^\circ_{\mathrm{cell}}=1.10$ V. What is its EMF at 298 K?
+
+- [ ] $1.1296$ V
+- [x] $1.0705$ V
+- [ ] $1.1000$ V
+- [ ] $1.0410$ V
+
+---
+
+The reaction quotient is $Q=[\ce{Zn^{2+}}]/[\ce{Cu^{2+}}]=0.10/0.010=10$. For $n=2$,
+
+$
+E=1.10-\frac{0.0591}{2}\log 10
+=1.07045\ \mathrm V.
+$
+
+To four significant figures, $E=\boxed{1.0705\ \mathrm V}$.
+</Quiz>
+
+<Quiz id="chem-electrochem-general-28" title="Conductance to molar conductivity" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · CHSE core · not a PYQ.**
+
+A conductivity cell has a cell constant of $0.50\ \mathrm{cm^{-1}}$. Its measured conductance is $2.00\times10^{-3}$ S for an electrolyte solution of concentration $5.00\times10^{-3}\ \mathrm{mol\,L^{-1}}$. What is the molar conductivity?
+
+- [ ] $20\ \mathrm{S\,cm^2\,mol^{-1}}$
+- [ ] $100\ \mathrm{S\,cm^2\,mol^{-1}}$
+- [x] $200\ \mathrm{S\,cm^2\,mol^{-1}}$
+- [ ] $400\ \mathrm{S\,cm^2\,mol^{-1}}$
+
+---
+
+Conductivity is conductance multiplied by the cell constant:
+
+$
+\kappa=G\times\text{cell constant}
+=(2.00\times10^{-3})(0.50)
+=1.00\times10^{-3}\ \mathrm{S\,cm^{-1}}.
+$
+
+Then
+
+$
+\Lambda_m=\frac{1000\kappa}{c}
+=\frac{1000(1.00\times10^{-3})}{5.00\times10^{-3}}
+=\boxed{200\ \mathrm{S\,cm^2\,mol^{-1}}}.
+$
+</Quiz>
+
+<Quiz id="chem-electrochem-general-29" title="Copper deposition with current efficiency" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · CHSE core · not a PYQ.**
+
+A current of $1.50$ A is passed through $\ce{CuSO4(aq)}$ for 32.0 min. The current efficiency is 80.0%. What mass of copper is deposited? Take $M_{\ce{Cu}}=63.5\ \mathrm{g\,mol^{-1}}$ and $F=96500\ \mathrm{C\,mol^{-1}}$.
+
+- [ ] $0.606$ g
+- [ ] $0.947$ g
+- [x] $0.758$ g
+- [ ] $1.184$ g
+
+---
+
+The charge passed is $Q=It=1.50(32.0\times60)=2880$ C. Copper deposition requires two electrons per Cu atom:
+
+$
+m_{\mathrm{theoretical}}
+=\frac{MIt}{2F}
+=\frac{63.5(2880)}{2(96500)}
+=0.9476\ \mathrm g.
+$
+
+At 80.0% current efficiency,
+
+$
+m=0.800(0.9476)=\boxed{0.758\ \mathrm g}.
+$
+</Quiz>
+
+<Quiz id="chem-electrochem-general-30" title="Kohlrausch law for a weak acid" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · CHSE core · not a PYQ.**
+
+At 298 K, the limiting molar conductivities of HCl, sodium acetate and NaCl are $426.0$, $91.0$ and $126.4\ \mathrm{S\,cm^2\,mol^{-1}}$, respectively. Use Kohlrausch's law to calculate $\Lambda_m^\circ$ for acetic acid.
+
+- [ ] $354.6\ \mathrm{S\,cm^2\,mol^{-1}}$
+- [ ] $365.4\ \mathrm{S\,cm^2\,mol^{-1}}$
+- [x] $390.6\ \mathrm{S\,cm^2\,mol^{-1}}$
+- [ ] $643.4\ \mathrm{S\,cm^2\,mol^{-1}}$
+
+---
+
+Using independent ionic contributions,
+
+$
+\begin{aligned}
+\Lambda_m^\circ(\ce{CH3COOH})
+&=\Lambda_m^\circ(\ce{HCl})
++\Lambda_m^\circ(\ce{CH3COONa})
+-\Lambda_m^\circ(\ce{NaCl})\\
+&=426.0+91.0-126.4\\
+&=\boxed{390.6\ \mathrm{S\,cm^2\,mol^{-1}}}.
+\end{aligned}
+$
 </Quiz>
 
 <QuizResults />
