@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Syllabus validation / CHSE, JEE and NEET classifications. Chapter representation is audited and committed; continue with examination-classification presence and consistency.
+**Current checkpoint:** P6 — Syllabus validation / weightage source and status. Chapter representation and examination classifications are audited; next verify official versus unavailable/estimated chapter weightage.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -679,7 +679,7 @@ Update validators and tests where required to enforce these standards.
 ## Syllabus validation
 
 - [x] All relevant Class 12 chapters are represented. — Audited the detailed root syllabus maps: 12 Mathematics, 11 CHSE-rationalised Physics, 10 Chemistry and 13 Biology chapters (46 CHSE chapters), plus 2 separately classified JEE Main/NEET Physics-only units. Confirmed all 10 existing chapter overview links resolve; chapters without overview pages remain plain-text syllabus entries.
-- CHSE, JEE, and NEET classifications are present.
+- [x] CHSE, JEE, and NEET classifications are present. — Audited all four chapter maps: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology rows. Each row contains a CHSE status and separate JEE/NEET status, including explicit Not included/Not applicable classifications for Mathematics in NEET and Biology in JEE; Physics entrance-only units are separately identified.
 - Weightage is sourced or explicitly identified as unavailable/estimated.
 - Official and estimated weightage are distinguished.
 - Chapter links resolve wherever overview pages exist.
