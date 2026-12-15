@@ -17,7 +17,46 @@ sidebar:
 - [Sikhya Jyoti CHSE question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for annual papers and question-paper notices.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — Chapter 2, Electrochemistry; theory, worked examples and standard derivations.
 
-The Boards Questions page contains 30 independently worded **Probable** questions. Their older CHSE question-bank/workbook source basis must be filtered against BFC-PCMB Rationalised 2024 before any item is counted as a current-syllabus Board question. Named batteries, fuel cells and corrosion from the 2023–24 syllabus are historical/practice enrichment, not current Board core.
+The Boards Questions page contains 30 independently worded **Probable** questions, all filtered against the latest published BFC-PCMB Rationalised 2024 Board core. It contains 0 verified annual-paper PYQs: annual-paper previews found during this pass did not expose enough complete pages to match Electrochemistry question identity. The official 2023 Question Bank and 2022 Government workbook are question-bank/practice sources, not annual examination papers. Batteries, fuel cells and corrosion from older syllabus versions are excluded.
+
+## CHSE Board question source map — Electrochemistry
+
+All 30 are probable questions, not annual-paper PYQs. The official CHSE Chemistry Question Bank 2023 is Unit II, Electrochemistry: its one-mark set is on PDF page 5 and its two/three-mark set is on PDF page 6. The current syllabus filter is the BFC-PCMB Rationalised 2024 document linked above.
+
+| Page item | Source basis | Exact source locator |
+|---|---|---|
+| Q01 | NCERT Class XII Chemistry, Electrochemistry | Redox reactions and oxidation/reduction |
+| Q02 | NCERT Class XII Chemistry, Electrochemistry | Galvanic and electrolytic cells |
+| Q03 | NCERT Class XII Chemistry, Electrochemistry | Daniell cell, notation and overall reaction |
+| Q04 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q1 — salt bridge |
+| Q05 | NCERT Class XII Chemistry, Electrochemistry | Daniell-cell electron flow |
+| Q06 | NCERT Class XII Chemistry, Electrochemistry | Standard electrode potential and SHE |
+| Q07 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q14 — Zn/Cu cell EMF |
+| Q08 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q2 — galvanic/electrolytic $\Delta G$ |
+| Q09 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q9 — Nernst equation |
+| Q10 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q11 — $\Delta G=-nFE_{\mathrm{cell}}$ |
+| Q11 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q11 — standard EMF from $\Delta G^\circ$ |
+| Q12 | NCERT Class XII Chemistry, Electrochemistry | Nernst equation for a single electrode |
+| Q13 | NCERT Class XII Chemistry, Electrochemistry | Nernst equation numerical application |
+| Q14 | NCERT Class XII Chemistry, Electrochemistry | Electrode potential as an intensive property |
+| Q15 | CHSE Chemistry Question Bank 2023 + NCERT | Unit II, one-mark Q9 — conductivity expression |
+| Q16 | CHSE Chemistry Question Bank 2023 + NCERT | Unit II, one-mark Q1 and Q9 — cell constant and conductivity |
+| Q17 | CHSE Chemistry Question Bank 2023 + NCERT | Unit II, one-mark Q4 — SI unit of molar conductivity |
+| Q18 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q10 — weak-electrolyte molar conductivity |
+| Q19 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q19 — limiting molar conductivity of $\ce{NH4OH}$ |
+| Q20 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q6 — degree of dissociation and molar conductivity |
+| Q21 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q17 — Faraday's laws |
+| Q22 | NCERT Class XII Chemistry, Electrochemistry | Faraday's first law and copper-deposition numerical |
+| Q23 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q2 — charge for $\ce{Al^{3+}->Al}$ |
+| Q24 | NCERT Class XII Chemistry, Electrochemistry | Faraday's second law |
+| Q25 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q4 — electrochemical series |
+| Q26 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q3 — $\ce{ZnSO4}$ in a copper container |
+| Q27 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q8 — zinc/copper with dilute acid |
+| Q28 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q9 — Mg/Ag Nernst equation |
+| Q29 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q12 — Ni/Ag EMF numerical |
+| Q30 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q13 — electron count from current and time |
+
+**Out-of-syllabus items removed:** primary/secondary batteries, lead accumulator, fuel cells, corrosion and galvanisation. These appear in the older 2023–24 syllabus/question bank but are not in the current BFC-PCMB Rationalised 2024 Electrochemistry unit.
 
 ## Entrance-exam syllabi and question papers
 
