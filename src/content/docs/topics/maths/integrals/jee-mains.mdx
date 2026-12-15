@@ -582,35 +582,39 @@ $\int_0^{\pi/2}\frac{\pi^2}{f(t)}\,dt=\int_0^{\pi/2}\sin t\,dt=\boxed{1}$.
 **Verified PYQ · Fractional-power substitution · Numerical Value**
 
 If
-\[
-\begin{aligned}
-525\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx
-&=n\sqrt2-64,
-\end{aligned}
-\]
-find \(n\).
+
+$
+525\int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx=n\sqrt2-64
+$
+
+find $n$.
 
 Enter the exact integer: [[176]]
 
 ---
 
-Put \(u=\cos^{5/2}x\). Then
-\[
+Put $u=\cos^{5/2}x$. Then
+
+$
 du=-\frac52\cos^{3/2}x\sin x\,dx
-\]
+$
+
 and
-\[
+
+$
 \begin{aligned}
 \int_0^{\pi/2}\sin2x\cos^{11/2}x\sqrt{1+\cos^{5/2}x}\,dx
 &=\frac45\int_0^1u^2\sqrt{1+u}\,du\\
 &=\frac45\cdot\frac{44\sqrt2-16}{105}\\
 &=\frac{176\sqrt2-64}{525}.
 \end{aligned}
-\]
-Multiplying by \(525\) gives \(176\sqrt2-64\), hence
-\[
+$
+
+Multiplying by $525$ gives $176\sqrt2-64$, hence
+
+$
 \boxed{n=176}.
-\]
+$
 </Quiz>
 
 <Quiz id="math-int-main-pyq-2024-apr04-s1-q25" title="JEE Main 2024 · 04 April · Shift 1 · Q25">
