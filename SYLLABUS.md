@@ -27,6 +27,19 @@
 
 ## 2. Examination totals and official weightage
 
+### Weightage source/status audit — 15 December 2026
+
+- **CHSE Mathematics:** official unit-wise marks only; no individual chapter marks are published within a unit.
+- **CHSE Physics:** official combined-unit group marks only; no individual chapter marks are published.
+- **CHSE Chemistry:** official chapter-wise theory marks are published in the cited CHSE rationalised syllabus.
+- **CHSE Biology:** official Botany/Zoology unit marks are published; individual chapter marks within a unit are not published.
+- **JEE Main 2027:** the official syllabus and information bulletin do not specify chapter-wise marks.
+- **JEE Advanced:** the latest published 2026 brochure does not specify chapter-wise marks; 2027 is not yet published.
+- **NEET UG 2026:** the official syllabus and information bulletin do not specify chapter-wise marks.
+- **Estimated weightage:** no coaching-site estimates or historic-frequency estimates are included in this authoritative map. Where an authority does not publish chapter-level weightage, the status is stated as **Not officially specified** instead of inserting an estimate.
+
+
+
 ### CHSE Odisha Class XII
 
 | Subject | Theory marks | Practical / internal assessment | Published weightage granularity |
