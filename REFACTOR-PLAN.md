@@ -105,7 +105,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Fix the newly exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`, preserving the original Bayes equation, question and numerical response. CI run 49467601097 confirms both Integrals JEE Main parser stops are fixed.
+**Current checkpoint:** P6 — Rerun the full PR-head workflow after the Probability Advanced `:68:12` fix. Record the next exposed production-build parser stop, current KaTeX/content-check count and Mermaid/type results before selecting another implementation item.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -944,7 +944,7 @@ Each page passed its per-page quota, unique-ID check, no-disclosure check and si
 - [x] Rerun the full PR-head workflow after the Integrals JEE Main `:271:8` fix and record the newly exposed diagnostics. — Run 49467228738 on head 2985272: Mermaid validation passed; content checks failed on 432 legacy KaTeX delimiter/raw-TeX diagnostics across 16 documents; production build passed `integrals/jee-mains.mdx:271:8` and next failed at `integrals/jee-mains.mdx:560:8` (`Unexpected character after '<'`).
 - [x] Fix the newly exposed MDX parser error in `maths/integrals/jee-mains.mdx:560:8`. Converted the inline interval, integral definitions and King-property derivation in JEE Main 2024 05 April Shift 2 Q25 from legacy `\(...\)`/`\[...\]` to MDX-safe single-dollar math. Preserved the parameter range, integrals, symmetry calculation, exact result `1` and numerical Quiz response.
 - [x] Rerun the full PR-head workflow after the Integrals JEE Main `:560:8` fix and record the next parser error and validation counts. — Run 49467601097 on head 7c79c99: Mermaid passed; 424 legacy KaTeX delimiter/raw-TeX diagnostics remain across 16 documents; production build passed both Integrals parser stops and next failed at `maths/probability/jee-advanced.mdx:68:12` (`Expected , or ) but found Identifier`).
-- [ ] Fix the newly exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`, preserving the original Bayes equation, question and numerical response.
+- [x] Fix the newly exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`. Replaced the three legacy display-math blocks in JEE Advanced 2025 Paper 2 Q11 with MDX-safe single-dollar expressions. Preserved Bayes' theorem, both defect-probability equations, the final value `0.30` and the numerical Quiz input `[[0.3]]`.
 - [ ] Resolve remaining KaTeX lint diagnostics one document at a time, retaining each formula's mathematics and formatting it with supported aligned/gathered/cases/matrix environments.
 - [ ] Re-run production build after each build-blocking MDX fix; verify navigation, chapter links, SVG assets and Mermaid checks on the final head.
 - [ ] Confirm all CI jobs pass before marking P6 complete.
