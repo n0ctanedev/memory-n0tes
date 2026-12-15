@@ -33,7 +33,7 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 
 ### NEET bank source-status ledger
 
-- **24 adapted PYQ paper records; 0 original filler; 0 publisher-sample items.** Selected years: NEET UG 2026 Re-Examination, 2025, 2024 (including the 1,563-candidate re-examination), 2023 (including Manipur), 2022, 2021, 2020 and 2017.
+- **30 adapted PYQ paper records; 0 original filler; 0 publisher-sample items.** Selected years: NEET UG 2026 Re-Examination, 2025, 2024 (including the 1,563-candidate re-examination), 2023 (including Manipur), 2022, 2021, 2020, 2019, 2018, 2017 and 2015.
 - These are **secondary-source paper-record adaptations**, not official-paper-verified PYQs. The archive record provides the stated exam/year/session and, in some cases, a question number. Where the original booklet question number was not established, the page explicitly calls it an *archive record* rather than implying that the archive's sequence number is the official booklet number.
 - The question wording and option order have been paraphrased/reconstructed for a compact native Quiz format; these are not verbatim paper reproductions. The answer explanations were checked against the chapter concepts and compared with the answer reports on the independent chapter-wise archives.
 - The NTA 2026 final answer-key PDF is directly linked above, but the precise booklet code/order for each selected question has not been independently matched. No question in this set is therefore represented as directly authenticated against an original official NTA question-paper booklet and its exact matching key.
@@ -80,3 +80,6 @@ The General MCQ bank now contains 30 unique original practice questions and 0 PY
 - Q30 combines the fetal-ejection positive-feedback loop with prolactin-mediated milk synthesis and oxytocin-mediated milk ejection.
 
 Source basis remains the NCERT Class XII Biology Human Reproduction chapter and the CHSE Class XII Unit VI Reproduction syllabus listed above. The new items are independently authored synthesis practice, not copied questions or PYQs. Validation: 30 unique Quiz IDs, four options and one keyed answer per item, worked explanation for every item, one QuizResults, no disclosure wrappers.
+
+- **Older-year expansion:** added six secondary paper records from NEET 2019 Q96, NEET 2018 Q132/Q138/Q148 and NEET 2015 follicular-structure/parturition items. Their answers were independently checked against NCERT concepts; these remain secondary-source adaptations, not official-booklet-verified questions.
+- **2027 syllabus status:** as of 15 December 2026, no official NEET UG 2027 syllabus has been published; the 2026 Unit 6 syllabus is the latest published scope and is used provisionally.
