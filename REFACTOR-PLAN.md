@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Question banks / native Quiz structure. Notes and Formula Sheets are audited: all 10 chapter Notes and 9 existing Formula Sheets have clear scope placement; root indexes list only the 9 generated sheets. Next audit that all entrance-bank questions use native Quiz blocks, no disclosure wrappers remain, quotas count Quiz blocks only, and each page has the required QuizResults.
+**Current checkpoint:** P6 — Project-wide validation / content-audit error. The native Quiz audit is complete: all 34 interactive banks pass quotas, unique IDs, no-disclosure rules and one QuizResults each (1,114 Quiz blocks total). Latest CI run [49444501072](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49444501072) still fails on the worked-example result in `maths/probability/index.mdx` remaining boxed, plus an MDX parse error in `chem/chemical-kinetics/jee-advanced.mdx:70:71`. Fix the first content-audit error as the next one-file checkpoint; keep the independent build error as the following checkpoint. The Mathematics Applications of Derivatives Board-source blocker remains documented and unchanged.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -696,11 +696,23 @@ Update validators and tests where required to enforce these standards.
 
 ## Question banks
 
-- Every question uses native Quiz.
-- No details element is used for a question, answer, or explanation.
-- Entrance quotas count Quiz blocks only.
-- Existing quotas and QuizResults requirements remain satisfied.
-- Syllabus relevance and provenance are preserved.
+- [x] Every interactive-bank question uses native Quiz. — Repository-wide audit of all 34 interactive pages: 10 General MCQ, 9 JEE Main, 9 JEE Advanced and 6 NEET pages; 1,114 native Quiz blocks total. Board written-response pages remain intentionally outside this rule.
+- [x] No details element is used for a question, answer, or explanation. — All 34 interactive pages contain zero \`<details>\`, \`<summary>\` or closing disclosure tags. No legacy collapsed question blocks remain.
+- [x] Entrance quotas count Quiz blocks only. — All 10 General MCQ pages meet the 25-Quiz minimum; all 24 entrance-exam pages meet the 20-Quiz minimum. Counts are native Quiz-block counts, not hidden stems or subparts.
+- [x] Existing quotas and QuizResults requirements remain satisfied. — All 34 pages have unique Quiz IDs within the page and exactly one final \`QuizResults\`. Choice items retain keyed options and visible post-submission explanations; numerical items use exact-response Quiz fields where the source response is supported.
+- [x] Syllabus relevance and provenance are preserved. — Cross-checked the structural audit against the P5 one-file question-bank checkpoints and their chapter \`resources.md\` records. Source tiers, official/secondary distinctions, exam-session boundaries, exclusions and response-type adaptations remain documented; no secondary paper record was upgraded to official-paper-verified during this pass.
+
+**P6 question-bank audit totals (snapshot: 15 December 2026, branch head \`4207ce9\`):**
+
+| Bank type | Pages | Minimum per page | Native Quiz blocks |
+|---|---:|---:|---:|
+| General MCQ | 10 | 25 | 278 |
+| JEE Main | 9 | 20 | 293 |
+| JEE Advanced | 9 | 20 | 265 |
+| NEET | 6 | 20 | 278 |
+| **Total** | **34** | — | **1,114** |
+
+Each page passed its per-page quota, unique-ID check, no-disclosure check and single-final-QuizResults check. The Human Reproduction General MCQ uses the supported visible explanation-after-options layout; it does not require a \`---\` separator for choice questions.
 
 ## Biology
 
