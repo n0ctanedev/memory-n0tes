@@ -58,35 +58,47 @@ All 30 are probable questions, not annual-paper PYQs. The official CHSE Chemistr
 
 **Out-of-syllabus items removed:** primary/secondary batteries, lead accumulator, fuel cells, corrosion and galvanisation. These appear in the older 2023–24 syllabus/question bank but are not in the current BFC-PCMB Rationalised 2024 Electrochemistry unit.
 
-## General MCQ — quality, source and syllabus audit
+## General MCQ — research and provenance audit
 
-**Final bank:** 30 unique native Starlight Quiz MCQs. All are independently authored practice questions and **0 are represented as PYQs**. Every question has four options, one keyed answer and a worked post-submission explanation. The bank retains the original 25 Quiz IDs and adds five multi-step applications (Q26–Q30).
+**Selection:** 25 distinct sourced Electrochemistry MCQs: **4 official-paper-verified JEE Advanced PYQs**, **20 third-party paper records**, and **1 adapted PYQ whose underlying source tier is third-party**. Counts: 4 official-paper-verified, 20 third-party unadapted, 1 adapted third-party, 0 publisher/sample, 0 original practice. Every question has a worked explanation and source locator. Multiple-correct items retain their original multi-select response format.
 
-### Scope split
+### Source-tier decisions
 
-| Page questions | Scope | Content |
-|---|---|---|
-| Q01–Q21 | CHSE BFC-PCMB Rationalised 2024 core | Redox, cells, electrode potentials, EMF, Nernst equation, Gibbs-energy relation, conductance, molar conductivity, Kohlrausch's law, electrolysis and Faraday's laws. |
-| Q22–Q24 | Entrance extension · NEET UG 2026 / JEE Advanced 2026 | Primary dry cell, lead accumulator and hydrogen–oxygen fuel cell. Not current CHSE Board-core requirements. |
-| Q25 | Entrance extension · JEE Advanced 2026 | Electrochemical corrosion of iron; not current CHSE Board core. |
-| Q26–Q30 | CHSE-core synthesis practice | Concentration cell, non-standard Daniell-cell EMF, conductivity-to-molar-conductivity calculation, Faraday deposition with current efficiency, and Kohlrausch limiting conductivity of a weak acid. |
+- JEE Advanced 2007 Paper 1 Q41, 2009 Paper 2 Q5, 2024 Paper 2 Q5 and 2026 Paper 2 Q1 link to original papers in the official [JEE Advanced archive](https://jeeadv.ac.in/archive.html); original papers and official solutions were inspected.
+- The five JEE Main 2026 items remain third-party transcriptions. For 08 April Shift 2 Q56 and 06 April Shift 1 Q58, the official [NTA JEE Main 2026 final key](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf) was consulted, but the question transcription does not identify a matching booklet code. Q58 is explicitly marked **Adapted PYQ** because its stem is paraphrased.
+- All 15 NEET items remain third-party transcriptions from the [Turron Electrochemistry archive](https://www.turron.in/neet/pyq/chemistry/electrochemistry). Turron reports NTA final-key answers for selected years (2021, 2022, 2023, 2023 Manipur, 2025 and 2026 Re-NEET); booklet-code mapping is not captured, so this is a secondary key report, not direct official-key authentication. The two 03 May 2026 first-sitting records (Q55/Q73) have no final NTA key in this source set; NTA later held a separate 21 June re-examination.
+- The official [NCERT Exemplar Class XII Chemistry PDF](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep503.pdf) was checked as a published-question-bank fallback. It was not used because the 25-question quota was filled with paper records. No publisher/sample fillers or original practice questions were needed.
 
-### Source basis
+| General MCQ ID | Paper record | Source tier | Source locator |
+|---|---|---|---|
+| chem-electrochem-general-jm-2026-04-08-s2-q56 | JEE Main 2026 · 8 April Shift 2 · Q56 | Third-party paper record | [Open source](https://paperyodha.com/pyq/jee-main/topics/chemistry/electrochemistry?year=2026) |
+| chem-electrochem-general-jm-2026-04-05-s2-q57 | JEE Main 2026 · 05 April · Shift 2 · Q57 | Third-party paper record | [Open source](https://www.molsynapse.com/pyq/jee-main/electrochemistry/) |
+| chem-electrochem-general-jm-2026-04-06-s2-redox | JEE Main 2026 · 06 April · Shift 2 · redox-cell principles | Third-party paper record | [Open source](https://www.molsynapse.com/pyq/jee-main/electrochemistry/) |
+| chem-electrochem-general-jm-2026-04-02-s1 | JEE Main 2026 · 02 April · Shift 1 | Third-party paper record | [Open source](https://www.molsynapse.com/pyq/jee-main/electrochemistry/electrode-potential-and-cell-emf/) |
+| chem-electrochem-general-adv-2009-p2-q5 | JEE Advanced 2009 · Paper 2 · Q5 | Official-paper-verified | [Open source](https://jeeadv.ac.in/past_qps/2009_2.pdf) |
+| chem-electrochem-general-adv-2017-p2 | JEE Advanced 2017 · Paper 2 | Third-party paper record | [Open source](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/gibbs-energy-equilibrium-constant-and-emf/) |
+| chem-electrochem-general-neet-2026-re-q67 | NEET 2026 Re-NEET · Q67 · Fe³⁺/Fe²⁺ potential | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2023-manipur-q74 | NEET 2023 Manipur · Q74 · Cell potential | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2022-q85 | NEET 2022 · Q85 · Displacement feasibility | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-jm-2026-04-06-s1-q58 | JEE Main 2026 · 6 April Shift 1 · Q58 | Adapted PYQ (underlying third-party) | [Open source](https://paperyodha.com/pyq/jee-main/topics/chemistry/electrochemistry?year=2026) |
+| chem-electrochem-general-adv-2026-p2-q1 | JEE Advanced 2026 · Paper 2 · Q1 | Official-paper-verified | [Open source](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) |
+| chem-electrochem-general-neet-2026-re-q70 | NEET 2026 Re-NEET · Q70 · Limiting ionic conductivity | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2025-q69 | NEET 2025 · Q69 · Weak-acid dissociation | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2023-q52 | NEET 2023 · Q52 · Cell constant | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2021-q52 | NEET 2021 · Q52 · Kohlrausch’s law | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2021-q96 | NEET 2021 · Q96 · Acetic-acid dissociation constant | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-adv-2007-p1-q41 | JEE Advanced 2007 · Paper 1 · Q41 | Official-paper-verified | [Open source](https://jeeadv.ac.in/past_qps/2007_1.pdf) |
+| chem-electrochem-general-neet-2026-may-q73 | NEET 2026 · Q73 · Copper electrolysis | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2024-q65 | NEET 2024 · Q65 · Faraday-law matching | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2024-q99 | NEET 2024 · Q99 · Copper deposition | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2020-q137 | NEET 2020 · Q137 · Electrolysis of dilute sulphuric acid | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-adv-2024-p2-q5 | JEE Advanced 2024 · Paper 2 · Q5 | Official-paper-verified | [Open source](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) |
+| chem-electrochem-general-neet-2026-may-q55 | NEET 2026 · Q55 · Hydrogen half-cell EMF | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2023-q64 | NEET 2023 · Q64 · Gibbs energy and EMF | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
+| chem-electrochem-general-neet-2022-q51 | NEET 2022 · Q51 · Permanganate and oxygen evolution | Third-party paper record | [Open source](https://www.turron.in/neet/pyq/chemistry/electrochemistry) |
 
-- **Core theory and concept checking:** [NCERT Class XII Chemistry — Electrochemistry](https://ncert.nic.in/textbook.php), the [CHSE BFC-PCMB Rationalised 2024 syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf), and [CHSE Chemistry Question Bank 2023, Unit II](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf). These references inform the concepts and standard methods; MCQ stems and distractors are independently authored, not copied from past papers.
-- **Entrance extensions Q22–Q24:** the [NMC/NEET UG 2026 syllabus](https://nmc.org.in/whats-new/download/920) includes dry cell, lead accumulator and fuel cells in Unit 7. The [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=70) includes primary/secondary batteries and fuel cells.
-- **Entrance extension Q25:** corrosion is explicitly listed in the JEE Advanced 2026 Electrochemistry syllabus, but is outside the CHSE BFC-PCMB Rationalised 2024 Board core and NEET UG 2026 Unit 7 list.
-- **New numerical checks Q26–Q30:** each result was independently recalculated from the supplied data. Values are original practice data, not official-paper values.
+**Cross-bank overlap:** some records also appear in the dedicated JEE Main, JEE Advanced or NEET Electrochemistry banks. This is intentional: General MCQ is a curated cross-exam sampler, not a second exhaustive archive. There are no duplicate question records within this 25-question page.
 
-### Coverage and quality decisions
-
-- Q01–Q06 establish redox, electrode roles, galvanic polarity, Daniell-cell electron flow, salt bridge and standard-potential reference.
-- Q07–Q12 cover standard EMF, spontaneity, standard cell calculation, Nernst, Gibbs-energy sign and the equilibrium-constant relation.
-- Q13–Q19 cover conductance, cell constant, molar conductivity, dilution trends, weak-electrolyte dissociation and Kohlrausch's law.
-- Q20–Q21 introduce Faraday's constant and electron stoichiometry in copper deposition.
-- Q22–Q25 remain in a separate entrance-extension section and are not described as CHSE Board requirements.
-- Q26–Q30 add a harder multi-step tail instead of simple recall or number-swapped items. They integrate Nernst with concentration cells, non-standard EMF, conductance and molar-conductivity units, current efficiency with Faraday's law, and ionic additivity with Kohlrausch's law.
-- All 30 stems have four options, one keyed answer and a worked explanation. There are no PYQ claims, collapsed answer wrappers, custom scoring components or duplicate quiz interfaces.
 
 ## Entrance-exam syllabi and question papers
 
