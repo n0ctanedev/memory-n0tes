@@ -648,42 +648,53 @@ $
 <Quiz id="math-int-main-pyq-2023-apr13-morning-q32" title="JEE Main 2023 · 13 April · Morning Shift · Q32">
 **Third-party paper record · Numerical Value** ([question and worked record](https://jee.examarc.in/jee-main/q/let-for-x-in-mathbb-r-s-0-x-x-s-k-x-jee-main-2023-9fc3ad68))
 
-Let \(S_0(x)=x\) and, for \(k\ge1\), let
-\[
-S_k(x)=C_kx+k\int_0^xS_{k-1}(t)\,dt,
-\]
-where \(C_0=1\) and
-\[
+Let $S_0(x)=x$ and, for $k\ge1$, let
+
+$
+S_k(x)=C_kx+k\int_0^xS_{k-1}(t)\,dt.
+$
+
+where $C_0=1$ and
+
+$
 C_k=1-\int_0^1S_{k-1}(x)\,dx.
-\]
-Find \(S_2(3)+6C_3\).
+$
+
+Find $S_2(3)+6C_3$.
 
 Enter the exact integer: [[18]]
 
 ---
 
 First,
-\[
+
+$
 C_1=1-\int_0^1x\,dx=\frac12,
-\]
-so \(S_1(x)=\frac{x}{2}+\frac{x^2}{2}\). Then
-\[
+$
+
+so $S_1(x)=\frac{x}{2}+\frac{x^2}{2}$. Then
+
+$
 C_2=1-\int_0^1S_1(x)\,dx=\frac7{12}
-\]
+$
+
 and
-\[
+
+$
 S_2(x)=\frac{7x}{12}+\frac{x^2}{2}+\frac{x^3}{3}.
-\]
+$
+
 Hence
-\[
-C_3=1-\int_0^1S_2(x)\,dx
-=1-\left(\frac7{24}+\frac16+\frac1{12}\right)
-=\frac{11}{24},
-\]
-while \(S_2(3)=\frac{61}{4}\). Therefore
-\[
+
+$
+C_3=1-\int_0^1S_2(x)\,dx=1-\left(\frac7{24}+\frac16+\frac1{12}\right)=\frac{11}{24},
+$
+
+while $S_2(3)=\frac{61}{4}$. Therefore
+
+$
 \boxed{S_2(3)+6C_3=18}.
-\]
+$
 </Quiz>
 
 <Quiz id="math-int-main-pyq-2023-apr11-morning-q31" title="JEE Main 2023 · 11 April · Morning Shift · Q31">
