@@ -189,7 +189,7 @@ function checkReferenceFormulaNotes(data, label) {
   const workedExamples = [...data.matchAll(/^\*\*Worked (?:type|example)\b[^\n]*$/gm)];
   for (const example of workedExamples) {
     const rest = data.slice(example.index);
-    const nextHeading = rest.slice(1).search(/^##\s+/m);
+    const nextHeading = rest.slice(1).search(/^#{1,6}\s+/m);
     const section = nextHeading < 0 ? rest : rest.slice(0, nextHeading + 1);
     if (/\\boxed\s*\{/.test(section)) {
       errors.push(label + ": worked-example results must remain unboxed (" + example[0] + ")");
