@@ -68,3 +68,15 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 - **Q25–Q32:** male and female reproductive systems, spermatogenesis and oogenesis sequences, fertilisation/cleavage, blastocyst/implantation, placenta, parturition/lactation — CHSE long-answer topic families.
 - Mark-style tags are practice guidance only: 2-mark style for Q01–Q20, 3-mark style for Q21–Q24, and 5-mark style for Q25–Q32. No official marks are asserted for the independently worded probable questions.
 - Annual CHSE papers and matching official marking keys were not authenticated in this source pass. Accordingly, all 32 remain Probable; none is falsely labelled PYQ.
+
+## Human Reproduction General MCQ — content and answer audit
+
+The General MCQ bank now contains 30 unique original practice questions and 0 PYQs. The original 25 question IDs are preserved; five harder synthesis questions were appended:
+
+- Q26 integrates FSH/LH feedback with Sertoli- and Leydig-cell functions.
+- Q27 tests the secondary oocyte's haploid metaphase-II arrest and sperm-triggered meiosis-II completion.
+- Q28 links trophoblast hCG, corpus-luteum maintenance, progesterone and endometrial preservation.
+- Q29 distinguishes inner-cell-mass and trophoblast lineages at blastocyst/implantation.
+- Q30 combines the fetal-ejection positive-feedback loop with prolactin-mediated milk synthesis and oxytocin-mediated milk ejection.
+
+Source basis remains the NCERT Class XII Biology Human Reproduction chapter and the CHSE Class XII Unit VI Reproduction syllabus listed above. The new items are independently authored synthesis practice, not copied questions or PYQs. Validation: 30 unique Quiz IDs, four options and one keyed answer per item, worked explanation for every item, one QuizResults, no disclosure wrappers.
