@@ -147,3 +147,29 @@ The two existing SVGs were retained after checking their scientific labels and d
 ## JEE Main PYQ source and verification ledger
 
 Current bank: 37 native Quiz items, comprising 20 paraphrased paper-record PYQs from 2024–2026 and 17 separately labelled practice questions. Source collection: [Competishun 2024–2026 shift-wise Electrochemistry PYQs](https://competishun.com/jee-main-electrochemistry-pyq-2024-2025-2026/) and [MolSynapse Electrochemistry PYQ index](https://www.molsynapse.com/pyq/jee-main/electrochemistry/). Official syllabus boundary: [NTA JEE Main 2027 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf), Chemistry Unit 7. It includes redox, conductance, molar conductivity, Kohlrausch, electrochemical cells, electrode potentials, EMF, Nernst, Gibbs-energy relation, dry cells, lead accumulators and fuel cells; corrosion is not listed and its former practice item was removed. The two previously collapsed 2026 PYQ records were converted into native Quiz blocks. Added 6 2024 and 6 2025 questions; numerical answers recalculated. The aqueous AlCl3 deposition question in the secondary source was excluded because aluminium deposition from aqueous solution is chemically inconsistent. All paper records are paraphrased, carry year/date/shift where supplied, and are not claimed as verbatim NTA transcripts.
+
+## JEE Advanced PYQ source and verification ledger
+
+**Bank status:** 38 native Quiz blocks: 20 paper-record PYQs (4 cross-checked against official JEE Advanced papers and 16 sourced from a chapter-wise third-party archive) plus 18 original advanced-level practice items. The four formerly collapsed PYQs (2025 Papers 1 and 2, 2022 Paper 1, 2018 Paper 2) are now native exact-response Quiz blocks. Eleven additional distinct PYQs have been added, preserving the original response type.
+
+### Syllabus scope
+
+- The official [JEE Advanced 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) currently says “Coming soon”. The bank therefore uses the latest complete official [JEE Advanced 2026 Information Brochure, Annexure I: Chemistry syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=70) provisionally. Electrochemistry includes cell reactions, standard electrode potentials, electrochemical work, Nernst equation, electrochemical series, galvanic-cell EMF, Faraday laws, conductance, specific/equivalent/molar conductivity, Kohlrausch law, primary/secondary batteries, fuel cells and corrosion.
+- Official historical paper source: [JEE Advanced archive](https://jeeadv.ac.in/archive.html). Official PDF links remain beside the 2007, 2009, 2024 and 2026 questions already in the bank.
+- Third-party question discovery and answer cross-check: [MolSynapse JEE Advanced Electrochemistry index](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/), which lists 35 chapter questions from 2006–2026; topic-specific records: [conductance/Kohlrausch](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/conductance-and-kohlrausch-law/), [Gibbs energy/EMF](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/gibbs-energy-equilibrium-constant-and-emf/), [electrode potential](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/electrode-potential-and-cell-emf/), [Nernst equation](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/nernst-equation/), [electrolysis](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/electrolysis-and-faraday-laws/) and [concentration cells](https://www.molsynapse.com/pyq/jee-advanced/electrochemistry/concentration-cells/).
+
+### New PYQ records added in this checkpoint
+
+- 2023 Paper 1: weak-acid conductivity plot, P/S = Ka Lambda-m°.
+- 2022 Paper 2: Kohlrausch ionic-conductivity stoichiometry, m+n+p = 7.
+- 2021 Paper 2: weak-acid 20-fold dilution, initial alpha = 0.22.
+- 2017 Paper 1: weak-acid limiting molar conductivity, Z = 6. The original paper transcription has a dimensional unit typo; the bank corrects the unit to S cm2 mol-1.
+- 2015 Paper 2: weak-acid pKa difference = 3.
+- 2006: AgBr solubility/common-ion conductivity numerical response = 55 in the requested 10^-7 S m-1 units.
+- 2015 Paper 1: Gibbs energy available for oxidation, 4 mol M+.
+- 2012 Paper 2: concentration-cell Ksp of MX2 = 4 x 10^-15.
+- 2021 Paper 2: spontaneous metal-dissolution pairs (Cd/Ni, Cd/Fe, Ni/Pb).
+- 2018 Paper 1: Nernst concentration for Mg2+ = 10 M.
+- 2008 Paper 2: hydrogen evolution time = 19.3 x 10^4 s.
+
+All new stems are paraphrased, source year/paper is retained, and numerical answers were independently recalculated. Original response types are preserved: choice and multiple-correct questions retain native option selection; numerical-response PYQs use exact-response blanks. This is not a claim that every third-party transcript is an official IIT transcription.
