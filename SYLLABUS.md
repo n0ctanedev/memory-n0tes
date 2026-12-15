@@ -1,6 +1,6 @@
 # Class XII Syllabus and Examination Alignment
 
-> **Audit date:** 13 December 2026  
+> **Audit date:** 15 December 2026  
 > **Coverage:** CHSE Odisha +2 Science Class XII, with explicit alignment to JEE Main 2027, the latest published JEE Advanced syllabus (2026 reference only), and NEET UG 2026.  
 > **Purpose:** This file is the authoritative syllabus map for Memory-N0tes. Consult the exact subject and chapter entry before creating or changing Notes, Formula Sheets, derivations, or question banks.
 
