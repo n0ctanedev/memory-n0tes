@@ -92,7 +92,195 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Full validation rerun after MDX correction. Fixed the standalone `<` parse failures in `chem/chemical-kinetics/jee-advanced.mdx` by placing the two reaction equations containing reversible arrows inside inline math using `\rightarrow` and `\rightleftharpoons`; no reaction data or question response types changed. The worked-example validator false positive is also corrected and its 10-overview regression scan passes. Re-run content checks and production build on the new head; address only the next failure they report. The Mathematics Applications of Derivatives Board-source blocker remains documented and unchanged.
+**Current checkpoint:** P6 — Full validation rerun after Solutions Board KaTeX correction. Added the missing closing inline-math delimiter after `$y_A+y_B=1# Memory-N0tes Refactor Plan
+
+**Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
+
+**Repository:** n0ctanedev/memory-n0tes  
+**Base branch:** main  
+**Working branch:** refactor/syllabus-driven-content  
+**Plan file:** REFACTOR-PLAN.md
+
+This file is the persistent execution plan and checkpoint ledger for the entire refactor. It is not merely a one-time handoff. Every agent continuing this work must read this file and inspect the current branch before making changes.
+
+---
+
+# 0. Execution and checkpoint protocol
+
+## Mandatory one-step, one-commit execution loop
+
+**This section is mandatory for every agent and takes precedence over any older wording in this plan that could permit batching multiple checklist items into one commit.** A commit is the durable checkpoint. No successful commit means no next item.
+
+### Pre-implementation documentation checkpoint
+
+**Reaffirmation record — 2026-12-14:** The maintainer explicitly reaffirmed this workflow for the current PR #51 continuation. This documentation-only acknowledgement is committed before implementation resumes. It changes no checklist status, does not reopen completed items, and does not override any source or validation blocker already recorded below.
+
+When a maintainer explicitly asks that this workflow be added or reaffirmed in the plan, make the plan change the first commit on the working branch before starting any implementation checklist item. That commit must contain only `REFACTOR-PLAN.md`; it must not include implementation changes or completed-item ticks. Confirm that the documentation commit is on the PR head before continuing. This is a one-time setup checkpoint for that instruction, not an exemption from the one-item/one-commit rule below.
+
+For every incomplete checklist item, repeat this exact loop:
+
+1. **Read the checklist:** Re-read the current checkpoint ledger and the relevant plan section. Identify the first incomplete item in plan order. Do not skip ahead to a more convenient task.
+2. **Execute one item only:** Work exclusively on that one checklist item. Do not start, partially implement, or bundle any subsequent checklist item before committing the current one.
+3. **Verify the item:** Run the checks and inspect the changed files/evidence needed to establish that this specific item is complete. A change being written is not proof of completion.
+4. **Update this plan:** Only after verification succeeds, mark that item complete using the plan's status convention. Add concrete evidence, changed paths, validation output, and the resulting commit reference. Update the current checkpoint and last-updated date.
+5. **Commit immediately:** Create exactly one Git commit containing the implementation for that item and its corresponding checklist/status update. Do not make a separate implementation commit followed by a later checkbox commit.
+6. **Confirm the commit:** Fetch the new branch head and commit; verify that the intended implementation paths and the plan update are both included in that commit. Confirm the branch moved by a fast-forward on `refactor/syllabus-driven-content`.
+7. **Only then continue:** Return to step 1 and re-read the checklist before selecting the next incomplete item.
+
+### Strict handling
+
+- **One checklist item = one implementation step = one commit.** Do not batch two or more independently verifiable checklist items, phases, or sub-items in one commit.
+- Never mark an item complete before its implementation and verification succeed.
+- Never begin the next item until the previous item's commit has been confirmed on the existing branch.
+- If verification fails, keep the item incomplete and fix only that same item. Do not move on.
+- If an item is genuinely blocked, record **Blocked**, the precise evidence/reason, and the next action in this plan, commit that blocker record on the existing branch, then stop for maintainer intervention.
+- Progress-only commits are not a substitute for the required implementation-plus-status commit. A documentation-only commit is allowed when the plan itself explicitly requires a policy or planning change before implementation.
+- Keep the PR open and unmerged. Never commit to `main`, create another branch/PR, deploy the website, or publish npm packages unless the maintainer explicitly changes those restrictions.
+
+## Mandatory resume procedure
+
+At the beginning of every work session, including after a connection loss, context reset, or agent handoff:
+
+1. Read this entire REFACTOR-PLAN.md.
+2. Inspect the current branch, recent commits, open PR, changed files, and CI state.
+3. Compare actual repository progress with the checkpoint table below. Do not trust a status label without checking the files and commits.
+4. Identify the first incomplete or blocked checkpoint.
+5. Continue from that point on the existing working branch. Do not create another branch or restart completed work.
+6. Do not repeat completed work unless validation shows it is incomplete or has regressed.
+7. Before editing, read the applicable project guidelines and the relevant subject/chapter syllabus entry.
+
+## Checkpoint update requirements
+
+After completing each phase or meaningful sub-phase:
+
+- Update the status in this file immediately.
+- Add a short completion note with the actual files/chapters changed and validation evidence.
+- Record the commit SHA or PR comparison link when available.
+- Update the last-updated date and current checkpoint.
+- Make the plan update in the same commit as the corresponding implementation work whenever practical. Do not create commits that only change the checkpoint unless a progress-only update is genuinely necessary.
+- If work is blocked, mark it **Blocked**, explain the concrete reason, and record the next action. Do not mark unfinished work complete.
+- If a later validation invalidates a completed checkpoint, reopen it and explain why.
+
+Use only these statuses:
+
+- **Not started**
+- **In progress**
+- **Blocked**
+- **Complete**
+
+A checkbox alone is not sufficient evidence. A completed checkpoint needs a concise evidence note.
+
+## Current checkpoint ledger
+
+| ID | Checkpoint | Status | Evidence / notes |
+|---|---|---|---|
+| P0.1 | Create the working branch from the latest main | **Complete** | Branch refactor/syllabus-driven-content created from main. |
+| P0.2 | Open the PR targeting main | **Complete** | PR #51 is open against main on refactor/syllabus-driven-content; it remains unmerged. Initial PR-head workflow confirmed `npm run check` and `npm run build` success; deploy job was skipped on pull_request as intended. |
+| P1 | Reconcile question-bank formats and validation | **Complete** | Updated GUIDELINES.md, AGENTS.md and guidelines/04, 06 and 07 to distinguish written-response Boards Questions from interactive banks. Board pages retain numbered Markdown questions and worked answers in 2/3/5-mark styles; native Starlight Quiz requirements apply only to General MCQ and entrance banks. Updated scripts/check-content.mjs to count Board Q01-style headings and require a marked worked Answer/Solution, while retaining the 30-question minimum and no-disclosure rule. Existing Board pages remain in their accepted format. |
+| P2 | Research and create the complete root syllabus | **Complete** | Added and source-audited root SYLLABUS.md: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology chapter entries; CHSE rationalised Class XII topics/official unit or chapter marks; JEE Main 2027 and NEET UG 2026 topic mappings; JEE Advanced 2027 explicitly pending with 2026 marked reference only. Includes official totals/marking, no invented per-chapter JEE/NEET weightage, detailed CHSE/JEE/NEET tags, source ambiguities, and links only to existing overview files. |
+| P3 | Make all agent workflows syllabus-aware | **Complete** | Added mandatory syllabus gates to AGENTS.md, GUIDELINES.md and guidelines/06-generation-workflow.md. Explicitly requires chapter/session scope checks before Notes, Formula Sheets, questions and existing-content refactors; distinguishes CHSE Board core from JEE/NEET extensions; requires final warning section; specifies uncertainty handling and formula-sheet cross-check before registration. |
+| P4 | Rebuild root Formula Sheets and establish incremental registration | **Complete** | Replaced the Mathematics, Physics and Chemistry root Formula Sheets with incremental indexes containing only chapter sheets that actually exist in this repository (Maths: AOD, Integrals, Vectors, Probability; Physics: Electric Charges and Fields, Electrostatic Potential and Capacitance; Chemistry: Solutions, Electrochemistry, Chemical Kinetics). Confirmed all nine linked chapter-level sheets exist. No Biology root sheet was created because no Biology chapter Formula Sheet exists. Root indices now document the same-set registration rule; detailed syllabus-extension audits remain in P5. |
+| P5 | Audit and refactor existing chapter content | **In progress** | Completed itemized overview audits: Mathematics Applications of Derivatives, Integrals, Probability, Vector Algebra; Physics Electric Charges and Fields (including its audited 31-record NEET bank) and Electrostatic Potential and Capacitance (Board bank complete: 30 written-response practice items in 2/3/5-mark styles plus two verified CHSE paper records; General MCQ complete: 28 native Quiz items, including 10 Exemplar adaptations and 18 original practice); Chemistry Solutions. Solutions (`index.mdx`, `formula-sheet.md`, `resources.md`, `SYLLABUS.md` C1 and two SVG assets) aligned to BFC-PCMB Rationalised 2024 as Board authority; older CHSE 2023–24 syllabus/QBank retained as historical/practice only. Henry's law is JEE Advanced 2026 Solutions but JEE Main 2027/NEET UG 2026 Equilibrium; solid-solution details, ideal/nonideal deviations, azeotropes and abnormal molar mass/van't Hoff moved out of Board core. No compliant video slot was filled: 47m rapid exceeds limit; 60–90m candidate has unverified educator; approved full Next Toppers/PW sessions exceed limits; no focused or 120–150m extension found. CI run 49247609726 at NEET checkpoint: content checks report pre-existing legacy-wrapper violations in other question-bank files; the independent site build fails at `maths/vector-algebra/jee-mains.mdx:123` (invalid Unicode escape). Neither failure names this Boards Questions page. |
+| P5.BIO | Apply Biology content, diagram, Mermaid, and question-quality standards | **In progress** | Human Reproduction overview, existing SVG anatomy assets and all six Mermaid syntax checks are complete; full Biology question-bank difficulty/provenance and project-wide visual audit remain outstanding. |
+| P6 | Add/update validators and run complete validation | **Not started** | |
+| P7 | Final review and report | **Not started** | |
+
+**Last updated:** 2026-12-15  
+ in `chem/solutions/boards-questions.mdx`. The later KaTeX reports were a cascade from this one unclosed `# Memory-N0tes Refactor Plan
+
+**Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
+
+**Repository:** n0ctanedev/memory-n0tes  
+**Base branch:** main  
+**Working branch:** refactor/syllabus-driven-content  
+**Plan file:** REFACTOR-PLAN.md
+
+This file is the persistent execution plan and checkpoint ledger for the entire refactor. It is not merely a one-time handoff. Every agent continuing this work must read this file and inspect the current branch before making changes.
+
+---
+
+# 0. Execution and checkpoint protocol
+
+## Mandatory one-step, one-commit execution loop
+
+**This section is mandatory for every agent and takes precedence over any older wording in this plan that could permit batching multiple checklist items into one commit.** A commit is the durable checkpoint. No successful commit means no next item.
+
+### Pre-implementation documentation checkpoint
+
+**Reaffirmation record — 2026-12-14:** The maintainer explicitly reaffirmed this workflow for the current PR #51 continuation. This documentation-only acknowledgement is committed before implementation resumes. It changes no checklist status, does not reopen completed items, and does not override any source or validation blocker already recorded below.
+
+When a maintainer explicitly asks that this workflow be added or reaffirmed in the plan, make the plan change the first commit on the working branch before starting any implementation checklist item. That commit must contain only `REFACTOR-PLAN.md`; it must not include implementation changes or completed-item ticks. Confirm that the documentation commit is on the PR head before continuing. This is a one-time setup checkpoint for that instruction, not an exemption from the one-item/one-commit rule below.
+
+For every incomplete checklist item, repeat this exact loop:
+
+1. **Read the checklist:** Re-read the current checkpoint ledger and the relevant plan section. Identify the first incomplete item in plan order. Do not skip ahead to a more convenient task.
+2. **Execute one item only:** Work exclusively on that one checklist item. Do not start, partially implement, or bundle any subsequent checklist item before committing the current one.
+3. **Verify the item:** Run the checks and inspect the changed files/evidence needed to establish that this specific item is complete. A change being written is not proof of completion.
+4. **Update this plan:** Only after verification succeeds, mark that item complete using the plan's status convention. Add concrete evidence, changed paths, validation output, and the resulting commit reference. Update the current checkpoint and last-updated date.
+5. **Commit immediately:** Create exactly one Git commit containing the implementation for that item and its corresponding checklist/status update. Do not make a separate implementation commit followed by a later checkbox commit.
+6. **Confirm the commit:** Fetch the new branch head and commit; verify that the intended implementation paths and the plan update are both included in that commit. Confirm the branch moved by a fast-forward on `refactor/syllabus-driven-content`.
+7. **Only then continue:** Return to step 1 and re-read the checklist before selecting the next incomplete item.
+
+### Strict handling
+
+- **One checklist item = one implementation step = one commit.** Do not batch two or more independently verifiable checklist items, phases, or sub-items in one commit.
+- Never mark an item complete before its implementation and verification succeed.
+- Never begin the next item until the previous item's commit has been confirmed on the existing branch.
+- If verification fails, keep the item incomplete and fix only that same item. Do not move on.
+- If an item is genuinely blocked, record **Blocked**, the precise evidence/reason, and the next action in this plan, commit that blocker record on the existing branch, then stop for maintainer intervention.
+- Progress-only commits are not a substitute for the required implementation-plus-status commit. A documentation-only commit is allowed when the plan itself explicitly requires a policy or planning change before implementation.
+- Keep the PR open and unmerged. Never commit to `main`, create another branch/PR, deploy the website, or publish npm packages unless the maintainer explicitly changes those restrictions.
+
+## Mandatory resume procedure
+
+At the beginning of every work session, including after a connection loss, context reset, or agent handoff:
+
+1. Read this entire REFACTOR-PLAN.md.
+2. Inspect the current branch, recent commits, open PR, changed files, and CI state.
+3. Compare actual repository progress with the checkpoint table below. Do not trust a status label without checking the files and commits.
+4. Identify the first incomplete or blocked checkpoint.
+5. Continue from that point on the existing working branch. Do not create another branch or restart completed work.
+6. Do not repeat completed work unless validation shows it is incomplete or has regressed.
+7. Before editing, read the applicable project guidelines and the relevant subject/chapter syllabus entry.
+
+## Checkpoint update requirements
+
+After completing each phase or meaningful sub-phase:
+
+- Update the status in this file immediately.
+- Add a short completion note with the actual files/chapters changed and validation evidence.
+- Record the commit SHA or PR comparison link when available.
+- Update the last-updated date and current checkpoint.
+- Make the plan update in the same commit as the corresponding implementation work whenever practical. Do not create commits that only change the checkpoint unless a progress-only update is genuinely necessary.
+- If work is blocked, mark it **Blocked**, explain the concrete reason, and record the next action. Do not mark unfinished work complete.
+- If a later validation invalidates a completed checkpoint, reopen it and explain why.
+
+Use only these statuses:
+
+- **Not started**
+- **In progress**
+- **Blocked**
+- **Complete**
+
+A checkbox alone is not sufficient evidence. A completed checkpoint needs a concise evidence note.
+
+## Current checkpoint ledger
+
+| ID | Checkpoint | Status | Evidence / notes |
+|---|---|---|---|
+| P0.1 | Create the working branch from the latest main | **Complete** | Branch refactor/syllabus-driven-content created from main. |
+| P0.2 | Open the PR targeting main | **Complete** | PR #51 is open against main on refactor/syllabus-driven-content; it remains unmerged. Initial PR-head workflow confirmed `npm run check` and `npm run build` success; deploy job was skipped on pull_request as intended. |
+| P1 | Reconcile question-bank formats and validation | **Complete** | Updated GUIDELINES.md, AGENTS.md and guidelines/04, 06 and 07 to distinguish written-response Boards Questions from interactive banks. Board pages retain numbered Markdown questions and worked answers in 2/3/5-mark styles; native Starlight Quiz requirements apply only to General MCQ and entrance banks. Updated scripts/check-content.mjs to count Board Q01-style headings and require a marked worked Answer/Solution, while retaining the 30-question minimum and no-disclosure rule. Existing Board pages remain in their accepted format. |
+| P2 | Research and create the complete root syllabus | **Complete** | Added and source-audited root SYLLABUS.md: 12 Mathematics, 11 Physics, 10 Chemistry and 13 Biology chapter entries; CHSE rationalised Class XII topics/official unit or chapter marks; JEE Main 2027 and NEET UG 2026 topic mappings; JEE Advanced 2027 explicitly pending with 2026 marked reference only. Includes official totals/marking, no invented per-chapter JEE/NEET weightage, detailed CHSE/JEE/NEET tags, source ambiguities, and links only to existing overview files. |
+| P3 | Make all agent workflows syllabus-aware | **Complete** | Added mandatory syllabus gates to AGENTS.md, GUIDELINES.md and guidelines/06-generation-workflow.md. Explicitly requires chapter/session scope checks before Notes, Formula Sheets, questions and existing-content refactors; distinguishes CHSE Board core from JEE/NEET extensions; requires final warning section; specifies uncertainty handling and formula-sheet cross-check before registration. |
+| P4 | Rebuild root Formula Sheets and establish incremental registration | **Complete** | Replaced the Mathematics, Physics and Chemistry root Formula Sheets with incremental indexes containing only chapter sheets that actually exist in this repository (Maths: AOD, Integrals, Vectors, Probability; Physics: Electric Charges and Fields, Electrostatic Potential and Capacitance; Chemistry: Solutions, Electrochemistry, Chemical Kinetics). Confirmed all nine linked chapter-level sheets exist. No Biology root sheet was created because no Biology chapter Formula Sheet exists. Root indices now document the same-set registration rule; detailed syllabus-extension audits remain in P5. |
+| P5 | Audit and refactor existing chapter content | **In progress** | Completed itemized overview audits: Mathematics Applications of Derivatives, Integrals, Probability, Vector Algebra; Physics Electric Charges and Fields (including its audited 31-record NEET bank) and Electrostatic Potential and Capacitance (Board bank complete: 30 written-response practice items in 2/3/5-mark styles plus two verified CHSE paper records; General MCQ complete: 28 native Quiz items, including 10 Exemplar adaptations and 18 original practice); Chemistry Solutions. Solutions (`index.mdx`, `formula-sheet.md`, `resources.md`, `SYLLABUS.md` C1 and two SVG assets) aligned to BFC-PCMB Rationalised 2024 as Board authority; older CHSE 2023–24 syllabus/QBank retained as historical/practice only. Henry's law is JEE Advanced 2026 Solutions but JEE Main 2027/NEET UG 2026 Equilibrium; solid-solution details, ideal/nonideal deviations, azeotropes and abnormal molar mass/van't Hoff moved out of Board core. No compliant video slot was filled: 47m rapid exceeds limit; 60–90m candidate has unverified educator; approved full Next Toppers/PW sessions exceed limits; no focused or 120–150m extension found. CI run 49247609726 at NEET checkpoint: content checks report pre-existing legacy-wrapper violations in other question-bank files; the independent site build fails at `maths/vector-algebra/jee-mains.mdx:123` (invalid Unicode escape). Neither failure names this Boards Questions page. |
+| P5.BIO | Apply Biology content, diagram, Mermaid, and question-quality standards | **In progress** | Human Reproduction overview, existing SVG anatomy assets and all six Mermaid syntax checks are complete; full Biology question-bank difficulty/provenance and project-wide visual audit remain outstanding. |
+| P6 | Add/update validators and run complete validation | **Not started** | |
+| P7 | Final review and report | **Not started** | |
+
+**Last updated:** 2026-12-15  
+; the file now has an even total count of math delimiters (before: 221; after: 222). The Chemical Kinetics JEE Advanced raw-arrow parser error and the worked-example validator false positive are already corrected. Re-run content checks and production build on the new head; the previous build log also identified a separate raw HTML comment in `phys/electrostatic-potential-and-capacitance/index.mdx:82:1`, which remains a candidate next build fix if still reported. The Mathematics Applications of Derivatives Board-source blocker remains documented and unchanged.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
