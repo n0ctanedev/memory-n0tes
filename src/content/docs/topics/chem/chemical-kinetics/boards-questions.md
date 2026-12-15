@@ -1,6 +1,6 @@
 ---
 title: "Chemical Kinetics — Boards Questions"
-description: "CHSE Odisha syllabus-mapped probable questions with complete worked answers."
+description: "30 CHSE Odisha Chemical Kinetics probable questions filtered to the rationalised Class XII syllabus."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -8,15 +8,15 @@ sidebar:
 
 # Chemical Kinetics — Boards Questions
 
-All 30 questions below are independently worded **Probable** practice, not claimed CHSE annual-paper PYQs. They are mapped to the regular CHSE Class XII Chemistry Unit III syllabus, the official CHSE Chemistry Question Bank 2023 Unit III and NCERT Class XII Chemistry.
+All 30 questions below are independently worded **Probable** practice, not claimed CHSE annual-paper PYQs. They are grounded in the official CHSE Chemistry Question Bank 2023 Unit III and filtered against the BFC-PCMB Rationalised 2024 syllabus. The bank excludes older question-bank topics no longer listed in the current Board unit.
 
 ## Sections
 
 - [Reaction rate and factors](#reaction-rate-and-factors)
 - [Rate law, order and molecularity](#rate-law-order-and-molecularity)
 - [Zero- and first-order reactions](#zero-and-first-order-reactions)
-- [Temperature, activation energy and collision theory](#temperature-activation-energy-and-collision-theory)
-- [Catalysis and applications](#catalysis-and-applications)
+- [First-order numerical applications](#first-order-numerical-applications)
+- [Specific rate constant and remaining factors](#specific-rate-constant-and-remaining-factors)
 
 ## Reaction rate and factors
 
@@ -79,13 +79,13 @@ The negative signs apply to reactants because their concentrations decrease.
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: factors affecting rate**
 
-**Answer:** Increasing concentration usually raises the number of reactant particles per unit volume and therefore increases the frequency of collisions. The exact dependence is reaction-specific and is expressed by the experimentally measured rate law. Increasing temperature generally raises the fraction of molecules with energy at least equal to the activation energy, so a larger fraction of collisions can be effective and the rate constant usually increases.
+**Answer:** Increasing reactant concentration generally increases the reaction rate because more reactant particles are present per unit volume. The exact dependence is not assumed to be directly proportional; it is established experimentally through the rate law.
 
-### Q06 — Why can powdered calcium carbonate react faster with dilute acid than equal-sized lumps of the same mass?
+### Q06 — Explain the effect of a catalyst on the rate of a chemical reaction.
 
-**Probable · NCERT Class XII Chemistry, Chemical Kinetics: surface-area effect**
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q20: effect of catalyst on rate**
 
-**Answer:** Powdered calcium carbonate exposes a much larger total surface area to the acid. More solid surface is available for contact and reaction at the same time, increasing the observed rate. The composition and total mass are unchanged; the difference is the exposed surface area.
+**Answer:** A catalyst changes the rate of a reaction by providing an alternative reaction pathway. A positive catalyst increases the rate and is regenerated at the end; it is not consumed in the overall reaction. The rate change is observed under otherwise comparable conditions.
 
 ## Rate law, order and molecularity
 
@@ -275,97 +275,121 @@ $
 
 **Answer:** A reaction whose actual rate law depends on more than one reactant may appear first-order when one reactant is present in large excess and its concentration stays essentially constant. Hydrolysis of an ester in excess water is an example. The water concentration is incorporated into an observed rate constant, leaving an observed rate proportional to ester concentration.
 
-## Temperature, activation energy and collision theory
+## First-order numerical applications
 
-### Q21 — State the Arrhenius equation and explain its symbols.
+### Q21 — A first-order reaction is 50% complete in 30 min. How long will it take to become 75% complete?
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: Arrhenius equation**
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q7: first-order completion-time relation**
+
+**Answer:** A first-order reaction that is 50% complete in 30 min has a half-life of 30 min. For 75% completion, 25% remains, which is one-quarter of the initial amount. Two half-lives are therefore required:
+
+$
+t=2t_{1/2}=2(30)=60\ \mathrm{min}.
+$
+
+### Q22 — A first-order reaction is 20% complete in 20 min. Calculate the time required for 80% completion.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q9: first-order percentage-completion calculation**
+
+**Answer:** After 20 min, 80% remains:
+
+$
+k=\frac{2.303}{20}\log\frac{100}{80}
+=\frac{\ln(1.25)}{20}
+=0.01116\ \mathrm{min^{-1}}.
+$
+
+For 80% completion, 20% remains:
+
+$
+t=\frac{\ln 5}{k}
+=\frac{20\ln5}{\ln1.25}
+\approx144.3\ \mathrm{min}.
+$
+
+### Q23 — A first-order reaction is 90% complete in 10 min. Find its rate constant.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q10: first-order rate-constant calculation**
+
+**Answer:** Ten percent remains, so
+
+$
+\begin{aligned}
+k&=\frac{2.303}{t}\log\frac{[A]_0}{[A]_t}\\
+&=\frac{2.303}{10}\log10\\
+&=0.2303\ \mathrm{min^{-1}}.
+\end{aligned}
+$
+
+### Q24 — The half-life of a first-order reaction is 100 s. Calculate its rate constant.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q6: first-order half-life numerical**
 
 **Answer:**
 
 $
-k=Ae^{-E_a/(RT)}.
+k=\frac{0.693}{t_{1/2}}
+=\frac{0.693}{100}
+=6.93\times10^{-3}\ \mathrm{s^{-1}}.
 $
 
-Here $k$ is the rate constant, $A$ is the frequency or pre-exponential factor, $E_a$ is activation energy, $R$ is the gas constant and $T$ is absolute temperature in kelvin. The exponential term describes the temperature-dependent fraction of molecules able to overcome the energy barrier.
+### Q25 — A first-order reaction has a half-life of 25 min. What fraction of the reactant remains after 50 min?
 
-### Q22 — What is activation energy? How does a catalyst affect it?
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q6: fraction remaining after successive half-lives**
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: activation energy and catalyst energy profile**
-
-**Answer:** Activation energy is the energy barrier that reactants must overcome to reach the activated state. A catalyst supplies an alternative reaction pathway with a lower activation energy. It therefore increases the rate at a given temperature. It does not change the overall enthalpy change or the equilibrium constant.
-
-### Q23 — A reaction has $k_1=2.0\times10^{-3}\ \mathrm{s^{-1}}$ at $300$ K and $k_2=8.0\times10^{-3}\ \mathrm{s^{-1}}$ at $320$ K. Calculate the activation energy. Take $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
-
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: Arrhenius two-temperature numerical**
-
-**Answer:** The two-temperature Arrhenius expression is
+**Answer:** Fifty minutes is two half-lives:
 
 $
-\begin{aligned}
-\ln\frac{k_2}{k_1}
-&=\frac{E_a}{R}\\
-&\quad\times\left(\frac{1}{T_1}-\frac{1}{T_2}\right).
-\end{aligned}
+\frac{[A]_t}{[A]_0}
+=\left(\frac12\right)^{50/25}
+=\boxed{\frac14}.
 $
 
-Substitute $k_2/k_1=4$, $T_1=300$ K and $T_2=320$ K:
+Thus 25% remains and 75% has reacted.
+
+## Specific rate constant and remaining factors
+
+### Q26 — On which factor does the specific rate constant of a reaction depend at a fixed reaction pathway: reactant concentration, product concentration, time or temperature?
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q5: dependence of specific rate constant**
+
+**Answer:** **Temperature.** At a fixed temperature, the specific rate constant does not depend on the instantaneous reactant or product concentrations or on elapsed time. Changing temperature changes the value of the rate constant.
+
+### Q27 — State the unit of the rate constant for a zero-order reaction.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q1: unit of zero-order reaction**
+
+**Answer:** For zero order, $r=k$. Since rate has unit concentration per time,
 
 $
-\begin{aligned}
-E_a&=\frac{8.314\ln4}{(1/300)-(1/320)}\\
-&=\frac{8.314(1.3863)}{0.00020833}\\
-&\approx5.53\times10^4\ \mathrm{J\,mol^{-1}}\\
-&\approx55.3\ \mathrm{kJ\,mol^{-1}}.
-\end{aligned}
+[k]=\mathrm{mol\,L^{-1}\,s^{-1}}.
 $
 
-### Q24 — Explain collision theory and state the two conditions for an effective collision.
+### Q28 — State the unit of the rate constant for a first-order reaction.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: collision theory**
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q2: unit of first-order rate constant**
 
-**Answer:** Collision theory explains reaction rate in terms of collisions between reactant particles. A collision is effective only when (1) the colliding particles have energy equal to or greater than the activation energy and (2) they have a suitable orientation so the necessary bonds can break and form. The CHSE syllabus requires only this elementary idea, not a mathematical treatment.
-
-### Q25 — Why does an increase in temperature usually increase the reaction rate?
-
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: temperature effect and activation energy**
-
-**Answer:** On heating, the average kinetic energy of particles increases and the energy distribution shifts. A larger fraction of molecules has energy at least equal to the activation energy. Therefore, the fraction of effective collisions and usually the rate constant increase. The effect is described quantitatively by the Arrhenius equation.
-
-## Catalysis and applications
-
-### Q26 — Distinguish between homogeneous and heterogeneous catalysis with one example each.
-
-**Probable · NCERT Class XII Chemistry, Chemical Kinetics: catalysis**
-
-**Answer:** In homogeneous catalysis, catalyst and reactants are in the same phase; acid-catalysed ester hydrolysis in aqueous solution is an example. In heterogeneous catalysis, catalyst and reactants are in different phases; hydrogenation of an alkene on a solid nickel surface is a standard example.
-
-### Q27 — What is meant by the activity and selectivity of a solid catalyst?
-
-**Probable · JEE Advanced 2026 Chemistry syllabus: solid-catalyst activity and selectivity**
-
-**Answer:** **Activity** describes how effectively a catalyst increases the rate of a reaction. **Selectivity** describes its ability to favour formation of a particular desired product over other possible products. A catalyst can be highly active but not necessarily highly selective.
-
-### Q28 — Explain enzyme catalysis using the enzyme–substrate complex.
-
-**Probable · NCERT Class XII Chemistry, Chemical Kinetics: enzyme catalysis**
-
-**Answer:** An enzyme binds a substrate at its active site to form an enzyme–substrate complex. The complex follows a pathway with a lower activation barrier and then releases product, regenerating the enzyme:
+**Answer:** For first order, $r=k[A]$. Therefore,
 
 $
-\ce{E + S <=> ES -> E + P}.
+[k]=\mathrm{s^{-1}}.
 $
 
-Enzymes are specific to their substrates and their activity depends on conditions such as temperature and pH.
+### Q29 — Give one example of a zero-order reaction.
 
-### Q29 — A catalyst increases the rate of both forward and reverse reactions. Does it change the equilibrium constant? Explain.
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q18: example of zero-order reaction**
 
-**Probable · NCERT Class XII Chemistry, Chemical Kinetics: catalyst and equilibrium**
+**Answer:** The photochemical combination of hydrogen and chlorine under fixed illumination is a standard example used in the CHSE question bank:
 
-**Answer:** No. A catalyst lowers the activation barrier for both directions and helps equilibrium be attained faster. It does not change the standard Gibbs-energy difference between reactants and products, so the equilibrium constant and equilibrium composition at a fixed temperature remain unchanged.
+$
+\ce{H2 + Cl2 ->[h\nu] 2HCl}.
+$
 
-### Q30 — Sketch or describe an energy profile for a catalysed and an uncatalysed reaction. What must remain unchanged?
+Under the stated fixed-illumination conditions, the rate is treated as independent of reactant concentration.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: catalyst energy-profile question**
+### Q30 — State the general effect of increasing temperature on the rate of a chemical reaction.
 
-**Answer:** Draw potential energy on the vertical axis and reaction coordinate on the horizontal axis. Both curves begin at the same reactant energy and end at the same product energy. The uncatalysed curve has a higher peak; the catalysed route has a lower peak, showing lower activation energy. The overall energy change between products and reactants remains unchanged.
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q17: effect of temperature on reaction rate**
+
+**Answer:** For most reactions, increasing temperature increases the reaction rate and the observed rate constant. The exact change depends on the reaction and is determined experimentally; the current CHSE rationalised unit requires the qualitative temperature effect, not a mathematical temperature relation.
+
