@@ -105,7 +105,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Fix the currently exposed MDX parser error in `maths/applications-of-derivatives/jee-advanced.mdx:215:33`, preserving its question and response type. The Vector JEE Main stop is fixed and verified by run 49466299993; Probability JEE Advanced `:68:12` remains queued after the AOD fix.
+**Current checkpoint:** P6 — Fix the next exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`, preserving the original equation, question and response type. The Vector JEE Main and AOD JEE Advanced stops are fixed in separate checkpoint commits; rerun CI to confirm both before proceeding.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -938,7 +938,7 @@ Each page passed its per-page quota, unique-ID check, no-disclosure check and si
 - [x] Rerun the full PR-head workflow after the AOD JEE Advanced delimiter fix and record updated diagnostics. — Run 49448947470 on head 2b981fa: Mermaid, Astro/type and content structure passed; KaTeX remains at 547 diagnostics across 16 files; build advances past Integrals, Probability JEE Main and AOD JEE Advanced and stops at maths/probability/jee-advanced.mdx:68:12.
 - [x] Fix the newly exposed MDX parser error in `maths/vector-algebra/jee-mains.mdx:123:8`. Converted the angle-bisector derivation and final boxed answer from legacy `\[...\]` display delimiters to one-line standalone `$...$` KaTeX expressions. The vectors, equation, final exact-integer answer `37` and native numerical Quiz response are unchanged.
 - [x] Rerun the full PR-head workflow after the Vector JEE Main MDX fix and record the newly exposed diagnostics. — Run 49466299993 on head 09b6271: Mermaid validation passed; type/content checks failed on 454 legacy KaTeX delimiter/raw-TeX diagnostics across 16 documents; production build passed the Vector JEE Main parser stop and next failed at `maths/applications-of-derivatives/jee-advanced.mdx:215:33`.
-- [ ] Fix the newly exposed MDX parser error in `maths/applications-of-derivatives/jee-advanced.mdx:215:33`, preserving the original question and response type.
+- [x] Fix the newly exposed MDX parser error in `maths/applications-of-derivatives/jee-advanced.mdx:215:33`. Replaced legacy `\(...\)` and `\[...\]` delimiters in the 2024 Paper 2 Q10 question and worked explanation with MDX-safe single-dollar math. The original factorisation argument, polynomial/derivative, numerical result `1` and Quiz response are unchanged.
 - [ ] Fix the next exposed MDX parser error in `maths/probability/jee-advanced.mdx:68:12`, preserving the original equation, question and response type.
 - [ ] Resolve remaining KaTeX lint diagnostics one document at a time, retaining each formula's mathematics and formatting it with supported aligned/gathered/cases/matrix environments.
 - [ ] Re-run production build after each build-blocking MDX fix; verify navigation, chapter links, SVG assets and Mermaid checks on the final head.
