@@ -12,6 +12,10 @@ sidebar:
 
 **Primary source:** Bureau's *Higher Secondary (+2) Elements of Mathematics*, Part II, Chapter 12 — Vectors. The chapter's exercise sequence is:
 
+[Maintainer-supplied primary PDF: Elements of Mathematics, Class XII, Part II](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf) — Chapter 12, Vectors.
+
+[Readable scan of Elements of Mathematics II](https://www.scribd.com/document/658942269/Elements-of-Mathmatics-II) — its title page identifies the Odisha State Bureau, the 2017 edition and ISBN 978-81-8005-397-9; Chapter 12's contents list identifies the vector chapter and the 12(a)–12(c) exercise sequence. Used as an edition/content cross-check.
+
 | Exercise | Textbook section | Exercise page |
 |---|---|---:|
 | 12(a) | Vector representation, direction, components, addition and position vectors | 353 |
@@ -27,7 +31,7 @@ sidebar:
 - [Exercise 12(d) — Elements extension locator](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-ex-12d/)
 - [Additional Vector exercise locator](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-additional-exercise/)
 
-The Boards Questions page contains 30 items mapped directly to numbered parts of Exercises 12(a)–12(c). Their task statements are condensed restatements for web readability; the exercise number is supplied for checking the original printed wording. Solutions on this site are independently worked and are not copied from the third-party solution pages. No invented “probable” questions are used.
+The Boards Questions page contains 30 direct written-response subquestions from Elements, Part II, Chapter 12, Exercises 12(a)–12(c). Printed task wording, mathematical data and exercise locators are retained; worked solutions are independently written. The multiple-choice items in Exercise 12(a), Question 1 are not converted into written questions. Exercise 12(d)'s triple-product/coplanarity/volume material is excluded from the current CHSE Vector bank.
 
 ## CHSE syllabus
 
