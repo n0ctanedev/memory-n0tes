@@ -306,14 +306,22 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 ### M12. Probability
 
-**CHSE Odisha**
+**CHSE Odisha — BFC-PCMB Rationalised 2024**
 - Conditional probability.
 - Multiplication theorem and independent events.
 - Total probability and Bayes' theorem.
+- **Explicit boundary:** random variables, probability distributions and the mean of a random variable appeared in the older 2023 subject-specific Mathematics syllabus but are not listed in the current 2024 rationalised Unit VI. Do not treat the older list as the present Board scope.
 
 **JEE Main 2027**
 - Unit 13: probability of an event; addition and multiplication theorems; Bayes' theorem; probability distribution of a random variable.
-- **JEE-only/expanded additions:** statistics (measures of dispersion; mean, median, mode, standard deviation, variance and mean deviation for grouped/ungrouped data) and probability distributions.
+- **JEE-only/expanded additions:** random-variable probability distributions and Statistics (measures of dispersion; mean, median, mode, standard deviation, variance and mean deviation for grouped/ungrouped data). The JEE Main Unit 13 list does not separately specify the mean/expectation of a random variable.
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Probability of random experiments and events; rules of probability; random variables; mean and variance of a random variable; and the listed statistical measures.
+- The JEE Advanced 2027 syllabus was not yet published at the audit date; this is a 2026 reference, not confirmed 2027 scope.
+
+**Elements textbook context**
+- Bernoulli trials and the binomial distribution are retained as wider textbook study only; they are not listed in the checked JEE Main 2027 or JEE Advanced 2026 Probability syllabus units.
 
 **NEET UG 2026:** Not applicable.
 

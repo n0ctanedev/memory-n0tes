@@ -23,7 +23,7 @@ tags:
 
 # Probability — Formula Sheet
 
-Use the conditions first. Each boxed result is a separate formula to recall. The CHSE core includes conditional probability, the multiplication theorem, independent events, total probability, Bayes' theorem, discrete probability distributions and the mean of a random variable, as specified in `SYLLABUS.md` M12. The addition theorem, variance and binomial model are kept in the final extension section.
+Use the conditions first. Each boxed result is a separate formula to recall. The current CHSE BFC-PCMB Rationalised 2024 core includes conditional probability, the multiplication theorem, independent events, total probability and Bayes' theorem. Discrete random-variable distributions and expectation are retained below as JEE/Elements extensions; they appeared in the older 2023 subject-specific syllabus but are not in the current rationalised Board unit.
 
 ## CHSE core
 
@@ -84,29 +84,32 @@ $
 \boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
-### Discrete probability distribution
+
+---
+
+## JEE and Elements textbook extensions
+
+<Aside type="caution">
+  **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The addition theorem, random-variable distributions/expectation, variance and binomial textbook material below are retained for the named JEE/Elements contexts. Random variables, distributions and expectation appeared in the older CHSE 2023 subject-specific syllabus but were not retained in the current rationalised Board unit. The JEE Advanced 2026 syllabus is historical until its 2027 syllabus is published. Probability is not a NEET subject.
+</Aside>
+
+### JEE Main 2027 / JEE Advanced 2026 — random-variable distribution
 
 <!-- formula-result -->
 $
 \boxed{p_i\geq0,\qquad \sum_{i=1}^{n}p_i=1}
 $
 
-### Mean / mathematical expectation
+### JEE Advanced 2026 / Elements textbook reference — mean of a random variable
 
 <!-- formula-result -->
 $
 \boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
 $
 
----
+JEE Main 2027 lists random-variable probability distributions but does not separately specify the expectation formula in Unit 13. Mean of a random variable is specified in JEE Advanced 2026 and appears in the older Elements/CHSE 2023 textbook context; it is outside the current BFC-PCMB Rationalised 2024 Board core.
 
-**Notation:** $p_i$ is the probability of value $x_i$; $p$ is the success probability in the binomial model; $q=1-p$. Do not confuse these uses.
-
-## JEE and Elements textbook extensions
-
-<Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The addition theorem and variance material are retained for JEE/Elements preparation; binomial distribution is a wider Elements textbook extension. The JEE Advanced 2026 syllabus is a historical reference only until its 2027 syllabus is published. Probability is not a NEET subject.
-</Aside>
+**Extension notation:** $p_i$ is the probability assigned to value $x_i$; for a binomial model, $p$ is the success probability and $q=1-p$.
 
 ### JEE Main 2027 addition theorem (JEE Advanced 2026 reference)
 
