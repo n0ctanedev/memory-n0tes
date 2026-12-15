@@ -92,7 +92,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-15  
-**Current checkpoint:** P6 — Syllabus validation / new-chapter update workflow. Existing chapter links resolve; verify that the chapter-creation workflow requires updating the matching syllabus entry.
+**Current checkpoint:** P6 — Notes and Formula Sheets / CHSE versus entrance-only separation. Syllabus coverage, classifications, weightage and chapter-link checks are complete; next audit content-scope separation.
 
 **Latest PR-head CI baseline before this checkpoint (2026-12-15; run [49436596184](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49436596184), head `ad3d482`):** Human Reproduction Mermaid validation passed. The content check still flags legacy disclosure wrappers only in Chemistry Chemical Kinetics JEE Advanced/JEE Main and Electrochemistry JEE Advanced/JEE Main. The production build fails at `src/content/docs/topics/maths/applications-of-derivatives/jee-advanced.mdx:208:8` with MDX parse error `Keywords cannot contain escape characters`. These unrelated issues remain open and are not modified in this General MCQ correction.
 
@@ -683,7 +683,7 @@ Update validators and tests where required to enforce these standards.
 - [x] Weightage is sourced or explicitly identified as unavailable/estimated. — Verified CHSE Mathematics unit, Physics grouped-unit, Chemistry chapter and Biology unit allocations against the official CHSE sources in the source register. JEE Main, JEE Advanced and NEET chapter-wise marks are explicitly recorded as Not officially specified. No estimates are inserted into the authoritative syllabus map.
 - [x] Official and estimated weightage are distinguished. — The authoritative SYLLABUS.md contains only source-backed CHSE official allocations and explicitly marks JEE Main, JEE Advanced and NEET chapter-wise weightage as Not officially specified. No coaching/historical estimates are inserted, so no estimate is presented as an official value.
 - [x] Chapter links resolve wherever overview pages exist. — Compared all 10 chapter overview files in the repository tree with the 10 links in the four subject syllabus tables; all paths exist, every chapter overview is linked, and there are zero broken or unlinked chapter overview paths.
-- New chapter additions update their syllabus entries.
+- [x] New chapter additions update their syllabus entries. — Confirmed the maintenance rule requires updating the corresponding syllabus table cell in the same change set. Verified the two recent chapter additions, Chemical Kinetics and Human Reproduction, both have actual overview links and CHSE/JEE/NEET classifications in the root map.
 
 ## Notes and Formula Sheets
 
