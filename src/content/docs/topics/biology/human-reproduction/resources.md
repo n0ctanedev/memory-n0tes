@@ -151,18 +151,22 @@ The CHSE Question Bank is a practice resource, not an annual examination paper. 
 
 ## Human Reproduction General MCQ — content and answer audit
 
-The General MCQ bank contains 30 unique original practice questions and 0 PYQs. All original 25 question IDs and five synthesis IDs are preserved. The five synthesis questions are interleaved into their matching topic sections rather than appended as one hard-only tail:
+- **30 independently authored original practice MCQs; 0 PYQs; 0 publisher-sample items.** No question is claimed to be copied from the CHSE Zoology Question Bank, an annual CHSE paper or a NEET/AIPMT paper. The five multi-step synthesis items are also independently authored and remain labelled as original synthesis practice in their Quiz blocks.
+- **Authority and scope:** NCERT Class XII Biology, Chapter 2, Human Reproduction (Reprint 2026–27), cross-checked against CHSE Class XII Unit VI, Reproduction. The CHSE scope includes male/female reproductive systems, testis/ovary anatomy, spermatogenesis/oogenesis, menstrual cycle, fertilisation, development to blastocyst, implantation, pregnancy/placenta, parturition and lactation. The questions remain within these chapter topics.
+- **Question-level scope map:**
 
-- `bio-human-reproduction-mcq-26` integrates FSH/LH feedback with Sertoli- and Leydig-cell functions in Reproductive systems.
-- `bio-human-reproduction-mcq-27` tests secondary-oocyte arrest and sperm-triggered meiosis-II completion in Gametogenesis.
-- `bio-human-reproduction-mcq-28` links trophoblast hCG, corpus-luteum maintenance, progesterone and endometrial preservation in Pregnancy.
-- `bio-human-reproduction-mcq-29` distinguishes inner-cell-mass and trophoblast lineages in the Menstrual cycle and fertilisation section.
-- `bio-human-reproduction-mcq-30` combines the fetal-ejection positive-feedback loop with prolactin-mediated milk synthesis and oxytocin-mediated milk ejection; it remains the final high-level question.
+| Topic family | Stable Quiz IDs | NCERT / CHSE scope |
+|---|---|---|
+| Male reproductive system, ducts, accessory glands and sperm structure | `bio-human-reproduction-mcq-01`–`06`, `bio-human-reproduction-mcq-26` | Testis; Leydig/Sertoli cells; sperm pathway and structure; scrotal temperature; seminal-vesicle secretion; FSH/LH roles. |
+| Spermatogenesis, spermiogenesis and oogenesis | `bio-human-reproduction-mcq-09`–`14`, `bio-human-reproduction-mcq-27` | Spermatid formation and release; oogenesis onset; primary/secondary-oocyte meiotic arrests and completion. |
+| Female reproductive tract and ovarian/menstrual cycle | `bio-human-reproduction-mcq-07`, `08`, `15`–`18` | Fertilisation site; endometrium; corpus luteum; LH surge; progesterone and menstruation. |
+| Fertilisation, cleavage, blastocyst and implantation | `bio-human-reproduction-mcq-19`–`22`, `bio-human-reproduction-mcq-29` | Pronuclear fusion; morula; inner cell mass/trophoblast; implantation in endometrium. |
+| Early pregnancy and placenta | `bio-human-reproduction-mcq-23`, `bio-human-reproduction-mcq-28` | Trophoblast hCG, corpus-luteum support and progesterone maintenance of endometrium. |
+| Parturition and lactation | `bio-human-reproduction-mcq-24`, `25`, `bio-human-reproduction-mcq-30` | Prolactin, oxytocin, milk synthesis/ejection, colostrum and fetal-ejection positive feedback. |
 
-Each topic section opens with accessible items, introduces a more demanding synthesis/application question, and includes a simpler recall/application interlude where appropriate. Source basis remains the NCERT Class XII Biology Human Reproduction chapter and CHSE Class XII Unit VI Reproduction syllabus. The synthesis items are independently authored, not copied questions or PYQs. Validation: 30 unique Quiz IDs, four options and one keyed answer per item, worked explanation for every item, one QuizResults, no disclosure wrappers.
-
-- **Older-year expansion:** added six secondary paper records from NEET 2019 Q96, NEET 2018 Q132/Q138/Q148 and NEET 2015 follicular-structure/parturition items. Their answers were independently checked against NCERT concepts; these remain secondary-source adaptations, not official-booklet-verified questions.
-- **2027 syllabus status:** as of 15 December 2026, no official NEET UG 2027 syllabus has been published; the 2026 Unit 6 syllabus is the latest published scope and is used provisionally.
+- **Scope correction:** synthesis Q26 now tests only the NCERT-level FSH → Sertoli-cell support and LH → Leydig-cell androgen roles. The androgen-binding-protein detail was removed because it is not needed for the stated NCERT/CHSE scope. Q28 now states only that trophoblast-derived hCG supports the corpus luteum; the receptor-level comparison to LH was removed.
+- The five synthesis items (stable IDs 26–30) are interleaved into their relevant topic sections; they are not a separate copied or PYQ block. All 30 stable Quiz IDs and question payloads remain intact apart from the two documented scope simplifications.
+- **Validation:** 30 unique Quiz IDs; four options and exactly one keyed answer per item; a worked explanation for every item; one QuizResults; zero disclosure wrappers; 0 PYQ claims.
 
 ## NEET difficulty-order audit
 
