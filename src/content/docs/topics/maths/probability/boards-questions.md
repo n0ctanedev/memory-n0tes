@@ -18,7 +18,7 @@ sidebar:
 
 The question statements below are taken from the printed exercises; original exercise and question numbers are retained. Worked solutions are supplied for revision. The selection is restricted to the current CHSE Unit VI scope: conditional probability, multiplication theorem, independent events, total probability and Bayes' theorem. Random variables, probability distributions, expectation and binomial distribution are excluded.
 
-## Exercise 6(a) — Conditional probability, multiplication and independence
+## Exercise 6(a): Conditional probability, multiplication and independence
 
 ### Q01 — Elements, Exercise 6(a), Question 1
 
@@ -438,7 +438,7 @@ $\begin{aligned}P(\text{exactly one hit})&=P(AB^cC^c)+P(A^cBC^c)+P(A^cB^cC)\\&=\
 
 $\boxed{P(\text{first}\mid\text{exactly one})=\frac{1/4}{11/24}=\frac6{11}}$.
 
-## Exercise 6(b) — Sequential and repeated events
+## Exercise 6(b): Sequential and repeated events
 
 ### Q22 — Elements, Exercise 6(b), Question 3
 
@@ -498,7 +498,7 @@ Let A denote the alarm going off and M denote making the class.
 
 $\begin{aligned}P(M)&=P(A)P(M\mid A)+P(A^c)P(M\mid A^c)\\&=0.9(0.8)+0.1(0.5)\\&=\boxed{0.77}.\end{aligned}$
 
-## Exercise 6(c) — Total probability and Bayes' theorem
+## Exercise 6(c): Total probability and Bayes' theorem
 
 ### Q27 — Elements, Exercise 6(c), Question 1
 
