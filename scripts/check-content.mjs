@@ -41,8 +41,9 @@ function checkInternalSearchTags(data, label) {
 }
 function checkNoCollapsedQuestionContent(data, label) {
   const source = data
-    .replace(/`{3}[\s\S]*?`{3}/g, "")
-    .replace(/`[^`]*`/g, "");
+    .replace(/\x60{3}[\s\S]*?\x60{3}/g, "")
+    .replace(/(^|\n)(~{3,})[^\r\n]*\r?\n[\s\S]*?\r?\n\2[ \t]*(?=\r?\n|$)/g, "$1")
+    .replace(/\x60[^\x60]*\x60/g, "");
 
   if (/<\s*\/?\s*(?:details|summary)\b/i.test(source)) {
     errors.push(label + ": question banks must not use details/summary or collapsed answer/explanation containers");
@@ -52,9 +53,33 @@ function checkNoCollapsedQuestionContent(data, label) {
   }
 }
 
+function checkNoStandaloneQuizQuestionContent(data, label) {
+  // Ignore fenced/inline code and content already contained by native Quiz components.
+  const source = data
+    .replace(/\x60{3}[\s\S]*?\x60{3}/g, "")
+    .replace(/(^|\n)(~{3,})[^\r\n]*\r?\n[\s\S]*?\r?\n\2[ \t]*(?=\r?\n|$)/g, "$1")
+    .replace(/\x60[^\x60]*\x60/g, "")
+    .replace(/<Quiz\b[^>]*>[\s\S]*?<\/Quiz>/g, "")
+    .replace(/<QuizResults\b[^>]*\/?>/g, "");
+
+  const standaloneQuestion = [
+    /^#{1,6}\s*(?:Q\d{1,3}\b|Question\s*\d+\b)/im,
+    /^[ \t]*(?:Q\d{1,3}\b|Question\s*\d+\b)\s*(?:[.):—-]|$)/im,
+    /^[ \t]*\d{1,3}[.)]\s+[^\r\n]*\?/m,
+    /^[ \t]*\*\*(?:Question|Answer|Solution|Explanation)\b/im
+  ];
+
+  if (standaloneQuestion.some(pattern => pattern.test(source))) {
+    errors.push(label + ": interactive question-bank content must remain inside native Quiz blocks; standalone Markdown questions/answers are not allowed");
+  }
+}
+
 function checkQuizPage(data, label, minimum = 0) {
   checkNoCollapsedQuestionContent(data, label);
+  checkNoStandaloneQuizQuestionContent(data, label);
   const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
+  const openingTags = [...data.matchAll(/<Quiz\b/g)].length;
+  if (openingTags !== matches.length) errors.push(label + ": every interactive question must use a complete native Quiz block");
   const ids = new Set();
 
   for (const [index, match] of matches.entries()) {
