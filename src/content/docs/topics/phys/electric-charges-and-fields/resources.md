@@ -16,12 +16,32 @@ sidebar:
 
 ## CHSE question-bank references
 
-- [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — official chapter-level fill-in-the-blank and objective question source. Its chapter-one opening section covers quantisation, signs of charge, Coulomb force, field units and other electrostatics concepts. It is a question bank, **not an annual examination paper**.
-- [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — official Odisha Government practice source, Chapter One, pages 1–8. It includes objective, short-answer and longer electrostatics exercises. It was produced for an earlier examination pattern, so its questions were used only as a topic/practice locator and were filtered against the rationalised 2024 CHSE syllabus.
+- [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — official chapter-level fill-in-the-blank and objective question source. Its Electrostatics fill-ins Q1–Q27 cover charge properties, Coulomb force, field intensity, dipole moment and equilibrium, electric flux and enclosed-charge flux; Unit I MCQs include multiple-charge field/force and dipole-field question families. It is a question bank, **not an annual examination paper**.
+- [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — official Odisha Government practice source, Chapter One, pages 1–8. It includes objective, short-answer and longer electrostatics exercises. It predates the current cohort syllabus and is retained only as supplementary question-family/practice material. Use the regular subject-specific 2023–24 Physics P1 syllabus above as the scope authority; the vocational BFC PCMB syllabus is not applicable to regular +2 Science.
 
 ### Question provenance
 
-The current Boards Questions page contains one paraphrased annual-paper record (2025(A), Group A Q1(a)) and 30 independently worded Practice problems grounded in the CHSE question-bank/workbook sources below. Its previous scope filter relied on the vocational BFC PCMB document and is not valid for regular +2 Science. The Board bank therefore requires a separate one-file audit against the full regular P1 topic list before it can be treated as complete. The year and item number are tied to the printed scan linked below; the scan is hosted by a third party, not by CHSE.
+The `boards-questions.md` page now contains 41 numbered written-response questions: 40 independently worded CHSE-syllabus Practice items and one separately identified, paraphrased 2025(A) Group A Q1(a) annual-paper record (Q31). Q32–Q41 were added to cover the regular P1 syllabus families that the earlier BFC-based audit had wrongly left outside the Board core. Only Q31 is presented as an annual-paper PYQ; official Question Bank items below are source-family references, not annual examination questions. The printed-paper scan is hosted by a third party, not by CHSE.
+
+### Board-bank question-family source map
+
+The following is a source map for the current 41-question Board page. Practice questions are independently worded; source question numbers identify the topic families used for grounding, not verbatim reproductions.
+
+| Board-page questions | Coverage | Source / locator |
+|---|---|---|
+| Q01–Q06 | Elementary charge, quantisation, charge transfer, conservation and additivity | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q1–Q7. |
+| Q07–Q16 | Coulomb's law, force direction, inverse-square dependence and multiple-charge interactions | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q8–Q14 and Unit I MCQs Q8, Q18 and Q32; regular P1 syllabus. |
+| Q17–Q26 | Electric-field definition, SI unit, point-charge field, test-charge force and field comparisons | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q15–Q17; regular P1 syllabus for the point-charge field. |
+| Q27–Q30 | Direction, field-line tangent, non-intersection and relative field strength | Regular CHSE Physics 2023–24 P1 syllabus topic “electric field lines”; these are independently written Practice prompts. |
+| Q31 | Coulomb's law annual-paper record | CHSE Physics 2025(A), Group A Q1(a), paraphrased; third-party-hosted printed-paper scan identified below. |
+| Q32 | Superposition / field due to multiple charges | CHSE Physics Question Bank 2023, Unit I MCQ Q2; numerical values independently written for Practice. |
+| Q33 | Linear, surface and volume charge densities | Regular CHSE Physics 2023–24 P1 syllabus, which includes continuous charge distributions. |
+| Q34 | Dipole moment magnitude and direction | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q18–Q19. |
+| Q35 | Short-dipole axial/equatorial field | CHSE Physics Question Bank 2023, Unit I MCQ Q13; derivation aligned to regular P1. |
+| Q36 | Dipole torque, potential energy and equilibrium | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q20–Q21 and Q26–Q27. |
+| Q37 | Electric flux definition, SI unit and angle dependence | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q22–Q23; regular P1 syllabus. |
+| Q38 | Gauss's law and zero net flux for an enclosed dipole | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q24–Q25. |
+| Q39–Q41 | Gauss-law applications to an infinite line, infinite plane sheet and thin spherical shell | Regular CHSE Physics 2023–24 P1 syllabus, which names all three applications explicitly. |
 
 ## Entrance-exam syllabus references
 
@@ -68,9 +88,9 @@ The current Boards Questions page contains one paraphrased annual-paper record (
 ## Verified CHSE PYQ and paper-scope audit
 
 - **Included:** [CHSE Physics 2025(A) paper scan — printed first page](https://cdn.aglasem.com/aglasem-doc/de41bb84-2429-11f1-be8b-0a5e36bc6706/1.jpg). Group A Q1(a) asks which law governs the force between stationary electric charges. It is paraphrased as Q31; the answer is Coulomb's law. The printed paper cover identifies the annual paper as 2025(A). This is a third-party-hosted scan, not an official CHSE-hosted copy; use the [Sikhya Jyoti official question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) for the authoritative archive.
-- **Syllabus compatibility correction:** the same 2025(A) scan has a Gauss-law/line-charge question (printed page 17, Group C Q3(b)) and a later question on dipole torque and field inside a spherical shell (printed page 21, Group D Q5). The 2024(A) Set B scan also includes a dipole-field derivation (printed Q8). These topic families are included in the regular CHSE 2023–24 subject-specific Physics syllabus (P1), so the previous claim that they are outside Board scope was incorrect and based on the vocational BFC PCMB document. They are not in the current Board page and must be considered during its separate question-bank audit; source identity and answer-key verification must still be checked independently.
+- **Syllabus compatibility correction:** the same 2025(A) scan has a Gauss-law/line-charge question (printed page 17, Group C Q3(b)) and a later question on dipole torque and field inside a spherical shell (printed page 21, Group D Q5). The 2024(A) Set B scan also includes a dipole-field derivation (printed Q8). These topic families are included in the regular CHSE 2023–24 subject-specific Physics syllabus (P1); the previous claim that they were outside Board scope was incorrect and based on the vocational BFC PCMB document. The current Board page now covers the same syllabus families as independent Practice at Q35–Q36 and Q39–Q41. Those specific annual-paper stems are not counted as additional PYQs because the scan is third-party-hosted and has not been independently matched to an official CHSE-hosted paper and answer key. This is a provenance distinction, not a syllabus exclusion.
 
-The included item is paraphrased rather than reproduced verbatim. The 2025(A) scan was checked directly at the printed question page; the official portal is linked for independent verification.
+Only Q31 is treated as the paraphrased 2025(A) annual-paper record; all other Board items are marked Practice. The scan was checked at the printed question page but is third-party-hosted. The [Sikhya Jyoti official question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) remains the authoritative archive for independent paper verification.
 
 ## NEET UG syllabus, PYQ sources and bank composition
 
