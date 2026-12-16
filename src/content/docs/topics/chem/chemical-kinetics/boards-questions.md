@@ -294,17 +294,21 @@ $
 **Answer:** After 20 min, 80% remains:
 
 $
-k=\frac{2.303}{20}\log\frac{100}{80}
-=\frac{\ln(1.25)}{20}
-=0.01116\ \mathrm{min^{-1}}.
+\begin{aligned}
+k&=\frac{2.303}{20}\log\frac{100}{80}\\
+&=\frac{\ln(1.25)}{20}\\
+&=0.01116\ \mathrm{min^{-1}}.
+\end{aligned}
 $
 
 For 80% completion, 20% remains:
 
 $
-t=\frac{\ln 5}{k}
-=\frac{20\ln5}{\ln1.25}
-\approx144.3\ \mathrm{min}.
+\begin{aligned}
+t&=\frac{\ln 5}{k}\\
+&=\frac{20\ln5}{\ln1.25}\\
+&\approx144.3\ \mathrm{min}.
+\end{aligned}
 $
 
 ### Q23 — A first-order reaction is 90% complete in 10 min. Find its rate constant.
@@ -328,9 +332,11 @@ $
 **Answer:**
 
 $
-k=\frac{0.693}{t_{1/2}}
-=\frac{0.693}{100}
-=6.93\times10^{-3}\ \mathrm{s^{-1}}.
+\begin{aligned}
+k&=\frac{0.693}{t_{1/2}}\\
+&=\frac{0.693}{100}\\
+&=6.93\times10^{-3}\ \mathrm{s^{-1}}.
+\end{aligned}
 $
 
 ### Q25 — A first-order reaction has a half-life of 25 min. What fraction of the reactant remains after 50 min?
@@ -340,9 +346,11 @@ $
 **Answer:** Fifty minutes is two half-lives:
 
 $
+\begin{aligned}
 \frac{[A]_t}{[A]_0}
-=\left(\frac12\right)^{50/25}
-=\boxed{\frac14}.
+&=\left(\frac12\right)^{50/25}\\
+&=\boxed{\frac14}.
+\end{aligned}
 $
 
 Thus 25% remains and 75% has reacted.
