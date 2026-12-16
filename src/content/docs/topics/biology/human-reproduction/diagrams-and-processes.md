@@ -55,7 +55,7 @@ flowchart TD
 ## Menstrual cycle — ovarian and uterine events
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Menstrual phase; Endometrium sheds"] --> B["Follicular / proliferative; Follicle grows; endometrium repairs"]
   B --> C["Ovulation; LH surge; secondary oocyte released"]
   C --> D["Luteal / secretory; Corpus luteum; progesterone"]

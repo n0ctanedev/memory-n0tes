@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
 <title id="title">Human female reproductive system, detailed frontal schematic</title>
-<desc id="desc">A frontal view showing paired ovaries with developing follicles, fimbriae, infundibulum, ampulla and isthmus of each oviduct, uterus with endometrium and myometrium, cervix and vagina. Simplified and not to scale.</desc>
+<desc id="desc">A frontal view showing paired ovaries with developing follicles, fimbriae, infundibulum, ampulla and isthmus of each oviduct, uterus with perimetrium, myometrium and endometrium, cervix and vagina. Simplified and not to scale.</desc>
 <defs>
  <linearGradient id="uterus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--n0ct-secondary)" stop-opacity=".18"/><stop offset="1" stop-color="var(--n0ct-secondary)" stop-opacity=".05"/></linearGradient>
  <linearGradient id="ovary" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--n0ct-accent)" stop-opacity=".22"/><stop offset="1" stop-color="var(--n0ct-accent)" stop-opacity=".06"/></linearGradient>
@@ -50,6 +50,7 @@
  <text x="65" y="590" stroke="none">Isthmus</text><path d="M150 585 L340 585 L470 315" fill="none"/>
  <text x="820" y="155" stroke="none" font-weight="700">Uterine fundus</text><path d="M810 160 L740 160 L680 250" fill="none"/>
  <text x="890" y="260" stroke="none">Uterine body</text><path d="M880 265 L790 265 L710 360" fill="none"/>
+ <text x="900" y="315" stroke="none">Perimetrium</text><path d="M890 320 L800 320 L733 330" fill="none"/>
  <text x="900" y="355" stroke="none">Myometrium</text><path d="M890 360 L790 360 L700 400" fill="none"/>
  <text x="900" y="435" stroke="none">Endometrium</text><path d="M890 440 L790 440 L660 420" fill="none"/>
  <text x="900" y="570" stroke="none">Cervix</text><path d="M890 565 L730 565 L640 640" fill="none"/>

@@ -26,13 +26,18 @@ globalThis.DOMPurify = DOMPurify;
 
 const { default: mermaid } = await import('mermaid');
 
-const sourcePath = 'src/content/docs/topics/biology/human-reproduction/index.mdx';
-const source = await readFile(sourcePath, 'utf8');
-const lines = source.split(/\r?\n/);
+const sourcePaths = [
+  'src/content/docs/topics/biology/human-reproduction/index.mdx',
+  'src/content/docs/topics/biology/human-reproduction/diagrams-and-processes.md',
+];
 const diagrams = [];
-let heading = 'Unlabelled diagram';
 
-for (let i = 0; i < lines.length; i += 1) {
+for (const sourcePath of sourcePaths) {
+  const source = await readFile(sourcePath, 'utf8');
+  const lines = source.split(/\r?\n/);
+  let heading = 'Unlabelled diagram';
+
+  for (let i = 0; i < lines.length; i += 1) {
   const current = lines[i].match(/^#{1,6}\s+(.+)$/);
   if (current) heading = current[1].trim();
 
@@ -55,13 +60,14 @@ for (let i = 0; i < lines.length; i += 1) {
     throw new Error(`Unclosed Mermaid fence after heading: ${heading}`);
   }
 
-  diagrams.push({ heading, definition: definition.join('\n').trim() });
+  diagrams.push({ sourcePath, heading, definition: definition.join('\n').trim() });
+  }
 }
 
-const expectedCount = 6;
+const expectedCount = 11;
 if (diagrams.length !== expectedCount) {
   throw new Error(
-    `Expected ${expectedCount} Mermaid diagrams in ${sourcePath}; found ${diagrams.length}.`,
+    `Expected ${expectedCount} Mermaid diagrams across ${sourcePaths.join(', ')}; found ${diagrams.length}.`,
   );
 }
 
@@ -72,7 +78,7 @@ for (const [index, diagram] of diagrams.entries()) {
   if (!result || typeof result.diagramType !== 'string') {
     throw new Error(`Mermaid did not recognise diagram ${index + 1}: ${diagram.heading}`);
   }
-  process.stdout.write(`✓ ${diagram.heading} (${result.diagramType})\n`);
+  process.stdout.write(`✓ ${diagram.sourcePath} · ${diagram.heading} (${result.diagramType})\n`);
 }
 
-process.stdout.write(`Validated all ${diagrams.length} Human Reproduction Mermaid diagrams.\n`);
+process.stdout.write(`Validated all ${diagrams.length} Human Reproduction Mermaid diagrams across ${sourcePaths.length} pages.\n`);
