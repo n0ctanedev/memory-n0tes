@@ -1,6 +1,6 @@
 ---
 title: "Probability — Boards Questions"
-description: "Thirty direct Elements of Mathematics Class XII exercise questions with worked answers, restricted to the rationalised CHSE Probability syllabus."
+description: "Thirty-three direct Elements of Mathematics Class XII exercise questions and subparts with worked answers, aligned to the regular CHSE Probability syllabus."
 sidebar:
   label: "Boards Questions"
   order: 6
@@ -13,10 +13,11 @@ sidebar:
 - [Exercise 6(a) — Conditional probability, multiplication and independence](#exercise-6a-conditional-probability-multiplication-and-independence)
 - [Exercise 6(b) — Sequential and repeated events](#exercise-6b-sequential-and-repeated-events)
 - [Exercise 6(c) — Total probability and Bayes' theorem](#exercise-6c-total-probability-and-bayes-theorem)
+- [Exercise 6(d) — Random variables and distributions](#exercise-6d-random-variables-and-distributions)
 
 **Primary textbook:** [Elements of Mathematics, Class XII, Part 1 — Chapter 6: Probability (maintainer-supplied PDF)](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf), Odisha State Bureau of Textbook Preparation and Production, 2017 edition, ISBN 978-81-8005-397-9.
 
-The question statements below are taken from the printed exercises; original exercise and question numbers are retained. Worked solutions are supplied for revision. The selection is restricted to the current CHSE Unit VI scope: conditional probability, multiplication theorem, independent events, total probability and Bayes' theorem. Random variables, probability distributions, expectation and binomial distribution are excluded.
+The question statements below are taken from the printed Elements exercises; original exercise and question numbers are retained. Worked solutions are supplied for revision. The regular CHSE Class XII Unit VI scope includes conditional probability, multiplication theorem, independent events, total probability, Bayes' theorem, random variables, probability distributions and the mean of a random variable. Q31–Q33 add direct Exercise 6(d) items for these topics. The variance subpart of Exercise 6(d) Q2 is omitted because variance is not listed in CHSE Unit VI.
 
 ## Exercise 6(a): Conditional probability, multiplication and independence
 
@@ -543,3 +544,74 @@ Take the data of question number 3. If a member from any one of the adult popula
 From Question 29, $P(A)=0.21$. Also, $P(F\cap A)=0.5(0.1)=0.05$.
 
 $\boxed{P(F\mid A)=\frac{P(F\cap A)}{P(A)}=\frac{0.05}{0.21}=\frac5{21}}$.
+
+
+## Exercise 6(d): Random variables and distributions
+
+### Q31 — Elements, Exercise 6(d), Question 1
+
+State which of the following tables can represent a probability distribution of a random variable $X$. Give a reason for each.
+
+(a) $X: 0,1,2,3,4$; $P(X): 0.1,0.2,0.3,0.4,0.1$.
+
+(b) $X: 0,1,2,3$; $P(X): 0.15,0.35,0.25,0.2$.
+
+(c) $X: 0,1,2,3,4,5$; $P(X): 0.4,R,0.6,R^2,0.7,0.3$.
+
+**Answer**
+
+A probability distribution requires non-negative probabilities and total probability equal to 1.
+
+(a) The sum is $1.1$, so it is not a distribution.
+
+(b) The sum is $0.95$, so it is not a distribution.
+
+(c) The sum is $2+R+R^2$. For real $R$, this is at least $1.75$, so it cannot equal 1. Hence it is not a distribution.
+
+### Q32 — Elements, Exercise 6(d), Question 8
+
+A random variable $X$ has the following probability distribution:
+
+| $x$ | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| $P(X=x)$ | 0 | $R$ | $2R$ | $3R$ | $3R$ | $R$ |
+
+Find (a) $R$, (b) $P(X<4)$, (c) $P(X\geq2)$ and (d) $P(2\leq X\leq5)$.
+
+**Answer**
+
+The total probability is 1:
+
+$
+R+2R+3R+3R+R=10R=1.
+$
+
+Thus $R=0.1$.
+
+$
+\begin{aligned}
+P(X<4)&=6R=0.6,\\
+P(X\geq2)&=9R=0.9,\\
+P(2\leq X\leq5)&=9R=0.9.
+\end{aligned}
+$
+
+### Q33 — Elements, Exercise 6(d), Question 2 (distribution and mean parts)
+
+Find the probability distribution and mean of the number of doublets in four throws of a pair of fair dice. (The printed question also asks for variance; that subpart is omitted because variance is not listed in regular CHSE Unit VI.)
+
+**Answer**
+
+Let $X$ be the number of doublets in four independent throws of a pair of dice. For one throw, $p=1/6$ and $q=5/6$.
+
+$
+P(X=r)=\binom{4}{r}\left(\frac16\right)^r\left(\frac56\right)^{4-r},\quad r=0,1,2,3,4.
+$
+
+| $r$ | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| $P(X=r)$ | $625/1296$ | $500/1296$ | $150/1296$ | $20/1296$ | $1/1296$ |
+
+$
+E(X)=np=4\left(\frac16\right)=\boxed{\frac23}.
+$

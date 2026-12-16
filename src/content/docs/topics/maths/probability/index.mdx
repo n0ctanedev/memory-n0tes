@@ -61,19 +61,19 @@ import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
 - [Independent events](#independent-events)
 - [Total probability](#total-probability)
 - [Bayes' theorem](#bayes-theorem)
-- [JEE Main and JEE Advanced 2026: random variables and distributions](#jee-main-and-jee-advanced-2026-random-variables-and-distributions)
-- [JEE Advanced 2026 and Elements: mean of a random variable](#jee-advanced-2026-and-elements-textbook-mean-of-a-random-variable)
+- [Random variables and probability distributions](#random-variables-and-probability-distributions)
+- [Mean of a random variable](#mean-of-a-random-variable)
 - [JEE and Elements textbook extensions](#jee-and-elements-textbook-extensions)
 - [Method selection and common traps](#method-selection-and-common-traps)
 - [Rapid revision](#rapid-revision)
 
 ## CHSE scope and notation
 
-The current CHSE Odisha Class XII Probability core, under **BFC-PCMB Rationalised 2024**, includes **conditional probability, the multiplication theorem, independent events, total probability and Bayes' theorem**. It does not list random variables, probability distributions or the mean of a random variable. Those topics appeared in the older 2023 subject-specific Mathematics syllabus, but that older list is not the current rationalised Board scope.
+The regular CHSE Odisha +2 Science Class XII Mathematics syllabus, Unit VI — Probability, includes **conditional probability, the multiplication theorem, independent events, total probability, Bayes' theorem, random variables, probability distributions and the mean of a random variable**. The subject-specific CHSE Mathematics (Rationalised 2023) Class XII section is the governing source; the vocational BFC PCMB Rationalised 2024 document must not replace it.
 
 Let $S$ be the sample space; $A,B,E,F$ denote events; $A'$ is the complement of $A$; and $A\cap B$ means both events occur. The expression $P(A\mid B)$ means the probability of $A$ after restricting attention to outcomes in $B$.
 
-**Keep extensions separate:** JEE Main 2027 includes a probability distribution of a random variable; JEE Advanced 2026 also includes random variables and their mean/variance. The mean is not specified in the JEE Main 2027 Probability unit. The older CHSE 2023 subject-specific list contained random variables, distributions and mean, but the current 2024 rationalised Board core omits them. Variance is a JEE Advanced 2026 / Elements extension. Bernoulli trials and the binomial distribution are wider Elements textbook content and are not listed in the JEE Main 2027 or JEE Advanced 2026 Probability units.
+**Keep the remaining extensions separate:** The addition theorem is listed in JEE Main 2027 but not in CHSE Unit VI. Variance is included in the published JEE Advanced 2026 reference but is not listed in CHSE Unit VI. Bernoulli trials and the binomial distribution are wider Elements textbook context and are not listed in the checked JEE Main 2027 or JEE Advanced 2026 Probability units. CHSE and JEE include random-variable distributions; CHSE and JEE Advanced 2026 include the mean/expectation.
 
 ## Events and basic rules
 
@@ -213,6 +213,43 @@ $
 
 The denominator includes defective output from every machine, not only $M_2$.
 
+## Random variables and probability distributions
+
+A **random variable** $X$ assigns a real number to each outcome of a random experiment. Its possible values and their probabilities form a probability distribution.
+
+For possible values $x_1,\ldots,x_n$, write $p_i=P(X=x_i)$. A valid discrete distribution must satisfy:
+
+{/* reference-formula */}
+$
+\boxed{p_i\geq0\quad\text{for every }i,\qquad \sum_{i=1}^{n}p_i=1}
+$
+
+| Wording | Values to include |
+|---|---|
+| $P(X<a)$ | Values strictly below $a$ |
+| $P(X\leq a)$ | Values below $a$ and $a$ itself |
+| $P(X>a)$ | Values strictly above $a$ |
+| $P(X\geq a)$ | Values at least $a$, including $a$ |
+
+**Worked example.** If $X$ takes $0,1,2$ with probabilities $1/4,1/2,1/4$, then $P(X\geq1)=1/2+1/4=3/4$.
+
+
+
+## Mean of a random variable
+
+The mean or mathematical expectation is the probability-weighted average of the values. For a discrete variable:
+
+{/* reference-formula */}
+$
+\boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
+$
+
+Calculate $x_i p_i$ for every row and add the products. Do not take the unweighted average unless all outcomes are equally likely.
+
+For the previous distribution, $E(X)=0(1/4)+1(1/2)+2(1/4)=1$. The mean is a long-run average; it does not need to be one of the possible values of $X$.
+
+
+
 ## Method selection and common traps
 
 | Question structure | First method to consider |
@@ -239,51 +276,20 @@ The denominator includes defective output from every machine, not only $M_2$.
 | Independence | $P(A\cap B)=P(A)P(B)$ |
 | Total probability | $P(A)=\sum_iP(E_i)P(A\mid E_i)$ |
 | Bayes | Prior × likelihood divided by total evidence |
+| Random-variable distribution | $p_i\geq0$, $\sum_i p_i=1$ |
+| Mean of a random variable | $E(X)=\sum_i x_ip_i$ |
 
 **Last check:** identify the conditioning event first; write the partition before total probability/Bayes; update counts after a non-replacement draw; and ensure each partition is disjoint and exhaustive.
 
 [Formula sheet](/topics/maths/probability/formula-sheet/) · [Derivations](/topics/maths/probability/derivations/) · [Boards Questions](/topics/maths/probability/boards-questions/) · [General MCQ](/topics/maths/probability/general-mcq/) · [JEE Main](/topics/maths/probability/jee-mains/) · [JEE Advanced](/topics/maths/probability/jee-advanced/) · [Resources](/topics/maths/probability/resources/)
 
-<small>Primary current Board source: [CHSE BFC-PCMB Rationalised 2024 syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf), Unit VI, printed page 31. The [older 2023 subject-specific Mathematics syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) is historical context only; its additional random-variable/distribution/mean topics were not retained in the 2024 rationalised Board core.</small>
+<small>Primary regular Board source: [CHSE Mathematics (Rationalised 2023), Class XII section](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf#page=6), printed pages 6–8. Unit VI includes random variables, probability distributions and the mean of a random variable. The separate BFC PCMB Rationalised 2024 PDF is a vocational-stream document and is not the regular +2 Science Mathematics authority.</small>
 
 ## JEE and Elements textbook extensions
 
 <Aside type="caution">
   **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The following addition-theorem, random-variable/distribution/expectation, variance and wider Elements material is retained for the named entrance sessions or textbook preparation. These topics appeared in the older 2023 subject-specific CHSE syllabus but were not retained in the current rationalised Board unit. The JEE Advanced 2026 reference is not confirmation of the unpublished 2027 syllabus. Probability is not a NEET subject.
 </Aside>
-
-### JEE Main and JEE Advanced 2026 random variables and distributions
-
-A **random variable** $X$ assigns a real number to each outcome of a random experiment. Its possible values and their probabilities form a probability distribution.
-
-For possible values $x_1,\ldots,x_n$, write $p_i=P(X=x_i)$. A valid discrete distribution must satisfy:
-
-{/* reference-formula */}
-$
-\boxed{p_i\geq0\quad\text{for every }i,\qquad \sum_{i=1}^{n}p_i=1}
-$
-
-| Wording | Values to include |
-|---|---|
-| $P(X<a)$ | Values strictly below $a$ |
-| $P(X\leq a)$ | Values below $a$ and $a$ itself |
-| $P(X>a)$ | Values strictly above $a$ |
-| $P(X\geq a)$ | Values at least $a$, including $a$ |
-
-**Worked example.** If $X$ takes $0,1,2$ with probabilities $1/4,1/2,1/4$, then $P(X\geq1)=1/2+1/4=3/4$.
-
-### JEE Advanced 2026 and Elements textbook mean of a random variable
-
-The mean or mathematical expectation is the probability-weighted average of the values. For a discrete variable:
-
-{/* reference-formula */}
-$
-\boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
-$
-
-Calculate $x_i p_i$ for every row and add the products. Do not take the unweighted average unless all outcomes are equally likely.
-
-For the previous distribution, $E(X)=0(1/4)+1(1/2)+2(1/4)=1$. The mean is a long-run average; it does not need to be one of the possible values of $X$.
 
 ### JEE Main 2027 addition theorem (JEE Advanced 2026 reference)
 
