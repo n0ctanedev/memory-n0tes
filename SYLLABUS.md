@@ -108,7 +108,7 @@ The CHSE Class XII Physics subject-specific table assigns marks to combined unit
 |---|---:|---:|---|
 | VI. Reproduction | 5 | 11 | Shared across Sexual Reproduction in Flowering Plants (Botany) and Human Reproduction + Reproductive Health (Zoology). |
 | VII. Genetics and Evolution | 11 | 9 | Shared across Principles of Inheritance and Variation, Molecular Basis of Inheritance, and Evolution. |
-| VIII. Biology and Human Welfare | 6 | 6 | Shared across Microbes in Human Welfare (Botany) and Human Health and Diseases (Zoology). |
+| VIII. Biology and Human Welfare | 6 | 6 | Shared across Microbes in Human Welfare (Botany) and Human Health and Disease (Zoology). |
 | IX. Biotechnology and its Applications | 6 | 6 | Shared across the two Biotechnology chapters. |
 | X. Ecology and Environment | 7 | 3 | Shared across Organisms and Populations + Ecosystem (Botany) and Biodiversity and its Conservation (Zoology). |
 | **Total** | **35** | **35** | **70 theory marks** |
@@ -159,7 +159,7 @@ The CHSE Biology subject-specific table allocates marks to the Botany/Zoology un
 | Applications of the Integrals | Included; Unit III (35 marks shared) | Included — Unit 8, area under curves. | Not included. |
 | Differential Equations | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 9, Differential Equations. | Not included. |
 | [Vectors](src/content/docs/topics/maths/vector-algebra/index.mdx) | Included; Unit IV (14 marks shared with Three-Dimensional Geometry) | Included — Unit 12, Vector Algebra. | Not included. |
-| Three-Dimensional Geometry | Included; Unit IV (14 marks shared) | Partial — included in Unit 11; JEE also specifies space coordinates, shortest distance and skew lines. | Not included. |
+| Three-Dimensional Geometry | Included; Unit IV (14 marks shared) | Partial — included in Unit 11; JEE additionally specifies space-coordinate distance/section tools and broader line methods. Skew lines and shortest distance are also CHSE-prescribed. | Not included. |
 | Linear Programming | Included; Unit V (5 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
 | [Probability](src/content/docs/topics/maths/probability/index.mdx) | Included; Unit VI (8 marks) | Partial — probability is included in Unit 13, which also includes Statistics and probability distributions. | Not included. |
 
@@ -831,7 +831,7 @@ The following JEE Main/NEET units appear in the entrance syllabi but are not CHS
 | Principles of Inheritance and Variation (Botany + Zoology) | Included; Unit VII Botany 11 + Zoology 9 marks shared with Molecular Basis/Evolution | Not included. | Included — Unit 7, Genetics and Evolution |
 | Molecular Basis of Inheritance (Botany) | Included; Unit VII Botany = 11 marks shared | Not included. | Included — Unit 7 |
 | Evolution (Zoology) | Included; Unit VII Zoology = 9 marks shared | Not included. | Included — Unit 7 |
-| Human Health and Diseases (Zoology) | Included; Unit VIII Zoology = 6 marks shared with Microbes in Human Welfare | Not included. | Included — Unit 8, Biology and Human Welfare |
+| Human Health and Disease (Zoology) | Included; Unit VIII Zoology = 6 marks shared with Microbes in Human Welfare | Not included. | Included — Unit 8, Biology and Human Welfare |
 | Microbes in Human Welfare (Botany) | Included; Unit VIII Botany = 6 marks shared | Not included. | Included — Unit 8 |
 | Biotechnology — Principles and Processes (Zoology) | Included; Unit IX Zoology = 6 marks shared with Biotechnology and its Applications | Not included. | Included — Unit 9, Biotechnology and its Applications |
 | Biotechnology and its Applications (Botany) | Included; Unit IX Botany = 6 marks shared | Not included. | Included — Unit 9 |
@@ -936,7 +936,7 @@ The CHSE topics in this section are transcribed from the official subject-specif
 - Unit 7 lists the same evidence, modern synthesis, mechanisms of evolution, gene flow/drift, Hardy–Weinberg principle, adaptive radiation and human evolution.
 - These are **not** NEET-only: keep them in the CHSE Board sequence.
 
-### B7. Human Health and Diseases (Zoology)
+### B7. Human Health and Disease (Zoology)
 
 **CHSE Odisha**
 - Pathogens and parasites causing malaria, filariasis, ascariasis, typhoid, pneumonia, common cold, amoebiasis, ringworm, dengue and chikungunya.
