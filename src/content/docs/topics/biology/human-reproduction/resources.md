@@ -33,12 +33,48 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 
 ### NEET bank source-status ledger
 
-- **30 adapted PYQ paper records; 0 original filler; 0 publisher-sample items.** Selected years: NEET UG 2026 Re-Examination, 2025, 2024 (including the 1,563-candidate re-examination), 2023 (including Manipur), 2022, 2021, 2020, 2019, 2018, 2017 and 2015.
-- These are **secondary-source paper-record adaptations**, not official-paper-verified PYQs. The archive record provides the stated exam/year/session and, in some cases, a question number. Where the original booklet question number was not established, the page explicitly calls it an *archive record* rather than implying that the archive's sequence number is the official booklet number.
-- The question wording and option order have been paraphrased/reconstructed for a compact native Quiz format; these are not verbatim paper reproductions. The answer explanations were checked against the chapter concepts and compared with the answer reports on the independent chapter-wise archives.
-- The NTA 2026 final answer-key PDF is directly linked above, but the precise booklet code/order for each selected question has not been independently matched. No question in this set is therefore represented as directly authenticated against an original official NTA question-paper booklet and its exact matching key.
-- **Search limitation:** the inspected chapter archives contain many more questions than the 24 selected here. This first release prioritises distinct recent question families and syllabus fit; it is not a claim that every question from every archive, AIPMT year or alternate paper/shift has been exhausted. Continue the year/shift audit and upgrade only those records that can be matched to an original paper and the correct official key. Do not promote a secondary archive claim to *verified PYQ* without that check.
+- **30 adapted paper records; 0 original filler; 0 publisher-sample items.** Selection spans NEET UG 2026 Re-Examination, 2025, NEET 2024 and its 1,563-candidate re-examination, NEET 2023 and Manipur, 2022, 2021, 2020, 2019, 2018, 2017, AIPMT 2015 and AIPMT 2015 Re-Test.
+- All 30 are **secondary-source paper-record adaptations**, not official-paper-verified PYQs. Every Quiz now carries a direct archive link and a source record identifying the paper locator or archive-sequence number. The complete stable-ID-to-source map follows below.
+- An archive's question sequence is not automatically the official paper question number. Where archives disagree, the record identifies both locators and retains the stable Quiz ID; where no paper number was independently established, the entry remains explicitly an archive record.
+- Question wording and option order are paraphrased/reconstructed for the compact native Quiz format; they are not verbatim paper reproductions. Explanations were checked against chapter concepts and compared with answer reports available from the named archives.
+- Turron states that its questions come from published copies of papers rather than NTA's own booklets. It reports NTA final-key answers for NEET 2021, 2022, 2023, 2023 Manipur, 2025 and the 2026 Re-Examination; that archive claim is not a direct booklet-code/key match by this project. Other years are not described as Turron-key-verified.
+- **Archive coverage:** Turron lists 58 questions across 18 NEET/AIPMT papers (2014–2026); NEET Coaching lists 109 questions across 33 papers (2006–2026); NEETPrep exposes a separate 2006–2015 question sequence. This 30-item selection does not exhaust any inspected archive, all years, all shifts, or every alternate/regional paper. The selection prioritises distinct question families and syllabus fit. Continue the year/shift audit before claiming completeness.
 - The cancelled NEET UG 2026 sitting held on 3 May is excluded; it was cancelled and no NTA final answer key was issued for that sitting.
+
+#### Question-level source map
+
+| Stable Quiz ID | Paper / archive identity | Secondary locator and verification note |
+|---|---|---|
+| `bio-human-reproduction-neet-2026-re-q147` | Re-NEET 2026, 21 June, paper Q147 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2026-re-q149` | Re-NEET 2026, 21 June, paper Q149 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2026-re-q150` | Re-NEET 2026, 21 June, paper Q150 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2026-re-q164` | Re-NEET 2026, 21 June, paper Q164 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2025-q100` | NEET 2025, paper Q100 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2025-q111` | NEET 2025, paper Q111 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2025-q119` | NEET 2025, paper Q119 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2025-q133` | NEET 2025, paper Q133 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2024-reexam-q18` | NEET 2024 Re-Examination (1,563 candidates), archive Q18 | NEET Coaching sequence Q18; original booklet number not established. |
+| `bio-human-reproduction-neet-2024-reexam-q20` | NEET 2024 Re-Examination (1,563 candidates), archive Q20 | NEET Coaching sequence Q20; original booklet number not established. |
+| `bio-human-reproduction-neet-2024-q22` | NEET 2024 archive Q22; matching Turron paper-copy Q176 | Secondary archives use different numbering; no direct NTA-booklet match. |
+| `bio-human-reproduction-neet-2023-manipur-q163` | NEET 2023 Manipur, paper Q163 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2023-manipur-q180` | NEET 2023 Manipur, paper Q180 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2023-q153` | NEET 2023, paper Q153 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2023-q161` | NEET 2023, paper Q161 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2023-q173` | NEET 2023, paper Q173 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2022-q151` | NEET 2022, paper Q151 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2022-q157` | NEET 2022, paper Q157 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2022-q170` | NEET 2022, paper Q170 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2021-q182` | NEET 2021, paper Q182 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2021-q186` | NEET 2021, paper Q186 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2021-q193` | NEET 2021, paper Q193 | Turron paper copy; archive reports NTA final-key answer. |
+| `bio-human-reproduction-neet-2020-q46` | NEET Coaching archive Q46; matching Turron paper-copy Q67 | Secondary archives use different numbering; no direct NTA-booklet match. |
+| `bio-human-reproduction-neet-2019-q96` | NEET 2019, paper Q96 | Turron paper copy; secondary locator only. |
+| `bio-human-reproduction-neet-2018-q132` | NEET 2018, paper Q132 | Turron paper copy; secondary locator only. |
+| `bio-human-reproduction-neet-2018-q138` | NEET 2018, paper Q138 | Turron paper copy; secondary locator only. |
+| `bio-human-reproduction-neet-2018-q148` | NEET 2018, paper Q148 | Turron paper copy; secondary locator only. |
+| `bio-human-reproduction-neet-2017-q56` | NEET Coaching archive Q56; matching Turron paper-copy Q139 | Secondary archives use different numbering; no direct NTA-booklet match. |
+| `bio-human-reproduction-neet-2015-q2` | AIPMT 2015 Re-Test paper Q132; NEETPrep Q2 / NEET Coaching Q65 | Three archives identify the same acellular antral-follicle item; stable ID retains NEETPrep sequence suffix. |
+| `bio-human-reproduction-neet-2015-q4` | AIPMT 2015 paper Q112; NEETPrep Q4 / NEET Coaching Q69 | Three archives identify the same parturition item; stable ID retains NEETPrep sequence suffix. |
 
 ## Hindi revision-video audit
 
