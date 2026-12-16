@@ -1,6 +1,6 @@
 ---
 title: "Solutions — Formula Sheet"
-description: "Concentration, vapour pressure, colligative-property and van't Hoff reference formulas"
+description: "Regular CHSE concentration, vapour-pressure, colligative-property and van't Hoff reference formulas"
 sidebar:
   label: "Formula Sheet"
   order: 2
@@ -14,6 +14,9 @@ tags:
   - "Boiling-point elevation"
   - "Freezing-point depression"
   - "Osmotic pressure"
+  - "Solubility of gases"
+  - "Solid solutions"
+  - "Abnormal molar mass"
   - "van't Hoff factor"
   - "Degree of association"
   - "Degree of dissociation"
@@ -21,7 +24,12 @@ tags:
 
 # Solutions · Formula Sheet
 
-This sheet follows the official BFC-PCMB Rationalised 2024 Class XII CHSE syllabus entry recorded in `SYLLABUS.md`. The Board core is limited to concentration expressions for solutions of solids in liquids, Raoult's law and colligative properties used for molecular-mass determination. Henry's law belongs to the Class XI Equilibrium context, not this Class XII Solutions chapter, so it is not included here.
+This sheet follows the regular +2 Science CHSE Class XII Chemistry subject-specific syllabus (2023–24), Unit I, recorded in `SYLLABUS.md`. The Board core includes concentration of solids in liquids, gas solubility, solid solutions, Raoult's law, all four colligative properties, molecular-mass determination, abnormal molecular mass and the van't Hoff factor. Henry's-law equation remains outside the CHSE Solutions list and is included only as the session-labelled JEE Advanced 2026 extension.
+
+## Gas solubility and solid solutions — CHSE core
+
+- **Gas solubility:** qualitative dependence on gas, solvent, temperature and pressure. The CHSE Class XII list does not prescribe the quantitative Henry's-law equation in this chapter.
+- **Solid solution:** homogeneous solid phase with gas-in-solid, liquid-in-solid and solid-in-solid examples.
 
 ## Concentration — CHSE core
 
@@ -156,14 +164,9 @@ $
 
 Use consistent units for $R$, pressure and volume; use temperature in kelvin.
 
-## Entrance-syllabus extension — abnormal molar mass and van’t Hoff factor
+## Abnormal molecular mass and van't Hoff factor — CHSE core
 
-:::caution
-
-**Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
-:::
-
-JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 explicitly include abnormal molar mass and the van't Hoff factor in Solutions. These are not part of the CHSE BFC-PCMB Rationalised 2024 Solutions topic list used for the Board core above.
+The regular CHSE Class XII syllabus explicitly includes abnormal molecular mass and the van't Hoff factor. JEE Main 2027 and NEET UG 2026 also include both in Solutions; JEE Advanced 2026 includes the van't Hoff factor.
 
 ### van’t Hoff factor
 
@@ -209,12 +212,26 @@ $
 
 <!-- formula-result -->
 $
-\boxed{\Delta T_b=iK_bm,\quad\Delta T_f=iK_fm,\quad\Pi=iCRT}
+\boxed{\Delta T_b=iK_bm}
 $
 
-### JEE Advanced 2026 reference — Henry's law
+<!-- formula-result -->
+$
+\boxed{\Delta T_f=iK_fm}
+$
 
-> **Exam placement:** Henry's law is listed in JEE Advanced 2026 Solutions. JEE Main 2027 and NEET UG 2026 place it in Equilibrium rather than their Solutions units. Do not put this formula in the CHSE Board core.
+<!-- formula-result -->
+$
+\boxed{\Pi=iCRT}
+$
+
+## JEE Advanced 2026 extension — Henry's law
+
+:::caution
+**Outside CHSE Odisha Board syllabus:** The quantitative Henry's-law relation is included here for JEE Advanced 2026 Solutions. JEE Main 2027 and NEET UG 2026 place Henry's law in Equilibrium, not their Solutions units.
+:::
+
+
 
 <!-- formula-result -->
 $
