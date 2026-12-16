@@ -104,9 +104,7 @@ For a first-order plot, slope of $\ln[A]$ vs $t$ is $-k$; slope of $\log_{10}[A]
 
 ## Entrance and textbook extensions
 
-<Aside type="caution">
-  **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The following formulas are additional preparation. Arrhenius/activation-energy relations are included in JEE Main 2027 and NEET UG 2026; pseudo-first-order kinetics is retained as NCERT textbook context, not asserted as a named topic in those syllabus entries.
-</Aside>
+> **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The following formulas are additional preparation. Arrhenius/activation-energy relations are included in JEE Main 2027 and NEET UG 2026; pseudo-first-order kinetics is retained as NCERT textbook context, not asserted as a named topic in those syllabus entries.
 
 ### NCERT textbook context — pseudo-first-order reaction
 
