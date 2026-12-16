@@ -64,7 +64,7 @@ NEET Biology includes Botany and Zoology content. Preserve the source's section 
 
 ## Revision-video sources
 
-Use Hindi-language revision videos only. Prioritise trusted educators and established channels such as Physics Wallah, NextToppers and Science and Fun, and subject teachers such as Rajwant Sir and Tapur Ma'am. Apply the video checks in 05-revision-videos.md.
+Use Hindi/Hinglish revision videos only. Select exclusively from the strict channel/teacher whitelist and subject-specific preference order in 05-revision-videos.md. Check the preferred source first; verify channel ownership, educator/roster status, actual runtime, chapter coverage and public accessibility. If a mandatory slot has no compliant candidate, record it as not yet sourced in the overview and resources page. Never widen the whitelist or runtime bands to fill a slot.
 
 ## Reference records
 

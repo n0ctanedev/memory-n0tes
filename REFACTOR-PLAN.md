@@ -109,7 +109,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-16  
-**Current checkpoint:** P7 / Definition-of-done reconciliation — P5.BIO is complete. Continue with the first unchecked P7 item, preferred video-source rules, then reconcile the remaining syllabus, Formula Sheet, validation and reporting criteria one checklist item per commit. Preserve the open/unmerged PR; do not merge, deploy or publish.
+**Current checkpoint:** P7 / Preferred video-source rules — blocked pending maintainer approval of Apeksha Ma'am for the Mathematics AOD rapid-revision slot and Ravi Sir as an alternative Physics teacher to the recorded Rajwant Sir preference. The strict source whitelist, subject preferences and gap-reporting rules are now aligned across root guidance, source guidance and the plan; remaining required-slot gaps are documented. Do not tick this item or proceed to the next DoD item until the maintainer resolves the teacher-roster conflict.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -429,14 +429,14 @@ Use these preferences when selecting chapter videos:
 
 | Subject | Preferred source |
 |---|---|
-| Mathematics | NextToppers |
-| Physics | NextToppers |
-| Chemistry | NextToppers |
-| Biology | Physics Wallah (PW) |
+| Mathematics | Official Next Toppers Class 12 / 12th Science channel |
+| Physics | Official Next Toppers Class 12 / 12th Science channel |
+| Chemistry | Official Next Toppers Class 12 / 12th Science channel |
+| Biology | Official Physics Wallah (PW) channels and verified PW teacher channels |
 
 These are source preferences, not permission to insert an unsuitable video.
 
-- Check the preferred source first.
+- Check the preferred source first and use only the strict source/teacher whitelist in `guidelines/05-revision-videos.md`.
 - Verify that the video genuinely covers the chapter/topic.
 - Prefer clear, relevant explanations from an identifiable educator.
 - Use another reliable source if the preferred source has no suitable video.
@@ -1071,7 +1071,7 @@ Include an audit summary identifying affected chapters/pages. List unresolved sy
 - [x] Validators enforce Quiz-only question banks. — Extended `scripts/check-content.mjs` to strip both backtick and tilde code fences, ignore content inside native Quiz blocks, and reject standalone numbered question headings/stems and Question/Answer/Solution/Explanation labels outside Quiz blocks. It also rejects unmatched/incomplete Quiz tags. Existing stable-ID, keyed-response, post-submission explanation, single-QuizResults and per-page quota checks remain in force; the separate Boards validator continues to require written-response Markdown.
 - [x] CHSE content and JEE/NEET extensions are separated in Notes and Formula Sheets. — Audited all 10 published chapter overviews and all 9 chapter-level Formula Sheets against the chapter entries in `SYLLABUS.md`. CHSE core remains in the main sequence; entrance/textbook-only topics are in separately labelled final sections, with human reproduction correctly requiring no extension because the checked CHSE/NEET scope overlaps. Corrected three leaks: removed the JEE-only addition-theorem cue and formula plus the variance formula from Probability's pre-extension method/revision tables, and removed the scalar-triple-product coplanarity formula from Vector Algebra's CHSE revision map. Their full treatment remains in the respective extension sections. The nine Formula Sheets already separate core/extension formulas; root subject Formula Sheets are navigation indexes only. The subsequent checklist item separately audits the required warning-callout presentation/placement.
 - [x] Extension warning callouts appear at the end. — Audited all 16 extension-bearing chapter documents (8 overview Notes + 8 chapter Formula Sheets) against their corresponding `SYLLABUS.md` entries. Converted the four remaining MDX blockquotes to imported Starlight `<Aside type="caution">` components and the four remaining `.md` blockquotes to Starlight's native `:::caution` Markdown aside syntax. Preserved all warning wording, examination-session labels and extension content. Verified every callout is closed and placed immediately after its final extension heading, before the first extension subsection. The three documents without extensions (Applications of Derivatives Notes/Formula Sheet and Human Reproduction Notes) remain unchanged. CI run [49743632447](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49743632447) on the implementation tree passed Mermaid validation, type/content checks and the production build; the deploy job was skipped by PR workflow design.
-- [ ] Preferred video-source rules are documented and applied.
+- [ ] Preferred video-source rules are documented and applied. — **Blocked pending maintainer approval:** the AOD rapid-revision tab uses Apeksha Ma'am, who is not in the approved Mathematics teacher roster; both Physics chapter tabs use Ravi Sir while the documented project preference is Rajwant Sir, and no approval to add Ravi Sir to the Physics teacher roster is recorded. Do not silently add teachers or remove/replace existing videos. All 10 chapter overview pages and resource audits have been checked for approved-channel use and required-slot reporting; the Chemical Kinetics overview now explicitly records its two missing mandatory slots, and the Biology resources record the preferred-PW search limitation. Resume only after the maintainer approves these teacher choices or directs replacement/removal.
 - [ ] Root SYLLABUS.md covers all relevant chapters across all four subjects.
 - [ ] CHSE, JEE, and NEET scope and weightage are represented accurately.
 - [ ] Official and estimated weightage are clearly distinguished.
@@ -1084,7 +1084,7 @@ Include an audit summary identifying affected chapters/pages. List unresolved sy
 - [ ] SVGs are recoloured without changing scientific meaning.
 - [ ] Other diagrams use accurate, high-quality existing static images.
 - [ ] Mermaid flowcharts, process diagrams, and mindmaps compile correctly.
-- [x] Biology questions follow the non-linear easy-to-hard progression. — Verified across all three Human Reproduction question banks; source/provenance and visual audits remain separately outstanding under P5.BIO.
+- [x] Biology questions follow the non-linear easy-to-hard progression. — Verified across all three Human Reproduction question banks; the NEET question-level provenance audit, CHSE Board source-family map, General MCQ scope audit and full Biology visual audit are now complete under P5.BIO.
 - [ ] Existing root Formula Sheets are rebuilt.
 - [ ] Root Formula Sheets contain only generated and verified chapters.
 - [ ] Chapter additions update root Formula Sheets incrementally.

@@ -79,7 +79,8 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 ## Hindi revision-video audit
 
 - **Quick Revision — found:** [Human Reproduction in 25 Min. | Class 12th Biology Chapter-2 Rapid Revision](https://www.youtube.com/watch?v=DWqg0kodkuU) — Next Toppers - 12th Science, Apeksha Ma'am, published 29 September 2026; listed runtime 25:13. This is within the required under-30-minute slot and is from the approved channel list.
-- **Full chapter one-shot — outstanding:** the approved-channel search found full chapter sessions, but the inspected options exceeded the strict 60–90-minute requirement (including a 3-hour-plus Next Toppers session and longer PW sessions). They are not substituted into the required slot.
+- **Preferred-source check (PW):** the verified NCERT Wallah channel surfaced a 2025 [Human Reproduction One Shot Revision](https://www.youtube.com/watch?v=vDZX1lplMIo), but the retrieved metadata did not establish its exact runtime, so it was not counted as a compliant 60–90-minute candidate. A 2026 [NCERT Wallah full-chapter session](https://www.youtube.com/watch?v=zZ05EByJ9ts) has topic timestamps extending beyond 3 hours and is outside the required range. No sub-30-minute complete-chapter recap from the preferred PW source was verified in this search pass. The approved Next Toppers 25:13 recap is therefore retained as the eligible fallback.
+- **Full chapter one-shot — outstanding:** no preferred or alternative approved-channel candidate with verified 60–90-minute runtime and complete chapter coverage was found; the inspected longer sessions are not substituted into the required slot.
 - Optional focused micro-revision (15–20 minutes) and extended one-shot (120–150 minutes) were not selected. Re-check approved channels for new uploads before filling those slots.
 
 ## Scientific diagram and asset audit
