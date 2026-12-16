@@ -26,7 +26,7 @@ Do not use other coaching providers, aggregators, unofficial re-upload channels 
 
 ### Approved Mathematics teachers
 
-Prefer the established roster: **Tarun Khandelwal Sir, Sachin Jakhar Sir, Deependra Sir, Kuldeep Sir and Ushank Sir**. For other subjects, preserve the known subject-teacher preferences recorded by the project, such as **Rajwant Sir for Physics** and **Tapur Ma'am for Chemistry**.
+Prefer the established roster: **Tarun Khandelwal Sir, Sachin Jakhar Sir, Deependra Sir, Kuldeep Sir and Ushank Sir**. For other subjects, preserve the known subject-teacher preferences recorded by the project: **Rajwant Sir is preferred for Physics, with Ravi Sir explicitly approved by the maintainer as an alternative**, and **Tapur Ma'am for Chemistry**.
 
 Do not select an unfamiliar teacher just to fill a slot. Adding a teacher or expanding the approved source list requires explicit maintainer approval. A teacher's personal channel is allowed only when ownership and affiliation are verified.
 
