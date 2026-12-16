@@ -61,25 +61,32 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 
 ### Boards Questions coverage and mark-style map
 
-- **Q01–Q04:** puberty/gametogenesis, Sertoli and Leydig cells, semen composition — short-answer CHSE Zoology Question Bank topic families.
-- **Q05–Q10:** male duct route, scrotal temperature, oviduct parts, uterine layers, fertilisation site, sperm structure — CHSE syllabus and NCERT chapter concepts.
-- **Q11–Q20:** spermatogenesis, spermiogenesis/spermiation, hormonal control, oogenesis and meiotic arrests, follicular stages, corpus luteum, menstrual cycle/LH surge, implantation — CHSE question-bank topic families and syllabus coverage.
-- **Q21–Q24:** Sertoli/Leydig comparison, spermatogenesis/oogenesis, follicular/luteal phases, sperm/ovum comparison — CHSE differentiate/compare question forms.
-- **Q25–Q32:** male and female reproductive systems, spermatogenesis and oogenesis sequences, fertilisation/cleavage, blastocyst/implantation, placenta, parturition/lactation — CHSE long-answer topic families.
-- Mark-style tags are practice guidance only: 2-mark style for Q01–Q20, 3-mark style for Q21–Q24, and 5-mark style for Q25–Q32. No official marks are asserted for the independently worded probable questions.
+The 32 original question stems and worked answers are unchanged. Their display order and Q01–Q32 labels now follow a non-linear easy-to-hard progression; the new Q numbers are display positions, not official paper question numbers.
+
+- **Q01–Q08:** puberty, Sertoli/Leydig cells, sperm route and structure, male reproductive system — foundations with an early long-answer challenge.
+- **Q09–Q16:** gametogenesis, testicular temperature, spermiogenesis/spermiation, hormonal control, oviduct and female reproductive system — mixed recall, comparison and extended explanation.
+- **Q17–Q24:** uterine layers, oogenesis, follicular development, ovarian phases, menstrual cycle and LH surge — mixed short, medium and long responses.
+- **Q25–Q32:** corpus luteum, sperm/ovum, fertilisation, implantation, blastocyst, placenta, parturition and lactation — final mixed set ending in extended developmental/endocrine synthesis.
+- **2-mark style:** Q01, Q02, Q04, Q05, Q07, Q08, Q10, Q11, Q12, Q14, Q15, Q17, Q18, Q20, Q21, Q23, Q24, Q25, Q27, Q29 (20 questions).
+- **3-mark style:** Q03, Q09, Q22, Q26 (4 questions).
+- **5-mark style:** Q06, Q13, Q16, Q19, Q28, Q30, Q31, Q32 (8 questions). Mark-style tags remain practice guidance, not official allocations.
 - Annual CHSE papers and matching official marking keys were not authenticated in this source pass. Accordingly, all 32 remain Probable; none is falsely labelled PYQ.
 
 ## Human Reproduction General MCQ — content and answer audit
 
-The General MCQ bank now contains 30 unique original practice questions and 0 PYQs. The original 25 question IDs are preserved; five harder synthesis questions were appended:
+The General MCQ bank contains 30 unique original practice questions and 0 PYQs. All original 25 question IDs and five synthesis IDs are preserved. The five synthesis questions are interleaved into their matching topic sections rather than appended as one hard-only tail:
 
-- Q26 integrates FSH/LH feedback with Sertoli- and Leydig-cell functions.
-- Q27 tests the secondary oocyte's haploid metaphase-II arrest and sperm-triggered meiosis-II completion.
-- Q28 links trophoblast hCG, corpus-luteum maintenance, progesterone and endometrial preservation.
-- Q29 distinguishes inner-cell-mass and trophoblast lineages at blastocyst/implantation.
-- Q30 combines the fetal-ejection positive-feedback loop with prolactin-mediated milk synthesis and oxytocin-mediated milk ejection.
+- `bio-human-reproduction-mcq-26` integrates FSH/LH feedback with Sertoli- and Leydig-cell functions in Reproductive systems.
+- `bio-human-reproduction-mcq-27` tests secondary-oocyte arrest and sperm-triggered meiosis-II completion in Gametogenesis.
+- `bio-human-reproduction-mcq-28` links trophoblast hCG, corpus-luteum maintenance, progesterone and endometrial preservation in Pregnancy.
+- `bio-human-reproduction-mcq-29` distinguishes inner-cell-mass and trophoblast lineages in the Menstrual cycle and fertilisation section.
+- `bio-human-reproduction-mcq-30` combines the fetal-ejection positive-feedback loop with prolactin-mediated milk synthesis and oxytocin-mediated milk ejection; it remains the final high-level question.
 
-Source basis remains the NCERT Class XII Biology Human Reproduction chapter and the CHSE Class XII Unit VI Reproduction syllabus listed above. The new items are independently authored synthesis practice, not copied questions or PYQs. Validation: 30 unique Quiz IDs, four options and one keyed answer per item, worked explanation for every item, one QuizResults, no disclosure wrappers.
+Each topic section opens with accessible items, introduces a more demanding synthesis/application question, and includes a simpler recall/application interlude where appropriate. Source basis remains the NCERT Class XII Biology Human Reproduction chapter and CHSE Class XII Unit VI Reproduction syllabus. The synthesis items are independently authored, not copied questions or PYQs. Validation: 30 unique Quiz IDs, four options and one keyed answer per item, worked explanation for every item, one QuizResults, no disclosure wrappers.
 
 - **Older-year expansion:** added six secondary paper records from NEET 2019 Q96, NEET 2018 Q132/Q138/Q148 and NEET 2015 follicular-structure/parturition items. Their answers were independently checked against NCERT concepts; these remain secondary-source adaptations, not official-booklet-verified questions.
 - **2027 syllabus status:** as of 15 December 2026, no official NEET UG 2027 syllabus has been published; the 2026 Unit 6 syllabus is the latest published scope and is used provisionally.
+
+## NEET difficulty-order audit
+
+The 30 adapted paper records are now ordered by a non-linear difficulty progression rather than chronology: direct recall opens the bank; multi-statement, matching and assertion–reason items introduce harder reasoning; easier recall items reset the pace after difficult stretches; and the final two records are higher-order matching/assertion–reason applications. All 30 stable Quiz IDs and source locators are unchanged. Every item remains a **secondary paper record, not official-paper-verified**; this reordering does not upgrade provenance or imply that the original NTA booklet was inspected.
