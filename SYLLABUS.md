@@ -170,7 +170,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 ### M2. Inverse Trigonometric Functions
 
 **CHSE Odisha**
-- Definition, range, domain and principal-value branch.
+- Definition, range, domain, principal-value branch and graphs of inverse trigonometric functions.
 
 **JEE Main 2027**
 - Unit 14: trigonometric identities and functions; inverse trigonometric functions and their properties.
@@ -186,7 +186,6 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Addition, multiplication and scalar multiplication; basic operation properties.
 - Non-commutativity of matrix multiplication and existence of non-zero matrices whose product is the zero matrix (square matrices of order 2).
 - Invertible matrices; uniqueness of inverse where it exists.
-- Solve systems of linear equations using the inverse of a matrix.
 
 **JEE Main 2027**
 - Unit 3: matrices and matrix algebra; types; determinants of order 2 and 3; adjoint and inverse; consistency and simultaneous linear equations in two or three variables.
@@ -201,6 +200,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Minors, cofactors and area of a triangle using determinants.
 - Adjoint and inverse of a square matrix.
 - Consistency, inconsistency and number of solutions of systems of linear equations.
+- Solve systems of linear equations in two or three variables (having a unique solution) using the inverse of a matrix.
 
 **JEE Main 2027**
 - Unit 3: determinants and matrices of order 2 and 3; evaluation; area of triangles; adjoint and inverse; consistency and simultaneous linear equations in two or three variables.
@@ -244,7 +244,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 **CHSE Odisha**
 - Integration as the inverse process of differentiation.
 - Integration by substitution, partial fractions and parts.
-- The listed elementary integral forms involving quadratic denominators, linear-over-quadratic forms and square roots of quadratic expressions; use the actual CHSE page image/text when building a detailed formula inventory because the extracted typeset list contains repeated/visually ambiguous expressions.
+- Listed elementary forms: $\int\frac{dx}{x^2\pm a^2}$, $\int\frac{dx}{\sqrt{x^2\pm a^2}}$, $\int\frac{dx}{\sqrt{a^2-x^2}}$, $\int\frac{dx}{ax^2+bx+c}$, $\int\frac{dx}{\sqrt{ax^2+bx+c}}$, $\int\frac{px+q}{ax^2+bx+c}\,dx$, $\int\frac{px+q}{\sqrt{ax^2+bx+c}}\,dx$, $\int\sqrt{a^2\pm x^2}\,dx$, $\int\sqrt{x^2-a^2}\,dx$ and $\int\sqrt{ax^2+bx+c}\,dx$.
 - Fundamental Theorem of Calculus (without proof).
 - Basic properties and evaluation of definite integrals.
 
