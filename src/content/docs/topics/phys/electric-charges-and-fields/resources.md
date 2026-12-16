@@ -10,7 +10,7 @@ sidebar:
 
 ## Curriculum and textbook
 
-- [CHSE Odisha rationalised Class XII Physics syllabus (2024)](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) — governing reference for the CHSE scope note. Chapter 1 lists charge, conservation, Coulomb's law for two point charges, electric-field intensity, field due to a point charge and field lines.
+- [CHSE Odisha Physics Class XII 2023–24 syllabus (regular +2 Science)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf) — authoritative subject-specific source for Chapter P1. It includes charge and conservation; Coulomb's law, multiple-charge forces, superposition and continuous charge distributions; point-charge and dipole fields, field lines and dipole torque; electric flux; and Gauss's theorem with applications to an infinite line, infinite plane sheet and thin spherical shell. These topics are CHSE Board scope, not JEE/NEET-only extensions. CHSE assigns Chapters 1–3 a combined 16-mark group; it does not publish an individual P1 chapter allocation.
 - [NCERT textbooks](https://ncert.nic.in/textbook.php) — Class XII Physics Part I, Chapter 1, used for the broader conceptual notes and entrance preparation.
 - [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/) — check for later cohort-specific revisions or notifications before the examination.
 
@@ -21,7 +21,7 @@ sidebar:
 
 ### Question provenance
 
-The Boards Questions page contains one paraphrased annual-paper PYQ (2025(A), Group A Q1(a)) and 30 independently worded CHSE-syllabus Practice problems grounded in the two official question-bank/workbook sources above. The year and item number are tied to the printed scan linked below; the scan is hosted by a third party, not by CHSE.
+The current Boards Questions page contains one paraphrased annual-paper record (2025(A), Group A Q1(a)) and 30 independently worded Practice problems grounded in the CHSE question-bank/workbook sources below. Its previous scope filter relied on the vocational BFC PCMB document and is not valid for regular +2 Science. The Board bank therefore requires a separate one-file audit against the full regular P1 topic list before it can be treated as complete. The year and item number are tied to the printed scan linked below; the scan is hosted by a third party, not by CHSE.
 
 ## Entrance-exam syllabus references
 
@@ -68,7 +68,7 @@ The Boards Questions page contains one paraphrased annual-paper PYQ (2025(A), Gr
 ## Verified CHSE PYQ and paper-scope audit
 
 - **Included:** [CHSE Physics 2025(A) paper scan — printed first page](https://cdn.aglasem.com/aglasem-doc/de41bb84-2429-11f1-be8b-0a5e36bc6706/1.jpg). Group A Q1(a) asks which law governs the force between stationary electric charges. It is paraphrased as Q31; the answer is Coulomb's law. The printed paper cover identifies the annual paper as 2025(A). This is a third-party-hosted scan, not an official CHSE-hosted copy; use the [Sikhya Jyoti official question-paper portal](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) for the authoritative archive.
-- **Excluded as outside current Board scope:** the same 2025(A) scan has a Gauss-law/line-charge question (printed page 17, Group C Q3(b)), and a later question on dipole torque and field inside a spherical shell (printed page 21, Group D Q5). The 2024(A) Set B scan also includes a dipole-field derivation (printed Q8). Those are useful entrance/NCERT topics but are not in the rationalised CHSE 2024 theory scope listed for this chapter, so they are not presented as Board PYQs here.
+- **Syllabus compatibility correction:** the same 2025(A) scan has a Gauss-law/line-charge question (printed page 17, Group C Q3(b)) and a later question on dipole torque and field inside a spherical shell (printed page 21, Group D Q5). The 2024(A) Set B scan also includes a dipole-field derivation (printed Q8). These topic families are included in the regular CHSE 2023–24 subject-specific Physics syllabus (P1), so the previous claim that they are outside Board scope was incorrect and based on the vocational BFC PCMB document. They are not in the current Board page and must be considered during its separate question-bank audit; source identity and answer-key verification must still be checked independently.
 
 The included item is paraphrased rather than reproduced verbatim. The 2025(A) scan was checked directly at the printed question page; the official portal is linked for independent verification.
 

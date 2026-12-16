@@ -17,7 +17,7 @@ tags:
 
 # Electric Charges and Fields — Formula Sheet
 
-Use SI units unless stated otherwise. The CHSE core below follows the rationalised Class XII scope: electric charge and conservation, Coulomb's law, electric field due to a point charge, and field lines. Formulae for superposition, continuous charge distributions, dipoles, flux and Gauss-law applications are separated as JEE Main 2027 / NEET UG 2026 extensions. The Coulomb-in-a-medium relation is separately marked as additional textbook context.
+Use SI units unless stated otherwise. The regular CHSE Odisha +2 Science Class XII Physics syllabus (2023–24), Chapter P1, includes charge and conservation, Coulomb's law, superposition and continuous charge distributions, fields due to point charges and dipoles, dipole torque, electric flux and Gauss's law with its standard symmetric applications. The formulas for these prescribed topics are all part of the CHSE Board core. Wider textbook relations are separated at the end.
 
 ## CHSE Board core
 
@@ -67,13 +67,6 @@ $
 $
 
 ---
-
-## Entrance-syllabus extensions
-
-<Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following sections contain JEE Main 2027 / NEET UG 2026 topics and separately labelled textbook context; they are not prescribed in the CHSE rationalised Class XII chapter scope.
-</Aside>
-
 
 ### Superposition and continuous charge distribution
 
@@ -189,14 +182,11 @@ k|Q|/r^2,&r>R
 }
 $
 
-Conducting surface in vacuum, immediately outside:
+## Additional textbook context
 
-<!-- formula-result -->
-$
-\boxed{E=\frac{|\sigma|}{\varepsilon_0}}
-$
-
-### Additional textbook context — Coulomb force in a medium
+:::caution
+**Outside the listed CHSE P1 scope:** These wider textbook relations are supplementary and are not presented as separately prescribed CHSE P1 formulas.
+:::
 
 ### Coulomb force in a medium
 
@@ -205,4 +195,13 @@ For a homogeneous medium with relative permittivity $K$:
 <!-- formula-result -->
 $
 \boxed{F_{\mathrm{medium}}=\frac{F_{\mathrm{vacuum}}}{K}}
+$
+
+### Conducting surface in vacuum
+
+Immediately outside a locally smooth conductor in electrostatic equilibrium:
+
+<!-- formula-result -->
+$
+\boxed{E=\frac{|\sigma|}{\varepsilon_0}}
 $
