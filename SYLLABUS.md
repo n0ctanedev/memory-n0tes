@@ -424,7 +424,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 ### P3. Current Electricity
 
 **CHSE Odisha**
-- Electric current and flow of charge in metallic conductors; drift velocity.
+- Electric current and flow of charge in metallic conductors; drift velocity and mobility, and their relation with electric current.
 - Ohm's law; linear and non-linear V–I characteristics.
 - Electrical energy and power; resistivity and conductivity; temperature dependence of resistance.
 - Internal resistance, emf and potential difference of a cell.
@@ -433,11 +433,11 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 **JEE Main 2027**
 - Unit 12: electric current, drift velocity, mobility, Ohm's law, resistance, resistivity and conductivity; series/parallel resistors; temperature dependence; electrical energy/power; cells and internal resistance; Kirchhoff's laws; Wheatstone bridge and metre bridge.
-- Included; retain CHSE's explicit Wheatstone-bridge no-derivation restriction in Board content.
+- Included; the CHSE source lists Wheatstone bridge without a separate derivation restriction. Metre bridge is an entrance-syllabus addition.
 
 **NEET UG 2026**
 - Unit 12: current, drift velocity, mobility, Ohm's law, V–I characteristics, electrical energy/power, resistivity/conductivity and temperature dependence, cells/internal resistance, series/parallel combinations, Kirchhoff's laws, Wheatstone bridge and metre bridge.
-- Included.
+- The CHSE source lists Wheatstone bridge without a separate derivation restriction; metre bridge is an entrance-syllabus addition.
 
 ### P4. Moving Charges and Magnetism
 
@@ -446,7 +446,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - Biot–Savart law and field near a current-carrying circular loop.
 - Ampere's law and field near an infinitely long straight current-carrying wire.
 - Straight solenoid: qualitative treatment only.
-- Force on moving charge in uniform magnetic/electric fields; force on a current-carrying conductor and between two parallel current-carrying conductors (definition of ampere).
+- Force on moving charge in uniform magnetic/electric fields; force on a current-carrying conductor in a uniform magnetic field and between two parallel current-carrying conductors (definition of ampere).
 - Torque on a current loop; current loop as a magnetic dipole and its magnetic dipole moment.
 - Moving-coil galvanometer: current sensitivity and conversion to ammeter and voltmeter.
 
@@ -498,10 +498,12 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - AC generator and transformer.
 
 **JEE Main 2027**
-- The CHSE syllabus also includes reactance/impedance, series LCR (phasors only), resonance, AC power, power factor and wattless current. JEE Main additionally names eddy currents in the preceding EMI chapter.
+- Unit 14 includes alternating current; peak and RMS values; reactance and impedance; series LCR circuit (phasors only); resonance; AC power, power factor and wattless current; AC generator and transformer.
+- These AC topics are also CHSE-prescribed. JEE Main additionally names eddy currents in the preceding EMI chapter.
 
 **NEET UG 2026**
-- The CHSE syllabus also includes reactance/impedance, series LCR (phasors only), resonance, AC power, power factor and wattless current. NEET additionally names eddy currents in the preceding EMI chapter.
+- Unit 14 includes alternating current; peak and RMS values; reactance and impedance; series LCR circuit (phasors only); resonance; AC power, power factor and wattless current; AC generator and transformer.
+- These AC topics are also CHSE-prescribed. NEET additionally names eddy currents in the preceding EMI chapter.
 
 ### P8. Electromagnetic Waves
 
