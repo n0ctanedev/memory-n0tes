@@ -29,7 +29,7 @@
 
 ### Weightage source/status audit — 16 December 2026
 
-- **CHSE Mathematics:** official unit-wise marks only; no individual chapter marks are published within a unit.
+- **CHSE Mathematics:** the official Class XII syllabus publishes marks for six broad units and explicitly states that there is **no chapter-wise weightage**. It provides no mark split for chapters within any unit. The separate paper-design table specifies cognitive question typology (55% remembering/understanding, 25% applying, 20% analysing/evaluating/creating); these are not chapter or unit marks.
 - **CHSE Physics:** official combined-unit group marks only; no individual chapter marks are published.
 - **CHSE Chemistry:** official chapter-wise theory marks are published in the cited CHSE rationalised syllabus.
 - **CHSE Biology:** official Botany/Zoology unit marks are published; individual chapter marks within a unit are not published.
@@ -62,6 +62,8 @@
 | **Total** | | **187** | **80** |
 
 **Source consistency note:** the official Mathematics unit table lists 60 periods for Calculus, while its five detailed chapter allocations sum to 64 (16 + 8 + 15 + 13 + 12). The detailed Vectors/3D, Linear Programming and Probability allocations also differ from their unit-table period totals. Preserve the published unit-table periods and marks; do not silently reconcile these source inconsistencies.
+
+**Chapter-weightage and question-typology note:** the Class XII paper-design section explicitly states, “No chapter wise weightage. Care to be taken to cover all the chapters.” Therefore, the six values above are **unit-level** marks only; do not allocate them among constituent chapters or turn them into chapter predictions. The paper design separately assigns 44/80 marks (55%) to remembering and understanding, 20/80 (25%) to applying, and 16/80 (20%) to analysing, evaluating and creating. This is a cognitive-demand distribution across the paper, not topic weightage. It also states there is no overall choice and that 33% internal choices are available in all sections. Source: [CHSE Mathematics Class XII syllabus, paper design, page 9](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf#page=9).
 
 **Physics — official grouped-unit distribution (70 theory marks):**
 
