@@ -306,29 +306,33 @@ Starting from Coulomb's law, obtain the expression for the electric-field intens
 **Answer:**
 
 By definition, electric-field intensity is the force per unit positive test charge:
-\[
+$
 \vec E=\lim_{q_0\to0}\frac{\vec F}{q_0}.
-\]
+$
 For a source charge $q$, Coulomb's law gives
-\[
+$
 \vec F=k\frac{qq_0}{r^2}\hat r.
-\]
+$
 Dividing by $q_0$ gives the point-charge field:
-\[
+$
 \boxed{\vec E=k\frac{q}{r^2}\hat r}.
-\]
+$
 For $q=+5\times10^{-9}\ \mathrm C$ and $r=0.30\ \mathrm m$,
-\[
-E=9\times10^9\frac{5\times10^{-9}}{(0.30)^2}
-=\frac{45}{0.09}
-=500\ \mathrm{N\,C^{-1}}.
-\]
+$
+\begin{aligned}
+E&=9\times10^9\frac{5\times10^{-9}}{(0.30)^2}\\
+&=\frac{45}{0.09}\\
+&=500\ \mathrm{N\,C^{-1}}.
+\end{aligned}
+$
 The field is radially outward because the source charge is positive. At twice the distance,
-\[
-E_{0.60}=E_{0.30}\left(\frac{0.30}{0.60}\right)^2
-=\frac{500}{4}
-=\boxed{125\ \mathrm{N\,C^{-1}}}.
-\]
+$
+\begin{aligned}
+E_{0.60}&=E_{0.30}\left(\frac{0.30}{0.60}\right)^2\\
+&=\frac{500}{4}\\
+&=\boxed{125\ \mathrm{N\,C^{-1}}}.
+\end{aligned}
+$
 
 ### Q20 — Direction for a negative source
 
