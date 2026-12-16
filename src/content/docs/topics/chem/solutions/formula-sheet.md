@@ -158,7 +158,10 @@ Use consistent units for $R$, pressure and volume; use temperature in kelvin.
 
 ## Entrance-syllabus extension — abnormal molar mass and van’t Hoff factor
 
-> **Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
+:::caution
+
+**Outside CHSE Odisha Board syllabus:** The following material is retained as additional entrance-exam preparation. Use it only where the applicable JEE/NEET session syllabus includes it; it is not prescribed CHSE Class XII Board content.
+:::
 
 JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 explicitly include abnormal molar mass and the van't Hoff factor in Solutions. These are not part of the CHSE BFC-PCMB Rationalised 2024 Solutions topic list used for the Board core above.
 

@@ -281,7 +281,10 @@ $
 
 ## Elements textbook extension: scope-sensitive radical forms and derivative-pattern identity
 
-> **Outside the explicitly confirmed CHSE Odisha Class XII core:** The following material is retained as wider Elements textbook practice. The rationalised CHSE syllabus names standard square-root-of-quadratic integral families, but its typeset list is ambiguous; the fully parameterised cases below are not individually asserted as Board requirements until checked against the prescribed Elements exercise. General reduction formulae and the derivative-pattern shortcut are not separately named in the current CHSE syllabus.
+:::caution
+
+**Outside the explicitly confirmed CHSE Odisha Class XII core:** The following material is retained as wider Elements textbook practice. The rationalised CHSE syllabus names standard square-root-of-quadratic integral families, but its typeset list is ambiguous; the fully parameterised cases below are not individually asserted as Board requirements until checked against the prescribed Elements exercise. General reduction formulae and the derivative-pattern shortcut are not separately named in the current CHSE syllabus.
+:::
 
 ### General radical quadratic forms — scope-sensitive Elements practice
 
