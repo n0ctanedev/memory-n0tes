@@ -1,6 +1,6 @@
 ---
 title: "Electrochemistry — Boards Questions"
-description: "Thirty worked CHSE Odisha Electrochemistry probable questions with full chapter coverage."
+description: "Thirty written-response CHSE Odisha Electrochemistry practice questions aligned to the regular Class XII syllabus."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -12,11 +12,13 @@ sidebar:
 
 - [Cells, redox and electrode potentials](#cells-redox-and-electrode-potentials)
 - [EMF, Nernst equation and Gibbs energy](#emf-nernst-equation-and-gibbs-energy)
+- [Batteries and fuel cells](#batteries-and-fuel-cells)
 - [Conductance, molar conductivity and Kohlrausch](#conductance-molar-conductivity-and-kohlrausch)
+- [Corrosion](#corrosion)
 - [Electrolysis and Faraday's laws](#electrolysis-and-faradays-laws)
 - [Electrochemical series and Nernst applications](#electrochemical-series-and-nernst-applications)
 
-All 30 questions are **Probable** practice restricted to the latest published CHSE BFC-PCMB Rationalised 2024 Electrochemistry core. They are grounded in the official CHSE Chemistry Question Bank 2023 and NCERT Class XII Electrochemistry. No item is labelled an annual-paper PYQ because accessible annual-paper previews did not expose enough complete pages to verify question identity.
+All 30 questions are independently worded **Probable** written-response practice aligned to the regular CHSE +2 Science Chemistry syllabus, Class XII Theory Unit II — Electrochemistry. The bank covers redox and cells, EMF and Nernst applications, conductance, electrolysis, dry cells, lead accumulators, fuel cells and corrosion. No item is labelled an annual-paper PYQ because accessible annual-paper previews did not expose enough complete pages to verify question identity.
 
 ## Cells, redox and electrode potentials
 
@@ -152,39 +154,79 @@ E^\circ_{\mathrm{cell}}&=\frac{43600}{2(96500)}\\
 \end{aligned}
 $
 
-### Q12 — Calculate the electrode potential of the $\ce{Ag+/Ag}$ electrode at 298 K when $[\ce{Ag+}]=0.01\ \mathrm M$. Given $E^\circ=+0.80\ \mathrm V$.
+## Batteries and fuel cells
 
-**Probable · NCERT Class XII Chemistry, Electrochemistry: Nernst equation application**
+### Q12 — Describe the construction and working of a dry cell. Give the electrode reactions and state why it is a primary cell.
 
-**Answer:** For $\ce{Ag+ + e- -> Ag(s)}$, $E=E^\circ+0.0591\log[\ce{Ag+}]$.
+**Probable · NCERT Class XII Chemistry, Electrochemistry, primary cells; CHSE Chemistry Question Bank 2023, Unit II, one-mark Q12 (primary cell)**
 
-$
-\begin{aligned}
-E&=0.80+0.0591\log(0.01)\\
-&=0.80-0.1182\\
-&=0.6818\ \mathrm V.
-\end{aligned}
-$
+**Answer:** A dry cell has a zinc container that acts as the negative anode. A central graphite rod acts as the current collector for the positive cathode mixture of manganese dioxide and powdered carbon. The electrolyte is a moist paste containing ammonium chloride and zinc chloride.
 
-### Q13 — A cell has $E^\circ=0.50\ \mathrm V$, $n=2$ and $Q=100$ at 298 K. Calculate its EMF.
-
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: Nernst numerical**
-
-**Answer:**
+At the anode:
 
 $
-\begin{aligned}
-E&=E^\circ-\frac{0.0591}{2}\log Q\\
-&=0.50-\frac{0.0591}{2}(2)\\
-&=0.4409\ \mathrm V.
-\end{aligned}
+\ce{Zn(s) -> Zn^{2+}(aq) + 2e-}.
 $
 
-### Q14 — Why does multiplying a balanced half-reaction by a number not change its standard electrode potential?
+At the cathode, manganese dioxide is reduced:
 
-**Probable**
+$
+\ce{2MnO2(s) + 2NH4+(aq) + 2e- -> Mn2O3(s) + 2NH3(aq) + H2O(l)}.
+$
 
-**Answer:** Electrode potential is an intensive property. Multiplying a half-reaction scales its Gibbs-energy change and the number of electrons by the same factor. Since $E^\circ=-\Delta G^\circ/(nF)$, their ratio remains unchanged. Never multiply an electrode potential by a stoichiometric coefficient.
+The cell is a **primary cell** because its discharge reaction is not readily reversible, so it is not designed to be recharged.
+
+### Q13 — Describe the construction and working of a lead accumulator. Write the overall cell reaction during discharge and explain how the cell is recharged.
+
+**Probable · NCERT Class XII Chemistry, Electrochemistry, secondary batteries (lead storage cell); regular CHSE Class XII Chemistry syllabus, Unit II**
+
+**Answer:** A lead accumulator is a **secondary (rechargeable) cell**. It uses spongy lead as the negative electrode, lead dioxide as the positive electrode and aqueous sulphuric acid as the electrolyte.
+
+During discharge, lead is oxidised at the anode:
+
+$
+\ce{Pb(s) + SO4^{2-}(aq) -> PbSO4(s) + 2e-}.
+$
+
+Lead dioxide is reduced at the cathode:
+
+$
+\ce{PbO2(s) + 4H+(aq) + SO4^{2-}(aq) + 2e- -> PbSO4(s) + 2H2O(l)}.
+$
+
+The overall reaction is
+
+$
+\ce{Pb(s) + PbO2(s) + 2H2SO4(aq) -> 2PbSO4(s) + 2H2O(l)}.
+$
+
+During charging, an external source of electrical energy drives the reactions in the reverse direction, regenerating Pb and PbO₂ and restoring the sulphuric-acid concentration.
+
+### Q14 — Explain the construction and working of a hydrogen–oxygen fuel cell. Write its overall reaction and state one advantage.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q18–Q19 (fuel cells); NCERT Class XII Chemistry, hydrogen–oxygen fuel cell**
+
+**Answer:** A hydrogen–oxygen fuel cell uses porous electrodes (commonly carbon with a suitable catalyst) and concentrated aqueous KOH as the electrolyte. Hydrogen is continuously supplied at the anode and oxygen at the cathode.
+
+Anode reaction:
+
+$
+\ce{2H2(g) + 4OH-(aq) -> 4H2O(l) + 4e-}.
+$
+
+Cathode reaction:
+
+$
+\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)}.
+$
+
+Overall reaction:
+
+$
+\ce{2H2(g) + O2(g) -> 2H2O(l)}.
+$
+
+A fuel cell can operate continuously while fuel and oxygen are supplied; water is the principal reaction product, so the cell produces electricity with little local pollution.
 
 ## Conductance, molar conductivity and Kohlrausch
 
@@ -241,17 +283,33 @@ $
 \end{aligned}
 $
 
-### Q20 — A weak acid has molar conductivity $80\ \mathrm{S\,cm^2\,mol^{-1}}$ and limiting molar conductivity $400\ \mathrm{S\,cm^2\,mol^{-1}}$. Find its degree of dissociation.
+## Corrosion
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: degree of dissociation**
+### Q20 — What is corrosion? Explain the electrochemical rusting of iron in moist air and state two methods of prevention.
 
-**Answer:** For a weak electrolyte, $\alpha=\Lambda_m/\Lambda_m^\circ$.
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q20 (corrosion); NCERT Class XII Chemistry, Electrochemistry, corrosion**
+
+**Answer:** **Corrosion** is the gradual deterioration of a metal by chemical or electrochemical reaction with its surroundings.
+
+During rusting, tiny anodic and cathodic regions form on moist iron. At an anodic region, iron is oxidised:
 
 $
-\alpha=\frac{80}{400}=0.20.
+\ce{Fe(s) -> Fe^{2+}(aq) + 2e-}.
 $
 
-The degree of dissociation is $0.20$ or $20\%$.
+At a cathodic region, dissolved oxygen is reduced in the presence of water:
+
+$
+\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)}.
+$
+
+The ions then form iron(II) hydroxide:
+
+$
+\ce{Fe^{2+}(aq) + 2OH-(aq) -> Fe(OH)2(s)}.
+$
+
+This is further oxidised to iron(III) hydroxide, which ultimately forms hydrated iron(III) oxide, $\ce{Fe2O3.xH2O}$ (rust). Rusting can be reduced by coating the iron with paint or oil, galvanising it with zinc, or using cathodic protection.
 
 ## Electrolysis and Faraday's laws
 

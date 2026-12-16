@@ -17,13 +17,13 @@ sidebar:
 - [Sikhya Jyoti CHSE question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for annual papers and question-paper notices.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — Chapter 2, Electrochemistry; theory, worked examples and standard derivations.
 
-**Board Questions status:** the existing boards-questions.md page still contains 30 independently worded **Probable** questions from the earlier BFC-based scope pass, with 0 authenticated annual-paper PYQs. That question-bank audit is superseded by the regular CHSE scope correction: dry cell, lead accumulator, fuel cells and corrosion must be considered Board topics. The separate P5 Boards Questions checklist item remains open; this overview commit does not claim that question page is already compliant.
+**Board Questions status:** the 30-question boards-questions.md page has now been re-audited against regular CHSE Class XII Chemistry Unit II. Q12–Q14 cover the dry cell, lead accumulator and hydrogen–oxygen fuel cell; Q20 covers electrochemical corrosion. All questions remain independently worded **Probable** practice, with 0 authenticated annual-paper PYQs. The question-level source map below records the textbook and CHSE Question Bank locators. The vocational BFC PCMB 2024 document is not used as the regular +2 Science scope authority.
 
-## Historical CHSE Board question source map — re-audit pending
+## CHSE Board question source map — regular syllabus audit
 
-The map below records the previous 30-question source/locator pass. It is retained as provenance evidence only, **not** as a current CHSE-scope validation. The old pass filtered to vocational BFC PCMB Rationalised 2024 and must be rechecked against the regular subject-specific Chemistry Class XII syllabus before the Board page can be marked complete.
+The map below records the source basis for all 30 current written-response questions. The bank has been checked against the regular CHSE +2 Science Chemistry 2023–24 Class XII Theory syllabus, Unit II — Electrochemistry. The vocational BFC PCMB Rationalised 2024 document is not the governing scope source.
 
-All 30 were labelled Probable, not annual-paper PYQs. The official CHSE Chemistry Question Bank 2023 is Unit II, Electrochemistry: its one-mark set is on PDF page 5 and its two/three-mark set is on PDF page 6. These locators remain discovery leads; they do not establish the current syllabus classification of the page's questions.
+All 30 are independently worded **Probable** practice, not annual-paper PYQs. The official CHSE Chemistry Question Bank 2023 is used as a topic/question-pattern source: Unit II one-mark questions appear on PDF page 5, and the 2/3-mark set appears on PDF page 6. NCERT Class XII Chemistry supplies the textbook explanation and reaction chemistry for cell types and corrosion.
 
 | Page item | Source basis | Exact source locator |
 |---|---|---|
@@ -38,15 +38,15 @@ All 30 were labelled Probable, not annual-paper PYQs. The official CHSE Chemistr
 | Q09 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q9 — Nernst equation |
 | Q10 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q11 — $\Delta G=-nFE_{\mathrm{cell}}$ |
 | Q11 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q11 — standard EMF from $\Delta G^\circ$ |
-| Q12 | NCERT Class XII Chemistry, Electrochemistry | Nernst equation for a single electrode |
-| Q13 | NCERT Class XII Chemistry, Electrochemistry | Nernst equation numerical application |
-| Q14 | NCERT Class XII Chemistry, Electrochemistry | Electrode potential as an intensive property |
+| Q12 | NCERT Class XII Chemistry, Electrochemistry, primary/dry cells; CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q12 (primary cell); describes dry-cell construction, discharge and primary-cell behaviour |
+| Q13 | NCERT Class XII Chemistry, Electrochemistry, secondary batteries | Describes the lead accumulator, discharge reactions and reverse charging reaction |
+| Q14 | CHSE Chemistry Question Bank 2023 + NCERT Class XII Chemistry | Unit II, 2/3-mark Q18–Q19 (fuel-cell comparison/types); hydrogen–oxygen fuel-cell construction and reactions |
 | Q15 | CHSE Chemistry Question Bank 2023 + NCERT | Unit II, one-mark Q9 — conductivity expression |
 | Q16 | CHSE Chemistry Question Bank 2023 + NCERT | Unit II, one-mark Q1 and Q9 — cell constant and conductivity |
 | Q17 | CHSE Chemistry Question Bank 2023 + NCERT | Unit II, one-mark Q4 — SI unit of molar conductivity |
 | Q18 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q10 — weak-electrolyte molar conductivity |
 | Q19 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q19 — limiting molar conductivity of $\ce{NH4OH}$ |
-| Q20 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q6 — degree of dissociation and molar conductivity |
+| Q20 | CHSE Chemistry Question Bank 2023 + NCERT Class XII Chemistry | Unit II, 2/3-mark Q20 — corrosion; electrochemical rusting of iron and prevention |
 | Q21 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q17 — Faraday's laws |
 | Q22 | NCERT Class XII Chemistry, Electrochemistry | Faraday's first law and copper-deposition numerical |
 | Q23 | CHSE Chemistry Question Bank 2023 | Unit II, one-mark Q2 — charge for $\ce{Al^{3+}->Al}$ |
@@ -58,7 +58,7 @@ All 30 were labelled Probable, not annual-paper PYQs. The official CHSE Chemistr
 | Q29 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q12 — Ni/Ag EMF numerical |
 | Q30 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q13 — electron count from current and time |
 
-**Superseded exclusions from the former BFC pass:** dry cell, lead accumulator, fuel cells and corrosion are explicitly in the regular CHSE Class XII Unit II list and must not be described as out of syllabus. Galvanisation is a corrosion-prevention example, not a separately named Unit II syllabus heading. The Boards Questions file remains pending its own question-by-question re-audit.
+**Restored topic families:** dry cell (Q12), lead accumulator (Q13), fuel cell (Q14) and electrochemical corrosion (Q20) are all explicitly included in the regular CHSE Class XII Unit II list. Galvanisation is used only as a corrosion-prevention method, not claimed as a separate syllabus heading.
 
 ## General MCQ — research and provenance audit
 
@@ -128,7 +128,7 @@ The former `d4464t6ssCw` entry was removed from the overview because its channel
 
 ## Diagram and question-bank audit
 
-The two existing SVGs were retained after checking their scientific labels and diagram purpose; no replacement asset was needed. The current CHSE syllabus scope is the BFC-PCMB Rationalised 2024 list above. The older subject-specific 2023–24 syllabus and its question bank are historical practice sources only.
+The two existing SVGs were retained after checking their scientific labels and diagram purpose; no replacement asset was needed. The governing CHSE scope is the regular subject-specific Chemistry 2023–24 Class XII syllabus (Unit II), not the vocational BFC-PCMB Rationalised 2024 document. The official CHSE Chemistry Question Bank 2023 is a practice/source-family reference, not a syllabus amendment or annual examination paper.
 
 - The assets directory contains an original galvanic-cell schematic with a salt bridge and electron-flow direction.
 - An original qualitative graph shows conductivity and molar conductivity trends on dilution; it is illustrative, not a reproduced examination-paper figure.
