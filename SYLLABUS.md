@@ -1,14 +1,14 @@
 # Class XII Syllabus and Examination Alignment
 
-> **Audit date:** 15 December 2026  
+> **Audit date:** 16 December 2026  
 > **Coverage:** CHSE Odisha +2 Science Class XII, with explicit alignment to JEE Main 2027, the latest published JEE Advanced syllabus (2026 reference only), and NEET UG 2026.  
 > **Purpose:** This file is the authoritative syllabus map for Memory-N0tes. Consult the exact subject and chapter entry before creating or changing Notes, Formula Sheets, derivations, or question banks.
 
 ## 1. Official source register and session boundaries
 
-| Examination | Source used | Session represented | Status as of 13 Dec 2026 |
+| Examination | Source used | Session represented | Status as of 16 Dec 2026 |
 |---|---|---|---|
-| CHSE Odisha | [BFC PCMB Rationalised 2024 syllabus (official PDF)](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf), [Biology-specific CHSE Classes XI–XII 2023–24 syllabus (official PDF; uploaded Nov 2024)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Biology-CHSE-2023.pdf), and [CHSE syllabus portal](https://chseodisha.nic.in/syllabus/) | Consolidated PCMB rationalised document for common structure/marks; the later subject-specific Biology PDF for detailed Biology topic scope | Use the subject-specific Biology syllabus for detailed chapter wording where the concise combined PCMB table is abbreviated. Recheck both official documents and the portal before every new board session. |
+| CHSE Odisha +2 Science | [Mathematics Class XII 2023-24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf), [Physics Class XII 2023-24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf), [Chemistry Class XII 2023-24](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf), [Biology Classes XI–XII 2023-24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Biology-CHSE-2023.pdf), [2023 rationalisation notification](https://chseodisha.nic.in/wp-content/uploads/2024/11/Notification-for-rationalised-syllabus.pdf), and [CHSE syllabus portal](https://chseodisha.nic.in/syllabus/) | Subject-specific 2023-24 syllabi for regular +2 Science; retain each subject's session/cohort applicability notice. | These subject-specific documents are the authority for regular +2 Science chapter scope and published marks. The separate [BFC PCMB Rationalised 2024 PDF](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) is a Basic Foundation Course document for the vocational stream, as confirmed by the [BFC 2024 notification](https://chseodisha.nic.in/wp-content/uploads/2024/11/BFC-Rationalised-2024-Notification.pdf); it must not replace the regular Science subject syllabi. Recheck CHSE notices and the portal before each new board session. |
 | JEE Main | [Paper 1 syllabus 2027 (official PDF)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf), [NTA JEE Main documents](https://jeemain.nta.nic.in/documents/), [Information Bulletin 2027 (official PDF)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf) | JEE Main 2027, Paper 1 (B.E./B.Tech.) | Official syllabus and information bulletin published. |
 | JEE Advanced | [JEE Advanced 2027 official syllabus page](https://jeeadv.ac.in/syllabus.html), [JEE Advanced 2026 information brochure and syllabus (official PDF)](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) | 2026 is the latest published syllabus reference; 2027 is not yet published | The official 2027 syllabus page says “Coming soon”. Do not label the 2026 reference as the 2027 syllabus. Recheck when the 2027 syllabus is released. |
 | NEET UG | [NEET UG 2026 syllabus (official NMC PDF)](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf), [NMC notice dated 22 Dec 2025](https://nmc.org.in/whats-new/download/920), [NTA NEET documents](https://neet.nta.nic.in/documents/page/4/), [Information Bulletin 2026 (official PDF)](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf) | NEET UG 2026 | NMC finalised and NTA published the 2026 syllabus. No NEET UG 2027 syllabus was listed by NMC/NTA on the audit date. |
@@ -20,14 +20,14 @@
 - **Not included / N/A** means the selected examination does not prescribe that chapter for the subject.
 - **Not officially specified** means the relevant authority has not published a fixed chapter-wise mark allocation. Do not replace this with a guessed number.
 - All syllabus statuses below are based on the cited session only. A future examination-year syllabus supersedes the older map after official publication.
-- **Biology source hierarchy:** the separate CHSE Biology Classes XI–XII 2023–24 syllabus PDF (officially hosted/uploaded in November 2024) gives the detailed Biology chapter subtopics. Use it for Biology scope; use the consolidated PCMB PDF for the common subject structure and published unit/subject weightage. Do not interpret the condensed Biology wording in the combined PCMB table as an exclusion when the Biology-specific syllabus explicitly includes the topic.
+- **Biology source hierarchy:** use the CHSE Biology Classes XI–XII 2023–24 subject-specific PDF for both detailed chapter scope and the official Botany/Zoology unit marks. Do not use the separate vocational BFC PCMB document as the regular +2 Science authority.
 - JEE Main includes Class XI and XII content. This file maps the relevant Class XII overlap and flags applicable entrance additions; it is not a complete Class XI syllabus.
 - JEE Advanced is deliberately not merged with JEE Main. Until the official 2027 Advanced syllabus is published, any 2026 reference must remain visibly historical.
 - NEET has no Mathematics paper and no Biology paper in JEE. Do not create NEET Mathematics or JEE Biology pages.
 
 ## 2. Examination totals and official weightage
 
-### Weightage source/status audit — 15 December 2026
+### Weightage source/status audit — 16 December 2026
 
 - **CHSE Mathematics:** official unit-wise marks only; no individual chapter marks are published within a unit.
 - **CHSE Physics:** official combined-unit group marks only; no individual chapter marks are published.
@@ -53,24 +53,27 @@
 
 | Unit | Included chapters | Periods | Marks |
 |---|---|---:|---:|
-| I. Relations and Functions | Relations and Functions; Inverse Trigonometric Functions | 20 | 8 |
-| II. Algebra | Matrices; Determinants | 50 | 10 |
-| III. Calculus | Continuity and Differentiability; Applications of Derivatives; Integrals; Applications of the Integrals | 55 | 30 |
-| IV. Vectors and Three-Dimensional Geometry | Vectors; Three-Dimensional Geometry | 25 | 14 |
-| V. Linear Programming | Linear Programming | 20 | 10 |
-| VI. Probability | Probability | 10 | 8 |
-| **Total** | | **180** | **80** |
+| I. Relations and Functions | Relations and Functions; Inverse Trigonometric Functions | 24 | 8 |
+| II. Algebra | Matrices; Determinants | 40 | 10 |
+| III. Calculus | Continuity and Differentiability; Applications of Derivatives; Integrals; Applications of the Integrals; Differential Equations | 60 | 35 |
+| IV. Vectors and Three-Dimensional Geometry | Vectors; Three-Dimensional Geometry | 24 | 14 |
+| V. Linear Programming | Linear Programming | 15 | 5 |
+| VI. Probability | Probability | 24 | 8 |
+| **Total** | | **187** | **80** |
+
+**Source consistency note:** the official Mathematics unit table lists 60 periods for Calculus, while its five detailed chapter allocations sum to 64 (16 + 8 + 15 + 13 + 12). The detailed Vectors/3D, Linear Programming and Probability allocations also differ from their unit-table period totals. Preserve the published unit-table periods and marks; do not silently reconcile these source inconsistencies.
 
 **Physics — official grouped-unit distribution (70 theory marks):**
 
-The CHSE document's table lists separate unit rows, but the same section explicitly gives the operative mark allocation in four combined groups. Use the grouped allocation below; do not add the individual row values together or turn them into chapter marks.
+The CHSE Class XII Physics subject-specific table assigns marks to combined unit groups. Use only those five allocations; do not turn them into chapter marks.
 
 | Combined group | Included units / chapters | Marks |
 |---|---|---:|
-| I + II | Electrostatics (Chapters 1–2) + Current Electricity (Chapter 3) | 20 |
+| I + II | Electrostatics (Chapters 1–2) + Current Electricity (Chapter 3) | 16 |
 | III + IV | Magnetic Effects of Current and Magnetism (Chapters 4–5) + EMI and Alternating Current (Chapters 6–7) | 17 |
 | V + VI | Electromagnetic Waves (Chapter 8) + Optics (Chapters 9–10) | 18 |
-| VII | Electronic Devices (Chapter 14) | 15 |
+| VII + VIII | Dual Nature (Chapter 11) + Atoms and Nuclei (Chapters 12–13) | 12 |
+| IX | Electronic Devices (Chapter 14) | 7 |
 | **Total** | | **70** |
 
 **Chemistry — official chapter distribution (70 theory marks):**
@@ -80,14 +83,14 @@ The CHSE document's table lists separate unit rows, but the same section explici
 | Solutions | 7 | 10 |
 | Electrochemistry | 9 | 12 |
 | Chemical Kinetics | 7 | 10 |
-| d- and f-Block Elements | 7 | 11 |
-| Coordination Compounds | 7 | 11 |
+| d- and f-Block Elements | 7 | 12 |
+| Coordination Compounds | 7 | 12 |
 | Haloalkanes and Haloarenes | 6 | 10 |
 | Alcohols, Phenols and Ethers | 6 | 10 |
 | Aldehydes, Ketones and Carboxylic Acids | 8 | 10 |
 | Amines | 6 | 10 |
-| Biomolecules | 7 | 10 |
-| **Total** | **70** | **104** |
+| Biomolecules | 7 | 12 |
+| **Total** | **70** | **108** |
 
 **Biology — official Botany and Zoology unit distribution:**
 
@@ -100,7 +103,7 @@ The CHSE document's table lists separate unit rows, but the same section explici
 | X. Ecology and Environment | 7 | 3 | Shared across Organisms and Populations + Ecosystem (Botany) and Biodiversity and its Conservation (Zoology). |
 | **Total** | **35** | **35** | **70 theory marks** |
 
-The CHSE Biology table allocates marks to the Botany/Zoology units, not to an individual chapter. Do not split a unit's marks among its chapters or describe them as chapter-wise weightage.
+The CHSE Biology subject-specific table allocates marks to the Botany/Zoology units, not to an individual chapter. Do not split a unit's marks among its chapters or describe them as chapter-wise weightage.
 
 ### JEE Main Paper 1 — 2027
 
@@ -114,7 +117,7 @@ The CHSE Biology table allocates marks to the Botany/Zoology units, not to an in
 - The 2026 brochure describes two compulsory papers, each three hours, with Physics, Chemistry and Mathematics in each paper.
 - The 2026 brochure says negative marks may apply to some question types and that the marking scheme is specified in the actual paper instructions. There is no single fixed per-question scheme to copy into all years.
 - Official chapter-wise marks are **Not officially specified**.
-- The 2027 syllabus page still says “Coming soon” as of 13 Dec 2026. The 2026 syllabus is a reference only, not confirmation of 2027 scope.
+- The 2027 syllabus page still says “Coming soon” as of 16 Dec 2026. The 2026 syllabus is a reference only, not confirmation of 2027 scope.
 
 ### NEET UG — 2026
 
@@ -136,13 +139,14 @@ The CHSE Biology table allocates marks to the Botany/Zoology units, not to an in
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
 | Matrices | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
-| Continuity and Differentiability | Included; Unit III (30 marks shared across four calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
-| [Applications of Derivatives](src/content/docs/topics/maths/applications-of-derivatives/index.mdx) | Included; Unit III (30 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |
-| [Integrals](src/content/docs/topics/maths/integrals/index.mdx) | Included; Unit III (30 marks shared) | Included — Unit 8, Integral Calculus. | Not included. |
-| Applications of the Integrals | Included; Unit III (30 marks shared) | Included — Unit 8, area under curves. | Not included. |
+| Continuity and Differentiability | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
+| [Applications of Derivatives](src/content/docs/topics/maths/applications-of-derivatives/index.mdx) | Included; Unit III (35 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |
+| [Integrals](src/content/docs/topics/maths/integrals/index.mdx) | Included; Unit III (35 marks shared) | Included — Unit 8, Integral Calculus. | Not included. |
+| Applications of the Integrals | Included; Unit III (35 marks shared) | Included — Unit 8, area under curves. | Not included. |
+| Differential Equations | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 9, Differential Equations. | Not included. |
 | [Vectors](src/content/docs/topics/maths/vector-algebra/index.mdx) | Included; Unit IV (14 marks shared with Three-Dimensional Geometry) | Included — Unit 12, Vector Algebra. | Not included. |
 | Three-Dimensional Geometry | Included; Unit IV (14 marks shared) | Partial — included in Unit 11; JEE also specifies space coordinates, shortest distance and skew lines. | Not included. |
-| Linear Programming | Included; Unit V (10 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
+| Linear Programming | Included; Unit V (5 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
 | [Probability](src/content/docs/topics/maths/probability/index.mdx) | Included; Unit VI (8 marks) | Partial — probability is included in Unit 13, which also includes Statistics and probability distributions. | Not included. |
 
 Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching `index.mdx` actually exists; add the new link to this same table in the chapter-creation change.
@@ -264,7 +268,21 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 **NEET UG 2026:** Not applicable.
 
-### M9. Vectors
+### M9. Differential Equations
+
+**CHSE Odisha**
+- Definition, order and degree; general and particular solutions.
+- Separation of variables.
+- Homogeneous differential equations of first order and first degree.
+- Linear equations of the forms $\frac{dy}{dx}+Py=Q$ and $\frac{dx}{dy}+Px=Q$, where the coefficient and right-hand-side functions are of the stated independent variable or constants.
+
+**JEE Main 2027**
+- Unit 9: ordinary differential equations, order and degree; separation of variables; homogeneous and first-order linear differential equations.
+- Included in the official 2027 Paper 1 syllabus.
+
+**NEET UG 2026:** Not applicable.
+
+### M10. Vectors
 
 **CHSE Odisha**
 - Vectors and scalars; magnitude and direction.
@@ -280,20 +298,21 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 **NEET UG 2026:** Not applicable.
 
-### M10. Three-Dimensional Geometry
+### M11. Three-Dimensional Geometry
 
 **CHSE Odisha**
 - Direction cosines and direction ratios of a line joining two points.
-- Cartesian equation of a line.
+- Cartesian and vector equations of a line.
+- Skew lines and shortest distance between two lines.
 - Angle between two lines.
 
 **JEE Main 2027**
 - Unit 11: coordinates of points in space; distance and section formula; direction ratios and direction cosines; angle between intersecting lines; equation of a line; skew lines and shortest distance between them.
-- **JEE-only additions:** space-coordinate distance/section formula, skew lines and shortest distance where not prescribed in the CHSE XII chapter outline.
+- JEE Main Unit 11 includes space coordinates, distance and section formula, direction ratios/cosines, intersecting-line angles, skew lines and shortest distance. The skew-line and shortest-distance topics are also expressly in the CHSE 2023 Class XII Mathematics syllabus; do not label them JEE-only.
 
 **NEET UG 2026:** Not applicable.
 
-### M11. Linear Programming
+### M12. Linear Programming
 
 **CHSE Odisha**
 - Introduction and terminology: constraints, objective function and optimisation.
@@ -304,17 +323,16 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 **NEET UG 2026:** Not applicable.
 
-### M12. Probability
+### M13. Probability
 
-**CHSE Odisha — BFC-PCMB Rationalised 2024**
-- Conditional probability.
-- Multiplication theorem and independent events.
+**CHSE Odisha**
+- Conditional probability; multiplication theorem and independent events.
 - Total probability and Bayes' theorem.
-- **Explicit boundary:** random variables, probability distributions and the mean of a random variable appeared in the older 2023 subject-specific Mathematics syllabus but are not listed in the current 2024 rationalised Unit VI. Do not treat the older list as the present Board scope.
+- Random variables, probability distributions and the mean of a random variable.
 
 **JEE Main 2027**
 - Unit 13: probability of an event; addition and multiplication theorems; Bayes' theorem; probability distribution of a random variable.
-- **JEE-only/expanded additions:** random-variable probability distributions and Statistics (measures of dispersion; mean, median, mode, standard deviation, variance and mean deviation for grouped/ungrouped data). The JEE Main Unit 13 list does not separately specify the mean/expectation of a random variable.
+- JEE Main Unit 13 includes probability distributions of random variables and Statistics (measures of dispersion; mean, median, mode, standard deviation, variance and mean deviation for grouped/ungrouped data). The random-variable distribution itself is also CHSE-prescribed; do not label it JEE-only. JEE Main does not separately specify the mean/expectation of a random variable.
 
 **JEE Advanced 2026 — latest published syllabus reference**
 - Probability of random experiments and events; rules of probability; random variables; mean and variance of a random variable; and the listed statistical measures.
@@ -327,8 +345,8 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 ### Mathematics syllabus guardrails
 
-- Do not add JEE-only topics such as differential equations, complex numbers, permutations/combinations, binomial theorem, sequences/series, coordinate geometry or statistics to CHSE Board Notes merely because they appear in JEE Main. They belong to their actual JEE syllabus units; include them in a Class XII chapter only after confirming the applicable class placement and chapter relevance.
-- The CHSE Mathematics chapter marks are **not** separately specified within each unit. For example, 30 marks belongs to the complete Calculus unit, not to Applications of Derivatives alone.
+- Do not add JEE-only topics such as complex numbers, permutations/combinations, binomial theorem, sequences/series, coordinate geometry or statistics to CHSE Board Notes merely because they appear in JEE Main. They belong to their actual JEE syllabus units; include them in a Class XII chapter only after confirming the applicable class placement and chapter relevance.
+- The CHSE Mathematics chapter marks are **not** separately specified within each unit. For example, 35 marks belongs to the complete Calculus unit, not to Applications of Derivatives alone.
 - CHSE Mathematics Board Questions must be sourced **only from direct questions in the Elements / CHSE Odisha Class XII Mathematics textbook**. Do not invent, adapt, curate or present a publisher/coaching question as an Elements exercise. Preserve the textbook exercise/section locator.
 
 ---
@@ -339,49 +357,48 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE Main 2027 | NEET UG 2026 |
 |---|---|---|---|
-| [Electric Charges and Fields](src/content/docs/topics/phys/electric-charges-and-fields/index.mdx) | Included; combined Physics group I+II = 20 marks shared with Chapters 2–3 | Included — Unit 11, Electrostatics | Included — Unit 11, Electrostatics |
-| [Electrostatic Potential and Capacitance](src/content/docs/topics/phys/electrostatic-potential-and-capacitance/index.mdx) | Included; same 20-mark combined group | Included — Unit 11 | Included — Unit 11 |
-| Current Electricity | Included; same 20-mark combined group | Included — Unit 12, Current Electricity | Included — Unit 12 |
+| [Electric Charges and Fields](src/content/docs/topics/phys/electric-charges-and-fields/index.mdx) | Included; combined group I+II = 16 marks shared with Chapters 2–3 | Included — Unit 11, Electrostatics | Included — Unit 11, Electrostatics |
+| [Electrostatic Potential and Capacitance](src/content/docs/topics/phys/electrostatic-potential-and-capacitance/index.mdx) | Included; same 16-mark combined group | Included — Unit 11 | Included — Unit 11 |
+| Current Electricity | Included; same 16-mark combined group | Included — Unit 12, Current Electricity | Included — Unit 12 |
 | Moving Charges and Magnetism | Included; combined group III+IV = 17 marks shared with Chapters 5–7 | Included — Unit 13 | Included — Unit 13 |
 | Magnetism and Matter | Included; same 17-mark combined group | Included — Unit 13 | Included — Unit 13 |
 | Electromagnetic Induction | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Alternating Current | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Electromagnetic Waves | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
 | Ray Optics and Optical Instruments | Included; same 18-mark combined group | Included — Unit 16, Optics | Included — Unit 16, Optics |
-| Wave Optics | Included by name in the CHSE unit distribution; the detailed topic prose is not enumerated in the rationalised document | Included — Unit 16 | Included — Unit 16 |
-| Semiconductor Electronics: Materials, Devices and Simple Circuits (Chapter 14) | Included; Unit VII = 15 marks | Included — Unit 19, Electronic Devices | Included — Unit 19, Electronic Devices |
+| Wave Optics | Included; same 18-mark combined group | Included — Unit 16 | Included — Unit 16 |
+| Dual Nature of Radiation and Matter | Included; combined group VII+VIII = 12 marks shared with Chapters 12–13 | Included — Unit 17, Dual Nature | Included — Unit 17, Dual Nature |
+| Atoms | Included; same 12-mark combined group | Included — Unit 18, Atoms and Nuclei | Included — Unit 18, Atoms and Nuclei |
+| Nuclei | Included; same 12-mark combined group | Included — Unit 18 | Included — Unit 18 |
+| Semiconductor Electronics: Materials, Devices and Simple Circuits | Included; Unit IX = 7 marks | Included — Unit 19, Electronic Devices | Included — Unit 19, Electronic Devices |
 
-No Physics chapter-wise marks are published by CHSE in the cited document. The four grouped allocations in Section 2 are the only valid marks to quote.
+No Physics chapter-wise marks are published by CHSE. The five grouped allocations in Section 2 are the only valid marks to quote.
 
 ## 4.2 Detailed chapter syllabus and exam tags
 
 ### P1. Electric Charges and Fields
 
 **CHSE Odisha**
-- Electric charges and conservation of charge.
-- Coulomb's law and electrostatic force between two point charges.
-- Electric field and field intensity; field due to a point charge.
-- Electric field lines.
+- Electric charges and conservation; Coulomb's law, forces between multiple charges, superposition and continuous charge distribution.
+- Electric field due to a point charge and dipole; field lines; torque on a dipole in a uniform field.
+- Electric flux and Gauss's theorem with applications to an infinite straight wire, infinite plane sheet and thin spherical shell.
 
 **JEE Main 2027**
 - Unit 11: electric charges and conservation; Coulomb's law; forces between multiple charges; superposition; continuous charge distribution; electric field due to point charges and dipole; electric field lines; electric flux; Gauss's law and applications.
-- **JEE-only/expanded topics:** electric dipole field and torque, flux and Gauss-law applications where not specified in the CHSE XII text.
+- These listed dipole, flux and Gauss-law topics are also in the CHSE 2023 subject-specific Class XII syllabus; do not label them JEE-only.
 
 **NEET UG 2026**
 - Unit 11: electric charge, conservation, Coulomb's law, forces between multiple charges, superposition, continuous charge distribution, electric field, dipole and field lines; electric flux and Gauss's law applications.
-- **NEET-only/expanded topics:** dipole, flux and Gauss-law applications beyond the stated CHSE chapter scope.
+- These listed dipole, flux and Gauss-law topics are also in the CHSE 2023 subject-specific Class XII syllabus; do not label them NEET-only.
 
 ### P2. Electrostatic Potential and Capacitance
 
-**CHSE Odisha — rationalised PCMB 2024**
-- Electric potential and potential difference; potential due to a point charge.
+**CHSE Odisha**
+- Electric potential and potential difference; potential due to a point charge, dipole and system of point charges; equipotential surfaces.
 - Potential energy of a system of two point charges and of an electric dipole in an electric field.
-- Conductors and insulators; free and bound charges inside a conductor.
-- Capacitors and capacitance; series/parallel combinations.
+- Conductors and insulators; free and bound charges; dielectrics and electric polarisation.
+- Capacitors and capacitance; series/parallel combinations; parallel-plate capacitance with and without dielectric.
 - Energy stored in a capacitor: **formulae only; no derivation**.
-- Capacitor colour code.
-
-Do not import the broader topics from the older CHSE Physics 2023–24 subject document into this rationalised Board core unless a later applicable CHSE notice restores them.
 
 **JEE Main 2027 — Physics Unit 11: Electrostatics**
 - Potential due to a point charge, electric dipole and system of charges; potential difference; equipotential surfaces.
@@ -401,9 +418,8 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 - The official JEE Advanced 2027 syllabus page still stated “Coming soon” on the audit date. Use the 2026 syllabus only as a labelled reference, not as confirmed 2027 scope.
 
 **Scope boundary**
-- Multi-charge/dipole potential, equipotential surfaces, dielectrics/polarisation and parallel-plate capacitors with/without dielectrics are entrance-syllabus additions relative to the rationalised CHSE 2024 chapter list.
-- The potential-energy terms for two point charges and for a dipole in a uniform field, the basic conductor/insulator and free/bound charge concepts, capacitance, combinations and the capacitor-energy formula remain CHSE core.
-- A partially filled dielectric slab, isolated conducting-sphere capacitance and energy-density formula are retained as useful derived/NCERT practice; do not present them as separately named CHSE syllabus items.
+- The CHSE 2023 subject-specific syllabus includes the point-charge, dipole and system potential; equipotential surfaces; dielectrics/polarisation; parallel-plate capacitance with/without dielectric; and the capacitor-energy formula-only restriction.
+- A partially filled dielectric slab, isolated conducting-sphere capacitance and energy-density formula may be retained as derived/NCERT practice; do not present them as separately named CHSE syllabus items.
 - NEET 2027 syllabus was not published on the audit date; use the 2026 document only until the next official syllabus is released.
 
 ### P3. Current Electricity
@@ -414,8 +430,7 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 - Electrical energy and power; resistivity and conductivity; temperature dependence of resistance.
 - Internal resistance, emf and potential difference of a cell.
 - Cells in series and parallel; Kirchhoff's rules.
-- Wheatstone bridge (**no derivation**).
-- Resistor colour code.
+- Wheatstone bridge.
 
 **JEE Main 2027**
 - Unit 12: electric current, drift velocity, mobility, Ohm's law, resistance, resistivity and conductivity; series/parallel resistors; temperature dependence; electrical energy/power; cells and internal resistance; Kirchhoff's laws; Wheatstone bridge and metre bridge.
@@ -432,16 +447,17 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 - Biot–Savart law and field near a current-carrying circular loop.
 - Ampere's law and field near an infinitely long straight current-carrying wire.
 - Straight solenoid: qualitative treatment only.
-- Force on moving charge in uniform magnetic/electric fields; force on a current-carrying conductor.
-- Definition of ampere; moving-coil galvanometer.
+- Force on moving charge in uniform magnetic/electric fields; force on a current-carrying conductor and between two parallel current-carrying conductors (definition of ampere).
+- Torque on a current loop; current loop as a magnetic dipole and its magnetic dipole moment.
+- Moving-coil galvanometer: current sensitivity and conversion to ammeter and voltmeter.
 
 **JEE Main 2027**
 - Unit 13: Biot–Savart law and circular loop; Ampere's law and straight wire/solenoid; force on moving charges and current-carrying conductors; force between parallel currents; torque on current loop; moving-coil galvanometer, sensitivity and ammeter/voltmeter conversion; current loop as magnetic dipole and magnetic moment; bar-magnet axial/perpendicular fields; dipole torque; magnetic materials and temperature effects.
-- **JEE Main additions beyond the CHSE chapter wording:** force between parallel current-carrying conductors; torque/current-loop dipole moment; additional bar-magnet field detail; galvanometer sensitivity and conversion to ammeter/voltmeter. Keep CHSE's qualitative-only restrictions in Board Notes.
+- The additional force, current-loop torque/dipole moment and galvanometer sensitivity/conversion details are expressly in the CHSE 2023 syllabus. Keep the CHSE qualitative-only limits for the straight solenoid and bar-magnet treatments.
 
 **NEET UG 2026**
 - Unit 13 lists the same detailed entrance scope: Biot–Savart/Ampere applications; parallel-current force; current-loop torque/dipole moment; galvanometer sensitivity/conversion; axial/perpendicular bar-magnet field; magnetic-dipole torque; dia-, para- and ferromagnetism and temperature effects.
-- **NEET additions beyond the CHSE chapter wording:** parallel-current force, loop torque/dipole moment, galvanometer sensitivity/conversion and the additional magnetic-field detail. Preserve the qualitative limits in CHSE Board Notes.
+- The parallel-current force, loop torque/dipole moment and galvanometer sensitivity/conversion details are also expressly in the CHSE 2023 syllabus. Preserve the qualitative limits in CHSE Board Notes.
 
 ### P5. Magnetism and Matter
 
@@ -463,30 +479,30 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 ### P6. Electromagnetic Induction
 
 **CHSE Odisha**
-- Faraday's laws of electromagnetic induction.
-- Induced emf and induced current.
+- Faraday's laws; induced emf and current; Lenz's law.
+- Self and mutual induction.
 
 **JEE Main 2027**
 - Unit 14: Faraday's law, induced emf/current, Lenz's law, eddy currents, self-inductance and mutual inductance.
-- **JEE Main additions:** Lenz's law, eddy currents and self/mutual inductance are not separately stated in the CHSE chapter description.
+- **JEE Main addition:** eddy currents are specified in the entrance syllabus but not separately named in the CHSE chapter description.
 
 **NEET UG 2026**
 - Unit 14: Faraday's law, induced emf/current, Lenz's law, eddy currents, self-inductance and mutual inductance.
-- **NEET additions:** Lenz's law, eddy currents and self/mutual inductance are not separately stated in the CHSE chapter description.
+- **NEET addition:** eddy currents are specified in the entrance syllabus but not separately named in the CHSE chapter description.
 
 ### P7. Alternating Current
 
 **CHSE Odisha**
-- Alternating current; peak and rms voltage/current.
+- Alternating current; peak and RMS voltage/current.
+- Reactance and impedance; series LCR circuit (phasors only); resonance.
+- Power in AC circuits, power factor and wattless current.
 - AC generator and transformer.
 
 **JEE Main 2027**
-- Unit 14 additionally lists reactance, impedance, series LCR circuit, resonance, AC-circuit power and wattless current.
-- **JEE Main additions:** reactance/impedance, LCR/resonance, AC power and wattless current.
+- The CHSE syllabus also includes reactance/impedance, series LCR (phasors only), resonance, AC power, power factor and wattless current. JEE Main additionally names eddy currents in the preceding EMI chapter.
 
 **NEET UG 2026**
-- Unit 14 additionally lists reactance, impedance, series LCR circuit, resonance, AC-circuit power and wattless current.
-- **NEET additions:** reactance/impedance, LCR/resonance, AC power and wattless current.
+- The CHSE syllabus also includes reactance/impedance, series LCR (phasors only), resonance, AC power, power factor and wattless current. NEET additionally names eddy currents in the preceding EMI chapter.
 
 ### P8. Electromagnetic Waves
 
@@ -508,31 +524,66 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 **CHSE Odisha**
 - Reflection and spherical mirrors; mirror formula.
 - Refraction; total internal reflection and optical fibres.
-- Lenses and thin-lens formula.
-- Lens-maker's formula (**no derivation**).
-- Simple microscope and magnifying power.
+- Refraction at spherical surfaces; lenses and thin-lens formula.
+- Lens-maker's formula; magnification and power of a lens; combinations of thin lenses in contact.
+- Refraction through a prism; microscopes and astronomical telescopes (reflecting/refracting) and their magnifying powers.
 
 **JEE Main 2027**
 - Unit 16: reflection/refraction; spherical mirrors and lenses; total internal reflection; optical fibres; lens-maker relation; power/combination of lenses; prism and optical instruments.
-- **JEE-only/expanded topics:** prism, combinations/power of lenses and instrument coverage beyond the listed CHSE simple-microscope scope.
+- Prism, lens combinations/power and both microscope and astronomical telescope coverage are also in the CHSE 2023 syllabus; do not label them JEE-only.
 
 **NEET UG 2026**
 - Unit 16: reflection/refraction, mirrors/lenses, total internal reflection, optical fibres, refraction through prism, lens-maker formula, combination of thin lenses and optical instruments.
-- **NEET-only/expanded topics:** prism and combination of lenses/instrument details beyond the CHSE chapter wording.
+- Prism, lens combinations/power and both microscope and astronomical telescope coverage are also in the CHSE 2023 syllabus; do not label them NEET-only.
 
 ### P10. Wave Optics
 
 **CHSE Odisha**
-- The chapter title is explicitly present in the official unit distribution. The rationalised document does not provide a detailed topic list under this chapter in the extracted course prose.
-- **Source limitation:** do not claim a particular CHSE subtopic is prescribed by this document unless a newer official CHSE syllabus, official correction, or the prescribed CHSE textbook/course document verifies it. Record the ambiguity during content creation.
+- Wavefront and Huygens' principle.
+- Reflection and refraction of plane waves; proof of the laws of reflection/refraction using wavefronts.
+- Interference: Young's double-slit experiment and fringe-width expression (no derivation); coherent sources and sustained interference.
+- Single-slit diffraction and width of central maximum (qualitative treatment).
 
 **JEE Main 2027**
 - Unit 16: wavefront and Huygens' principle; reflection/refraction of plane waves; laws of reflection/refraction using wavefronts; interference, Young's double-slit experiment and fringe width; coherent sources; single-slit diffraction and width of central maximum; polarisation and Brewster's law.
-- **JEE-only/expanded topics:** detailed interference, diffraction and polarisation items where CHSE's rationalised document does not enumerate them.
+- Polarisation and Brewster's law are explicitly included in JEE Main but are not separately named in the CHSE 2023 Physics chapter text.
 
 **NEET UG 2026**
 - Unit 16: wavefront/Huygens' principle, interference, Young's double-slit experiment, coherent sources, single-slit diffraction and polarisation/Brewster's law.
-- **NEET-only/expanded topics:** retain the NEET unit scope separately; do not assume every listed item is confirmed CHSE scope.
+- Polarisation, Brewster's law and Polaroid uses are explicitly included in NEET 2026 but are not separately named in the CHSE 2023 Physics chapter text.
+
+### P11. Dual Nature of Radiation and Matter
+
+**CHSE Odisha**
+- Dual nature of radiation; photoelectric effect; Hertz and Lenard observations.
+- Einstein's photoelectric equation; particle nature of light; experimental study of the photoelectric effect.
+- Matter waves and wave nature of particles; de Broglie relation.
+
+**JEE Main 2027 — Unit 17** and **NEET UG 2026 — Unit 17**
+- Both include the same photoelectric-effect, Einstein-equation, particle-nature and de Broglie topics.
+- These are CHSE Board topics as well as entrance topics; do not classify them as entrance-only.
+
+### P12. Atoms
+
+**CHSE Odisha**
+- Alpha-particle scattering experiment and Rutherford's atomic model.
+- Bohr model of the hydrogen atom; radius, velocity and energy of the electron in the nth stationary orbit.
+- Hydrogen line spectra (qualitative treatment only).
+
+**JEE Main 2027 — Unit 18** and **NEET UG 2026 — Unit 18**
+- Both include alpha-particle scattering, Rutherford and Bohr models, energy levels and hydrogen spectrum.
+- Preserve the CHSE qualitative limit for hydrogen line spectra in Board Notes.
+
+### P13. Nuclei
+
+**CHSE Odisha**
+- Composition and size of the nucleus; nuclear force.
+- Mass-energy relation and mass defect.
+- Binding energy per nucleon and its variation with mass number; nuclear fission and fusion.
+
+**JEE Main 2027 — Unit 18** and **NEET UG 2026 — Unit 18**
+- Both include nuclear composition/size, atomic masses, mass-energy relation, mass defect, binding energy per nucleon, fission and fusion.
+- These are CHSE Board topics as well as entrance topics; do not classify them as entrance-only.
 
 ### P14. Semiconductor Electronics: Materials, Devices and Simple Circuits
 
@@ -540,9 +591,7 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 - Energy bands in conductors, semiconductors and insulators: qualitative ideas.
 - Intrinsic/extrinsic semiconductors; p-type and n-type; p–n junction.
 - Diode I–V characteristics in forward/reverse bias; rectifier.
-- NPN/PNP transistor.
-- Oscillator: elementary qualitative LC oscillation.
-- Integrated circuits: idea, types and classification.
+
 
 **JEE Main 2027**
 - Unit 19: semiconductors and diode forward/reverse I–V characteristics; diode rectifier; I–V characteristics of LED, photodiode and solar cell; Zener diode and Zener voltage regulator; OR, AND, NOT, NAND and NOR logic gates.
@@ -552,11 +601,11 @@ Do not import the broader topics from the older CHSE Physics 2023–24 subject d
 - Unit 19 lists the same entrance scope: semiconductor diode and rectification; LED, photodiode and solar-cell I–V characteristics; Zener diode as voltage regulator; OR, AND, NOT, NAND and NOR logic gates.
 - **NEET additions:** LED/photodiode/solar-cell characteristics, Zener regulation and the five listed logic gates.
 
-### Physics topics outside the CHSE Class XII chapter list
+### Physics syllabus guardrails
 
-- JEE Main 2027 and NEET UG 2026 include **Dual Nature of Radiation and Matter** and **Atoms and Nuclei** as separate Physics units. These are not listed as CHSE Class XII chapters in the cited rationalised PCMB document. They must not be inserted into CHSE Class XII Board Notes as prescribed CHSE chapters.
-- Both entrance syllabi include experimental/practical-skill content. Maintain it as examination-specific practical coverage, not as a fabricated CHSE theory chapter.
-- The CHSE Class XII Physics document jumps from Chapter 10 to Chapter 14 in its rationalised chapter list. Do not recreate omitted Chapter 11–13 content as CHSE XII syllabus without an official source.
+- The regular +2 Science CHSE Physics 2023-24 syllabus includes all 14 Class XII chapters, including Dual Nature (11), Atoms (12), Nuclei (13) and Semiconductor Electronics (14). Do not substitute the vocational BFC PCMB 2024 chapter list.
+- JEE Main 2027 and NEET UG 2026 include experimental/practical-skill content. Maintain it as examination-specific practical coverage, not as a fabricated CHSE theory chapter.
+- Preserve CHSE's stated qualitative/no-derivation limits. Where JEE/NEET scope is broader, label the extension instead of silently expanding Board content.
 
 ---
 
@@ -962,7 +1011,7 @@ The CHSE topics in this section are transcribed from the official subject-specif
 
 ### Biology syllabus guardrails
 
-- Use the Biology-specific CHSE PDF for Biology chapter subtopics; the consolidated PCMB file supplies the official subject/unit marks. This avoids treating abbreviated combined-table prose as a topic exclusion.
+- Use the Biology-specific CHSE 2023 PDF for both Biology chapter subtopics and official Botany/Zoology unit marks. This avoids relying on the vocational BFC PCMB document for regular +2 Science.
 - JEE does not apply to Biology. Never label Biology questions or Notes as JEE.
 - Do not convert a Botany/Zoology unit's marks into per-chapter marks.
 - Human Reproduction topics through lactation, the detailed Genetics/Molecular Basis/Evolution topics, and the Biotechnology/Ecology topics above are CHSE-prescribed in the subject-specific syllabus; do not move them to a NEET-only appendix.
@@ -993,8 +1042,14 @@ The chapter-wise tables in Sections 3–6 are the single source of truth for ove
 
 ## Official source links
 
-- [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/)
-- [CHSE BFC PCMB Rationalised 2024 — Class XII Physics, Chemistry, Mathematics and Biology](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf)
+- [CHSE Odisha +2 syllabus portal](https://chseodisha.nic.in/syllabus/)
+- [CHSE Mathematics Class XII 2023-24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf)
+- [CHSE Physics Class XII 2023-24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf)
+- [CHSE Chemistry Class XII 2023-24](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf)
+- [CHSE Biology Classes XI–XII 2023-24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Biology-CHSE-2023.pdf)
+- [CHSE 2023 Science rationalisation notification](https://chseodisha.nic.in/wp-content/uploads/2024/11/Notification-for-rationalised-syllabus.pdf)
+- [BFC PCMB Rationalised 2024 — vocational-stream reference only](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf)
+- [BFC 2024 vocational-stream notification](https://chseodisha.nic.in/wp-content/uploads/2024/11/BFC-Rationalised-2024-Notification.pdf)
 - [JEE Main 2027 Paper 1 syllabus](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf)
 - [JEE Main 2027 Information Bulletin](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf)
 - [JEE Advanced 2027 syllabus status](https://jeeadv.ac.in/syllabus.html)
