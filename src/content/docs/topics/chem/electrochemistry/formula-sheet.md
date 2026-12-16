@@ -23,7 +23,7 @@ tags:
 
 # Electrochemistry · Formula Sheet
 
-Use a consistent sign convention and balanced reaction. At 298 K, the common logarithm Nernst factor is approximately $0.0591\ \mathrm V$.
+Use a consistent sign convention and balanced reaction. At 298 K, the common logarithm Nernst factor is approximately $0.0591\ \mathrm V$. The regular CHSE Class XII Unit II also includes dry cell, lead accumulator, fuel cells and corrosion; those concepts are explained in the chapter Notes rather than represented by additional standalone formulae here.
 
 ## Cell EMF and thermodynamics
 
@@ -149,7 +149,7 @@ $M$ is molar mass; $n$ is the electrons required per formula unit in the electro
 
 :::caution
 
-**Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The equilibrium-constant form below is a useful derived relation for entrance preparation, not a separately listed CHSE Board requirement.
+**Outside CHSE Odisha Board syllabus:** The equilibrium-constant form below is a derived entrance-preparation relation, not a separately listed CHSE Class XII Unit II requirement. It combines the cell EMF / Gibbs-energy relation with the equilibrium relation $\Delta G^\circ=-RT\ln K$.
 :::
 
 For a balanced cell reaction:

@@ -10,18 +10,20 @@ sidebar:
 
 ## CHSE Odisha syllabus and question sources
 
-- [BFC-PCMB Rationalised 2024 — official CHSE syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) — governing Board source. The Electrochemistry core is redox reactions and cell EMF; standard electrode potential; Nernst equation and applications to chemical cells; Gibbs-energy / cell-EMF relation; electrolytic conductance; specific and molar conductivity with concentration dependence; Kohlrausch's law; electrolysis and Faraday's law (elementary idea).
-- [Older CHSE Odisha Chemistry syllabus, Class XI–XII (2023–24)](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf) — historical reference only. Its broader list of dry cells, lead accumulators, fuel cells and corrosion must not enlarge the BFC-PCMB Rationalised 2024 Board core.
+- [Regular CHSE Chemistry syllabus, Class XI–XII (2023–24), Class XII Theory, Unit II — Electrochemistry](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf#page=6) — governing regular +2 Science Board source. Electrochemistry is allocated **12 periods and 9 theory marks**. The listed scope includes redox reactions; cell EMF; standard electrode potential; Nernst equation and applications; Gibbs-energy / EMF relation; electrolytic conductance; specific and molar conductivity and concentration dependence; Kohlrausch's law; elementary electrolysis/Faraday law; electrolytic and galvanic cells; dry cell; lead accumulator; fuel cells; and corrosion.
+- [BFC PCMB Rationalised 2024 — official CHSE PDF](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf) — vocational Basic Foundation Course document, **not** the regular +2 Science Chemistry authority.
 - [CHSE Odisha Chemistry Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — official topic-wise Unit II questions on salt bridges, cell EMF, electrode potential, Nernst equation, Gibbs energy, conductivity, molar conductivity, Kohlrausch's law, Faraday electrolysis, batteries, fuel cells and corrosion. This is a question bank, not an annual examination paper.
-- [Government of Odisha Class XII Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — supplementary CHSE-pattern source; check the current syllabus before selecting any older-pattern item.
+- [Government of Odisha Class XII Chemistry Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Chemistry_CHSE_Workbook_0.pdf) — supplementary CHSE-pattern source; check the regular subject-specific Class XII syllabus before selecting any older-pattern item.
 - [Sikhya Jyoti CHSE question-paper archive](https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper) — official entry point for annual papers and question-paper notices.
 - [NCERT Class XII Chemistry textbooks](https://ncert.nic.in/textbook.php) — Chapter 2, Electrochemistry; theory, worked examples and standard derivations.
 
-The Boards Questions page contains 30 independently worded **Probable** questions, all filtered against the latest published BFC-PCMB Rationalised 2024 Board core. It contains 0 verified annual-paper PYQs: annual-paper previews found during this pass did not expose enough complete pages to match Electrochemistry question identity. The official 2023 Question Bank and 2022 Government workbook are question-bank/practice sources, not annual examination papers. Batteries, fuel cells and corrosion from older syllabus versions are excluded.
+**Board Questions status:** the existing boards-questions.md page still contains 30 independently worded **Probable** questions from the earlier BFC-based scope pass, with 0 authenticated annual-paper PYQs. That question-bank audit is superseded by the regular CHSE scope correction: dry cell, lead accumulator, fuel cells and corrosion must be considered Board topics. The separate P5 Boards Questions checklist item remains open; this overview commit does not claim that question page is already compliant.
 
-## CHSE Board question source map — Electrochemistry
+## Historical CHSE Board question source map — re-audit pending
 
-All 30 are probable questions, not annual-paper PYQs. The official CHSE Chemistry Question Bank 2023 is Unit II, Electrochemistry: its one-mark set is on PDF page 5 and its two/three-mark set is on PDF page 6. The current syllabus filter is the BFC-PCMB Rationalised 2024 document linked above.
+The map below records the previous 30-question source/locator pass. It is retained as provenance evidence only, **not** as a current CHSE-scope validation. The old pass filtered to vocational BFC PCMB Rationalised 2024 and must be rechecked against the regular subject-specific Chemistry Class XII syllabus before the Board page can be marked complete.
+
+All 30 were labelled Probable, not annual-paper PYQs. The official CHSE Chemistry Question Bank 2023 is Unit II, Electrochemistry: its one-mark set is on PDF page 5 and its two/three-mark set is on PDF page 6. These locators remain discovery leads; they do not establish the current syllabus classification of the page's questions.
 
 | Page item | Source basis | Exact source locator |
 |---|---|---|
@@ -56,7 +58,7 @@ All 30 are probable questions, not annual-paper PYQs. The official CHSE Chemistr
 | Q29 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q12 — Ni/Ag EMF numerical |
 | Q30 | CHSE Chemistry Question Bank 2023 | Unit II, 2/3-mark Q13 — electron count from current and time |
 
-**Out-of-syllabus items removed:** primary/secondary batteries, lead accumulator, fuel cells, corrosion and galvanisation. These appear in the older 2023–24 syllabus/question bank but are not in the current BFC-PCMB Rationalised 2024 Electrochemistry unit.
+**Superseded exclusions from the former BFC pass:** dry cell, lead accumulator, fuel cells and corrosion are explicitly in the regular CHSE Class XII Unit II list and must not be described as out of syllabus. Galvanisation is a corrosion-prevention example, not a separately named Unit II syllabus heading. The Boards Questions file remains pending its own question-by-question re-audit.
 
 ## General MCQ — research and provenance audit
 
