@@ -15,6 +15,7 @@ tags:
   - "Half-life"
   - "Arrhenius equation"
   - "Activation energy"
+  - "Collision theory"
   - "Pseudo-first-order reaction"
 ---
 
@@ -102,25 +103,7 @@ $
 
 For a first-order plot, slope of $\ln[A]$ vs $t$ is $-k$; slope of $\log_{10}[A]$ vs $t$ is $-k/2.303$.
 
-## Entrance and textbook extensions
-
-:::caution
-
-**Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The following formulas are additional preparation. Arrhenius/activation-energy relations are included in JEE Main 2027 and NEET UG 2026; pseudo-first-order kinetics is retained as NCERT textbook context, not asserted as a named topic in those syllabus entries.
-:::
-
-### NCERT textbook context — pseudo-first-order reaction
-
-When reactant B is in large excess and its concentration is effectively constant:
-
-<!-- formula-result -->
-$
-\boxed{k_{\mathrm{obs}}=k[B]^n}
-$
-
-The observed rate law then depends only on the concentration of the reactant whose concentration changes appreciably.
-
-### JEE Main 2027 / NEET UG 2026 — Arrhenius equation
+## Arrhenius equation — CHSE core
 
 <!-- formula-result -->
 $
@@ -150,4 +133,22 @@ $
 $
 
 Use $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$ when $E_a$ is in joules per mole, or use a consistent energy unit throughout.
+
+## Entrance and textbook extensions
+
+:::caution
+
+**Outside CHSE Odisha Board syllabus:** The pseudo-first-order relation below is retained as NCERT textbook context; pseudo-first-order kinetics is not explicitly named in the regular CHSE Class XII Unit III, JEE Main 2027 or NEET UG 2026 syllabus entries.
+:::
+
+### NCERT textbook context — pseudo-first-order reaction
+
+When reactant B is in large excess and its concentration is effectively constant:
+
+<!-- formula-result -->
+$
+\boxed{k_{\mathrm{obs}}=k[B]^n}
+$
+
+The observed rate law then depends only on the concentration of the reactant whose concentration changes appreciably.
 
