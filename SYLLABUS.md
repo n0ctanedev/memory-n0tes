@@ -47,7 +47,7 @@
 | Mathematics | 80 | 20 internal assessment | Unit-wise marks; no separate mark allocation for each chapter within a unit. |
 | Physics | 70 | 30 practical | Consolidated grouped-unit marks; no chapter-wise marks. |
 | Chemistry | 70 | 30 practical | The official table gives marks for each of the ten theory chapters. |
-| Biology | 70 | 30 practical | 35 Botany + 35 Zoology; marks are split by units, not by individual chapters within each unit. |
+| Biology | 70 | 30 practical (15 Botany + 15 Zoology) | 35 Botany + 35 Zoology; marks are split by units, not by individual chapters within each unit. |
 
 **Mathematics — official CHSE unit distribution (80 theory marks):**
 
@@ -63,6 +63,8 @@
 
 **Source consistency note:** the official Mathematics unit table lists 60 periods for Calculus, while its five detailed chapter allocations sum to 64 (16 + 8 + 15 + 13 + 12). The detailed Vectors/3D, Linear Programming and Probability allocations also differ from their unit-table period totals. Preserve the published unit-table periods and marks; do not silently reconcile these source inconsistencies.
 
+**Mathematics internal assessment:** 20 marks — periodic tests 10 marks (best two of three) and Mathematics activities 10 marks. The theory paper-design typology and internal-choice rules are stated separately above; neither is chapter weightage.
+
 **Chapter-weightage and question-typology note:** the Class XII paper-design section explicitly states, “No chapter wise weightage. Care to be taken to cover all the chapters.” Therefore, the six values above are **unit-level** marks only; do not allocate them among constituent chapters or turn them into chapter predictions. The paper design separately assigns 44/80 marks (55%) to remembering and understanding, 20/80 (25%) to applying, and 16/80 (20%) to analysing, evaluating and creating. This is a cognitive-demand distribution across the paper, not topic weightage. It also states there is no overall choice and that 33% internal choices are available in all sections. Source: [CHSE Mathematics Class XII syllabus, paper design, page 9](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf#page=9).
 
 **Physics — official grouped-unit distribution (70 theory marks):**
@@ -77,6 +79,10 @@ The CHSE Class XII Physics subject-specific table assigns marks to combined unit
 | VII + VIII | Dual Nature (Chapter 11) + Atoms and Nuclei (Chapters 12–13) | 12 |
 | IX | Electronic Devices (Chapter 14) | 7 |
 | **Total** | | **70** |
+
+**Physics paper-design distribution:** Remembering/understanding 27/70 (38%), applying 22/70 (32%), and analysing/evaluating/creating 21/70 (30%). This is cognitive-demand distribution, not chapter or unit weightage.
+
+**Physics practical assessment (30 marks):** experiment 15 (theory 2, observation/graph/circuit/ray diagram 10, calculation/conclusion 3), practical record 4, experiment-based conceptual question 5, viva 6. These practical marks are separate from the 70-mark theory distribution.
 
 **Chemistry — official chapter distribution (70 theory marks):**
 
@@ -94,6 +100,8 @@ The CHSE Class XII Physics subject-specific table assigns marks to combined unit
 | Biomolecules | 7 | 12 |
 | **Total** | **70** | **108** |
 
+**Chemistry practical assessment (30 marks):** salt analysis 12, crystallisation/double titration/bench-acid or redox titration/organic compound 10, viva 5, record 3. These practical marks are separate from the 70-mark theory chapter distribution.
+
 **Biology — official Botany and Zoology unit distribution:**
 
 | CHSE unit | Botany marks | Zoology marks | Chapter allocation |
@@ -106,6 +114,10 @@ The CHSE Class XII Physics subject-specific table assigns marks to combined unit
 | **Total** | **35** | **35** | **70 theory marks** |
 
 The CHSE Biology subject-specific table allocates marks to the Botany/Zoology units, not to an individual chapter. Do not split a unit's marks among its chapters or describe them as chapter-wise weightage.
+
+**Biology theory paper pattern:** each 35-mark Botany/Zoology paper assigns 5 marks to MCQs, 5 to fill-in-the-blank/one-word answers, 10 to short notes, 5 to differentiation questions, and 10 to long questions.
+
+**Biology practical assessment (30 marks):** 15 Botany + 15 Zoology. Each practical paper's pattern is 6.5 marks major experiment, 4.5 spotting, 2 record, and 2 viva.
 
 ### JEE Main Paper 1 — 2027
 
