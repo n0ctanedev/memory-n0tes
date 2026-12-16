@@ -146,8 +146,10 @@ $
 $
 
 $
-E^\circ_{\mathrm{cell}}=\frac{43600}{2(96500)}
-=\boxed{0.226\ \mathrm V}.
+\begin{aligned}
+E^\circ_{\mathrm{cell}}&=\frac{43600}{2(96500)}\\
+&=\boxed{0.226\ \mathrm V}.
+\end{aligned}
 $
 
 ### Q12 — Calculate the electrode potential of the $\ce{Ag+/Ag}$ electrode at 298 K when $[\ce{Ag+}]=0.01\ \mathrm M$. Given $E^\circ=+0.80\ \mathrm V$.
@@ -232,10 +234,11 @@ $
 **Answer:** At infinite dilution, ionic contributions are independent. Combine the strong electrolytes so that the common ions cancel:
 
 $
-\Lambda_m^\circ(\ce{NH4OH})
-=\Lambda_m^\circ(\ce{NH4Cl})
-+\Lambda_m^\circ(\ce{NaOH})
--\Lambda_m^\circ(\ce{NaCl}).
+\begin{aligned}
+\Lambda_m^\circ(\ce{NH4OH})&=\Lambda_m^\circ(\ce{NH4Cl})\\
+&+\Lambda_m^\circ(\ce{NaOH})\\
+&-\Lambda_m^\circ(\ce{NaCl}).
+\end{aligned}
 $
 
 ### Q20 — A weak acid has molar conductivity $80\ \mathrm{S\,cm^2\,mol^{-1}}$ and limiting molar conductivity $400\ \mathrm{S\,cm^2\,mol^{-1}}$. Find its degree of dissociation.
@@ -314,8 +317,10 @@ $
 $
 
 $
-E^\circ_{\mathrm{cell}}=E^\circ_{\ce{Zn^{2+}/Zn}}-E^\circ_{\ce{Cu^{2+}/Cu}}
-=-0.76-0.34=-1.10\ \mathrm V.
+\begin{aligned}
+E^\circ_{\mathrm{cell}}&=E^\circ_{\ce{Zn^{2+}/Zn}}-E^\circ_{\ce{Cu^{2+}/Cu}}\\
+&=-0.76-0.34=-1.10\ \mathrm V.
+\end{aligned}
 $
 
 Since $E^\circ_{\mathrm{cell}}<0$, the reaction is non-spontaneous. Copper cannot displace zinc from $\ce{ZnSO4}$, so the solution can be stored in a copper container.
@@ -327,15 +332,19 @@ Since $E^\circ_{\mathrm{cell}}<0$, the reaction is non-spontaneous. Copper canno
 **Answer:** For zinc,
 
 $
-\ce{Zn + 2H+ -> Zn^{2+} + H2},
+\begin{gathered}
+\ce{Zn + 2H+ -> Zn^{2+} + H2},\\
 \qquad E^\circ_{\mathrm{cell}}=0-(-0.76)=+0.76\ \mathrm V.
+\end{gathered}
 $
 
 The positive EMF makes the reaction spontaneous. For copper,
 
 $
-\ce{Cu + 2H+ -> Cu^{2+} + H2},
+\begin{gathered}
+\ce{Cu + 2H+ -> Cu^{2+} + H2},\\
 \qquad E^\circ_{\mathrm{cell}}=0-(+0.34)=-0.34\ \mathrm V.
+\end{gathered}
 $
 
 The negative EMF makes the reaction non-spontaneous under standard conditions. Hence zinc liberates hydrogen from dilute acid, whereas copper does not.
@@ -353,8 +362,10 @@ $
 Here $n=2$ and $Q=[\ce{Mg^{2+}}]/[\ce{Ag+}]^2$. Therefore,
 
 $
-E_{\mathrm{cell}}=E^\circ_{\mathrm{cell}}
--\frac{0.0591}{2}\log\left(\frac{[\ce{Mg^{2+}}]}{[\ce{Ag+}]^2}\right).
+\begin{aligned}
+E_{\mathrm{cell}}&=E^\circ_{\mathrm{cell}}\\
+&-\frac{0.0591}{2}\log\left(\frac{[\ce{Mg^{2+}}]}{[\ce{Ag+}]^2}\right).
+\end{aligned}
 $
 
 ### Q29 — For $\ce{Ni(s)+2Ag+(aq)->Ni^{2+}(aq)+2Ag(s)}$, $E^\circ_{\mathrm{cell}}=1.05$ V, $[\ce{Ni^{2+}}]=0.16$ M and $[\ce{Ag+}]=0.002$ M at 298 K. Calculate the cell EMF.
@@ -364,13 +375,17 @@ $
 **Answer:** For the reaction, $n=2$ and
 
 $
-Q=\frac{[\ce{Ni^{2+}}]}{[\ce{Ag+}]^2}
-=\frac{0.16}{(0.002)^2}=4.0\times10^4.
+\begin{aligned}
+Q&=\frac{[\ce{Ni^{2+}}]}{[\ce{Ag+}]^2}\\
+&=\frac{0.16}{(0.002)^2}=4.0\times10^4.
+\end{aligned}
 $
 
 $
-E_{\mathrm{cell}}=1.05-\frac{0.0591}{2}\log(4.0\times10^4)
-=\boxed{0.914\ \mathrm V}.
+\begin{aligned}
+E_{\mathrm{cell}}&=1.05-\frac{0.0591}{2}\log(4.0\times10^4)\\
+&=\boxed{0.914\ \mathrm V}.
+\end{aligned}
 $
 
 ### Q30 — A current of 0.5 A flows through a wire for 2 hours. Calculate the number of electrons passing through it. Take $F=96500$ C mol$^{-1}$ and $N_A=6.022\times10^{23}$ mol$^{-1}$.
@@ -392,6 +407,8 @@ $
 Number of electrons:
 
 $
-N=0.03731(6.022\times10^{23})
-=\boxed{2.25\times10^{22}\ \text{electrons}}.
+\begin{aligned}
+N&=0.03731(6.022\times10^{23})\\
+&=\boxed{2.25\times10^{22}\ \text{electrons}}.
+\end{aligned}
 $
