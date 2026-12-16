@@ -108,6 +108,47 @@ The 32 original question stems and worked answers are unchanged. Their display o
 - **5-mark style:** Q06, Q13, Q16, Q19, Q28, Q30, Q31, Q32 (8 questions). Mark-style tags remain practice guidance, not official allocations.
 - Annual CHSE papers and matching official marking keys were not authenticated in this source pass. Accordingly, all 32 remain Probable; none is falsely labelled PYQ.
 
+### CHSE Zoology Question Bank 2023 · question-family map
+
+The official CHSE Class XII Zoology Question Bank separates Human Reproduction prompts into Group A MCQs (PDF pp.1–3), Group B short notes (p.12), Group B differentiate questions (p.14), and Group C long-answer questions (p.15). The question references below identify source families, not copied annual-paper questions. The new Q01–Q32 labels are this page's display order.
+
+| Board display Q | Source-family locator | Scope note |
+|---|---|---|
+| Q01 | Group B short-answer Q3 — Puberty | Independently worded definition/significance prompt. |
+| Q02 | Group B differentiate Q3 — Sertoli and Leydig cells | Focuses on Sertoli-cell location/functions within the paired comparison topic. |
+| Q03 | Group B differentiate Q3 — Sertoli and Leydig cells | Direct comparison family; independently worded. |
+| Q04 | Group B differentiate Q3 — Sertoli and Leydig cells | Focuses on Leydig-cell location/secretion within the paired comparison topic. |
+| Q05 | NCERT / CHSE Unit VI scope | Sperm-transport sequence; no exact route prompt identified in the CHSE bank. |
+| Q06 | Group C long-answer Q1 — Male reproductive system | System-description family. |
+| Q07 | Group B short-answer Q4 — Semen composition; Group A MCQ Q3 — major semen secretion | Short-answer family with a related MCQ topic. |
+| Q08 | NCERT / CHSE Unit VI scope | Sperm regions and acrosome; no exact structure prompt identified in the CHSE bank. |
+| Q09 | Group B differentiate Q5 — Spermatogenesis and oogenesis | Direct comparison family; independently worded. |
+| Q10 | Group A MCQ Q4 — Scrotal location of testes | Question bank asks why testes are in the scrotal sac for spermatogenesis. |
+| Q11 | Group B differentiate Q1 — Spermatogenesis and spermiogenesis | Related process-comparison family; spermiation added from NCERT terminology. |
+| Q12 | Group C long-answer Q3 — Spermatogenesis | Short definition/location practice from the long-answer topic family. |
+| Q13 | Group C long-answer Q3 — Spermatogenesis | Stage-wise explanation family. |
+| Q14 | Group B short-answer Q9 — Role of LH in male and female | FSH/Sertoli detail is supplied by NCERT scope. |
+| Q15 | NCERT / CHSE Unit VI scope | Oviduct anatomy; no exact ordered-parts prompt identified in the CHSE bank. |
+| Q16 | Group C long-answer Q2 — Female reproductive system | System-description family. |
+| Q17 | NCERT / CHSE Unit VI scope | Uterine-wall layers; no direct matching short/long prompt identified in the CHSE bank. |
+| Q18 | Group C long-answer Q4 — Oogenesis | Adds the NCERT timing/arrest detail to the oogenesis topic family. |
+| Q19 | Group C long-answer Q4 — Oogenesis | Stage-wise explanation family. |
+| Q20 | NCERT / CHSE Unit VI scope | Secondary-oocyte arrest and meiosis-II completion; no exact prompt identified in the CHSE bank. |
+| Q21 | Group B short-answer Q6 — Follicular atresia; Q13 — Graafian follicle | Follicle-development topic family; full sequence is NCERT-supported. |
+| Q22 | Group B differentiate Q4 — Follicular and luteal phases | Direct comparison family; independently worded. |
+| Q23 | Group B short-answer Q11 — Luteal phase; NCERT | Full four-phase sequence extends beyond the short-note prompt. |
+| Q24 | Group B short-answer Q8 — LH surge | Direct short-note topic family. |
+| Q25 | Group B short-answer Q5 — Corpus luteum; Group A MCQs Q1 and Q5 | Definition/function family with two related MCQ topics. |
+| Q26 | Group B differentiate Q6 — Sperm and ovum | Direct comparison family; independently worded. |
+| Q27 | Group C long-answer Q5 — Fertilisation; NCERT | Adds the normal ampullary-isthmic site to the fertilisation topic family. |
+| Q28 | Group C long-answer Q5 — Fertilisation | Process-description family, extended to early cleavage. |
+| Q29 | Group B short-answer Q16 — Implantation | Direct short-note topic family. |
+| Q30 | Group B short-answer Q16 — Implantation; NCERT | Blastocyst structure adds syllabus detail beyond the short-note prompt. |
+| Q31 | Group B short-answer Q1/Q2/Q7 — Placenta | Definition, functions and endocrine role. |
+| Q32 | Group B short-answer Q12 — Lactation; NCERT | Lactation is a direct short-note family; parturition/colostrum are NCERT/CHSE-scope extensions. |
+
+The CHSE Question Bank is a practice resource, not an annual examination paper. No question above is represented as a verbatim CHSE question or verified annual PYQ. The page's Probable label remains appropriate; the source tags identify topic-family provenance only.
+
 ## Human Reproduction General MCQ — content and answer audit
 
 The General MCQ bank contains 30 unique original practice questions and 0 PYQs. All original 25 question IDs and five synthesis IDs are preserved. The five synthesis questions are interleaved into their matching topic sections rather than appended as one hard-only tail:
