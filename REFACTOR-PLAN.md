@@ -107,7 +107,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-16  
-**Current checkpoint:** P6 — Complete. Exact-head CI [49737107582](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49737107582) on `35b38fd` is green for all required checks. Move to Phase P7/Definition of Done: audit the already-open PR, verify branch ancestry and scope/document standards one checklist item at a time, commit each completed audit item with its plan update, and do not merge, deploy or publish.
+**Current checkpoint:** P7 / Definition of Done — The branch is based on current `main` (`217` commits ahead, `0` behind) and remains the only implementation branch. Next verify PR #51 is open against `main` and unmerged, then audit the remaining Definition of Done items one at a time, committing each completed verification/implementation with its plan update.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -1057,7 +1057,7 @@ Include an audit summary identifying affected chapters/pages. List unresolved sy
 
 # 11. Definition of done
 
-- [ ] Branch is based on main and all work stays on the designated branch.
+- [x] Branch is based on main and all work stays on the designated branch. — Verified with GitHub compare `main...refactor/syllabus-driven-content`: status `ahead`, 217 commits ahead, 0 behind; merge base is current main `0845765295f40cb0a3018f764237f9ef6b8c460a9e37e41fc452054fe323be90`. PR #51 points to this designated head branch.
 - [ ] PR is open against main and remains unmerged.
 - [ ] Guidelines and agent instructions are consistent.
 - [ ] Every question-bank question uses native Quiz.
