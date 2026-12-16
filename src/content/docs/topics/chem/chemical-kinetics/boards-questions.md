@@ -1,22 +1,25 @@
 ---
 title: "Chemical Kinetics — Boards Questions"
-description: "30 CHSE Odisha Chemical Kinetics probable questions filtered to the rationalised Class XII syllabus."
+description: "30 written-response questions aligned to the regular CHSE Class XII Chemistry Chemical Kinetics syllabus."
 sidebar:
   label: "Boards Questions"
   order: 4
 ---
 
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import activationEnergyCatalysisSvg from './assets/activation-energy-catalysis.svg?raw';
+
 # Chemical Kinetics — Boards Questions
 
-All 30 questions below are independently worded **Probable** practice, not claimed CHSE annual-paper PYQs. They are grounded in the official CHSE Chemistry Question Bank 2023 Unit III and filtered against the BFC-PCMB Rationalised 2024 syllabus. The bank excludes older question-bank topics no longer listed in the current Board unit.
+All 30 questions below are independently worded **Probable** written-response practice aligned to the regular CHSE +2 Science Chemistry syllabus, Class XII Theory Unit III — Chemical Kinetics. The bank covers reaction rates and factors, rate law/order/molecularity, zero- and first-order equations and half-lives, qualitative collision theory, activation energy and the Arrhenius equation. No item is presented as an annual-paper PYQ.
 
 ## Sections
 
 - [Reaction rate and factors](#reaction-rate-and-factors)
 - [Rate law, order and molecularity](#rate-law-order-and-molecularity)
-- [Zero- and first-order reactions](#zero-and-first-order-reactions)
+- [Zero-/first-order kinetics and collision theory](#zero-and-first-order-kinetics-and-collision-theory)
 - [First-order numerical applications](#first-order-numerical-applications)
-- [Specific rate constant and remaining factors](#specific-rate-constant-and-remaining-factors)
+- [Specific rate constant, activation energy and Arrhenius equation](#specific-rate-constant-activation-energy-and-arrhenius-equation)
 
 ## Reaction rate and factors
 
@@ -165,7 +168,7 @@ $
 
 The rate becomes four times as large.
 
-## Zero and first order reactions
+## Zero-/first-order kinetics and collision theory
 
 ### Q13 — Write the integrated rate equation and half-life expression for a zero-order reaction.
 
@@ -269,11 +272,16 @@ $
 
 **Answer:** The integrated first-order equation gives $t_{1/2}=0.693/k$. The initial concentration cancels when the final concentration is set to half the initial value. Since $k$ is fixed at a given temperature, the half-life is independent of $[A]_0$.
 
-### Q20 — What is a pseudo-first-order reaction? Give one example.
+### Q20 — According to collision theory, what makes a collision effective? State the conditions required for a collision to produce products.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III: pseudo-first-order reaction**
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q13 (effective collision); NCERT Class XII Chemistry, Chemical Kinetics**
 
-**Answer:** A reaction whose actual rate law depends on more than one reactant may appear first-order when one reactant is present in large excess and its concentration stays essentially constant. Hydrolysis of an ester in excess water is an example. The water concentration is incorporated into an observed rate constant, leaving an observed rate proportional to ester concentration.
+**Answer:** Collision theory states that reacting particles must collide for a reaction to occur. A collision produces products only when the colliding particles:
+
+1. possess energy equal to or greater than the activation energy (the threshold for reaching the activated state); and
+2. approach with a suitable relative orientation so that the required bonds can break and form.
+
+A collision satisfying both conditions is an **effective collision**. Collisions that fail either condition do not lead to products. The CHSE syllabus requires only this elementary qualitative idea, not a mathematical rate expression.
 
 ## First-order numerical applications
 
@@ -355,7 +363,7 @@ $
 
 Thus 25% remains and 75% has reacted.
 
-## Specific rate constant and remaining factors
+## Specific rate constant, activation energy and Arrhenius equation
 
 ### Q26 — On which factor does the specific rate constant of a reaction depend at a fixed reaction pathway: reactant concentration, product concentration, time or temperature?
 
@@ -363,15 +371,21 @@ Thus 25% remains and 75% has reacted.
 
 **Answer:** **Temperature.** At a fixed temperature, the specific rate constant does not depend on the instantaneous reactant or product concentrations or on elapsed time. Changing temperature changes the value of the rate constant.
 
-### Q27 — State the unit of the rate constant for a zero-order reaction.
+### Q27 — Define threshold energy and activation energy. State the relation between them and explain the effect of a catalyst using an energy profile.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q1: unit of zero-order reaction**
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q16 and Group A Q25 (threshold and activation energy); NCERT Class XII Chemistry, Chemical Kinetics**
 
-**Answer:** For zero order, $r=k$. Since rate has unit concentration per time,
+**Answer:** **Threshold energy** is the minimum energy that colliding reactant molecules must possess to reach the activated state. **Activation energy** is the additional energy required by the reactants to reach that threshold:
 
 $
-[k]=\mathrm{mol\,L^{-1}\,s^{-1}}.
+E_a=E_{\mathrm{th}}-E_R,
 $
+
+where $E_R$ is the energy of the reactants.
+
+The energy profile below compares catalysed and uncatalysed pathways. A catalyst provides an alternative pathway with a lower activation-energy barrier. It does not change the energies of the initial reactants and final products, so the overall energy change of the reaction remains the same.
+
+<ThemeSvg svg={activationEnergyCatalysisSvg} />
 
 ### Q28 — State the unit of the rate constant for a first-order reaction.
 
@@ -395,9 +409,49 @@ $
 
 Under the stated fixed-illumination conditions, the rate is treated as independent of reactant concentration.
 
-### Q30 — State the general effect of increasing temperature on the rate of a chemical reaction.
+### Q30 — State the Arrhenius equation and obtain its two-temperature form. At unchanged reactant concentrations, the rate of a reaction doubles when the temperature rises from 298 K to 308 K. Calculate the activation energy. Take $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
 
-**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q17: effect of temperature on reaction rate**
+**Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q11 (temperature-based activation-energy calculation) and Long Question 3(b) (Arrhenius equation); combined and independently worded practice**
 
-**Answer:** For most reactions, increasing temperature increases the reaction rate and the observed rate constant. The exact change depends on the reaction and is determined experimentally; the current CHSE rationalised unit requires the qualitative temperature effect, not a mathematical temperature relation.
+**Answer:** The Arrhenius equation is
+
+$
+k=Ae^{-E_a/(RT)},
+$
+
+where $A$ is the frequency factor, $E_a$ is activation energy, $R$ is the gas constant and $T$ is absolute temperature.
+
+Taking natural logarithms,
+
+$
+\ln k=\ln A-\frac{E_a}{RT}.
+$
+
+At temperatures $T_1$ and $T_2$,
+
+$
+\begin{aligned}
+\ln k_1&=\ln A-\frac{E_a}{RT_1},\\
+\ln k_2&=\ln A-\frac{E_a}{RT_2}.
+\end{aligned}
+$
+
+Subtracting,
+
+$
+\boxed{\ln\frac{k_2}{k_1}=\frac{E_a}{R}\left(\frac{1}{T_1}-\frac{1}{T_2}\right)}.
+$
+
+Since the reactant concentrations are unchanged, doubling the rate means $k_2/k_1=2$. Thus,
+
+$
+\begin{aligned}
+E_a&=\frac{R\ln 2}{\left(\frac{1}{298}-\frac{1}{308}\right)}\\
+&=\frac{8.314(0.693)(298)(308)}{10}\\
+&\approx 5.29\times10^4\ \mathrm{J\,mol^{-1}}\\
+&=\boxed{52.9\ \mathrm{kJ\,mol^{-1}}}.
+\end{aligned}
+$
+
+The activation energy is **approximately $52.9\ \mathrm{kJ\,mol^{-1}}$**.
 
