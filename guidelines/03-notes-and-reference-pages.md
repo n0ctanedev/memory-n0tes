@@ -86,7 +86,7 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 
 - Use clear NCERT-style diagrams where appropriate; a diagram is not compulsory for every subsection.
 - Include accurate labels, orientation, hierarchy, arrows and a short text explanation.
-- Prefer clean original SVGs or properly reusable, attributed assets over blurry screenshots.
+- Prefer clean original SVGs or clear, source-faithful, attributed assets over blurry screenshots. When the maintainer specifies a supplied visual/source, use it as directed and preserve its identity and provenance; do not substitute it because of an independent copyright or licensing assessment.
 - Store each asset in the chapter's assets/ directory and provide meaningful alt text.
 - Never create a derivations page for Biology.
 

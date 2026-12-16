@@ -107,7 +107,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-16  
-**Current checkpoint:** P7 / Definition of Done — PR #51 is verified open against `main` and unmerged at head `658f9b90310081c4c621fc5eafd9da07da383d4800b9829a46627c62f5637ea0`. Next audit `GUIDELINES.md` and `AGENTS.md` for agreement on the project rules, then record that verification in its own plan-only commit before taking the next Definition of Done item.
+**Current checkpoint:** P7 / Definition of Done — PR #51 remains verified open against `main` and unmerged. The guideline audit is complete: `GUIDELINES.md`, `AGENTS.md` and all seven detailed guideline files follow the same maintainer-directed source-authority rule; attribution/provenance and genuine technical-blocker reporting remain explicit. Next audit question-bank format rules and existing pages, preserving the exception that Boards Questions are written-response Markdown while General MCQ/JEE/NEET use native Quiz.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -1059,7 +1059,7 @@ Include an audit summary identifying affected chapters/pages. List unresolved sy
 
 - [x] Branch is based on main and all work stays on the designated branch. — Verified with GitHub compare `main...refactor/syllabus-driven-content`: status `ahead`, 217 commits ahead, 0 behind; merge base is current main `0845765295f40cb0a3018f764237f9ef6b8c460a9e37e41fc452054fe323be90`. PR #51 points to this designated head branch.
 - [x] PR is open against `main` and remains unmerged. — Verified PR #51 state `open`, base branch `main`, head branch `refactor/syllabus-driven-content`, and `merged=false` at PR head `658f9b90310081c4c621fc5eafd9da07da383d4800b9829a46627c62f5637ea0`.
-- [ ] Guidelines and agent instructions are consistent.
+- [x] Guidelines and agent instructions are consistent. — Audited root `GUIDELINES.md`, `AGENTS.md` and all seven detailed guideline files. The root rules and `guidelines/02-sources.md` already express maintainer-directed source authority; reconciled remaining conflicting wording in `guidelines/03-notes-and-reference-pages.md`, `guidelines/04-question-banks.md` and `guidelines/06-generation-workflow.md`. Removed source-use restrictions that could veto maintainer-specified question or visual sources; retained truthful attribution, exact locators, provenance, source identity and separate reporting of genuine technical-access problems. Technical Quiz-format blockers remain distinct from source-use objections.
 - [ ] Every question-bank question uses native Quiz.
 - [ ] Details cannot be used for questions, answers, or explanations.
 - [ ] Validators enforce Quiz-only question banks.
