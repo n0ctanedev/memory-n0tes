@@ -142,6 +142,8 @@ Put $u=1+\cot x$, so $du=-\cosec^2x\,dx$.
 
 $\int\frac{\cosec^2x}{1+\cot x}\,dx=-\int\frac{du}{u}=\boxed{-\ln|1+\cot x|+C}$.
 
+## Quadratic denominators and radicals
+
 ### Q13 — Elements, Exercise 9(d), Question 1(i)
 
 Integrate $\int\frac{dx}{\sqrt{11-4x^2}}$.
