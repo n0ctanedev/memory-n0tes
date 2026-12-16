@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance"
-description: "Class XII Physics notes on potential, potential energy, conductors and capacitance, with CHSE scope separated from entrance extensions."
+description: "Class XII Physics notes aligned to the regular CHSE P2 syllabus: potential, equipotentials, dielectrics, polarisation and capacitance, with extensions clearly separated."
 sidebar:
   label: "Overview"
   order: 1
@@ -60,20 +60,23 @@ import potentialVsPositionSvg from './assets/potential-vs-position.svg?raw';
 - [CHSE Odisha Board scope](#chse-odisha-board-scope)
 - [Electrostatic potential and potential difference](#electrostatic-potential-and-potential-difference)
 - [Potential due to a point charge](#potential-due-to-a-point-charge)
+- [Potential due to charge systems and dipoles](#potential-due-to-charge-systems-and-dipoles)
+- [Equipotential surfaces](#equipotential-surfaces)
 - [Potential energy](#potential-energy)
-- [Conductors, insulators and charge](#conductors-insulators-and-charge)
+- [Conductors, insulators, dielectrics and polarisation](#conductors-insulators-dielectrics-and-polarisation)
 - [Capacitance and combinations](#capacitance-and-combinations)
+- [Parallel-plate capacitance](#parallel-plate-capacitance)
 - [Energy stored in a capacitor](#energy-stored-in-a-capacitor)
 - [Capacitor colour code](#capacitor-colour-code)
 - [Rapid revision](#rapid-revision)
-- [JEE Main, JEE Advanced and NEET extensions](#jee-main-jee-advanced-and-neet-extensions)
+- [Additional entrance-exam extensions](#additional-entrance-exam-extensions)
 - [Additional NCERT textbook context](#additional-ncert-textbook-context)
 
 ## CHSE Odisha Board scope
 
-The rationalised CHSE Odisha Class XII syllabus for this chapter prescribes electric potential and potential difference; potential due to a point charge; potential energy of a system of two point charges and of an electric dipole in an electric field; conductors and insulators, including free and bound charges inside a conductor; capacitors and capacitance; series and parallel combinations; capacitor-energy formulae **without derivation**; and capacitor colour code.
+The regular CHSE Odisha +2 Science Class XII Physics syllabus (2023–24), Chapter P2, prescribes electric potential and potential difference; potential due to a point charge, dipole and system of point charges; equipotential surfaces; potential energy of a system of two point charges and of an electric dipole in an electric field; conductors and insulators, free and bound charges, dielectrics and electric polarisation; capacitance and series/parallel combinations; and parallel-plate capacitance with and without a dielectric. Energy stored in a capacitor is required as **formulae only; no derivation**.
 
-The main sections below stay within those listed Board topics. Material explicitly prescribed by JEE Main 2027, JEE Advanced 2026 or NEET UG 2026—but not included in the rationalised CHSE chapter—is kept in the final extension sections.
+The core sections below follow this complete regular +2 Science scope. Topics not separately listed in P2—such as the potential-gradient relation, partially filled dielectric slabs and detailed conductor shielding—are kept in clearly labelled extension/context sections.
 
 ## Electrostatic potential and potential difference
 
@@ -104,6 +107,35 @@ $
 
 The sign of the potential follows the sign of the source charge. Potential is scalar; retain the algebraic sign of $q$.
 
+## Potential due to charge systems and dipoles
+
+Potential contributions from several point charges add algebraically:
+
+{/* reference-formula */}
+$
+\boxed{V=\sum_i k\frac{q_i}{r_i}}
+$
+
+For a short electric dipole at a distant point ($r\gg a$), with angle $\theta$ measured from $\vec p$:
+
+{/* reference-formula */}
+$
+\boxed{V=k\frac{p\cos\theta}{r^2}}
+$
+
+Potential due to a dipole and a system of point charges are explicit regular CHSE P2 topics. The short-dipole expression shown applies when the observation distance is much greater than the dipole half-separation ($r\gg a$).
+
+## Equipotential surfaces
+
+An equipotential surface has the same potential at every point.
+
+- Work done in moving a test charge along an equipotential surface is zero.
+- The electric field is perpendicular to an equipotential surface.
+- Two distinct equipotential surfaces cannot intersect.
+- Around an isolated point charge, equipotential surfaces are concentric spheres.
+- In a uniform electric field, equipotential surfaces are parallel planes perpendicular to the field.
+- Closely spaced equipotential surfaces indicate a strong electric field because potential changes rapidly with distance.
+
 ## Potential energy
 
 ### Two point charges
@@ -128,14 +160,17 @@ $
 
 Parallel alignment has minimum potential energy and is stable equilibrium. Antiparallel alignment has maximum potential energy and is unstable equilibrium.
 
-## Conductors, insulators and charge
+## Conductors, insulators, dielectrics and polarisation
 
 - **Conductors:** contain charge carriers that can move through the material.
 - **Insulators:** their charges are comparatively bound to atoms or molecules and cannot move freely through the material.
 - **Free charge:** charge that is mobile or supplied to a conductor/capacitor.
 - **Bound charge:** charge associated with atoms or molecules; it is not freely transported through the material.
 
-Inside a conductor, free charges can redistribute. The CHSE topic requires the distinction between free and bound charges; the detailed electrostatic-equilibrium results and shielding are placed in the entrance/textbook extension below.
+Inside a conductor, free charges can redistribute. The CHSE topic requires the distinction between free and bound charges; detailed electrostatic-equilibrium results and shielding are placed in the supplementary section below.
+
+- **Dielectrics:** insulating materials in which bound positive and negative charges shift slightly in opposite directions under an applied electric field.
+- **Electric polarisation:** this displacement of bound charge creates induced dipoles in the dielectric. Its relative permittivity is $K=\varepsilon/\varepsilon_0$.
 
 ## Capacitance and combinations
 
@@ -180,6 +215,24 @@ $
 \boxed{C_{\mathrm{eq}}=C_1+C_2}
 $
 
+## Parallel-plate capacitance
+
+For large parallel plates of area $A$ and separation $d$, with vacuum between the plates and fringing neglected:
+
+{/* reference-formula */}
+$
+\boxed{C_0=\frac{\varepsilon_0A}{d}}
+$
+
+When the gap is completely filled by a dielectric of relative permittivity $K$:
+
+{/* reference-formula */}
+$
+\boxed{C=K\frac{\varepsilon_0A}{d}=KC_0}
+$
+
+The regular CHSE P2 syllabus includes parallel-plate capacitance both without and with a dielectric medium.
+
 ## Energy stored in a capacitor
 
 The CHSE syllabus includes the following formulae **without derivation**. Learn the results and do not add a Board derivation.
@@ -200,49 +253,24 @@ The CHSE outline names capacitor colour code. Do not apply resistor colour bands
 | Potential | $V=W_{\mathrm{ext}}/q_0$ |
 | Potential difference | $V_B-V_A=-\int_A^B\vec E\cdot d\vec l$ |
 | Point-charge potential | $V=kq/r$ |
+| Potential of point-charge systems | $V=\sum_i kq_i/r_i$ |
+| Far-field dipole potential | $V\approx kp\cos\theta/r^2$ ($r\gg a$) |
 | Pair potential energy | $U=kq_1q_2/r$ |
 | Dipole energy | $U=-pE\cos\theta$ |
 | Capacitance | $C=Q/V$ |
 | Series | $1/C_s=\sum_i1/C_i$ |
 | Parallel | $C_p=\sum_iC_i$ |
+| Parallel-plate capacitor (vacuum) | $C_0=\varepsilon_0A/d$ |
+| Parallel-plate capacitor (fully filled dielectric) | $C=K\varepsilon_0A/d$ |
 | Stored energy | $U=\frac12QV=\frac12CV^2=Q^2/(2C)$ |
 
 ---
 
-## JEE Main, JEE Advanced and NEET extensions
+## Additional entrance-exam extensions
 
 <Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** The following material is included for JEE Main 2027, JEE Advanced 2026 reference and NEET UG 2026 preparation where specified. It is not part of the rationalised CHSE Class XII chapter scope above. JEE Advanced 2027 had not yet published its syllabus at the audit date.
+  **Beyond the regular CHSE P2 core:** The following sections cover the potential-gradient relation, detailed conductor-equilibrium/shielding results, partially filled dielectric slabs and generalised potential-energy expressions. Retain them as entrance-exam or supplementary reference material; do not treat them as additional CHSE P2 requirements. The JEE Advanced 2026 syllabus remains a reference until the 2027 syllabus is published.
 </Aside>
-
-### Potential due to systems of charges
-
-Potential contributions from several point charges add algebraically:
-
-{/* reference-formula */}
-$
-\boxed{V=\sum_i k\frac{q_i}{r_i}}
-$
-
-For a short electric dipole at a distant point ($r\gg a$), with angle $\theta$ measured from $\vec p$:
-
-{/* reference-formula */}
-$
-\boxed{V=k\frac{p\cos\theta}{r^2}}
-$
-
-JEE Main and NEET explicitly include potential due to a point charge, dipole and system of charges. JEE Advanced 2026 includes electric potential and potential energy of point-charge systems and dipoles.
-
-### Equipotential surfaces
-
-An equipotential surface has the same potential at every point.
-
-- Work done in moving a test charge along an equipotential surface is zero.
-- The electric field is perpendicular to an equipotential surface.
-- Two distinct equipotential surfaces cannot intersect.
-- Around an isolated point charge, equipotential surfaces are concentric spheres.
-- In a uniform electric field, equipotential surfaces are parallel planes perpendicular to the field.
-- Closely spaced equipotential surfaces indicate a strong electric field because potential changes rapidly with distance.
 
 ### Electric field and potential gradient
 
@@ -257,7 +285,7 @@ $
 
 At point P, the graph has slope $+40\ \mathrm{V\,m^{-1}}$; therefore $E_x=-40\ \mathrm{N\,C^{-1}}$.
 
-### Conductors and dielectrics
+### Conductors in electrostatic equilibrium and shielding
 
 At electrostatic equilibrium:
 
@@ -267,25 +295,9 @@ At electrostatic equilibrium:
 - Immediately outside a smooth conductor in vacuum, the electric field is normal to the surface; its magnitude is $E=|\sigma|/\varepsilon_0$.
 - Electrostatic shielding follows from the equilibrium field conditions.
 
-A dielectric polarises when an external field slightly displaces bound positive and negative charges within its atoms or molecules. The relative permittivity is $K=\varepsilon/\varepsilon_0$.
 
-### Parallel-plate capacitors and dielectrics
 
-For large parallel plates of area $A$, separation $d$ and vacuum between them, neglecting fringing:
-
-{/* reference-formula */}
-$
-\boxed{C_0=\frac{\varepsilon_0A}{d}}
-$
-
-When the gap is completely filled by a dielectric of relative permittivity $K$:
-
-{/* reference-formula */}
-$
-\boxed{C=K\frac{\varepsilon_0A}{d}=KC_0}
-$
-
-JEE Main 2027, JEE Advanced 2026 and NEET UG 2026 include parallel-plate capacitors with and without dielectric media.
+### Partially filled dielectric slab
 
 <ThemeSvg svg={capacitorDielectricSvg} />
 
