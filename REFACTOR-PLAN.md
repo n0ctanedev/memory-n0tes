@@ -23,6 +23,8 @@ This file is the persistent execution plan and checkpoint ledger for the entire 
 
 When a maintainer explicitly asks that this workflow be added or reaffirmed in the plan, make the plan change the first commit on the working branch before starting any implementation checklist item. That commit must contain only `REFACTOR-PLAN.md`; it must not include implementation changes or completed-item ticks. Confirm that the documentation commit is on the PR head before continuing. This is a one-time setup checkpoint for that instruction, not an exemption from the one-item/one-commit rule below.
 
+**Reaffirmation record — 2026-12-17:** Before resuming PR #51, this session re-read the complete 910-line plan and rechecked the open PR, designated branch and current head. The maintainer again requires the one-checklist-item/one-commit loop. This record is committed as a plan-only checkpoint before any implementation work; it changes no implementation checklist status and does not waive the verification or commit-confirmation gates.
+
 For every incomplete checklist item, repeat this exact loop:
 
 1. **Read the checklist:** Re-read the current checkpoint ledger and the relevant plan section. Identify the first incomplete item in plan order. Do not skip ahead to a more convenient task.
