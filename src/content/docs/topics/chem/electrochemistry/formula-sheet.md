@@ -147,9 +147,7 @@ $M$ is molar mass; $n$ is the electrons required per formula unit in the electro
 
 ## Entrance extension — JEE Main 2027 / NEET UG 2026
 
-<Aside type="caution">
-  **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The equilibrium-constant form below is a useful derived relation for entrance preparation, not a separately listed CHSE Board requirement.
-</Aside>
+> **Outside CHSE Odisha BFC-PCMB Rationalised 2024 Board syllabus:** The equilibrium-constant form below is a useful derived relation for entrance preparation, not a separately listed CHSE Board requirement.
 
 For a balanced cell reaction:
 
