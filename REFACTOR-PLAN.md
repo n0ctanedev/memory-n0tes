@@ -107,7 +107,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-16  
-**Current checkpoint:** P6 — Verify the Electric Charges and Fields Gauss's-law TOC anchor in exact-head CI. Then repair each remaining relative `./resources` link in its own source-page commit.
+**Current checkpoint:** P6 — The Electric Charges and Fields Gauss's-law TOC anchor fix is absent from the latest link-validator errors (run [49706896936](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49706896936)); that run reports only three invalid `./resources` links in three source pages. The Chemistry Solutions JEE Main link now points to its existing sibling `../resources` page in a one-file commit. Verify the new exact-head CI result, then take the next unchecked resource-link item in its own source-page commit.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -1017,6 +1017,9 @@ Each page passed its per-page quota, unique-ID check, no-disclosure check and si
   - [x] Repair the two Probability overview TOC anchors for random variables/distributions and the mean of a random variable. — Both targets referred to existing headings whose slashes and em dashes generated non-matching fragment IDs. Reworded the headings without slash/em-dash punctuation and updated both TOC labels/anchors to their normalized slugs. The syllabus context, teaching content and Quiz IDs are unchanged. Exact-head CI will verify both hashes.
   - [x] Repair the Electrochemistry overview TOC link for Gibbs energy. — The link label/fragment claimed a “Gibbs energy and equilibrium constant” heading that does not exist; the page's real section is `## Gibbs energy and cell EMF`. Updated the TOC label and fragment to that existing section. No chemistry content changed. Exact-head CI will verify the hash.
   - [x] Repair the Electric Charges and Fields overview's Gauss's-law TOC anchor. — The quick-navigation link omitted “its”, while the actual destination heading is `Gauss's law and its applications`. Updated the label and fragment to match the existing heading's generated slug `#gausss-law-and-its-applications`; no physics content changed. Exact-head CI will verify the hash.
+- [x] Correct the invalid relative Resources link in `src/content/docs/topics/chem/solutions/jee-mains.mdx` from `./resources` to `../resources`. — The JEE Main page route is nested under `solutions/jee-mains`; `../resources` resolves to the existing sibling chapter page `solutions/resources.md`. The exact-head link-validator run [49706896936](https://github.com/n0ctanedev/memory-n0tes/actions/runs/49706896936) no longer reports the repaired Gauss's-law TOC anchor and identifies three invalid `./resources` links in three files; this is the first page-level correction, isolated to this source page.
+- [ ] Correct the invalid relative Resources link in `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/jee-advanced.mdx` from `./resources` to `../resources` in its own source-page commit.
+- [ ] Correct the invalid relative Resources link in `src/content/docs/topics/phys/electrostatic-potential-and-capacitance/jee-mains.mdx` from `./resources` to `../resources` in its own source-page commit.
 
 - Run relevant unit/content tests.
 - Run the production build.
