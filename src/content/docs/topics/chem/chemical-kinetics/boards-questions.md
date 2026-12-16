@@ -17,7 +17,8 @@ All 30 questions below are independently worded **Probable** written-response pr
 
 - [Reaction rate and factors](#reaction-rate-and-factors)
 - [Rate law, order and molecularity](#rate-law-order-and-molecularity)
-- [Zero-/first-order kinetics and collision theory](#zero-and-first-order-kinetics-and-collision-theory)
+- [Zero- and first-order reactions](#zero-and-first-order-reactions)
+- [Collision theory](#collision-theory)
 - [First-order numerical applications](#first-order-numerical-applications)
 - [Specific rate constant, activation energy and Arrhenius equation](#specific-rate-constant-activation-energy-and-arrhenius-equation)
 
@@ -168,7 +169,7 @@ $
 
 The rate becomes four times as large.
 
-## Zero-/first-order kinetics and collision theory
+## Zero and first order reactions
 
 ### Q13 — Write the integrated rate equation and half-life expression for a zero-order reaction.
 
@@ -271,6 +272,8 @@ $
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: first-order half-life**
 
 **Answer:** The integrated first-order equation gives $t_{1/2}=0.693/k$. The initial concentration cancels when the final concentration is set to half the initial value. Since $k$ is fixed at a given temperature, the half-life is independent of $[A]_0$.
+
+## Collision theory
 
 ### Q20 — According to collision theory, what makes a collision effective? State the conditions required for a collision to produce products.
 
