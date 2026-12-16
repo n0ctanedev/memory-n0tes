@@ -107,7 +107,7 @@ A checkbox alone is not sufficient evidence. A completed checkpoint needs a conc
 | P7 | Final review and report | **Not started** | |
 
 **Last updated:** 2026-12-16  
-**Current checkpoint:** P7 / Definition of Done — The branch is based on current `main` (`217` commits ahead, `0` behind) and remains the only implementation branch. Next verify PR #51 is open against `main` and unmerged, then audit the remaining Definition of Done items one at a time, committing each completed verification/implementation with its plan update.
+**Current checkpoint:** P7 / Definition of Done — PR #51 is verified open against `main` and unmerged at head `658f9b90310081c4c621fc5eafd9da07da383d4800b9829a46627c62f5637ea0`. Next audit `GUIDELINES.md` and `AGENTS.md` for agreement on the project rules, then record that verification in its own plan-only commit before taking the next Definition of Done item.
 
 **Purpose:** Make Memory-N0tes syllabus-driven, improve content quality, and bring all existing chapters and question banks into one consistent standard.
 
@@ -1058,7 +1058,7 @@ Include an audit summary identifying affected chapters/pages. List unresolved sy
 # 11. Definition of done
 
 - [x] Branch is based on main and all work stays on the designated branch. — Verified with GitHub compare `main...refactor/syllabus-driven-content`: status `ahead`, 217 commits ahead, 0 behind; merge base is current main `0845765295f40cb0a3018f764237f9ef6b8c460a9e37e41fc452054fe323be90`. PR #51 points to this designated head branch.
-- [ ] PR is open against main and remains unmerged.
+- [x] PR is open against `main` and remains unmerged. — Verified PR #51 state `open`, base branch `main`, head branch `refactor/syllabus-driven-content`, and `merged=false` at PR head `658f9b90310081c4c621fc5eafd9da07da383d4800b9829a46627c62f5637ea0`.
 - [ ] Guidelines and agent instructions are consistent.
 - [ ] Every question-bank question uses native Quiz.
 - [ ] Details cannot be used for questions, answers, or explanations.
