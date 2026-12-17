@@ -173,9 +173,9 @@ async function checkFormulaSheet(file, label) {
 
   // Newly migrated sheets mark their final display-result blocks. Legacy sheets
   // retain the previous all-boxed convention until refactored individually.
-  const markers = [...codeFree.matchAll(/<!--\s*formula-result\s*-->/g)];
+  const markers = [...codeFree.matchAll(/\{\s*\/\*\s*formula-result\s*\*\/\s*\}/g)];
   if (markers.length) {
-    const markedResults = [...codeFree.matchAll(/<!--\s*formula-result\s*-->\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
+    const markedResults = [...codeFree.matchAll(/\{\s*\/\*\s*formula-result\s*\*\/\s*\}\s*\r?\n\s*\$[ \t]*\r?\n([\s\S]*?)\r?\n\s*\$(?!\$)/g)];
     if (markers.length !== markedResults.length) {
       errors.push(label + ": every formula-result marker must immediately precede one display-math block");
     }
