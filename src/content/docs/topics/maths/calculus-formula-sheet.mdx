@@ -1,0 +1,492 @@
+---
+title: "Calculus Formula Sheet"
+description: "Vertically listed Class XII differentiation and antiderivative formulas, with conditions and standard integral forms."
+sidebar:
+  label: "Calculus Formula Sheet"
+  order: 4
+tags:
+  - "Differentiation"
+  - "Power rule"
+  - "Product rule"
+  - "Quotient rule"
+  - "Chain rule"
+  - "Trigonometric derivatives"
+  - "Inverse trigonometric derivatives"
+  - "Exponential derivatives"
+  - "Logarithmic derivatives"
+  - "Implicit differentiation"
+  - "Logarithmic differentiation"
+  - "Parametric differentiation"
+  - "Second derivatives"
+  - "Antiderivatives"
+  - "Integration by substitution"
+  - "Integration by parts"
+  - "Quadratic integrals"
+  - "Radical integrals"
+  - "Definite integral methods"
+---
+
+# Calculus — Derivatives and Antiderivatives
+
+A vertically arranged reference for differentiation and integration from the Class XII Mathematics chapters. Every result is listed separately so it can be scanned without reading a long inline chain.
+
+**Notation:** $u=u(x)$, $v=v(x)$ and $u'=du/dx$. For indefinite integrals, $C$ is an arbitrary constant. Check the stated domain and denominator conditions before applying a formula.
+
+## 1. Derivatives
+
+### Basic algebraic derivatives
+
+For a constant $c$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(c)=0}
+$
+
+For the identity function:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(x)=1}
+$
+
+For a real power, wherever the expression is defined and differentiable:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(x^n)=nx^{n-1}}
+$
+
+For a differentiable inner function $u(x)$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(u^n)=nu^{n-1}u'}
+$
+
+Reciprocal:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}\left(\frac1u\right)=-\frac{u'}{u^2}\quad(u\ne0)}
+$
+
+Square root, for $u>0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}\sqrt u=\frac{u'}{2\sqrt u}}
+$
+
+### Sum, product and quotient
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(u+v)=u'+v'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(u-v)=u'-v'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(uv)=u'v+uv'}
+$
+
+For $v\ne0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}\left(\frac uv\right)=\frac{vu'-uv'}{v^2}}
+$
+
+### Chain rule
+
+For a differentiable function $F$ of $u(x)$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}F(u)=F'(u)u'}
+$
+
+### Exponential and logarithmic derivatives
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(e^u)=e^u u'}
+$
+
+For $a>0$ and $a\ne1$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(a^u)=a^u\ln(a)\,u'}
+$
+
+For the special case $u=x$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(a^x)=a^x\ln a}
+$
+
+For $u>0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\ln u)=\frac{u'}u}
+$
+
+For $a>0$, $a\ne1$ and $u>0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\log_a u)=\frac{u'}{u\ln a}}
+$
+
+For $x>0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\log_a x)=\frac{1}{x\ln a}}
+$
+
+### Trigonometric derivatives
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\sin u)=\cos u\,u'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\cos u)=-\sin u\,u'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\tan u)=\sec^2u\,u'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\cot u)=-\csc^2u\,u'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\sec u)=\sec u\tan u\,u'}
+$
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\csc u)=-\csc u\cot u\,u'}
+$
+
+### Inverse trigonometric derivatives
+
+For $|u|<1$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\sin^{-1}u)=\frac{u'}{\sqrt{1-u^2}}}
+$
+
+For $|u|<1$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\cos^{-1}u)=-\frac{u'}{\sqrt{1-u^2}}}
+$
+
+For real $u$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d}{dx}(\tan^{-1}u)=\frac{u'}{1+u^2}}
+$
+
+### Implicit differentiation
+
+If $F(x,y)=0$ and $F_y\ne0$, then:
+
+<!-- formula-result -->
+$
+\boxed{\frac{dy}{dx}=-\frac{F_x}{F_y}}
+$
+
+### Logarithmic differentiation
+
+For $y=u(x)^{v(x)}$ with $u>0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{y'}y=v'\ln u+v\frac{u'}u}
+$
+
+Equivalently, after multiplying by $y$:
+
+<!-- formula-result -->
+$
+\boxed{y'=u^v\left(v'\ln u+v\frac{u'}u\right)}
+$
+
+### Parametric derivatives
+
+For $x=x(t)$, $y=y(t)$ and $dx/dt\ne0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{dy}{dx}=\frac{dy/dt}{dx/dt}}
+$
+
+For the second derivative, where $dx/dt\ne0$:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d^2y}{dx^2}=\frac{1}{dx/dt}\frac{d}{dt}\left(\frac{dy/dt}{dx/dt}\right)}
+$
+
+### Second derivative
+
+<!-- formula-result -->
+$
+\boxed{\frac{d^2y}{dx^2}=\frac{d}{dx}\left(\frac{dy}{dx}\right)}
+$
+
+A useful standard result:
+
+<!-- formula-result -->
+$
+\boxed{\frac{d^2}{dx^2}(\tan^{-1}x)=-\frac{2x}{(1+x^2)^2}}
+$
+
+## 2. Antiderivatives
+
+For an indefinite integral, always include the arbitrary constant $C$.
+
+### Basic algebraic and exponential antiderivatives
+
+For $n\ne-1$:
+
+<!-- formula-result -->
+$
+\boxed{\int x^n\,dx=\frac{x^{n+1}}{n+1}+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{x}=\ln|x|+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int e^x\,dx=e^x+C}
+$
+
+For $a>0$ and $a\ne1$:
+
+<!-- formula-result -->
+$
+\boxed{\int a^x\,dx=\frac{a^x}{\ln a}+C}
+$
+
+### Trigonometric antiderivatives
+
+<!-- formula-result -->
+$
+\boxed{\int\sin x\,dx=-\cos x+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\cos x\,dx=\sin x+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\sec^2x\,dx=\tan x+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\csc^2x\,dx=-\cot x+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\sec x\tan x\,dx=\sec x+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\csc x\cot x\,dx=-\csc x+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\tan x\,dx=-\ln|\cos x|+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\cot x\,dx=\ln|\sin x|+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\sec x\,dx=\ln|\sec x+\tan x|+C}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\csc x\,dx=\ln|\csc x-\cot x|+C}
+$
+
+### Inverse-trigonometric pattern antiderivatives
+
+For $a>0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{a^2+x^2}=\frac1a\tan^{-1}\left(\frac xa\right)+C}
+$
+
+For $a>0$ and $|x|<a$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt{a^2-x^2}}=\sin^{-1}\left(\frac xa\right)+C}
+$
+
+### Quadratic denominator forms
+
+Let $Q=ax^2+bx+c$, $a\ne0$, and $D=b^2-4ac$.
+
+For $D<0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{Q}=\frac{2}{\sqrt{-D}}\tan^{-1}\left(\frac{2ax+b}{\sqrt{-D}}\right)+C}
+$
+
+For $D>0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{Q}=\frac1{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C}
+$
+
+For $D=0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{Q}=-\frac2{2ax+b}+C}
+$
+
+For distinct real factors, with $a>0$ and $x\ne\pm a$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{a^2-x^2}=\frac1{2a}\ln\left|\frac{a+x}{a-x}\right|+C}
+$
+
+For $x^2-a^2$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{x^2-a^2}=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C\quad(a>0)}
+$
+
+For a linear numerator $px+q$, using $Q=ax^2+bx+c$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{px+q}{Q}\,dx=\frac{p}{2a}\ln|Q|+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}
+$
+
+### Radical quadratic forms
+
+Let $Q=ax^2+bx+c$. For $a>0$ and $Q>0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
+$
+
+For $a>0$ and $Q>0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt Q\,dx=\frac{(2ax+b)\sqrt Q}{4a}+\frac{4ac-b^2}{8a^{3/2}}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}
+$
+
+For $a<0$, put $A=-a>0$, $h=-b/(2a)$ and $B=c-b^2/(4a)$. Where $Q=B-A(x-h)^2>0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt Q}=\frac1{\sqrt A}\sin^{-1}\left(\sqrt{\frac AB}(x-h)\right)+C}
+$
+
+For $a>0$ and $a\ne0$ respectively in the standard forms:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt{x^2+a^2}}=\ln\left|x+\sqrt{x^2+a^2}\right|+C\quad(a>0)}
+$
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{dx}{\sqrt{x^2-a^2}}=\ln\left|x+\sqrt{x^2-a^2}\right|+C\quad(a>0,\ |x|>a)}
+$
+
+### Integrals of square-root quadratics
+
+For $a>0$ and $|x|\le a$:
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt{a^2-x^2}\,dx=\frac{x}{2}\sqrt{a^2-x^2}+\frac{a^2}{2}\sin^{-1}\left(\frac xa\right)+C}
+$
+
+For $a>0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt{x^2+a^2}\,dx=\frac{x}{2}\sqrt{x^2+a^2}+\frac{a^2}{2}\ln\left|x+\sqrt{x^2+a^2}\right|+C}
+$
+
+For $a>0$ and $|x|>a$:
+
+<!-- formula-result -->
+$
+\boxed{\int\sqrt{x^2-a^2}\,dx=\frac{x}{2}\sqrt{x^2-a^2}-\frac{a^2}{2}\ln\left|x+\sqrt{x^2-a^2}\right|+C}
+$
+
+For $Q=ax^2+bx+c$, $a\ne0$:
+
+<!-- formula-result -->
+$
+\boxed{\int\frac{px+q}{\sqrt Q}\,dx=\frac pa\sqrt Q+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}
+$
+
+### Integration by substitution
+
+For $t=g(x)$ and $dt=g'(x)\,dx$:
+
+<!-- formula-result -->
+$
+\boxed{\int f(g(x))g'(x)\,dx=\int f(t)\,dt}
+$
+
+### Integration by parts
+
+<!-- formula-result -->
+$
+\boxed{\int u\,dv=uv-\int v\,du}
+$
+
+
+[Chapter: Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) · [Chapter: Integrals](/topics/maths/integrals/) · [Chapter: Applications of Derivatives](/topics/maths/applications-of-derivatives/)
