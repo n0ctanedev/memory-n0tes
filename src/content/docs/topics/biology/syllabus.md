@@ -5,7 +5,7 @@ sidebar:
   label: "Syllabus"
 ---
 
-> Shared official-source sessions, examination weightage and the complete source register are maintained in the [central syllabus index](/syllabus/). This subject file is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
+> Shared official-source sessions, examination weightage and the complete source register remain in the repository-level `SYLLABUS.md`. This subject page is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
 
 # Biology — Class XII syllabus
 
@@ -14,7 +14,7 @@ sidebar:
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE | NEET UG 2026 |
 |---|---|---|---|
 | Sexual Reproduction in Flowering Plants (Botany) | Included; Unit VI Botany = 5 marks shared within Reproduction | Not included — JEE has no Biology paper. | Included — Unit 6, Reproduction |
-| [Human Reproduction](src/content/docs/topics/biology/human-reproduction/index.mdx) (Zoology) | Included; Unit VI Zoology = 11 marks shared with Reproductive Health | Not included. | Included — Unit 6 |
+| [Human Reproduction](/topics/biology/human-reproduction/) (Zoology) | Included; Unit VI Zoology = 11 marks shared with Reproductive Health | Not included. | Included — Unit 6 |
 | Reproductive Health (Zoology) | Included; same Unit VI Zoology 11-mark group | Not included. | Included — Unit 6 |
 | Principles of Inheritance and Variation (Botany + Zoology) | Included; Unit VII Botany 11 + Zoology 9 marks shared with Molecular Basis/Evolution | Not included. | Included — Unit 7, Genetics and Evolution |
 | Molecular Basis of Inheritance (Botany) | Included; Unit VII Botany = 11 marks shared | Not included. | Included — Unit 7 |

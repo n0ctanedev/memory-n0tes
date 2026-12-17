@@ -5,7 +5,7 @@ sidebar:
   label: "Syllabus"
 ---
 
-> Shared official-source sessions, examination weightage and the complete source register are maintained in the [central syllabus index](/syllabus/). This subject file is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
+> Shared official-source sessions, examination weightage and the complete source register remain in the repository-level `SYLLABUS.md`. This subject page is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
 
 # Chemistry — Class XII syllabus
 
@@ -13,9 +13,9 @@ sidebar:
 
 | CHSE Class XII chapter | CHSE Odisha official marks | JEE Main 2027 | NEET UG 2026 |
 |---|---:|---|---|
-| [Solutions](src/content/docs/topics/chem/solutions/index.mdx) | 7 | Included — Unit 5 | Included — Unit 5 |
-| [Electrochemistry](src/content/docs/topics/chem/electrochemistry/index.mdx) | 9 | Included — Unit 7, Redox Reactions and Electrochemistry | Included — Unit 7 |
-| [Chemical Kinetics](src/content/docs/topics/chem/chemical-kinetics/index.mdx) | 7 | Included — Unit 8 | Included — Unit 8 |
+| [Solutions](/topics/chem/solutions/) | 7 | Included — Unit 5 | Included — Unit 5 |
+| [Electrochemistry](/topics/chem/electrochemistry/) | 9 | Included — Unit 7, Redox Reactions and Electrochemistry | Included — Unit 7 |
+| [Chemical Kinetics](/topics/chem/chemical-kinetics/) | 7 | Included — Unit 8 | Included — Unit 8 |
 | d- and f-Block Elements | 7 | Included — Unit 11 | Included — Unit 11 |
 | Coordination Compounds | 7 | Included — Unit 12 | Included — Unit 12 |
 | Haloalkanes and Haloarenes | 6 | Included — Unit 16, Organic Compounds Containing Halogens | Included — Unit 16 |
