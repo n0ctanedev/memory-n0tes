@@ -1,80 +1,177 @@
 ---
 title: "Continuity and Differentiability"
-description: "Odisha CHSE Class XII notes on continuity, differentiability, chain rule and derivative methods."
+description: "Class XII Mathematics notes on continuity, differentiability and the derivative methods prescribed by Odisha CHSE, with a separate JEE Main extension."
 sidebar:
   label: "Overview"
   order: 1
 tags:
   - "Continuity"
   - "Continuity at a point"
-  - "Left hand limit"
-  - "Right hand limit"
+  - "One-sided limits"
+  - "Algebra of continuous functions"
   - "Differentiability"
   - "Derivative from first principles"
+  - "Left derivative"
+  - "Right derivative"
   - "Chain rule"
+  - "Product rule"
+  - "Quotient rule"
   - "Inverse trigonometric derivatives"
-  - "Exponential derivatives"
-  - "Logarithmic derivatives"
   - "Implicit differentiation"
   - "Logarithmic differentiation"
   - "Parametric differentiation"
-  - "Second order derivatives"
+  - "Second-order derivatives"
+  - "Limits"
+  - "Real-valued functions"
+  - "Function graphs"
 ---
 
+import { Tabs, TabItem } from '@astrojs/starlight/components';
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
 # Continuity and Differentiability
 
 <small>Elements of Mathematics · Class XII · Chapter 7 · Odisha CHSE</small>
 
-**Quick Revision (under 30 minutes):** [Kuldeep Sir · Next Toppers Rapid Revision (12:19)](https://youtu.be/YVL3WuTM_DY) — a concise recap; use the CHSE scope list on this page to filter any CBSE-only additions.
-
-**Chapter One-Shot (60–90 min):** Not yet sourced. The available full chapter candidates checked in this pass exceed the strict runtime limit; see Resources.
+<div class="revision-video-tabs">
+  <Tabs syncKey="maths-continuity-differentiability-revision">
+    <TabItem label="Quick Revision · 12 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/YVL3WuTM_DY"
+          title="Continuity and Differentiability Class 12 Rapid Revision — Kuldeep Sir"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 28 January 2026</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot · 90 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/cnpv-t2DGiw"
+          title="Continuity and Differentiability One Shot 2024-25 Full NCERT with PYQs — Ushank Sir"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Science and Fun Education · Ushank Sir · Published: 26 July 2024</small>
+    </TabItem>
+  </Tabs>
+</div>
 
 ## Chapter map
 
+- [CHSE scope and learning route](#chse-scope-and-learning-route)
 - [Continuity at a point](#continuity-at-a-point)
 - [Algebra of continuous functions](#algebra-of-continuous-functions)
 - [Differentiability](#differentiability)
-- [Standard derivatives and chain rule](#standard-derivatives-and-chain-rule)
+- [Derivative rules and chain rule](#derivative-rules-and-chain-rule)
 - [Inverse trigonometric derivatives](#inverse-trigonometric-derivatives)
 - [Implicit differentiation](#implicit-differentiation)
 - [Logarithmic differentiation](#logarithmic-differentiation)
 - [Parametric differentiation](#parametric-differentiation)
 - [Second-order derivatives](#second-order-derivatives)
+- [Common checks and errors](#common-checks-and-errors)
 - [Final revision map](#final-revision-map)
+- [JEE Main extension — functions, limits and graphs](#jee-main-extension--functions-limits-and-graphs)
+- [JEE Main extension](#jee-main-extension--functions-limits-and-graphs)
 
-## CHSE scope
+## CHSE scope and learning route
 
-The CHSE Class XII chapter specifies continuity and differentiability, chain rule, derivatives of $\sin^{-1}x$, $\cos^{-1}x$ and $\tan^{-1}x$, implicit differentiation, exponential/logarithmic functions, logarithmic differentiation, parametric differentiation and second-order derivatives. The syllabus allots 16 periods; it does not publish a separate chapter mark allocation.
+The Odisha CHSE Class XII chapter covers:
 
-The Elements chapter also contains broader textbook sections. Board material here does not include the Mean Value Theorem or differentiation with respect to a function because those are not in the current CHSE Class XII chapter list.
+1. Continuity and differentiability of functions.
+2. The chain rule.
+3. Derivatives of inverse sine, inverse cosine and inverse tangent.
+4. Implicit differentiation.
+5. Exponential and logarithmic functions and their derivatives.
+6. Logarithmic differentiation.
+7. Parametric differentiation.
+8. Second-order derivatives.
+
+The chapter carries **16 teaching periods** in the cited CHSE syllabus. The Calculus unit has an aggregate allocation; CHSE does not publish an independent chapter-wise mark total.
+
+**Learning route:** check continuity at a junction first; test differentiability using the one-sided derivatives; then choose the derivative method that matches the expression—direct rules, chain rule, implicit, logarithmic or parametric differentiation. Differentiate a first derivative again only after its algebra is correct.
+
+<Callout tone="note" title="Textbook and Board boundary">
+  These notes follow the CHSE chapter list while using Elements of Mathematics, Class XII, as the Mathematics source. The wider textbook contains additional sections; the JEE-specific limits, function operations and graph material is kept in the final extension. The Mean Value Theorem and differentiation with respect to a function are not CHSE Board topics for this chapter.
+</Callout>
 
 ## Continuity at a point
 
-A function must be defined at $x=a$, have a finite two-sided limit there, and have that limit equal to its actual value.
+A function is continuous at $x=a$ only when all three conditions hold:
+
+1. $f(a)$ is defined.
+2. The finite two-sided limit $\lim_{x\to a}f(x)$ exists.
+3. The limit equals the function value.
 
 {/* reference-formula */}
 $
 \boxed{\lim_{x\to a}f(x)=f(a)}
 $
 
-At an interior point, the left- and right-hand limits must agree:
+At an interior point, the two one-sided limits must agree with each other and with $f(a)$:
 
 {/* reference-formula */}
 $
 \boxed{\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=f(a)}
 $
 
-At a closed-interval endpoint, use the appropriate one-sided limit. A removable discontinuity can be repaired by defining the function value equal to the existing limit.
+At a left endpoint of a closed interval, use the right-hand limit. At a right endpoint, use the left-hand limit. Do not demand a two-sided limit outside the function's domain.
 
-**Worked example — choose a parameter**
+### Types of discontinuity
 
-For $f(x)=\begin{cases}ax+1,&x<2\\5,&x\ge2\end{cases}$, continuity at 2 requires $2a+1=5$, so $a=2$.
+| Type | What fails | Typical behaviour |
+|---|---|---|
+| Removable | The limit exists, but the value is missing or different | A hole at the limiting height |
+| Jump | The finite one-sided limits exist but are unequal | The graph approaches two different heights |
+| Infinite | The function becomes unbounded near the point | A vertical asymptote may occur |
+
+A removable discontinuity can be repaired by defining $f(a)$ equal to the existing limit. A jump or infinite discontinuity cannot be repaired by changing one function value.
+
+### Worked example — determine a parameter
+
+Let
+
+$
+f(x)=
+\begin{cases}
+ax+1,&x<2,\\
+x^2+1,&x\ge2.
+\end{cases}
+$
+
+For continuity at $x=2$, the left limit must equal the value from the second branch:
+
+$
+\begin{aligned}
+\lim_{x\to2^-}f(x)&=2a+1,\\
+f(2)&=2^2+1=5,\\
+2a+1&=5\Rightarrow a=2.
+\end{aligned}
+$
+
+For $a=2$, both one-sided limits and $f(2)$ equal $5$; hence the function is continuous at $2$.
 
 ## Algebra of continuous functions
 
-If $f$ and $g$ are continuous at $a$, then their sum, difference and product are continuous at $a$. Their quotient is continuous where $g(a)\ne0$. Composition preserves continuity where the composed values are defined.
+If $f$ and $g$ are continuous at $a$, then the following operations preserve continuity wherever the resulting expression is defined:
+
+- $f+g$ and $f-g$.
+- $fg$.
+- $f/g$, provided $g(a)\ne0$.
+- Composition $g(f(x))$, provided $g$ is continuous at $f(a)$.
+
+The value of a continuous expression can therefore be found by direct substitution. A denominator equal to zero or a function evaluated outside its domain invalidates that shortcut.
 
 {/* reference-formula */}
 $
@@ -86,46 +183,177 @@ $
 \boxed{\lim_{x\to a}f(x)g(x)=f(a)g(a)}
 $
 
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to a}\frac{f(x)}{g(x)}=\frac{f(a)}{g(a)}\quad(g(a)\ne0)}
+$
+
 ## Differentiability
 
-The derivative is the limiting rate of change:
+The derivative measures the instantaneous rate of change of a function. Geometrically, it is the slope of the tangent to the curve when that tangent has a finite slope.
+
+For a small increment $h$, the average rate of change from $a$ to $a+h$ is
+
+$
+\frac{f(a+h)-f(a)}{h}.
+$
+
+The derivative is the limit of this quotient as the increment approaches zero:
 
 {/* reference-formula */}
 $
 \boxed{f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}}
 $
 
-The left and right derivatives must both exist and agree. Differentiability implies continuity, but continuity does not imply differentiability. For $f(x)=|x|$, the left derivative at 0 is $-1$ and the right derivative is $1$; hence there is a corner and no derivative at 0.
+### One-sided derivatives
 
-**Standard check:** first establish continuity at the point, then compare one-sided derivative limits where a piecewise definition or modulus creates a junction.
+At an interior point, the left-hand derivative and right-hand derivative must both exist as finite values and be equal.
 
-## Standard derivatives and chain rule
+{/* reference-formula */}
+$
+\boxed{f'_-(a)=\lim_{h\to0^-}\frac{f(a+h)-f(a)}{h}}
+$
 
-For differentiable $u=u(x)$:
+{/* reference-formula */}
+$
+\boxed{f'_+(a)=\lim_{h\to0^+}\frac{f(a+h)-f(a)}{h}}
+$
+
+{/* reference-formula */}
+$
+\boxed{f\text{ differentiable at }a\iff f'_-(a)=f'_+(a)}
+$
+
+Differentiability implies continuity, but continuity does **not** imply differentiability.
+
+**Example — a corner:** for $f(x)=|x|$,
+
+$
+f'_-(0)=-1,\qquad f'_+(0)=1.
+$
+
+The function is continuous at $0$ but not differentiable there. Corners, cusps, vertical tangents and discontinuities are common reasons a finite derivative may fail to exist.
+
+### Worked example — derivative from first principles
+
+For $f(x)=x^2$:
+
+$
+\begin{aligned}
+f'(a)
+&=\lim_{h\to0}\frac{(a+h)^2-a^2}{h}\\
+&=\lim_{h\to0}(2a+h)\\
+&=2a.
+\end{aligned}
+$
+
+The increment must be simplified before substituting $h=0$; direct substitution in the original quotient gives the indeterminate form $0/0$.
+
+## Derivative rules and chain rule
+
+Let $u=u(x)$ and $v=v(x)$ be differentiable. Use $u'$ and $v'$ for their derivatives with respect to $x$.
+
+### Algebraic rules
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}(u\pm v)=u'\pm v'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}(uv)=u'v+uv'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\left(\frac uv\right)=\frac{vu'-uv'}{v^2}\quad(v\ne0)}
+$
+
+### Power, exponential and logarithmic derivatives
+
+For real $n$, use the power rule wherever the expression is defined and differentiable:
 
 {/* reference-formula */}
 $
 \boxed{\frac{d}{dx}u^n=nu^{n-1}u'}
 $
 
+For $u>0$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\ln u=\frac{u'}u}
+$
+
+For $a>0$:
+
 {/* reference-formula */}
 $
 \boxed{\frac{d}{dx}e^u=e^u u'}
 $
+
+For $a>0$ and $a\ne1$:
 
 {/* reference-formula */}
 $
 \boxed{\frac{d}{dx}a^u=a^u\ln(a)\,u'}
 $
 
+### Chain rule
+
+When one function is inside another, differentiate the outer function first and multiply by the derivative of the inner function.
+
 {/* reference-formula */}
 $
-\boxed{\frac{d}{dx}\ln u=\frac{u'}{u}}
+\boxed{\frac{d}{dx}F(u(x))=F'(u(x))\,u'(x)}
 $
 
-The chain rule is the derivative of the outer function evaluated at the inner function, multiplied by the derivative of that inner function. State the domain restriction before using a logarithm or square root.
+**Worked example**
+
+For $y=(3x^2-2x+1)^5$, the outer derivative is $5(3x^2-2x+1)^4$ and the inner derivative is $6x-2$:
+
+$
+\frac{dy}{dx}=5(3x^2-2x+1)^4(6x-2).
+$
+
+### Trigonometric derivatives
+
+The following standard derivatives are useful when differentiating composite expressions:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\sin u=\cos u\,u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\cos u=-\sin u\,u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\tan u=\sec^2u\,u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\cot u=-\csc^2u\,u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\sec u=\sec u\tan u\,u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\csc u=-\csc u\cot u\,u'}
+$
 
 ## Inverse trigonometric derivatives
+
+The superscript $-1$ denotes an inverse function, not a reciprocal. The principal-value domains matter because the derivative formula contains a square root or a denominator.
 
 For $|u|<1$:
 
@@ -146,73 +374,116 @@ $
 \boxed{\frac{d}{dx}\tan^{-1}u=\frac{u'}{1+u^2}}
 $
 
-The inverse-cosine derivative carries a negative sign. Do not confuse an inverse trigonometric function with the reciprocal of a trigonometric function.
+**Worked example**
+
+For $y=\cos^{-1}(3x)$, the real interior domain is $|3x|<1$:
+
+$
+\frac{dy}{dx}=-\frac{3}{\sqrt{1-9x^2}}.
+$
+
+The negative sign belongs to the inverse-cosine derivative; it is a frequent source of sign errors.
 
 ## Implicit differentiation
 
-When $x$ and $y$ are linked by $F(x,y)=0$, treat $y$ as a function of $x$. Every differentiation of a $y$-term contributes a factor $dy/dx$.
+Use implicit differentiation when $x$ and $y$ are connected by a relation rather than an explicit formula $y=f(x)$. Treat $y$ as a function of $x$; every derivative of a $y$-term must include $dy/dx$.
+
+If $F(x,y)=0$ and $F_y\ne0$:
 
 {/* reference-formula */}
 $
-\boxed{\frac{dy}{dx}=-\frac{F_x}{F_y}\quad(F_y\ne0)}
+\boxed{\frac{dy}{dx}=-\frac{F_x}{F_y}}
 $
 
-**Worked example**
+### Worked example — an ellipse
 
-For $x^2+3y^2=5$:
-
-$
-2x+6y\frac{dy}{dx}=0
-$
+Given $x^2+3y^2=5$, differentiate both sides with respect to $x$:
 
 $
-\frac{dy}{dx}=-\frac{x}{3y}
+\begin{aligned}
+2x+6y\frac{dy}{dx}&=0,\\
+6y\frac{dy}{dx}&=-2x,\\
+\frac{dy}{dx}&=-\frac{x}{3y}.
+\end{aligned}
 $
+
+The formula is valid at points where $y\ne0$. At a point where $F_y=0$, the quotient form cannot be used; examine the original relation or the tangent direction instead.
 
 ## Logarithmic differentiation
 
-Use logarithmic differentiation when the variable occurs in both the base and exponent, or where a product/quotient contains many factors.
+Logarithmic differentiation is useful when:
 
-For $y=u(x)^{v(x)}$ with $u>0$:
+- The variable appears in both the base and exponent.
+- A product or quotient has many factors.
+- Direct product and chain rules would create a long expression.
+
+For $y=u(x)^{v(x)}$ with $u>0$, take logarithms first:
+
+$
+\ln y=v\ln u.
+$
+
+Differentiate implicitly:
 
 {/* reference-formula */}
 $
-\boxed{\frac{y'}{y}=v'\ln u+v\frac{u'}{u}}
+\boxed{\frac{y'}y=v'\ln u+v\frac{u'}u}
 $
 
-**Worked example — $x^x$**
+Multiply the result by $y$ only after differentiating the logarithm.
 
-For $x>0$, take logarithms: $\ln y=x\ln x$. Differentiate to obtain $y'/y=\ln x+1$:
+**Worked example — a variable exponent**
+
+For $y=x^{\sin x}$ with $x>0$:
 
 $
-y'=x^x(1+\ln x)
+\begin{aligned}
+\ln y&=\sin x\ln x,\\
+\frac{y'}y&=\cos x\ln x+\frac{\sin x}{x},\\
+y'&=x^{\sin x}\left(\cos x\ln x+\frac{\sin x}{x}\right).
+\end{aligned}
 $
 
 ## Parametric differentiation
 
-If $x=x(t)$ and $y=y(t)$, and $dx/dt\ne0$:
+When $x$ and $y$ are both given in terms of a parameter $t$, do not differentiate $y$ directly with respect to $x$. Differentiate each with respect to $t$ and divide.
+
+For $x=x(t)$, $y=y(t)$ and $dx/dt\ne0$:
 
 {/* reference-formula */}
 $
 \boxed{\frac{dy}{dx}=\frac{dy/dt}{dx/dt}}
 $
 
-The second derivative is not simply the ratio of second parameter derivatives. Differentiate the first derivative with respect to $t$ and divide by $dx/dt$.
+### Worked example — a circle
 
-**Worked example**
+For $x=a\cos t$ and $y=a\sin t$:
 
-For $x=a\cos t$ and $y=a\sin t$, $dy/dx=(a\cos t)/(-a\sin t)=-\cot t$.
+$
+\begin{aligned}
+\frac{dx}{dt}&=-a\sin t,\\
+\frac{dy}{dt}&=a\cos t.
+\end{aligned}
+$
+
+Therefore,
+
+$
+\frac{dy}{dx}=-\cot t.
+$
+
+The parameter value must also satisfy $dx/dt\ne0$ for this quotient form.
 
 ## Second-order derivatives
 
-The second derivative is the derivative of the first derivative:
+The second derivative is the derivative of the first derivative with respect to the original independent variable:
 
 {/* reference-formula */}
 $
 \boxed{\frac{d^2y}{dx^2}=\frac{d}{dx}\left(\frac{dy}{dx}\right)}
 $
 
-For parametric functions:
+For parametric equations, differentiate the first derivative with respect to $t$, then divide by $dx/dt$ again:
 
 {/* reference-formula */}
 $
@@ -221,23 +492,204 @@ $
 
 **Worked example — inverse tangent**
 
-For $y=\tan^{-1}x$, $y'=1/(1+x^2)$, so $y''=-2x/(1+x^2)^2$.
+For $y=\tan^{-1}x$:
+
+$
+\begin{aligned}
+y'&=\frac{1}{1+x^2},\\
+y''&=-\frac{2x}{(1+x^2)^2}.
+\end{aligned}
+$
+
+Do not confuse $d^2y/dx^2$ with $(dy/dt)/(dx/dt)$ or with $d^2y/dt^2$.
+
+## Common checks and errors
+
+- At a piecewise junction, check the left limit, right limit and defined function value separately.
+- At a differentiability junction, compare the left derivative and right derivative; continuity alone is insufficient.
+- In a composite expression, include the derivative of the inner function.
+- In a quotient, keep the order $vu'-uv'$ in the numerator.
+- The derivative of $\cos^{-1}u$ is negative.
+- For implicit differentiation, differentiate every occurrence of $y$ as a function of $x$.
+- For $u^v$, require $u>0$ before taking a real logarithm.
+- In parametric differentiation, divide by $dx/dt$, not by $dy/dt$.
+- For a second parametric derivative, differentiate the first slope with respect to $t$ and divide by $dx/dt$ once more.
 
 ## Final revision map
 
-| Cue | Method | Check |
+| Question cue | Method | Essential check |
 |---|---|---|
-| Continuous at $a$ | Two-sided limit | Equal to $f(a)$ |
-| Piecewise junction | LHL and RHL | Also equal to function value |
-| Differentiability at $a$ | LHD and RHD | Both exist and agree |
-| Composite function | Chain rule | Multiply by inner derivative |
-| Variable power | Logarithmic differentiation | Check positive base |
-| Relation $F(x,y)=0$ | Implicit differentiation | Every $y$ term has $y'$ |
-| $x(t),y(t)$ | Parametric derivative | Divide by $dx/dt$ |
-| Second derivative | Differentiate $y'$ again | For parametric form divide by $dx/dt$ again |
+| Function has a join at $a$ | One-sided limits | Both limits equal $f(a)$ |
+| Function has a corner or cusp | One-sided derivatives | Finite left/right slopes agree |
+| Composite expression | Chain rule | Multiply by the inner derivative |
+| Product or quotient | Product / quotient rule | Preserve the correct numerator order |
+| Inverse trigonometric function | Inverse-trig rule | Correct sign and real domain |
+| Relation $F(x,y)=0$ | Implicit differentiation | Every $y$ term contributes $y'$ |
+| Variable base and exponent | Logarithmic differentiation | Base must be positive |
+| $x(t),y(t)$ | Parametric differentiation | Require $dx/dt\ne0$ |
+| Need $y''$ | Differentiate $y'$ | For parametric form divide by $dx/dt$ again |
 
-<Callout tone="warning" title="Outside the CHSE core">
-  JEE Main may include broader limits and function-graph coverage. Keep those extensions separate from the CHSE sequence. The Mean Value Theorem and differentiation with respect to a function are not included in the CHSE Board scope used for this chapter.
+[Chapter Formula Sheet](/topics/maths/continuity-and-differentiability/formula-sheet/) · [Boards Questions](/topics/maths/continuity-and-differentiability/boards-questions/) · [JEE Main](/topics/maths/continuity-and-differentiability/jee-mains/) · [JEE Advanced](/topics/maths/continuity-and-differentiability/jee-advanced/) · [Resources](/topics/maths/continuity-and-differentiability/resources/)
+
+## JEE Main extension — functions, limits and graphs
+
+<Callout tone="warning" title="Outside the CHSE Odisha Board syllabus">
+  The following function-algebra, limits and simple-graph topics are explicitly included in JEE Main Unit 7 but are not separately listed in the CHSE Class XII Continuity and Differentiability chapter description. Study this section for JEE Main; do not treat it as additional CHSE Board content.
 </Callout>
 
-[Formula Sheet](/topics/maths/continuity-and-differentiability/formula-sheet/) · [Boards Questions](/topics/maths/continuity-and-differentiability/boards-questions/) · [JEE Main](/topics/maths/continuity-and-differentiability/jee-mains/) · [JEE Advanced](/topics/maths/continuity-and-differentiability/jee-advanced/)
+### Real-valued functions and operations
+
+A real-valued function assigns one real output to each input in its domain. Before combining functions, identify where every required expression is defined.
+
+For $f$ and $g$:
+
+- Sum and difference use inputs common to both domains.
+- Product uses the same common domain.
+- A quotient also excludes every input where the denominator function is zero.
+- A composition $g\circ f$ is defined only where $x$ is in the domain of $f$ and $f(x)$ belongs to the domain of $g$.
+
+The domain rules can be written as:
+
+$
+\begin{aligned}
+D_{f\pm g}&=D_f\cap D_g,\\
+D_{fg}&=D_f\cap D_g,\\
+D_{f/g}&=\{x\in D_f\cap D_g:g(x)\ne0\},\\
+D_{g\circ f}&=\{x\in D_f:f(x)\in D_g\}.
+\end{aligned}
+$
+
+For example, if $f(x)=\sqrt{x-1}$ and $g(x)=\ln x$, then $g(f(x))=\ln\sqrt{x-1}$ requires $x-1>0$, so its real domain is $x>1$.
+
+### Inverse functions
+
+An inverse function reverses the input-output mapping. A function must be one-to-one on the chosen domain to have an inverse function there.
+
+If $y=f(x)$ and $f^{-1}$ exists, then:
+
+$
+f^{-1}(f(x))=x
+$
+
+$
+f(f^{-1}(y))=y
+$
+
+The graph of $y=f^{-1}(x)$ is the reflection of the graph of $y=f(x)$ in the line $y=x$. The domain and range exchange roles.
+
+A standard example is $f(x)=x^2$: it is not one-to-one over all real numbers. Restricting the domain to $x\ge0$ gives the inverse $f^{-1}(x)=\sqrt{x}$ for $x\ge0$.
+
+### Limits and one-sided limits
+
+The notation $\lim_{x\to a}f(x)=L$ means that $f(x)$ approaches $L$ as $x$ approaches $a$; the value $f(a)$ need not be defined for the limit to exist.
+
+A finite two-sided limit exists when the finite left- and right-hand limits are equal:
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L}
+$
+
+Use direct substitution when the function is continuous at the target point. If substitution gives $0/0$ or another indeterminate form, simplify first; an indeterminate form is not itself the limit.
+
+### Standard limits
+
+Angles in trigonometric limits are in radians.
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to0}\frac{\sin x}{x}=1}
+$
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to0}\frac{\tan x}{x}=1}
+$
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to0}\frac{e^x-1}{x}=1}
+$
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to0}\frac{\ln(1+x)}{x}=1}
+$
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to0}\frac{a^x-1}{x}=\ln a\quad(a>0)}
+$
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to0}(1+x)^{1/x}=e}
+$
+
+Scaling the variable gives:
+
+$
+\lim_{x\to0}\frac{\sin(kx)}{mx}=\frac{k}{m}\quad(m\ne0).
+$
+
+### Algebraic techniques for limits
+
+**Factor and cancel.** Factor the numerator and denominator, cancel only a common factor for $x\ne a$, then evaluate the simplified limit.
+
+$
+\begin{aligned}
+\lim_{x\to2}\frac{x^2-4}{x-2}
+&=\lim_{x\to2}\frac{(x-2)(x+2)}{x-2}\\
+&=4.
+\end{aligned}
+$
+
+**Rationalise a radical.** Multiply numerator and denominator by the conjugate.
+
+$
+\begin{aligned}
+\lim_{x\to0}\frac{\sqrt{5+x}-\sqrt5}{x}
+&=\lim_{x\to0}\frac{1}{\sqrt{5+x}+\sqrt5}\\
+&=\frac{1}{2\sqrt5}.
+\end{aligned}
+$
+
+**Compare highest powers.** For a rational function as $x\to\infty$, divide the numerator and denominator by the highest power of $x$ in the denominator. Terms with negative powers tend to zero.
+
+**Use standard limits.** Transform a trigonometric, exponential or logarithmic expression into one of the standard forms before substituting.
+
+### Graphs of simple functions
+
+Recognise the basic shape, domain, range and symmetry before sketching. These quick properties help locate intersections and understand one-sided behaviour.
+
+| Function | Domain | Key graph feature |
+|---|---|---|
+| $y=x^2$ | $\mathbb R$ | Upward parabola; even |
+| $y=|x|$ | $\mathbb R$ | V-shape; even; corner at $0$ |
+| $y=1/x$ | $x\ne0$ | Two branches; both axes are asymptotes |
+| $y=\sqrt{x}$ | $x\ge0$ | Starts at the origin and increases |
+| $y=e^x$ | $\mathbb R$ | Positive and increasing; horizontal asymptote $y=0$ |
+| $y=\ln x$ | $x>0$ | Increasing; vertical asymptote $x=0$ |
+| $y=\sin x$ | $\mathbb R$ | Periodic and bounded between $-1$ and $1$ |
+| $y=\cos x$ | $\mathbb R$ | Periodic and even |
+
+For an even function, the graph is symmetric about the $y$-axis. For an odd function, it has rotational symmetry about the origin.
+
+### Simple graph transformations
+
+Starting from $y=f(x)$:
+
+| New function | Transformation |
+|---|---|
+| $y=f(x)+k$ | Shift vertically by $k$ |
+| $y=f(x-h)$ | Shift horizontally right by $h$ |
+| $y=-f(x)$ | Reflect in the $x$-axis |
+| $y=f(-x)$ | Reflect in the $y$-axis |
+| $y=af(x)$ | Stretch/compress vertically by $|a|$; reflect if $a\lt 0$ |
+| $y=f(ax)$ | Horizontal scale factor $1/|a|$; reflect if $a\lt 0$ |
+| $y=|f(x)|$ | Reflect portions below the $x$-axis upward |
+| $y=f(|x|)$ | Copy the right-hand portion symmetrically to the left |
+
+When using a transformation, change the graph but keep track of the domain: a horizontal or vertical shift does not automatically make an undefined point valid.
+
+[Return to the CHSE notes](#chse-scope-and-learning-route)

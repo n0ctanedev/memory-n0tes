@@ -10,14 +10,16 @@ sidebar:
 
 ## Sections
 
-- Q01–Q05: continuity and intermediate-value checks.
-- Q06–Q13: chain rule and elementary differentiation.
-- Q14–Q16: inverse-trigonometric derivatives.
-- Q17–Q19: logarithmic differentiation.
-- Q20–Q25: implicit differentiation.
-- Q26–Q30: parametric and second-order derivatives.
+- [Q01–Q05: Continuity and intermediate-value checks](#continuity-and-intermediate-value-checks)
+- [Q06–Q13: Chain rule and elementary differentiation](#chain-rule-and-elementary-differentiation)
+- [Q14–Q16: Inverse-trigonometric derivatives](#inverse-trigonometric-derivatives)
+- [Q17–Q19: Logarithmic differentiation](#logarithmic-differentiation)
+- [Q20–Q25: Implicit differentiation](#implicit-differentiation)
+- [Q26–Q30: Parametric and second-order derivatives](#parametric-and-second-order-derivatives)
 
 All questions below are direct, unmodified question prompts from the accepted **Elements of Mathematics, Class XII (2017), Chapter 7** exercises. The source exercise number is retained beside each item. Multi-part questions stay grouped; each numbered heading represents one parent exercise question.
+
+## Continuity and intermediate-value checks
 
 ### Q01 — Continuity — parameter
 
@@ -68,6 +70,8 @@ Show that $x^5+x+1=0$ has a root between $-1$ and $0$.
 **Solution**
 
 Let $f(x)=x^5+x+1$. It is continuous on $[-1,0]$. $f(-1)=-1$ and $f(0)=1$. Since the signs differ, the intermediate value theorem guarantees a zero in $(-1,0)$.
+
+## Chain rule and elementary differentiation
 
 ### Q06 — Chain rule — power of a quadratic
 
@@ -149,6 +153,8 @@ Differentiate $\sin5x\cos7x$.
 
 Product rule gives $y'=5\cos5x\cos7x-7\sin5x\sin7x$.
 
+## Inverse-trigonometric derivatives
+
 ### Q14 — Inverse sine
 
 **Elements · Exercise 7(d) · Q2**
@@ -179,6 +185,8 @@ Differentiate $(x\sin^{-1}x)^{15}$.
 
 By chain and product rules, $y'=15(x\sin^{-1}x)^{14}\left(\sin^{-1}x+\frac{x}{\sqrt{1-x^2}}\right)$.
 
+## Logarithmic differentiation
+
 ### Q17 — Logarithmic differentiation — x power x
 
 **Elements · Exercise 7(f) · Q1**
@@ -208,6 +216,8 @@ Differentiate $y=2^{2^x}$.
 **Solution**
 
 Using $d(a^u)/dx=a^u\ln(a)u'$, $y'=2^{2^x}\ln2\cdot2^x\ln2=(\ln2)^2 2^{x+2^x}$.
+
+## Implicit differentiation
 
 ### Q20 — Implicit differentiation — polynomial relation
 
@@ -282,6 +292,8 @@ $
 \Rightarrow\quad y'&=-\frac{1+y^2}{y^2}.
 \end{aligned}
 $
+## Parametric and second-order derivatives
+
 ### Q26 — Parametric differentiation — circle
 
 **Elements · Exercise 7(h) · Q1**

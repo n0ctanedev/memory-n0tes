@@ -231,7 +231,7 @@ async function checkPage(file, subject, chapter, name) {
   const data = await readFile(file, "utf8");
   pageCount++;
   checkFrontmatter(data, label);
-  if (["index.md", "index.mdx", "formula-sheet.md", "formula-sheet.mdx", "rule-sheet.md"].includes(name)) {
+  if (["index.md", "index.mdx", "formula-sheet.md", "formula-sheet.mdx", "calculus-formula-sheet.mdx", "rule-sheet.md"].includes(name)) {
     checkInternalSearchTags(data, label);
   }
   if (subject === "maths" && ["integrals", "applications-of-derivatives", "applications-of-integrals", "continuity-and-differentiability", "vector-algebra", "probability"].includes(chapter) && name === "index.mdx") {
@@ -250,7 +250,7 @@ async function checkPage(file, subject, chapter, name) {
     const boardMinimum = subject === "maths" && chapter === "applications-of-integrals" ? 16 : 30;
     checkBoardsPage(data, label, boardMinimum);
   }
-  if (["formula-sheet.md", "formula-sheet.mdx"].includes(name)) await checkFormulaSheet(file, label);
+  if (["formula-sheet.md", "formula-sheet.mdx", "calculus-formula-sheet.mdx"].includes(name)) await checkFormulaSheet(file, label);
 }
 
 for (const subjectEntry of await readDir(root)) {
@@ -272,6 +272,11 @@ for (const subjectEntry of await readDir(root)) {
   if (subjectFormulaSheets.length > 1) errors.push(subject + ": duplicate root formula-sheet.md and formula-sheet.mdx; keep only one");
   for (const entry of subjectFormulaSheets) {
     await checkPage(new URL(entry.name, subjectDir), subject, "", entry.name);
+  }
+
+  const calculusFormulaSheet = subjectFiles.find(item => item.isFile() && item.name === "calculus-formula-sheet.mdx");
+  if (calculusFormulaSheet) {
+    await checkPage(new URL(calculusFormulaSheet.name, subjectDir), subject, "", calculusFormulaSheet.name);
   }
 
   for (const entry of subjectFiles.filter(item => item.isDirectory())) {
