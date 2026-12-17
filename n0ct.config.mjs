@@ -69,6 +69,9 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
   if (formulaSheet && hasDoc(slug, 'formula-sheet')) {
     items.push({ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' });
   }
+  if (hasDoc(slug, 'calculus-formula-sheet')) {
+    items.push({ slug: 'topics/' + slug + '/calculus-formula-sheet', label: 'Calculus Formula Sheet' });
+  }
 
   const registeredChapters = chapters
     .filter(([chapterSlug]) => hasDoc(slug, chapterSlug + '/index'))
@@ -131,6 +134,28 @@ const config = {
       rotateInterval: 5000,
       showRotateIndicator: true,
       announcements: [
+        {
+          id: 'chapter-maths-cnd-notes-refactor-2026-12-17',
+          content: 'Maths - Continuity and Differentiability notes have been refactored with CHSE explanations, synced revision videos and a filled JEE Main extension.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/continuity-and-differentiability/',
+          },
+          endDate: '2027-02-17',
+        },
+        {
+          id: 'chapter-maths-aoi-notes-refactor-2026-12-17',
+          content: 'Maths - Applications of the Integrals notes have been refactored with clearer strip selection, standard curves and worked area examples.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/applications-of-integrals/',
+          },
+          endDate: '2027-02-17',
+        },
         {
           id: 'chapter-maths-cnd-2026-12-17',
           content: 'Maths - Continuity and Differentiability has been added with CHSE notes and separate JEE practice.',
