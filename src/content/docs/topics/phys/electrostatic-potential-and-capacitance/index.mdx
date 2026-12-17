@@ -26,7 +26,8 @@ tags:
   - "Capacitor colour code"
 ---
 
-import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import capacitorDielectricSvg from './assets/capacitor-dielectric.svg?raw';
 import potentialVsPositionSvg from './assets/potential-vs-position.svg?raw';
@@ -268,9 +269,9 @@ The CHSE outline names capacitor colour code. Do not apply resistor colour bands
 
 ## Additional entrance-exam extensions
 
-<Aside type="caution">
+<Callout tone="warning" title="Syllabus boundary">
   **Beyond the regular CHSE P2 core:** The following sections cover the potential-gradient relation, detailed conductor-equilibrium/shielding results, partially filled dielectric slabs and generalised potential-energy expressions. Retain them as entrance-exam or supplementary reference material; do not treat them as additional CHSE P2 requirements. The JEE Advanced 2026 syllabus remains a reference until the 2027 syllabus is published.
-</Aside>
+</Callout>
 
 ### Electric field and potential gradient
 

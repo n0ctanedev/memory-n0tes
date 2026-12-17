@@ -26,7 +26,8 @@ tags:
 
 ---
 
-import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import idealVapourPressureCompositionSvg from './assets/ideal-vapour-pressure-composition.svg?raw';
 import vapourPressureDeviationsSvg from './assets/vapour-pressure-deviations.svg?raw';
@@ -467,9 +468,9 @@ For these electrolytes, $i$ approaches the complete-dissociation value as the so
 
 ## Entrance and textbook extensions
 
-<Aside type="caution">
+<Callout tone="warning" title="Syllabus boundary">
   **Outside CHSE Odisha Board syllabus:** The following content is retained for the named entrance sessions or wider NCERT textbook practice. Use the exact session label beside each section. The regular subject-specific CHSE Class XII syllabus is the authority for Board scope.
-</Aside>
+</Callout>
 
 ### JEE Main 2027 and NEET UG 2026 — ideal and non-ideal solutions
 

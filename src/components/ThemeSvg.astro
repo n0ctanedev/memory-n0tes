@@ -35,3 +35,21 @@ const themedSvg = source
 ---
 
 <div class="theme-adaptive-svg" set:html={themedSvg} />
+
+<style>
+.theme-adaptive-svg {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+.theme-adaptive-svg :global(svg) {
+  display: block;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: min(70vh, 760px);
+  object-fit: contain;
+}
+</style>

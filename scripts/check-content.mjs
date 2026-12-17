@@ -162,10 +162,8 @@ async function checkFormulaSheet(file, label) {
     spans.push(tex);
     return "";
   });
-  // Root Formula Sheets are navigation indexes: they register verified chapter sheets
-  // and intentionally contain no duplicate formula catalogue of their own.
-  const rootIndex = label.split("/").length === 2;
-  if (!spans.length && !rootIndex) errors.push(label + ": formula sheet contains no KaTeX formulae");
+  // Root subject Formula Sheets now contain compact formula catalogues rather than link-only indexes.
+  if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
 
   // Newly migrated sheets mark their final display-result blocks. Legacy sheets
   // retain the previous all-boxed convention until refactored individually.
@@ -227,7 +225,7 @@ async function checkPage(file, subject, chapter, name) {
   const data = await readFile(file, "utf8");
   pageCount++;
   checkFrontmatter(data, label);
-  if (["index.md", "index.mdx", "formula-sheet.md", "rule-sheet.md"].includes(name)) {
+  if (["index.md", "index.mdx", "formula-sheet.md", "formula-sheet.mdx", "rule-sheet.md"].includes(name)) {
     checkInternalSearchTags(data, label);
   }
   if (subject === "maths" && ["integrals", "applications-of-derivatives", "vector-algebra", "probability"].includes(chapter) && name === "index.mdx") {
@@ -241,7 +239,7 @@ async function checkPage(file, subject, chapter, name) {
     checkEntrancePage(data, label);
   }
   if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, 30);
-  if (name === "formula-sheet.md") await checkFormulaSheet(file, label);
+  if (["formula-sheet.md", "formula-sheet.mdx"].includes(name)) await checkFormulaSheet(file, label);
 }
 
 for (const subjectEntry of await readDir(root)) {
@@ -268,6 +266,7 @@ for (const subjectEntry of await readDir(root)) {
     const chapterDir = new URL(chapter + "/", subjectDir);
     const chapterFiles = await readDir(chapterDir);
     const names = chapterFiles.filter(item => item.isFile()).map(item => item.name);
+    if (names.includes("formula-sheet.md") && names.includes("formula-sheet.mdx")) errors.push(subject + "/" + chapter + ": duplicate formula-sheet.md and formula-sheet.mdx; keep only one");
     if (names.includes("boards-questions.md") && names.includes("boards-questions.mdx")) {
       errors.push(subject + "/" + chapter + ": duplicate boards-questions.md and boards-questions.mdx; keep only one");
     }
@@ -290,7 +289,7 @@ for (const subjectEntry of await readDir(root)) {
           name === "general-mcq.mdx" || name === "boards-questions.md" || name === "boards-questions.mdx" ||
           name === "derivations.md" || name === "diagrams-and-processes.md" ||
           name === "jee-mains.mdx" || name === "jee-advanced.mdx" ||
-          name === "neet.mdx" || name === "formula-sheet.md" ||
+          name === "neet.mdx" || name === "formula-sheet.md" || name === "formula-sheet.mdx" ||
           name === "rule-sheet.md" || name === "resources.md") {
         await checkPage(new URL(name, chapterDir), subject, chapter, name);
       }

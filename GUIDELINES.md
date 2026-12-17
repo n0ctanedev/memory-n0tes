@@ -2,9 +2,9 @@
 
 These documents define the source, structure, writing and validation rules for all study content.
 
-**Mandatory syllabus gate:** before creating or modifying any academic content, consult the relevant chapter in root `SYLLABUS.md`. For Notes, Formula Sheets, question banks and existing-content refactors, classify CHSE Board scope separately from JEE/NEET scope; keep verified entrance-only additions at the end under the warning callout. Never infer syllabus inclusion from memory.
+**Mandatory syllabus gate:** before creating or modifying any academic content, consult the relevant chapter in the matching subject-root `syllabus.md`. For Notes, Formula Sheets, question banks and existing-content refactors, classify CHSE Board scope separately from JEE/NEET scope; keep verified entrance-only additions at the end under the warning callout. Never infer syllabus inclusion from memory.
 
-Read this index and the relevant topic-specific guidelines before editing a chapter. Before creating or changing any academic content, consult the matching chapter entry in the root-level [SYLLABUS.md](SYLLABUS.md); the syllabus is authoritative for CHSE, JEE and NEET scope.
+Read this index and the relevant topic-specific guidelines before editing a chapter. Before creating or changing any academic content, consult the matching chapter entry in the subject-root `src/content/docs/topics/<subject>/syllabus.md`; the subject-root syllabus is authoritative for that subject's CHSE, JEE and NEET chapter scope; root `SYLLABUS.md` contains shared sources, sessions and examination weightage.
 
 ## Guideline index
 
@@ -17,6 +17,16 @@ Read this index and the relevant topic-specific guidelines before editing a chap
 7. [Validation and pull requests](guidelines/07-validation-and-release.md)
 
 Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](SOURCE-DISCLOSURE.md).
+
+## Mandatory presentation, diagrams and reference rules
+
+- **Subject syllabus ownership:** each subject MUST keep its detailed syllabus at `src/content/docs/topics/<subject>/syllabus.md`. Root `SYLLABUS.md` is only the shared index/source register/session/official weightage reference. Every chapter edit must read the relevant subject syllabus first; the root file alone is not a substitute.
+- **Subject overview cards:** every subject `index.mdx` MUST use Starlight-N0ct `DocGrid` and `DocCard` components to surface the subject syllabus, its subject Formula Sheet (where it exists), and only actually published chapters.
+- **N0ctane component policy:** use components exported by `@n0ctanedev/starlight-n0ct` for documentation UI. Use `Callout` for notes, tips, syllabus warnings and cautions; `DocGrid`/`DocCard` for overview/navigation cards; `Steps` for procedures where sequence matters. Do not introduce native `<Aside>` or Starlight `:::note`/`:::caution` callouts in new or refactored pages. Example import: `import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';`. Use semantic `tone="note|tip|warning|danger|info"`.
+- **Diagram screen-fit — strict:** every image/diagram MUST fit the available content width and remain fully visible without horizontal scrolling. Preserve aspect ratio, use `max-width: 100%`, and constrain tall diagrams to a sensible viewport height (normally `max-height: min(70vh, 760px)`). Remove “swipe/scroll to read the diagram” hints. If screen-fit scaling makes labels unreadable, choose a better source or split the diagram rather than forcing overflow.
+- **Biology diagram accuracy — strict:** prefer established, scientifically accurate, pre-made diagrams (SVG preferred; clear PNG is acceptable) from NCERT, official, scientific or traceable educational sources. Verify anatomy/processes and labels against NCERT and the subject syllabus before embedding. Prefer a faithful existing diagram over hand-drawn approximations. Do not create improvised anatomical artwork. Include meaningful alt text, source attribution/provenance and screen-fit styling.
+- **Subject Formula Sheets:** each existing subject-root Formula Sheet MUST contain a compact, readable catalogue of the actual formulas from all chapter-level sheets currently available for that subject. It is not merely an index or hyperlink list. Compress related results while preserving conditions, notation and CHSE vs entrance scope; do not reproduce derivations or long explanations. Link each full detailed chapter Formula Sheet next to its compact summary. Keep every reference formula individually boxed in KaTeX.
+- **Video sources:** do not treat NextToppers as the sole PCM provider. Search both approved NextToppers and official PW channels, including verified PW branch channels. Biology MUST prioritise PW channels and verified PW teacher channels. Apply the channel/teacher verification rules in `guidelines/05-revision-videos.md`.
 
 ## Non-negotiable rules
 
