@@ -23,17 +23,17 @@ The Board page now contains **16 distinct questions**, one for every subpart in 
 | Elements locator | Board page | Distinct question |
 |---|---:|---|
 | Q1(i) | Q01 | Exponential curve, x from 2 to 4 |
-| Q1(ii) | Q02 | Area under \(y=x^2\) |
-| Q1(iii) | Q03 | Area under \(xy=a^2\), vertical strips |
-| Q1(iv) | Q04 | Area under \(y=\sin x\) |
-| Q2(i) | Q05 | \(y=e^x\), horizontal limits 2 and 3 |
-| Q2(ii) | Q06 | \(y^2=x\), horizontal strips |
-| Q2(iii) | Q07 | \(xy=a^2\), horizontal strips |
-| Q2(iv) | Q08 | \(y^2=x^3\), first-quadrant region |
+| Q1(ii) | Q02 | Area under $y=x^2$ |
+| Q1(iii) | Q03 | Area under $xy=a^2$, vertical strips |
+| Q1(iv) | Q04 | Area under $y=\sin x$ |
+| Q2(i) | Q05 | $y=e^x$, horizontal limits 2 and 3 |
+| Q2(ii) | Q06 | $y^2=x$, horizontal strips |
+| Q2(iii) | Q07 | $xy=a^2$, horizontal strips |
+| Q2(iv) | Q08 | $y^2=x^3$, first-quadrant region |
 | Q3(i) | Q09 | Full ellipse |
-| Q3(ii) | Q10 | Circle \(x^2+y^2=2ax\) |
-| Q3(iii) | Q11 | Parabolic segment cut by \(x=3\) |
-| Q3(iv) | Q12 | \(y^2=x^3\) segment cut by \(x=2\) |
+| Q3(ii) | Q10 | Circle $x^2+y^2=2ax$ |
+| Q3(iii) | Q11 | Parabolic segment cut by $x=3$ |
+| Q3(iv) | Q12 | $y^2=x^3$ segment cut by $x=2$ |
 | Q4(i) | Q13 | Circle divided by a line |
 | Q4(ii) | Q14 | Region between cosine and sine |
 | Q4(iii) | Q15 | Region between two parabolas |
