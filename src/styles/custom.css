@@ -28,22 +28,5 @@
   gap: 0.5rem;
 }
 
-/* Inline SVGs inherit the active Starlight-N0ct palette and appearance. */
-.theme-adaptive-svg {
-  width: 100%;
-  margin-block: 1rem;
-  overflow-x: auto;
-}
-.theme-adaptive-svg > svg {
-  display: block;
-  width: 100%;
-  min-width: 960px;
-  max-width: none;
-  height: auto;
-}
-.diagram-scroll-hint {
-  display: block;
-  margin: -0.5rem 0 1rem;
-  color: var(--sl-color-gray-3);
-  font-size: 0.8rem;
-}
+/* ThemeSvg.astro owns SVG sizing. Do not set an intrinsic minimum width here:
+   that would override its viewport-aware max-width/max-height and force scroll. */
