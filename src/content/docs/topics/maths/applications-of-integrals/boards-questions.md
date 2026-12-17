@@ -293,8 +293,10 @@ $
 Subtracting from the full circle:
 
 $
-A_{\text{major}}=4\pi-A_{\text{minor}}
-=\frac{8\pi}{3}+\sqrt3.
+\begin{aligned}
+A_{\text{major}}&=4\pi-A_{\text{minor}}\\
+&=\frac{8\pi}{3}+\sqrt3.
+\end{aligned}
 $
 
 ### Q14 — Sine and cosine
@@ -326,9 +328,10 @@ Find the area enclosed by $y^2=4ax$ and $x^2=4ay$, for $a>0$.
 The curves intersect at $(0,0)$ and $(4a,4a)$. In the first quadrant:
 
 $
-y_{\text{upper}}=2\sqrt{ax},
-\qquad
-y_{\text{lower}}=\frac{x^2}{4a}.
+\begin{aligned}
+y_{\text{upper}}&=2\sqrt{ax},\\
+y_{\text{lower}}&=\frac{x^2}{4a}.
+\end{aligned}
 $
 
 Hence:
