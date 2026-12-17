@@ -5,13 +5,15 @@
 Before a PR, confirm:
 
 - Only the requested chapter was edited, except for necessary shared infrastructure/sidebar registration.
-- Academic source and applicable syllabus were followed.
+- Academic source and exact `topics/<subject>/syllabus.md` were followed; root `SYLLABUS.md` was used for shared session/source/weightage context.
 - Every mathematical expression uses valid single-dollar KaTeX delimiters; no raw TeX commands remain outside math.
 - Chemical species/reactions use mhchem inside KaTeX.
 - Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed. Each boxed display result is preceded by `<!-- formula-result -->`, and the validator checks each marked result rather than every mathematical expression.
 - Distinct formula variants/cases are separated by blank lines and are not crammed into one dense display.
 - Derivations show reproducible steps and assumptions.
-- Diagrams are accurate, labelled, legible, use meaningful alt text and are stored in the chapter's assets/ directory when external SVG assets are used.
+- Diagrams are scientifically/academically accurate, labelled, legible, use meaningful alt text and have visible source attribution/provenance. Premade Biology diagrams are preferred; a clear PNG is allowed. Do not use hand-drawn anatomical approximations.
+- Every diagram/image is screen-fit at common viewport sizes, preserves aspect ratio, remains within content width and ordinarily fits within 70vh without horizontal scrolling. If labels are unreadable when scaled, split or replace the source.
+- Subject overview pages use Starlight-N0ct DocGrid/DocCard; all cautions and syllabus warnings use N0ctane Callout rather than native Aside/Markdown callout syntax.
 - JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
 - Each chapter has a distinct required rapid chapter recap under 30 minutes and a distinct required 60–90-minute full chapter one-shot. Optional slots are a focused 15–20-minute subtopic recap and a 120–150-minute extended one-shot. The actual runtime is shown on the right of each tab label in minutes. Missing required slots are reported as outstanding; duration bands and the source/teacher whitelist are never relaxed.
 - Video titles, channels, teachers, language, accessibility and chapter scope are verified. Any unavailable duration tier or curriculum mismatch is disclosed, not hidden.
@@ -29,6 +31,9 @@ Before a PR, confirm:
 - General MCQ and entrance pages use native Quiz components without parallel quiz UI.
 - No duplicate variants, fabricated provenance, unsupported filler, empty sections or placeholder files were added.
 - Every internal link, sidebar entry, image reference and video embed resolves.
+- All four subject roots have their own `syllabus.md`; root `SYLLABUS.md` remains the shared source/session/weightage index.
+- Maths/Physics/Chemistry root Formula Sheets contain actual compacted formulas from every currently available chapter sheet plus links to detailed references; they are not link-only indexes.
+- PCM video choices were searched across both approved Next Toppers and PW networks; Biology choices prioritise PW and verified PW branches.
 - Subject/chapter indexes, overview/notes pages and formula/rule sheets each have a focused, unique `tags` array of no more than 20 entries.
 - Search tags identify individual heading concepts, named laws, formulas, reactions, definitions and methods; separate items are not combined into broad multi-topic tags.
 - `integrations.tags.show` is false so internal search tags are not displayed as page chips.

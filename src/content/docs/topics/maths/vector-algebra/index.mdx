@@ -27,7 +27,8 @@ tags:
   - "Parallelepiped volume"
 ---
 
-import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import vectorParallelogramSvg from './assets/vector-parallelogram.svg?raw';
 import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
@@ -53,6 +54,21 @@ import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
       </div>
       <small>Next Toppers - 12th Science · Kuldeep Sir · Published: not listed</small>
     </TabItem>
+    <TabItem label="Chapter One-Shot · 76 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/UVF8Kw5J1Jw"
+          title="Vector Algebra in 76 Minutes — Class 12th Maths, Mind Map Series"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>NCERT Wallah · Educator not listed · Published: 2 December 2024</small>
+    </TabItem>
     <TabItem label="Extended Chapter One-Shot · 143 min">
       <div class="not-content">
         <iframe
@@ -71,7 +87,7 @@ import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
   </Tabs>
 </div>
 
-**Chapter One-Shot · 60–90 min:** Not yet sourced. The 143-minute full chapter session remains in the optional Extended Chapter One-Shot slot.
+
 
 ## Chapter map
 
@@ -437,9 +453,9 @@ Use this as a final 5–10-minute scan after you have practised the methods. It 
 
 ## Elements and JEE Advanced 2026 reference extension
 
-<Aside type="caution">
+<Callout tone="warning" title="Syllabus boundary">
   **Outside CHSE Odisha Board and JEE Main 2027 core:** The following triple-product material is retained for Elements textbook practice and JEE Advanced preparation. It is explicitly listed in the published JEE Advanced 2026 syllabus; the 2027 syllabus was pending at the audit date.
-</Aside>
+</Callout>
 
 
 The scalar and vector triple products and their geometrical interpretations are explicitly included in the published JEE Advanced 2026 syllabus. They are not in the CHSE M9 core list or JEE Main 2027 Unit 12. The JEE Advanced 2027 syllabus was still pending at the audit date, so this remains a 2026 reference—not a claim about the 2027 paper.

@@ -26,9 +26,6 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import maleReproductiveSystem from './assets/male-reproductive-system.svg?raw';
-import femaleReproductiveSystem from './assets/female-reproductive-system.svg?raw';
 
 <div class="revision-video-tabs">
   <Tabs syncKey="biology-human-reproduction-revision">
@@ -83,9 +80,10 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 
 ## Male reproductive system
 
-<ThemeSvg svg={maleReproductiveSystem} />
-
-<small class="diagram-scroll-hint">Swipe horizontally on narrow screens to read every label.</small>
+<figure class="anatomy-figure">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Human_male_reproductive_system_en.svg" alt="Scientific labelled schematic of the human male reproductive system, including testis, epididymis, vas deferens, seminal vesicle, prostate, urethra and penis." loading="lazy" />
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Human_male_reproductive_system_en.svg">Wikimedia Commons — Human male reproductive system en.svg</a> · Wumingbai · CC BY-SA 4.0.</figcaption>
+</figure>
 
 ### Main components
 
@@ -132,9 +130,10 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 
 ## Female reproductive system
 
-<ThemeSvg svg={femaleReproductiveSystem} />
-
-<small class="diagram-scroll-hint">Swipe horizontally on narrow screens to read every label.</small>
+<figure class="anatomy-figure">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Scheme_female_reproductive_system-en.svg" alt="Scientific labelled schematic of the human female reproductive system, showing the ovaries, uterine tubes, uterus, cervix and vagina." loading="lazy" />
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Scheme_female_reproductive_system-en.svg">Wikimedia Commons — Scheme female reproductive system-en.svg</a> · CDC source illustration, vectorised by Mysid · Public domain.</figcaption>
+</figure>
 
 ### Main components
 

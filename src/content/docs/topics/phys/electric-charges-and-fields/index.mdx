@@ -26,7 +26,8 @@ tags:
   - "Spherical shell"
 ---
 
-import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import fieldLinesSvg from './assets/field-lines.svg?raw';
 import gaussianSurfacesSvg from './assets/gaussian-surfaces.svg?raw';
@@ -325,9 +326,9 @@ Outside, the field is the same as that of a point charge $Q$ at the centre. Insi
 
 ## Additional NCERT textbook context
 
-<Aside type="caution">
+<Callout tone="warning" title="Syllabus boundary">
   **Outside the listed CHSE P1 scope:** The following wider textbook explanations are supplementary context and are not being presented as separately prescribed CHSE P1 topics.
-</Aside>
+</Callout>
 
 These are useful foundations from the wider textbook treatment, but are not listed as separate CHSE P1 subtopics in the regular subject-specific syllabus.
 

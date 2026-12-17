@@ -14,7 +14,7 @@ Keep the existing overview's content structure and presentation. The extension c
 
 ## CHSE scope and JEE/NEET-only extensions
 
-Before creating or refactoring Notes or a Formula Sheet, consult the matching subject/chapter entry in the root-level `SYLLABUS.md`.
+Before creating or refactoring Notes or a Formula Sheet, consult the matching subject/chapter entry in the matching subject-root `syllabus.md`.
 
 - Keep all topics prescribed by CHSE Odisha in the normal chapter sequence, even when they are also relevant to JEE or NEET.
 - Move only verified JEE/NEET-only topics, methods, derivations and formulas outside the CHSE scope into a separate final section at the very end of the Notes page or Formula Sheet.
@@ -84,10 +84,12 @@ Create derivations.md when the chapter contains meaningful derivations, proofs o
 
 Use diagrams-and-processes.md for useful biological diagrams, structures, pathways, cycles and ordered processes.
 
-- Use clear NCERT-style diagrams where appropriate; a diagram is not compulsory for every subsection.
-- Include accurate labels, orientation, hierarchy, arrows and a short text explanation.
-- Prefer clean original SVGs or clear, source-faithful, attributed assets over blurry screenshots. When the maintainer specifies a supplied visual/source, use it as directed and preserve its identity and provenance; do not substitute it because of an independent copyright or licensing assessment.
-- Store each asset in the chapter's assets/ directory and provide meaningful alt text.
+- Use a pre-made, scientifically accurate NCERT/official/scientific diagram whenever one exists and matches the concept. SVG is preferred; a clear PNG is explicitly allowed when it is more accurate/readable or is the source's native format.
+- Verify anatomy, orientation, structures, labels, arrow directions, hierarchies and process order against NCERT and the subject syllabus before embedding. Prefer an established, traceable scientific illustration over improvised artwork.
+- Never publish hand-drawn anatomical approximations or decorative pseudo-diagrams. Create a new Biology SVG only when a suitable accurate source cannot be found, and only after checking the biological content.
+- Preserve source identity and attribution, exact direct source link, author/provider and licence/public-domain status where listed. Follow the maintainer-directed source authority rule for maintainer-supplied sources.
+- Store downloaded assets in the chapter's `assets/` directory; externally hosted sourced diagrams may be embedded directly if stable and accessible. Always add meaningful alt text and a short source credit.
+- **Screen-fit is mandatory:** images must use `max-width: 100%`, `height: auto`, preserve aspect ratio and ordinarily `max-height: min(70vh, 760px)`. Do not require horizontal scrolling to view a normal diagram. If content cannot remain legible at screen-fit size, use a more concise diagram or split it into separate figures.
 - Never create a derivations page for Biology.
 
 ## Theme-adaptive custom SVG diagrams
@@ -125,12 +127,27 @@ Use resources.md for a small, curated set of useful external references: textboo
 
 ## Chapter diagrams and theme-aware assets
 
-- Keep chapter illustrations and graphs as SVG files in the chapter's `assets/` directory. Do not add PNG, JPEG, WebP or other raster figures to subject content.
-- In MDX pages, import each diagram as a raw string (for example, `import diagram from './assets/diagram.svg?raw';`) and render it with `<ThemeSvg svg={diagram} />`.
-- Do not use Markdown image syntax or `<img src={...}>` for chapter SVGs. Those create a separate image document, so the page's selected `--n0ct-*` palette variables cannot flow into the SVG.
-- Use the `--n0ct-*` palette tokens for SVG fills, strokes and text. Avoid hard-coded theme colors. Give every SVG an accessible `<title>`, `<desc>` and `aria-labelledby`; keep IDs unique within the source and every fragment reference valid. `ThemeSvg` namespaces IDs when it inlines the SVG.
+- Use custom palette-aware SVGs for original STEM schematics and graphs where theme adaptation adds value. Do not force sourced educational diagrams into hand-built ThemeSvg assets.
+- Premade, scientifically accurate sourced diagrams may be SVG or PNG and may be embedded with an image element/Markdown where that best preserves the source. Include alt text and visible attribution.
+- For custom SVGs, prefer chapter-local assets and import them as raw strings through `ThemeSvg`; use the `--n0ct-*` palette tokens, include accessible `<title>`, `<desc>` and `aria-labelledby`, and keep IDs and fragment references valid.
+- All custom and sourced SVG/image renderings must be screen-fit: `max-width: 100%`, preserved aspect ratio and normally `max-height: min(70vh, 760px)`. Never require horizontal scrolling just to inspect the whole illustration.
 - Public PWA PNG icons are a deliberate compatibility exception; they are app-install/notification assets, not chapter illustrations.
 
 ## Incremental root Formula Sheet synchronization
 
 Whenever a chapter Formula Sheet is created or materially updated, update the matching subject-level root Formula Sheet index in the same change. Add an entry only after the chapter sheet has passed its syllabus/source and rendering checks; never pre-populate links for chapters that have not yet been generated and verified. The root index must list all and only the currently available, validated chapter sheets. This is an incremental update rule, not a bulk placeholder-generation task.
+
+
+## Starlight-N0ct documentation components — mandatory
+
+- Use `@n0ctanedev/starlight-n0ct/components/docs/Callout.astro` for notes, tips, cautions and syllabus boundaries. Use `tone="warning"` for CHSE-vs-entrance syllabus warnings, `tone="note"` for ordinary notes and `tone="tip"` for useful study cues. Do not use native Starlight `<Aside>` or `:::note`/`:::caution` when a N0ctane Callout can express the same information.
+- Use `DocGrid` and `DocCard` from `@n0ctanedev/starlight-n0ct/components/docs/` for subject overview/navigation cards. Show the syllabus and subject Formula Sheet alongside actually published chapters.
+- Use `Steps` for ordered multi-step procedures where it improves scanability; do not wrap ordinary short lists needlessly.
+- Keep components in MDX pages and import them from documented package paths. Example:
+
+```mdx
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  This is additional JEE/NEET preparation, not CHSE Board core.
+</Callout>
+```

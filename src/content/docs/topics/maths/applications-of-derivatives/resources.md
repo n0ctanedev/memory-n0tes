@@ -102,3 +102,8 @@ The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) contains 
 ## Source and reproduction note
 
 Student-facing labels stay compact (year/paper/shift, **Probable**, **Adapted PYQ** or **Original practice — not a PYQ**). Detailed source locators and verification notes live here. Repository-wide publisher/educator acknowledgements are maintained in root SOURCE-DISCLOSURE.md. Acknowledgement does not grant reproduction rights; reproduce third-party question wording or artwork only when reuse is permitted. The original practice questions and diagrams in this bank are independently authored.
+
+
+### PW supplementary search result
+
+- [Application of Derivatives in 92 Minutes | Class 12th Maths | Mind Map Series](https://www.youtube.com/watch?v=PAONXliaxag) — verified NCERT Wallah/PW channel, published 11 November 2024. Its complete topic timeline reaches 1:31:11 (approximately 92 minutes), so it exceeds the strict 60–90-minute one-shot maximum and is documented as a supplementary alternative, not a filled mandatory slot. Educator is not listed in the video metadata.

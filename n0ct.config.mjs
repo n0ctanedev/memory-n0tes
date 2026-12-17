@@ -65,6 +65,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
   /** @type {SidebarItem[]} */
   const items = [];
   if (hasDoc(slug, 'index')) items.push({ slug: 'topics/' + slug, label: 'Overview' });
+  if (hasDoc(slug, 'syllabus')) items.push({ slug: 'topics/' + slug + '/syllabus', label: 'Syllabus' });
   if (formulaSheet && hasDoc(slug, 'formula-sheet')) {
     items.push({ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' });
   }

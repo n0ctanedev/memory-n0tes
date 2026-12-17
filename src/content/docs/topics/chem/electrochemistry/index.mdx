@@ -27,7 +27,8 @@ tags:
   - "Fuel cells"
 ---
 
-import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import galvanicCellSvg from './assets/galvanic-cell.svg?raw';
 import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
@@ -38,10 +39,30 @@ import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
 
 ## Revision-video availability
 
-- **Quick Revision (under 30 min):** No compliant complete-chapter recap found. The approved Next Toppers / Tapur Ma'am rapid revision is 33:01, exceeding the strict limit.
-- **Chapter One-Shot (60–90 min):** No compliant session found. The approved Next Toppers / Tapur Ma'am full-chapter session is 2:34:36.
+- **Quick Revision (under 30 min):** No compliant complete-chapter recap found. The Next Toppers / Tapur Ma'am rapid revision is 33:01, beyond the strict limit.
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="electrochemistry-revision-video">
+    <TabItem label="Chapter One-Shot · 60 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/wuU2bZQVZNQ"
+          title="Electrochemistry in 60 Minutes — Class 12 Chemistry, NCERT Wallah Mind Map Series"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>PW · NCERT Wallah · Educator not listed · Published: 23 October 2024</small>
+    </TabItem>
+  </Tabs>
+</div>
+
 - **Focused Revision (15–20 min, optional):** No verified approved-channel subtopic recap in this exact range was selected.
-- **Extended Chapter One-Shot (120–150 min, optional):** No compliant session found. The same Next Toppers full session is 154:36, exceeding the maximum by 4:36.
+- **Extended Chapter One-Shot (120–150 min, optional):** No compliant session found; the available Next Toppers full-chapter session is 154:36 and exceeds the maximum by 4:36.
 
 ## Syllabus and exam-scope checkpoint
 
@@ -400,9 +421,9 @@ Dry cell, lead accumulator, fuel cells and corrosion are Board-syllabus topics, 
 
 ## Entrance extensions
 
-<Aside type="caution">
+<Callout tone="warning" title="Syllabus boundary">
   **Outside CHSE Odisha Board syllabus:** The following content is retained for the named entrance examinations or as clearly identified supplementary reading. It is not part of the CHSE Class XII Unit II Board core.
-</Aside>
+</Callout>
 
 ### JEE Main 2027 / NEET UG 2026 — equilibrium constant from standard cell potential
 

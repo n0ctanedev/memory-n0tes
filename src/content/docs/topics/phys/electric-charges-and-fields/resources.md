@@ -151,3 +151,8 @@ The selected diagram-dependent records were reviewed at source: the 2008 conduct
 - No video from the approved source/teacher whitelist was verified in the 120–150-minute range. The previous 142-minute Rakshak Sir Science candidate was removed because that channel is outside the project's approved source list; it is not counted as an eligible revision resource.
 
 The Next Toppers videos are CBSE/NCERT-labelled resources; their concept overlap does not change the CHSE syllabus boundary stated in the overview. The CHSE syllabus remains the authority for Board content.
+
+
+### PW supplementary search result
+
+- [ELECTRIC CHARGES AND FIELDS in 30 Minutes | Full Chapter Revision](https://www.youtube.com/watch?v=fLH7G4S-zZ8) — Competition Wallah, verified PW branch channel, published 20 November 2023. The complete timestamp record reaches 30:12, so it exceeds the strict under-30-minute quick-revision maximum by 12 seconds; it is recorded as a supplementary near-limit option and is not used to fill the required slot. Educator is not listed in the video metadata.

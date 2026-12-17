@@ -6,7 +6,7 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 
 ### Mandatory syllabus preflight — repeat for every type of academic edit
 
-Open the chapter entry in root `SYLLABUS.md` before drafting or editing. Record the applicable syllabus session and use this checklist:
+Open the chapter entry in the matching subject-root `syllabus.md` before drafting or editing. Record the applicable syllabus session and use this checklist:
 
 | Work type | Required scope check before editing |
 |---|---|
@@ -15,10 +15,10 @@ Open the chapter entry in root `SYLLABUS.md` before drafting or editing. Record 
 | Question bank | Verify the selected exam/session and topic inclusion; keep entrance-only material out of Board scope. Boards Questions use 2/3/5-mark written-response questions with worked answers in Markdown; native Quiz is reserved for General MCQ and entrance banks. Maths Board items must be direct questions from the accepted Elements 2017 edition only. |
 | Existing-content refactor | Audit every section/question/formula against the chapter entry first; retain and relocate useful entrance material, repair omissions and remove only genuinely out-of-scope/incorrect content. |
 
-For an uncertain topic, inspect the cited official syllabus document. Record the ambiguity and avoid placing it in the CHSE core until resolved. Update `SYLLABUS.md` and affected content together when an official session document changes.
+For an uncertain topic, inspect the cited official syllabus document. Record the ambiguity and avoid placing it in the CHSE core until resolved. Update the relevant subject-root `syllabus.md`, root `SYLLABUS.md` shared source/session register when required, and affected content together when an official session document changes.
 
 - Identify the exact subject and requested scope.
-- Before any academic drafting or refactoring, read the matching chapter entry in the root-level `SYLLABUS.md`; classify CHSE Board content separately from JEE/NEET-only extensions.
+- Before any academic drafting or refactoring, read the matching chapter entry in the relevant subject-root `syllabus.md`; classify CHSE Board content separately from JEE/NEET-only extensions.
 - Default to one chapter at a time. If the maintainer explicitly requests a subject-level sweep, work across the specified existing chapters in that subject only; do not cross into another subject or generate new chapters/filler.
 - Decide whether derivations/diagrams, a formula sheet and a rule sheet are appropriate from the curriculum and topic.
 - If optional-page usefulness cannot be determined confidently, ask the maintainer which optional pages to include. Do not assume.
@@ -41,7 +41,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
 - Place the verified revision-video tabs at the top. The required rapid recap (<30 min) and full one-shot (60–90 min) are separate resources; optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show each actual runtime right-aligned in minutes. Record missing mandatory videos as outstanding gaps.
-- Curate notes from the correct subject source and the chapter's `SYLLABUS.md` entry. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required warning callout.
+- Curate notes from the correct subject source and the chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required N0ctane `Callout` warning component.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
 - In Maths chapter overviews, box reusable reference formulas, identities, standard forms and test criteria; keep worked-example calculations and their final answers unboxed. Put every reference formula in its own display block and add `{/* reference-formula */}` before each boxed block in migrated notes pages.
@@ -99,3 +99,13 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 ## 9. Final audit, publication and PR
 
 Check source alignment, syllabus coverage, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Before publishing a new chapter or a substantial chapter update, add its chapter-only announcement and verify the PWA notification manifest according to [Publication and notification channels](07-validation-and-release.md#publication-and-notification-channels). Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, notification changes, verification gaps and actual check results. Never merge unless the maintainer asks.
+
+
+## 7. Presentation and visual preflight — mandatory
+
+- Subject overview pages must be `index.mdx` and use N0ctane `DocGrid` + `DocCard` cards for the subject syllabus, subject Formula Sheet (when present), and only existing published chapters.
+- Use N0ctane `Callout` for notes, tips and syllabus-boundary warnings; do not use native `<Aside>` or `:::caution` in a page being refactored.
+- Inspect every diagram visually. It must be accurate, correctly labelled, attributable when sourced, responsive and fully screen-fit without horizontal scrolling.
+- Biology uses pre-made scientifically accurate source diagrams first; PNG is allowed. Do not create hand-drawn approximations of anatomical structures. Verify source diagram details against NCERT.
+- `ThemeSvg` custom SVGs must remain inside content width and normally below `70vh`; keep labels legible. Split an image rather than forcing scroll or unreadable scaling.
+- Each existing subject Formula Sheet contains actual compressed formulas from every detailed chapter Formula Sheet available under that subject, and links each detailed sheet. Do not leave it as a hyperlink index.

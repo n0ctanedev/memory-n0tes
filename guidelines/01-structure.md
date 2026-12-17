@@ -4,7 +4,12 @@
 
 Study content lives under src/content/docs/topics/<subject>/.
 
-Subject identifiers are maths, phys, chem and biology. A subject-level index is topics/<subject>/index.md. It must list only chapters that are actually published; do not list the full syllabus as if all chapters are ready.
+Subject identifiers are maths, phys, chem and biology. Every subject MUST contain:
+- `topics/<subject>/index.mdx`: subject overview using Starlight-N0ct `DocGrid` and `DocCard` components. Show the subject syllabus, available subject Formula Sheet (if one exists), and only published chapter cards.
+- `topics/<subject>/syllabus.md`: authoritative detailed chapter and subtopic map for that subject. This is the mandatory syllabus gate for every chapter edit.
+- `topics/<subject>/formula-sheet.md`: compact subject-wide formula catalogue for subjects with existing chapter formula sheets.
+
+The root `SYLLABUS.md` is the central index, shared source/session register and official examination-weightage reference; it is not the detailed subject syllabus.
 
 ## Chapter files
 
@@ -55,3 +60,10 @@ src/content/docs/topics/<subject>/<chapter>/assets/
 ~~~
 
 Use descriptive filenames and meaningful alt text. Keep each asset beside the chapter that uses it, avoid duplicate downloads, and reference it with a relative path. Do not scatter chapter assets in the repository root or public folder.
+
+
+## Required subject-root pages
+
+- `index.mdx` — required overview; use N0ctane `DocGrid` + `DocCard` components and link the subject's syllabus and available formula sheet.
+- `syllabus.md` — required detailed syllabus for each of maths, phys, chem and biology. Preserve official session labels, subject-specific scope, examination mapping, exclusions and overview paths.
+- `formula-sheet.md` — required only where at least one chapter Formula Sheet exists; must contain actual compact subject-wide formulas plus links to the detailed chapter sheets. Do not make it a link-only index. No empty Biology sheet.
