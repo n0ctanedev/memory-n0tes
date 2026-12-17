@@ -13,6 +13,7 @@ tags:
   - "Gauss law"
 ---
 
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 # Physics — Full Subject Formula Sheet
 
 **CHSE Class XII core** from the existing chapter sheets. $oxed{k=\frac{1}{4\pi\varepsilon_0}}$; use SI units unless stated otherwise.
@@ -39,4 +40,18 @@ tags:
 
 [Full Electrostatic Potential and Capacitance formula sheet](/topics/phys/electrostatic-potential-and-capacitance/formula-sheet/)
 
-**Scope note:** Potential gradient, partially filled dielectric slabs and detailed conductor shielding are retained in the entrance/supplementary sections of the detailed sheet, not the CHSE core reference.
+## Supplementary electrostatics formulas
+
+- **Coulomb force in a uniform dielectric:** $oxed{F_K=\frac{F_0}{K}}$.
+- **Conducting surface (vacuum):** $oxed{E=\frac{|\sigma|}{\varepsilon_0}}$.
+- **Potential gradient:** $oxed{E_x=-\frac{dV}{dx}}$.
+- **Uniform spherical shell potential:** $oxed{V(r)=\begin{cases}kQ/R,&r\le R\\kQ/r,&r>R\end{cases}}$.
+- **Isolated conducting sphere:** $oxed{C=4\pi\varepsilon_0R}$.
+- **Partially filled dielectric slab** (slab thickness $t$, plate gap $d$, $0<t<d$): $oxed{C=\frac{\varepsilon_0A}{d-t+t/K}}$.
+- **Electrostatic energy density:** $oxed{u=\frac12\varepsilon E^2}$, where $arepsilon=K\varepsilon_0$ for a linear dielectric.
+
+[Full detailed Electric Charges and Fields formula sheet](/topics/phys/electric-charges-and-fields/formula-sheet/) · [Full detailed Electrostatic Potential and Capacitance formula sheet](/topics/phys/electrostatic-potential-and-capacitance/formula-sheet/)
+
+<Callout tone="warning" title="Scope boundary">
+  Potential gradient, dielectric-layer calculations, conductor surface results and energy density are retained as supplementary/entrance or textbook context unless the applicable CHSE syllabus explicitly prescribes them. The CHSE core list above remains unchanged.
+</Callout>

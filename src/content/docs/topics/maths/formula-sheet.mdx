@@ -16,6 +16,7 @@ tags:
   - "Bayes theorem"
 ---
 
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 # Mathematics — Full Subject Formula Sheet
 
 **CHSE Class XII core** from the existing chapter sheets. Conditions are shown where they affect use; detailed derivations, examples and entrance-only material remain in the linked full sheets.
@@ -60,4 +61,37 @@ tags:
 
 [Full Probability formula sheet](/topics/maths/probability/formula-sheet/)
 
-**Scope note:** Variance, binomial distribution, triple products and other topics explicitly labelled as entrance/Elements extensions remain in the relevant detailed chapter sheets; they are not promoted to CHSE core here.
+## Entrance / Elements extensions — separate from CHSE core
+
+### Integral forms
+
+Let $Q=ax^2+bx+c$, $D=b^2-4ac$, and $a>0$.
+
+- $D<0$: $oxed{\int\frac{dx}{Q}=\frac{2}{\sqrt{-D}}\tan^{-1}\left(\frac{2ax+b}{\sqrt{-D}}\right)+C}$.
+- $D>0$: $oxed{\int\frac{dx}{Q}=\frac{1}{\sqrt D}\ln\left|\frac{2ax+b-\sqrt D}{2ax+b+\sqrt D}\right|+C}$.
+- $D=0$: $oxed{\int\frac{dx}{Q}=-\frac{2}{2ax+b}+C}$.
+- Linear numerator: $oxed{\int\frac{px+q}{Q}\,dx=\frac{p}{2a}\ln|Q|+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{Q}}$.
+- Radical quadratic ($Q>0$): $oxed{\int\frac{dx}{\sqrt Q}=\frac{1}{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}$.
+- $oxed{\int\sqrt Q\,dx=\frac{(2ax+b)\sqrt Q}{4a}+\frac{4ac-b^2}{8a^{3/2}}\ln\left|2ax+b+2\sqrt a\sqrt Q\right|+C}$.
+- $oxed{\int\frac{dx}{\sqrt{x^2+a^2}}=\ln\left|x+\sqrt{x^2+a^2}\right|+C}$; $oxed{\int\frac{dx}{\sqrt{x^2-a^2}}=\ln\left|x+\sqrt{x^2-a^2}\right|+C}$.
+
+[Full detailed Integrals formula sheet](/topics/maths/integrals/formula-sheet/)
+
+### Vector triple products
+
+- Scalar triple product: $oxed{[\vec a,\vec b,\vec c]=\vec a\cdot(\vec b\times\vec c)}$.
+- Coplanarity: $oxed{[\vec a,\vec b,\vec c]=0}$.
+- Volumes: $oxed{V_{\mathrm{parallelepiped}}=|[\vec a,\vec b,\vec c]|}$; $oxed{V_{\mathrm{tetrahedron}}=\frac16|[\vec a,\vec b,\vec c]|}$.
+- BAC–CAB: $oxed{\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)}$.
+
+[Full detailed Vector Algebra formula sheet](/topics/maths/vector-algebra/formula-sheet/)
+
+### Probability extensions
+
+- Addition theorem: $oxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}$; for mutually exclusive events, $oxed{P(A\cup B)=P(A)+P(B)}$.
+- Second moment / variance: $oxed{E(X^2)=\sum_i x_i^2p_i}$; $oxed{\operatorname{Var}(X)=E(X^2)-\mu^2=\sum_i x_i^2p_i-\mu^2}$; $oxed{\sigma=\sqrt{\operatorname{Var}(X)}}$.
+- Binomial ($n$ independent trials, success probability $p$, $q=1-p$): $oxed{P(X=r)=\binom nrp^rq^{n-r}}$; $oxed{E(X)=np}$; $oxed{\operatorname{Var}(X)=npq}$.
+
+<Callout tone="warning" title="Scope boundary">
+  These are textbook or entrance extensions, not the regular CHSE Class XII core. Use the chapter sheet's labels to distinguish Elements practice, JEE Main/Advanced and NEET coverage.
+</Callout>

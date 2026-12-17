@@ -162,8 +162,14 @@ async function checkFormulaSheet(file, label) {
     spans.push(tex);
     return "";
   });
-  // Root subject Formula Sheets now contain compact formula catalogues rather than link-only indexes.
+  // Subject-root Formula Sheets are compact catalogues: require substantial boxed formula
+  // content, but allow unboxed inline conditions/notation alongside those results.
+  const rootIndex = label.split("/").length === 2;
+  const boxedCount = spans.filter(tex => /\\boxed\\s*\\{/.test(tex)).length;
   if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
+  if (rootIndex && boxedCount < 12) {
+    errors.push(label + ": subject Formula Sheet must contain at least 12 boxed formulas, not a link-only index");
+  }
 
   // Newly migrated sheets mark their final display-result blocks. Legacy sheets
   // retain the previous all-boxed convention until refactored individually.
@@ -257,7 +263,9 @@ for (const subjectEntry of await readDir(root)) {
     else await checkPage(new URL(subjectIndex, subjectDir), subject, "", subjectIndex);
   }
 
-  for (const entry of subjectFiles.filter(item => item.isFile() && item.name === "formula-sheet.md")) {
+  const subjectFormulaSheets = subjectFiles.filter(item => item.isFile() && ["formula-sheet.md", "formula-sheet.mdx"].includes(item.name));
+  if (subjectFormulaSheets.length > 1) errors.push(subject + ": duplicate root formula-sheet.md and formula-sheet.mdx; keep only one");
+  for (const entry of subjectFormulaSheets) {
     await checkPage(new URL(entry.name, subjectDir), subject, "", entry.name);
   }
 
