@@ -230,7 +230,7 @@ Chapter-wise entrance PYQ locators are for identity and verification; the studen
 
 **Required — Chapter One-Shot (60–90 min)**
 
-- **Not yet sourced.** [Competition Wallah — “Solutions in 70 minutes”](https://www.youtube.com/watch?v=YEA9y7F59Gk) is an official PW channel candidate with full-chapter topic timestamps ending at 1:15:40, but the educator is not identified in the video information. It is not selected while the approved teacher identity remains unverified.
+- **Selected PW chapter one-shot:** [Competition Wallah — “Solutions in 70 minutes”](https://www.youtube.com/watch?v=YEA9y7F59Gk), an official PW channel/branch upload with topic timestamps covering the full chapter through 1:15:40 (approximately 76 minutes). The educator is not named in the video metadata; the official-channel exception in `guidelines/05-revision-videos.md` applies, and the player credit therefore says `Educator not listed`.
 - [Next Toppers / Tapur Ma'am — full chapter one-shot](https://www.youtube.com/watch?v=wLE1BT_wDo4) is an approved-channel resource but runs 3 h 1 min 54 sec, beyond the 60–90-minute requirement.
 - [NCERT Wallah / Aakash Sir — full chapter one-shot](https://www.youtube.com/watch?v=rAchBEU49SQ) is an approved PW-channel resource, but its full lesson runs to approximately 2 h 57 min 45 sec, also outside the required band.
 
@@ -240,7 +240,7 @@ Chapter-wise entrance PYQ locators are for identity and verification; the studen
 
 **Optional — Extended Chapter One-Shot (120–150 min)**
 
-- No suitable approved full-chapter session in the 120–150-minute range was verified. The approved Tapur Ma'am / Aakash Sir sessions exceed 150 minutes; the approximately 76-minute Competition Wallah candidate fits the required full-one-shot time band but is not used because the educator identity is unverified.
+- No suitable approved full-chapter session in the 120–150-minute extended range was verified. The selected approximately 76-minute Competition Wallah session fills the required 60–90-minute slot and is not counted a second time.
 
 Do not create placeholder players or relax runtime/teacher rules. Recheck official Next Toppers and PW channels for new uploads before filling a missing slot.
 

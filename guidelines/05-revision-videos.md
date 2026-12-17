@@ -56,7 +56,7 @@ Before including a video, verify:
 
 - Exact title and direct YouTube URL/video ID.
 - The channel is one of the approved official channels, or the teacher-owned channel is independently verified.
-- Teacher identity and approved-roster status.
+- If a presenter is named, verify identity and approved-roster status. For videos uploaded directly by an official PW channel/verified PW branch or the official Next Toppers channel, an otherwise verified lesson may be selected when the video metadata does not name its educator; credit it as `Educator not listed` and do not guess the speaker. A named unapproved educator remains ineligible. A personal teacher channel still requires verified ownership and affiliation.
 - Hindi/Hinglish language.
 - Actual runtime, using YouTube metadata or a reliable complete duration record.
 - Chapter coverage against the intended slot.

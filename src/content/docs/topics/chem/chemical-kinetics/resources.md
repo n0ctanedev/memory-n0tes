@@ -34,11 +34,11 @@ sidebar:
 ## Revision-video audit — 14 December 2026
 
 - **Quick Revision (under 30 min): not sourced.** No verified complete-chapter rapid recap under the strict 30-minute maximum was found from the preferred Next Toppers source.
-- **Chapter One-Shot (60–90 min): not sourced.** The Next Toppers / Tapur Ma'am full chapter one-shot is 2:34:52, outside the required range. Its video ID was not independently verified in this audit, so no embed or guessed link is supplied.
+- **Chapter One-Shot (60–90 min) — selected:** [Chemical Kinetics in 62 Minutes | Class 12th Chemistry | Mind Map Series](https://www.youtube.com/watch?v=zCB43wAC-6o) — NCERT Wallah, verified official PW channel; approximately 62 min (the complete topic record reaches 1:02:20); published 30 October 2024. The topic list covers reaction rate, order, rate law, zero/first order, pseudo-first-order and Arrhenius equation. Educator is not listed in the video metadata.
 - **Focused Revision (15–20 min, optional): selected.** [Next Toppers — Collision Theory and Arrhenius Equation in 15 Min](https://www.youtube.com/watch?v=VmZXkdJeq2I), 15:38. This is a focused extension recap, not a complete chapter recap.
 - **Extended Chapter One-Shot (120–150 min, optional): not sourced.** The approved full chapter session is 154:52, 4:52 beyond the maximum.
 
-The former `eEcLOTEH1g4`, `dSkvQBNT9NA` and `WuARVOxfRNQ` embeds were removed because their channel, educator, publication date and/or runtimes were not adequately verified. Do not relax slot limits or insert unverified players to fill gaps.
+The former `eEcLOTEH1g4`, `dSkvQBNT9NA` and `WuARVOxfRNQ` embeds were removed because their channel, educator, publication date and/or runtimes were not adequately verified. The verified PW Mind Map Series session above now fills the one-shot slot; no complete-chapter under-30-minute recap has been selected.
 
 ## Diagrams and source integrity
 

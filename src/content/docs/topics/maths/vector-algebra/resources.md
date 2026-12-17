@@ -58,8 +58,8 @@ The JEE Main bank contains **29 third-party paper records** from 2024–2026: 26
 ## Revision videos
 
 - **Required rapid recap:** [Vectors Class 12 RAPID REVISION](https://www.youtube.com/watch?v=Q31dVHCp404) — Kuldeep Sir, official Next Toppers 12th Science; approximately 18 minutes. Complete compressed chapter recap. Publication date: not listed.
-- **Required full one-shot (60–90 min):** not yet sourced. No verified video in this runtime band by the currently approved Mathematics teachers/channels was identified for this release.
+- **Required full one-shot (60–90 min) — selected:** [Vector Algebra in 76 Minutes | Class 12th Maths | Mind Map Series](https://www.youtube.com/watch?v=UVF8Kw5J1Jw) — verified NCERT Wallah/PW channel; approximately 76 min by title and complete topic timeline (ends at 1:15:05); published 2 December 2024. Educator is not listed in the video metadata.
 - **Optional focused micro-revision (15–20 min):** not yet sourced. The 18-minute resource above is chapter-wide, not a focused subtopic lesson.
 - **Optional extended chapter one-shot (120–150 min):** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session. Publication date: not listed.
 
-The former PW JEE English session is approximately 282 minutes, so it does not meet the required 60–90-minute slot or the optional 120–150-minute extended slot and is not presented as a qualifying revision resource.
+The former PW JEE English session is approximately 282 minutes and is not a chapter-level 60–90-minute recap. The 76-minute NCERT Wallah Mind Map Series upload above is the selected PW full-chapter resource.
