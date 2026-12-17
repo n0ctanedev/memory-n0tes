@@ -42,8 +42,8 @@ The bank has 20 independently authored higher-difficulty questions, all labelled
 
 ## Revision-video audit
 
-- **Quick Revision (<30 min):** no runtime-verified candidate from the approved Next Toppers/PW network and Mathematics teacher roster was confirmed.
-- **Chapter One-Shot (60–90 min):** not yet sourced. The Next Toppers chapter-level candidate is approximately 94 minutes and outside the allowed range.
+- **Quick Revision (<30 min):** [Application of Integrals Class 12 RAPID REVISION](https://youtu.be/VD1CLIfZGcM) — Next Toppers - 12th Science, Kuldeep Sir, **13:10**, published 31 January 2026. The runtime is shown in the official Next Toppers Telegram post. Use as a concise recap, not a replacement for the CHSE notes.
+- **Chapter One-Shot (60–90 min):** not yet sourced. [Next Toppers / Kuldeep Sir full AOI one-shot](https://youtu.be/h-ytQm-GPFg) runs **1:34:10**, six minutes beyond the maximum. It is documented here but not embedded as a compliant 60–90-minute video.
 - **Focused Revision (15–20 min):** not yet sourced.
 - **Extended One-Shot (120–150 min):** not yet sourced. A 3 h 29 min PW Commerce Wallah session is outside the permitted band.
 
