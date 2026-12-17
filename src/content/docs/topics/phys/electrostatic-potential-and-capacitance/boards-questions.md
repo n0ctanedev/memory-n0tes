@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Boards Questions"
-description: "30 CHSE-syllabus practice questions in 2-, 3- and 5-mark written-response styles, plus two separately identified CHSE PYQs."
+description: "35 regular CHSE P2 practice questions (16 in 2-mark, 13 in 3-mark and 6 in 5-mark styles), plus two separately identified CHSE PYQs."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -10,9 +10,9 @@ sidebar:
 
 ## Sections
 
-[Potential and potential difference](#potential-and-potential-difference) · [Potential energy](#potential-energy) · [Conductors and insulators](#conductors-and-insulators) · [Capacitance and combinations](#capacitance-and-combinations) · [Stored energy and colour code](#stored-energy-and-colour-code) · [Verified CHSE PYQs](#verified-chse-pyqs)
+[Potential and potential difference](#potential-and-potential-difference) · [Potential energy](#potential-energy) · [Conductors and insulators](#conductors-and-insulators) · [Dielectrics and electric polarisation](#dielectrics-and-electric-polarisation) · [Capacitance and combinations](#capacitance-and-combinations) · [Parallel-plate capacitance](#parallel-plate-capacitance) · [Stored energy and colour code](#stored-energy-and-colour-code) · [Verified CHSE PYQs](#verified-chse-pyqs)
 
-The **Practice** section contains 30 independently worded written-response questions: 15 in a 2-mark style, 10 in a 3-mark style and 5 in a 5-mark style. These mark values guide answer depth; they are not claims about an official allocation for each practice question. The final two questions are paraphrased CHSE Odisha annual-paper questions and retain their actual 1-mark format. Practice items were grounded in the CHSE Physics Question Bank and the Government of Odisha Class XII Physics Workbook-cum-Question Bank, then filtered to the rationalised CHSE 2024 theory scope.
+The **Practice** section contains 35 independently worded written-response questions: 16 in a 2-mark style, 13 in a 3-mark style and 6 in a 5-mark style. These mark values guide answer depth; they are not claims about an official allocation for each practice question. The final two questions are paraphrased CHSE Odisha annual-paper questions and retain their actual 1-mark format. The previous bank audit used the vocational BFC PCMB scope, so this page has been re-audited against the regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2. Q31–Q35 restore the prescribed dipole-potential, equipotential-surface, dielectric-polarisation and parallel-plate-capacitance topics. Official CHSE Question Bank locators are used as topic-family evidence; the Practice items are independently worded and are not presented as PYQs.
 
 ## Practice questions
 
@@ -292,9 +292,75 @@ A $24\,\mu\mathrm F$ capacitor is charged to $500\,\mathrm V$. Calculate (i) the
 
 (iii) The new voltage is $250\,\mathrm V$. The capacitance is unchanged, so $Q'=CV'=(24\times10^{-6})(250)=\boxed{6.0\,\mathrm{mC}}$. The new energy is $U'=\frac12C(V')^2=\frac12(24\times10^{-6})(250)^2=\boxed{0.75\,\mathrm J}$, one quarter of the original energy because $U\propto V^2$ for fixed $C$.
 
+
+
+## Additional P2 syllabus topics
+
+### Potential due to an electric dipole
+
+### Q31 — Potential due to a short electric dipole
+
+**Practice · 3-mark style**
+
+An electric dipole consists of charges $+q$ and $-q$ separated by distance $2a$, so its dipole moment is $p=2aq$. For a point on the positive axial side at distance $r$ from the centre ($r>a$), derive the exact potential and obtain the far-field expression when $r\gg a$.
+
+**Answer:** The positive charge is at distance $r-a$ and the negative charge at distance $r+a$. The potential is the algebraic sum:
+
+$V=kq\left(\frac{1}{r-a}-\frac{1}{r+a}\right)=\frac{2kqa}{r^2-a^2}=\frac{kp}{r^2-a^2}$.
+
+For a short dipole with $r\gg a$, $r^2-a^2\approx r^2$. Therefore $V\approx kp/r^2$ on the positive axial side. The potential has the opposite sign on the corresponding negative axial side.
+
+**Source basis:** Regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2, which explicitly includes potential due to an electric dipole. This derivation is independently worded Practice.
+
+### Equipotential surfaces
+
+### Q32 — Properties of an equipotential surface
+
+**Practice · 2-mark style**
+
+Define an equipotential surface. State two properties of such a surface in an electrostatic field.
+
+**Answer:** An equipotential surface is a surface on which electric potential has the same value at every point. Work done in moving a test charge along the surface is zero because $W=q\Delta V=0$. The electric field is normal to the surface, and two distinct equipotential surfaces cannot intersect. For a point charge, the equipotential surfaces are concentric spheres.
+
+**Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q10–Q11 (equipotential surfaces of a point charge and their orientation to the electric field).
+
+### Dielectrics and electric polarisation
+
+### Q33 — Dielectric polarisation and relative permittivity
+
+**Practice · 3-mark style**
+
+What is a dielectric? Explain electric polarisation in a dielectric placed in an external electric field. Define relative permittivity.
+
+**Answer:** A dielectric is an insulating medium in which charges are bound and cannot move freely through the material. When an external electric field is applied, the centres of positive and negative bound charge shift slightly in opposite directions, producing induced electric dipoles. This separation of bound charge is called electric polarisation. The relative permittivity (dielectric constant) is $K=\varepsilon/\varepsilon_0$, the ratio of the permittivity of the medium to that of vacuum.
+
+**Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q18–Q20 (non-polar molecule and dielectric constants of water and mica); regular CHSE P2 syllabus explicitly includes dielectrics and electric polarisation.
+
+### Parallel-plate capacitance
+
+### Q34 — Capacitance of a parallel-plate capacitor in vacuum
+
+**Practice · 5-mark style**
+
+Derive the expression for the capacitance of a parallel-plate capacitor having plate area $A$ and separation $d$ in vacuum. State the assumptions used.
+
+**Answer:** Let the plates carry charges $+Q$ and $-Q$. For large parallel plates, neglecting fringing, the field between them is $E=\sigma/\varepsilon_0$, where the surface charge density is $\sigma=Q/A$. The potential difference is $V=Ed=Qd/(\varepsilon_0A)$. By definition, $C=Q/V$. Hence $C=Q/[Qd/(\varepsilon_0A)]=\varepsilon_0A/d$. Therefore $C_0=\varepsilon_0A/d$. This result assumes plate dimensions much greater than their separation and negligible edge effects.
+
+**Source basis:** Regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2, which includes parallel-plate capacitance. The official CHSE Physics Question Bank also tests the parallel-plate/dielectric family in Chapter 2, Fill-in Q15 and MCQ Q26.
+
+### Q35 — Parallel-plate capacitor fully filled with a dielectric
+
+**Practice · 3-mark style**
+
+A parallel-plate capacitor has plate area $2.0\times10^{-2}\,\mathrm{m^2}$ and separation $1.0\,\mathrm{mm}$. Calculate its capacitance (i) in vacuum and (ii) when the gap is completely filled with a dielectric of relative permittivity $K=5$. Take $\varepsilon_0=8.854\times10^{-12}\,\mathrm{F\,m^{-1}}$.
+
+**Answer:** In vacuum, $C_0=\varepsilon_0A/d=(8.854\times10^{-12})(2.0\times10^{-2})/(1.0\times10^{-3})=1.7708\times10^{-10}\,\mathrm F\approx177\,\mathrm{pF}$. When fully filled by a dielectric, $C=KC_0=5(177.08\,\mathrm{pF})\approx\boxed{885\,\mathrm{pF}}$.
+
+**Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q15 (capacitance change on inserting a dielectric); the numerical values are independently written Practice data.
+
 ## Verified CHSE PYQs
 
-### Q31 — CHSE 2024(A), Set B, Group A Q1(d)
+### Q36 — CHSE 2024(A), Set B, Group A Q1(d)
 
 **CHSE PYQ · 1 mark · paraphrased from the scanned paper**
 
@@ -304,7 +370,7 @@ Two identical capacitors are connected in series and then in parallel. Find the 
 
 Source identity: 2024(A), Set B, code 603 R/E, printed page 4, Group A Q1(d). The PDF cover and question page were inspected; the hosting mirror is third-party, not the CHSE website.
 
-### Q32 — CHSE 2025(A), Group A Q1(c)
+### Q37 — CHSE 2025(A), Group A Q1(c)
 
 **CHSE PYQ · 1 mark · paraphrased from the scanned paper**
 
