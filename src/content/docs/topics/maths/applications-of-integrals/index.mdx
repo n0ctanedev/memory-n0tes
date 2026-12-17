@@ -1,0 +1,244 @@
+---
+title: "Applications of the Integrals"
+description: "Odisha CHSE Class XII Mathematics notes on area under and between standard lines, circles, parabolas and ellipses."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Applications of integrals"
+  - "Area under curves"
+  - "Area between curves"
+  - "Vertical strips"
+  - "Horizontal strips"
+  - "Circle area"
+  - "Ellipse area"
+  - "Parabolic segment"
+  - "Symmetry in area"
+  - "Definite integral as area"
+  - "Bounded regions"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+# Applications of the Integrals
+
+<small>Elements of Mathematics · Class XII · Chapter 10 · Odisha CHSE</small>
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="maths-applications-of-integrals-revision">
+    <TabItem label="Quick Revision · 13 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/VD1CLIfZGcM"
+          title="Application of Integrals Class 12 Rapid Revision — Kuldeep Sir"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 31 January 2026</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot · 109 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/lnR343-9vFY"
+          title="Application of Integrals One Shot 2024-25 — Class 12 Maths — Ushank Sir"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Science and Fun Education · Ushank Sir · Published: 10 October 2024</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+## Chapter map
+
+- [CHSE scope and method](#chse-scope-and-method)
+- [Area as a definite integral](#area-as-a-definite-integral)
+- [Choosing strips](#choosing-strips)
+- [Area under a curve](#area-under-a-curve)
+- [Area between two curves](#area-between-two-curves)
+- [Standard curves](#standard-curves)
+- [Worked examples](#worked-examples)
+- [Final revision map](#final-revision-map)
+
+## CHSE scope and method
+
+The CHSE Class XII syllabus prescribes areas under simple curves, particularly **lines, circles, parabolas and ellipses in standard form only**. The chapter develops the definite-integral method geometrically. AOI is part of the 35-mark Calculus unit shared with four other chapters; CHSE does not publish a separate AOI mark allocation.
+
+Method:
+
+1. Draw or identify the boundaries and required region.
+2. Find all intersections and the interval on which the region is bounded.
+3. Choose vertical strips ($dx$) or horizontal strips ($dy$) so each strip has one clear pair of boundaries.
+4. Integrate upper minus lower, or right minus left.
+5. Split wherever the boundary order changes.
+6. Report non-negative area with square units.
+
+## Area as a definite integral
+
+For $y=f(x)\ge0$ on $[a,b]$, area between the curve and the $x$-axis is:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_a^b f(x)\,dx}
+$
+
+If the graph lies below the axis or crosses it, geometric area is:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_a^b|f(x)|\,dx}
+$
+
+For vertical strips, with $u(x)$ upper and $l(x)$ lower:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_a^b[u(x)-l(x)]\,dx}
+$
+
+For horizontal strips, with $r(y)$ right and $l(y)$ left:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_c^d[r(y)-l(y)]\,dy}
+$
+
+A definite integral is signed accumulation; geometric area is never negative. If two curves cross, split at every crossing before integrating.
+
+## Choosing strips
+
+Use **vertical strips** when the boundaries are naturally $y=f(x)$ and the upper/lower order stays fixed. Use **horizontal strips** when boundaries are simpler as $x=g(y)$, especially for sideways parabolas. The strip length must be written explicitly before the integral: $y_{top}-y_{bottom}$ for $dx$, or $x_{right}-x_{left}$ for $dy$.
+
+## Area under a curve
+
+For a line $y=mx+c$, integrate over the interval where the region is bounded. If it changes sign, split at its zero.
+
+For the standard right-opening parabola $y^2=4px$ ($p>0$), use $x=y^2/(4p)$ for horizontal strips. For the upward parabola $x^2=4py$, use $y=x^2/(4p)$.
+
+For the circle $x^2+y^2=r^2$, the branches are $y=\pm\sqrt{r^2-x^2}$. For the standard ellipse $x^2/a^2+y^2/b^2=1$, the branches are $y=\pm b\sqrt{1-x^2/a^2}$.
+
+Use symmetry only after confirming that the region is symmetric about the chosen axis.
+
+## Area between two curves
+
+If $y=f(x)$ and $y=g(x)$ meet at $a,b$, and $f$ remains above $g$, then:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_a^b[f(x)-g(x)]\,dx}
+$
+
+For horizontal strips, when $x=r(y)$ lies to the right of $x=l(y)$:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_c^d[r(y)-l(y)]\,dy}
+$
+
+Solve the intersection equation before choosing limits. Check whether the boundary order changes between consecutive intersection points.
+
+## Standard curves
+
+### Circle
+
+For $x^2+y^2=r^2$, the upper semicircle integral is:
+
+{/* reference-formula */}
+$
+\boxed{\int_{-r}^{r}\sqrt{r^2-x^2}\,dx=\frac{\pi r^2}{2}}
+$
+
+The complete circle area is $\pi r^2$; half and quadrant results follow by symmetry.
+
+### Ellipse
+
+For $x^2/a^2+y^2/b^2=1$, the total area and first-quadrant area are:
+
+{/* reference-formula */}
+$
+\boxed{A_{ellipse}=\pi ab}
+$
+
+{/* reference-formula */}
+$
+\boxed{A_{quadrant}=\frac{\pi ab}{4}}
+$
+
+### Parabolic segment
+
+For $y^2=4px$ and the double ordinate $x=p$, endpoints are $y=\pm2p$. The cap area is:
+
+{/* reference-formula */}
+$
+\boxed{A=\int_{-2p}^{2p}\left(p-\frac{y^2}{4p}\right)dy=\frac{8p^2}{3}}
+$
+
+This is two-thirds of the rectangle of width $p$ and height $4p$.
+
+## Worked examples
+
+**Worked example — area under a parabola**
+
+Find the area under $y=x^2$ on $0\le x\le2$.
+
+$
+\begin{aligned}
+A&=\int_0^2x^2\,dx\\
+&=\left[\frac{x^3}{3}\right]_0^2=\frac83.
+\end{aligned}
+$
+
+**Worked example — line and parabola**
+
+Find the area enclosed by $y=2x$ and $y=x^2$.
+
+$
+\begin{aligned}
+2x&=x^2\Rightarrow x=0,2,\\
+A&=\int_0^2(2x-x^2)\,dx=\frac43.
+\end{aligned}
+$
+
+**Worked example — first-quadrant ellipse**
+
+For $x^2/a^2+y^2/b^2=1$, the quadrant area is:
+
+$
+\begin{aligned}
+A&=\int_0^a b\sqrt{1-\frac{x^2}{a^2}}\,dx\\
+&=ab\int_0^1\sqrt{1-u^2}\,du=\frac{\pi ab}{4}.
+\end{aligned}
+$
+
+**Worked example — parabolic cap**
+
+For $y^2=4px$ and $x=p$:
+
+$
+\begin{aligned}
+A&=\int_{-2p}^{2p}\left(p-\frac{y^2}{4p}\right)dy\\
+&=4p^2-\frac{4p^2}{3}=\frac{8p^2}{3}.
+\end{aligned}
+$
+
+## Final revision map
+
+| Region cue | Strip | Setup |
+|---|---|---|
+| Curve and $x$-axis | $dx$ | $\int |f(x)|dx$ |
+| Two curves given as $y=f(x),g(x)$ | $dx$ | $\int(y_{top}-y_{bottom})dx$ |
+| Sideways parabola / simple $x(y)$ boundaries | $dy$ | $\int(x_{right}-x_{left})dy$ |
+| Circle or ellipse symmetry | Half / quadrant | Confirm the region is symmetric |
+| Curves cross inside limits | Split the interval | Keep upper/lower order fixed per piece |
+
+[Formula Sheet](/topics/maths/applications-of-integrals/formula-sheet/) · [Boards Questions](/topics/maths/applications-of-integrals/boards-questions/) · [JEE Main](/topics/maths/applications-of-integrals/jee-mains/) · [JEE Advanced](/topics/maths/applications-of-integrals/jee-advanced/)
