@@ -142,23 +142,23 @@ A removable discontinuity can be repaired by defining $f(a)$ equal to the existi
 
 Let
 
-\[
+$
 f(x)=
 \begin{cases}
 ax+1,&x<2,\\
 x^2+1,&x\ge2.
 \end{cases}
-\]
+$
 
 For continuity at $x=2$, the left limit must equal the value from the second branch:
 
-\[
+$
 \begin{aligned}
 \lim_{x\to2^-}f(x)&=2a+1,\\
 f(2)&=2^2+1=5,\\
 2a+1&=5\Rightarrow a=2.
 \end{aligned}
-\]
+$
 
 For $a=2$, both one-sided limits and $f(2)$ equal $5$; hence the function is continuous at $2$.
 
@@ -194,9 +194,9 @@ The derivative measures the instantaneous rate of change of a function. Geometri
 
 For a small increment $h$, the average rate of change from $a$ to $a+h$ is
 
-\[
+$
 \frac{f(a+h)-f(a)}{h}.
-\]
+$
 
 The derivative is the limit of this quotient as the increment approaches zero:
 
@@ -228,9 +228,9 @@ Differentiability implies continuity, but continuity does **not** imply differen
 
 **Example — a corner:** for $f(x)=|x|$,
 
-\[
+$
 f'_-(0)=-1,\qquad f'_+(0)=1.
-\]
+$
 
 The function is continuous at $0$ but not differentiable there. Corners, cusps, vertical tangents and discontinuities are common reasons a finite derivative may fail to exist.
 
@@ -238,14 +238,14 @@ The function is continuous at $0$ but not differentiable there. Corners, cusps, 
 
 For $f(x)=x^2$:
 
-\[
+$
 \begin{aligned}
 f'(a)
 &=\lim_{h\to0}\frac{(a+h)^2-a^2}{h}\\
 &=\lim_{h\to0}(2a+h)\\
 &=2a.
 \end{aligned}
-\]
+$
 
 The increment must be simplified before substituting $h=0$; direct substitution in the original quotient gives the indeterminate form $0/0$.
 
@@ -313,9 +313,9 @@ $
 
 For $y=(3x^2-2x+1)^5$, the outer derivative is $5(3x^2-2x+1)^4$ and the inner derivative is $6x-2$:
 
-\[
+$
 \frac{dy}{dx}=5(3x^2-2x+1)^4(6x-2).
-\]
+$
 
 ### Trigonometric derivatives
 
@@ -378,9 +378,9 @@ $
 
 For $y=\cos^{-1}(3x)$, the real interior domain is $|3x|<1$:
 
-\[
+$
 \frac{dy}{dx}=-\frac{3}{\sqrt{1-9x^2}}.
-\]
+$
 
 The negative sign belongs to the inverse-cosine derivative; it is a frequent source of sign errors.
 
@@ -399,13 +399,13 @@ $
 
 Given $x^2+3y^2=5$, differentiate both sides with respect to $x$:
 
-\[
+$
 \begin{aligned}
 2x+6y\frac{dy}{dx}&=0,\\
 6y\frac{dy}{dx}&=-2x,\\
 \frac{dy}{dx}&=-\frac{x}{3y}.
 \end{aligned}
-\]
+$
 
 The formula is valid at points where $y\ne0$. At a point where $F_y=0$, the quotient form cannot be used; examine the original relation or the tangent direction instead.
 
@@ -419,9 +419,9 @@ Logarithmic differentiation is useful when:
 
 For $y=u(x)^{v(x)}$ with $u>0$, take logarithms first:
 
-\[
+$
 \ln y=v\ln u.
-\]
+$
 
 Differentiate implicitly:
 
@@ -436,13 +436,13 @@ Multiply the result by $y$ only after differentiating the logarithm.
 
 For $y=x^{\sin x}$ with $x>0$:
 
-\[
+$
 \begin{aligned}
 \ln y&=\sin x\ln x,\\
 \frac{y'}y&=\cos x\ln x+\frac{\sin x}{x},\\
 y'&=x^{\sin x}\left(\cos x\ln x+\frac{\sin x}{x}\right).
 \end{aligned}
-\]
+$
 
 ## Parametric differentiation
 
@@ -459,16 +459,16 @@ $
 
 For $x=a\cos t$ and $y=a\sin t$:
 
-\[
+$
 \frac{dx}{dt}=-a\sin t,\qquad
 \frac{dy}{dt}=a\cos t.
-\]
+$
 
 Therefore,
 
-\[
+$
 \frac{dy}{dx}=-\cot t.
-\]
+$
 
 The parameter value must also satisfy $dx/dt\ne0$ for this quotient form.
 
@@ -492,12 +492,12 @@ $
 
 For $y=\tan^{-1}x$:
 
-\[
+$
 \begin{aligned}
 y'&=\frac{1}{1+x^2},\\
 y''&=-\frac{2x}{(1+x^2)^2}.
 \end{aligned}
-\]
+$
 
 Do not confuse $d^2y/dx^2$ with $(dy/dt)/(dx/dt)$ or with $d^2y/dt^2$.
 
@@ -585,8 +585,7 @@ A finite two-sided limit exists when the finite left- and right-hand limits are 
 
 {/* reference-formula */}
 $
-\boxed{\lim_{x\to a}f(x)=L\iff
-\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L}
+\boxed{\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L}
 $
 
 Use direct substitution when the function is continuous at the target point. If substitution gives $0/0$ or another indeterminate form, simplify first; an indeterminate form is not itself the limit.
