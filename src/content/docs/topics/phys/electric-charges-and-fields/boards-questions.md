@@ -488,8 +488,10 @@ $
 At the midpoint, both fields point from the positive charge towards the negative charge. Therefore,
 
 $
-E_{\mathrm{net}}=E_1+E_2
-=1.6\times10^6\ \mathrm{N\,C^{-1}}.
+\begin{aligned}
+E_{\mathrm{net}}&=E_1+E_2\\
+&=1.6\times10^6\ \mathrm{N\,C^{-1}}.
+\end{aligned}
 $
 
 The resultant field is directed from the positive charge towards the negative charge.
@@ -565,8 +567,7 @@ Its direction on the positive axial side is along the dipole moment.
 **Equatorial line:** The components perpendicular to the dipole axis cancel, while the components parallel to the axis add. The exact magnitude is
 
 $
-E_{\mathrm{equatorial}}
-=\frac{kp}{(r^2+a^2)^{3/2}}.
+E_{\mathrm{equatorial}}=\frac{kp}{(r^2+a^2)^{3/2}}.
 $
 
 For $r\gg a$,
@@ -708,8 +709,10 @@ $
 Therefore,
 
 $
-E=\frac{4.0\times10^{-9}}{2(8.854\times10^{-12})}
-\approx2.26\times10^2\ \mathrm{N\,C^{-1}}.
+\begin{aligned}
+E&=\frac{4.0\times10^{-9}}{2(8.854\times10^{-12})}\\
+&\approx2.26\times10^2\ \mathrm{N\,C^{-1}}.
+\end{aligned}
 $
 
 The field is normal to the sheet, directed away from a positive sheet and towards a negative sheet.
@@ -727,9 +730,10 @@ A thin spherical shell of radius $R=0.20\,\mathrm m$ carries a uniform total cha
 **Inside the shell ($r<R$):** No charge is enclosed, so
 
 $
-E(4\pi r^2)=0
-\quad\Longrightarrow\quad
-E=0.
+\begin{aligned}
+E(4\pi r^2)&=0\\
+&\Longrightarrow E=0.
+\end{aligned}
 $
 
 Thus the field at $r=0.10\,\mathrm m$ is zero.
@@ -739,8 +743,8 @@ Thus the field at $r=0.10\,\mathrm m$ is zero.
 $
 \begin{aligned}
 E(4\pi r^2)&=\frac{Q}{\varepsilon_0}\\
-E&=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}
-=k\frac{Q}{r^2}.
+E&=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\\
+&=k\frac{Q}{r^2}.
 \end{aligned}
 $
 
