@@ -244,7 +244,12 @@ async function checkPage(file, subject, chapter, name) {
     // they may not be moved into details or plain-Markdown fallbacks.
     checkEntrancePage(data, label);
   }
-  if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, 30);
+  if (name === "boards-questions.md" || name === "boards-questions.mdx") {
+    // The Elements AOI Exercise 10 has 16 distinct printed subparts; do not pad it
+    // to the 30-question minimum used by the other written-response Board banks.
+    const boardMinimum = subject === "maths" && chapter === "applications-of-integrals" ? 16 : 30;
+    checkBoardsPage(data, label, boardMinimum);
+  }
   if (["formula-sheet.md", "formula-sheet.mdx"].includes(name)) await checkFormulaSheet(file, label);
 }
 

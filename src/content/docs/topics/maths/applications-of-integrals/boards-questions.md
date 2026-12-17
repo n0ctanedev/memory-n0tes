@@ -1,53 +1,138 @@
 ---
-title: "Applications of the Integrals — Boards Questions"
-description: "Direct Elements of Mathematics, Class XII Exercise 10 parent questions with CHSE-compatible standard-curve parts and worked solutions."
+title: "Applications of the Integrals — Elements Exercise 10"
+description: "All 16 distinct subparts from Elements of Mathematics Class XII, Chapter 10, Exercise 10, with worked solutions."
 sidebar:
   label: "Boards Questions"
   order: 5
 ---
 
-# Applications of the Integrals — Boards Questions
+# Applications of the Integrals — Elements Exercise 10
 
 ## Sections
 
-- [Exercise 10, Question 1](#q01--elements-exercise-10-question-1)
-- [Exercise 10, Question 2](#q02--elements-exercise-10-question-2)
-- [Exercise 10, Question 3](#q03--elements-exercise-10-question-3)
-- [Exercise 10, Question 4](#q04--elements-exercise-10-question-4)
-- [Repeated practice entries, Q05–Q30](#repeated-practice-entries)
-- [Source coverage note](#source-coverage-note)
+- [Q1 — Area under a curve](#q1--area-under-a-curve)
+  - [Q01 — Exponential curve](#q01--exponential-curve)
+  - [Q02 — Quadratic curve](#q02--quadratic-curve)
+  - [Q03 — Reciprocal curve](#q03--reciprocal-curve)
+  - [Q04 — Sine curve](#q04--sine-curve)
+- [Q2 — Enclosed area](#q2--enclosed-area)
+  - [Q05 — Exponential curve with horizontal limits](#q05--exponential-curve-with-horizontal-limits)
+  - [Q06 — Right-opening parabola](#q06--right-opening-parabola)
+  - [Q07 — Reciprocal curve with horizontal strips](#q07--reciprocal-curve-with-horizontal-strips)
+  - [Q08 — Semicubical parabola](#q08--semicubical-parabola)
+- [Q3 — Areas of curves](#q3--areas-of-curves)
+  - [Q09 — Ellipse](#q09--ellipse)
+  - [Q10 — Circle](#q10--circle)
+  - [Q11 — Parabolic segment](#q11--parabolic-segment)
+  - [Q12 — Semicubical-parabola segment](#q12--semicubical-parabola-segment)
+- [Q4 — Areas between curves](#q4--areas-between-curves)
+  - [Q13 — Circle divided by a line](#q13--circle-divided-by-a-line)
+  - [Q14 — Sine and cosine](#q14--sine-and-cosine)
+  - [Q15 — Two parabolas](#q15--two-parabolas)
+  - [Q16 — Parabola and circle](#q16--parabola-and-circle)
+- [Source and syllabus note](#source-and-syllabus-note)
 
-The prompts below are from **Elements of Mathematics, Class XII, Chapter 10, Exercise 10**. Each numbered heading preserves its original parent-question identity. Only subparts within the current CHSE scope (standard-form lines, circles, parabolas and ellipses) are included; out-of-scope subparts are omitted and are not counted as additional questions.
+This page includes **all 16 subparts** in *Elements of Mathematics, Class XII*, Chapter 10, Exercise 10: Q1(i–iv), Q2(i–iv), Q3(i–iv) and Q4(i–iv). Each subpart appears exactly once, with its own worked solution. Prompts are concise paraphrases; the original exercise/subpart locator is retained with every question.
 
-## Exercise 10
+These are textbook-exercise questions, **not annual CHSE paper questions or JEE PYQs**. The full exercise is retained even where a curve is broader than the current CHSE syllabus line on standard-form curves.
 
-### Q01 — Elements Exercise 10, Question 1
+## Q1 — Area under a curve
 
-**Elements · Exercise 10 · Q1(ii)**
+### Q01 — Exponential curve
 
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
+**Elements · Chapter 10 · Exercise 10 · Q1(i)**
+
+Find the area between $y=e^x$ and the $x$-axis from $x=2$ to $x=4$.
 
 **Solution**
 
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+$
+\begin{aligned}
+A&=\int_2^4 e^x\,dx\\
+&=\left[e^x\right]_2^4\\
+&=e^4-e^2.
+\end{aligned}
+$
+
+### Q02 — Quadratic curve
+
+**Elements · Chapter 10 · Exercise 10 · Q1(ii)**
+
+Find the area bounded by $y=x^2$, the $x$-axis and $x=1$.
+
+**Solution**
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
+A&=\int_0^1 x^2\,dx\\
 &=\left[\frac{x^3}{3}\right]_0^1\\
 &=\frac13.
 \end{aligned}
 $
 
-### Q02 — Elements Exercise 10, Question 2
+### Q03 — Reciprocal curve
 
-**Elements · Exercise 10 · Q2(ii)**
+**Elements · Chapter 10 · Exercise 10 · Q1(iii)**
+
+For $xy=a^2$ and $0<\alpha<\beta$, find the area above the $x$-axis between the ordinates $x=\alpha$ and $x=\beta$.
+
+**Solution**
+
+Since $y=a^2/x$,
+
+$
+\begin{aligned}
+A&=\int_\alpha^\beta \frac{a^2}{x}\,dx\\
+&=a^2\left[\ln x\right]_\alpha^\beta\\
+&=a^2\ln\left(\frac{\beta}{\alpha}\right).
+\end{aligned}
+$
+
+### Q04 — Sine curve
+
+**Elements · Chapter 10 · Exercise 10 · Q1(iv)**
+
+Find the area under $y=\sin x$ and above the $x$-axis up to $x=\pi/2$.
+
+**Solution**
+
+$
+\begin{aligned}
+A&=\int_0^{\pi/2}\sin x\,dx\\
+&=\left[-\cos x\right]_0^{\pi/2}\\
+&=1.
+\end{aligned}
+$
+
+## Q2 — Enclosed area
+
+### Q05 — Exponential curve with horizontal limits
+
+**Elements · Chapter 10 · Exercise 10 · Q2(i)**
+
+Find the area enclosed by $y=e^x$, the line $x=0$, and the ordinates $y=2$ and $y=3$.
+
+**Solution**
+
+Write the curve as $x=\ln y$. A horizontal strip has width $\ln y$:
+
+$
+\begin{aligned}
+A&=\int_2^3 \ln y\,dy\\
+&=\left[y\ln y-y\right]_2^3\\
+&=3\ln3-2\ln2-1.
+\end{aligned}
+$
+
+### Q06 — Right-opening parabola
+
+**Elements · Chapter 10 · Exercise 10 · Q2(ii)**
 
 Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
 
 **Solution**
 
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
+Use horizontal strips. The right boundary is $x=y^2$, and the left boundary is $x=0$:
 
 $
 \begin{aligned}
@@ -57,776 +142,228 @@ A&=\int_0^1(y^2-0)\,dy\\
 \end{aligned}
 $
 
-### Q03 — Elements Exercise 10, Question 3
+### Q07 — Reciprocal curve with horizontal strips
 
-**Elements · Exercise 10 · Q3(i)–(iii)**
+**Elements · Chapter 10 · Exercise 10 · Q2(iii)**
 
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
+For $xy=a^2$ and $0<\alpha<\beta$, find the area between the curve, the $y$-axis, and the lines $y=\alpha$ and $y=\beta$.
 
 **Solution**
 
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q04 — Elements Exercise 10, Question 4
-
-**Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-## Repeated practice entries
-
-The next 26 entries deliberately repeat the exact four source-valid Elements Exercise 10 parent questions above. They are included as repetitive written practice, not as new or distinct textbook questions.
-
-### Q05 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+Write $x=a^2/y$. The horizontal strip width is $a^2/y$:
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
+A&=\int_\alpha^\beta \frac{a^2}{y}\,dy\\
+&=a^2\left[\ln y\right]_\alpha^\beta\\
+&=a^2\ln\left(\frac{\beta}{\alpha}\right).
 \end{aligned}
 $
 
-### Q06 — Repeat of Elements Exercise 10 Q2(ii)
+### Q08 — Semicubical parabola
 
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
+**Elements · Chapter 10 · Exercise 10 · Q2(iv)**
 
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
-
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
+Find the area enclosed by $y^2=x^3$, $x=0$, and $y=1$ in the first quadrant.
 
 **Solution**
 
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
+For $0\le y\le1$, the curve is $x=y^{2/3}$. Thus:
 
 $
 \begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
+A&=\int_0^1 y^{2/3}\,dy\\
+&=\left[\frac35y^{5/3}\right]_0^1\\
+&=\frac35.
 \end{aligned}
 $
 
-### Q07 — Repeat of Elements Exercise 10 Q3(i–iii)
+## Q3 — Areas of curves
 
-**Intentional repetition:** this repeats Q03 verbatim; it is not an additional distinct textbook question.
+### Q09 — Ellipse
 
-**Repeated copy of Elements · Exercise 10 · Q3(i)–(iii)**
+**Elements · Chapter 10 · Exercise 10 · Q3(i)**
 
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
+Determine the total area inside the ellipse
+$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, where $a,b>0$.
 
 **Solution**
 
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q08 — Repeat of Elements Exercise 10 Q4(i), (iii), (iv)
-
-**Intentional repetition:** this repeats Q04 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-### Q09 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+The ellipse is symmetric about both coordinate axes. Its first-quadrant area is:
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
+A_1&=\int_0^a b\sqrt{1-\frac{x^2}{a^2}}\,dx\\
+&=ab\int_0^1\sqrt{1-u^2}\,du\\
+&=\frac{\pi ab}{4}.
 \end{aligned}
 $
 
-### Q10 — Repeat of Elements Exercise 10 Q2(ii)
+All four quadrants have equal area, so:
 
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
+$
+\boxed{A=4A_1=\pi ab}
+$
 
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
+### Q10 — Circle
 
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
+**Elements · Chapter 10 · Exercise 10 · Q3(ii)**
+
+Find the area of the circle $x^2+y^2=2ax$, for $a>0$.
 
 **Solution**
 
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
+Complete the square:
+
+$
+(x-a)^2+y^2=a^2.
+$
+
+The centre is $(a,0)$ and the radius is $a$. Therefore:
+
+$
+\boxed{A=\pi a^2}
+$
+
+### Q11 — Parabolic segment
+
+**Elements · Chapter 10 · Exercise 10 · Q3(iii)**
+
+Find the area of the part of $y^2=4x$ cut off by the double ordinate through $(3,0)$.
+
+**Solution**
+
+The double ordinate is $x=3$. The endpoints satisfy $y^2=12$, so $y=\pm2\sqrt3$. Using horizontal strips:
 
 $
 \begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
+A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
+&=\left[3y-\frac{y^3}{12}\right]_{-2\sqrt3}^{2\sqrt3}\\
+&=8\sqrt3.
 \end{aligned}
 $
 
-### Q11 — Repeat of Elements Exercise 10 Q3(i–iii)
+### Q12 — Semicubical-parabola segment
 
-**Intentional repetition:** this repeats Q03 verbatim; it is not an additional distinct textbook question.
+**Elements · Chapter 10 · Exercise 10 · Q3(iv)**
 
-**Repeated copy of Elements · Exercise 10 · Q3(i)–(iii)**
-
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
+Find the area bounded by $y^2=x^3$ and the double ordinate through $(2,0)$.
 
 **Solution**
 
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q12 — Repeat of Elements Exercise 10 Q4(i), (iii), (iv)
-
-**Intentional repetition:** this repeats Q04 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-### Q13 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+The double ordinate is $x=2$, and the curve meets it at $y=\pm2\sqrt2$. By symmetry about the $x$-axis:
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
+A&=2\int_0^{2\sqrt2}\left(2-y^{2/3}\right)dy\\
+&=2\left[2y-\frac35y^{5/3}\right]_0^{2\sqrt2}\\
+&=\frac{16\sqrt2}{5}.
 \end{aligned}
 $
 
-### Q14 — Repeat of Elements Exercise 10 Q2(ii)
+## Q4 — Areas between curves
 
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
+### Q13 — Circle divided by a line
 
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
+**Elements · Chapter 10 · Exercise 10 · Q4(i)**
 
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
+Find the two regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
 
 **Solution**
 
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
+The circle has centre $(0,0)$ and radius $r=2$. The perpendicular distance of the line from the centre is:
+
+$
+d=\frac{2}{\sqrt{1+3}}=1.
+$
+
+If $\theta$ is the minor central angle, then $d=r\cos(\theta/2)$, giving $\theta=2\pi/3$.
+
+The minor region is the sector minus the isosceles triangle:
 
 $
 \begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
+A_{\text{minor}}
+&=\frac12(2)^2\frac{2\pi}{3}
+-\frac12(2)^2\sin\frac{2\pi}{3}\\
+&=\frac{4\pi}{3}-\sqrt3.
 \end{aligned}
 $
 
-### Q15 — Repeat of Elements Exercise 10 Q3(i–iii)
-
-**Intentional repetition:** this repeats Q03 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q3(i)–(iii)**
-
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
-
-**Solution**
-
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q16 — Repeat of Elements Exercise 10 Q4(i), (iii), (iv)
-
-**Intentional repetition:** this repeats Q04 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-### Q17 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+Subtracting from the full circle:
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
+A_{\text{major}}&=4\pi-A_{\text{minor}}\\
+&=\frac{8\pi}{3}+\sqrt3.
 \end{aligned}
 $
 
-### Q18 — Repeat of Elements Exercise 10 Q2(ii)
+### Q14 — Sine and cosine
 
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
+**Elements · Chapter 10 · Exercise 10 · Q4(ii)**
 
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
-
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
+Find the area between $y=\cos x$ and $y=\sin x$, bounded by $x=0$.
 
 **Solution**
 
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
+The curves meet when $\cos x=\sin x$, i.e. at $x=\pi/4$. On this interval, cosine is above sine:
 
 $
 \begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
+A&=\int_0^{\pi/4}(\cos x-\sin x)\,dx\\
+&=\left[\sin x+\cos x\right]_0^{\pi/4}\\
+&=\sqrt2-1.
 \end{aligned}
 $
 
-### Q19 — Repeat of Elements Exercise 10 Q3(i–iii)
+### Q15 — Two parabolas
 
-**Intentional repetition:** this repeats Q03 verbatim; it is not an additional distinct textbook question.
+**Elements · Chapter 10 · Exercise 10 · Q4(iii)**
 
-**Repeated copy of Elements · Exercise 10 · Q3(i)–(iii)**
-
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
+Find the area enclosed by $y^2=4ax$ and $x^2=4ay$, for $a>0$.
 
 **Solution**
 
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q20 — Repeat of Elements Exercise 10 Q4(i), (iii), (iv)
-
-**Intentional repetition:** this repeats Q04 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-### Q21 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+The curves intersect at $(0,0)$ and $(4a,4a)$. In the first quadrant:
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
+y_{\text{upper}}&=2\sqrt{ax},\\
+y_{\text{lower}}&=\frac{x^2}{4a}.
 \end{aligned}
 $
 
-### Q22 — Repeat of Elements Exercise 10 Q2(ii)
-
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
-
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
-
-**Solution**
-
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
+Hence:
 
 $
 \begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
+A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
+&=\frac{32a^2}{3}-\frac{16a^2}{3}\\
+&=\frac{16a^2}{3}.
 \end{aligned}
 $
 
-### Q23 — Repeat of Elements Exercise 10 Q3(i–iii)
+### Q16 — Parabola and circle
 
-**Intentional repetition:** this repeats Q03 verbatim; it is not an additional distinct textbook question.
+**Elements · Chapter 10 · Exercise 10 · Q4(iv)**
 
-**Repeated copy of Elements · Exercise 10 · Q3(i)–(iii)**
-
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
+Find the common area of $y^2=x$ and $x^2+y^2=2x$.
 
 **Solution**
 
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q24 — Repeat of Elements Exercise 10 Q4(i), (iii), (iv)
-
-**Intentional repetition:** this repeats Q04 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-### Q25 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
+The circle is $(x-1)^2+y^2=1$. Their intersections are $(0,0)$ and $(1,\pm1)$. For $-1\le y\le1$, the left boundary is $x=y^2$, and the right boundary is $x=1+\sqrt{1-y^2}$:
 
 $
 \begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
+A&=\int_{-1}^{1}\left(1+\sqrt{1-y^2}-y^2\right)dy\\
+&=2+\frac\pi2-\frac23\\
+&=\frac\pi2+\frac43.
 \end{aligned}
 $
 
-### Q26 — Repeat of Elements Exercise 10 Q2(ii)
+## Source and syllabus note
 
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
-
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
-
-**Solution**
-
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
-
-$
-\begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
-\end{aligned}
-$
-
-### Q27 — Repeat of Elements Exercise 10 Q3(i–iii)
-
-**Intentional repetition:** this repeats Q03 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q3(i)–(iii)**
-
-Find the areas enclosed by the following standard curves / boundaries:
-
-1. The ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
-2. The circle $x^2+y^2=2ax$.
-3. The portion of the parabola $y^2=4x$ bounded by the double ordinate through $(3,0)$.
-
-**Solution**
-
-1. The ellipse has semi-axes $a$ and $b$, so its total area is $\pi ab$.
-2. Completing the square gives $(x-a)^2+y^2=a^2$. The circle has radius $a$, so its area is $\pi a^2$.
-3. The double ordinate is $x=3$. From $y^2=12$, the endpoints are $y=\pm2\sqrt3$. The horizontal strip width is $3-y^2/4$:
-   $
-   \begin{aligned}
-   A&=\int_{-2\sqrt3}^{2\sqrt3}\left(3-\frac{y^2}{4}\right)dy\\
-   &=12\sqrt3-4\sqrt3\\
-   &=8\sqrt3.
-   \end{aligned}
-   $
-
-### Q28 — Repeat of Elements Exercise 10 Q4(i), (iii), (iv)
-
-**Intentional repetition:** this repeats Q04 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q4(i), (iii) and (iv)**
-
-Find the areas of the regions in the following standard-curve questions:
-
-1. The regions into which the circle $x^2+y^2=4$ is divided by the line $x+\sqrt3y=2$.
-2. The region enclosed by the parabolas $y^2=4ax$ and $x^2=4ay$.
-3. The common region bounded by the parabola $y^2=x$ and the circle $x^2+y^2=2x$.
-
-**Solution**
-
-1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
-   $
-   \begin{aligned}
-   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
-   &=\frac{4\pi}{3}-\sqrt3.
-   \end{aligned}
-   $
-   The major region is the full circle minus the minor region:
-   $
-   \begin{aligned}
-   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
-   &=\frac{8\pi}{3}+\sqrt3.
-   \end{aligned}
-   $
-2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
-   $
-   \begin{aligned}
-   A&=\int_0^{4a}\left(2\sqrt{ax}-\frac{x^2}{4a}\right)dx\\
-   &=\frac{32a^2}{3}-\frac{16a^2}{3}\\
-   &=\frac{16a^2}{3}.
-   \end{aligned}
-   $
-3. For $-1\le y\le1$, the left boundary is $x=y^2$ and the right circle boundary is $x=1+\sqrt{1-y^2}$:
-   $
-   \begin{aligned}
-   A&=\int_{-1}^1\left(1+\sqrt{1-y^2}-y^2\right)dy\\
-   &=2+\frac\pi2-\frac23\\
-   &=\frac\pi2+\frac43.
-   \end{aligned}
-   $
-
-### Q29 — Repeat of Elements Exercise 10 Q1(ii)
-
-**Intentional repetition:** this repeats Q01 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q1(ii)**
-
-Find the area bounded by $y=x^2$, $y=0$, and $x=1$.
-
-**Solution**
-
-The region lies above the $x$-axis and below $y=x^2$ for $0\le x\le1$:
-
-$
-\begin{aligned}
-A&=\int_0^1x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^1\\
-&=\frac13.
-\end{aligned}
-$
-
-### Q30 — Repeat of Elements Exercise 10 Q2(ii)
-
-**Intentional repetition:** this repeats Q02 verbatim; it is not an additional distinct textbook question.
-
-**Repeated copy of Elements · Exercise 10 · Q2(ii)**
-
-Find the area enclosed by $y^2=x$, $x=0$, and $y=1$.
-
-**Solution**
-
-Use horizontal strips because the curve is expressed as $x=y^2$. The right boundary is $x=y^2$ and the left boundary is $x=0$:
-
-$
-\begin{aligned}
-A&=\int_0^1(y^2-0)\,dy\\
-&=\left[\frac{y^3}{3}\right]_0^1\\
-&=\frac13.
-\end{aligned}
-$
-
-## Source coverage note
-
-This page now contains **30 numbered written-response entries** to satisfy the repository's structural minimum. Only **four are distinct Elements Exercise 10 parent questions** within the CHSE standard-form boundary. Q05–Q30 are explicitly identified verbatim repetitions of Q01–Q04; they must not be counted or described as 30 unique textbook questions or PYQs. No question wording, values, or source scope have been altered to manufacture extra distinct questions.
+- This page contains all 16 subparts in *Elements of Mathematics, Class XII*, Chapter 10, Exercise 10. There are no repeated entries and no invented questions.
+- The CHSE syllabus describes areas under simple curves, particularly lines, circles, parabolas and ellipses in standard form. The full Elements exercise also includes exponential, trigonometric and $y^2=x^3$ questions. They are retained because they are actual textbook exercise questions; their inclusion does not claim that every subpart is within the current CHSE examination scope.
+- These are textbook practice questions, not authenticated annual CHSE paper questions or JEE PYQs. See [Resources](/topics/maths/applications-of-integrals/resources/) for the textbook and syllabus references.
