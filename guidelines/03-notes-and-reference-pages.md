@@ -130,3 +130,7 @@ Use resources.md for a small, curated set of useful external references: textboo
 - Do not use Markdown image syntax or `<img src={...}>` for chapter SVGs. Those create a separate image document, so the page's selected `--n0ct-*` palette variables cannot flow into the SVG.
 - Use the `--n0ct-*` palette tokens for SVG fills, strokes and text. Avoid hard-coded theme colors. Give every SVG an accessible `<title>`, `<desc>` and `aria-labelledby`; keep IDs unique within the source and every fragment reference valid. `ThemeSvg` namespaces IDs when it inlines the SVG.
 - Public PWA PNG icons are a deliberate compatibility exception; they are app-install/notification assets, not chapter illustrations.
+
+## Incremental root Formula Sheet synchronization
+
+Whenever a chapter Formula Sheet is created or materially updated, update the matching subject-level root Formula Sheet index in the same change. Add an entry only after the chapter sheet has passed its syllabus/source and rendering checks; never pre-populate links for chapters that have not yet been generated and verified. The root index must list all and only the currently available, validated chapter sheets. This is an incremental update rule, not a bulk placeholder-generation task.
