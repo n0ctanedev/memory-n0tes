@@ -94,13 +94,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
@@ -204,13 +208,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
@@ -310,13 +318,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
@@ -416,13 +428,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
@@ -522,13 +538,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
@@ -628,13 +648,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
@@ -734,13 +758,17 @@ Find the areas of the regions in the following standard-curve questions:
 
 1. The circle has radius $2$. The line is at distance $d=2/\sqrt{1+3}=1$ from the centre, so the minor central angle is $2\cos^{-1}(1/2)=2\pi/3$. The minor region is sector minus triangle:
    $
-   A_{\mathrm{minor}}=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}
-   =\frac{4\pi}{3}-\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{minor}}&=\frac12(2^2)\frac{2\pi}{3}-\frac12(2^2)\sin\frac{2\pi}{3}\\
+   &=\frac{4\pi}{3}-\sqrt3.
+   \end{aligned}
    $
    The major region is the full circle minus the minor region:
    $
-   A_{\mathrm{major}}=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)
-   =\frac{8\pi}{3}+\sqrt3.
+   \begin{aligned}
+   A_{\mathrm{major}}&=4\pi-\left(\frac{4\pi}{3}-\sqrt3\right)\\
+   &=\frac{8\pi}{3}+\sqrt3.
+   \end{aligned}
    $
 2. The curves meet at $(0,0)$ and $(4a,4a)$. In the first quadrant, the upper curve is $y=2\sqrt{ax}$ and the lower curve is $y=x^2/(4a)$:
    $
