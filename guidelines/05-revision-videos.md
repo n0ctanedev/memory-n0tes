@@ -86,3 +86,10 @@ Match the current Class XII chapter and exam scope. A CBSE/NCERT/JEE resource ma
 - For Biology, start with the PW channel network and PW-affiliated verified teachers. Only move to another already-whitelisted source after checking that PW does not have a candidate meeting the slot's syllabus, language, runtime and coverage requirements.
 - For PW branch channels, verify official affiliation through PW cross-links, verified channel metadata or another authoritative PW channel. A familiar channel name alone is not verification.
 - Keep one candidate per required slot unless the existing page has a valid reason to show additional options. Use Next Toppers and PW strategically across the chapter rather than embedding duplicate videos.
+
+
+## Preferred-source fallback — strict
+
+- If PW is the required preferred provider (always for Biology) but no candidate meets the fixed slot duration/coverage rules, do not stretch, relabel or silently count an over-length video as a compliant slot.
+- Record the strongest verified PW alternative in that chapter's `resources.md` with exact channel, teacher when listed, publication date, actual/verified runtime, direct link and an explicit note explaining which required slot it exceeds or why it is not eligible.
+- For Biology, keep the compliant approved-source fallback in the slot only when no eligible PW video exists; the PW alternative must still be documented and surfaced as supplementary. This preserves PW-first sourcing without corrupting the duration rules.
