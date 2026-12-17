@@ -17,7 +17,7 @@ sidebar:
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
 | Matrices | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
-| Continuity and Differentiability | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
+| [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
 | [Applications of Derivatives](/topics/maths/applications-of-derivatives/) | Included; Unit III (35 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |
 | [Integrals](/topics/maths/integrals/) | Included; Unit III (35 marks shared) | Included — Unit 8, Integral Calculus. | Not included. |
 | Applications of the Integrals | Included; Unit III (35 marks shared) | Included — Unit 8, area under curves. | Not included. |

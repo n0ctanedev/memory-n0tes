@@ -1,0 +1,243 @@
+---
+title: "Continuity and Differentiability"
+description: "Odisha CHSE Class XII notes on continuity, differentiability, chain rule and derivative methods."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Continuity"
+  - "Continuity at a point"
+  - "Left hand limit"
+  - "Right hand limit"
+  - "Differentiability"
+  - "Derivative from first principles"
+  - "Chain rule"
+  - "Inverse trigonometric derivatives"
+  - "Exponential derivatives"
+  - "Logarithmic derivatives"
+  - "Implicit differentiation"
+  - "Logarithmic differentiation"
+  - "Parametric differentiation"
+  - "Second order derivatives"
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Continuity and Differentiability
+
+<small>Elements of Mathematics · Class XII · Chapter 7 · Odisha CHSE</small>
+
+**Quick Revision (under 30 minutes):** [Kuldeep Sir · Next Toppers Rapid Revision (12:19)](https://youtu.be/YVL3WuTM_DY) — a concise recap; use the CHSE scope list on this page to filter any CBSE-only additions.
+
+**Chapter One-Shot (60–90 min):** Not yet sourced. The available full chapter candidates checked in this pass exceed the strict runtime limit; see Resources.
+
+## Chapter map
+
+- [Continuity at a point](#continuity-at-a-point)
+- [Algebra of continuous functions](#algebra-of-continuous-functions)
+- [Differentiability](#differentiability)
+- [Standard derivatives and chain rule](#standard-derivatives-and-chain-rule)
+- [Inverse trigonometric derivatives](#inverse-trigonometric-derivatives)
+- [Implicit differentiation](#implicit-differentiation)
+- [Logarithmic differentiation](#logarithmic-differentiation)
+- [Parametric differentiation](#parametric-differentiation)
+- [Second-order derivatives](#second-order-derivatives)
+- [Final revision map](#final-revision-map)
+
+## CHSE scope
+
+The CHSE Class XII chapter specifies continuity and differentiability, chain rule, derivatives of $\sin^{-1}x$, $\cos^{-1}x$ and $\tan^{-1}x$, implicit differentiation, exponential/logarithmic functions, logarithmic differentiation, parametric differentiation and second-order derivatives. The syllabus allots 16 periods; it does not publish a separate chapter mark allocation.
+
+The Elements chapter also contains broader textbook sections. Board material here does not include the Mean Value Theorem or differentiation with respect to a function because those are not in the current CHSE Class XII chapter list.
+
+## Continuity at a point
+
+A function must be defined at $x=a$, have a finite two-sided limit there, and have that limit equal to its actual value.
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to a}f(x)=f(a)}
+$
+
+At an interior point, the left- and right-hand limits must agree:
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=f(a)}
+$
+
+At a closed-interval endpoint, use the appropriate one-sided limit. A removable discontinuity can be repaired by defining the function value equal to the existing limit.
+
+**Worked example — choose a parameter**
+
+For $f(x)=\begin{cases}ax+1,&x<2\\5,&x\ge2\end{cases}$, continuity at 2 requires $2a+1=5$, so $a=2$.
+
+## Algebra of continuous functions
+
+If $f$ and $g$ are continuous at $a$, then their sum, difference and product are continuous at $a$. Their quotient is continuous where $g(a)\ne0$. Composition preserves continuity where the composed values are defined.
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to a}[f(x)\pm g(x)]=f(a)\pm g(a)}
+$
+
+{/* reference-formula */}
+$
+\boxed{\lim_{x\to a}f(x)g(x)=f(a)g(a)}
+$
+
+## Differentiability
+
+The derivative is the limiting rate of change:
+
+{/* reference-formula */}
+$
+\boxed{f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}}
+$
+
+The left and right derivatives must both exist and agree. Differentiability implies continuity, but continuity does not imply differentiability. For $f(x)=|x|$, the left derivative at 0 is $-1$ and the right derivative is $1$; hence there is a corner and no derivative at 0.
+
+**Standard check:** first establish continuity at the point, then compare one-sided derivative limits where a piecewise definition or modulus creates a junction.
+
+## Standard derivatives and chain rule
+
+For differentiable $u=u(x)$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}u^n=nu^{n-1}u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}e^u=e^u u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}a^u=a^u\ln(a)\,u'}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\ln u=\frac{u'}{u}}
+$
+
+The chain rule is the derivative of the outer function evaluated at the inner function, multiplied by the derivative of that inner function. State the domain restriction before using a logarithm or square root.
+
+## Inverse trigonometric derivatives
+
+For $|u|<1$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\sin^{-1}u=\frac{u'}{\sqrt{1-u^2}}}
+$
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\cos^{-1}u=-\frac{u'}{\sqrt{1-u^2}}}
+$
+
+For real $u$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d}{dx}\tan^{-1}u=\frac{u'}{1+u^2}}
+$
+
+The inverse-cosine derivative carries a negative sign. Do not confuse an inverse trigonometric function with the reciprocal of a trigonometric function.
+
+## Implicit differentiation
+
+When $x$ and $y$ are linked by $F(x,y)=0$, treat $y$ as a function of $x$. Every differentiation of a $y$-term contributes a factor $dy/dx$.
+
+{/* reference-formula */}
+$
+\boxed{\frac{dy}{dx}=-\frac{F_x}{F_y}\quad(F_y\ne0)}
+$
+
+**Worked example**
+
+For $x^2+3y^2=5$:
+
+$
+2x+6y\frac{dy}{dx}=0
+$
+
+$
+\frac{dy}{dx}=-\frac{x}{3y}
+$
+
+## Logarithmic differentiation
+
+Use logarithmic differentiation when the variable occurs in both the base and exponent, or where a product/quotient contains many factors.
+
+For $y=u(x)^{v(x)}$ with $u>0$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{y'}{y}=v'\ln u+v\frac{u'}{u}}
+$
+
+**Worked example — $x^x$**
+
+For $x>0$, take logarithms: $\ln y=x\ln x$. Differentiate to obtain $y'/y=\ln x+1$:
+
+$
+y'=x^x(1+\ln x)
+$
+
+## Parametric differentiation
+
+If $x=x(t)$ and $y=y(t)$, and $dx/dt\ne0$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{dy}{dx}=\frac{dy/dt}{dx/dt}}
+$
+
+The second derivative is not simply the ratio of second parameter derivatives. Differentiate the first derivative with respect to $t$ and divide by $dx/dt$.
+
+**Worked example**
+
+For $x=a\cos t$ and $y=a\sin t$, $dy/dx=(a\cos t)/(-a\sin t)=-\cot t$.
+
+## Second-order derivatives
+
+The second derivative is the derivative of the first derivative:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d^2y}{dx^2}=\frac{d}{dx}\left(\frac{dy}{dx}\right)}
+$
+
+For parametric functions:
+
+{/* reference-formula */}
+$
+\boxed{\frac{d^2y}{dx^2}=\frac{1}{dx/dt}\frac{d}{dt}\left(\frac{dy/dt}{dx/dt}\right)}
+$
+
+**Worked example — inverse tangent**
+
+For $y=\tan^{-1}x$, $y'=1/(1+x^2)$, so $y''=-2x/(1+x^2)^2$.
+
+## Final revision map
+
+| Cue | Method | Check |
+|---|---|---|
+| Continuous at $a$ | Two-sided limit | Equal to $f(a)$ |
+| Piecewise junction | LHL and RHL | Also equal to function value |
+| Differentiability at $a$ | LHD and RHD | Both exist and agree |
+| Composite function | Chain rule | Multiply by inner derivative |
+| Variable power | Logarithmic differentiation | Check positive base |
+| Relation $F(x,y)=0$ | Implicit differentiation | Every $y$ term has $y'$ |
+| $x(t),y(t)$ | Parametric derivative | Divide by $dx/dt$ |
+| Second derivative | Differentiate $y'$ again | For parametric form divide by $dx/dt$ again |
+
+<Callout tone="warning" title="Outside the CHSE core">
+  JEE Main may include broader limits and function-graph coverage. Keep those extensions separate from the CHSE sequence. The Mean Value Theorem and differentiation with respect to a function are not included in the CHSE Board scope used for this chapter.
+</Callout>
+
+[Formula Sheet](/topics/maths/continuity-and-differentiability/formula-sheet/) · [Boards Questions](/topics/maths/continuity-and-differentiability/boards-questions/) · [JEE Main](/topics/maths/continuity-and-differentiability/jee-mains/) · [JEE Advanced](/topics/maths/continuity-and-differentiability/jee-advanced/)
