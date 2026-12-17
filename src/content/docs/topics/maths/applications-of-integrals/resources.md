@@ -14,7 +14,7 @@ sidebar:
 - [CHSE syllabus portal](https://chseodisha.nic.in/syllabus/) — verify cohort applicability and any later amendments.
 - **Elements of Mathematics, Class XII**, Odisha State Bureau, 2017 edition, ISBN 978-81-8005-397-9 — Chapter 10, “Area Under Plane Curves”, Exercise 10, Q3 and Q4. The Board page retains the CHSE-compatible standard-curve subparts and original parent question identities.
 - [Elements Class XII textbook PDF mirror](https://odishabooksolutions.com/adminPanel/assets/uploads/1704089929-chapter-file.pdf) — source file used to identify chapter/exercise locators.
-- [Exercise 10 worked-text reference](https://bseodishaguru.com/) — secondary locator aid; the Elements textbook remains the question source.
+- [Exercise 10 exercise listing and worked-text locator](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-10-ex-10/) — secondary transcription used to cross-check question numbers and subpart wording. The accepted Elements textbook remains the source of record.
 
 ## Board-bank coverage decision
 
