@@ -165,7 +165,7 @@ async function checkFormulaSheet(file, label) {
   // Subject-root Formula Sheets are compact catalogues: require substantial boxed formula
   // content, but allow unboxed inline conditions/notation alongside those results.
   const rootIndex = label.split("/").length === 2;
-  const boxedCount = spans.filter(tex => /\\boxed\\s*\\{/.test(tex)).length;
+  const boxedCount = spans.filter(tex => /\\boxed\s*\{/.test(tex)).length;
   if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
   if (rootIndex && boxedCount < 12) {
     errors.push(label + ": subject Formula Sheet must contain at least 12 boxed formulas, not a link-only index");
@@ -184,7 +184,7 @@ async function checkFormulaSheet(file, label) {
         errors.push(label + ": final formula-result " + (index + 1) + " is not boxed");
       }
     }
-  } else {
+  } else if (!rootIndex) {
     for (const [index, tex] of spans.entries()) {
       if (!/\\boxed\s*\{/.test(tex)) {
         errors.push(label + ": legacy formula " + (index + 1) + " is not individually boxed");
