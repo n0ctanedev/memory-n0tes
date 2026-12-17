@@ -12,6 +12,10 @@ sidebar:
 
 **Primary source:** Bureau's *Higher Secondary (+2) Elements of Mathematics*, Part II, Chapter 12 — Vectors. The chapter's exercise sequence is:
 
+[Maintainer-supplied primary PDF: Elements of Mathematics, Class XII, Part II](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf) — Chapter 12, Vectors.
+
+[Readable scan of Elements of Mathematics II](https://www.scribd.com/document/658942269/Elements-of-Mathmatics-II) — its title page identifies the Odisha State Bureau, the 2017 edition and ISBN 978-81-8005-397-9; Chapter 12's contents list identifies the vector chapter and the 12(a)–12(c) exercise sequence. Used as an edition/content cross-check.
+
 | Exercise | Textbook section | Exercise page |
 |---|---|---:|
 | 12(a) | Vector representation, direction, components, addition and position vectors | 353 |
@@ -27,7 +31,7 @@ sidebar:
 - [Exercise 12(d) — Elements extension locator](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-ex-12d/)
 - [Additional Vector exercise locator](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-additional-exercise/)
 
-The Boards Questions page contains 30 items mapped directly to numbered parts of Exercises 12(a)–12(c). Their task statements are condensed restatements for web readability; the exercise number is supplied for checking the original printed wording. Solutions on this site are independently worked and are not copied from the third-party solution pages. No invented “probable” questions are used.
+The Boards Questions page contains 30 direct written-response subquestions from Elements, Part II, Chapter 12, Exercises 12(a)–12(c). Printed task wording, mathematical data and exercise locators are retained; worked solutions are independently written. The multiple-choice items in Exercise 12(a), Question 1 are not converted into written questions. Exercise 12(d)'s triple-product/coplanarity/volume material is excluded from the current CHSE Vector bank.
 
 ## CHSE syllabus
 
@@ -47,15 +51,15 @@ The Elements book continues with Exercise 12(d). Those triple-product/coplanarit
 - [JEE Advanced 2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1.pdf) and [Paper 2](https://jeeadv.ac.in/past_qps/2018_2.pdf).
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for the Advanced extension; recheck against the 2027 detailed syllabus when published.
 
-The JEE Main bank contains **29 third-party paper records** from 2024–2026, with reported dates/shifts and individual source links. One non-vector-centered trigonometric item and one incomplete source record were excluded; a verified vector-product PYQ was used instead. The JEE Advanced bank contains **25 PYQs from 2011–2026**. Paper question numbers are corrected against the original subject papers where verified; the 2019 Paper 2 item is labelled by year/paper only because secondary locators conflict on its printed number.
+The JEE Main bank contains **29 third-party paper records** from 2024–2026: 26 choice-based and 3 numerical-response Quiz blocks. All questions have question-level secondary source locators and worked explanations; none is represented as official-paper-verified. One non-vector-centered trigonometric item and one incomplete source record were excluded; a verified vector-product PYQ was used instead. The JEE Advanced bank contains **23 supported third-party paper records** from 2011–2026, represented by 23 native Quiz blocks: 10 choice-based and 13 numerical-response. Two matching-type questions are excluded because the installed Starlight Quiz does not provide a matching response widget: JEE Advanced 2025 Paper 1 Q16 and 2013 Paper 2 Q39. They are not converted into invented MCQ or fill-in formats. The 2019 Paper 2 item remains labelled by year/paper only because secondary locators conflict on its printed number.
 
 **Visual audit:** the cube and triangle-direction questions include all coordinates or directed-side definitions needed to solve them. No answer depends on an omitted source-only diagram.
 
 ## Revision videos
 
-- **Required rapid recap:** [Vectors Class 12 RAPID REVISION](https://www.youtube.com/watch?v=Q31dVHCp404) — Kuldeep Sir, official Next Toppers 12th Science; approximately 18 minutes. Complete compressed chapter recap.
+- **Required rapid recap:** [Vectors Class 12 RAPID REVISION](https://www.youtube.com/watch?v=Q31dVHCp404) — Kuldeep Sir, official Next Toppers 12th Science; approximately 18 minutes. Complete compressed chapter recap. Publication date: not listed.
 - **Required full one-shot (60–90 min):** not yet sourced. No verified video in this runtime band by the currently approved Mathematics teachers/channels was identified for this release.
 - **Optional focused micro-revision (15–20 min):** not yet sourced. The 18-minute resource above is chapter-wide, not a focused subtopic lesson.
-- **Optional extended one-shot:** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session.
+- **Optional extended chapter one-shot (120–150 min):** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session. Publication date: not listed.
 
 The former PW JEE English session is approximately 282 minutes, so it does not meet the required 60–90-minute slot or the optional 120–150-minute extended slot and is not presented as a qualifying revision resource.

@@ -10,15 +10,21 @@ sidebar:
 
 ## CHSE syllabus and practice sources
 
-- [Official CHSE Odisha Class XII Mathematics syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — Unit VI, Probability, page 8. The board-core list is conditional probability, multiplication theorem, independent events, total probability, Bayes' theorem, random variables, probability distributions and mean. It does not list the addition theorem, variance or binomial distribution in this unit.
+- [CHSE Mathematics (Rationalised 2023), Class XII syllabus, printed pages 6–8](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf#page=6) — governing regular +2 Science Mathematics source. Unit VI includes conditional probability, multiplication theorem, independent events, total probability, Bayes' theorem, random variables, probability distributions and the mean of a random variable. The separate BFC PCMB Rationalised 2024 PDF is a vocational-stream document and is not the regular Science authority.
+- The regular +2 Science source above is the subject-specific Rationalised 2023 Class XII document; it remains the governing Mathematics source and must not be replaced by the vocational BFC PCMB syllabus.
 - [Official CHSE Mathematics Question Bank](https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf) — used to check CHSE-style question forms involving conditional probability, independence, Bayes' theorem and distributions. The questions on this site are independently worded practice; none is represented as an examination PYQ.
 - [Odisha State Bureau of Textbook Preparation and Production](https://textbookbureau.odisha.gov.in/) — publisher source for Bureau's Higher Secondary (+2) Elements of Mathematics.
+- [Maintainer-supplied Elements of Mathematics Class XII, Part 1 PDF](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf) — primary source for Chapter 6, Probability.
+- [Accessible scan of Elements of Mathematics Class XII, Part 1](https://www.scribd.com/document/713793048/2nd-Year-Math-Part-1-Sc2-Math1) — same 2017 edition and ISBN 978-81-8005-397-9; used as a readable edition cross-check when the maintainer-supplied PDF could not be rendered in the session.
+- [Elements, Exercise 6(c) — total probability and Bayes](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability/EXERCISES-6%28c%29/kve4418054-3) — exact exercise and question-number index.
+- [CHSE Probability Exercise 6(a) transcription and worked checks](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-6-ex-6a/) and [Exercise 6(c) transcription and worked checks](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-6-ex-6c/) — secondary cross-checks of the printed exercise wording and worked results.
 - [Elements of Mathematics, Class XII — Probability, Exercise 6(a)](https://www.embibe.com/books/Elements-of-Mathematics-Class-12/Probability/EXERCISES-6(a)/kve4418054-1) — exercise locator and question-style reference.
 - [Elements of Mathematics, Class XII — Probability, Exercise 6(b)](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability/EXERCISES-6(b)/kve4418054-2) — exercise locator and question-style reference.
 - [Elements of Mathematics — Probability chapter locator](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability) — use the printed book to confirm exact exercise numbering and wording.
+- [Elements of Mathematics — Exercise 6(d)](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability/EXERCISES-6%28d%29/kve4418054-4) — direct exercise locators for distribution and mean questions.
 - [Chapter 6 contents scan](https://odishabooksolutions.com/adminPanel/assets/uploads/1704089929-chapter-file.pdf#page=7) — the contents list covers conditional probability, independence, total probability/Bayes, random variables, mean/variance, Bernoulli trials and binomial distribution in Sections 6.1–6.9. This is a textbook reference, not the authority for the CHSE syllabus.
 
-The Boards Questions bank contains 30 original CHSE-core practice problems. It is informed by official CHSE question-bank themes and Elements exercise styles, but question wording and worked solutions are independently prepared. No unverified item is labelled a CHSE PYQ.
+The Boards Questions bank now contains 33 direct Elements of Mathematics Class XII Chapter 6 questions/subparts. Q01–Q30 retain exact locators from Exercises 6(a), 6(b) and 6(c); Q31–Q33 add Exercise 6(d) Q1 (validity of distributions), Q8 (normalisation and interval probabilities), and Q2 (distribution and mean for four doublet throws; variance omitted because it is not in CHSE Unit VI). These are textbook exercise selections, not annual-paper PYQs.
 
 ## JEE Main
 
@@ -26,7 +32,7 @@ The Boards Questions bank contains 30 original CHSE-core practice problems. It i
 - [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) and [Wegenz Probability archive](https://pyq.wegenz.in/main/maths/probability/) — secondary question-level discovery sources for the linked Main records from 2022–2026.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
 
-The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2026. Each question carries its reported exam date/shift and an individual source record. These are identified as secondary paper records, not NTA-hosted reproductions; solutions and final values have been independently recalculated. No publisher/sample questions or invented fillers are mixed into this PYQ set.
+The JEE Main bank contains **41 third-party paper records** from 2022–2026: 34 choice-based questions and 7 numerical-response questions. Twenty-nine existing records were retained (including the three formerly collapsed numerical questions converted to native exact-match inputs), and 12 additional 2025–2026 records were added after duplicate and syllabus checks. Every item has a question-level source locator and a recalculated solution. None is represented as independently verified against the original NTA paper; secondary records are labelled as such. No publisher/sample questions or invented fillers are mixed into this set.
 
 ## JEE Advanced
 
@@ -37,13 +43,38 @@ The JEE Main bank contains **29 third-party paper transcriptions** from 2022–2
 - [JEE Advanced 2026 Paper 1 final solutions](https://jeeadv.ac.in/documents/p1_solutions_final.pdf) — official final answer record for the 2026 multiple-correct Probability question.
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for this bank. Bernoulli/binomial-distribution archive entries are excluded because the detailed syllabus does not list that distribution. Recheck against the 2027 detailed syllabus when published.
 
-The JEE Advanced bank contains **25 distinct PYQ stems** (27 response cards because two original paragraphs each contain two linked subquestions). Shared paragraphs are written once and counted once. Official paper question numbers are used where checked; chapter-archive indices are not passed off as exam question numbers.
+### Additional question-level source records (secondary; not official-paper-verified)
+
+| Exam and locator | Question family and source |
+|---|---|
+| JEE Main 2025 · 2 April · Shift 2 · Maths Q9 | Three-bag conditional probability. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-02-shift-2/q9). |
+| JEE Main 2025 · 3 April · Shift 1 · Maths Q22 | Dictionary-rank probability distribution over five-letter words; cross-topic with permutations and geometric progression. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-03-shift-1/q22). |
+| JEE Main 2025 · 3 April · Shift 2 · Maths Q8 | Discrete random-variable distribution and tail probability. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-03-shift-2/q8). |
+| JEE Main 2025 · 4 April · Shift 2 · Maths Q23 | Lost-card Bayes problem with numerical response. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q23). |
+| JEE Main 2025 · 7 April · Shift 2 · Maths Q9 | Discrete random-variable distribution with a moment condition. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-2/q9). |
+| JEE Main 2025 · 7 April · Shift 2 · Maths Q10 | Bayes' theorem with a double-headed coin. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-2/q10). |
+| JEE Main 2025 · 8 April · Shift 2 · Maths Q9 | Conditional probability on a union with a complement. [Question record](https://www.lumiprep.com/past-papers/jee-main/2025/apr-08-shift-2/q9). |
+| JEE Main 2026 · 4 April · Shift 1 · Maths Q21 | Overlapping coin-toss window constraints; numerical response. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-1/q21). |
+| JEE Main 2026 · 4 April · Shift 2 · Maths Q21 | Selecting an increasing arithmetic progression from 31 dates; numerical response. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q21). |
+| JEE Main 2026 · 5 April · Shift 1 · Maths Q7 | Bayes' theorem from partial word evidence; intended equal-origin/uniform visible-pair model stated in solution. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-1/q7). |
+| JEE Main 2026 · 5 April · Shift 2 · Maths Q8 | Law of total probability from captain selection and win rates. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-2/q8). |
+| JEE Main 2026 · 8 April · Shift 2 · Maths Q6 | Bayes' theorem with three modes of transport and lateness. [Question record](https://www.lumiprep.com/past-papers/jee-main/2026/apr-08-shift-2/q6). |
+
+### Additional question-level source record
+
+| Exam and locator | Question family and source |
+|---|---|
+| JEE Advanced 2024 · Paper 1 · Maths Q13 | Discrete random variable with linearly increasing probability mass; third-party paper record reports answer 42. The original paper was not independently inspected in this audit. [Question record](https://www.dronacharya.ai/exams/jee-advanced/2024/paper-1/maths/q13). |
+
+The JEE Advanced bank now contains **24 supported third-party paper stems**, represented by 24 native Quiz blocks (14 choice-based and 10 numerical-response). Shared 2021 Paper 1 Q5–Q6 remains one stem with two answer fields. All entries have question-level secondary locators and checked solutions; no question is described as official-paper-verified without direct inspection.
+
+**Source-format exclusions:** JEE Advanced 2022 Paper 1 Q16 is matching type; the installed Starlight Quiz has no matching response widget, so it is not reproduced in a false format. JEE Advanced 2018 Paper 1 Q17–Q18 shares one seating passage but requires two independent single-correct responses; the Quiz component accepts one response per block, so the shared passage cannot be retained faithfully without splitting or duplicating the stem. A 2026 Paper 2 Q11 random-variable record was also reviewed but not added: its reported accepted answer is a tolerance interval (99–101), while the installed numerical Quiz checker uses exact matching. These are deliberate format-preserving exclusions, not a claim that the PYQ pool is exhausted.
 
 ## Revision videos
 
-- **Required rapid chapter recap:** [Probability Class 12 RAPID REVISION](https://www.youtube.com/watch?v=SRJ1B8XOP4Y) — Kuldeep Sir, official Next Toppers 12th Science; approximately 21 minutes.
+- **Required rapid chapter recap:** [Probability Class 12 RAPID REVISION](https://www.youtube.com/watch?v=SRJ1B8XOP4Y) — Kuldeep Sir, official Next Toppers 12th Science; approximately 21 minutes. Publication date: not listed.
 - **Required full chapter one-shot (60–90 minutes):** not yet sourced. No video in this strict runtime band by the currently approved Mathematics teachers/channels was verified for this release.
 - **Optional focused micro-revision (15–20 minutes):** not yet sourced. The 21-minute video above is a complete rapid chapter recap, not a focused subtopic lesson.
-- **Optional extended one-shot:** [Probability One Shot Maths 2024–25](https://www.youtube.com/watch?v=I4WvS7_rk8k) — Ushank Sir, official Science and Fun Education; 135 minutes (2 h 15 min), with NCERT concepts and worked examples.
+- **Optional extended one-shot (120–150 minutes):** [Probability One Shot Maths 2024–25](https://www.youtube.com/watch?v=I4WvS7_rk8k) — Ushank Sir, official Science and Fun Education; 135 minutes (2 h 15 min), with NCERT concepts and worked examples. Publication date: not listed.
 
 The CBSE/NCERT videos are supplementary resources, not evidence that the lesson exactly follows CHSE's rationalised scope. Use the CHSE syllabus as the board authority.

@@ -27,7 +27,7 @@ tags:
   - "Parallelepiped volume"
 ---
 
-import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import vectorParallelogramSvg from './assets/vector-parallelogram.svg?raw';
 import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
@@ -71,6 +71,8 @@ import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
   </Tabs>
 </div>
 
+**Chapter One-Shot · 60–90 min:** Not yet sourced. The 143-minute full chapter session remains in the optional Extended Chapter One-Shot slot.
+
 ## Chapter map
 
 - [Scalars, vectors and notation](#scalars-vectors-and-notation)
@@ -80,7 +82,7 @@ import vectorCrossProductSvg from './assets/vector-cross-product.svg?raw';
 - [Section formula](#section-formula)
 - [Scalar product and projections](#scalar-product-and-projections)
 - [Vector product and area](#vector-product-and-area)
-- [Elements / JEE Advanced extension](#elements-and-jee-advanced-extension)
+- [Elements / JEE Advanced 2026 reference extension](#elements-and-jee-advanced-2026-reference-extension)
 - [Final revision map](#final-revision-map)
 
 ## CHSE syllabus scope
@@ -395,9 +397,52 @@ $
 
 The cross-product magnitude is never negative. If the vectors are parallel, the area is zero.
 
-## Elements and JEE Advanced extension
 
-The following topics are useful for the Elements text and JEE Advanced, but they are **not part of the CHSE Vector Algebra core list or the published JEE Main 2027 vector unit**. Keep them separate during board revision. The JEE Advanced 2027 syllabus page should be checked again when its new syllabus is published.
+## Final revision map
+
+| Task | Use | Check |
+|---|---|---|
+| Find magnitude | Square-root of sum of component squares | Non-negative result |
+| Find unit vector | Divide by magnitude | Original vector must be non-zero |
+| Find direction cosines | Divide components by magnitude | $l^2+m^2+n^2=1$ |
+| Join two points | Terminal position vector minus initial | Keep order $B-A$ |
+| Add vectors | Add corresponding components | Also use head-to-tail geometry |
+| Divide a segment internally | $(n\vec a+m\vec b)/(m+n)$ | Opposite-segment coefficients |
+| Divide externally | $(m\vec b-n\vec a)/(m-n)$ | Directed ratio; $m\ne n$ |
+| Find angle | Dot product | Both magnitudes non-zero |
+| Project onto a vector | Dot product divided by $|\vec b|$ or $|\vec b|^2$ | Projection direction is $\vec b$ |
+| Find cross product | Determinant / component expansion | Right-hand order matters |
+| Find area | Cross-product magnitude | Triangle has factor $1/2$ |
+
+
+## Last-minute rapid recall
+
+Use this as a final 5–10-minute scan after you have practised the methods. It is a memory check, not a replacement for worked problems.
+
+| Prompt | Recall immediately |
+|---|---|
+| Magnitude | $|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}$ |
+| Unit vector | Divide a non-zero vector by its magnitude |
+| Direction cosines | Component divided by magnitude; $l^2+m^2+n^2=1$ |
+| Vector from $A$ to $B$ | Terminal position vector minus initial position vector |
+| Internal division | Opposite segment lengths are the coefficients |
+| Dot product | Scalar; use cosine; zero for perpendicular non-zero vectors |
+| Cross product | Vector; use sine; reverse order changes the sign |
+| Area | Parallelogram: cross-product magnitude; triangle: half |
+| Triple product | Extension only; not needed for CHSE Vector core |
+
+**Five traps to eliminate:** do not reverse $\overrightarrow{AB}$; do not divide by the magnitude of a zero vector; do not swap $\vec a\times\vec b$ with $\vec b\times\vec a$; do not forget the factor $1/2$ for a triangle; and do not mix triple-product extensions into the CHSE core.
+
+**Before closing the chapter:** check one magnitude/unit-vector problem, one section-formula problem, one dot-product/angle problem and one cross-product/area problem without looking at the formula sheet.
+
+## Elements and JEE Advanced 2026 reference extension
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board and JEE Main 2027 core:** The following triple-product material is retained for Elements textbook practice and JEE Advanced preparation. It is explicitly listed in the published JEE Advanced 2026 syllabus; the 2027 syllabus was pending at the audit date.
+</Aside>
+
+
+The scalar and vector triple products and their geometrical interpretations are explicitly included in the published JEE Advanced 2026 syllabus. They are not in the CHSE M9 core list or JEE Main 2027 Unit 12. The JEE Advanced 2027 syllabus was still pending at the audit date, so this remains a 2026 reference—not a claim about the 2027 paper.
 
 ### Scalar triple product
 
@@ -459,43 +504,5 @@ $
 $
 
 Its result is in the plane of $\vec b$ and $\vec c$.
-
-## Final revision map
-
-| Task | Use | Check |
-|---|---|---|
-| Find magnitude | Square-root of sum of component squares | Non-negative result |
-| Find unit vector | Divide by magnitude | Original vector must be non-zero |
-| Find direction cosines | Divide components by magnitude | $l^2+m^2+n^2=1$ |
-| Join two points | Terminal position vector minus initial | Keep order $B-A$ |
-| Add vectors | Add corresponding components | Also use head-to-tail geometry |
-| Divide a segment internally | $(n\vec a+m\vec b)/(m+n)$ | Opposite-segment coefficients |
-| Divide externally | $(m\vec b-n\vec a)/(m-n)$ | Directed ratio; $m\ne n$ |
-| Find angle | Dot product | Both magnitudes non-zero |
-| Project onto a vector | Dot product divided by $|\vec b|$ or $|\vec b|^2$ | Projection direction is $\vec b$ |
-| Find cross product | Determinant / component expansion | Right-hand order matters |
-| Find area | Cross-product magnitude | Triangle has factor $1/2$ |
-| Test coplanarity (extension) | Scalar triple product $=0$ | Use vectors from a common point |
-
-
-## Last-minute rapid recall
-
-Use this as a final 5–10-minute scan after you have practised the methods. It is a memory check, not a replacement for worked problems.
-
-| Prompt | Recall immediately |
-|---|---|
-| Magnitude | $|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}$ |
-| Unit vector | Divide a non-zero vector by its magnitude |
-| Direction cosines | Component divided by magnitude; $l^2+m^2+n^2=1$ |
-| Vector from $A$ to $B$ | Terminal position vector minus initial position vector |
-| Internal division | Opposite segment lengths are the coefficients |
-| Dot product | Scalar; use cosine; zero for perpendicular non-zero vectors |
-| Cross product | Vector; use sine; reverse order changes the sign |
-| Area | Parallelogram: cross-product magnitude; triangle: half |
-| Triple product | Extension only; not needed for CHSE Vector core |
-
-**Five traps to eliminate:** do not reverse $\overrightarrow{AB}$; do not divide by the magnitude of a zero vector; do not swap $\vec a\times\vec b$ with $\vec b\times\vec a$; do not forget the factor $1/2$ for a triangle; and do not mix triple-product extensions into the CHSE core.
-
-**Before closing the chapter:** check one magnitude/unit-vector problem, one section-formula problem, one dot-product/angle problem and one cross-product/area problem without looking at the formula sheet.
 
 [Formula sheet](/topics/maths/vector-algebra/formula-sheet/) · [Derivations](/topics/maths/vector-algebra/derivations/) · [Boards Questions](/topics/maths/vector-algebra/boards-questions/) · [General MCQ](/topics/maths/vector-algebra/general-mcq/) · [JEE Main](/topics/maths/vector-algebra/jee-mains/) · [JEE Advanced](/topics/maths/vector-algebra/jee-advanced/) · [Resources](/topics/maths/vector-algebra/resources/)

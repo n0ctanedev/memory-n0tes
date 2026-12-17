@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — General MCQ"
-description: "25 progressive objective questions on electric potential, potential energy, conductors, dielectrics and capacitors."
+description: "28 progressive objective questions on potential, equipotentials, conductors, dielectrics and capacitor networks."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,291 +10,439 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electrostatic Potential and Capacitance — General MCQ
 
-These original practice items progress from definitions and direct calculations to capacitor combinations and reasoning. None is represented as a dated CHSE, JEE or NEET PYQ.
+This bank contains **28 distinct MCQs**. Ten are paraphrased adaptations of identified NCERT Exemplar questions; the remaining 18 are independently written practice. No item is presented as a CHSE, JEE or NEET previous-year question. Multi-select items use the native Quiz multiple-answer format.
 
-## Potential and potential energy
+## Electric potential and potential energy
 
-<Quiz id="epc-gen-01" title="SI unit of electric potential">
-The SI unit of electric potential is:
+<Quiz id="epc-gen-01" title="Potential due to a point charge">
+A point charge of $+3\,\mu\mathrm C$ is in vacuum. The electric potential at a point $0.30\,\mathrm m$ away, taking zero potential at infinity, is:
 
-- [ ] Coulomb
-- [ ] Joule
-- [x] Volt
-- [ ] Newton per metre
-
----
-
-Potential is work per unit charge. Its SI unit is $\mathrm{J/C}$, called the volt.
-</Quiz>
-
-<Quiz id="epc-gen-02" title="Potential due to a point charge">
-The potential at a point a distance $r$ from a point charge $q$ is:
-
-- [ ] $kq/r^2$
-- [x] $kq/r$
-- [ ] $kq r$
-- [ ] $kq^2/r$
+- [ ] $9.0\times10^3\,\mathrm V$
+- [ ] $3.0\times10^4\,\mathrm V$
+- [x] $9.0\times10^4\,\mathrm V$
+- [ ] $9.0\times10^5\,\mathrm V$
 
 ---
 
-With zero potential at infinity, $V=kq/r$. The electric field, not potential, has inverse-square dependence.
+$V=kq/r=(9\times10^9)(3\times10^{-6})/0.30=\boxed{9.0\times10^4\,\mathrm V}$. The sign is positive because the source charge is positive.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-03" title="Sign of potential">
-The electric potential due to an isolated negative point charge is:
+<Quiz id="epc-gen-02" title="Potential by superposition">
+Point P is $0.20\,\mathrm m$ from a $+4\,\mu\mathrm C$ charge and $0.40\,\mathrm m$ from a $-2\,\mu\mathrm C$ charge. The resultant potential at P in vacuum is:
 
-- [ ] Always positive
-- [x] Negative when zero is chosen at infinity
-- [ ] Always zero
-- [ ] Independent of the sign of charge
+- [ ] $4.5\times10^4\,\mathrm V$
+- [ ] $9.0\times10^4\,\mathrm V$
+- [x] $1.35\times10^5\,\mathrm V$
+- [ ] $2.25\times10^5\,\mathrm V$
 
 ---
 
-The expression $V=kq/r$ retains the algebraic sign of the source charge. A negative $q$ produces negative potential.
+Potential is scalar, so add signed contributions:
+$V_P=9\times10^9\left(\frac{4\times10^{-6}}{0.20}-\frac{2\times10^{-6}}{0.40}\right)
+=9\times10^9(15\times10^{-6})
+=\boxed{1.35\times10^5\,\mathrm V}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-04" title="Potential and distance">
-The distance from a point charge is increased from $r$ to $3r$. The potential magnitude changes by a factor of:
+<Quiz id="epc-gen-03" title="Potential difference in a uniform field">
+A positive charge moves $0.10\,\mathrm m$ parallel to a uniform electric field of magnitude $500\,\mathrm{N/C}$. The potential difference $V_{\rm final}-V_{\rm initial}$ is:
 
-- [ ] 9
-- [ ] 3
-- [x] 1/3
-- [ ] 1/9
+- [ ] $+500\,\mathrm V$
+- [x] $-50\,\mathrm V$
+- [ ] $+50\,\mathrm V$
+- [ ] $-5\,\mathrm V$
 
 ---
 
-Since $|V|\propto1/r$, the new magnitude is one-third of the original.
+Potential decreases in the direction of the field:
+$\Delta V=-Ed=-(500)(0.10)=\boxed{-50\,\mathrm V}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-05" title="Work and potential difference">
-A charge of $3\ \mathrm C$ moves through a potential difference of $4\ \mathrm V$. The magnitude of work is:
+<Quiz id="epc-gen-04" title="Potential due to a short dipole">
+At a distant point $r$ from a short electric dipole of moment $p$, the angle between $\vec p$ and the position vector is $\theta$. Its potential is:
 
-- [ ] $1.33\ \mathrm J$
-- [ ] $7\ \mathrm J$
-- [x] $12\ \mathrm J$
-- [ ] $24\ \mathrm J$
+- [ ] $\dfrac{p\sin\theta}{4\pi\varepsilon_0r^2}$
+- [x] $\dfrac{p\cos\theta}{4\pi\varepsilon_0r^2}$
+- [ ] $\dfrac{p\cos\theta}{4\pi\varepsilon_0r^3}$
+- [ ] $\dfrac{p}{4\pi\varepsilon_0r}$
 
 ---
 
-$|W|=|q\Delta V|=3\times4=12\ \mathrm J$.
+For $r$ much greater than the dipole separation, the leading dipole potential is
+$V=\dfrac{1}{4\pi\varepsilon_0}\dfrac{p\cos\theta}{r^2}$. The inverse-square dependence distinguishes potential from the dipole field, which varies as $r^{-3}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-06" title="Potential due to equal and opposite charges">
-Two equal and opposite charges are placed at equal distances from point P. Their resultant potential at P is:
+<Quiz id="epc-gen-05" title="Zero-potential locus of equal opposite charges">
+Equal charges $+q$ and $-q$ are fixed at two points. In three-dimensional space, the locus of points having zero potential due to this pair is:
 
-- [x] Zero
+- [ ] A sphere centred on $+q$
+- [ ] A sphere centred midway between the charges
+- [x] The perpendicular-bisector plane of the line joining the charges
+- [ ] The line joining the two charges only
+
+---
+
+$V=kq/r_+-kq/r_-$. It vanishes when $r_+=r_-$. The set of all points equidistant from the two charges is the plane perpendicular to their joining line through its midpoint.
+
+Original practice — not a PYQ.
+</Quiz>
+
+<Quiz id="epc-gen-06" title="Potential energy of a three-charge system">
+Three charges occupy the vertices of an equilateral triangle of side $0.30\,\mathrm m$: $q_1=+2\,\mu\mathrm C$, $q_2=+2\,\mu\mathrm C$ and $q_3=-1\,\mu\mathrm C$. Taking zero energy at infinite separation, the total electrostatic potential energy is:
+
+- [x] $0$
+- [ ] $+0.06\,\mathrm J$
+- [ ] $-0.06\,\mathrm J$
+- [ ] $+0.12\,\mathrm J$
+
+---
+
+Add the energy of each pair:
+$U=\dfrac{k}{r}(q_1q_2+q_1q_3+q_2q_3)$.
+The products sum to $(4-2-2)\times10^{-12}\,\mathrm C^2=0$, so $U=\boxed{0}$. All three pairs must be included.
+
+Original practice — not a PYQ.
+</Quiz>
+
+<Quiz id="epc-gen-07" title="Potential energy of a charge released in a field">
+**NCERT Exemplar adaptation · Chapter 2, MCQ I, Q2.2**
+
+A positively charged particle is released from rest in a uniform electric field. As it moves freely, its electric potential energy:
+
+- [ ] Remains constant because the field is uniform
+- [ ] Increases because it moves along the field
+- [x] Decreases because it moves along the field
+- [ ] Decreases because it moves opposite to the field
+
+---
+
+The electric force on a positive charge is along $\vec E$, so the field does positive work. For a conservative electrostatic force, $\Delta U=-W_{\rm field}<0$.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ I, Q2.2. The stem and options are paraphrased.
+</Quiz>
+
+## Equipotential surfaces and conductors
+
+<Quiz id="epc-gen-08" title="Work between the same equipotential values">
+**NCERT Exemplar adaptation · Chapter 2, MCQ I, Q2.3**
+
+A charge is moved from a point at $20\,\mathrm V$ to a point at $40\,\mathrm V$. Three different equipotential diagrams represent different field distributions but have the same endpoint potentials. The work done by the electric field is:
+
+- [ ] Greatest in the diagram with the most widely spaced surfaces
+- [ ] Least in the diagram with the most closely spaced surfaces
+- [x] The same in all three diagrams
+- [ ] Dependent on the path between the endpoints
+
+---
+
+For a charge $q$, $W_{\rm field}=q(V_A-V_B)$. The endpoints and their potentials are unchanged, so the work is unchanged. Equipotential spacing changes the local field, not the endpoint potential difference.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ I, Q2.3. The original figure is not reproduced; its equal-endpoint-potential comparison is stated in words.
+</Quiz>
+
+<Quiz id="epc-gen-09" title="Field and potential inside a charged conductor">
+**NCERT Exemplar adaptation · Chapter 2, MCQ I, Q2.4**
+
+A charged conducting sphere has potential $100\,\mathrm V$ at its surface. Consider:
+
+S1: The electric field at every point inside the conducting material is zero.
+
+S2: The potential at every point inside the conducting material is $100\,\mathrm V$.
+
+Which statement is correct?
+
+- [ ] S1 is true, but S2 is false
+- [ ] Both S1 and S2 are false
+- [x] Both are true, and S1 explains S2
+- [ ] Both are true, but are independent
+
+---
+
+In electrostatic equilibrium, $\vec E=0$ inside the conductor. Since $\vec E=-\nabla V$, the potential has no spatial variation there. It equals the surface potential, $100\,\mathrm V$.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ I, Q2.4. The statements are paraphrased.
+</Quiz>
+
+<Quiz id="epc-gen-10" title="Equipotentials far from a charged system">
+**NCERT Exemplar adaptation · Chapter 2, MCQ I, Q2.5**
+
+Far from a finite collection of charges whose net charge is non-zero, the equipotential surfaces are approximately:
+
+- [x] Spheres
+- [ ] Planes
+- [ ] Paraboloids
+- [ ] Ellipsoids
+
+---
+
+At sufficiently large distance, the leading contribution is the monopole term $V\approx kQ_{\rm net}/r$. Constant $V$ therefore corresponds approximately to constant $r$, a spherical surface.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ I, Q2.5. The item is paraphrased.
+</Quiz>
+
+<Quiz id="epc-gen-11" title="Equipotentials in a uniform z-directed field">
+**NCERT Exemplar adaptation · Chapter 2, MCQ II, Q2.7 · multiple correct**
+
+A uniform electric field points in the positive $z$ direction. At a fixed value of $z$, the electric potential is the same:
+
+- [ ] At every point in space, regardless of $z$
+- [x] For any value of $x$
+- [x] For any value of $y$
+- [x] Throughout the $x$-$y$ plane
+
+---
+
+For $\vec E=E_0\hat z$, the potential can be written $V=-E_0z+V_0$. It depends on $z$ but not on $x$ or $y$. Thus the last three statements are correct; it is not constant throughout all space.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ II, Q2.7. Multiple-answer response preserved.
+</Quiz>
+
+<Quiz id="epc-gen-12" title="Spacing of equipotential surfaces">
+**NCERT Exemplar adaptation · Chapter 2, MCQ II, Q2.8 · multiple correct**
+
+Which statements about equipotential surfaces are correct?
+
+- [x] For equal potential steps, they are closer where the electric field is stronger.
+- [x] They are more crowded near sharp regions of a conductor.
+- [x] They are more crowded near regions of high charge density.
+- [ ] They are always equally spaced.
+
+---
+
+For nearby equipotentials, $|E|\approx|\Delta V|/\Delta n$. For a fixed potential step, stronger fields correspond to smaller normal separation. The other two statements describe the associated concentration of field near sharp conductors and high charge-density regions.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ II, Q2.8. Multiple-answer response preserved.
+</Quiz>
+
+<Quiz id="epc-gen-13" title="Work along an equipotential">
+**NCERT Exemplar adaptation · Chapter 2, MCQ II, Q2.9**
+
+A test charge moves from A to B along one equipotential surface. The work done by the electrostatic field is:
+
 - [ ] Positive
 - [ ] Negative
-- [ ] Infinite
-
----
-
-Potential is scalar. The equal positive and negative contributions cancel algebraically.
-</Quiz>
-
-<Quiz id="epc-gen-07" title="Potential energy of like charges">
-The electrostatic potential energy of two like point charges, taking zero at infinite separation, is:
-
-- [ ] Negative
-- [x] Positive
-- [ ] Always zero
-- [ ] Dependent only on their masses
-
----
-
-$U=kq_1q_2/r$. Like charges have $q_1q_2>0$, so their interaction energy is positive.
-</Quiz>
-
-<Quiz id="epc-gen-08" title="Dipole energy at right angles">
-The potential energy of a dipole in a uniform field is zero when its dipole moment is:
-
-- [ ] Parallel to the field
-- [ ] Antiparallel to the field
-- [x] Perpendicular to the field
-- [ ] At $45^\circ$
-
----
-
-$U=-pE\cos\theta$. At $\theta=90^\circ$, the cosine is zero.
-</Quiz>
-
-## Conductors and dielectrics
-
-<Quiz id="epc-gen-09" title="Field inside a conductor">
-The electric field inside the conducting material in electrostatic equilibrium is:
-
-- [ ] Maximum
 - [x] Zero
-- [ ] Infinite
-- [ ] Equal to the external field
+- [ ] Dependent on the length of the path
 
 ---
 
-Free charges redistribute until the field within the conducting material vanishes.
+An equipotential has $V_A=V_B$. Therefore $W_{\rm field}=q(V_A-V_B)=0$, regardless of path length.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ II, Q2.9.
 </Quiz>
 
-<Quiz id="epc-gen-10" title="Conductor potential">
-A conductor in electrostatic equilibrium is:
+<Quiz id="epc-gen-14" title="Far-field potential of a non-neutral charge distribution">
+A finite charge distribution has total charge $Q_{\rm net}\ne0$. At distances much larger than the size of the distribution, which approximation best describes its potential?
 
-- [ ] At different potentials at different surface points
-- [x] An equipotential body
-- [ ] Necessarily at zero potential
-- [ ] Always electrically neutral
+- [ ] A constant independent of distance
+- [ ] A term proportional to $1/r^2$
+- [x] A monopole term proportional to $Q_{\rm net}/r$
+- [ ] A term proportional only to the dipole moment divided by $r^3$
 
 ---
 
-If a potential difference existed within the conductor, free charges would move. Equilibrium requires a single potential throughout the conductor.
+The leading far-field term for non-zero net charge is $V\approx kQ_{\rm net}/r$. Dipole and higher multipole contributions decay faster with distance.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-11" title="Excess charge on a conductor">
-For an isolated conductor in electrostatic equilibrium, excess charge resides:
+<Quiz id="epc-gen-15" title="Surface charge density of equal-potential spheres">
+**NCERT Exemplar adaptation · Chapter 2, Short Answer, Q2.14**
 
-- [ ] Uniformly throughout its volume
-- [x] On its surface
-- [ ] Only at its centre
-- [ ] Only at sharp points
+Two isolated conducting spheres of radii $R$ and $2R$ are at the same potential. The smaller sphere has:
+
+- [ ] Half the charge and half the surface charge density
+- [ ] The same charge and the same surface charge density
+- [x] Half the charge but twice the surface charge density
+- [ ] Twice the charge and half the surface charge density
 
 ---
 
-In electrostatic equilibrium, excess charge lies on the outer surface. Its surface density need not be uniform unless the geometry and surroundings have the required symmetry.
+For an isolated sphere, $V=kQ/R$. Equal potential gives $Q\propto R$, so the smaller sphere carries half the charge. Its surface area is one-quarter as large; hence $\sigma=Q/(4\pi R^2)$ is twice as large.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, Short Answer, Q2.14. The comparison is paraphrased.
 </Quiz>
 
-<Quiz id="epc-gen-12" title="Dielectric polarisation">
-When a dielectric is placed in an external electric field, it becomes polarised because:
+<Quiz id="epc-gen-16" title="Direction of electron motion in an electrostatic potential">
+**NCERT Exemplar adaptation · Chapter 2, Very Short Answer, Q2.15**
 
-- [ ] Free electrons travel through the entire dielectric
-- [x] Bound positive and negative charges are slightly displaced
-- [ ] All atoms become ions
-- [ ] The dielectric loses all bound charges
+In an electrostatic field, a free electron is acted on by a force tending to move it toward a region of:
+
+- [ ] Lower electric potential
+- [x] Higher electric potential
+- [ ] Zero electric potential only
+- [ ] Constant electric potential everywhere
 
 ---
 
-The external field shifts bound charges slightly, producing dipoles and bound surface charge.
+The electric field points toward decreasing potential, $\vec E=-\nabla V$. The force on an electron is $-e\vec E$, opposite to the field, so it points toward increasing potential.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, Very Short Answer, Q2.15. The item is paraphrased.
 </Quiz>
 
-<Quiz id="epc-gen-13" title="Free and bound charge">
-Bound charges in a dielectric are associated with:
+## Dielectrics and parallel-plate capacitors
 
-- [ ] Charge carriers freely flowing through a wire
-- [x] Polarisation of the dielectric material
-- [ ] The battery terminals only
-- [ ] The vacuum permittivity
+<Quiz id="epc-gen-17" title="Polarisation of a dielectric">
+A dielectric is placed in an external electric field. Which microscopic change best describes ordinary dielectric polarisation?
+
+- [ ] Free electrons flow through the dielectric as in a metal
+- [x] Bound positive and negative charge centres are displaced slightly relative to one another
+- [ ] Every molecule loses all its electrons
+- [ ] The dielectric becomes a perfect conductor
 
 ---
 
-Bound charge results from the displacement of bound charge centres during polarisation, not free conduction through the dielectric.
+Polarisation is a small separation or alignment of bound charges. It produces bound charge on the dielectric surfaces; it is not bulk conduction through the insulating material.
+
+Original practice — not a PYQ.
 </Quiz>
 
-## Capacitance and combinations
+<Quiz id="epc-gen-18" title="Parallel-plate capacitance scaling">
+A parallel-plate capacitor has plate area $A$, separation $d$ and a uniform dielectric of relative permittivity $K$. Edge effects are negligible. If the area is doubled and the separation is halved, its new capacitance is:
 
-<Quiz id="epc-gen-14" title="Definition of capacitance">
-Capacitance of a capacitor is:
-
-- [ ] $V/Q$
-- [x] $Q/V$
-- [ ] $QV$
-- [ ] $Q+V$
+- [ ] $C/4$
+- [ ] $C/2$
+- [ ] $2C$
+- [x] $4C$
 
 ---
 
-By definition, $C=Q/V$ for the magnitude of charge on either plate and potential difference between them.
+$C=K\varepsilon_0A/d$. Hence $C'/C=(2A)/(d/2)\div(A/d)=4$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-15" title="SI unit of capacitance">
-The SI unit of capacitance is:
+<Quiz id="epc-gen-19" title="Effective dielectric constant of layered slabs">
+A parallel-plate capacitor of total gap $d_1+d_2$ contains two dielectric layers stacked along the electric field. Their thicknesses and relative permittivities are $(d_1,K_1)$ and $(d_2,K_2)$. The effective relative permittivity is:
 
-- [ ] Henry
-- [ ] Tesla
-- [x] Farad
-- [ ] Weber
+- [ ] $\dfrac{K_1d_1+K_2d_2}{d_1+d_2}$
+- [ ] $\dfrac{K_1+K_2}{2}$
+- [x] $\dfrac{d_1+d_2}{d_1/K_1+d_2/K_2}$
+- [ ] $\dfrac{K_1K_2(d_1+d_2)}{K_1d_1+K_2d_2}$
 
 ---
 
-One farad is one coulomb per volt.
+The layers act as capacitors in series:
+$\dfrac1{C}=\dfrac{d_1}{K_1\varepsilon_0A}+\dfrac{d_2}{K_2\varepsilon_0A}$.
+Set $C=K_{\rm eff}\varepsilon_0A/(d_1+d_2)$ and rearrange to obtain
+$K_{\rm eff}=\boxed{\dfrac{d_1+d_2}{d_1/K_1+d_2/K_2}}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-16" title="Parallel-plate capacitance">
-For a parallel-plate capacitor in vacuum, with edge effects neglected, capacitance is:
+<Quiz id="epc-gen-20" title="Moving capacitor plates with and without a battery">
+**NCERT Exemplar adaptation · Chapter 2, MCQ II, Q2.13 · multiple correct**
 
-- [x] $\varepsilon_0A/d$
-- [ ] $\varepsilon_0d/A$
-- [ ] $A/(\varepsilon_0d)$
-- [ ] $d/(\varepsilon_0A)$
+A parallel-plate capacitor's plate separation is increased. Compare two cases:
+
+A: It remains connected to an ideal battery.
+
+B: It is disconnected from the battery before the plates are moved.
+
+Which statements are correct?
+
+- [ ] In A, charge remains constant while capacitance changes.
+- [ ] In B, potential difference remains constant while capacitance changes.
+- [x] In A, potential difference stays fixed and charge changes.
+- [x] In B, charge stays fixed and potential difference changes.
 
 ---
 
-The field between the plates is $E=Q/(\varepsilon_0A)$ and $V=Ed$. Therefore $C=Q/V=\varepsilon_0A/d$.
+Increasing plate separation decreases $C$. In A, the battery fixes $V$, so $Q=CV$ decreases. In B, the isolated capacitor retains its charge, so $V=Q/C$ increases.
+
+Source adaptation: NCERT Exemplar Problems — Physics, Chapter 2, MCQ II, Q2.13. The original two-case structure is retained in paraphrased form.
 </Quiz>
 
-<Quiz id="epc-gen-17" title="Effect of dielectric">
-A dielectric of relative permittivity $K$ completely fills a capacitor gap. Its capacitance becomes:
+## Capacitor combinations and stored energy
 
-- [ ] $C_0/K$
-- [x] $KC_0$
-- [ ] $C_0+K$
-- [ ] $C_0$
+<Quiz id="epc-gen-21" title="Charge and voltage in a series pair">
+Capacitors of $3\,\mu\mathrm F$ and $6\,\mu\mathrm F$ are connected in series across an $18\,\mathrm V$ battery. The potential difference across the $6\,\mu\mathrm F$ capacitor is:
+
+- [ ] $3\,\mathrm V$
+- [x] $6\,\mathrm V$
+- [ ] $9\,\mathrm V$
+- [ ] $12\,\mathrm V$
 
 ---
 
-A full-gap dielectric increases capacitance by the relative permittivity factor $K$.
+$C_{\rm eq}=(3\times6)/(3+6)=2\,\mu\mathrm F$. The common series charge is $Q=C_{\rm eq}V=36\,\mu\mathrm C$. Thus $V_{6\mu\mathrm F}=Q/C=36/6=\boxed{6\,\mathrm V}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-18" title="Capacitors in series">
-Two capacitors $C_1$ and $C_2$ are connected in series. Their equivalent capacitance is:
+<Quiz id="epc-gen-22" title="Charge ratio in parallel capacitors">
+Capacitors of $2\,\mu\mathrm F$ and $4\,\mu\mathrm F$ are connected in parallel to the same ideal $12\,\mathrm V$ battery. The ratio of the charge on the $4\,\mu\mathrm F$ capacitor to that on the $2\,\mu\mathrm F$ capacitor is:
 
-- [ ] $C_1+C_2$
-- [x] $C_1C_2/(C_1+C_2)$
-- [ ] $C_1-C_2$
-- [ ] $C_1C_2$
+- [ ] $1:2$
+- [x] $2:1$
+- [ ] $4:1$
+- [ ] $1:1$
 
 ---
 
-For series components, $1/C_{\mathrm{eq}}=1/C_1+1/C_2$, which gives the product-over-sum expression.
+Both capacitors have the same potential difference. Since $Q=CV$, $Q_4/Q_2=C_4/C_2=4/2=\boxed{2:1}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-19" title="Capacitors in parallel">
-Two capacitors $C_1$ and $C_2$ are connected in parallel. Their equivalent capacitance is:
+<Quiz id="epc-gen-23" title="Mixed capacitor network">
+A $6\,\mu\mathrm F$ capacitor is connected in parallel with a series combination of $3\,\mu\mathrm F$ and $6\,\mu\mathrm F$ capacitors. The equivalent capacitance of the complete network is:
 
-- [x] $C_1+C_2$
-- [ ] $C_1C_2/(C_1+C_2)$
-- [ ] $1/(C_1+C_2)$
-- [ ] $C_1-C_2$
+- [ ] $2\,\mu\mathrm F$
+- [ ] $6\,\mu\mathrm F$
+- [x] $8\,\mu\mathrm F$
+- [ ] $15\,\mu\mathrm F$
 
 ---
 
-Parallel capacitors share the same voltage and their charges add, so $C_{\mathrm{eq}}=C_1+C_2$.
+The series pair has $C_s=(3\times6)/(3+6)=2\,\mu\mathrm F$. This is in parallel with $6\,\mu\mathrm F$, so $C_{\rm eq}=2+6=\boxed{8\,\mu\mathrm F}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-20" title="Charge in a series combination">
-In an ideal series combination of capacitors, which quantity is common to each capacitor?
+<Quiz id="epc-gen-24" title="Charge sharing and energy loss">
+A $2\,\mu\mathrm F$ capacitor is charged to $12\,\mathrm V$, disconnected from the battery and connected in parallel to an uncharged $4\,\mu\mathrm F$ capacitor, with like plates joined. The electrostatic energy lost during charge sharing is:
 
-- [x] Magnitude of charge
-- [ ] Potential difference
-- [ ] Energy
-- [ ] Capacitance
+- [ ] $24\,\mu\mathrm J$
+- [ ] $48\,\mu\mathrm J$
+- [x] $96\,\mu\mathrm J$
+- [ ] $144\,\mu\mathrm J$
 
 ---
 
-Every capacitor in series carries the same magnitude of charge; their potential differences generally differ.
+Charge is conserved: $Q_i=C_1V_i=24\,\mu\mathrm C$. The common final voltage is $V_f=Q_i/(C_1+C_2)=24/6=4\,\mathrm V$.
+Initial energy: $U_i=\frac12(2\,\mu\mathrm F)(12)^2=144\,\mu\mathrm J$.
+Final energy: $U_f=\frac12(6\,\mu\mathrm F)(4)^2=48\,\mu\mathrm J$.
+Thus $U_i-U_f=\boxed{96\,\mu\mathrm J}$; the difference is dissipated during redistribution.
+
+Original practice — not a PYQ.
 </Quiz>
 
-## Stored energy and applications
+<Quiz id="epc-gen-25" title="Equivalent capacitor-energy formulae">
+Which set contains three equivalent expressions for the energy stored in a capacitor?
 
-<Quiz id="epc-gen-21" title="Energy stored in a capacitor">
-Which expression gives the energy stored in a capacitor?
-
-- [ ] $CV^2$
-- [x] $\frac12CV^2$
-- [ ] $2CV^2$
-- [ ] $C/V^2$
+- [ ] $QV,\ CV^2,\ Q^2/C$
+- [x] $\dfrac12QV,\ \dfrac12CV^2,\ \dfrac{Q^2}{2C}$
+- [ ] $QV/2,\ CV,\ Q/C$
+- [ ] $Q^2C/2,\ CV^2/2,\ QV$
 
 ---
 
-The stored energy is $U=\frac12CV^2$, equivalently $\frac12QV$ or $Q^2/(2C)$.
+Using $Q=CV$, each expression is identical:
+$U=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}$.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-22" title="Energy with fixed charge">
-An isolated charged capacitor has its capacitance doubled while charge remains constant. Its stored energy:
+<Quiz id="epc-gen-26" title="Energy change at fixed charge">
+An isolated charged capacitor has its capacitance doubled without changing its charge. Its stored electrostatic energy:
 
 - [ ] Doubles
 - [ ] Becomes four times
@@ -303,50 +451,41 @@ An isolated charged capacitor has its capacitance doubled while charge remains c
 
 ---
 
-For fixed $Q$, $U=Q^2/(2C)$. Doubling $C$ halves the energy.
+At fixed $Q$, $U=Q^2/(2C)$. Therefore doubling $C$ halves the stored energy.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-23" title="Energy with fixed battery voltage">
-A capacitor remains connected to a battery while its capacitance doubles. Its stored energy:
+<Quiz id="epc-gen-27" title="Energy change at fixed voltage">
+A capacitor remains connected to an ideal battery. A dielectric is inserted so that its capacitance doubles. The new stored energy is:
 
-- [ ] Becomes half
-- [ ] Remains unchanged
-- [x] Doubles
-- [ ] Becomes four times
+- [ ] One-quarter of the original
+- [ ] Half the original
+- [ ] Unchanged
+- [x] Twice the original
 
 ---
 
-The battery fixes $V$. Since $U=\frac12CV^2$, doubling $C$ doubles the stored energy.
+The battery keeps $V$ fixed. Since $U=\frac12CV^2$, doubling $C$ doubles $U$. The battery also supplies the extra charge.
+
+Original practice — not a PYQ.
 </Quiz>
 
-<Quiz id="epc-gen-24" title="Capacitor colour code">
-A capacitor's printed marking does not match a resistor colour-band convention. The correct action is to:
+<Quiz id="epc-gen-28" title="Capacitor colour-code convention">
+A capacitor has a marking that does not match the resistor colour-band convention. The correct way to identify its capacitance is to:
 
-- [ ] Use the resistor code anyway
-- [ ] Assume the first two digits are capacitance in farads
-- [x] Identify the capacitor type and consult its applicable code or datasheet
-- [ ] Assume every capacitor uses the same colour standard
+- [ ] Decode it using the resistor code regardless of capacitor type
+- [ ] Assume the first two digits are in farads
+- [x] Identify the capacitor type and consult its applicable marking convention or datasheet
+- [ ] Assume every capacitor uses one universal colour code
 
 ---
 
-Capacitor marking conventions vary by component type and manufacturer. A value must be decoded using the applicable standard or datasheet.
-</Quiz>
+Capacitor markings differ by construction and manufacturer. A legacy colour code may apply to a particular capacitor family, but it must not be generalised to all capacitors.
 
-<Quiz id="epc-gen-25" title="Battery-connected capacitor">
-A capacitor is connected to an ideal battery. Which quantity remains fixed while its geometry is changed?
-
-- [ ] Charge
-- [x] Potential difference
-- [ ] Capacitance
-- [ ] Stored energy
-
----
-
-An ideal battery maintains the potential difference across its terminals. Charge, capacitance and energy can change as the geometry changes.
+Original practice — not a PYQ.
 </Quiz>
 
 ## Results
 
 <QuizResults />
-
-Each item is original practice. Native quiz correctness is not a CHSE marks prediction.

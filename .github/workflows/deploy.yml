@@ -31,10 +31,19 @@ jobs:
         with:
           node-version: 22.23.4
       - name: Install dependencies
+        id: install_dependencies
         run: npm install --no-audit --no-fund
+      - name: Install headless DOM for Mermaid syntax validation
+        run: npm install --no-save --no-package-lock jsdom@26.1.0
+      - name: Validate Human Reproduction Mermaid syntax
+        run: npm run check:mermaid
       - name: Type and content checks
         run: npm run check
-      - name: Build site
+      # Keep the production build independent from content-audit failures.
+      # The check step remains mandatory and still fails the job; this lets CI
+      # report Markdown/MDX/Mermaid build errors instead of skipping the build.
+      - name: Build site (independent of content-audit result)
+        if: ${{ always() && !cancelled() && steps.install_dependencies.outcome == 'success' }}
         run: npm run build
         env:
           SITE_URL: https://n0ctanedev.github.io

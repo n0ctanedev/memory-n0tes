@@ -1,6 +1,6 @@
 ---
 title: "Electrochemistry — Boards Questions"
-description: "Thirty worked CHSE Odisha Electrochemistry probable questions with full chapter coverage."
+description: "Thirty written-response CHSE Odisha Electrochemistry practice questions aligned to the regular Class XII syllabus."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -12,11 +12,13 @@ sidebar:
 
 - [Cells, redox and electrode potentials](#cells-redox-and-electrode-potentials)
 - [EMF, Nernst equation and Gibbs energy](#emf-nernst-equation-and-gibbs-energy)
+- [Batteries and fuel cells](#batteries-and-fuel-cells)
 - [Conductance, molar conductivity and Kohlrausch](#conductance-molar-conductivity-and-kohlrausch)
+- [Corrosion](#corrosion)
 - [Electrolysis and Faraday's laws](#electrolysis-and-faradays-laws)
-- [Batteries, fuel cells and corrosion](#batteries-fuel-cells-and-corrosion)
+- [Electrochemical series and Nernst applications](#electrochemical-series-and-nernst-applications)
 
-All questions are **Probable** practice grounded in the regular CHSE Chemistry Unit II syllabus, the official CHSE Chemistry Question Bank 2023 (Electrochemistry unit) and the Government of Odisha Class XII Chemistry Workbook-cum-Question Bank (2022). No item is labelled an annual-paper PYQ.
+All 30 questions are independently worded **Probable** written-response practice aligned to the regular CHSE +2 Science Chemistry syllabus, Class XII Theory Unit II — Electrochemistry. The bank covers redox and cells, EMF and Nernst applications, conductance, electrolysis, dry cells, lead accumulators, fuel cells and corrosion. No item is labelled an annual-paper PYQ because accessible annual-paper previews did not expose enough complete pages to verify question identity.
 
 ## Cells, redox and electrode potentials
 
@@ -43,7 +45,7 @@ The anode/cathode reaction definitions never change; only the electrode signs di
 
 ### Q03 — Write the cell notation and overall reaction for a Daniell cell.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: galvanic-cell notation and reaction**
+**Probable · NCERT Class XII Chemistry, Electrochemistry: Daniell cell notation and cell reaction**
 
 **Answer:** The cell notation is
 
@@ -69,7 +71,7 @@ $
 
 ### Q05 — State the direction of electron flow and conventional current in a working Daniell cell.
 
-**Probable**
+**Probable · NCERT Class XII Chemistry, Electrochemistry: Daniell cell electron flow**
 
 **Answer:** Zinc is the anode and is oxidised. Electrons flow through the external wire from zinc to copper. Conventional current flows in the opposite direction, from copper to zinc through the external circuit.
 
@@ -83,7 +85,7 @@ $
 
 ### Q07 — Calculate the standard EMF of a cell made from $\ce{Zn^{2+}/Zn}$ ($E^\circ=-0.76\ \mathrm V$) and $\ce{Cu^{2+}/Cu}$ ($E^\circ=+0.34\ \mathrm V$).
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: standard cell potential**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q14: Zn/Cu cell EMF**
 
 **Answer:** Copper has the higher reduction potential and is the cathode; zinc is the anode.
 
@@ -98,13 +100,13 @@ $
 
 ### Q08 — What is the criterion for spontaneity of a galvanic cell in terms of cell EMF and Gibbs energy?
 
-**Probable**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q2: free-energy change of galvanic/electrolytic cells**
 
 **Answer:** For a cell reaction transferring $n$ electrons, $\Delta G=-nFE_{\mathrm{cell}}$. A spontaneous forward galvanic reaction has $E_{\mathrm{cell}}>0$ and $\Delta G<0$. At equilibrium, $E_{\mathrm{cell}}=0$ and $\Delta G=0$.
 
 ### Q09 — Write the Nernst equation for a cell reaction. Give its 298 K form.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: Nernst equation**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q9: Nernst equation for Mg/Ag cell**
 
 **Answer:** For a balanced cell reaction transferring $n$ electrons:
 
@@ -122,7 +124,7 @@ $Q$ is the reaction quotient; activities of pure solids and liquids are omitted.
 
 ### Q10 — A cell reaction transfers 2 electrons and has $E^\circ_{\mathrm{cell}}=1.10\ \mathrm V$. Calculate $\Delta G^\circ$. Take $F=96500\ \mathrm{C\,mol^{-1}}$.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: Gibbs energy / cell EMF numerical**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 1-mark Q11: $\Delta G=-nFE_{\mathrm{cell}}$**
 
 **Answer:**
 
@@ -135,51 +137,96 @@ $
 \end{aligned}
 $
 
-### Q11 — Explain the relationship between standard EMF and the equilibrium constant.
+### Q11 — For the cell reaction $2\ce{AgCl(s)}+\ce{H2(g)}\rightarrow2\ce{Ag(s)}+2\ce{H+(aq)}+2\ce{Cl-(aq)}$, $\Delta G^\circ=-43.6$ kJ mol$^{-1}$ at 298 K. Calculate $E^\circ_{\mathrm{cell}}$. Take $F=96500$ C mol$^{-1}$.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: EMF and equilibrium**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q11: cell EMF from standard Gibbs energy**
 
-**Answer:** At equilibrium, $\Delta G=0$ and $Q=K$. Since $\Delta G^\circ=-RT\ln K$ and $\Delta G^\circ=-nFE^\circ_{\mathrm{cell}}$:
+**Answer:** The balanced reaction transfers $n=2$ mol electrons. Use
 
 $
-\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}.
+\Delta G^\circ=-nFE^\circ_{\mathrm{cell}}.
 $
-
-At 298 K, $\log K=nE^\circ_{\mathrm{cell}}/0.0591$. A positive standard EMF corresponds to $K>1$.
-
-### Q12 — Calculate the electrode potential of the $\ce{Ag+/Ag}$ electrode at 298 K when $[\ce{Ag+}]=0.01\ \mathrm M$. Given $E^\circ=+0.80\ \mathrm V$.
-
-**Probable · NCERT Class XII Chemistry, Electrochemistry: Nernst equation application**
-
-**Answer:** For $\ce{Ag+ + e- -> Ag(s)}$, $E=E^\circ+0.0591\log[\ce{Ag+}]$.
 
 $
 \begin{aligned}
-E&=0.80+0.0591\log(0.01)\\
-&=0.80-0.1182\\
-&=0.6818\ \mathrm V.
+E^\circ_{\mathrm{cell}}&=\frac{43600}{2(96500)}\\
+&=\boxed{0.226\ \mathrm V}.
 \end{aligned}
 $
 
-### Q13 — A cell has $E^\circ=0.50\ \mathrm V$, $n=2$ and $Q=100$ at 298 K. Calculate its EMF.
+## Batteries and fuel cells
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: Nernst numerical**
+### Q12 — Describe the construction and working of a dry cell. Give the electrode reactions and state why it is a primary cell.
 
-**Answer:**
+**Probable · NCERT Class XII Chemistry, Electrochemistry, primary cells; CHSE Chemistry Question Bank 2023, Unit II, one-mark Q12 (primary cell)**
+
+**Answer:** A dry cell has a zinc container that acts as the negative anode. A central graphite rod acts as the current collector for the positive cathode mixture of manganese dioxide and powdered carbon. The electrolyte is a moist paste containing ammonium chloride and zinc chloride.
+
+At the anode:
 
 $
-\begin{aligned}
-E&=E^\circ-\frac{0.0591}{2}\log Q\\
-&=0.50-\frac{0.0591}{2}(2)\\
-&=0.4409\ \mathrm V.
-\end{aligned}
+\ce{Zn(s) -> Zn^{2+}(aq) + 2e-}.
 $
 
-### Q14 — Why does multiplying a balanced half-reaction by a number not change its standard electrode potential?
+At the cathode, manganese dioxide is reduced:
 
-**Probable**
+$
+\ce{2MnO2(s) + 2NH4+(aq) + 2e- -> Mn2O3(s) + 2NH3(aq) + H2O(l)}.
+$
 
-**Answer:** Electrode potential is an intensive property. Multiplying a half-reaction scales its Gibbs-energy change and the number of electrons by the same factor. Since $E^\circ=-\Delta G^\circ/(nF)$, their ratio remains unchanged. Never multiply an electrode potential by a stoichiometric coefficient.
+The cell is a **primary cell** because its discharge reaction is not readily reversible, so it is not designed to be recharged.
+
+### Q13 — Describe the construction and working of a lead accumulator. Write the overall cell reaction during discharge and explain how the cell is recharged.
+
+**Probable · NCERT Class XII Chemistry, Electrochemistry, secondary batteries (lead storage cell); regular CHSE Class XII Chemistry syllabus, Unit II**
+
+**Answer:** A lead accumulator is a **secondary (rechargeable) cell**. It uses spongy lead as the negative electrode, lead dioxide as the positive electrode and aqueous sulphuric acid as the electrolyte.
+
+During discharge, lead is oxidised at the anode:
+
+$
+\ce{Pb(s) + SO4^{2-}(aq) -> PbSO4(s) + 2e-}.
+$
+
+Lead dioxide is reduced at the cathode:
+
+$
+\ce{PbO2(s) + 4H+(aq) + SO4^{2-}(aq) + 2e- -> PbSO4(s) + 2H2O(l)}.
+$
+
+The overall reaction is
+
+$
+\ce{Pb(s) + PbO2(s) + 2H2SO4(aq) -> 2PbSO4(s) + 2H2O(l)}.
+$
+
+During charging, an external source of electrical energy drives the reactions in the reverse direction, regenerating Pb and PbO₂ and restoring the sulphuric-acid concentration.
+
+### Q14 — Explain the construction and working of a hydrogen–oxygen fuel cell. Write its overall reaction and state one advantage.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q18–Q19 (fuel cells); NCERT Class XII Chemistry, hydrogen–oxygen fuel cell**
+
+**Answer:** A hydrogen–oxygen fuel cell uses porous electrodes (commonly carbon with a suitable catalyst) and concentrated aqueous KOH as the electrolyte. Hydrogen is continuously supplied at the anode and oxygen at the cathode.
+
+Anode reaction:
+
+$
+\ce{2H2(g) + 4OH-(aq) -> 4H2O(l) + 4e-}.
+$
+
+Cathode reaction:
+
+$
+\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)}.
+$
+
+Overall reaction:
+
+$
+\ce{2H2(g) + O2(g) -> 2H2O(l)}.
+$
+
+A fuel cell can operate continuously while fuel and oxygen are supplied; water is the principal reaction product, so the cell produces electricity with little local pollution.
 
 ## Conductance, molar conductivity and Kohlrausch
 
@@ -222,27 +269,47 @@ $
 
 **Answer:** On dilution, conductivity $\kappa$ generally decreases because the number of ions per unit volume decreases. Molar conductivity $\Lambda_m$ increases because the ions experience less interionic hindrance; for weak electrolytes, dilution also increases the degree of ionisation. For strong electrolytes, the increase is gradual; for weak electrolytes, it is sharp.
 
-### Q19 — State Kohlrausch's law and write the limiting molar conductivity expression for $\ce{CaCl2}$.
+### Q19 — Use Kohlrausch's law to express the limiting molar conductivity of $\ce{NH4OH}$ in terms of strong-electrolyte limiting molar conductivities.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: Kohlrausch's law**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 1-mark Q19: $\Lambda_m^\circ(\ce{NH4OH})$**
 
-**Answer:** At infinite dilution, each ion contributes independently to the total limiting molar conductivity. Therefore:
-
-$
-\boxed{\Lambda_m^\circ(\ce{CaCl2})=\lambda^\circ_{\ce{Ca^{2+}}}+2\lambda^\circ_{\ce{Cl-}}}.
-$
-
-### Q20 — A weak acid has molar conductivity $80\ \mathrm{S\,cm^2\,mol^{-1}}$ and limiting molar conductivity $400\ \mathrm{S\,cm^2\,mol^{-1}}$. Find its degree of dissociation.
-
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: degree of dissociation**
-
-**Answer:** For a weak electrolyte, $\alpha=\Lambda_m/\Lambda_m^\circ$.
+**Answer:** At infinite dilution, ionic contributions are independent. Combine the strong electrolytes so that the common ions cancel:
 
 $
-\alpha=\frac{80}{400}=0.20.
+\begin{aligned}
+\Lambda_m^\circ(\ce{NH4OH})&=\Lambda_m^\circ(\ce{NH4Cl})\\
+&+\Lambda_m^\circ(\ce{NaOH})\\
+&-\Lambda_m^\circ(\ce{NaCl}).
+\end{aligned}
 $
 
-The degree of dissociation is $0.20$ or $20\%$.
+## Corrosion
+
+### Q20 — What is corrosion? Explain the electrochemical rusting of iron in moist air and state two methods of prevention.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q20 (corrosion); NCERT Class XII Chemistry, Electrochemistry, corrosion**
+
+**Answer:** **Corrosion** is the gradual deterioration of a metal by chemical or electrochemical reaction with its surroundings.
+
+During rusting, tiny anodic and cathodic regions form on moist iron. At an anodic region, iron is oxidised:
+
+$
+\ce{Fe(s) -> Fe^{2+}(aq) + 2e-}.
+$
+
+At a cathodic region, dissolved oxygen is reduced in the presence of water:
+
+$
+\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)}.
+$
+
+The ions then form iron(II) hydroxide:
+
+$
+\ce{Fe^{2+}(aq) + 2OH-(aq) -> Fe(OH)2(s)}.
+$
+
+This is further oxidised to iron(III) hydroxide, which ultimately forms hydrated iron(III) oxide, $\ce{Fe2O3.xH2O}$ (rust). Rusting can be reduced by coating the iron with paint or oil, galvanising it with zinc, or using cathodic protection.
 
 ## Electrolysis and Faraday's laws
 
@@ -286,64 +353,120 @@ $
 
 **Answer:** When the same quantity of electricity passes through different electrolytes connected in series, the masses deposited or liberated are proportional to their chemical equivalent masses. For the same charge, $m_1/m_2=E_1/E_2$, where $E_i$ is equivalent mass.
 
-## Batteries, fuel cells and corrosion
+## Electrochemical series and Nernst applications
 
-### Q25 — Distinguish between primary and secondary batteries. Give one example of each.
+### Q25 — What is the electrochemical series? State any two of its applications.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: dry cell and lead accumulator**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q4: electrochemical series**
 
-**Answer:** A primary cell is designed for use until its reactants are consumed and is not normally recharged; a dry cell is an example. A secondary cell can be recharged by driving its reaction in reverse; a lead accumulator is an example.
+**Answer:** The electrochemical series arranges redox couples in order of their standard reduction potentials under standard conditions. Applications include:
+- predicting the direction and feasibility of redox reactions from $E^\circ_{\mathrm{cell}}$;
+- calculating standard cell EMF using $E^\circ_{\mathrm{cell}}=E^\circ_{\mathrm{cathode}}-E^\circ_{\mathrm{anode}}$;
+- comparing oxidising strength of oxidised forms and reducing strength of reduced forms.
 
-### Q26 — Write the overall discharge reaction of a lead accumulator.
+### Q26 — Can $\ce{ZnSO4(aq)}$ be stored in a copper container? Give a reason using standard electrode potentials.
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: lead accumulator**
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q3: ZnSO₄ in a Cu container**
 
-**Answer:**
-
-$
-\ce{Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O}.
-$
-
-During discharge, both plates are converted to $\ce{PbSO4}$ and sulfuric acid is consumed. Charging reverses the reaction.
-
-### Q27 — Write the overall reaction of a hydrogen–oxygen fuel cell and state its advantage.
-
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: fuel cells**
-
-**Answer:**
+**Answer:** No displacement reaction occurs. The possible reaction is
 
 $
-\ce{2H2(g) + O2(g) -> 2H2O(l)}.
+\ce{Cu(s) + Zn^{2+}(aq) -> Cu^{2+}(aq) + Zn(s)}.
 $
 
-A fuel cell converts chemical energy directly into electrical energy while fuel and oxidant are continuously supplied. Water is the principal product for a hydrogen–oxygen cell.
-
-### Q28 — Explain why iron rusting is an electrochemical process.
-
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: corrosion**
-
-**Answer:** In moist air, small anodic and cathodic regions form on the iron surface. Iron is oxidised at anodic areas:
-
 $
-\ce{Fe -> Fe^{2+} + 2e-}.
+\begin{aligned}
+E^\circ_{\mathrm{cell}}&=E^\circ_{\ce{Zn^{2+}/Zn}}-E^\circ_{\ce{Cu^{2+}/Cu}}\\
+&=-0.76-0.34=-1.10\ \mathrm V.
+\end{aligned}
 $
 
-Dissolved oxygen is reduced at cathodic areas:
+Since $E^\circ_{\mathrm{cell}}<0$, the reaction is non-spontaneous. Copper cannot displace zinc from $\ce{ZnSO4}$, so the solution can be stored in a copper container.
+
+### Q27 — Why does zinc react with dilute $\ce{H2SO4}$ while copper does not?
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q8: Zn/Cu reaction with dilute acid**
+
+**Answer:** For zinc,
 
 $
-\ce{O2 + 2H2O + 4e- -> 4OH-}.
+\begin{gathered}
+\ce{Zn + 2H+ -> Zn^{2+} + H2},\\
+\qquad E^\circ_{\mathrm{cell}}=0-(-0.76)=+0.76\ \mathrm V.
+\end{gathered}
 $
 
-Iron ions and hydroxide ions form hydroxides which are further oxidised to hydrated iron(III) oxide (rust).
+The positive EMF makes the reaction spontaneous. For copper,
 
-### Q29 — What is galvanisation? How does it protect iron?
+$
+\begin{gathered}
+\ce{Cu + 2H+ -> Cu^{2+} + H2},\\
+\qquad E^\circ_{\mathrm{cell}}=0-(+0.34)=-0.34\ \mathrm V.
+\end{gathered}
+$
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: corrosion prevention**
+The negative EMF makes the reaction non-spontaneous under standard conditions. Hence zinc liberates hydrogen from dilute acid, whereas copper does not.
 
-**Answer:** Galvanisation is coating iron or steel with zinc. The coating provides a physical barrier; if it is scratched, zinc can also act as a sacrificial anode because it is more readily oxidised than iron, protecting the exposed iron cathodically.
+### Q28 — Write the Nernst equation for the cell $\ce{Mg(s)|Mg^{2+}(aq)||Ag+(aq)|Ag(s)}$ at 298 K.
 
-### Q30 — Differentiate between a fuel cell and an ordinary battery.
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q9: Mg/Ag cell Nernst equation**
 
-**Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: fuel cells and batteries**
+**Answer:** The cell reaction is
 
-**Answer:** An ordinary battery stores a finite amount of reactants inside the cell and supplies energy until these are depleted. A fuel cell receives fuel and oxidant continuously from outside and can operate as long as they are supplied and products are removed. Both convert chemical energy into electrical energy.
+$
+\ce{Mg(s) + 2Ag+(aq) -> Mg^{2+}(aq) + 2Ag(s)}.
+$
+
+Here $n=2$ and $Q=[\ce{Mg^{2+}}]/[\ce{Ag+}]^2$. Therefore,
+
+$
+\begin{aligned}
+E_{\mathrm{cell}}&=E^\circ_{\mathrm{cell}}\\
+&-\frac{0.0591}{2}\log\left(\frac{[\ce{Mg^{2+}}]}{[\ce{Ag+}]^2}\right).
+\end{aligned}
+$
+
+### Q29 — For $\ce{Ni(s)+2Ag+(aq)->Ni^{2+}(aq)+2Ag(s)}$, $E^\circ_{\mathrm{cell}}=1.05$ V, $[\ce{Ni^{2+}}]=0.16$ M and $[\ce{Ag+}]=0.002$ M at 298 K. Calculate the cell EMF.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q12: Ni/Ag Nernst numerical**
+
+**Answer:** For the reaction, $n=2$ and
+
+$
+\begin{aligned}
+Q&=\frac{[\ce{Ni^{2+}}]}{[\ce{Ag+}]^2}\\
+&=\frac{0.16}{(0.002)^2}=4.0\times10^4.
+\end{aligned}
+$
+
+$
+\begin{aligned}
+E_{\mathrm{cell}}&=1.05-\frac{0.0591}{2}\log(4.0\times10^4)\\
+&=\boxed{0.914\ \mathrm V}.
+\end{aligned}
+$
+
+### Q30 — A current of 0.5 A flows through a wire for 2 hours. Calculate the number of electrons passing through it. Take $F=96500$ C mol$^{-1}$ and $N_A=6.022\times10^{23}$ mol$^{-1}$.
+
+**Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q13: electron count from current and time**
+
+**Answer:** The charge passed is
+
+$
+Q=It=0.5(2\times3600)=3600\ \mathrm C.
+$
+
+Moles of electrons:
+
+$
+n(e^-)=\frac{Q}{F}=\frac{3600}{96500}=0.03731\ \mathrm{mol}.
+$
+
+Number of electrons:
+
+$
+\begin{aligned}
+N&=0.03731(6.022\times10^{23})\\
+&=\boxed{2.25\times10^{22}\ \text{electrons}}.
+\end{aligned}
+$

@@ -1,36 +1,27 @@
 ---
 title: "Electric Charges and Fields — Formula Sheet"
-description: "Conditions and final results for electric charge, Coulomb force, electric field, dipoles, flux and Gauss's law."
+description: "CHSE Board electric-charge and point-charge field formulas, followed by clearly separated entrance extensions."
 sidebar:
   label: "Formula Sheet"
   order: 3
 tags:
   - "Quantisation of charge"
   - "Coulomb's law"
-  - "Coulomb force in a medium"
   - "Electric field"
+  - "Point charge"
   - "Electric force"
-  - "Superposition principle"
-  - "Linear charge density"
-  - "Surface charge density"
-  - "Volume charge density"
-  - "Electric dipole moment"
-  - "Axial dipole field"
-  - "Equatorial dipole field"
-  - "Dipole torque"
-  - "Dipole potential energy"
+  - "Electric dipole"
   - "Electric flux"
   - "Gauss's law"
-  - "Infinite line charge"
-  - "Infinite plane sheet"
-  - "Spherical shell field"
 ---
 
 # Electric Charges and Fields — Formula Sheet
 
-Use SI units unless stated otherwise. The point-charge and Coulomb formulae apply to stationary charges. Use the CHSE scope note on the overview page to distinguish Board-core content from extended NCERT/JEE/NEET results.
+Use SI units unless stated otherwise. The regular CHSE Odisha +2 Science Class XII Physics syllabus (2023–24), Chapter P1, includes charge and conservation, Coulomb's law, superposition and continuous charge distributions, fields due to point charges and dipoles, dipole torque, electric flux and Gauss's law with its standard symmetric applications. The formulas for these prescribed topics are all part of the CHSE Board core. Wider textbook relations are separated at the end.
 
-## Charge
+## CHSE Board core
+
+### Charge
 
 For integral charge transfer, where $n$ is an integer:
 
@@ -41,25 +32,18 @@ $
 
 The elementary charge magnitude is $e=1.602\,176\,634\times10^{-19}\ \mathrm C$.
 
-## Coulomb's law
+### Coulomb's law
 
-For two point charges in vacuum separated by $r$:
+For two stationary point charges in vacuum separated by $r$:
 
 <!-- formula-result -->
 $
 \boxed{F=k\frac{|q_1q_2|}{r^2}}
 $
 
-For a homogeneous medium with relative permittivity $K$:
+Here $k=1/(4\pi\varepsilon_0)$. The force acts along the line joining the charges; like charges repel and unlike charges attract.
 
-<!-- formula-result -->
-$
-\boxed{F_{\mathrm{medium}}=\frac{F_{\mathrm{vacuum}}}{K}}
-$
-
-Here $k=1/(4\pi\varepsilon_0)$.
-
-## Electric field
+### Electric field
 
 Definition for a sufficiently small positive test charge:
 
@@ -82,6 +66,10 @@ $
 \boxed{\vec F=q\vec E}
 $
 
+---
+
+### Superposition and continuous charge distribution
+
 For several source charges:
 
 <!-- formula-result -->
@@ -96,7 +84,7 @@ $
 \boxed{\lambda=\frac{dq}{dl},\qquad \sigma=\frac{dq}{dA},\qquad \rho=\frac{dq}{dV}}
 $
 
-## Electric dipole
+### Electric dipole
 
 For charges $+q$ and $-q$ separated by $2a$:
 
@@ -147,7 +135,7 @@ $
 \boxed{U=-pE\cos\theta}
 $
 
-## Electric flux and Gauss's law
+### Electric flux and Gauss's law
 
 For a plane surface in a uniform field, with $\theta$ measured from the area vector:
 
@@ -163,7 +151,7 @@ $
 \boxed{\oint_S\vec E\cdot d\vec A=\frac{q_{\mathrm{enclosed}}}{\varepsilon_0}}
 $
 
-## Standard Gauss-law results
+### Standard Gauss-law results
 
 These results require the ideal symmetry stated beside each expression.
 
@@ -194,7 +182,24 @@ k|Q|/r^2,&r>R
 }
 $
 
-Conducting surface in vacuum, immediately outside:
+## Additional textbook context
+
+:::caution
+**Outside the listed CHSE P1 scope:** These wider textbook relations are supplementary and are not presented as separately prescribed CHSE P1 formulas.
+:::
+
+### Coulomb force in a medium
+
+For a homogeneous medium with relative permittivity $K$:
+
+<!-- formula-result -->
+$
+\boxed{F_{\mathrm{medium}}=\frac{F_{\mathrm{vacuum}}}{K}}
+$
+
+### Conducting surface in vacuum
+
+Immediately outside a locally smooth conductor in electrostatic equilibrium:
 
 <!-- formula-result -->
 $

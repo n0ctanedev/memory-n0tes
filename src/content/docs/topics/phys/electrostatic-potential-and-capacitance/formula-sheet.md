@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Formula Sheet"
-description: "Conditions and final results for electrostatic potential, potential energy, capacitance and capacitor combinations."
+description: "Regular CHSE P2 potential, equipotential, dielectric and capacitance formulas, with entrance-only results separated."
 sidebar:
   label: "Formula Sheet"
   order: 3
@@ -8,27 +8,25 @@ tags:
   - "Electrostatic potential"
   - "Potential difference"
   - "Point-charge potential"
-  - "Dipole potential"
-  - "Shell potential"
   - "Potential energy"
-  - "Dipole potential energy"
   - "Capacitance"
   - "Parallel-plate capacitor"
-  - "Dielectric-filled capacitor"
-  - "Layered dielectric"
   - "Series capacitors"
   - "Parallel capacitors"
   - "Capacitor energy"
+  - "Dielectric"
   - "Energy density"
 ---
 
 # Electrostatic Potential and Capacitance — Formula Sheet
 
-Use SI units unless stated otherwise. Each boxed expression is a final result; definitions, sign conventions and conditions are kept outside the boxes. CHSE requires capacitor energy formulae, not their derivation.
+Use SI units unless stated otherwise. The CHSE core follows the regular CHSE Odisha +2 Science Class XII Physics 2023–24 syllabus, Chapter P2. It includes potential due to point charges, dipoles and charge systems; pair/dipole potential energy; dielectrics and polarisation; capacitance and series/parallel combinations; parallel-plate capacitors with and without dielectric; and capacitor-energy formulae only, with no derivation.
 
-## Potential and potential difference
+## CHSE Board core
 
-With zero potential at infinity, work done by an external agent per unit positive test charge:
+### Potential and potential difference
+
+Potential definition:
 
 <!-- formula-result -->
 $
@@ -42,13 +40,6 @@ $
 \boxed{V_B-V_A=-\int_A^B\vec E\cdot d\vec l}
 $
 
-One-dimensional field-potential relation:
-
-<!-- formula-result -->
-$
-\boxed{E_x=-\frac{dV}{dx}}
-$
-
 Potential due to a point charge $q$ at distance $r$:
 
 <!-- formula-result -->
@@ -56,41 +47,23 @@ $
 \boxed{V=k\frac qr}
 $
 
-For a set of point charges, $r_i$ is the distance from the i-th charge:
+### Potential due to charge systems and dipoles
+
+For a system of point charges, $r_i$ is the distance from charge $q_i$:
 
 <!-- formula-result -->
 $
 \boxed{V=\sum_i k\frac{q_i}{r_i}}
 $
 
-Short dipole, distant point ($r\gg a$), angle $\theta$ from $\vec p$:
+For a short dipole at a distant point ($r\gg a$), at angle $\theta$ from $\vec p$:
 
 <!-- formula-result -->
 $
 \boxed{V=k\frac{p\cos\theta}{r^2}}
 $
 
-Potential of a thin uniformly charged spherical shell of radius $R$ and total charge $Q$:
-
-<!-- formula-result -->
-$
-\boxed{
-V=
-\begin{cases}
-kQ/R,&r\le R\\
-kQ/r,&r>R
-\end{cases}
-}
-$
-
-## Potential energy
-
-Charge $q$ at potential $V$:
-
-<!-- formula-result -->
-$
-\boxed{U=qV}
-$
+### Potential energy
 
 Two point charges $q_1$ and $q_2$ separated by $r$:
 
@@ -106,7 +79,7 @@ $
 \boxed{U=-pE\cos\theta}
 $
 
-## Capacitance
+### Capacitance and combinations
 
 Definition:
 
@@ -114,45 +87,6 @@ Definition:
 $
 \boxed{C=\frac QV}
 $
-
-Large parallel plates, vacuum between plates, fringing neglected:
-
-<!-- formula-result -->
-$
-\boxed{C_0=\frac{\varepsilon_0A}{d}}
-$
-
-Completely filled by a dielectric of relative permittivity $K$:
-
-<!-- formula-result -->
-$
-\boxed{C=K\frac{\varepsilon_0A}{d}=KC_0}
-$
-
-Isolated conducting sphere of radius $R$:
-
-<!-- formula-result -->
-$
-\boxed{C=4\pi\varepsilon_0R}
-$
-
-## Layered dielectric
-
-For dielectric thickness $d_1$, air thickness $d_2$ and full plate area $A$:
-
-<!-- formula-result -->
-$
-\boxed{\frac1{C_{\mathrm{eq}}}=\frac{d_1}{K\varepsilon_0A}+\frac{d_2}{\varepsilon_0A}}
-$
-
-For the dielectric filling half the separation:
-
-<!-- formula-result -->
-$
-\boxed{C_{\mathrm{eq}}=\frac{2K}{K+1}C_0}
-$
-
-## Capacitor combinations
 
 Series combination:
 
@@ -175,20 +109,97 @@ $
 \boxed{C_{\mathrm{eq}}=\sum_i C_i}
 $
 
-## Stored energy and energy density
+### Parallel-plate capacitors
 
-For any ideal linear capacitor:
+For large parallel plates of area $A$ and separation $d$, vacuum between plates and fringing neglected:
+
+<!-- formula-result -->
+$
+\boxed{C_0=\frac{\varepsilon_0A}{d}}
+$
+
+With a dielectric of relative permittivity $K$ completely filling the gap:
+
+<!-- formula-result -->
+$
+\boxed{C=K\frac{\varepsilon_0A}{d}=KC_0}
+$
+
+The JEE Main 2027 and NEET UG 2026 syllabi explicitly include parallel-plate capacitors with and without dielectric media. JEE Advanced 2026 also lists these configurations, in addition to series/parallel combinations and stored energy.
+
+### Capacitor energy — formulae only
+
+For an ideal linear capacitor:
 
 <!-- formula-result -->
 $
 \boxed{U=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}}
 $
 
-For a linear dielectric medium:
+Do not add a derivation to the CHSE Board sheet.
+
+---
+
+## Additional entrance-exam extensions
+
+<Aside type="caution">
+  **Beyond the regular CHSE P2 core:** The following formulas cover the potential-gradient relation and partially filled dielectric slabs. Keep them as entrance-exam or supplementary reference; they are not additional CHSE P2 requirements. The JEE Advanced 2026 syllabus is a reference only until the 2027 syllabus is published.
+</Aside>
+
+### Field–potential relation
+
+<!-- formula-result -->
+$
+\boxed{E_x=-\frac{dV}{dx}}
+$
+
+### Partially filled dielectric slab
+
+For dielectric thickness $d_1$, air thickness $d_2$, plate area $A$, and full plate separation $d=d_1+d_2$:
+
+<!-- formula-result -->
+$
+\boxed{\frac1{C_{\mathrm{eq}}}=\frac{d_1}{K\varepsilon_0A}+\frac{d_2}{\varepsilon_0A}}
+$
+
+For a dielectric filling half the separation:
+
+<!-- formula-result -->
+$
+\boxed{C_{\mathrm{eq}}=\frac{2K}{K+1}C_0}
+$
+
+---
+
+## Additional NCERT textbook context
+
+<Aside type="note">
+  **Supplementary results:** These textbook identities are not separately enumerated in the regular CHSE P2 syllabus or guaranteed as chapter-specific entrance requirements.
+</Aside>
+
+### Potential of a uniformly charged spherical shell
+
+<!-- formula-result -->
+$
+\boxed{
+V=
+\begin{cases}
+kQ/R,&r\le R\\
+kQ/r,&r>R
+\end{cases}
+}
+$
+
+### Capacitance of an isolated conducting sphere
+
+<!-- formula-result -->
+$
+\boxed{C=4\pi\varepsilon_0R}
+$
+
+### Energy density in a dielectric
 
 <!-- formula-result -->
 $
 \boxed{u=\frac12\varepsilon E^2}
 $
-
-In vacuum, put $\varepsilon=\varepsilon_0$. With the battery connected, $V$ stays fixed; when disconnected, $Q$ stays fixed.

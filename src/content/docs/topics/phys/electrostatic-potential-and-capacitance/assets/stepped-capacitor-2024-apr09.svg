@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Stepped parallel-plate capacitor</title>
+<desc id="desc">A flat lower plate faces three coplanar sections of one connected upper stepped electrode. The three equal horizontal areas A over 3 have separations d, 2d and 3d, so their capacitances are in parallel.</desc>
+<defs>
+  <style>
+    .plate{fill:none;stroke:var(--n0ct-primary);stroke-width:14;stroke-linecap:square;stroke-linejoin:miter}
+    .lower{stroke:var(--n0ct-text-primary);stroke-width:14}
+    .guide{stroke:var(--n0ct-warning);stroke-width:3;stroke-dasharray:8 8;fill:none}
+    .dim{font:600 25px system-ui,sans-serif;fill:var(--n0ct-warning)}
+    .label{font:600 25px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
+    .muted{font:500 20px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
+  </style>
+  <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--n0ct-warning)"/></marker>
+</defs>
+<rect x="12" y="12" width="876" height="496" rx="24" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
+<text x="450" y="54" class="label" text-anchor="middle">One stepped electrode · three parallel capacitor regions</text>
+<path class="lower" d="M130 400H770"/>
+<path class="plate" d="M130 270H345V200H560V130H770"/>
+<path class="guide" d="M130 270V400M345 200V400M560 130V400M770 130V400"/>
+<path class="guide" d="M190 270V400M405 200V400M620 130V400"/>
+<path d="M190 270H325M405 200H540M620 130H755" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="5 7"/>
+<g class="dim" text-anchor="middle">
+  <text x="240" y="345">d</text>
+  <text x="455" y="315">2d</text>
+  <text x="670" y="275">3d</text>
+</g>
+<g class="label" text-anchor="middle">
+  <text x="240" y="245">A/3</text>
+  <text x="455" y="175">A/3</text>
+  <text x="670" y="105">A/3</text>
+</g>
+<text x="450" y="452" class="muted" text-anchor="middle">Lower plate: area A · Upper electrode is electrically connected</text>
+<text x="450" y="486" class="label" text-anchor="middle">Ceq = C₁ + C₂ + C₃</text>
+</svg>

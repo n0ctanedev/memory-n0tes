@@ -37,5 +37,13 @@
 .theme-adaptive-svg > svg {
   display: block;
   width: 100%;
+  min-width: 960px;
+  max-width: none;
   height: auto;
+}
+.diagram-scroll-hint {
+  display: block;
+  margin: -0.5rem 0 1rem;
+  color: var(--sl-color-gray-3);
+  font-size: 0.8rem;
 }

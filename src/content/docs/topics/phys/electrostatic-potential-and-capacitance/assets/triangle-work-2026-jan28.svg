@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Equilateral triangle for charge assembly work</title>
+<desc id="desc">An equilateral triangle of side 3 centimetres. A charge of 1 nanocoulomb is fixed at the lower left vertex, 2 nanocoulombs at the lower right vertex, and 3 nanocoulombs is brought to the upper vertex.</desc>
+<defs>
+  <style>
+    .edge{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linejoin:round}
+    .point{fill:var(--n0ct-warning);stroke:var(--n0ct-text-primary);stroke-width:3}
+    .label{font:600 27px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
+    .muted{font:500 22px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
+    .top{fill:var(--n0ct-secondary);stroke:var(--n0ct-text-primary);stroke-width:3}
+  </style>
+</defs>
+<rect x="12" y="12" width="876" height="476" rx="24" fill="var(--n0ct-base)" stroke="var(--n0ct-border)" stroke-width="2"/>
+<text x="450" y="54" class="label" text-anchor="middle">Equilateral triangle · side = 3 cm</text>
+<path class="edge" d="M260 375L640 375L450 46L260 375Z" transform="translate(0 90)"/>
+<circle class="point" cx="260" cy="465" r="12"/>
+<circle class="point" cx="640" cy="465" r="12"/>
+<circle class="top" cx="450" cy="136" r="13"/>
+<text x="215" y="455" class="label" text-anchor="end">1 nC</text>
+<text x="685" y="455" class="label">2 nC</text>
+<text x="450" y="105" class="label" text-anchor="middle">3 nC</text>
+<text x="450" y="405" class="muted" text-anchor="middle">3 cm</text>
+<text x="292" y="275" class="muted" transform="rotate(-60 292 275)">3 cm</text>
+<text x="608" y="275" class="muted" transform="rotate(60 608 275)">3 cm</text>
+</svg>

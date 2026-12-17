@@ -31,7 +31,7 @@ tags:
 
 [Full notes and method explanations](/topics/maths/vector-algebra/)
 
-Assume vectors and scalars are real. State non-zero conditions before using direction, angle or projection formulae. The triple-product section is an Elements / JEE Advanced extension, not CHSE or JEE Main core.
+Assume vectors and scalars are real. State non-zero conditions before using direction, angle or projection formulae. The triple-product section is an Elements textbook extension and appears in the latest published JEE Advanced reference (2026); the official JEE Advanced 2027 syllabus was still pending at the audit date. It is not CHSE or JEE Main core.
 
 ## Magnitude, unit vector and direction
 
@@ -197,7 +197,12 @@ $
 
 For non-zero vectors, this is equivalent to parallelism.
 
-## Elements / JEE Advanced extension
+## Elements / JEE Advanced 2026 reference extension
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board and JEE Main 2027 core:** The following triple-product material is retained for Elements textbook practice and JEE Advanced preparation. It is explicitly listed in the published JEE Advanced 2026 syllabus; the 2027 syllabus was pending at the audit date.
+</Aside>
+
 
 Scalar triple product:
 

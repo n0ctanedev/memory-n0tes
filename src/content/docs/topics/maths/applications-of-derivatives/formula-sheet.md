@@ -23,7 +23,7 @@ tags:
 
 # Applications of Derivatives — Formula Sheet
 
-The setup and conditions are shown first. Only the final result to remember is boxed.
+The setup and conditions are shown first. Only the final result to remember is boxed. All topics on this sheet are within the CHSE Class XII Applications of Derivatives scope mapped in `SYLLABUS.md`; no separate JEE/NEET-only formula section is required.
 
 ## Rate of change
 

@@ -11,7 +11,8 @@
     "check": "astro check && node --check public/sw.js && node --check public/n0ctane-notifications-sw.js && node scripts/check-content.mjs && node scripts/check-katex.mjs && node scripts/check-svg-assets.mjs",
     "check:content": "node scripts/check-content.mjs",
     "check:katex": "node scripts/check-katex.mjs",
-    "check:assets": "node scripts/check-svg-assets.mjs"
+    "check:assets": "node scripts/check-svg-assets.mjs",
+    "check:mermaid": "node scripts/check-human-reproduction-mermaid.mjs"
   },
   "engines": {
     "node": ">=22.22.0"
@@ -32,6 +33,10 @@
     "vite": "^8.3.6",
     "katex": "^0.19.1",
     "starlight-blog": "^0.30.2"
+  },
+  "devDependencies": {
+    "dompurify": "^3.5.1",
+    "mermaid": "^12.2.0"
   },
   "overrides": {
     "katex": "^0.19.1"

@@ -26,7 +26,7 @@ tags:
   - "Odd integrands"
   - "Reduction formulae"
 ---
-import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
 
 
 # Integrals
@@ -50,53 +50,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
       </div>
       <small>Next Toppers - 12th Science · Kuldeep Sir · Published: not listed</small>
     </TabItem>
-    <TabItem label="Chapter One-Shot · 366 min">
-      <div class="not-content">
-        <iframe
-          width="100%"
-          height="315"
-          src="https://www.youtube-nocookie.com/embed/yY2oUKVAkdY"
-          title="Integration One Shot Maths 2024-25 Zero to Hero — Class 12 NCERT by Ushank Sir, Science and Fun Education"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-        ></iframe>
-      </div>
-      <small>Science and Fun Education · Ushank Sir · Published: not listed</small>
-    </TabItem>
-    <TabItem label="Indefinite Integration One-Shot · 137 min">
-      <div class="not-content">
-        <iframe
-          width="100%"
-          height="315"
-          src="https://www.youtube-nocookie.com/embed/JFJARssp298"
-          title="Indefinite Integration Class 12 — Complete JEE Maths One Shot in Pure English by Deependra Sir, PW JEE English"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-        ></iframe>
-      </div>
-      <small>PW JEE English · Deependra Sir · Published: not listed</small>
-    </TabItem>
-    <TabItem label="Extended Indefinite Integration One-Shot · 372 min">
-      <div class="not-content">
-        <iframe
-          width="100%"
-          height="315"
-          src="https://www.youtube-nocookie.com/embed/7dVDuyI_8FA"
-          title="Indefinite Integration in One Shot — All Concepts and PYQs by Sachin Jakhar Sir, JEE Wallah"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-        ></iframe>
-      </div>
-      <small>JEE Wallah · Sachin Jakhar Sir · Published: not listed</small>
-    </TabItem>
   </Tabs>
 </div>
+
+**Chapter One-Shot · 60–90 min:** Not yet sourced. No approved full-chapter video meeting the required coverage and runtime was verified.
 
 ## CHSE syllabus scope
 
@@ -115,7 +72,7 @@ The published CHSE Mathematics syllabus allocates 15 periods to Integrals. It in
 - [Integration by parts](#integration-by-parts)
 - [Definite integrals and the Fundamental Theorem](#definite-integrals-and-the-fundamental-theorem)
 - [Properties of definite integrals](#properties-of-definite-integrals)
-- [Reduction formulae](#reduction-formulae-elements-extension)
+- [Elements textbook extension](#elements-textbook-extension-radical-forms-and-reduction-formulae)
 - [Connected practice](#connected-practice)
 - [Final revision map](#final-revision-map)
 
@@ -442,6 +399,8 @@ $
 \boxed{\int\frac{px+q}{\sqrt Q}\,dx=\frac pa\sqrt Q+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}
 $
 
+
+
 ## Partial fractions
 
 For a rational function $P(x)/Q(x)$:
@@ -493,23 +452,6 @@ $
 
 Choose $u$ so that its derivative becomes simpler. The ILATE order (inverse trigonometric, logarithmic, algebraic, trigonometric, exponential) is a useful guide, not a substitute for checking the resulting integral.
 
-Useful recognised form:
-
-{/* reference-formula */}
-$
-\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
-$
-
-**Worked type — algebraic × exponential**
-
-$
-\begin{aligned}
-\int xe^x\,dx
-&\quad u=x,\quad dv=e^x\,dx\\
-&=xe^x-\int e^x\,dx\\
-&=e^x(x-1)+C.
-\end{aligned}
-$
 
 ## Definite integrals and the Fundamental Theorem
 
@@ -593,11 +535,6 @@ because $x^3$ is odd, $\cos x$ is even and their product is odd.
 
 For $I=\int_0^a f(x)\,dx$, substituting $x\mapsto a-x$ gives $I=\int_0^a f(a-x)\,dx$. Add the two expressions if their integrands simplify.
 
-## Reduction formulae (Elements extension)
-
-A reduction formula expresses an integral with index $n$ in terms of one with a smaller index. Use integration by parts and the trigonometric identity needed to simplify the residual integral. These are included for the broader Elements chapter; do not treat them as a separate item in the published CHSE core list unless a current syllabus update explicitly adds them.
-
-
 ## Connected practice
 
 - [Formula sheet](/topics/maths/integrals/formula-sheet/) — individually boxed standard forms and method identities.
@@ -618,3 +555,33 @@ A reduction formula expresses an integral with index $n$ in terms of one with a 
 | Product | Parts | Check $uv-\int v\,du$ |
 | Definite integral | $F(b)-F(a)$ | No $C$ |
 | Symmetric interval | Odd/even test | Test parity first |
+
+## Elements textbook extension: radical forms and reduction formulae
+
+<Aside type="caution">
+  **Outside the regular CHSE Odisha Class XII core:** General reduction formulae and the derivative-pattern shortcut below are retained as wider Elements textbook practice; neither is separately named in the official Class XII Integrals list. The listed square-root-of-quadratic integral families belong in the CHSE core above.
+</Aside>
+
+### Reduction formulae
+
+A reduction formula expresses an integral with index $n$ in terms of one with a smaller index. Use integration by parts and the trigonometric identity needed to simplify the residual integral. These are included for the broader Elements chapter; do not treat them as a separate item in the published CHSE core list unless a current syllabus update explicitly adds them.
+
+### Derivative-pattern integration identity
+
+This is a useful shortcut derived from integration by parts, but it is not separately named in the CHSE syllabus:
+
+{/* reference-formula */}
+$
+\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
+$
+
+**Worked type — algebraic × exponential**
+
+$
+\begin{aligned}
+\int xe^x\,dx
+&\quad u=x,\quad dv=e^x\,dx\\
+&=xe^x-\int e^x\,dx\\
+&=e^x(x-1)+C.
+\end{aligned}
+$

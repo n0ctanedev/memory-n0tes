@@ -23,7 +23,7 @@ tags:
 
 # Probability — Formula Sheet
 
-Use the conditions first. Each boxed result is a separate formula to recall. CHSE-core results appear before JEE Main and Elements/JEE Advanced extensions.
+Use the conditions first. Each boxed result is a separate formula to recall. The regular CHSE +2 Science Class XII Probability core includes conditional probability, multiplication, independence, total probability, Bayes' theorem, probability distributions of random variables and the mean of a random variable. The addition theorem, variance and binomial textbook material remain separate extensions.
 
 ## CHSE core
 
@@ -84,23 +84,38 @@ $
 \boxed{P(E_k\mid A)=\frac{P(E_k)P(A\mid E_k)}{\displaystyle\sum_{i=1}^{n}P(E_i)P(A\mid E_i)}}
 $
 
-### Discrete probability distribution
+
+---
+
+### Random-variable distribution
 
 <!-- formula-result -->
 $
 \boxed{p_i\geq0,\qquad \sum_{i=1}^{n}p_i=1}
 $
 
-### Mean / mathematical expectation
+
+
+### Mean of a random variable
 
 <!-- formula-result -->
 $
 \boxed{E(X)=\mu=\sum_{i=1}^{n}x_i p_i}
 $
 
-## JEE Main / JEE Advanced extension
+The probability-weighted mean is part of the regular CHSE Class XII syllabus and the published JEE Advanced 2026 reference. JEE Main 2027 specifies random-variable probability distributions but does not separately name the expectation formula.
 
-### Addition theorem
+**Extension notation:** $p_i$ is the probability assigned to value $x_i$; for a binomial model, $p$ is the success probability and $q=1-p$.
+
+
+
+## JEE and Elements textbook extensions
+
+<Aside type="caution">
+  **Outside the regular CHSE Odisha Class XII Mathematics Unit VI:** The addition theorem is retained for JEE Main 2027; variance is retained as a JEE Advanced 2026 / Elements reference; and Bernoulli/binomial material is wider Elements textbook context, not listed in the checked entrance syllabi. Random variables, distributions and the mean remain in the CHSE core above. The JEE Advanced 2026 syllabus is historical until its 2027 syllabus is published. Probability is not a NEET subject.
+</Aside>
+
+### JEE Main 2027 addition theorem (JEE Advanced 2026 reference)
 
 <!-- formula-result -->
 $
@@ -109,9 +124,12 @@ $
 
 For mutually exclusive events, $P(A\cap B)=0$.
 
-## Elements / JEE Advanced extensions
+<Aside type="note">
+  **Scope limitation:** Binomial distribution is retained as an Elements/textbook enrichment. Do not assume it is part of the JEE Main 2027 or JEE Advanced 2026 syllabus unless the target session's official document says so.
+</Aside>
 
-### Variance and standard deviation
+
+### Elements / JEE Advanced 2026 reference: variance and standard deviation
 
 <!-- formula-result -->
 $
@@ -146,7 +164,3 @@ $
 $
 \boxed{\operatorname{Var}(X)=npq}
 $
-
----
-
-**Notation:** $p_i$ is the probability of value $x_i$; $p$ is the success probability in the binomial model; $q=1-p$. Do not confuse these uses.

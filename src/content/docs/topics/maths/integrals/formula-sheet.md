@@ -22,14 +22,13 @@ tags:
   - "Definite-integral properties"
   - "Even integrands"
   - "Odd integrands"
-  - "Reduction formulae"
 ---
 
 # Integrals — Formula Sheet
 
 [Full notes and method examples](/topics/maths/integrals/)
 
-Only the final integral results are boxed. Variable choices, assumptions, domains and supporting identities remain unboxed. Separate formula variants are spaced apart.
+Only the final integral results are boxed. Variable choices, assumptions, domains and supporting identities remain unboxed. Separate formula variants are spaced apart. The regular CHSE Mathematics Class XII syllabus explicitly lists square-root-of-quadratic integral families; the listed general forms below belong in CHSE core. Reduction formulae and the derivative-pattern shortcut remain separate textbook extensions.
 
 ## Basic antiderivatives
 
@@ -194,6 +193,7 @@ $
 
 ## General radical quadratic forms
 
+
 Let $Q=ax^2+bx+c$. For $a>0$, $Q>0$ and $D\ne0$:
 
 <!-- formula-result -->
@@ -248,6 +248,8 @@ $
 \boxed{\int\frac{px+q}{\sqrt Q}\,dx=\frac pa\sqrt Q+\left(q-\frac{pb}{2a}\right)\int\frac{dx}{\sqrt Q}}
 $
 
+
+
 ## Partial fractions
 
 These are decomposition setups, not final antiderivatives.
@@ -281,12 +283,6 @@ $
 
 ILATE is a selection cue, not a formula: inverse trigonometric → logarithmic → algebraic → trigonometric → exponential.
 
-A useful recognised result is:
-
-<!-- formula-result -->
-$
-\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
-$
 
 ## Definite-integral properties
 
@@ -341,3 +337,19 @@ $
 - For a definite integral, subtract the lower-limit value from the upper-limit value.
 - When changing variable in a definite integral, change both limits.
 - Test odd/even symmetry before calculating.
+
+## Elements textbook extension: derivative-pattern integration identity
+
+:::caution
+
+**Outside the regular CHSE Odisha Class XII core:** The derivative-pattern shortcut below is retained as wider Elements textbook practice; it is not separately named in the official Class XII Integrals list. The listed radical quadratic integral families are included in CHSE core above.
+:::
+
+### Derivative-pattern integration identity
+
+The following compact identity is useful for selected integration problems but is not separately named in the CHSE rationalised syllabus:
+
+<!-- formula-result -->
+$
+\boxed{\int e^x\{f(x)+f'(x)\}\,dx=e^xf(x)+C}
+$

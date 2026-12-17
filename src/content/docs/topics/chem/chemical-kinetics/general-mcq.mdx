@@ -10,7 +10,7 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Chemical Kinetics — General MCQ
 
-25 original, chapter-wide questions · concept checks → calculations → kinetic reasoning. All questions are practice, not PYQs.
+30 original, chapter-wide questions · foundations → calculations → multi-step kinetic reasoning. All questions are practice, not PYQs; the final five form a harder synthesis tail.
 
 ## A · Foundations and reaction rate
 
@@ -393,6 +393,116 @@ The intermediate formed when an enzyme binds its substrate is called:
 ---
 
 The enzyme and substrate form an enzyme-substrate (ES) complex before product is released and the enzyme is regenerated.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-26" title="Determine a rate law from initial-rate data" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · not a PYQ.**
+
+For a reaction A + B → products, the following initial-rate data are measured:
+
+| Experiment | [A] (mol L⁻¹) | [B] (mol L⁻¹) | Initial rate (mol L⁻¹ s⁻¹) |
+|---|---:|---:|---:|
+| 1 | 0.10 | 0.10 | 0.0020 |
+| 2 | 0.20 | 0.10 | 0.0080 |
+| 3 | 0.20 | 0.20 | 0.0160 |
+
+What is the rate at [A] = 0.15 M and [B] = 0.05 M?
+
+- [ ] $1.125\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [x] $2.25\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [ ] $4.50\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [ ] $9.00\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+
+---
+
+Doubling [A] at fixed [B] quadruples the rate, so order in A is 2. Doubling [B] at fixed [A] doubles the rate, so order in B is 1. Thus $r=k[A]^2[B]$. From experiment 1, $k=0.002/(0.10^2\times0.10)=2\ \mathrm{L^2\,mol^{-2}\,s^{-1}}$. Therefore $r=2(0.15)^2(0.05)=2.25\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-27" title="First-order completion time and half-life" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · not a PYQ.**
+
+A first-order reaction is 80% complete in 20 min. What is its half-life?
+
+- [ ] 4.30 min
+- [x] 8.61 min
+- [ ] 13.86 min
+- [ ] 20.0 min
+
+---
+
+If 80% is complete, 20% remains. Hence $k=\ln(5)/20=0.08047\ \mathrm{min^{-1}}$. The half-life is $t_{1/2}=0.693/k=8.61$ min.
+</Quiz>
+
+<Quiz id="chem-kinetics-general-28" title="Activation energy from two temperatures" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · not a PYQ.**
+
+A reaction has $k_1=2.0\times10^{-3}\ \mathrm{s^{-1}}$ at 300 K and $k_2=8.0\times10^{-3}\ \mathrm{s^{-1}}$ at 320 K. Calculate the activation energy. Take $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
+
+- [ ] $27.7\ \mathrm{kJ\,mol^{-1}}$
+- [x] $55.3\ \mathrm{kJ\,mol^{-1}}$
+- [ ] $83.0\ \mathrm{kJ\,mol^{-1}}$
+- [ ] $110.6\ \mathrm{kJ\,mol^{-1}}$
+
+---
+
+Using the two-temperature Arrhenius equation,
+
+$
+\begin{aligned}
+\ln\frac{k_2}{k_1}
+&=\frac{E_a}{R}\left(\frac1{T_1}-\frac1{T_2}\right).
+\end{aligned}
+$
+
+Substitute $k_2/k_1=4$, $T_1=300$ K and $T_2=320$ K:
+
+$
+\begin{aligned}
+E_a&=\frac{8.314\ln4}{(1/300)-(1/320)}\\
+&\approx5.53\times10^4\ \mathrm{J\,mol^{-1}}\\
+&=55.3\ \mathrm{kJ\,mol^{-1}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="chem-kinetics-general-29" title="Catalyst and Arrhenius rate enhancement" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · not a PYQ.**
+
+At 300 K, a catalyst lowers the activation energy of a reaction by 20.0 kJ mol⁻¹. Assuming the pre-exponential factor remains unchanged, by approximately what factor does the rate constant increase? Take $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
+
+- [ ] $3.0\times10^2$
+- [x] $3.0\times10^3$
+- [ ] $3.0\times10^4$
+- [ ] $3.0\times10^5$
+
+---
+
+With unchanged $A$, the Arrhenius ratio is
+
+$
+\begin{aligned}
+\frac{k_{\mathrm{cat}}}{k_{\mathrm{uncat}}}
+&=\exp\left(\frac{\Delta E_a}{RT}\right)\\
+&=\exp\left(\frac{20000}{8.314(300)}\right)\\
+&\approx e^{8.02}\\
+&\approx3.0\times10^3.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="chem-kinetics-general-30" title="Two-stage first-order conversion" autoNumber={true} autoSubmit={true}>
+**Original synthesis practice · not a PYQ.**
+
+A first-order reaction is 90% complete in 30 min. What percentage of the original reactant remains after 60 min?
+
+- [ ] 10%
+- [ ] 5%
+- [x] 1%
+- [ ] 0.1%
+
+---
+
+After 30 min, 10% remains. Another 30 min is one more equal time interval, so the remaining fraction is multiplied by 0.10 again: $0.10\times0.10=0.01$. Therefore 1% of the original reactant remains.
 </Quiz>
 
 <QuizResults />

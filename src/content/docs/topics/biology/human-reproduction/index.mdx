@@ -50,6 +50,8 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
   </Tabs>
 </div>
 
+**Outstanding required slot:** Full chapter one-shot (60–90 min) not yet sourced; the approved-channel sessions checked exceeded the permitted runtime.
+
 ## Syllabus checkpoint
 
 **CHSE Odisha Class XII · Unit VI — Reproduction.** This chapter covers the male and female reproductive systems (including microscopic anatomy of testis and ovary), spermatogenesis, oogenesis, menstrual cycle, fertilisation, development up to blastocyst, implantation, pregnancy and placenta, parturition, and lactation. The same core coverage is present in the published NEET UG 2026 syllabus.
@@ -67,6 +69,7 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 - [7. Pregnancy and placenta](#pregnancy-and-placenta)
 - [8. Parturition and lactation](#parturition-and-lactation)
 - [Final recall table](#final-recall)
+- [Diagrams & Processes](/topics/biology/human-reproduction/diagrams-and-processes/)
 
 ## Reproductive events
 
@@ -76,11 +79,13 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 - **Implantation:** attachment and embedding of the blastocyst in the uterine endometrium.
 - **Gestation:** period of development of the embryo/foetus inside the uterus.
 - **Parturition:** childbirth; expulsion of the fully developed foetus.
-- Reproductive events normally begin after puberty, when the reproductive organs become functional.
+- Reproductive function becomes cyclic/active after puberty; oogenesis itself begins during foetal development.
 
 ## Male reproductive system
 
 <ThemeSvg svg={maleReproductiveSystem} />
+
+<small class="diagram-scroll-hint">Swipe horizontally on narrow screens to read every label.</small>
 
 ### Main components
 
@@ -129,6 +134,8 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 
 <ThemeSvg svg={femaleReproductiveSystem} />
 
+<small class="diagram-scroll-hint">Swipe horizontally on narrow screens to read every label.</small>
+
 ### Main components
 
 | Component | Main structures / function |
@@ -172,6 +179,15 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 - Release of spermatozoa from Sertoli cells into the tubule lumen = **spermiation**.
 - One primary spermatocyte ultimately produces four haploid spermatozoa.
 
+~~~mermaid
+flowchart TB
+  A["Spermatogonium (2n)"] --> B["Primary spermatocyte (2n)"]
+  B -->|Meiosis I| C["Two secondary spermatocytes (n)"]
+  C -->|Meiosis II| D["Four spermatids (n)"]
+  D -->|Spermiogenesis| E["Spermatozoa"]
+  E -->|Spermiation| F["Tubule lumen"]
+~~~
+
 ### Hormonal control of spermatogenesis
 
 1. Hypothalamus releases **GnRH**.
@@ -179,6 +195,16 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 3. LH acts on Leydig cells → androgen secretion.
 4. Androgens support spermatogenesis.
 5. FSH acts on Sertoli cells → factors that support germ-cell development; Sertoli cells also release inhibin.
+
+~~~mermaid
+flowchart TB
+  A["Hypothalamus"] -->|GnRH| B["Anterior pituitary"]
+  B -->|LH| C["Leydig cells"]
+  C -->|Androgens| D["Support spermatogenesis"]
+  B -->|FSH| E["Sertoli cells"]
+  E -->|Support factors| D
+  E -->|Inhibin| B
+~~~
 
 ### Oogenesis
 
@@ -190,6 +216,17 @@ import femaleReproductiveSystem from './assets/female-reproductive-system.svg?ra
 - The secondary oocyte begins meiosis II and is arrested at **metaphase II**; it is released at ovulation.
 - Sperm entry triggers completion of meiosis II → ovum + second polar body.
 - One primary oocyte gives one functional ovum; polar bodies receive little cytoplasm and usually degenerate.
+
+~~~mermaid
+flowchart TB
+  A["Oogonium (2n)"] --> B["Primary oocyte (2n)"]
+  B --> C["Prophase I arrest during foetal life"]
+  C --> D["Meiosis I completes before ovulation"]
+  D --> E["Secondary oocyte (n) + first polar body"]
+  E --> F["Metaphase II arrest; ovulation"]
+  F -->|Sperm entry| G["Meiosis II completes"]
+  G --> H["Ovum (n) + second polar body"]
+~~~
 
 ### Follicular development — order
 
@@ -219,6 +256,20 @@ Primordial follicle → primary follicle → secondary follicle → tertiary fol
 - **No fertilisation:** corpus luteum degenerates → progesterone/estrogen fall → endometrium breaks down → menstruation.
 - **Pregnancy:** developing trophoblast secretes hCG; it maintains the corpus luteum during early pregnancy, supporting progesterone secretion and the endometrium.
 
+~~~mermaid
+flowchart TB
+  A["FSH supports follicle growth"] --> B["Growing follicle releases oestrogen"]
+  B --> C["Endometrium proliferates"]
+  C --> D["Sustained high oestrogen triggers LH surge"]
+  D --> E["Ovulation"]
+  E --> F["Corpus luteum; progesterone rises"]
+  F --> G{"Pregnancy established?"}
+  G -->|No| H["Corpus luteum regresses"]
+  H --> I["Oestrogen/progesterone fall"]
+  I --> J["Menstruation"]
+  G -->|Yes| K["Trophoblast hCG maintains corpus luteum"]
+~~~
+
 ## Fertilisation and early development
 
 ### Fertilisation
@@ -239,6 +290,16 @@ Primordial follicle → primary follicle → secondary follicle → tertiary fol
   - **Inner cell mass (embryoblast):** forms the embryo.
   - **Blastocoel:** fluid-filled cavity.
 - The blastocyst sheds the zona pellucida and attaches to, then becomes embedded in, the endometrium: **implantation**.
+
+~~~mermaid
+flowchart TB
+  A["Fertilisation"] --> B["Diploid zygote"]
+  B --> C["Cleavage: 2, 4, 8, 16 cells"]
+  C --> D["Morula"]
+  D --> E["Blastocyst"]
+  E --> F["Zona pellucida shed"]
+  F --> G["Implantation in endometrium"]
+~~~
 
 ## Pregnancy and placenta
 
@@ -274,6 +335,17 @@ Primordial follicle → primary follicle → secondary follicle → tertiary fol
 - **Prolactin** from anterior pituitary stimulates milk synthesis.
 - **Oxytocin** causes contraction of myoepithelial cells around alveoli → milk ejection (let-down reflex).
 - **Colostrum:** early yellowish milk; rich in antibodies, especially IgA, and helps provide passive immunity to the newborn.
+
+~~~mermaid
+flowchart TB
+  A["Foetal ejection reflex"] --> B["Maternal oxytocin release"]
+  B --> C["Myometrial contractions"]
+  C --> D["More cervical stretch/signals"]
+  D --> B
+  E["Prolactin"] --> F["Milk synthesis"]
+  G["Oxytocin"] --> H["Myoepithelial contraction"]
+  H --> I["Milk ejection"]
+~~~
 
 ## Final recall
 

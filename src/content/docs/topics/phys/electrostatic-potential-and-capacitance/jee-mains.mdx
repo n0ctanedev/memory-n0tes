@@ -1,41 +1,44 @@
 ---
 title: "Electrostatic Potential and Capacitance — JEE Main"
-description: "JEE Main PYQs from 2024–2026 plus practice on potential, conductors, dielectrics, capacitors and energy."
+description: "Sourced JEE Main paper records on potential, conductors, dielectrics, capacitor networks and electrostatic energy."
 sidebar:
   label: "JEE Main"
   order: 6
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import capacitorNetworkSvg from './assets/capacitor-network-2026-apr04.svg?raw';
+import steppedCapacitorSvg from './assets/stepped-capacitor-2024-apr09.svg?raw';
+import dielectricSheetSvg from './assets/dielectric-sheet-2026-jan21.svg?raw';
+import triangleWorkSvg from './assets/triangle-work-2026-jan28.svg?raw';
 
 # Electrostatic Potential and Capacitance — JEE Main
 
-The bank contains **20 independently authored Practice questions** and **2 paraphrased verified PYQs** from JEE Main 2026, 2 April, Shift 1. PYQ labels retain the original question numbers and shift. All items have worked explanations.
+**Syllabus boundary:** JEE Main 2027 Physics Unit 11, Electrostatics. This page contains **24 adapted PYQs recorded by third-party paper archives**. None is classified as independently official-paper-verified in this pass. The solutions have been recomputed; source identities and any answer-key cross-checks are recorded in the chapter resources. No sample-paper or original-practice fillers are used.
 
-## Additional JEE Main PYQs
+## Third-party paper records — adapted PYQs
 
-Question records and date/shift locators: [Accelerate Physics chapter-wise archive](https://acceleratephysics.in/electrostatic-potential-and-capacitance-jee-main-physics-pyq/) and [JEE Prep Master capacitance bank](https://jeeprepmaster.com/jee-main-pyq/physics/capacitance/). April-session paper identities and answers are cross-checked against the linked paper/answer-key records.
+These records are paraphrased, not presented as verbatim NTA question text. Their archive locators and verification limits are documented in [Resources](/topics/phys/electrostatic-potential-and-capacitance/resources/).
 
+<Quiz id="epc-main-pyq-2026-apr08-s2-q46" title="JEE Main 2026 · 08 April · Shift 2 · Q46">
+**Adapted PYQ · third-party paper record · capacitance and resistivity**
 
+A parallel-plate capacitor has separation $0.885\,\mathrm{mm}$ and capacitance $1\,\mu\mathrm F$ when filled with a material of resistivity $10^{13}\,\Omega\mathrm m$ and resistance $1.77\times10^{15}\,\Omega$. Find the relative permittivity in units of $10^7$.
 
-<details class="entrance-question">
-<summary>JEE Main 2026 · 08 April · Shift 2 — numerical response</summary>
+Enter the numerical coefficient: [[2]]
 
-**PYQ · capacitance and resistivity**
+---
 
-A parallel-plate capacitor has separation $0.885\,\mathrm{mm}$ and capacitance $1\,\mu\mathrm F$ when filled with a material of resistivity $10^{13}\,\Omega\mathrm m$ and resistance $1.77\times10^{15}\,\Omega$. Find its relative permittivity in units of $10^7$.
+Using $R=\rho d/A$ gives $A=5\times10^{-6}\,\mathrm{m^2}$. Then
 
-**Answer: $2$**
+$K=\frac{Cd}{\varepsilon_0A}=\frac{(10^{-6})(0.885\times10^{-3})}{(8.85\times10^{-12})(5\times10^{-6})}=2\times10^7.$
 
-Use $R=\rho d/A$ to find $A=5\times10^{-6}\,\mathrm{m^2}$. Then
-$
-K=\frac{Cd}{\varepsilon_0A} \quad =\frac{(10^{-6})(0.885\times10^{-3})} {(8.85\times10^{-12})(5\times10^{-6})} \quad =2\times10^7.
-$
 The requested coefficient is $\boxed{2}$.
-</details>
+</Quiz>
 
-<Quiz id="epc-main-pyq-2026-apr06-s2-q37" title="JEE Main 2026 · 06 April · Shift 2">
-**PYQ · electric field from a potential function**
+<Quiz id="epc-main-pyq-2026-apr06-s2-q37" title="JEE Main 2026 · 06 April · Shift 2 · Q37">
+**Adapted PYQ · third-party paper record · electric field from potential**
 
 The potential is $V(x,y)=5(x^2-y^2)\,\mathrm V$. Find $\vec E$ at $(2,3)\,\mathrm m$.
 
@@ -47,36 +50,103 @@ The potential is $V(x,y)=5(x^2-y^2)\,\mathrm V$. Find $\vec E$ at $(2,3)\,\mathr
 ---
 
 $
-\vec E=-\nabla V \quad =-10x\hat i+10y\hat j.
+\vec E=-\nabla V=-10x\hat i+10y\hat j.
 $
+
 At $(2,3)$,
+
 $
 \boxed{\vec E=-20\hat i+30\hat j\,\mathrm{V/m}}.
 $
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2026 · 06 April · Shift 2 · Physics Q40 — numerical response</summary>
+<Quiz id="epc-main-pyq-2026-apr06-s2-q40" title="JEE Main 2026 · 06 April · Shift 2 · Q40">
+**Adapted PYQ · third-party paper record · charge sharing and energy loss**
 
-**PYQ · charge sharing and energy loss**
+A $100\,\mathrm{pF}$ conducting sphere is at $100\,\mathrm V$. It touches an identical uncharged sphere; the combined capacitance is $200\,\mathrm{pF}$. Find the decrease in stored energy, in units of $10^{-7}\,\mathrm J$.
 
-A $100\,\mathrm{pF}$ conducting sphere is at $100\,\mathrm V$. It touches an identical uncharged sphere; the combined capacitance is $200\,\mathrm{pF}$. Find the decrease in stored energy in units of $10^{-7}\,\mathrm J$.
+- [ ] $1.5$
+- [x] $2.5$
+- [ ] $3.5$
+- [ ] $4.5$
 
-**Answer: $2.5$**
+---
 
 Initially,
+
 $
 U_i=\frac12CV^2=5\times10^{-7}\,\mathrm J.
 $
-Charge is conserved and shared equally, so the final potential is $50\,\mathrm V$:
-$
-U_f=\frac12(200\times10^{-12})(50)^2 \quad =2.5\times10^{-7}\,\mathrm J.
-$
-Thus $\Delta U=U_i-U_f=\boxed{2.5\times10^{-7}\,\mathrm J}$.
-</details>
 
-<Quiz id="epc-main-pyq-2026-apr04-s1-q40" title="JEE Main 2026 · 04 April · Shift 1">
-**PYQ · capacitor energy with a connected battery**
+Charge is conserved and shared equally, so the final potential is $50\,\mathrm V$:
+
+$
+\begin{aligned}
+U_f&=\frac12(200\times10^{-12})(50)^2\\
+&=2.5\times10^{-7}\,\mathrm J.
+\end{aligned}
+$
+
+Thus $\Delta U=U_i-U_f=\boxed{2.5\times10^{-7}\,\mathrm J}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-apr04-s2-q37" title="JEE Main 2026 · 04 April · Shift 2 · Q37">
+**Adapted PYQ · third-party paper record · capacitor network**
+
+<ThemeSvg svg={capacitorNetworkSvg} />
+
+The four capacitors have $C_1=C_2=C_3=1\,\mu\mathrm F$ and $C_4=2\,\mu\mathrm F$. Find the equivalent capacitance between terminals A and B.
+
+- [x] $2\,\mu\mathrm F$
+- [ ] $\frac72\,\mu\mathrm F$
+- [ ] $\frac73\,\mu\mathrm F$
+- [ ] $\frac52\,\mu\mathrm F$
+
+---
+
+The top wire makes the node after $C_2$ identical to terminal A. Therefore $C_1$ and $C_2$ are in parallel:
+
+$
+C_{12}=C_1+C_2=2\,\mu\mathrm F.
+$
+
+This is in series with $C_4$:
+
+$
+\begin{aligned}
+C_{124}&=\frac{C_{12}C_4}{C_{12}+C_4}\\
+&=\frac{2\times2}{2+2}=1\,\mu\mathrm F.
+\end{aligned}
+$
+
+That branch is in parallel with $C_3$, so
+
+$
+\boxed{C_{\mathrm{eq}}=1+1=2\,\mu\mathrm F}.
+$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-apr04-s2-q38" title="JEE Main 2026 · 04 April · Shift 2 · Q38">
+**Adapted PYQ · third-party paper record · assertion and reason**
+
+Assertion A: In electrostatics, a conductor does not store any net charge inside.
+
+Reason R: Inside a capacitor with no dielectric medium, free charge carriers placed between the plates experience force and drift.
+
+Choose the correct statement.
+
+- [ ] A and R are true, and R correctly explains A.
+- [x] A and R are true, but R does not correctly explain A.
+- [ ] A is true, but R is false.
+- [ ] A is false, but R is true.
+
+---
+
+A is true: in electrostatic equilibrium the field inside conducting material is zero, so excess charge resides on the surface. R is also true: free carriers in the field-filled gap between capacitor plates experience a force. However, R describes the gap, not the reason charge resides on a conductor's surface.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-apr04-s1-q40" title="JEE Main 2026 · 04 April · Shift 1 · Q40">
+**Adapted PYQ · third-party paper record · battery-connected capacitor**
 
 An air capacitor remains connected to an ideal battery while its plate separation $x$ increases at constant speed. The rate of change of its electrostatic energy is proportional to $x^\alpha$. Find $\alpha$.
 
@@ -88,14 +158,19 @@ An air capacitor remains connected to an ideal battery while its plate separatio
 ---
 
 The battery keeps $V$ constant and $C=\varepsilon_0A/x$. Therefore
+
 $
-U=\frac12CV^2\propto x^{-1}, \quad \qquad \quad \frac{dU}{dt}\propto -x^{-2}\frac{dx}{dt}.
+\begin{gathered}
+U=\frac12CV^2\propto x^{-1},\\
+\qquad \frac{dU}{dt}\propto -x^{-2}\frac{dx}{dt}.
+\end{gathered}
 $
+
 Since $dx/dt$ is constant, $\boxed{\alpha=-2}$.
 </Quiz>
 
-<Quiz id="epc-main-pyq-2026-apr02-s2-q39" title="JEE Main 2026 · 02 April · Shift 2">
-**PYQ · charged oil droplets between parallel plates**
+<Quiz id="epc-main-pyq-2026-apr02-s2-q39" title="JEE Main 2026 · 02 April · Shift 2 · Q39">
+**Adapted PYQ · third-party paper record · charged droplets between plates**
 
 Oil droplets of density $1.5\,\mathrm{g/cm^3}$ and radius $1\,\mathrm{mm}$ carry charge $5\,\mathrm{nC}$. The horizontal plates are separated by $12/\pi\,\mathrm{cm}$. Find the plate potentials required to keep the droplets stationary, with the upper plate A and lower plate B.
 
@@ -109,20 +184,15 @@ Oil droplets of density $1.5\,\mathrm{g/cm^3}$ and radius $1\,\mathrm{mm}$ carry
 Balance $qE=mg$, with $m=\rho(4\pi r^3/3)$. This gives $E\approx1.2\times10^4\,\mathrm{V/m}$ and $\Delta V=Ed=480\,\mathrm V$. A positive droplet needs an upward electric force, so the field points upward and potential increases downward. Hence $V_B-V_A=480\,\mathrm V$, giving the stated pair.
 </Quiz>
 
+<Quiz id="epc-main-2026-apr02-s1-q32" title="JEE Main 2026 · 02 April · Shift 1 · Q32">
+**Adapted PYQ · third-party paper record · dielectric filling half the gap**
 
-
-
-
-
-## Verified JEE Main PYQs
-
-<Quiz id="epc-main-2026-apr02-s1-q32" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q32">
 An air-filled parallel-plate capacitor has capacitance $C$. A dielectric slab of relative permittivity $K=5$ fills half the plate separation and covers the full plate area. What is the percentage increase in capacitance?
 
-- [ ] 33.33%
-- [x] 66.67%
-- [ ] 200%
-- [ ] 400%
+- [ ] $33.33\%$
+- [x] $66.67\%$
+- [ ] $200\%$
+- [ ] $400\%$
 
 ---
 
@@ -131,114 +201,377 @@ The dielectric and air layers are in series along the field. For equal layer thi
 $
 \begin{aligned}
 \frac{C'}{C}&=\frac{2K}{K+1}\\
-&=\frac{10}{6}=\frac53
+&=\frac{10}{6}=\frac53.
 \end{aligned}
 $
 
-Percentage increase:
+Therefore,
 
 $
-\left(\frac53-1\right)\times100\%=66.67\%
+\left(\frac53-1\right)\times100\%=\boxed{66.67\%}.
 $
 
-This is a paraphrased JEE Main 2026 PYQ; see the NTA final-answer-key record in Resources.
+The reported answer is also cross-checked against the NTA final-answer-key reference listed in Resources; the item remains classified as a third-party paper record because the original question paper was not independently inspected in this pass.
 </Quiz>
 
-<Quiz id="epc-main-2026-apr02-s1-q34" title="JEE Main 2026 · 2 April · Shift 1 · Physics Q34">
-Two conducting spheres of radii $8\ \mathrm{cm}$ and $18\ \mathrm{cm}$ are connected by a thin wire and reach electrostatic equilibrium. Find the ratio of the magnitudes of the electric fields at the surfaces of the smaller and larger spheres.
+<Quiz id="epc-main-2026-apr02-s1-q34" title="JEE Main 2026 · 02 April · Shift 1 · Q34">
+**Adapted PYQ · third-party paper record · connected conducting spheres**
 
-- [ ] $3/2$
-- [ ] $2/3$
-- [ ] $4/9$
-- [x] $9/4$
+Two conducting spheres of radii $8\,\mathrm{cm}$ and $18\,\mathrm{cm}$ are connected by a thin wire and reach electrostatic equilibrium. Find the ratio of the magnitudes of the electric fields at the surfaces of the smaller and larger spheres.
+
+- [ ] $\frac32$
+- [ ] $\frac23$
+- [ ] $\frac49$
+- [x] $\frac94$
 
 ---
 
-The connected spheres have equal potential, $V$. At a spherical conductor's surface, $E=V/R$. Thus
+The connected spheres have equal potential $V$. At a spherical conductor's surface, $E=V/R$. Thus
 
 $
 \begin{aligned}
 \frac{E_{\mathrm{small}}}{E_{\mathrm{large}}}&=\frac{V/8}{V/18}\\
-&=\frac{18}{8}=\frac94
+&=\frac{18}{8}\\
+&=\boxed{\frac94}.
 \end{aligned}
 $
 
-This is a paraphrased JEE Main 2026 PYQ; the NTA final answer key is linked in Resources.
+The reported answer is also cross-checked against the NTA final-answer-key reference listed in Resources; the item remains classified as a third-party paper record because the original question paper was not independently inspected in this pass.
 </Quiz>
 
-<Quiz id="epc-main-pyq-2024-feb01-s1-q11" title="JEE Main 2024 · 01 February · Shift 1 · Q11">
-**PYQ · energy loss on joining charged capacitors**
+<Quiz id="epc-main-pyq-2026-jan28-s2-q35" title="JEE Main 2026 · 28 January · Shift 2 · Q35">
+**Adapted PYQ · third-party paper record · conductor and equipotential statements**
+
+Consider the statements about electrostatics:
+
+A. The capacitance of a conductor is independent of the charge placed on it, for fixed geometry and surroundings.
+
+B. A dielectric cannot be polarised because its charges are not free to move through the material.
+
+C. Increasing the plate area or decreasing the separation of a parallel-plate capacitor increases its capacitance.
+
+D. The equipotential surfaces around an isolated point charge are concentric spheres.
+
+Which set is correct?
+
+- [x] A, C and D only
+- [ ] A and B only
+- [ ] B and C only
+- [ ] A, B, C and D
+
+---
+
+A, C and D are true. B is false: a dielectric can be polarised by displacement/orientation of bound charges even though they are not free carriers moving through the bulk.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan28-s1-q41" title="JEE Main 2026 · 28 January · Shift 1 · Q41">
+**Adapted PYQ · third-party paper record · work in assembling a charge**
+
+<ThemeSvg svg={triangleWorkSvg} />
+
+Two charges, $1\,\mathrm{nC}$ and $2\,\mathrm{nC}$, are fixed at two vertices of an equilateral triangle of side $3\,\mathrm{cm}$. A charge $3\,\mathrm{nC}$ is brought slowly from infinity to the third vertex. Find the external work done.
+
+- [ ] $0.9\,\mu\mathrm J$
+- [ ] $1.8\,\mu\mathrm J$
+- [x] $2.7\,\mu\mathrm J$
+- [ ] $5.4\,\mu\mathrm J$
+
+---
+
+The potential at the empty vertex due to the two fixed charges is
+
+$
+\begin{aligned}
+V&=k\frac{(1+2)\times10^{-9}}{0.03}\\
+&=900\,\mathrm V.
+\end{aligned}
+$
+
+The external work required to bring $q=3\,\mathrm{nC}$ from infinity is
+
+$
+\begin{aligned}
+W_{\mathrm{ext}}&=qV\\
+&=(3\times10^{-9})(900)\\
+&=\boxed{2.7\,\mu\mathrm J}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan24-s1-radial-potential" title="JEE Main 2026 · 24 January · Shift 1">
+**Adapted PYQ · third-party paper record · charge from a radial potential**
+
+Within a charged spherical region, $V(r)=ar^3+b$. The total charge inside the unit-radius sphere is $\alpha\pi\varepsilon_0a$. Find $\alpha$.
+
+- [x] $-12$
+- [ ] $-8$
+- [ ] $-9$
+- [ ] $-6$
+
+---
+
+$
+E_r=-\frac{dV}{dr}=-3ar^2.
+$
+
+By Gauss's law,
+
+$
+\begin{aligned}
+Q(r)&=4\pi\varepsilon_0r^2E_r\\
+&=-12\pi\varepsilon_0ar^4.
+\end{aligned}
+$
+
+At $r=1$, $\boxed{\alpha=-12}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan24-s1-q41" title="JEE Main 2026 · 24 January · Shift 1 · Q41">
+**Adapted PYQ · third-party paper record · concentric conducting shells**
+
+Three concentric conducting shells of radii $a$, $b$ and $c$ ($a<b<c$) carry charges $q_1$, $q_2$ and $q_3$, respectively. Which option gives the potentials at the three shell surfaces, in order?
+
+- [ ] $\left(k\left(\frac{q_1}{a}+\frac{q_2}{b}+\frac{q_3}{c}\right),\;k\frac{q_1+q_2+q_3}{b},\;k\frac{q_1+q_2+q_3}{c}\right)$
+- [ ] $\left(k\frac{q_1+q_2+q_3}{a},\;k\frac{q_1+q_2+q_3}{b},\;k\frac{q_1+q_2+q_3}{c}\right)$
+- [ ] $\left(k\frac{q_1}{a},\;k\frac{q_1+q_2}{b},\;k\frac{q_1+q_2+q_3}{c}\right)$
+- [x] $\left(k\left(\frac{q_1}{a}+\frac{q_2}{b}+\frac{q_3}{c}\right),\;k\left(\frac{q_1+q_2}{b}+\frac{q_3}{c}\right),\;k\frac{q_1+q_2+q_3}{c}\right)$
+
+---
+
+A spherical shell produces constant potential throughout its interior. At $r=a$, the potential contains all three shell contributions. At $r=b$, the inner two shells contribute as if their charges were concentrated at the centre, while the outer shell contributes its constant interior potential $kq_3/c$. At $r=c$, all three charges contribute as $k(q_1+q_2+q_3)/c$. Hence option 4.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan22-s2-q48" title="JEE Main 2026 · 22 January · Shift 2 · Q48">
+**Adapted PYQ · third-party paper record · charge sharing**
+
+A $10\,\mu\mathrm F$ capacitor is charged to $6\,\mathrm V$ and then connected in parallel with an uncharged $20\,\mu\mathrm F$ capacitor. The charge acquired by the $20\,\mu\mathrm F$ capacitor is $\alpha\times10\,\mu\mathrm C$. Find $\alpha$.
+
+Enter the numerical value: [[4]]
+
+---
+
+Initial charge is $Q=CV=60\,\mu\mathrm C$. The common final voltage is
+
+$
+V_f=\frac{60\,\mu\mathrm C}{10+20\,\mu\mathrm F}=2\,\mathrm V.
+$
+
+The charge on the $20\,\mu\mathrm F$ capacitor is $Q_2=20\times2=40\,\mu\mathrm C$, so $\boxed{\alpha=4}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan22-s1-q29" title="JEE Main 2026 · 22 January · Shift 1 · Q29">
+**Adapted PYQ · third-party paper record · potential from a non-uniform field**
+
+In a region, $\vec E=Ax\hat i+By\hat j$, where $A=10\,\mathrm{V/m^2}$ and $B=5\,\mathrm{V/m^2}$. If $V(10,20)=500\,\mathrm V$, find $V(0,0)$.
+
+- [ ] $1000\,\mathrm V$
+- [ ] $0\,\mathrm V$
+- [x] $2000\,\mathrm V$
+- [ ] $500\,\mathrm V$
+
+---
+
+Since $\vec E=-\nabla V$,
+
+$
+V(x,y)=V(0,0)-\frac{Ax^2}{2}-\frac{By^2}{2}.
+$
+
+At $(10,20)$, the potential decrease from the origin is
+
+$
+\frac{10(10)^2+5(20)^2}{2}=1500\,\mathrm V.
+$
+
+Thus $500=V(0,0)-1500$, so $\boxed{V(0,0)=2000\,\mathrm V}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan21-s1-q33" title="JEE Main 2026 · 21 January · Shift 1 · Q33">
+**Adapted PYQ · third-party paper record · dielectric sheet**
+
+<ThemeSvg svg={dielectricSheetSvg} />
+
+A parallel-plate capacitor has air capacitance $C$. A dielectric sheet of relative permittivity $K$ and thickness $d/3$ is inserted between the plates, whose separation remains $d$. Find the new capacitance.
+
+- [ ] $\frac{3K}{K+2}C$
+- [ ] $\frac{K+2}{3}C$
+- [ ] $\frac{2K+1}{3K}C$
+- [x] $\frac{3K}{2K+1}C$
+
+---
+
+The air gap and dielectric sheet act as layers in series along the field. Their equivalent separation is
+
+$
+d_{\mathrm{eff}}=\frac{2d}{3}+\frac{d}{3K}.
+$
+
+Therefore
+
+$
+\begin{aligned}
+\frac{C'}{C}&=\frac{d}{d_{\mathrm{eff}}}\\
+&=\frac{d}{\frac{2d}{3}+\frac{d}{3K}}\\
+&=\boxed{\frac{3K}{2K+1}}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2026-jan21-s1-q35" title="JEE Main 2026 · 21 January · Shift 1 · Q35">
+**Adapted PYQ · third-party paper record · work between two points**
+
+A point charge $Q=10^{-8}\,\mathrm C$ is fixed at the origin. A charge $q=2\,\mu\mathrm C$ is moved slowly from $A(4,4,2)\,\mathrm m$ to $B(2,2,1)\,\mathrm m$. Find the external work done.
+
+- [x] $30\,\mu\mathrm J$
+- [ ] $15\,\mu\mathrm J$
+- [ ] $45\,\mu\mathrm J$
+- [ ] $60\,\mu\mathrm J$
+
+---
+
+The distances from the origin are $r_A=6\,\mathrm m$ and $r_B=3\,\mathrm m$. Thus
+
+$
+\begin{gathered}
+V_A=\frac{kQ}{6}=15\,\mathrm V,\\
+\qquad V_B=\frac{kQ}{3}=30\,\mathrm V.
+\end{gathered}
+$
+
+The increase in potential energy, equal to the quasistatic external work, is
+
+$
+\begin{aligned}
+W_{\mathrm{ext}}&=q(V_B-V_A)\\
+&=(2\times10^{-6})(15)\\
+&=\boxed{30\,\mu\mathrm J}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2024-feb01-s1-q40" title="JEE Main 2024 · 01 February · Shift 1 · Q40">
+**Adapted PYQ · third-party paper record · energy loss on joining charged capacitors**
 
 Two identical capacitors of capacitance $C$ are charged to potentials $V$ and $2V$. Their negative plates are connected together, then their positive plates are joined. Find the decrease in electrostatic energy.
 
-- [x] $\dfrac14CV^2$
+- [x] $\frac14CV^2$
 - [ ] $2CV^2$
-- [ ] $\dfrac12CV^2$
-- [ ] $\dfrac34CV^2$
+- [ ] $\frac12CV^2$
+- [ ] $\frac34CV^2$
 
 ---
 
 Charge conservation gives the final common potential:
+
 $
 V_f=\frac{CV+2CV}{2C}=\frac32V.
 $
+
 Initial and final energies are
+
 $
 U_i=\frac12CV^2+\frac12C(2V)^2=\frac52CV^2,
 $
+
 $
 U_f=\frac12(2C)\left(\frac32V\right)^2=\frac94CV^2.
 $
-Therefore $\boxed{U_i-U_f=\frac14CV^2}$.
+
+Therefore
+
+$
+\boxed{U_i-U_f=\frac14CV^2}.
+$
 </Quiz>
 
-<Quiz id="epc-main-pyq-2024-apr09-s1-q11" title="JEE Main 2024 · 09 April · Shift 1 · Q11">
-**PYQ · stepped-plate capacitor**
+<Quiz id="epc-main-pyq-2024-apr09-s1-q40" title="JEE Main 2024 · 09 April · Shift 1 · Q40">
+**Adapted PYQ · third-party paper record · stepped-plate capacitor**
 
-A flat plate of area $A$ faces a connected stepped plate whose three horizontal sections each have area $A/3$ and separations $d$, $2d$ and $3d$. Neglect fringing. Find the capacitance.
+<ThemeSvg svg={steppedCapacitorSvg} />
 
-- [ ] $\dfrac{13\varepsilon_0A}{17d}$
-- [x] $\dfrac{11\varepsilon_0A}{18d}$
-- [ ] $\dfrac{18\varepsilon_0A}{11d}$
-- [ ] $\dfrac{11\varepsilon_0A}{20d}$
+A flat plate of area $A$ faces a connected stepped plate. Its three horizontal sections each have area $A/3$ and separations $d$, $2d$ and $3d$. Neglect fringing. Find the capacitance.
+
+- [x] $\frac{11\varepsilon_0A}{18d}$
+- [ ] $\frac{13\varepsilon_0A}{17d}$
+- [ ] $\frac{18\varepsilon_0A}{11d}$
+- [ ] $\frac{11\varepsilon_0A}{20d}$
 
 ---
 
-All three steps are at the same potential, so the three regions act as capacitors in parallel:
+All three sections of the connected stepped plate are at the same potential, so the three regions behave as capacitors in parallel:
+
 $
 \begin{aligned}
 C&=\frac{\varepsilon_0(A/3)}d
 +\frac{\varepsilon_0(A/3)}{2d}
 +\frac{\varepsilon_0(A/3)}{3d}\\
 &=\frac{\varepsilon_0A}{3d}
-\left(1+\frac12+\frac13\right)
+\left(1+\frac12+\frac13\right)\\
 &=\boxed{\frac{11\varepsilon_0A}{18d}}.
 \end{aligned}
 $
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2024 · 05 April · Shift 1 · Physics Q25 — numerical response</summary>
-
-**PYQ · capacitor discharge**
+<Quiz id="epc-main-pyq-2024-apr05-s1-q55" title="JEE Main 2024 · 05 April · Shift 1 · Q55">
+**Adapted PYQ · third-party paper record · capacitor discharge**
 
 A $1.5\,\mu\mathrm F$ capacitor is discharged through a thin wire. Its electric field falls to one-third of its initial value in $6.6\,\mu\mathrm s$. Find the wire resistance. Use $\ln3=1.1$.
 
-**Answer: $4\,\Omega$**
+Enter the resistance in ohms: [[4]]
 
-With fixed geometry, field is proportional to charge. For RC discharge,
+---
+
+With fixed geometry, electric field is proportional to charge. For RC discharge,
+
 $
 \frac{E(t)}{E_0}=e^{-t/(RC)}=\frac13.
 $
-Therefore
-$
-R=\frac{t}{C\ln3} \quad =\frac{6.6\times10^{-6}} {(1.5\times10^{-6})(1.1)} \quad =\boxed{4\,\Omega}.
-$
-</details>
 
+Therefore,
 
-<Quiz id="epc-main-pyq-2025-ap03-s1-q39" title="JEE Main 2025 · 03 April · Shift 1">
-**PYQ · potential of a uniformly charged spherical shell**
+$R=\frac{t}{C\ln3}=\frac{6.6\times10^{-6}}{(1.5\times10^{-6})(1.1)}=\boxed{4\,\Omega}.$
+</Quiz>
+
+<Quiz id="epc-main-pyq-2024-apr05-s1-q54" title="JEE Main 2024 · 05 April · Shift 1 · Q54">
+**Adapted PYQ · third-party paper record · energy in series and parallel arrangements**
+
+Three capacitors of $25\,\mu\mathrm F$, $30\,\mu\mathrm F$ and $45\,\mu\mathrm F$ are connected in series and then in parallel across the same battery. Let $E$ be the energy stored in the parallel arrangement. If the energy stored in the series arrangement is $\frac{9E}{x}$, find $x$.
+
+Enter the exact integer: [[86]]
+
+---
+
+For the parallel arrangement,
+
+$
+C_p=25+30+45=100\,\mu\mathrm F.
+$
+
+For the series arrangement,
+
+$
+\begin{aligned}
+\frac1{C_s}&=\frac1{25}+\frac1{30}+\frac1{45}\\
+&=\frac{43}{450},\\
+\qquad C_s&=\frac{450}{43}\,\mu\mathrm F.
+\end{aligned}
+$
+
+At the same battery voltage, energy is proportional to equivalent capacitance. Hence
+
+$
+\begin{aligned}
+\frac{U_s}{E}&=\frac{C_s}{C_p}\\
+&=\frac{450/43}{100}\\
+&=\frac9{86}.
+\end{aligned}
+$
+
+Thus $\boxed{x=86}$.
+</Quiz>
+
+<Quiz id="epc-main-pyq-2025-ap03-s1-shell" title="JEE Main 2025 · 03 April · Shift 1">
+**Adapted PYQ · third-party paper record · potential of a charged spherical shell**
 
 A uniformly charged spherical shell of radius $10\,\mathrm{cm}$ has surface potential $120\,\mathrm V$. Find the potential at the centre, at $r=5\,\mathrm{cm}$, and at $r=15\,\mathrm{cm}$, respectively.
 
@@ -250,14 +583,16 @@ A uniformly charged spherical shell of radius $10\,\mathrm{cm}$ has surface pote
 ---
 
 Inside a charged spherical shell, potential is constant and equals its surface value. Outside, $V=kQ/r$ and therefore scales as $R/r$:
+
 $
 V(15\,\mathrm{cm})=120\times\frac{10}{15}=80\,\mathrm V.
 $
+
 Hence $\boxed{(120,120,80)\,\mathrm V}$.
 </Quiz>
 
-<Quiz id="epc-main-pyq-2025-ap02-s2-q42" title="JEE Main 2025 · 02 April · Shift 2">
-**PYQ · potential difference in a uniform field**
+<Quiz id="epc-main-pyq-2025-ap02-s2-potential-difference" title="JEE Main 2025 · 02 April · Shift 2">
+**Adapted PYQ · third-party paper record · potential difference in a uniform field**
 
 Two large parallel conducting plates are $10\,\mathrm{cm}$ apart and have potential difference $V$. Two marked points A and B differ in position by $4\,\mathrm{cm}$ along the electric-field direction and $3\,\mathrm{cm}$ parallel to the plates. Find the magnitude of their potential difference.
 
@@ -269,340 +604,42 @@ Two large parallel conducting plates are $10\,\mathrm{cm}$ apart and have potent
 ---
 
 Only displacement along the electric field changes potential. The perpendicular $3\,\mathrm{cm}$ component lies along an equipotential. Thus
-$
-|V_A-V_B|=V\frac{4}{10}=\boxed{\frac{2V}{5}}.
-$
-</Quiz>
-
-
-<details class="entrance-question">
-<summary>JEE Main 2026 · 24 January · Shift 1 · Physics Q40 — numerical response</summary>
-
-**PYQ · third-party paper record · charge from a radial potential function**
-
-Within a charged spherical region, $V(r)=ar^3+b$. The total charge inside the unit-radius sphere is $\alpha\pi\varepsilon_0a$. Find $\alpha$.
-
-**Answer: $-12$**
 
 $
-E_r=-\frac{dV}{dr}=-3ar^2.
+|V_A-V_B|=V\frac4{10}=\boxed{\frac{2V}{5}}.
 $
-By Gauss's law,
-$
-Q(r)=4\pi\varepsilon_0r^2E_r \quad =-12\pi\varepsilon_0ar^4.
-$
-At $r=1$, $\boxed{\alpha=-12}$.
-Source: [JEE Main 2026 · 24 Jan Shift 1 · Physics Q40](https://jeeprepmaster.com/jee-main-pyq/q/the-electrostatic-potential-in-a-charged-spherical-region-of-jee-main-2026-24-jan-s1-q40).
-</details>
+</Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2026 · 22 January · Shift 1 · Physics Q40 — numerical response</summary>
+<Quiz id="epc-main-pyq-2022-jul26-s1-q41" title="JEE Main 2022 · 26 July · Shift 1 · Q41">
+**Adapted PYQ · third-party paper record · charge on parallel capacitors**
 
-**PYQ · third-party paper record · potential from a non-uniform vector field**
+Four capacitors of $1\,\mu\mathrm F$, $2\,\mu\mathrm F$, $4\,\mu\mathrm F$ and $3\,\mu\mathrm F$ are connected in parallel across a $20\,\mathrm V$ supply. Find the total charge stored.
 
-In a region, $\vec E=Ax\hat i+By\hat j$, where $A=10\,\mathrm{V/m^2}$ and $B=5\,\mathrm{V/m^2}$. If $V(10,20)=500\,\mathrm V$, find $V(0,0)$.
+- [x] $200\,\mu\mathrm C$
+- [ ] $100\,\mu\mathrm C$
+- [ ] $20\,\mu\mathrm C$
+- [ ] $10\,\mu\mathrm C$
 
-**Answer: $2000\,\mathrm V$**
+---
 
-Since $\vec E=-\nabla V$,
-$
-V(x,y)=V(0,0)-\frac{Ax^2}{2}-\frac{By^2}{2}.
-$
-At $(10,20)$, the decrease from the origin is
-$
-\frac{10(10)^2+5(20)^2}{2}=1500\,\mathrm V.
-$
-Thus $500=V(0,0)-1500$, so $\boxed{V(0,0)=2000\,\mathrm V}$.
-Source: [JEE Main 2026 · 22 Jan Shift 1 · Physics Q40](https://jeeprepmaster.com/jee-main-pyq/q/electric-field-in-a-region-is-given-by-e-jee-main-2026-22-jan-s1-q40).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Main 2025 · 28 January · Shift 2 · Physics Q43 — numerical response</summary>
-
-**PYQ · third-party paper record · energy density between capacitor plates**
-
-A parallel-plate capacitor has capacitance $1\,\mu\mathrm F$, plate potential difference $20\,\mathrm V$ and separation $1\,\mu\mathrm m$. Find the energy density between the plates.
-
-**Answer: $1.8\times10^3\,\mathrm{J/m^3}$**
+For parallel capacitors,
 
 $
-E=\frac Vd=2\times10^7\,\mathrm{V/m}, \quad \qquad \quad u=\frac12\varepsilon_0E^2 \quad \approx1.77\times10^3\,\mathrm{J/m^3}.
+C_{\mathrm{eq}}=1+2+4+3=10\,\mu\mathrm F.
 $
-To two significant figures, $\boxed{1.8\times10^3\,\mathrm{J/m^3}}$.
-Source: [JEE Main 2025 · 28 Jan Shift 2 · Physics Q43](https://jeeprepmaster.com/jee-main-pyq/q/a-parallel-plate-capacitor-of-capacitance-1-f-is-jee-main-2025-28-jan-s2-q43).
-</details>
 
-
-## Potential and potential energy — Practice
-
-<Quiz id="epc-main-01" title="Potential at a point due to two charges">
-Charges $+q$ and $-2q$ are at equal distances $r$ from point P. The potential at P is:
-
-- [ ] $3kq/r$
-- [ ] $kq/r$
-- [x] $-kq/r$
-- [ ] Zero
-
----
-
-Potential is a scalar, so $V=kq/r-2kq/r=-kq/r$.
-</Quiz>
-
-<Quiz id="epc-main-02" title="Potential difference and field">
-In a uniform electric field of magnitude $E$, points A and B are separated by displacement vector $\vec d$. Their potential difference is:
-
-- [ ] $+E d$ for every orientation
-- [x] $V_B-V_A=-\vec E\cdot\vec d$
-- [ ] $+\vec E\cdot\vec d$
-- [ ] Zero for every orientation
-
----
-
-Potential decreases along the field. The work done by the field per unit charge is $\vec E\cdot\vec d$, hence $V_B-V_A=-\vec E\cdot\vec d$.
-</Quiz>
-
-<Quiz id="epc-main-03" title="Potential due to a short dipole">
-At a distant point on the equatorial plane of an ideal electric dipole, the potential is:
-
-- [x] Zero
-- [ ] $kp/r^2$
-- [ ] $2kp/r^2$
-- [ ] $kp/r^3$
-
----
-
-$V=kp\cos\theta/r^2$. On the equatorial plane, $\theta=90^\circ$, so the potential is zero.
-</Quiz>
-
-<Quiz id="epc-main-04" title="Potential of a spherical shell">
-A thin uniformly charged spherical shell has charge $Q$ and radius $R$. Its potential at the centre is:
-
-- [ ] Zero
-- [ ] $kQ/R^2$
-- [x] $kQ/R$
-- [ ] $kQ/(2R)$
-
----
-
-The electric field inside the shell is zero, so the potential is constant inside and equals the surface value $kQ/R$.
-</Quiz>
-
-<Quiz id="epc-main-05" title="Potential energy of a three-charge system">
-Three charges are assembled from infinite separation. Which expression gives their total electrostatic potential energy?
-
-- [ ] Sum of individual charge magnitudes
-- [x] Sum of the three pair-interaction energies
-- [ ] Only the energy of the largest pair
-- [ ] Product of all three charges divided by one distance
-
----
-
-Each pair contributes once: $U=k(q_1q_2/r_{12}+q_1q_3/r_{13}+q_2q_3/r_{23})$.
-</Quiz>
-
-<Quiz id="epc-main-06" title="Work from potential difference">
-A charge $-2\ \mu\mathrm C$ moves from A to B, where $V_B-V_A=10\ \mathrm V$. The change in its potential energy is:
-
-- [ ] $+20\ \mu\mathrm J$
-- [x] $-20\ \mu\mathrm J$
-- [ ] $+5\ \mu\mathrm J$
-- [ ] Zero
-
----
-
-$\Delta U=q\Delta V=(-2\ \mu\mathrm C)(10\ \mathrm V)=-20\ \mu\mathrm J$.
-</Quiz>
-
-## Conductors and dielectrics — Practice
-
-<Quiz id="epc-main-07" title="Conductor in electrostatic equilibrium">
-Which statements are correct for a conductor in electrostatic equilibrium?
-
-- [x] The field inside its conducting material is zero.
-- [x] Its surface is an equipotential.
-- [ ] Excess charge is necessarily uniform over every conductor.
-- [x] The field immediately outside a smooth surface is normal to it.
-
----
-
-The first, second and fourth are electrostatic-equilibrium conditions. Uniform charge density requires additional symmetry and is not true for every conductor.
-</Quiz>
-
-<Quiz id="epc-main-08" title="Electrostatic shielding">
-A closed conducting cavity contains no charge. When the conductor is in electrostatic equilibrium, the field inside the cavity due to external static fields is:
-
-- [ ] Equal to the external field
-- [ ] Infinite
-- [x] Zero
-- [ ] Dependent only on the cavity volume
-
----
-
-The conducting enclosure shields the empty cavity from external electrostatic fields under electrostatic-equilibrium conditions.
-</Quiz>
-
-<Quiz id="epc-main-09" title="Capacitance of an isolated sphere">
-The capacitance of an isolated conducting sphere of radius $R$ in vacuum is:
-
-- [ ] $\varepsilon_0R$
-- [ ] $4\pi\varepsilon_0/R$
-- [x] $4\pi\varepsilon_0R$
-- [ ] $R/(4\pi\varepsilon_0)$
-
----
-
-For a sphere, $V=kQ/R$. Thus $C=Q/V=R/k=4\pi\varepsilon_0R$.
-</Quiz>
-
-<Quiz id="epc-main-10" title="Dielectric inserted into a connected capacitor">
-A dielectric completely fills a capacitor while it remains connected to an ideal battery. Which quantities increase when $K$ increases?
-
-- [x] Capacitance
-- [x] Charge magnitude
-- [ ] Potential difference
-- [x] Stored energy
-
----
-
-The battery fixes $V$. Since $C$ increases, $Q=CV$ and $U=\frac12CV^2$ both increase.
-</Quiz>
-
-## Capacitor combinations — Practice
-
-<Quiz id="epc-main-11" title="Three equal capacitors in series">
-Three identical capacitors, each of capacitance $6\ \mu\mathrm F$, are connected in series. Their equivalent capacitance is:
-
-- [ ] $18\ \mu\mathrm F$
-- [ ] $6\ \mu\mathrm F$
-- [x] $2\ \mu\mathrm F$
-- [ ] $1\ \mu\mathrm F$
-
----
-
-For three equal capacitors in series, $C_{\mathrm{eq}}=C/3=2\ \mu\mathrm F$.
-</Quiz>
-
-<Quiz id="epc-main-12" title="Parallel combination">
-Capacitors of $2\ \mu\mathrm F$, $3\ \mu\mathrm F$ and $5\ \mu\mathrm F$ are connected in parallel. The equivalent capacitance is:
-
-- [ ] $1\ \mu\mathrm F$
-- [ ] $5\ \mu\mathrm F$
-- [x] $10\ \mu\mathrm F$
-- [ ] $30\ \mu\mathrm F$
-
----
-
-For parallel capacitors, capacitances add: $C_{\mathrm{eq}}=2+3+5=10\ \mu\mathrm F$.
-</Quiz>
-
-<Quiz id="epc-main-13" title="Series charge">
-Two capacitors $C$ and $2C$ are connected in series to a battery. The ratio of charge magnitudes on them is:
-
-- [x] $1:1$
-- [ ] $1:2$
-- [ ] $2:1$
-- [ ] $1:4$
-
----
-
-The same magnitude of charge appears on every capacitor in an ideal series string.
-</Quiz>
-
-<Quiz id="epc-main-14" title="Voltage division in series capacitors">
-Capacitors $C$ and $2C$ are connected in series across total voltage $V$. The voltage across capacitor $C$ is:
-
-- [ ] $V/3$
-- [x] $2V/3$
-- [ ] $V/2$
-- [ ] $V$
-
----
-
-The charge magnitude is common. $V_C=Q/C$ and $V_{2C}=Q/(2C)$, so voltage divides inversely to capacitance. Therefore $V_C=2V/3$.
-</Quiz>
-
-<Quiz id="epc-main-15" title="Energy with fixed charge">
-A capacitor is disconnected from its battery and a dielectric doubles its capacitance. Its stored energy becomes:
-
-- [ ] Double
-- [ ] Four times
-- [x] Half
-- [ ] Unchanged
-
----
-
-The capacitor is isolated, so $Q$ is fixed. $U=Q^2/(2C)$, hence doubling $C$ halves $U$.
-</Quiz>
-
-<Quiz id="epc-main-16" title="Energy with fixed voltage">
-A capacitor remains connected to a battery. Its plate separation is halved, with fringing neglected. The stored energy becomes:
-
-- [ ] Half
-- [x] Double
-- [ ] Four times
-- [ ] Unchanged
-
----
-
-For a parallel-plate capacitor, halving $d$ doubles $C$. The battery holds $V$ fixed, so $U=\frac12CV^2$ doubles.
-</Quiz>
-
-## Mixed and numerical Practice
-
-<Quiz id="epc-main-17" title="Half-gap dielectric ratio">
-An initially air-filled capacitor has a dielectric slab of relative permittivity $K=3$ filling half the separation. The ratio $C'/C_0$ is:
-
-- [x] $3/2$
-- [ ] $4/3$
-- [ ] $2$
-- [ ] $2/3$
-
----
-
-The layers are in series, so $C'/C_0=2K/(K+1)=6/4=3/2$.
-</Quiz>
-
-<Quiz id="epc-main-18" title="Charge stored in a capacitor">
-A $5\ \mu\mathrm F$ capacitor is connected to $20\ \mathrm V$. The magnitude of charge on either plate is:
-
-- [ ] $4\ \mu\mathrm C$
-- [ ] $25\ \mu\mathrm C$
-- [x] $100\ \mu\mathrm C$
-- [ ] $400\ \mu\mathrm C$
-
----
-
-$Q=CV=5\ \mu\mathrm F\times20\ \mathrm V=100\ \mu\mathrm C$.
-</Quiz>
-
-<Quiz id="epc-main-19" title="Capacitor energy numerical">
-A $2\ \mu\mathrm F$ capacitor is charged to $50\ \mathrm V$. Its stored energy is:
-
-- [ ] $1.0\ \mathrm{mJ}$
-- [x] $2.5\ \mathrm{mJ}$
-- [ ] $5.0\ \mathrm{mJ}$
-- [ ] $10\ \mathrm{mJ}$
-
----
-
-$U=\frac12CV^2=\frac12(2\times10^{-6})(50)^2=2.5\times10^{-3}\ \mathrm J=2.5\ \mathrm{mJ}$.
-</Quiz>
-
-<Quiz id="epc-main-20" title="Potential gradient">
-The electric potential varies with position as $V(x)=5x^2$ (SI units). The electric-field component at $x=2\ \mathrm m$ is:
-
-- [ ] $+20\ \mathrm{N/C}$
-- [x] $-20\ \mathrm{N/C}$
-- [ ] $+10\ \mathrm{N/C}$
-- [ ] $-10\ \mathrm{N/C}$
-
----
-
-$E_x=-dV/dx=-10x$. At $x=2\ \mathrm m$, $E_x=-20\ \mathrm{N/C}$.
+Therefore,
+
+$
+\begin{aligned}
+Q&=C_{\mathrm{eq}}V=10\times20\\
+&=\boxed{200\,\mu\mathrm C}.
+\end{aligned}
+$
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-The dated items in the PYQ sections are paraphrased from the cited question records; the remaining 20 questions are independently authored Practice. Native correctness is not a percentile or rank estimate.
+All 24 entries above are adapted from third-party paper records and are labelled as such. The bank currently contains no sample-paper fillers or independently authored practice questions. Native quiz results are not a percentile or rank estimate.

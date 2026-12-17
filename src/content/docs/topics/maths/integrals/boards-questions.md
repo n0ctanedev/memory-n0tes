@@ -1,6 +1,6 @@
 ---
 title: "Integrals — Boards Questions"
-description: "Thirty worked, syllabus-mapped Class XII Mathematics practice questions for the CHSE Odisha Integrals unit."
+description: "Direct Elements of Mathematics Class XII exercise questions with worked answers, mapped to the CHSE Integrals syllabus."
 sidebar:
   label: "Boards Questions"
   order: 4
@@ -10,660 +10,342 @@ sidebar:
 
 ## Quick navigation
 
-- [Basic antiderivatives and substitution](#basic-antiderivatives-and-substitution)
-- [Trigonometric and standard forms](#trigonometric-and-standard-forms)
-- [General quadratic and radical forms](#general-quadratic-and-radical-forms)
-- [Partial fractions and integration by parts](#partial-fractions-and-integration-by-parts)
-- [Definite integrals and their properties](#definite-integrals-and-their-properties)
+- [Direct antiderivatives and elementary forms](#direct-antiderivatives-and-elementary-forms)
+- [Substitution and standard forms](#substitution-and-standard-forms)
+- [Quadratic denominators and radicals](#quadratic-denominators-and-radicals)
+- [Integration by parts and partial fractions](#integration-by-parts-and-partial-fractions)
+- [Definite integrals and properties](#definite-integrals-and-properties)
 
-These are independently worded **Practice** questions mapped to the published CHSE syllabus and the Odisha Class XII Mathematics workbook. They are not presented as verbatim CHSE PYQs or as predictions of a future paper. Source limitations are recorded in [Resources](/topics/maths/integrals/resources/).
+**Textbook source:** [Elements of Mathematics, Class XII, Chapter 9 — Integration (Part 2 scan supplied by the maintainer)](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf). Every question below retains its original exercise/question locator. Questions are selected from the CHSE M7 Integrals scope in SYLLABUS.md; each worked answer is written for revision. The 2-, 3- and 5-mark-style groupings are practice-depth guidance only, not official textbook or examination mark allocations.
 
-## Basic antiderivatives and substitution
+## Direct antiderivatives and elementary forms
 
-### Q01 — Power rule
+*Short-response practice — approximately 2-mark style.*
 
-**Practice**
+### Q01 — Elements, Exercise 9(a), Question 1(i)
 
-Evaluate $\int (5x^4-3x^2+2)\,dx$.
-
-**Answer**
-
-Integrate each term separately:
-
-$
-\begin{aligned}
-\int (5x^4-3x^2+2)\,dx
-&=x^5-x^3+2x+C.
-\end{aligned}
-$
-
-$
-\boxed{x^5-x^3+2x+C}
-$
-
-### Q02 — The logarithmic standard integral
-
-**Practice**
-
-Evaluate $\int \left(3x^2+\frac{4}{x}\right)\,dx$, for $x\ne0$.
+Integrate $\int 2\,dx$.
 
 **Answer**
 
-Use the power rule for the polynomial term and the logarithmic form for $1/x$:
+$\boxed{2x+C}$.
 
-$
-\begin{aligned}
-\int \left(3x^2+\frac4x\right)\,dx
-&=x^3+4\ln|x|+C.
-\end{aligned}
-$
+### Q02 — Elements, Exercise 9(a), Question 1(ii)
 
-$
-\boxed{x^3+4\ln|x|+C}
-$
-
-### Q03 — Reverse chain rule
-
-**Practice**
-
-Evaluate $\int 6x(3x^2+2)^4\,dx$.
+Integrate $\int 3x^2\,dx$.
 
 **Answer**
 
-Put $u=3x^2+2$. Then $du=6x\,dx$.
+$\int 3x^2\,dx=3\cdot\frac{x^3}{3}+C=\boxed{x^3+C}$.
 
-$
-\begin{aligned}
-\int 6x(3x^2+2)^4\,dx
-&=\int u^4\,du\\
-&=\frac{u^5}{5}+C.
-\end{aligned}
-$
+### Q03 — Elements, Exercise 9(a), Question 1(vi)
 
-Substitute back:
-
-$
-\boxed{\frac{(3x^2+2)^5}{5}+C}
-$
-
-### Q04 — Exponential substitution
-
-**Practice**
-
-Evaluate $\int e^{2x+1}\,dx$.
+Integrate $\int\left(2\sqrt{x}+\frac{3}{\sqrt{x}}\right)\,dx$.
 
 **Answer**
 
-Let $u=2x+1$, so $du=2\,dx$.
+Write the integrand as $2x^{1/2}+3x^{-1/2}$ and apply the power rule:
 
-$
-\begin{aligned}
-\int e^{2x+1}\,dx \\
-&=\frac12\int e^u\,du \\
-&=\boxed{\frac12e^{2x+1}+C}.
-\end{aligned}
-$
+$\int\left(2x^{1/2}+3x^{-1/2}\right)\,dx=\frac{4}{3}x^{3/2}+6x^{1/2}+C$.
 
-### Q05 — Substitution with a rational expression
+$\boxed{\frac{4}{3}x\sqrt{x}+6\sqrt{x}+C}$.
 
-**Practice**
+### Q04 — Elements, Exercise 9(a), Question 1(ix)
 
-Evaluate $\int \frac{2x+3}{x^2+3x+7}\,dx$.
+Integrate $\int\frac{4}{x}\,dx$.
 
 **Answer**
 
-The numerator is the derivative of the denominator. Put $u=x^2+3x+7$, so $du=(2x+3)\,dx$.
+$\boxed{4\ln|x|+C}$.
 
-$
-\begin{aligned}
-\int\frac{2x+3}{x^2+3x+7}\,dx \\
-&=\int\frac{du}{u} \\
-&=\boxed{\ln(x^2+3x+7)+C}.
-\end{aligned}
-$
+### Q05 — Elements, Exercise 9(a), Question 1(xii)
 
-The quadratic is positive for every real $x$, since its discriminant is negative.
-
-## Trigonometric and standard forms
-
-### Q06 — Product-to-sum identity
-
-**Practice**
-
-Evaluate $\int \sin 3x\cos 2x\,dx$.
+Integrate $\int(x+3)(2-x)\,dx$.
 
 **Answer**
 
-Use $2\sin A\cos B=\sin(A+B)+\sin(A-B)$:
+Expand first: $(x+3)(2-x)=-x^2-x+6$.
 
-$
-\begin{aligned}
-\int\sin3x\cos2x\,dx
-&=\frac12\int(\sin5x+\sin x)\,dx\\
-&=-\frac{\cos5x}{10}-\frac{\cos x}{2}+C.
-\end{aligned}
-$
+$\int(x+3)(2-x)\,dx=-\frac{x^3}{3}-\frac{x^2}{2}+6x+C$.
 
-$
-\boxed{-\frac{\cos5x}{10}-\frac{\cos x}{2}+C}
-$
+$\boxed{-\frac{x^3}{3}-\frac{x^2}{2}+6x+C}$.
 
-### Q07 — Even power of sine
+### Q06 — Elements, Exercise 9(a), Question 2(ii)
 
-**Practice**
-
-Evaluate $\int\sin^2x\,dx$.
+Integrate $\int\frac{dx}{\cos^2x}$.
 
 **Answer**
 
-Use $\sin^2x=(1-\cos2x)/2$:
+$\int\sec^2x\,dx=\boxed{\tan x+C}$.
 
-$
-\begin{aligned}
-\int\sin^2x\,dx
-&=\frac12\int(1-\cos2x)\,dx\\
-&=\boxed{\frac{x}{2}-\frac{\sin2x}{4}+C}.
-\end{aligned}
-$
+### Q07 — Elements, Exercise 9(a), Question 3(i)
 
-### Q08 — Inverse-tangent form
-
-**Practice**
-
-Evaluate $\int\frac{dx}{x^2+16}$.
+Integrate $\int(e^x+2)\,dx$.
 
 **Answer**
 
-Use the standard form
+$\int(e^x+2)\,dx=e^x+2x+C$.
 
-$
-\begin{aligned}
-\int\frac{dx}{x^2+a^2} \\
-&=\frac1a\tan^{-1}\left(\frac xa\right)+C.
-\end{aligned}
-$
+$\boxed{e^x+2x+C}$.
 
-For $a=4$,
+### Q08 — Elements, Exercise 9(a), Question 4(i)
 
-$
-\boxed{\frac14\tan^{-1}\left(\frac{x}{4}\right)+C}.
-$
-
-### Q09 — Difference of two squares
-
-**Practice**
-
-Evaluate $\int\frac{dx}{25-x^2}$, for $-5<x<5$.
+Integrate $\int\left(\frac{5}{\sqrt{1-x^2}}+\frac{7}{1+x^2}\right)\,dx$.
 
 **Answer**
 
-Using partial fractions,
+Use $\int\frac{dx}{\sqrt{1-x^2}}=\sin^{-1}x+C$ and $\int\frac{dx}{1+x^2}=\tan^{-1}x+C$.
 
-$
-\begin{aligned}
-\frac1{25-x^2} \\
-&=\frac1{10}\left(\frac1{5+x}+\frac1{5-x}\right).
-\end{aligned}
-$
+$\boxed{5\sin^{-1}x+7\tan^{-1}x+C}$.
 
-Therefore,
+## Substitution and standard forms
 
-$
-\begin{aligned}
-\int\frac{dx}{25-x^2}
-&=\frac1{10}\ln|5+x|-\frac1{10}\ln|5-x|+C\\
-&=\boxed{\frac1{10}\ln\left|\frac{5+x}{5-x}\right|+C}.
-\end{aligned}
-$
+*Standard worked practice — approximately 3-mark style.*
 
-### Q10 — Reciprocal square-root form
+### Q09 — Elements, Exercise 9(b), Question 1(i)
 
-**Practice**
-
-Evaluate $\int\frac{dx}{\sqrt{x^2+9}}$.
+Integrate $\int\sin 3x\,dx$.
 
 **Answer**
 
-Use the standard result
+Put $u=3x$, so $du=3\,dx$.
 
-$
-\begin{aligned}
-\int\frac{dx}{\sqrt{x^2+a^2}} \\
-&=\ln\left|x+\sqrt{x^2+a^2}\right|+C.
-\end{aligned}
-$
+$\int\sin 3x\,dx=\frac{1}{3}\int\sin u\,du=\boxed{-\frac{1}{3}\cos 3x+C}$.
 
-For $a=3$,
+### Q10 — Elements, Exercise 9(b), Question 1(ix)
 
-$
-\boxed{\ln\left|x+\sqrt{x^2+9}\right|+C}.
-$
-
-### Q11 — Inverse-sine form
-
-**Practice**
-
-Evaluate $\int\frac{dx}{\sqrt{16-x^2}}$, for $-4<x<4$.
+Integrate $\int x^2\cos x^3\,dx$.
 
 **Answer**
 
-The standard inverse-sine derivative gives
+Put $u=x^3$, so $du=3x^2\,dx$.
 
-$
-\boxed{\sin^{-1}\left(\frac{x}{4}\right)+C}.
-$
+$\int x^2\cos x^3\,dx=\frac{1}{3}\int\cos u\,du=\boxed{\frac{1}{3}\sin x^3+C}$.
 
-### Q12 — Square root of $x^2-a^2$ in the denominator
+### Q11 — Elements, Exercise 9(b), Question 2(i)
 
-**Practice**
-
-Evaluate $\int\frac{dx}{\sqrt{x^2-4}}$, on an interval where $|x|>2$.
+Integrate $\int\sin x\cos x\,dx$.
 
 **Answer**
 
-For the standard real form,
+Put $u=\sin x$, so $du=\cos x\,dx$.
 
-$
-\begin{aligned}
-\int\frac{dx}{\sqrt{x^2-a^2}} \\
-&=\ln\left|x+\sqrt{x^2-a^2}\right|+C.
-\end{aligned}
-$
+$\int\sin x\cos x\,dx=\int u\,du=\boxed{\frac{1}{2}\sin^2x+C}$.
 
-Put $a=2$:
+### Q12 — Elements, Exercise 9(b), Question 2(iii)
 
-$
-\boxed{\ln\left|x+\sqrt{x^2-4}\right|+C}.
-$
-
-## General quadratic and radical forms
-
-### Q13 — Reciprocal of a general quadratic
-
-**Practice**
-
-Evaluate $\int\frac{dx}{x^2+2x+5}$.
+Integrate $\int\frac{\cosec^2x}{1+\cot x}\,dx$.
 
 **Answer**
 
-Complete the square:
+Put $u=1+\cot x$, so $du=-\cosec^2x\,dx$.
 
-$
-x^2+2x+5=(x+1)^2+4.
-$
+$\int\frac{\cosec^2x}{1+\cot x}\,dx=-\int\frac{du}{u}=\boxed{-\ln|1+\cot x|+C}$.
 
-Put $u=x+1$. Then
+## Quadratic denominators and radicals
 
-$
-\begin{aligned}
-\int\frac{dx}{x^2+2x+5}
-&=\int\frac{du}{u^2+2^2}\\
-&=\boxed{\frac12\tan^{-1}\left(\frac{x+1}{2}\right)+C}.
-\end{aligned}
-$
+### Q13 — Elements, Exercise 9(d), Question 1(i)
 
-### Q14 — Reciprocal of a quadratic with positive discriminant
-
-**Practice**
-
-Evaluate $\int\frac{dx}{x^2-5x+6}$.
+Integrate $\int\frac{dx}{\sqrt{11-4x^2}}$.
 
 **Answer**
 
-Factorise and use partial fractions:
+Put $u=\frac{2x}{\sqrt{11}}$. Then $dx=\frac{\sqrt{11}}{2}\,du$ and $\sqrt{11-4x^2}=\sqrt{11}\sqrt{1-u^2}$.
 
-$
-\begin{aligned}
-\frac1{x^2-5x+6}
-&=\frac1{(x-2)(x-3)}\\
-&=-\frac1{x-2}+\frac1{x-3}.
-\end{aligned}
-$
+$\int\frac{dx}{\sqrt{11-4x^2}}=\frac{1}{2}\int\frac{du}{\sqrt{1-u^2}}=\boxed{\frac{1}{2}\sin^{-1}\left(\frac{2x}{\sqrt{11}}\right)+C}$.
 
-Thus
+### Q14 — Elements, Exercise 9(d), Question 1(vi)
 
-$
-\boxed{\ln\left|\frac{x-3}{x-2}\right|+C}.
-$
-
-### Q15 — Linear numerator over a quadratic
-
-**Practice**
-
-Evaluate $\int\frac{4x+3}{2x^2+3x+5}\,dx$.
+Integrate $\int\frac{x+3}{\sqrt{9-x^2}}\,dx$.
 
 **Answer**
 
-The derivative of the denominator is $4x+3$. Hence, with $u=2x^2+3x+5$,
+Split the numerator:
 
-$
-\boxed{\ln(2x^2+3x+5)+C}.
-$
+$\int\frac{x+3}{\sqrt{9-x^2}}\,dx=\int\frac{x}{\sqrt{9-x^2}}\,dx+3\int\frac{dx}{\sqrt{9-x^2}}$.
 
-The denominator is positive for all real $x$.
+The first integral is $-\sqrt{9-x^2}$ and the second is $3\sin^{-1}(x/3)$.
 
-### Q16 — Linear numerator over a square root
+$\boxed{-\sqrt{9-x^2}+3\sin^{-1}\left(\frac{x}{3}\right)+C}$.
 
-**Practice**
+### Q15 — Elements, Exercise 9(d), Question 1(vii)
 
-Evaluate $\int\frac{x+2}{\sqrt{x^2+4x+8}}\,dx$.
+Integrate $\int\frac{dx}{\sqrt{5-x^2-4x}}$; use $x+2=z$.
 
 **Answer**
 
-Put $Q=x^2+4x+8$. Then $Q'=2x+4$, so $x+2=Q'/2$.
+Complete the square: $5-x^2-4x=9-(x+2)^2$.
 
-$
-\begin{aligned}
-\int\frac{x+2}{\sqrt Q}\,dx
-&=\frac12\int Q^{-1/2}\,dQ\\
-&=\sqrt Q+C.
-\end{aligned}
-$
+$\int\frac{dx}{\sqrt{9-(x+2)^2}}=\boxed{\sin^{-1}\left(\frac{x+2}{3}\right)+C}$.
 
-$
-\boxed{\sqrt{x^2+4x+8}+C}
-$
+### Q16 — Elements, Exercise 9(d), Question 2(vii)
 
-### Q17 — Square root of $a^2-x^2$
-
-**Practice**
-
-Evaluate $\int\sqrt{9-x^2}\,dx$.
+Integrate $\int\frac{dx}{x^2+6x+13}$; use $x+3=z$.
 
 **Answer**
 
-Use the standard result
+Complete the square: $x^2+6x+13=(x+3)^2+4$.
 
-$
-\begin{aligned}
-\int\sqrt{a^2-x^2}\,dx \\
-&=\frac{x}{2}\sqrt{a^2-x^2} \\
-&+\frac{a^2}{2}\sin^{-1}\left(\frac xa\right)+C.
-\end{aligned}
-$
+$\int\frac{dx}{(x+3)^2+4}=\boxed{\frac{1}{2}\tan^{-1}\left(\frac{x+3}{2}\right)+C}$.
 
-For $a=3$,
+### Q17 — Elements, Exercise 9(d), Question 2(viii)
 
-$
-\boxed{\frac{x}{2}\sqrt{9-x^2} +\frac92\sin^{-1}\left(\frac x3\right)+C}.
-$
-
-### Q18 — Square root of $x^2-a^2$
-
-**Practice**
-
-Evaluate $\int\sqrt{x^2-4}\,dx$, for $x>2$.
+Integrate $\int\frac{x+5}{x^2+6x+13}\,dx$.
 
 **Answer**
 
-Use
+Write $x+5=\frac{1}{2}(2x+6)+2$ and complete the square in the denominator.
 
-$
-\begin{aligned}
-\int\sqrt{x^2-a^2}\,dx \\
-&=\frac{x}{2}\sqrt{x^2-a^2} \\
-&-\frac{a^2}{2}\ln\left|x+\sqrt{x^2-a^2}\right|+C.
-\end{aligned}
-$
+$\int\frac{x+5}{x^2+6x+13}\,dx=\frac{1}{2}\ln(x^2+6x+13)+\tan^{-1}\left(\frac{x+3}{2}\right)+C$.
 
-For $a=2$,
+$\boxed{\frac{1}{2}\ln(x^2+6x+13)+\tan^{-1}\left(\frac{x+3}{2}\right)+C}$.
 
-$
-\boxed{\frac{x}{2}\sqrt{x^2-4} -2\ln\left|x+\sqrt{x^2-4}\right|+C}.
-$
+### Q18 — Elements, Exercise 9(d), Question 4(viii)
 
-### Q19 — Square root of a positive-leading quadratic
-
-**Practice**
-
-Evaluate $\int\sqrt{x^2+2x+5}\,dx$.
+Integrate $\int\frac{2x+11}{\sqrt{x^2+10x+29}}\,dx$; use $x+5=z$.
 
 **Answer**
 
-Complete the square using $u=x+1$:
+Put $z=x+5$. Then $x^2+10x+29=z^2+4$ and $2x+11=2z+1$.
 
-$
-x^2+2x+5=u^2+4.
-$
+$\int\frac{2z+1}{\sqrt{z^2+4}}\,dz=2\sqrt{z^2+4}+\ln\left|z+\sqrt{z^2+4}\right|+C$.
 
-The standard result is
+$\boxed{2\sqrt{x^2+10x+29}+\ln\left|x+5+\sqrt{x^2+10x+29}\right|+C}$.
 
-$
-\int\sqrt{u^2+a^2}\,du =\frac12\left(u\sqrt{u^2+a^2} +a^2\ln\left|u+\sqrt{u^2+a^2}\right|\right)+C.
-$
+## Integration by parts and partial fractions
 
-Therefore,
+*Extended worked practice — approximately 5-mark style.*
 
-$
-\boxed{\frac12\left((x+1)\sqrt{x^2+2x+5} +4\ln\left|x+1+\sqrt{x^2+2x+5}\right|\right)+C}.
-$
+### Q19 — Elements, Exercise 9(e), Question 1(i)
 
-### Q20 — Square root of a negative-leading quadratic
-
-**Practice**
-
-Evaluate $\int\sqrt{4-x^2}\,dx$, for $-2<x<2$.
+Integrate $\int(1+x)e^x\,dx$.
 
 **Answer**
 
-This is the $a^2-x^2$ form with $a=2$:
+Take $u=1+x$ and $dv=e^x\,dx$. Then $du=dx$ and $v=e^x$.
 
-$
-\boxed{\frac{x}{2}\sqrt{4-x^2} +2\sin^{-1}\left(\frac x2\right)+C}.
-$
+$\int(1+x)e^x\,dx=(1+x)e^x-\int e^x\,dx=xe^x+C$.
 
-## Partial fractions and integration by parts
+$\boxed{xe^x+C}$.
 
-### Q21 — Distinct linear factors
+### Q20 — Elements, Exercise 9(e), Question 2(i)
 
-**Practice**
-
-Evaluate $\int\frac{dx}{(x-1)(x+2)}$.
+Integrate $\int x\sin x\,dx$.
 
 **Answer**
 
-Write
+Take $u=x$ and $dv=\sin x\,dx$. Then $du=dx$ and $v=-\cos x$.
 
-$
-\begin{aligned}
-\frac1{(x-1)(x+2)} \\
-&=\frac{A}{x-1}+\frac{B}{x+2}.
-\end{aligned}
-$
+$\int x\sin x\,dx=-x\cos x+\int\cos x\,dx$.
 
-Solving $1=A(x+2)+B(x-1)$ gives $A=1/3$ and $B=-1/3$. Hence
+$\boxed{-x\cos x+\sin x+C}$.
 
-$
-\boxed{\frac13\ln\left|\frac{x-1}{x+2}\right|+C}.
-$
+### Q21 — Elements, Exercise 9(e), Question 2(ii)
 
-### Q22 — Repeated linear factor
+Integrate $\int x^2\cos x\,dx$.
 
-**Practice**
+**Answer**
 
-Evaluate $\int\frac{dx}{x(x+1)^2}$.
+Apply integration by parts twice:
+
+$\int x^2\cos x\,dx=x^2\sin x-2\int x\sin x\,dx$.
+
+Using Q20's integration-by-parts result (or repeating the same steps),
+
+$\boxed{x^2\sin x+2x\cos x-2\sin x+C}$.
+
+### Q22 — Elements, Exercise 9(f), Question 1(i)
+
+Integrate $\int\frac{4x-9}{x^2-5x+6}\,dx$.
+
+**Answer**
+
+Factor the denominator: $x^2-5x+6=(x-2)(x-3)$.
+
+$\frac{4x-9}{(x-2)(x-3)}=\frac{1}{x-2}+\frac{3}{x-3}$.
+
+$\boxed{\ln|x-2|+3\ln|x-3|+C}$.
+
+### Q23 — Elements, Exercise 9(f), Question 1(ii)
+
+Integrate $\int\frac{3x}{(x-4)(x+2)}\,dx$.
 
 **Answer**
 
 Decompose:
 
-$
-\begin{aligned}
-\frac1{x(x+1)^2} \\
-&=\frac1x-\frac1{x+1}-\frac1{(x+1)^2}.
-\end{aligned}
-$
+$\frac{3x}{(x-4)(x+2)}=\frac{2}{x-4}+\frac{1}{x+2}$.
 
-Integrating term-by-term,
+$\boxed{2\ln|x-4|+\ln|x+2|+C}$.
 
-$
-\boxed{\ln|x|-\ln|x+1|+\frac1{x+1}+C}.
-$
+### Q24 — Elements, Exercise 9(f), Question 4(i)
 
-### Q23 — Irreducible quadratic factor
-
-**Practice**
-
-Evaluate $\int\frac{2x+3}{x^2+4x+8}\,dx$.
+Integrate $\int\frac{dx}{x^2-5}$.
 
 **Answer**
 
-Write $2x+3=(2x+4)-1$:
+Use the standard form $\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C$ with $a=\sqrt{5}$.
 
-$
-\begin{aligned}
-\int\frac{2x+3}{x^2+4x+8}\,dx
-&=\int\frac{2x+4}{x^2+4x+8}\,dx
--\int\frac{dx}{(x+2)^2+4}\\
-&=\ln(x^2+4x+8)
--\frac12\tan^{-1}\left(\frac{x+2}{2}\right)+C.
-\end{aligned}
-$
+$\boxed{\frac{1}{2\sqrt{5}}\ln\left|\frac{x-\sqrt{5}}{x+\sqrt{5}}\right|+C}$.
 
-$
-\boxed{\ln(x^2+4x+8) -\frac12\tan^{-1}\left(\frac{x+2}{2}\right)+C}
-$
+### Q25 — Elements, Exercise 9(f), Question 4(ii)
 
-### Q24 — Improper rational function
-
-**Practice**
-
-Evaluate $\int\frac{x^2+1}{x+1}\,dx$.
+Integrate $\int\frac{dx}{2x^2+8x+7}$.
 
 **Answer**
 
-Divide first:
+Complete the square:
 
-$
-\frac{x^2+1}{x+1}=x-1+\frac2{x+1}.
-$
+$2x^2+8x+7=2\left((x+2)^2-\frac{1}{2}\right)$.
 
-Therefore,
+Use $\int\frac{du}{u^2-a^2}=\frac{1}{2a}\ln\left|\frac{u-a}{u+a}\right|+C$, with $u=x+2$ and $a=1/\sqrt{2}$.
 
-$
-\boxed{\frac{x^2}{2}-x+2\ln|x+1|+C}.
-$
+$\boxed{\frac{\sqrt{2}}{4}\ln\left|\frac{x+2-\frac{1}{\sqrt{2}}}{x+2+\frac{1}{\sqrt{2}}}\right|+C}$.
 
-### Q25 — Integration by parts with an exponential
+### Q26 — Elements, Exercise 9(f), Question 5(i)
 
-**Practice**
-
-Evaluate $\int xe^{2x}\,dx$.
+Integrate $\int\frac{dx}{3-x^2}$.
 
 **Answer**
 
-Choose $u=x$, $dv=e^{2x}\,dx$. Then $du=dx$ and $v=e^{2x}/2$.
+Use $\int\frac{dx}{a^2-x^2}=\frac{1}{2a}\ln\left|\frac{a+x}{a-x}\right|+C$ with $a=\sqrt{3}$.
 
-$
-\begin{aligned}
-\int xe^{2x}\,dx
-&=\frac{xe^{2x}}2-\frac12\int e^{2x}\,dx\\
-&=\frac{xe^{2x}}2-\frac{e^{2x}}4+C.
-\end{aligned}
-$
+$\boxed{\frac{1}{2\sqrt{3}}\ln\left|\frac{\sqrt{3}+x}{\sqrt{3}-x}\right|+C}$.
 
-$
-\boxed{\frac{e^{2x}}4(2x-1)+C}
-$
+## Definite integrals and properties
 
-### Q26 — Integration by parts with a logarithm
+*Standard worked practice — approximately 2- to 3-mark style.*
 
-**Practice**
+### Q27 — Elements, Exercise 9(j), Question 1(i)
 
-Evaluate $\int\ln x\,dx$, for $x>0$.
+Evaluate $\int_{-2}^{3}x^4\,dx$.
 
 **Answer**
 
-Take $u=\ln x$ and $dv=dx$. Then $du=dx/x$ and $v=x$.
+$\int_{-2}^{3}x^4\,dx=\left[\frac{x^5}{5}\right]_{-2}^{3}=\frac{3^5-(-2)^5}{5}=\boxed{55}$.
 
-$
-\begin{aligned}
-\int\ln x\,dx
-&=x\ln x-\int 1\,dx\\
-&=\boxed{x\ln x-x+C}.
-\end{aligned}
-$
+### Q28 — Elements, Exercise 9(k), Question 2(ii)
 
-### Q27 — Integration by parts with a trigonometric function
-
-**Practice**
-
-Evaluate $\int x\cos 2x\,dx$.
+Evaluate $\int_{-a}^{a}(x^5+2x^2+x)\,dx$.
 
 **Answer**
 
-Choose $u=x$, $dv=\cos2x\,dx$. Then $du=dx$, $v=\sin2x/2$.
+The terms $x^5$ and $x$ are odd, so their symmetric-interval integrals are zero. The term $2x^2$ is even:
 
-$
-\begin{aligned}
-\int x\cos2x\,dx
-&=\frac{x\sin2x}{2}
--\frac12\int\sin2x\,dx\\
-&=\boxed{\frac{x\sin2x}{2}+\frac{\cos2x}{4}+C}.
-\end{aligned}
-$
+$\int_{-a}^{a}(x^5+2x^2+x)\,dx=2\int_0^a2x^2\,dx=\boxed{\frac{4a^3}{3}}$.
 
-## Definite integrals and their properties
+### Q29 — Elements, Exercise 9(j), Question 2(ii)
 
-### Q28 — Fundamental Theorem of Calculus
-
-**Practice**
-
-Evaluate $\int_0^2(3x^2+2x)\,dx$.
+Evaluate $\int_0^{\pi/2}\cos 2x\,dx$.
 
 **Answer**
 
-An antiderivative is $F(x)=x^3+x^2$.
+$\int_0^{\pi/2}\cos 2x\,dx=\left[\frac{\sin 2x}{2}\right]_0^{\pi/2}=\boxed{0}$.
 
-$
-\begin{aligned}
-\int_0^2(3x^2+2x)\,dx
-&=F(2)-F(0)\\
-&=(8+4)-0\\
-&=\boxed{12}.
-\end{aligned}
-$
+### Q30 — Elements, Exercise 9(j), Question 5(i)
 
-### Q29 — Reflection property
-
-**Practice**
-
-Evaluate $\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx$.
+Evaluate $\int_0^1\frac{dx}{3x+2}$.
 
 **Answer**
 
-Let
-
-$
-I=\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx.
-$
-
-Using $x\mapsto\pi/2-x$,
-
-$
-I=\int_0^{\pi/2}\frac{\cos x}{\sin x+\cos x}\,dx.
-$
-
-Add the two expressions:
-
-$
-2I=\int_0^{\pi/2}1\,dx=\frac\pi2.
-$
-
-$
-\boxed{I=\frac\pi4}
-$
-
-### Q30 — Odd-function property
-
-**Practice**
-
-Evaluate $\int_{-2}^{2}(x^5+3x^3-4x)\,dx$.
-
-**Answer**
-
-Every term is an odd function, so their sum is odd. The integral of an odd function over a symmetric interval is zero:
-
-$
-\boxed{\int_{-2}^{2}(x^5+3x^3-4x)\,dx=0}.
-$
+$\int_0^1\frac{dx}{3x+2}=\left[\frac{1}{3}\ln|3x+2|\right]_0^1=\boxed{\frac{1}{3}\ln\left(\frac{5}{2}\right)}$.

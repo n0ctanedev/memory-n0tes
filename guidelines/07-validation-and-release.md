@@ -15,7 +15,7 @@ Before a PR, confirm:
 - JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
 - Each chapter has a distinct required rapid chapter recap under 30 minutes and a distinct required 60–90-minute full chapter one-shot. Optional slots are a focused 15–20-minute subtopic recap and a 120–150-minute extended one-shot. The actual runtime is shown on the right of each tab label in minutes. Missing required slots are reported as outstanding; duration bands and the source/teacher whitelist are never relaxed.
 - Video titles, channels, teachers, language, accessibility and chapter scope are verified. Any unavailable duration tier or curriculum mismatch is disclosed, not hidden.
-- Boards Questions begins with a section index, contains at least **30 distinct numbered questions**, and supplies complete, checked worked answers.
+- Boards Questions begins with a section index, contains at least **30 distinct numbered written-response questions**, and supplies complete, checked worked answers in the established Markdown format. Use 2-, 3- and 5-mark styles; no MCQs or native Quiz blocks.
 - General MCQ contains at least **25 distinct native Quiz blocks**, with stable unique IDs, keyed answers and explanations.
 - Every applicable JEE Main page and JEE Advanced page contains at least **20 distinct questions**; every applicable NEET page also contains at least **20**.
 - Each question bank covers the full applicable syllabus, with varied question types and a progressive spread of difficulty.
@@ -23,7 +23,7 @@ Before a PR, confirm:
 - Entrance PYQs carry the correct year/paper/session and worked explanations.
 - Every entrance bank uses separate, ordered source tiers: Official-paper-verified PYQs → Third-party paper records (not official-paper-verified) → Published sample/publisher practice → Original practice (not PYQs). Empty tiers are omitted; official and third-party records are never mixed under one generic PYQ heading.
 - Every non-original question has an accurate, visible provenance label and a question-level source locator. The resources ledger distinguishes official paper verification from official final-key verification and reports counts for each source tier.
-- No question stem, options/response format, source label/link or essential diagram is hidden in `<details>` or another collapsed container. For unsupported numeric/matching formats, only the worked answer may be collapsed; the question itself remains visible.
+- Native Starlight Quiz blocks are required only for General MCQ, JEE Main, JEE Advanced and NEET; those quotas count valid Quiz blocks only. Boards Questions are excluded and use numbered written-response Markdown with worked answers. No question-bank page may put question, answer or explanation content in `<details>`, `<summary>`, an accordion or a legacy custom wrapper.
 - Numeric and other unsupported response formats preserve the actual paper response type; no artificial options are added. Shared stems and linked subparts remain together and count once.
 - A visual-source audit is documented. Relevant source diagrams and graph-dependent questions are retained faithfully; figures are visible beside the questions they support and use accessible, palette-aware assets where appropriate.
 - General MCQ and entrance pages use native Quiz components without parallel quiz UI.
@@ -36,11 +36,11 @@ Before a PR, confirm:
 
 A page below its minimum is incomplete. Do not report it as finished or merge it as a completed question bank.
 
-## Legacy-bank migration
+## Question-bank validation
 
-The minimums apply to every newly authored or refactored question bank. Existing chapters are migrated one chapter at a time, consistent with the one-chapter workflow. Until an existing chapter has been rebuilt to all applicable minimums, it must remain explicitly listed in the legacy-bank exemption set in `scripts/check-content.mjs`. Remove that chapter from the set in the same PR that brings every applicable question page up to the new minimum. Never add a newly created chapter to the exemption set.
+The content validator counts numbered `Q01`, `Q02`, … written-response headings for Boards Questions and checks for a worked **Answer** or **Solution** in every question section; it does not count or require Quiz blocks on Board pages. Native `<Quiz>` quotas apply only to General MCQ, JEE Main, JEE Advanced and NEET. Every Quiz must have a unique stable ID, a keyed response, a post-submission explanation and a valid response syntax supported by the locked integration. Every interactive bank page with quizzes must have exactly one `QuizResults` after the final question. Any details/summary/disclosure use or legacy question wrapper in a question-bank page is a validation error.
 
-The validator enforces the minimums for every chapter outside that explicit legacy set. It also continues to validate IDs, keyed answers, QuizResults, Boards navigation and worked-answer presence on legacy pages.
+A question whose source response cannot be represented faithfully remains a documented technical blocker; do not count it toward the page quota and do not weaken the validator to pass it.
 
 ## Publication and notification channels
 

@@ -1,6 +1,6 @@
 ---
 title: "Chemical Kinetics — JEE Main"
-description: "Syllabus-matched interactive Chemical Kinetics practice with worked explanations."
+description: "44-question JEE Main Chemical Kinetics bank: 24 paper-record PYQs and 20 original practice questions."
 sidebar:
   label: "JEE Main"
   order: 5
@@ -8,13 +8,13 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import kineticsHalfLifeSvg from './assets/jee-main-2026-apr-05-s2-q75-half-life.svg?raw';
+import halfLifeConcentrationSvg from './assets/jee-main-2026-apr-05-s2-q75-half-life.svg?raw';
 
 # Chemical Kinetics — JEE Main
 
-28 distinct problems · eight JEE Main PYQ records from 2024–2026 plus original syllabus-matched practice. Scope follows the NTA JEE Main 2027 Chemistry syllabus.
+44 distinct questions · 24 paraphrased paper-record PYQs from 2023–2026 and 20 original syllabus-matched practice questions. Paper-record questions are not presented as verbatim official transcripts. Scope follows the NTA JEE Main 2027 Chemistry syllabus.
 
-## Verified and traceable previous-year questions
+## Paper-record PYQs · 2023–2026
 
 
 <Quiz id="chem-kinetics-main-pyq-2026-04-02-s2-q57" title="JEE Main 2026 · 02 April · Shift 2 · Q57" autoNumber={true} autoSubmit={true}>
@@ -55,55 +55,55 @@ If $-\Delta[\mathrm{Br^-}]/\Delta t=2.0\times10^{-4}$ mol L⁻¹ min⁻¹, find 
 The reaction rate for II is $r_{II}=-(1/5)d[\mathrm{Br^-}]/dt=4.0\times10^{-5}$ mol L⁻¹ min⁻¹. The rates are equal, so $k[A]=4.0\times10^{-5}$ and $k=4.0\times10^{-3}$ min⁻¹. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/rate-law-and-order/).
 </Quiz>
 
-<details class="entrance-question">
-<summary>JEE Main 2026 · 06 April · Shift 1 · Q74 · first-order numerical response</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
+<Quiz id="chem-kinetics-main-pyq-2026-04-06-s1-q74" title="JEE Main 2026 · 06 April · Shift 1 · first-order numerical response" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; paraphrased; answer independently recalculated.**
 
 Sucrose hydrolyses in acidic medium by a first-order reaction with half-life 3 hours. Find the percentage of sucrose remaining after 6 hours.
 
-**Answer: 25%**
+[[25]]
 
-Six hours correspond to two half-lives, so the fraction remaining is $(1/2)^2=1/4$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/integrated-rate-equations/).
-</details>
+---
 
-<details class="entrance-question">
-<summary>JEE Main 2026 · 06 April · Shift 2 · Q75 · Arrhenius numerical response</summary>
+Six hours correspond to two half-lives, so the fraction remaining is (1/2)^2=1/4, or 25%. [Paper record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/integrated-rate-equations/).
+</Quiz>
 
-**PYQ · third-party paper record; answer independently recomputed.**
+<Quiz id="chem-kinetics-main-pyq-2026-04-06-s2-q75" title="JEE Main 2026 · 06 April · Shift 2 · Arrhenius numerical response" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; paraphrased; answer independently recalculated.**
 
-A decomposition follows $k=(5.5\times10^{11}\ \mathrm{s^{-1}})\exp(-28000\ \mathrm K/T)$. Find the activation energy in kJ mol⁻¹ (nearest integer). Use $R=8.3$ J K⁻¹ mol⁻¹.
+A decomposition follows k=(5.5 x 10^11 s^-1) exp(-28000 K/T). Find activation energy in kJ mol-1 (nearest integer). Use R=8.3 J K^-1 mol^-1.
 
-**Answer: 232 kJ mol⁻¹**
+[[232]]
 
-Comparing with $k=Ae^{-E_a/RT}$ gives $E_a/R=28000$ K. Hence $E_a=28000(8.3)=232400$ J mol⁻¹ $=232.4$ kJ mol⁻¹, which rounds to 232. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/arrhenius-equation-and-activation-energy/).
-</details>
+---
 
-<details class="entrance-question">
-<summary>JEE Main 2026 · 05 April · Shift 2 · Q75 · half-life graph numerical response</summary>
+Comparing with k=A exp(-Ea/RT), Ea/R=28000 K. Thus Ea=28000(8.3)=232.4 kJ mol-1, nearest integer 232. [Paper record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/arrhenius-equation-and-activation-energy/).
+</Quiz>
 
-**PYQ · third-party paper record; graph redrawn schematically and answer independently recomputed.**
+<Quiz id="chem-kinetics-main-pyq-2026-04-05-s2-q75" title="JEE Main 2026 · 05 April · Shift 2 · half-life graph numerical response" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; paraphrased; answer independently recalculated.**
 
-For a reaction $A\rightarrow P$ at fixed temperature, the half-life is plotted against the initial concentration $[A]_0$. Use the supplied graph to find $x$.
+For a zero-order reaction, a plot of half-life against initial concentration passes through the origin and the point ([A]0=4.0 x 10^-3 M, t1/2=240 s). Find t1/2 when [A]0=1.5 x 10^-3 M.
 
-<figure><ThemeSvg svg={kineticsHalfLifeSvg} /><figcaption>Redrawn half-life versus initial-concentration plot; illustrative line through the paper’s two labelled points.</figcaption></figure>
+<ThemeSvg svg={halfLifeConcentrationSvg} />
 
-**Answer: 90 s**
+[[90]]
 
-The straight line through the origin indicates zero-order kinetics, for which $t_{1/2}=[A]_0/(2k)$. Therefore $t_{1/2}$ is proportional to $[A]_0$. Using the labelled point $[A]_0=4.0\times10^{-3}$ M and $t_{1/2}=240$ s, at $1.5\times10^{-3}$ M we obtain $x=240(1.5/4)=90$ s. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/).
-</details>
+---
 
-<details class="entrance-question">
-<summary>JEE Main 2024 · 09 April · Shift 1 · Q86 · combined rate-law and graph response</summary>
+For zero order, t1/2=[A]0/(2k), so it is directly proportional to initial concentration. t=240(1.5/4.0)=90 s. [Paper record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/).
+</Quiz>
 
-**PYQ · third-party paper record; answer independently recomputed.**
+<Quiz id="chem-kinetics-main-pyq-2024-04-09-s1-q86" title="JEE Main 2024 · 09 April · Shift 1 · combined rate-law and graph response" autoNumber={true} autoSubmit={true}>
+**PYQ · third-party paper record; paraphrased; answer independently recalculated.**
 
-For $A+B\rightarrow C$, the rate law is $r=k[A]^2[B]$. Doubling both reactant concentrations multiplies the rate by $x$. A concentration-versus-time plot is a straight line, corresponding to reaction order $y$. Find $x+y$.
+For A+B -> C, the rate law is r=k[A]^2[B]. Doubling both reactant concentrations multiplies the rate by x. A concentration-versus-time plot is a straight line, corresponding to reaction order y. Find x+y.
 
-**Answer: 8**
+[[8]]
 
-Doubling both concentrations gives $x=2^2(2)=8$. A linear concentration-time plot identifies zero-order behaviour, so $y=0$. Therefore $x+y=8$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/rate-law-and-order/).
-</details>
+---
+
+Doubling both concentrations gives x=2^2(2)=8. A linear concentration-time plot identifies zero-order behaviour, so y=0. Therefore x+y=8. [Paper record](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/rate-law-and-order/).
+</Quiz>
 
 
 <Quiz id="chem-kinetics-main-pyq-2026-04-08-s2" title="JEE Main 2026 · 08 April · Shift 2" autoNumber={true} autoSubmit={true}>
@@ -138,6 +138,216 @@ A first-order gas-phase reaction $A\rightarrow B+C$ starts with pure A. Let $p_i
 ---
 
 If the pressure of A falls by $x$, B and C each rise by $x$, so $p_t=p_i+x$ and $p_A=p_i-x=2p_i-p_t$. The first-order law gives $k=t^{-1}\ln(p_i/p_A)$, which is option A. [Paper-record locator](https://www.molsynapse.com/pyq/jee-main/chemical-kinetics/integrated-rate-equations/).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-02-s1-q58" title="JEE Main 2026 · 02 April Shift 1 · completion time and order" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For zero-order and first-order reactions respectively, what is the time required for complete consumption of the reactant?
+
+- [ ] 2t1/2 and t1/2
+- [x] 2t1/2 and infinity
+- [ ] infinity and 2t1/2
+- [ ] t1/2 and infinity
+
+---
+
+For zero order, t100%=[A]0/k=2t1/2. A first-order concentration approaches zero asymptotically, so complete consumption takes infinite time. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-02-s1-q74" title="JEE Main 2026 · 02 April Shift 1 · Arrhenius temperature" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+A reaction rate constant triples when temperature rises from 27 C. If Ea=60 kJ mol-1, estimate the new temperature in C. Use R=8.314 J mol-1 K-1.
+
+[[41]]
+
+---
+
+ln3=(Ea/R)(1/300-1/T2). Solving gives T2 approximately 314 K, or 41 C. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-04-s1-q57" title="JEE Main 2026 · 04 April Shift 1 · fraction decomposed" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For a first-order reaction with rate constant k, what fraction of the reactant has decomposed after time t?
+
+- [ ] e^(-kt)
+- [ ] 1+e^(-kt)
+- [x] 1-e^(-kt)
+- [ ] 1-e^(kt)
+
+---
+
+The fraction remaining is e^(-kt). Therefore the fraction decomposed is 1-e^(-kt). [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-04-04-s2-q74" title="JEE Main 2026 · 04 April Shift 2 · first-order concentration data" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For a first-order reaction, [A] is 0.650 M at t=0, 0.0650 M at t=x min, and 0.000650 M at t=20 min. Find x to the nearest integer.
+
+[[7]]
+
+---
+
+A tenfold decrease takes time x; a thousandfold decrease takes 20 min, i.e. three equal decades. Thus x=20/3=6.67 min, nearest integer 7. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-01-22-s1-q60" title="JEE Main 2026 · 22 January Shift 1 · rate and dilution" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+Three first-order experiments use the same reactant: Run 1 has 100 mL of 10 M solution; Run 2 has 200 mL of 10 M solution; Run 3 has 100 mL of 10 M solution diluted with 100 mL water. Which rate relation is correct?
+
+- [ ] Run 1 < Run 2 < Run 3
+- [ ] Run 1 = Run 2 = Run 3
+- [ ] Run 3 > Run 1 = Run 2
+- [x] Run 3 < Run 1 = Run 2
+
+---
+
+For first order, rate is proportional to reactant concentration, not total volume. Runs 1 and 2 have the same concentration; Run 3 is diluted to 5 M. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-01-22-s1-q74" title="JEE Main 2026 · 22 January Shift 1 · equal rate constants" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+Two reactions have k1=10^6 exp(-30000/T) and k2=10^4 exp(-24000/T). At what temperature in kelvin are their rate constants equal?
+
+[[1303]]
+
+---
+
+Set k1=k2: 100=exp(6000/T). Thus T=6000/ln100=1302.9 K, approximately 1303 K. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2026-01-21-s2-q66" title="JEE Main 2026 · 21 January Shift 2 · gas-pressure first order" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+A(g) decomposes to B(g)+C(g). Initially the pressure is 1 bar; after 100 min the total pressure is 1.5 bar. Find k in units of 10^-3 min^-1.
+
+[[6.9]]
+
+---
+
+For A -> B+C, total pressure is P0(1+alpha). Thus alpha=0.5 and PA=0.5 bar. k=(1/100)ln2=6.93 x 10^-3 min^-1. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2026).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2025-04-04-s1-q54" title="JEE Main 2025 · 04 April Shift 1 · rate ratio" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For rate law r=k[A]^m[B]^n, [A] is doubled and [B] is halved. What is the ratio of new rate to initial rate?
+
+- [x] 2^(m-n)
+- [ ] 2^(n-m)
+- [ ] 2^(m+n)
+- [ ] 2^(-m-n)
+
+---
+
+rnew/rinitial=(2[A])^m([B]/2)^n/([A]^m[B]^n)=2^(m-n). [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2025).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2025-04-04-s2-q59" title="JEE Main 2025 · 04 April Shift 2 · zero-order half-life" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+A zero-order reaction has half-life 1 h when its initial concentration is 2 M. How long will it take for concentration to decrease from 0.50 M to 0.25 M?
+
+[[15]]
+
+---
+
+For zero order, k=[A]0/(2t1/2)=2/120=1/60 M min^-1. The required decrease is 0.25 M, so t=0.25/(1/60)=15 min. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2025).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2025-04-03-s1-q69" title="JEE Main 2025 · 03 April Shift 1 · equal concentrations" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+A and B react by first-order kinetics. Initially [A]0=8[B]0. Their half-lives are 10 min and 40 min respectively. After how many minutes will their concentrations become equal?
+
+[[40]]
+
+---
+
+[A]=8[B]0 2^(-t/10) and [B]=[B]0 2^(-t/40). Equating gives 8=2^(3t/40), so t=40 min. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2025).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2025-04-03-s2-q61" title="JEE Main 2025 · 03 April Shift 2 · Arrhenius statements" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+Consider: (A) Arrhenius equation applies only to elementary homogeneous reactions. (B) The pre-exponential factor has the same units as k. (C) Lower activation energy generally gives a faster reaction at the same temperature and comparable pre-exponential factor. (D) A and Ea are directly proportional to temperature. Which statements are correct?
+
+- [ ] A and C only
+- [ ] B and D only
+- [x] B and C only
+- [ ] A and B only
+
+---
+
+A is too restrictive. B is correct because the exponential term is dimensionless. C is correct under comparable pre-exponential factors. D is false. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2025).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2025-01-28-s1-q55" title="JEE Main 2025 · 28 January Shift 1 · half-life and initial concentration" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For a reaction, t1/2 is 200 min at [A]0=0.100 M and 100 min at [A]0=0.025 M. Which statements are correct? (A) Order is 1/2. (B) At [A]0=1 M, t1/2=200 sqrt(10) min. (C) Order changes when concentration changes. (D) At [A]0=1.6 M, t1/2=800 min.
+
+- [ ] A and C only
+- [x] A, B and D only
+- [ ] A, B and C only
+- [ ] C and D only
+
+---
+
+t1/2 is proportional to [A]0^(1-n). The data give 2=4^(1-n), so n=1/2. The half-lives at 1 M and 1.6 M follow the same square-root relation; order does not change. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2025).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2024-04-09-s2-q86" title="JEE Main 2024 · 09 April Shift 2 · gas-pressure rate constant" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+A(g) decomposes to 2B(g)+C(g). Initial pressure is 100 torr; after 23 s the total pressure is 200 torr. Find k in units of 10^-2 s^-1.
+
+[[3]]
+
+---
+
+At completion total pressure is 300 torr. At 200 torr, extent=1/2 and PA=50 torr. k=(1/23)ln2=0.0301 s^-1, so the requested value is 3. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2024).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2024-04-08-s1-q82" title="JEE Main 2024 · 08 April Shift 1 · overall reaction order" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For A+B -> products, the time for [A] to fall to one-quarter is twice the time to fall to one-half. A plot of [B] against time is a straight line with non-zero slope. Find the overall order.
+
+[[1]]
+
+---
+
+For A, t1/4=2t1/2 indicates first order. A linear concentration-time plot for B indicates zero order in B. Overall order=1+0=1. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2024).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2024-04-06-s2-q86" title="JEE Main 2024 · 06 April Shift 2 · ratio of reaction times" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+Two first-order reactions have half-lives in ratio 5:2. Reaction 1 is 2/3 complete in t1 and reaction 2 is 4/5 complete in t2. Find x if t1/t2=x x 10^-1, nearest integer.
+
+[[17]]
+
+---
+
+k2/k1=5/2. Then t1=ln3/k1 and t2=ln5/k2. Thus t1/t2=(5/2)(ln3/ln5)=1.707, so x=17. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2024).
+</Quiz>
+
+<Quiz id="chem-kinetics-main-pyq-2024-04-05-s2-q85" title="JEE Main 2024 · 05 April Shift 2 · rate ratio from gas pressures" autoNumber={true} autoSubmit={true}>
+**PYQ · PaperYodha paper record; paraphrased; answer independently recalculated.**
+
+For an elementary reaction 2A(g)+B(g)->C(g), initial PA=1.5 bar and PB=0.7 bar. At a later instant PC=0.5 bar. Find x if initial rate/current rate=x x 10^-1.
+
+[[315]]
+
+---
+
+Formation of 0.5 bar C consumes 1.0 bar A and 0.5 bar B. Current PA=0.5 and PB=0.2. Since r is proportional to PA^2 PB, ratio=(1.5^2 x 0.7)/(0.5^2 x 0.2)=31.5, so x=315. [Paper record](https://paperyodha.com/pyq/jee-main/topics/chemistry/chemical-kinetics?year=2024).
 </Quiz>
 
 ## A · Rate laws and kinetics data

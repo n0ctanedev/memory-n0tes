@@ -27,7 +27,7 @@ tags:
   - "Fuel cells"
 ---
 
-import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import galvanicCellSvg from './assets/galvanic-cell.svg?raw';
 import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
@@ -36,37 +36,22 @@ import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
 
 <small>Class XII Chemistry · NCERT Electrochemistry · CHSE Odisha Unit II</small>
 
-## Revision videos
+## Revision-video availability
 
-<div class="revision-video-tabs">
-  <Tabs syncKey="chem-electrochemistry-revision">
-    <TabItem label="Quick Revision · 30 min">
-      <div class="not-content">
-        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/LSl11rFEdXc" title="Electrochemistry — quick revision" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
-      </div>
-      <small>Next Toppers - 12th Science · Educator not listed · Published: not listed</small>
-    </TabItem>
-    <TabItem label="Chapter One-Shot · 60 min">
-      <div class="not-content">
-        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/d4464t6ssCw" title="Electrochemistry — chapter one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
-      </div>
-      <small>Channel not listed · Educator not listed · Published: not listed</small>
-    </TabItem>
-    <TabItem label="Extended Chapter One-Shot · 150 min">
-      <div class="not-content">
-        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/8RAhIFtABhU" title="Electrochemistry — extended one-shot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
-      </div>
-      <small>Next Toppers - 12th Science · Tapur Ma'am · Published: not listed</small>
-    </TabItem>
-  </Tabs>
-</div>
+- **Quick Revision (under 30 min):** No compliant complete-chapter recap found. The approved Next Toppers / Tapur Ma'am rapid revision is 33:01, exceeding the strict limit.
+- **Chapter One-Shot (60–90 min):** No compliant session found. The approved Next Toppers / Tapur Ma'am full-chapter session is 2:34:36.
+- **Focused Revision (15–20 min, optional):** No verified approved-channel subtopic recap in this exact range was selected.
+- **Extended Chapter One-Shot (120–150 min, optional):** No compliant session found. The same Next Toppers full session is 154:36, exceeding the maximum by 4:36.
 
 ## Syllabus and exam-scope checkpoint
 
-- **Regular CHSE Odisha +2 Science Chemistry (2023–24), Unit II:** 12 periods and 9 marks. The stated scope is redox reactions; EMF and standard electrode potential; Nernst equation and its application to chemical cells; the relation between Gibbs energy and cell EMF; conductance in electrolytic solutions; specific and molar conductivity; variation with concentration; Kohlrausch's law; electrolysis and Faraday's laws at an elementary level; dry cell, electrolytic and galvanic cells, lead accumulator, fuel cells and corrosion.
-- **JEE Main 2027:** includes electrochemical/electrolytic cells, electrode potentials, Nernst equation, Gibbs-energy relation, conductance, Kohlrausch's law, Faraday electrolysis, batteries and fuel cells.
-- **NEET UG 2026:** the latest published syllabus checked for this chapter. It includes redox balancing, electrolytic and metallic conduction, molar conductivity and its concentration dependence, Kohlrausch's law, cell types, electrode potentials, Nernst equation, Gibbs-energy relation, dry cell, lead accumulator and fuel cells. Corrosion is not listed in the cited NEET unit and is omitted from the NEET question bank.
-- **JEE Advanced:** the latest complete official syllabus used here is 2026; the 2027 syllabus has not yet replaced it. Its Electrochemistry coverage includes electrochemical work, electrochemical series, Faraday's laws, equivalent conductivity, primary/secondary batteries, fuel cells and corrosion.
+**CHSE Odisha — regular +2 Science Chemistry Class XII, subject-specific 2023–24 syllabus, Unit II (12 periods, 9 marks):** redox reactions; EMF of a cell; standard electrode potential; Nernst equation and its application to chemical cells; relationship between Gibbs-energy change and cell EMF; conductance in electrolytic solutions; specific and molar conductivity and their variation with concentration; Kohlrausch's law; electrolysis and the law of electrolysis (elementary idea); electrolytic and galvanic cells; dry cell; lead accumulator; fuel cells; and corrosion. This is the governing regular +2 Science Board scope. The vocational **BFC PCMB Rationalised 2024** document is not the regular +2 Science Chemistry syllabus and must not replace this subject-specific source.
+
+**Exam overlap:** JEE Main 2027 and NEET UG 2026 also include dry cells, lead accumulators and fuel cells; their current syllabus entries do not name corrosion. JEE Advanced 2026 additionally lists primary/secondary batteries, fuel cells and corrosion (2027 syllabus not yet published). Metallic conduction and explicit oxidation-number assignment/balancing beyond this CHSE Unit II wording remain entrance-syllabus extensions.
+
+**Derived relation:** the equilibrium-constant relation from standard cell potential is a textbook derivation combining cell EMF / Gibbs energy with equilibrium thermodynamics; keep its formula in the entrance extension rather than treating it as a separately named CHSE Unit II requirement. Concentration cells are retained as clearly labelled supplementary reading, not claimed as an explicit item in the currently checked JEE Main 2027, NEET UG 2026 or JEE Advanced 2026 syllabus lists.
+
+## Chapter map
 
 ## Chapter map
 
@@ -74,14 +59,16 @@ import conductivityDilutionSvg from './assets/conductivity-dilution.svg?raw';
 - [Galvanic cells and cell EMF](#galvanic-cells-and-cell-emf)
 - [Standard electrode potential](#standard-electrode-potential)
 - [Nernst equation](#nernst-equation)
-- [Gibbs energy and equilibrium constant](#gibbs-energy-and-equilibrium-constant)
+- [Gibbs energy and cell EMF](#gibbs-energy-and-cell-emf)
 - [Conductance in electrolytic solutions](#conductance-in-electrolytic-solutions)
 - [Molar conductivity and dilution](#molar-conductivity-and-dilution)
 - [Kohlrausch's law](#kohlrauschs-law)
 - [Electrolysis and Faraday's laws](#electrolysis-and-faradays-laws)
-- [Cells, batteries and corrosion](#cells-batteries-and-corrosion)
+- [Named cells and batteries](#named-cells-and-batteries-chse-core)
+- [Corrosion](#corrosion-chse-core)
 - [CHSE Odisha scope](#chse-odisha-board-scope)
 - [Rapid revision](#rapid-revision)
+- [Entrance extensions](#entrance-extensions)
 
 ## Redox reactions and electrochemical cells
 
@@ -217,9 +204,7 @@ $
 
 For a complete cell, use the balanced overall reaction and its reaction quotient. Activities of pure solids and liquids are unity and are omitted; use gas partial pressures where appropriate.
 
-**Concentration cell:** the electrodes are identical, so $E^\circ_{\mathrm{cell}}=0$. A potential is produced by the concentration difference; the cell operates spontaneously as concentrations approach equality.
-
-## Gibbs energy and equilibrium constant
+## Gibbs energy and cell EMF
 
 Maximum electrical work from a reversible cell equals the decrease in Gibbs energy:
 
@@ -235,25 +220,13 @@ $
 \boxed{\Delta G^\circ=-nFE^\circ_{\mathrm{cell}}}
 $
 
-Thermodynamics also gives $\Delta G=\Delta G^\circ+RT\ln Q$. At equilibrium, $\Delta G=0$ and $Q=K$, hence $\Delta G^\circ=-RT\ln K$. Combining these relations:
-
-{/* reference-formula */}
-$
-\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
-$
-
-At 298 K:
-
-{/* reference-formula */}
-$
-\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
-$
+The Gibbs-energy / EMF relationship above is the CHSE reference relation.
 
 For a spontaneous standard cell, $E^\circ_{\mathrm{cell}}>0$, hence $\Delta G^\circ<0$ and $K>1$.
 
 ## Conductance in electrolytic solutions
 
-Ionic solutions conduct electricity through movement of cations and anions. Metallic conduction is due to mobile electrons; electrolytic conduction involves mobile ions and is accompanied by chemical changes at electrodes.
+Ionic solutions conduct electricity through movement of cations and anions. Electrolytic conduction involves mobile ions and is accompanied by chemical changes at electrodes.
 
 - Resistance: $R=V/I$, unit ohm ($\Omega$).
 - Conductance: $G=1/R$, unit siemens (S).
@@ -347,7 +320,9 @@ $
 
 Here $M$ is molar mass; $I$ is current in A; $t$ is time in s. For gas liberated, calculate moles from $Q/(nF)$ using the balanced electrode half-reaction.
 
-## Cells, batteries and corrosion
+## Named cells and batteries (CHSE core)
+
+The regular CHSE Class XII syllabus explicitly includes the dry cell, lead accumulator and fuel cells. These topics also appear in JEE Main 2027 and NEET UG 2026; JEE Advanced 2026 lists primary/secondary batteries and fuel cells.
 
 ### Primary dry cell (Leclanché type)
 
@@ -377,7 +352,8 @@ $
 
 In an alkaline cell, hydrogen is oxidised at the anode and oxygen is reduced at the cathode. Water is the overall product. A fuel cell can operate as long as fuel and oxidant are supplied.
 
-### Corrosion
+
+## Corrosion (CHSE core)
 
 Corrosion is the gradual deterioration of a metal by chemical / electrochemical reaction with its environment. Rusting of iron is an electrochemical process involving anodic dissolution of iron and cathodic reduction of oxygen in moist air.
 
@@ -397,9 +373,11 @@ Iron ions and hydroxide ions form hydroxide species which oxidise and dehydrate 
 
 ## CHSE Odisha board scope
 
-The regular CHSE Odisha +2 Science 2023–24 Unit II names redox reactions; EMF and standard electrode potential; Nernst equation and its applications; Gibbs-energy / EMF relation; electrolytic conductance; specific and molar conductivity; concentration variation; Kohlrausch's law; electrolysis and Faraday's laws (elementary idea); dry cell, electrolytic and galvanic cells, lead accumulator, fuel cells and corrosion.
+**Regular CHSE Class XII Chemistry (2023–24), Unit II — Electrochemistry (12 periods, 9 marks):** redox reactions; cell EMF and standard electrode potential; Nernst equation and its application to chemical cells; Gibbs-energy / cell-EMF relation; conductance in electrolytic solutions; specific and molar conductivity with concentration dependence; Kohlrausch's law; electrolysis and the law of electrolysis (elementary idea); electrolytic and galvanic cells; dry cell; lead accumulator; fuel cells; and corrosion.
 
-Entrance extensions include more intensive use of reaction quotients and equilibrium constants, concentration cells, detailed conductance calculations and multi-step electrolysis numericals. NEET 2026 does not explicitly list corrosion in its Electrochemistry unit; corrosion practice is therefore retained in CHSE / JEE Advanced coverage, not the NEET page.
+Dry cell, lead accumulator, fuel cells and corrosion are Board-syllabus topics, not out-of-syllabus additions. Corrosion is also explicitly present in the JEE Advanced 2026 reference; it is not named in the JEE Main 2027 or NEET UG 2026 Electrochemistry units. Metallic conduction and explicit oxidation-number assignment/balancing beyond the Class XII Unit II wording remain outside this CHSE core.
+
+## Rapid revision
 
 ## Rapid revision
 
@@ -413,10 +391,59 @@ Entrance extensions include more intensive use of reaction quotients and equilib
 | Nernst (298 K) | $E=E^\circ-(0.0591/n)\log Q$ |
 | Gibbs energy | $\Delta G=-nFE$ |
 | Standard Gibbs energy | $\Delta G^\circ=-nFE^\circ$ |
-| Equilibrium | $\log K=nE^\circ/0.0591$ at 298 K |
 | Conductivity | $\kappa=G(l/A)$ |
 | Molar conductivity | $\Lambda_m=1000\kappa/c$ for $\kappa$ in S cm$^{-1}$ and $c$ in mol L$^{-1}$ |
 | Kohlrausch | $\Lambda_m^\circ=\sum_i\nu_i\lambda_i^\circ$ |
 | Weak electrolyte | $\alpha=\Lambda_m/\Lambda_m^\circ$ |
 | Electrolysis | $m=MIt/(nF)$ |
 | Faraday constant | $F\approx96485\ \mathrm{C\,mol^{-1}}$ |
+
+## Entrance extensions
+
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** The following content is retained for the named entrance examinations or as clearly identified supplementary reading. It is not part of the CHSE Class XII Unit II Board core.
+</Aside>
+
+### JEE Main 2027 / NEET UG 2026 — equilibrium constant from standard cell potential
+
+Thermodynamics also gives $\Delta G=\Delta G^\circ+RT\ln Q$. At equilibrium, $\Delta G=0$ and $Q=K$, hence $\Delta G^\circ=-RT\ln K$. Combining these relations:
+
+{/* reference-formula */}
+$
+\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
+$
+
+At 298 K:
+
+{/* reference-formula */}
+$
+\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
+$
+
+### Supplementary reading — concentration cells
+
+**Concentration cell:** the electrodes are identical, so $E^\circ_{\mathrm{cell}}=0$. A potential is produced by the concentration difference; the cell operates spontaneously as concentrations approach equality. This is supplementary electrochemistry reading; the currently checked JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 syllabus texts do not name concentration cells as a separate required topic.
+
+### JEE Main 2027 / NEET UG 2026 — metallic conduction
+
+Metallic conduction is due to mobile electrons; electrolytic conduction is due to mobile ions and is accompanied by chemical changes at electrodes.
+
+### JEE Advanced 2026 reference — corrosion
+
+Corrosion is the gradual deterioration of a metal by chemical / electrochemical reaction with its environment. Rusting of iron is an electrochemical process involving anodic dissolution of iron and cathodic reduction of oxygen in moist air.
+
+Anodic reaction:
+
+$
+\ce{Fe -> Fe^{2+} + 2e-}
+$
+
+Cathodic reaction in neutral / basic aerated water:
+
+$
+\ce{O2 + 2H2O + 4e- -> 4OH-}
+$
+
+Iron ions and hydroxide ions form hydroxide species which oxidise and dehydrate to hydrated iron(III) oxide (rust). Prevention methods include barrier coating, galvanising, alloying and cathodic protection using a sacrificial anode.
+
+

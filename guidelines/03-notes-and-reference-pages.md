@@ -12,6 +12,26 @@ Keep the existing overview's content structure and presentation. The extension c
 - Maths follows Elements notation and treatment; distinguish CHSE scope from textbook extensions where relevant.
 - PCB notes use NCERT terminology and treatment while respecting CHSE scope.
 
+## CHSE scope and JEE/NEET-only extensions
+
+Before creating or refactoring Notes or a Formula Sheet, consult the matching subject/chapter entry in the root-level `SYLLABUS.md`.
+
+- Keep all topics prescribed by CHSE Odisha in the normal chapter sequence, even when they are also relevant to JEE or NEET.
+- Move only verified JEE/NEET-only topics, methods, derivations and formulas outside the CHSE scope into a separate final section at the very end of the Notes page or Formula Sheet.
+- Introduce that final section with the Starlight warning callout:
+
+```mdx
+<Aside type="caution">
+  **Outside CHSE Odisha Board syllabus:** This content is included as additional preparation for JEE/NEET. It is not prescribed for the CHSE Board examination.
+</Aside>
+```
+
+- Do not classify material as an extension merely because it is difficult or advanced. Verify its status in `SYLLABUS.md`.
+- Do not remove useful entrance-exam content; separate it accurately. If scope is uncertain, research and record the uncertainty instead of guessing.
+- Keep all extension content after the CHSE material. Do not interrupt the Board learning sequence with entrance-only content.
+
+Apply the same classification and final-section rule to both chapter-overview Notes and chapter Formula Sheets.
+
 ## Reference formulas in chapter-overview notes
 
 - In Maths chapter-overview notes, visibly box the reusable formulas, standard integral/derivative forms, named identities, laws, theorem statements and test criteria students should recall or apply.
@@ -66,7 +86,7 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 
 - Use clear NCERT-style diagrams where appropriate; a diagram is not compulsory for every subsection.
 - Include accurate labels, orientation, hierarchy, arrows and a short text explanation.
-- Prefer clean original SVGs or properly reusable, attributed assets over blurry screenshots.
+- Prefer clean original SVGs or clear, source-faithful, attributed assets over blurry screenshots. When the maintainer specifies a supplied visual/source, use it as directed and preserve its identity and provenance; do not substitute it because of an independent copyright or licensing assessment.
 - Store each asset in the chapter's assets/ directory and provide meaningful alt text.
 - Never create a derivations page for Biology.
 
@@ -110,3 +130,7 @@ Use resources.md for a small, curated set of useful external references: textboo
 - Do not use Markdown image syntax or `<img src={...}>` for chapter SVGs. Those create a separate image document, so the page's selected `--n0ct-*` palette variables cannot flow into the SVG.
 - Use the `--n0ct-*` palette tokens for SVG fills, strokes and text. Avoid hard-coded theme colors. Give every SVG an accessible `<title>`, `<desc>` and `aria-labelledby`; keep IDs unique within the source and every fragment reference valid. `ThemeSvg` namespaces IDs when it inlines the SVG.
 - Public PWA PNG icons are a deliberate compatibility exception; they are app-install/notification assets, not chapter illustrations.
+
+## Incremental root Formula Sheet synchronization
+
+Whenever a chapter Formula Sheet is created or materially updated, update the matching subject-level root Formula Sheet index in the same change. Add an entry only after the chapter sheet has passed its syllabus/source and rendering checks; never pre-populate links for chapters that have not yet been generated and verified. The root index must list all and only the currently available, validated chapter sheets. This is an incremental update rule, not a bulk placeholder-generation task.

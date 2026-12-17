@@ -10,7 +10,6 @@ tags:
   - "Electrode potential"
   - "Nernst equation"
   - "Gibbs energy"
-  - "Equilibrium constant"
   - "Conductance"
   - "Conductivity"
   - "Cell constant"
@@ -24,7 +23,7 @@ tags:
 
 # Electrochemistry · Formula Sheet
 
-Use a consistent sign convention and balanced reaction. At 298 K, the common logarithm Nernst factor is approximately $0.0591\ \mathrm V$.
+Use a consistent sign convention and balanced reaction. At 298 K, the common logarithm Nernst factor is approximately $0.0591\ \mathrm V$. The regular CHSE Class XII Unit II also includes dry cell, lead accumulator, fuel cells and corrosion; those concepts are explained in the chapter Notes rather than represented by additional standalone formulae here.
 
 ## Cell EMF and thermodynamics
 
@@ -52,20 +51,6 @@ $
 <!-- formula-result -->
 $
 \boxed{\Delta G^\circ=-nFE^\circ_{\mathrm{cell}}}
-$
-
-**Equilibrium constant**
-
-<!-- formula-result -->
-$
-\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
-$
-
-At 298 K:
-
-<!-- formula-result -->
-$
-\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
 $
 
 ## Nernst equation
@@ -159,3 +144,24 @@ $
 $
 
 $M$ is molar mass; $n$ is the electrons required per formula unit in the electrode half-reaction; time is in seconds when current is in amperes.
+
+## Entrance extension — JEE Main 2027 / NEET UG 2026
+
+:::caution
+
+**Outside CHSE Odisha Board syllabus:** The equilibrium-constant form below is a derived entrance-preparation relation, not a separately listed CHSE Class XII Unit II requirement. It combines the cell EMF / Gibbs-energy relation with the equilibrium relation $\Delta G^\circ=-RT\ln K$.
+:::
+
+For a balanced cell reaction:
+
+<!-- formula-result -->
+$
+\boxed{E^\circ_{\mathrm{cell}}=\frac{RT}{nF}\ln K}
+$
+
+At 298 K:
+
+<!-- formula-result -->
+$
+\boxed{\log_{10}K=\frac{nE^\circ_{\mathrm{cell}}}{0.0591}}
+$

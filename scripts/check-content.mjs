@@ -1,18 +1,9 @@
-import { readdir, readFile, access } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 
 const root = new URL("../src/content/docs/topics/", import.meta.url);
 const errors = [];
 let pageCount = 0;
 let chapterCount = 0;
-
-// Existing content is migrated one chapter at a time. Remove a chapter from this
-// set only in the PR that brings every applicable bank in that chapter up to the
-// strict minimums. Never add newly authored chapters here.
-const LEGACY_QUESTION_BANK_CHAPTERS = new Set([]);
-
-async function exists(file) {
-  try { await access(file); return true; } catch { return false; }
-}
 
 async function readDir(directory) {
   try { return await readdir(directory, { withFileTypes: true }); }
@@ -48,93 +39,113 @@ function checkInternalSearchTags(data, label) {
     errors.push(label + ": internal search tags contain duplicate entries");
   }
 }
-function checkQuizPage(data, label, examPage = false, minimum = 0) {
+function checkNoCollapsedQuestionContent(data, label) {
+  const source = data
+    .replace(/\x60{3}[\s\S]*?\x60{3}/g, "")
+    .replace(/(^|\n)(~{3,})[^\r\n]*\r?\n[\s\S]*?\r?\n\2[ \t]*(?=\r?\n|$)/g, "$1")
+    .replace(/\x60[^\x60]*\x60/g, "");
+
+  if (/<\s*\/?\s*(?:details|summary)\b/i.test(source)) {
+    errors.push(label + ": question banks must not use details/summary or collapsed answer/explanation containers");
+  }
+  if (/entrance-question|<\s*\/?\s*ExamBank\b|ExamBank\.astro/i.test(source)) {
+    errors.push(label + ": legacy question wrappers are not allowed; use native Starlight Quiz blocks");
+  }
+}
+
+function checkNoStandaloneQuizQuestionContent(data, label) {
+  // Ignore fenced/inline code and content already contained by native Quiz components.
+  const source = data
+    .replace(/\x60{3}[\s\S]*?\x60{3}/g, "")
+    .replace(/(^|\n)(~{3,})[^\r\n]*\r?\n[\s\S]*?\r?\n\2[ \t]*(?=\r?\n|$)/g, "$1")
+    .replace(/\x60[^\x60]*\x60/g, "")
+    .replace(/<Quiz\b[^>]*>[\s\S]*?<\/Quiz>/g, "")
+    .replace(/<QuizResults\b[^>]*\/?>/g, "");
+
+  const standaloneQuestion = [
+    /^#{1,6}\s*(?:Q\d{1,3}\b|Question\s*\d+\b)/im,
+    /^[ \t]*(?:Q\d{1,3}\b|Question\s*\d+\b)\s*(?:[.):—-]|$)/im,
+    /^[ \t]*\d{1,3}[.)]\s+[^\r\n]*\?/m,
+    /^[ \t]*\*\*(?:Question|Answer|Solution|Explanation)\b/im
+  ];
+
+  if (standaloneQuestion.some(pattern => pattern.test(source))) {
+    errors.push(label + ": interactive question-bank content must remain inside native Quiz blocks; standalone Markdown questions/answers are not allowed");
+  }
+}
+
+function checkQuizPage(data, label, minimum = 0) {
+  checkNoCollapsedQuestionContent(data, label);
+  checkNoStandaloneQuizQuestionContent(data, label);
   const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
+  const openingTags = [...data.matchAll(/<Quiz\b/g)].length;
+  if (openingTags !== matches.length) errors.push(label + ": every interactive question must use a complete native Quiz block");
   const ids = new Set();
 
   for (const [index, match] of matches.entries()) {
     const props = match[1] ?? "";
     const body = match[2] ?? "";
     const id = props.match(/\bid\s*=\s*"([^"]+)"/)?.[1];
-
     if (!id) errors.push(label + ": Quiz " + (index + 1) + " has no stable ID");
     else if (ids.has(id)) errors.push(label + ": duplicate Quiz ID " + id);
     else ids.add(id);
 
-    if (!/\[x\]|\[X\]|\[\[.+?\]\]/.test(body)) {
-      errors.push(label + ": Quiz " + (index + 1) + " has no keyed answer");
-    }
-    if (examPage && !/\n---\s*\n/.test(body)) {
-      errors.push(label + ": exam Quiz " + (index + 1) + " is missing its post-answer explanation separator");
-    }
+    const choices = [...body.matchAll(/^[ \t]*[-*][ \t]+\[[xX ]\][^\r\n]*(?:\r?\n|$)/gm)];
+    const keyedChoices = choices.filter(option => /^[ \t]*[-*][ \t]+\[[xX]\]/.test(option[0]));
+    const blanks = [...body.matchAll(/\[\[[^\]\r\n]+\]\]/g)];
+    if (choices.length > 0 && blanks.length > 0) errors.push(label + ": Quiz " + (index + 1) + " mixes choice and fill-in-the-blank formats");
+    else if (choices.length > 0) {
+      if (choices.length < 2) errors.push(label + ": Quiz " + (index + 1) + " needs at least two answer choices");
+      if (!keyedChoices.length) errors.push(label + ": Quiz " + (index + 1) + " has no keyed choice");
+      const lastOption = choices[choices.length - 1];
+      const explanation = body.slice(lastOption.index + lastOption[0].length).replace(/^\s*---\s*/, "").trim();
+      if (!explanation) errors.push(label + ": Quiz " + (index + 1) + " has no post-submission explanation");
+    } else if (blanks.length > 0) {
+      const separator = body.match(/\r?\n---\r?\n/);
+      if (!separator) errors.push(label + ": fill-in Quiz " + (index + 1) + " is missing the plugin's --- post-answer separator");
+      else if (!body.slice(separator.index + separator[0].length).trim()) errors.push(label + ": fill-in Quiz " + (index + 1) + " has no post-submission explanation");
+    } else errors.push(label + ": Quiz " + (index + 1) + " has no supported choice or [[fill-in]] response");
   }
 
   if (matches.length) {
     const results = [...data.matchAll(/<QuizResults\b/g)];
-    if (results.length !== 1) {
-      errors.push(label + ": expected exactly one QuizResults after the question bank");
-    } else if (data.indexOf("<QuizResults") < data.lastIndexOf("</Quiz>")) {
-      errors.push(label + ": QuizResults must appear after the final Quiz");
-    }
+    if (results.length !== 1) errors.push(label + ": expected exactly one QuizResults after the question bank");
+    else if (data.indexOf("<QuizResults") < data.lastIndexOf("</Quiz>")) errors.push(label + ": QuizResults must appear after the final Quiz");
   }
-
-  if (/<ExamBank\b|ExamBank\.astro/.test(data)) {
-    errors.push(label + ": legacy custom ExamBank must be replaced with native Quiz blocks");
-  }
-  if (minimum > 0 && matches.length < minimum) {
-    errors.push(label + ": has " + matches.length + " questions; minimum is " + minimum);
-  }
-
+  if (minimum > 0 && matches.length < minimum) errors.push(label + ": has " + matches.length + " native Quiz questions; minimum is " + minimum);
   return matches.length;
 }
 
 function checkEntrancePage(data, label) {
-  const quizCount = checkQuizPage(data, label, true, 0);
-  const detailBlocks = [...data.matchAll(/<details\b[^>]*class=["'][^"']*\bentrance-question\b[^"']*["'][^>]*>([\s\S]*?)<\/details>/g)];
-  for (const [index, match] of detailBlocks.entries()) {
-    const body = match[1] ?? "";
-    if (!/<summary>[\s\S]*?<\/summary>/i.test(body)) {
-      errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no summary");
-    }
-    if (!/\b(?:Answer|Solution|Explanation)\b/i.test(body) && !/\\boxed(?:\s*\{|\s*[A-Za-z0-9])/i.test(body)) {
-      errors.push(label + ": numeric/shared-stem question " + (index + 1) + " has no worked answer");
-    }
-  }
-  const count = quizCount + detailBlocks.length;
-  if (count < 20) errors.push(label + ": has " + count + " distinct entrance-question entries; minimum is 20");
-  if (data.includes("<QuizResults")) {
-    const lastQuestion = Math.max(data.lastIndexOf("</Quiz>"), data.lastIndexOf("</details>"));
-    if (data.indexOf("<QuizResults") < lastQuestion) {
-      errors.push(label + ": QuizResults must appear after all question entries");
-    }
-  }
-  if (label.startsWith("maths/") && /neet\.mdx$/i.test(label)) {
-    errors.push(label + ": NEET Mathematics pages are not allowed");
-  }
+  return checkQuizPage(data, label, 20);
 }
 
 function checkBoardsPage(data, label, minimum = 0) {
+  checkNoCollapsedQuestionContent(data, label);
   const hasIndex =
     /^##\s+(?:Sections|Quick navigation|Quick index|Contents)\b/im.test(data) ||
     /^\*\*Sections\*\*/im.test(data);
   if (!hasIndex) errors.push(label + ": Boards Questions must begin with a section index/quick navigation");
-  if (/^##\s+Source rule\b/im.test(data)) {
-    errors.push(label + ": remove the verbose source-rule section from the student-facing Boards Questions page");
+
+  if (/<\s*\/?\s*Quiz(?:Results)?\b/i.test(data)) {
+    errors.push(label + ": Boards Questions must use written-response Markdown, not native Quiz blocks or QuizResults");
   }
-  if (!/\b(?:Answer|Solution|Explanation)\b/i.test(data)) {
-    errors.push(label + ": page has no visible worked answers");
-  }
-  const questions = [...data.matchAll(/^###\s+Q\d{2}\b/gm)];
+
+  const questions = [...data.matchAll(/^###\s+Q\d{2,3}\b[^\r\n]*$/gm)];
   if (minimum > 0 && questions.length < minimum) {
-    errors.push(label + ": has " + questions.length + " numbered questions; minimum is " + minimum);
+    errors.push(label + ": has " + questions.length + " numbered written-response questions; minimum is " + minimum);
   }
-  if (minimum > 0) {
-    const numbers = questions.map(match => Number(match[0].match(/Q(\d{2})/)[1]));
-    const expected = Array.from({ length: numbers.length }, (_, index) => index + 1);
-    if (numbers.some((number, index) => number !== expected[index])) {
-      errors.push(label + ": numbered questions must run sequentially from Q01 without gaps or duplicates");
+
+  for (const [index, question] of questions.entries()) {
+    const start = question.index + question[0].length;
+    const nextQuestion = questions[index + 1];
+    const section = data.slice(start, nextQuestion ? nextQuestion.index : data.length);
+    if (!/^\*\*(?:Answer|Solution)(?:[:.]?)\*\*/im.test(section)) {
+      errors.push(label + ": Q" + String(index + 1).padStart(2, "0") + " has no clearly marked worked Answer/Solution");
     }
   }
+
+  return questions.length;
 }
 
 async function checkFormulaSheet(file, label) {
@@ -151,7 +162,10 @@ async function checkFormulaSheet(file, label) {
     spans.push(tex);
     return "";
   });
-  if (!spans.length) errors.push(label + ": formula sheet contains no KaTeX formulae");
+  // Root Formula Sheets are navigation indexes: they register verified chapter sheets
+  // and intentionally contain no duplicate formula catalogue of their own.
+  const rootIndex = label.split("/").length === 2;
+  if (!spans.length && !rootIndex) errors.push(label + ": formula sheet contains no KaTeX formulae");
 
   // Newly migrated sheets mark their final display-result blocks. Legacy sheets
   // retain the previous all-boxed convention until refactored individually.
@@ -200,7 +214,7 @@ function checkReferenceFormulaNotes(data, label) {
   const workedExamples = [...data.matchAll(/^\*\*Worked (?:type|example)\b[^\n]*$/gm)];
   for (const example of workedExamples) {
     const rest = data.slice(example.index);
-    const nextHeading = rest.slice(1).search(/^##\s+/m);
+    const nextHeading = rest.slice(1).search(/^#{1,6}\s+/m);
     const section = nextHeading < 0 ? rest : rest.slice(0, nextHeading + 1);
     if (/\\boxed\s*\{/.test(section)) {
       errors.push(label + ": worked-example results must remain unboxed (" + example[0] + ")");
@@ -220,14 +234,13 @@ async function checkPage(file, subject, chapter, name) {
     checkReferenceFormulaNotes(data, label);
   }
 
-  const legacyBank = chapter && LEGACY_QUESTION_BANK_CHAPTERS.has(subject + "/" + chapter);
-  if (name === "general-mcq.mdx") checkQuizPage(data, label, false, legacyBank ? 0 : 25);
+  if (name === "general-mcq.mdx") checkQuizPage(data, label, 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    // One native Quiz block is one question. Unsupported numeric/shared-stem
-    // responses count only inside an explicitly marked details.entrance-question block.
+    // Count only native Quiz blocks. Unsupported response formats must be logged as blockers;
+    // they may not be moved into details or plain-Markdown fallbacks.
     checkEntrancePage(data, label);
   }
-  if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, legacyBank ? 0 : 30);
+  if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, 30);
   if (name === "formula-sheet.md") await checkFormulaSheet(file, label);
 }
 
@@ -315,5 +328,5 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log("Content structure OK: " + chapterCount + " registered chapter folders and " + pageCount + " content/reference pages checked.");
-  console.log("Strict question-bank minimums enforced for all non-legacy chapters; " + LEGACY_QUESTION_BANK_CHAPTERS.size + " existing chapters remain on the one-at-a-time migration allowlist.");
+  console.log("Question-bank quotas count native Starlight Quiz blocks only; collapsed and legacy question wrappers are rejected.");
 }

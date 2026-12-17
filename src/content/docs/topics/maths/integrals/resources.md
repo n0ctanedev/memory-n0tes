@@ -20,7 +20,7 @@ The CHSE Board bank uses independently worded, syllabus-mapped questions and doe
 
 ## JEE Main — 23 distinct question entries
 
-The Main bank contains **23 distinct paper questions** and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
+The Main bank contains **23 distinct paper questions**, all represented by native Quiz blocks, and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
 
 | Paper identity | Source / verification record |
 |---|---|
@@ -53,7 +53,7 @@ NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/document
 
 ## JEE Advanced — 39 distinct question stems
 
-The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**. Shared stems with multiple subparts count once. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
+The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**, all represented by native Quiz blocks. Shared stems with multiple subparts count once. Choice, numerical and matching response types are preserved; no sample-paper or original-practice fillers are used. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
 
 | Official paper | Integral Calculus questions included |
 |---|---|
@@ -62,7 +62,7 @@ The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stem
 | [2025 Paper 2](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) | Q16 — reciprocal symmetry; Q46 — exponential derivative integral; Q55 — trigonometric definite integrals; Q56 — integral bounds from derivative inequalities. |
 | [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Q57 — definite integral of a second derivative; [Q57 scan and worked solution](https://cms.careerpoint.ac.in/pdf/que_1733399586.pdf#page=42). Q41 and Q47 from this paper are classified in the AOD bank because they test accumulated-area differentiability and integral-defined monotonicity/symmetry. |
 | [2024 Paper 2](https://jeeadv.ac.in/past_qps/2024_2_English.pdf) | Q13 — piecewise function and integral zero count; Q16–Q17 — shared weighted-integral stem; Q42 — cosecant-power substitution; Q44 — integral-defined function and FTC. |
-| [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit of a sum as a definite integral; [question-level record and answer B/D](https://www.molsynapse.com/maths/jee-advanced/definite-integration/q/adv-math-definite-integration-018/). |
+| [2013 Paper 2](https://jeeadv.ac.in/past_qps/2013_2.pdf) | Limit of a sum as a definite integral (single-correct; option B, $a=7$). The algebraic root $a=-17/2$ is inadmissible because the Riemann-sum argument requires $a>-1$. [Question and worked record](https://www.toppwise.com/question/y-e159519f07fc). |
 | [2022 Paper 1](https://jeeadv.ac.in/past_qps/2022_1_English.pdf) | Q9 — parameter in a definite-integral equation. |
 | [2022 Paper 2](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) | Q3 — inverse-function integral identity; Q18 — Riemann sum. |
 | [2021 Paper 2](https://jeeadv.ac.in/past_qps/2021_2_English.pdf) | Q3 — integral constraints and limits; Q11–Q12 — shared weighted-integral stem; Q19 — greatest-integer integral. |
@@ -76,26 +76,35 @@ The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stem
 | [2017 Paper 2](https://jeeadv.ac.in/archive.html) | Q50 — bounds for a sum of definite integrals; [parallel paper scan](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_278.pdf#page=26). |
 | [2016 Paper 1](https://jeeadv.ac.in/past_qps/2016_1.pdf) | Q52 — number of solutions of an integral equation. |
 | [2016 Paper 2](https://jeeadv.ac.in/past_qps/2016_2.pdf) | Q40 — symmetric-limit exponential-denominator integral. |
-| [2015 Paper 1](https://jeeadv.ac.in/past_qps/2015_1.pdf) | Q47 — Leibniz rule and a variable-limit integral; area-function condition is explicitly marked cross-topic. |
+| [2015 Paper 1](https://jeeadv.ac.in/past_qps/2015_1.pdf) | Q48 — Leibniz rule and a variable-limit integral; area-function condition is explicitly marked cross-topic (integer response). |
 | [2015 Paper 2](https://jeeadv.ac.in/past_qps/2015_2.pdf) | Q16 — periodic integral ratio; Q46, Q55 and Q56 as above. |
 
 | [2014 Paper 2](https://jeeadv.ac.in/past_qps/2014_2.pdf) | Q42 and Q44. |
 
 | [2012 Paper 1](https://jeeadv.ac.in/past_qps/2012_1.pdf) | Q48 — indefinite integral. |
-| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q54 — integral-defined function with extrema (classified in AOD); Q55 — symmetric definite integral. |
-| [2011 Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf) | Definite-integral reflection after $t=x^2$; no official question number is asserted. |
+| [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q46 — symmetric definite integral; Q54 — integral-defined function with extrema (classified in AOD). |
+| [2011 Paper 1](https://jeeadv.ac.in/past_qps/2011_1.pdf) | Q49 — definite-integral reflection after $t=x^2$ (single-correct MCQ). |
 | [2010 Paper 1](https://jeeadv.ac.in/past_qps/2010_1.pdf) | Q41 — rational definite integral. |
-| [2008 Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf) | Riemann-sum bounds; [question and worked solution](https://www.molsynapse.com/maths/jee-advanced/definite-integration/limit-of-a-sum-as-a-definite-integral/). |
+| [2008 Paper 1](https://jeeadv.ac.in/past_qps/2008_1.pdf) | Q19 — implicit odd-function argument and the Fundamental Theorem of Calculus (single-correct MCQ); the separate Riemann-sum bounds stem remains listed in the bank. |
 | [2007 Paper 1](https://jeeadv.ac.in/past_qps/2007_1.pdf) | Q57 — periodicity of an antiderivative; Q66 — matching definite integrals. |
 | [2007 Paper 2](https://jeeadv.ac.in/past_qps/2007_2.pdf) | Q52 — repeated composition followed by integration. |
 
 The question-by-question [Integral Calculus index](https://test.shiwamsclass.com/past-papers/jee-advanced/mathematics/integrals) and the [Definite Integration index](https://www.molsynapse.com/maths/jee-advanced/definite-integration/) were used to discover additional years and sessions. Each retained problem was checked for chapter fit and solution; items belonging to Area Under Curves, AOD or general Limits/Continuity were not copied into this bank. The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) remains the source of truth for original paper identity and question format.
 
-## Approved Hindi / English revision videos
+## Revision-video audit — 14 December 2026
 
-- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min. Compact recap for students who have already studied the chapter.
-- [Science & Fun Education — Integration One Shot, Ushank Sir](https://www.youtube.com/watch?v=yY2oUKVAkdY) — approximately 6 h 6 min. NCERT-oriented full-chapter session.
-- [PW JEE English — Indefinite Integration one-shot, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) — approximately 2 h 17 min, English medium; covers indefinite integration only.
-- [JEE Wallah (official PW) — Indefinite Integration one-shot, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) — approximately 6 h 12 min; covers indefinite integration and JEE PYQs, not the full definite-integral portion.
+**Required — Quick Revision (under 30 min)**
 
-Only approved PW, Next Toppers and Science & Fun channels are included. Use the CHSE scope on the chapter overview as the authority for Board coverage.
+- [Next Toppers — Integration Class 12 rapid revision, Kuldeep Sir](https://www.youtube.com/watch?v=X8me54lYhkU) — approximately 25 min; compact full-chapter recap for students who have already studied the chapter. Publication date not listed. Used in the overview's Quick Revision slot.
+
+**Required — Chapter One-Shot (60–90 min)**
+
+- **Not yet sourced.** The approved full-chapter candidates checked do not meet the required runtime. [Science & Fun Education's full-chapter session](https://www.youtube.com/watch?v=yY2oUKVAkdY) is approximately 6 h 6 min, so it is not suitable for the 60–90-minute slot. A combined multi-chapter recap was also excluded because it does not teach only the Integrals chapter.
+
+**Optional — Focused Revision (15–20 min)**
+
+- No suitable 15–20-minute Integrals-specific subtopic recap was verified. [PW JEE English — Indefinite Integration, Deependra Sir](https://www.youtube.com/watch?v=JFJARssp298) is approximately 2 h 17 min and covers only indefinite integration, so it does not qualify for this slot.
+
+**Optional — Extended Chapter One-Shot (120–150 min)**
+
+- No suitable full-chapter session in the 120–150-minute range was verified. [JEE Wallah — Indefinite Integration, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) is approximately 6 h 12 min and does not cover the complete definite-integral portion.

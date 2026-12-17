@@ -1,53 +1,65 @@
 ---
 title: "Solutions — JEE Advanced"
-description: "JEE Advanced PYQ records with source provenance and syllabus-aligned original practice"
+description: "Twenty-eight sourced JEE Advanced and legacy IIT-JEE Solutions questions, with explicit provenance and adapted-response labels."
 sidebar:
   label: "JEE Advanced"
   order: 6
 ---
 
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import vapourPressureDeviationsSvg from './assets/vapour-pressure-deviations.svg?raw';
-
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Solutions — JEE Advanced
 
-**Scope note:** The official JEE Advanced 2027 syllabus page has not yet published the updated chemistry syllabus. This bank uses the latest complete published syllabus (2026) provisionally; recheck coverage when the 2027 syllabus is released. Henry’s law is included because it appears in the 2026 Solutions unit.
+**Syllabus boundary:** The latest complete published official syllabus used in this audit is JEE Advanced 2026. Its Solutions unit explicitly includes Henry's law, Raoult's law, ideal solutions, all four colligative properties and the van't Hoff factor. Concentration expressions are also listed under General Topics. Surface Chemistry is a separate unit; adsorption and colloid questions are therefore not included here. Recheck the 2027 syllabus when the official brochure is released.
 
-## Verified previous-year questions
+**Bank result:** 28 distinct sourced records — **17 official-paper-verified JEE Advanced PYQs**, **3 third-party JEE Advanced paper records**, and **8 legacy IIT-JEE records** from before the JEE Advanced name was introduced in 2013. No sample-paper fillers or original-practice questions are used. Every record has a worked explanation and source tier. Exact-match numeric inputs that normalise an official accepted range are explicitly labelled as adaptations.
 
-<Quiz id="chem-solutions-adv-pyq-2025-p2-q13" title="JEE Advanced 2025 · Paper 2 · Q13" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · Paper 2 answer cross-checked.**
+## Official-paper-verified JEE Advanced PYQs
 
-At 300 K, a dilute macromolecule solution has a hydrostatic solution-column height of 2.00 cm and density $1.00\ \mathrm{g\,cm^{-3}}$. Its mass concentration is $2.00\ \mathrm{g\,dm^{-3}}$. Given $R=8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$ and $g=10\ \mathrm{m\,s^{-2}}$, the molar mass is $X\times10^4\ \mathrm{g\,mol^{-1}}$. Find $X$ to two decimal places.
+<Quiz id="chem-solutions-adv-pyq-2026-p2-q12" title="JEE Advanced 2026 · Paper 2 · Q12" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
+
+**Answer-format normalisation:** exact solvent mass is retained and the result is entered to two decimal places; the official numerical key accepts 31.60–33.33.
+
+In solvent S, a non-volatile compound B partially dissociates as $B\rightleftharpoons2C+2D$. The molar mass of B is ten times that of S. For pure S, $T_b=400$ K and $\Delta H_{\mathrm{vap}}=10R$ J mol⁻¹. A solution initially containing 0.25% B by mass boils at 408 K. Find the mole percentage of B dissociated, to two decimal places.
 
 Enter the numerical value.
 
-[[2.49]]
+[[33.17]]
 
 ---
 
-The osmotic pressure is the hydrostatic pressure: $\Pi=\rho gh=1000(10)(0.020)=200$ Pa. The mass concentration $2.00\ \mathrm{g\,dm^{-3}}$ equals $2.00\ \mathrm{kg\,m^{-3}}$. From $\Pi=cRT/M$, $M=cRT/\Pi=2(8.3)(300)/200=24.9$ kg mol⁻¹ $=2.49\times10^4$ g mol⁻¹. [Paper 2 solutions locator](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/chemistry-Answers-and-Solutions_JEE-Advanced-2025_Paper-2.pdf#page=9).
+For solvent molar mass $M_S$ in g mol⁻¹, $K_b=RT_b^2M_S/(1000\Delta H_{\mathrm{vap}})=16M_S$. In 100 g solution, there are 0.25 g B and 99.75 g solvent. Since $M_B=10M_S$, $m=0.25/(10M_S\times0.09975)=0.25063/M_S$. Thus $8=\Delta T_b=iK_bm=4.010\,i$, so $i\approx1.995$. One B produces four particles, hence $i=1+3\alpha$ and $\alpha\approx0.3317=33.17\%$. The official accepted interval is 31.60–33.33; this exact-match field uses the two-decimal recomputation.
+
+[Source record](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
 </Quiz>
 
+<Quiz id="chem-solutions-adv-pyq-2026-p2-q15" title="JEE Advanced 2026 · Paper 2 · Q15" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-<details class="entrance-question">
-<summary>JEE Advanced 2026 · Paper 2 · Q15 · shared stem with Q16 below</summary>
+**Answer-format normalisation:** the official key accepts 1991–2053; the calculated central value is rounded to the nearest integer.
 
-**PYQ · third-party paper record; answer independently recomputed.**
+Two volatile liquids A and B form an ideal solution. A 5 molal solution of B in A has total vapour pressure 100 mm Hg at 300 K. Pure A has vapour pressure 105 mm Hg. The molar masses of A and B are 50 and 57 g mol⁻¹, respectively; liquid B has density 0.5 g mL⁻¹. Use $R=0.08$ L atm K⁻¹ mol⁻¹ and $1$ atm $=760$ mm Hg.
 
-Use the shared stem in Q16 immediately below: two volatile liquids A and B form an ideal solution. A 5 molal solution of B in A has total vapour pressure 100 mm Hg at 300 K. Pure A has vapour pressure 105 mm Hg; molar masses are 50 and 57 g mol⁻¹ for A and B; density of liquid B is 0.5 g mL⁻¹. Find the ratio of the molar volume of pure B in the vapour phase to its molar volume in the liquid phase.
+Find the ratio of the molar volume of pure B in the vapour phase to its molar volume in the liquid phase, to the nearest integer.
 
-**Answer: 2000**
+Enter the numerical value.
 
-Five moles of B are dissolved in 1000 g A, i.e. 20 mol A. Thus $x_A=0.8$ and $x_B=0.2$. From $100=105(0.8)+0.2p_B^\circ$, $p_B^\circ=80$ mm Hg. The liquid molar volume is $57/0.5=114$ mL mol⁻¹. The vapour molar volume is $RT/p_B^\circ=(0.08)(300)/(80/760)=228$ L mol⁻¹. Ratio $=228/0.114=2000$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/).
-</details>
+[[2000]]
+
+---
+
+Five moles of B are dissolved in 1000 g A, so $n_A=1000/50=20$ mol and $x_A=0.8$, $x_B=0.2$. From $100=105(0.8)+0.2p_B^\circ$, $p_B^\circ=80$ mm Hg. The liquid molar volume is $57/0.5=114$ mL mol⁻¹ $=0.114$ L mol⁻¹. The vapour molar volume is $RT/p_B^\circ=0.08(300)/(80/760)=228$ L mol⁻¹. The ratio is $228/0.114=\boxed{2000}$.
+
+[Source record](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
+</Quiz>
 
 <Quiz id="chem-solutions-adv-pyq-2026-p2-q16" title="JEE Advanced 2026 · Paper 2 · Q16" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · official paper solution.**
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-Two volatile liquids A and B form an ideal solution. A 5 molal solution of B in A has total vapour pressure 100 mm Hg at 300 K. Pure A has vapour pressure 105 mm Hg. The molar mass of A is 50 g mol⁻¹. Assuming ideal vapour behaviour, find the mole fraction of B in the vapour phase.
+Two volatile liquids A and B form an ideal solution. A 5 molal solution of B in A has total vapour pressure 100 mm Hg at 300 K. Pure A has vapour pressure 105 mm Hg. The molar masses of A and B are 50 and 57 g mol⁻¹, respectively; liquid B has density 0.5 g mL⁻¹. Use $R=0.08$ L atm K⁻¹ mol⁻¹ and $1$ atm $=760$ mm Hg.
+
+Find the mole fraction of B in the vapour phase in equilibrium with the liquid solution.
 
 Enter the numerical value.
 
@@ -55,385 +67,451 @@ Enter the numerical value.
 
 ---
 
-5 mol B are dissolved in 1000 g A, i.e. 20 mol A. Thus $x_A=20/25=0.8$ and $p_A=105(0.8)=84$ mm Hg. Then $p_B=100-84=16$ mm Hg, so $y_B=p_B/P=16/100=0.16$. [Official paper solution](https://www.jeeadv.ac.in/documents/p2_solutions_final.pdf#page=50).
+The liquid mole fractions are $x_A=20/25=0.8$ and $x_B=0.2$. Raoult's law gives $p_A=105(0.8)=84$ mm Hg, so $p_B=100-84=16$ mm Hg. By Dalton's law, $y_B=p_B/P=16/100=\boxed{0.16}$.
+
+[Source record](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
 </Quiz>
 
+<Quiz id="chem-solutions-adv-pyq-2025-p2-q13" title="JEE Advanced 2025 · Paper 2 · Q13" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-<details class="entrance-question">
-<summary>JEE Advanced 2026 · Paper 2 · Q12 · dissociation numerical response</summary>
+**Answer-format normalisation:** the official key accepts 2.40–2.55; the bank enters the recomputed value to two decimal places.
 
-**PYQ · third-party paper record; answer independently recomputed.**
+At 300 K, an ideal dilute solution of a macromolecule supports a liquid column 2.00 cm high. The solution density is $1.00$ g cm⁻³ and its macromolecule concentration is $2.00$ g dm⁻³. Given $R=8.3$ J K⁻¹ mol⁻¹ and $g=10$ m s⁻², its molar mass is $X\times10^4$ g mol⁻¹. Find $X$ to two decimal places.
 
-In solvent S, non-volatile compound B partially dissociates as $B\rightleftharpoons2C+2D$. All three species are non-volatile. The molar mass of B is ten times that of S. The normal boiling point and enthalpy of vaporisation of S are 400 K and $10R$ J mol⁻¹, respectively. A solution initially containing 0.25% B by mass boils at 408 K at 1 bar. Find the mole percentage of B dissociated.
+Enter the numerical value.
 
-**Answer: 33.33%**
-
-For the solvent, $K_b=RT_b^2M_S/\Delta H_{vap}=16M_S$ in the compatible molality units. The dilute solution has $m\approx0.25/M_S$ mol kg⁻¹, so $\Delta T_b=8=4i$ and $i=2$. Since one B forms four particles, $i=1+3\alpha$, giving $\alpha=1/3=33.33\%$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2024 · Paper 2 · boiling-point elevation ratio</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
-
-Vessel 1 contains $w_2$ g of non-volatile solute X in $w_1$ g water. Vessel 2 contains the same masses of non-volatile solute Y in water. The molar mass of X is 80% of that of Y, and the van’t Hoff factor of X is 1.2 times that of Y. Find the boiling-point elevation of vessel 1 as a percentage of that of vessel 2.
-
-**Answer: 150**
-
-Since $\Delta T_b\propto i/M$ for equal solute and solvent masses, $\Delta T_{b,1}/\Delta T_{b,2}=1.2/(0.8)=1.5$. Thus vessel 1 has 150% of the elevation in vessel 2. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2023 · Paper 2 · Q12 · osmotic-pressure numerical response</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
-
-A 50 mL urea solution has molality 0.2 mol kg⁻¹ and density 1.012 g mL⁻¹. It is mixed with 250 mL of a second solution containing 0.06 g urea. Find the osmotic pressure of the mixture in Torr at 300 K. Take $M_{\mathrm{urea}}=60$ g mol⁻¹ and $R=62$ L Torr K⁻¹ mol⁻¹.
-
-**Answer: 682 Torr**
-
-The first solution has mass 50.6 g. If it contains $n$ mol urea, its solvent mass is $0.0506-0.060n$ kg and $n=0.2(0.0506-0.060n)$, giving $n=0.010$ mol. The second contains $0.001$ mol. Assuming additive volumes, $C=0.011/0.300=0.03667$ mol L⁻¹. Hence $\Pi=CRT=0.03667(62)(300)=682$ Torr. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2022 · Paper 2 · Q2 · van’t Hoff factor numerical response</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
-
-A 0.1 mol salt is dissolved in 1.8 kg water at 35 °C. It is 90% dissociated. The vapour pressure of the solution is 59.724 mm Hg while that of pure water is 60 mm Hg. Find the number of ions produced per formula unit on dissociation.
-
-**Answer: 5**
-
-The solvent contains $1800/18=100$ mol water. The relative lowering is $(60-59.724)/60=0.0046$. Thus $i\approx100(60/59.724-1)/0.1=4.62$. With $i=1+\alpha(v-1)$ and $\alpha=0.90$, $v\approx1+(4.62-1)/0.90\approx5$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/).
-</details>
-
-
-<details class="entrance-question">
-<summary>JEE Advanced 2021 · Paper 1 · shared colligative-properties stem</summary>
-
-**PYQ · third-party paper record; both numerical subparts independently recomputed.**
-
-Solution A is 0.1 molal AgNO₃. An equal volume of 0.1 molal BaCl₂ is added to A to obtain solution B. Assume equal solution densities, complete dissociation, $K_b=0.5$ K kg mol⁻¹ and pure-water boiling point 100 °C. Find (i) the boiling point $x$ of A, and (ii) the absolute difference in boiling points of A and B, $y×10^{-2}$ °C.
-
-**Answers: $x=100.1$ °C; $|y|=2.5$**
-
-For A, AgNO₃ gives $i=2$, so $ΔT_b=2(0.5)(0.1)=0.1$ K. On mixing equal volumes (1 kg water each), 0.1 mol AgNO₃ reacts with 0.05 mol BaCl₂ to precipitate 0.1 mol AgCl. The remaining solution contains 0.05 mol Ba(NO₃)₂ and 0.05 mol BaCl₂ in 2 kg water; each contributes three particles at 0.025 m. Thus $ΔT_{b,B}=0.5[3(0.025)+3(0.025)]=0.075$ K. The difference is 0.025 K, so $|y|=2.5$. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2019 · Paper 1 · freezing-point depression numerical response</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
-
-Dissolving 0.5 g of a non-volatile, non-ionising solute in 39 g benzene decreases the vapour pressure from 650 to 640 mm Hg. Given $M_{benzene}=78$ g mol⁻¹ and $K_f=5.12$ K kg mol⁻¹, find the freezing-point depression.
-
-**Answer: 1.0256 K**
-
-From Raoult’s law, $Δp/p=n_2/n_1=10/640$. With $n_1=39/78=0.5$ mol, $n_2=0.5(10/640)=0.0078125$ mol, giving solute molar mass $0.5/0.0078125=64$ g mol⁻¹. Its molality is $(0.5/64)/0.039=0.2003$ mol kg⁻¹, so $ΔT_f=5.12(0.2003)=1.0256$ K. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2012 · Paper 2 · vapour-pressure numerical response</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
-
-A dilute solution contains 2.5 g of a non-volatile, non-electrolyte solute in 100 g water. Its boiling point is elevated by 2 °C at 1 atm. Given $K_b=0.76$ K kg mol⁻¹, estimate the solution vapour pressure at the boiling point in mm Hg.
-
-**Answer: 724 mm Hg**
-
-The molality is $m=2/0.76=2.632$ mol kg⁻¹; therefore 100 g water contains 0.2632 mol solute. The solvent amount is $100/18=5.556$ mol. In the dilute approximation, relative lowering $≈n_2/n_1=0.2632/5.556=0.0474$. Hence $p≈760(1-0.0474)=724$ mm Hg. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/).
-</details>
-
-<details class="entrance-question">
-<summary>JEE Advanced 2020 · Paper 2 · ideal-solution vapour pressure numerical response</summary>
-
-**PYQ · third-party paper record; answer independently recomputed.**
-
-Two ideal solutions of liquids A and B have $x_A=0.25$ and 0.50, with total vapour pressures 0.30 and 0.40 bar, respectively. Find the vapour pressure of pure liquid B at the same temperature.
-
-**Answer: 0.20 bar**
-
-From Raoult’s law, $0.30=0.25p_A°+0.75p_B°$ and $0.40=0.50p_A°+0.50p_B°$. The second gives $p_A°+p_B°=0.80$; the first gives $p_A°+3p_B°=1.20$. Subtracting yields $2p_B°=0.40$, so $p_B°=0.20$ bar. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/solutions/raoult-law-and-vapour-pressure/).
-</details>
-
-## Original practice — not PYQs
-
-<Quiz id="chem-solutions-adv-practice-01" title="Ideal solution and thermodynamic conditions" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Select **all** statements that are consistent with an ideal binary solution.
-
-- [x] It obeys Raoult’s law over the whole composition range.
-- [x] Its enthalpy of mixing is zero.
-- [x] Its volume change on mixing is zero.
-- [ ] A–B attractions are much stronger than both A–A and B–B attractions.
+[[2.49]]
 
 ---
 
-An ideal solution obeys Raoult’s law throughout and has $\Delta_{\mathrm{mix}}H=0$ and $\Delta_{\mathrm{mix}}V=0$. Unlike interactions are comparable to like interactions, not much stronger.
+At equilibrium, osmotic pressure equals hydrostatic pressure: $\Pi=\rho gh=1000(10)(0.020)=200$ Pa. The mass concentration $2.00$ g dm⁻³ equals $2.00$ kg m⁻³. From $\Pi=cRT/M$, $M=cRT/\Pi=2(8.3)(300)/200=24.9$ kg mol⁻¹ $=2.49\times10^4$ g mol⁻¹. Hence $X=\boxed{2.49}$.
+
+[Source record](https://jeeadv.ac.in/documents/p2_solutions.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-02" title="Binary vapour pressure calculation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2024-p2-q9" title="JEE Advanced 2024 · Paper 2 · Q9" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-An ideal solution has $x_A=0.65$, $p_A^\circ=120$ mm Hg and $p_B^\circ=60$ mm Hg. Calculate its total vapour pressure.
+Two vessels contain equal masses of water and equal masses of non-volatile solutes X and Y, respectively. The molar mass of X is 80% of the molar mass of Y, while the van't Hoff factor of X is 1.2 times that of Y. Find the boiling-point elevation of vessel 1 (X) as a percentage of vessel 2 (Y).
 
-- [ ] 85 mm Hg
-- [ ] 96 mm Hg
-- [x] 99 mm Hg
-- [ ] 105 mm Hg
+Enter the numerical value.
+
+[[150]]
 
 ---
 
-$P=0.65(120)+0.35(60)=78+21=99$ mm Hg. None of the listed choices matches; use this item as an error-check.
+For equal solute and solvent masses, $\Delta T_b\propto i/M$. Therefore $\Delta T_{b,1}/\Delta T_{b,2}=(1.2i_Y/0.8M_Y)/(i_Y/M_Y)=1.5$. The required percentage is $\boxed{150}$.
+
+[Source record](https://jeeadv.ac.in/archive.html)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-03" title="Vapour-phase composition" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2023-p2-q12" title="JEE Advanced 2023 · Paper 2 · Q12" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-For an ideal solution, $x_B=0.40$, $p_A^\circ=120$ kPa and $p_B^\circ=60$ kPa. What is $y_B$?
+At 300 K, 50 mL of 0.2 molal urea solution (density 1.012 g mL⁻¹) is mixed with 250 mL of a second solution containing 0.06 g urea. Assume no volume change. Given $M(\mathrm{urea})=60$ g mol⁻¹ and $R=62$ L torr K⁻¹ mol⁻¹, find the final osmotic pressure in torr.
 
-- [ ] 0.15
-- [ ] 0.20
-- [x] 0.25
-- [ ] 0.40
+Enter the numerical value.
+
+[[682]]
 
 ---
 
-$p_B=0.40(60)=24$ kPa; $p_A=0.60(120)=72$ kPa. Thus $P=96$ kPa and $y_B=24/96=0.25$.
+A 0.2 molal solution contains 0.2 mol urea per 1000 g solvent, so 1012 g solution occupies 1000 mL. The first 50 mL therefore contains 0.01 mol urea. The second solution contributes $0.06/60=0.001$ mol. Total moles are 0.011 mol in 0.300 L, giving $C=0.03667$ mol L⁻¹. Thus $\Pi=CRT=0.03667(62)(300)=\boxed{682}$ torr.
+
+[Source record](https://jeeadv.ac.in/archive.html)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-04" title="Read a non-ideal vapour-pressure plot" autoNumber={true} autoSubmit={true}>
-**Original practice · graph interpretation.**
+<Quiz id="chem-solutions-adv-pyq-2022-p2-q2" title="JEE Advanced 2022 · Paper 2 · Q2" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-<ThemeSvg svg={vapourPressureDeviationsSvg} />
+An ionic salt (0.1 mol) is dissolved in 1.8 kg water at 35 °C. It is 90% dissociated. The vapour pressure of the solution is 59.724 mm Hg, while pure water has vapour pressure 60.000 mm Hg. Find the number of ions produced per formula unit.
 
-Which interpretations of the plotted curves are correct? Select all that apply.
+Enter the numerical value.
 
-- [x] The curve above the ideal line represents positive deviation.
-- [x] The curve below the ideal line represents negative deviation.
-- [ ] Positive deviation corresponds to stronger A–B attractions.
-- [x] Negative deviation corresponds to a lower-than-ideal total vapour pressure.
+[[5]]
 
 ---
 
-Positive deviation gives a total pressure above the Raoult’s-law line because unlike interactions are weaker. Negative deviation lies below the ideal line and generally reflects stronger A–B interactions.
+The relative lowering is $(60.000-59.724)/60.000=0.0046$. There are $1800/18=100$ mol water. For a dilute solution, $\Delta p/p^\circ\approx i(0.1)/(100)$, so $i\approx4.6$. For dissociation into $n$ ions, $i=1+\alpha(n-1)=1+0.9(n-1)$. Hence $n=\boxed{5}$.
+
+[Source record](https://jeeadv.ac.in/archive.html)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-05" title="Henry’s law calculation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2021-p1-q9" title="JEE Advanced 2021 · Paper 1 · Q9" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-At a fixed temperature, a gas has $K_H=250$ bar. If its partial pressure is 5.0 bar, find its mole fraction in the liquid solution.
+**Answer-format normalisation:** the official accepted interval is 100.09–100.11; enter the value to one decimal place.
 
-- [ ] 0.002
-- [ ] 0.010
-- [x] 0.020
-- [ ] 0.050
+A 0.1 molal aqueous AgNO₃ solution has boiling point $x$ °C. Assume complete dissociation, $K_b=0.5$ K kg mol⁻¹ and pure-water boiling point 100 °C. Find $x$ to one decimal place.
+
+Enter the numerical value.
+
+[[100.1]]
 
 ---
 
-Henry’s law gives $p=K_Hx$, so $x=p/K_H=5/250=0.020$.
+AgNO₃ produces two ions, so $i=2$. The elevation is $\Delta T_b=iK_bm=2(0.5)(0.1)=0.1$ K. Therefore $x=100+0.1=\boxed{100.1}$ °C.
+
+[Source record](https://jeeadv.ac.in/past_qps/2021_1_English.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-06" title="Compare gas solubilities" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2021-p1-q10" title="JEE Advanced 2021 · Paper 1 · Q10" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-At the same temperature and gas partial pressure, gas A has $K_H=20$ bar and gas B has $K_H=100$ bar. Which statement is correct?
+**Answer-format normalisation:** the official accepted interval is 2.49–2.51; enter the value to one decimal place.
 
-- [ ] Gas B is five times more soluble.
-- [x] Gas A is five times more soluble.
-- [ ] Both have equal solubility.
-- [ ] Solubility cannot be compared without molar mass.
+Use the shared AgNO₃/BaCl₂ mixing setup from Q9: equal volumes of 0.1 molal AgNO₃ solution and 0.1 molal BaCl₂ solution are mixed. Assume equal solution densities (water density), complete salt dissociation and $K_b=0.5$ K kg mol⁻¹. The difference in boiling points is $y\times10^{-2}$ °C. Find $|y|$ to one decimal place.
+
+Enter the numerical value.
+
+[[2.5]]
 
 ---
 
-At fixed pressure, $x=p/K_H$. Hence $x_A/x_B=K_{H,B}/K_{H,A}=100/20=5$; gas A is five times more soluble.
+Initially, AgNO₃ gives $i=2$, so $\Delta T_{b,A}=2(0.5)(0.1)=0.1$ K. On mixing equal volumes, $0.1$ mol AgNO₃ reacts with $0.05$ mol BaCl₂ to form $0.05$ mol Ba(NO₃)₂ and leave $0.05$ mol BaCl₂ in 2 kg water. Each salt is 0.025 molal and gives three ions. Thus $\Delta T_{b,B}=0.5[3(0.025)+3(0.025)]=0.075$ K. The difference is $0.025=2.5\times10^{-2}$ °C, so $|y|=\boxed{2.5}$.
+
+[Source record](https://jeeadv.ac.in/past_qps/2021_1_English.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-07" title="Temperature effect on Henry’s constant" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2020-p2-q14" title="JEE Advanced 2020 · Paper 2 · Q14" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-For a gas–water system, $K_H$ increases with temperature. At fixed gas partial pressure, what happens to the dissolved mole fraction as temperature rises?
+**Answer-format normalisation:** the official numerical range is 0.19–0.21; enter the value to one decimal place.
 
-- [ ] It increases proportionally.
-- [x] It decreases.
-- [ ] It remains constant.
-- [ ] It first becomes negative.
+Two liquids A and B form an ideal solution at 25 °C. The total vapour pressures of solutions with $x_A=0.25$ and $x_A=0.50$ are 0.3 and 0.4 bar, respectively. Find the vapour pressure of pure liquid B to one decimal place.
+
+Enter the numerical value.
+
+[[0.2]]
 
 ---
 
-From $x=p/K_H$, increasing $K_H$ at fixed pressure decreases the dissolved mole fraction.
+Raoult's law gives $0.3=0.25p_A^\circ+0.75p_B^\circ$ and $0.4=0.5p_A^\circ+0.5p_B^\circ$. The second equation gives $p_A^\circ+p_B^\circ=0.8$; the first gives $p_A^\circ+3p_B^\circ=1.2$. Subtracting, $2p_B^\circ=0.4$, so $p_B^\circ=\boxed{0.2}$ bar.
+
+[Source record](https://jeeadv.ac.in/past_qps/2020_2_English.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-08" title="Molar mass from relative lowering" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2018-p1-q12" title="JEE Advanced 2018 · Paper 1 · Q12" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-A dilute solution is prepared from 1.0 g non-volatile solute and 50 g solvent of molar mass 60 g mol⁻¹. If the relative lowering of vapour pressure is 0.020, estimate the solute molar mass.
+Liquids A and B form an ideal solution. An equimolar solution has total vapour pressure 45 Torr. A second solution has total vapour pressure 22.5 Torr. If pure A has vapour pressure 20 Torr, find $x_A/x_B$ in the second solution.
 
-- [ ] 30 g mol⁻¹
-- [x] 60 g mol⁻¹
-- [ ] 120 g mol⁻¹
-- [ ] 240 g mol⁻¹
+Enter the numerical value.
+
+[[19]]
 
 ---
 
-For a dilute solution, $\Delta p/p^\circ\approx w_2M_1/(M_2w_1)$. Thus $M_2\approx(1)(60)/(0.020)(50)=60$ g mol⁻¹. This gives 60 g mol⁻¹; select the second option.
+For the equimolar solution, $45=0.5(p_A^\circ+p_B^\circ)$, so $p_A^\circ+p_B^\circ=90$ and $p_B^\circ=70$ Torr. For the second solution, $22.5=20x_A+70(1-x_A)$, giving $x_A=0.95$ and $x_B=0.05$. Hence $x_A/x_B=\boxed{19}$.
+
+[Source record](https://jeeadv.ac.in/past_qps/2018_1.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-09" title="Molar mass from boiling-point elevation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2018-p1-q14" title="JEE Advanced 2018 · Paper 1 · Q14" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-A 0.50 g solute is dissolved in 100 g solvent. The elevation in boiling point is 0.10 K and $K_b=0.50\ \mathrm{K\,kg\,mol^{-1}}$. Find the molar mass.
+**Graph adaptation:** the boiling-point differences read from the original plot are stated explicitly; the exact-match answer is rounded to two decimal places (official accepted interval 0.04–0.06).
 
-- [ ] 12.5 g mol⁻¹
-- [x] 25 g mol⁻¹
-- [ ] 50 g mol⁻¹
-- [ ] 100 g mol⁻¹
+A pressure–temperature plot compares pure solvents X and Y with their isomolal NaCl solutions. The plot shows boiling-point elevations of 2 K in X and 1 K in Y. Adding equal moles of a non-volatile solute S to equal solvent masses makes the elevation in X three times that in Y. S dimerises; its degree of dimerisation in Y is 0.7. Find the degree of dimerisation in X to two decimal places.
+
+Enter the numerical value.
+
+[[0.05]]
 
 ---
 
-$M_2=1000K_bw_2/(\Delta T_bw_1)=1000(0.50)(0.50)/(0.10)(100)=25$ g mol⁻¹.
+The NaCl comparison gives $K_b(X)/K_b(Y)=2$. For dimerisation, $i=1-\alpha/2$. With equal molalities, $2(1-\alpha_X/2)=3(1-0.7/2)=1.95$. Therefore $1-\alpha_X/2=0.975$ and $\alpha_X=\boxed{0.05}$.
+
+[Source record](https://jeeadv.ac.in/past_qps/2018_1.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-10" title="Molar mass from freezing-point depression" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2017-p1-q20" title="JEE Advanced 2017 · Paper 1 · Q20" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-A 0.50 g non-electrolyte is dissolved in 50 g water. The freezing point falls by 0.186 K. Take $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$. Find the solute molar mass.
+For a binary solution of liquids L and M, the graph of partial vapour pressure $p_L$ against $x_M$ starts at zero when $x_M=1$ and ends at point Z when $x_M=0$. The plotted curve lies above the straight Raoult-law line and meets that line as $x_L\to1$. Which statements are correct?
 
-- [ ] 50 g mol⁻¹
-- [ ] 75 g mol⁻¹
-- [x] 100 g mol⁻¹
-- [ ] 200 g mol⁻¹
+- [ ] Z is the vapour pressure of pure M, and Raoult's law holds throughout the full composition range.
+- [x] Z is the vapour pressure of pure L, and Raoult's law is obeyed as $x_L\to1$.
+- [ ] Z is the vapour pressure of pure M, and Raoult's law is obeyed as $x_L\to0$.
+- [x] L–L and M–M attractions in the pure liquids are stronger than L–M attractions in the mixture.
 
 ---
 
-$M_2=1000K_fw_2/(\Delta T_fw_1)=1000(1.86)(0.50)/(0.186)(50)=100$ g mol⁻¹.
+At $x_M=0$, the liquid is pure L, so Z is $p_L^\circ$. The curve above the ideal line indicates positive deviation: unlike L–M interactions are weaker than like-molecule interactions. Raoult's law is approached at the pure-L limit. The correct statements are B and D; the official paper prints the same key.
+
+[Source record](https://jeeadv.ac.in/past_qps/2017_1.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-11" title="Molar mass from osmotic pressure" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2016-p1-q32" title="JEE Advanced 2016 · Paper 1 · Q32" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-A 0.50 g solute makes 100 mL solution at 300 K. If $\Pi=0.615$ atm and $R=0.0821\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$, estimate its molar mass.
+A solution has solute mole fraction 0.1. At 298 K, its molarity equals its molality and its density is 2.0 g cm⁻³. Find the ratio of the solute molar mass to the solvent molar mass.
 
-- [ ] 100 g mol⁻¹
-- [x] 200 g mol⁻¹
-- [ ] 400 g mol⁻¹
-- [ ] 800 g mol⁻¹
+Enter the single-digit integer.
+
+[[9]]
 
 ---
 
-$M_2=w_2RT/(\Pi V)=0.50(0.0821)(300)/(0.615)(0.100)=200$ g mol⁻¹.
+Take 1 L solution: its mass is 2000 g. With $x_s=0.1$, $n_{\mathrm{solvent}}=9n_s$. Molarity is $n_s$ mol L⁻¹; molality is $1000n_s/(9n_sM_{\mathrm{solvent}})=1000/(9M_{\mathrm{solvent}})$. Equating them and using the 2000 g total solution mass gives $M_{\mathrm{solute}}=9M_{\mathrm{solvent}}$. The ratio is $\boxed{9}$.
+
+[Source record](https://jeeadv.ac.in/past_qps/2016_1.pdf)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-12" title="Osmotic pressure and electrolyte particles" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-adv-pyq-2016-p2-q26" title="JEE Advanced 2016 · Paper 2 · Q26" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
 
-Two ideal dilute solutions have the same analytical molar concentration and temperature. Solute X has $i=1$ and solute Y has $i=2$. What is the ratio $\Pi_Y/\Pi_X$?
+Which mixtures show positive deviation from Raoult's law at 35 °C?
 
-- [ ] 0.5
+- [x] Carbon tetrachloride + methanol
+- [x] Carbon disulphide + acetone
+- [ ] Benzene + toluene
+- [ ] Phenol + aniline
+
+---
+
+Positive deviation occurs when unlike-molecule attractions are weaker than like-molecule attractions. CCl₄ disrupts methanol hydrogen bonding; CS₂ weakens the dominant acetone dipole–dipole interactions. Benzene–toluene is near ideal, while phenol–aniline has strong hydrogen bonding and negative deviation. The official answer is A and B.
+
+[Source record](https://jeeadv.ac.in/past_qps/2016_2.pdf)
+</Quiz>
+
+<Quiz id="chem-solutions-adv-pyq-2015-p1-q28" title="JEE Advanced 2015 · Paper 1 · Q28" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
+
+A 0.01 molal aqueous solution of a cobalt(III) chloride–ammine complex behaves as a strong electrolyte and freezes at −0.0558 °C. Given $K_f=1.86$ K kg mol⁻¹, find the number of chloride ions inside the coordination sphere.
+
+Enter the numerical value.
+
+[[1]]
+
+---
+
+The van't Hoff factor is $i=\Delta T_f/(K_fm)=0.0558/(1.86\times0.01)=3$. The complex produces three ions on dissociation. The consistent complex is $[Co(NH_3)_5Cl]Cl_2$, with one coordinated chloride. Answer: $\boxed{1}$.
+
+[Source record](https://jeeadv.ac.in/past_qps/2015_1.pdf)
+</Quiz>
+
+<Quiz id="chem-solutions-adv-pyq-2014-p1-q40" title="JEE Advanced 2014 · Paper 1 · Q40" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · original paper inspected; answer independently recomputed, with the official key cross-checked where available.**
+
+An aqueous salt $MX_2$ dissociates as $MX_2\to M^{2+}+2X^-$. If its degree of dissociation is 0.5, find the ratio of the observed freezing-point depression to the depression that would occur without ionic dissociation.
+
+Enter the numerical value.
+
+[[2]]
+
+---
+
+Three particles form from each formula unit, so $i=1+\alpha(3-1)=1+0.5(2)=2$. Since $\Delta T_f=iK_fm$, the ratio is $\boxed{2}$.
+
+[Source record](https://jeeadv.ac.in/past_qps/2014_1.pdf)
+</Quiz>
+
+## Third-party JEE Advanced paper records
+
+<Quiz id="chem-solutions-adv-pyq-2019-p1" title="JEE Advanced 2019 · Paper 1 · freezing-point depression" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+**Answer-format normalisation:** secondary source reports an accepted interval of 1.0156–1.0356; exact-match input is rounded to two decimal places.
+
+A non-volatile, non-ionic solute (0.5 g) is dissolved in 39 g benzene. Vapour pressure falls from 650 to 640 mm Hg. Given $M_{\mathrm{benzene}}=78$ g mol⁻¹ and $K_f=5.12$ K kg mol⁻¹, find the freezing-point depression to two decimal places.
+
+Enter the numerical value.
+
+[[1.03]]
+
+---
+
+From Raoult's law, $(p^\circ-p)/p=n_2/n_1$, so $10/640=(0.5/M)/(39/78)$, giving $M=64$ g mol⁻¹. The molality is $(0.5/64)/0.039=0.2003$ mol kg⁻¹. Hence $\Delta T_f=5.12(0.2003)=1.0256$ K, which rounds to $\boxed{1.03}$ K.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/)
+</Quiz>
+
+<Quiz id="chem-solutions-adv-pyq-2017-p2-freezing-plot" title="JEE Advanced 2017 · Paper 2 · freezing-point graph" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+**Adapted PYQ:** the original graph-selection response has been converted to its underlying numerical freezing-point result; it is not presented as the original question format.
+
+Pure water freezes at 273 K. Adding 34.5 g ethanol to 500 g water changes the freezing point. Use $K_f=2$ K kg mol⁻¹ and $M_{\mathrm{ethanol}}=46$ g mol⁻¹. The original question asks which vapour-pressure plot represents the change. Find the new freezing point numerically.
+
+Enter the numerical value.
+
+[[270]]
+
+---
+
+Moles of ethanol are $34.5/46=0.75$ mol, so molality is $0.75/0.5=1.5$ mol kg⁻¹. The depression is $\Delta T_f=2(1.5)=3$ K. Therefore the solution freezes at $273-3=\boxed{270}$ K.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/)
+</Quiz>
+
+<Quiz id="chem-solutions-adv-pyq-2013-p1-ideal-mixing" title="JEE Advanced 2013 · Paper 1 · ideal mixing" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+Benzene and naphthalene form an ideal solution at room temperature. Which statements are true?
+
+- [ ] $\Delta G_{\mathrm{mix}}$ is positive.
+- [x] $\Delta S_{\mathrm{system}}$ is positive.
+- [x] $\Delta S_{\mathrm{surroundings}}=0$.
+- [x] $\Delta H_{\mathrm{mix}}=0$.
+
+---
+
+For an ideal solution, $\Delta H_{\mathrm{mix}}=0$, so no heat is exchanged and $\Delta S_{\mathrm{surroundings}}=0$. Mixing increases configurational entropy, $\Delta S_{\mathrm{system}}=-nR\sum x_i\ln x_i>0$. Therefore $\Delta G_{\mathrm{mix}}=\Delta H_{\mathrm{mix}}-T\Delta S_{\mathrm{system}}<0$. Correct statements: B, C and D.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/ideal-and-non-ideal-solutions-azeotropes/)
+</Quiz>
+
+## Legacy IIT-JEE records (pre-2013)
+
+These are historical IIT-JEE questions, not questions from an examination officially named JEE Advanced. They are retained as legacy preparation material and are not counted as JEE Advanced-era papers.
+
+<Quiz id="chem-solutions-iitjee-2012-p2-vapour-pressure" title="IIT-JEE 2012 · Paper 2 · boiling point and vapour pressure" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+A dilute solution contains 2.5 g of a non-volatile, non-electrolyte solute in 100 g water. Its boiling point elevation is 2 °C at 1 atm. Given $K_b=0.76$ K kg mol⁻¹, estimate the solution vapour pressure at the boiling point. Assume the solute concentration is negligible relative to the solvent concentration.
+
+- [x] 724 mm Hg
+- [ ] 740 mm Hg
+- [ ] 736 mm Hg
+- [ ] 718 mm Hg
+
+---
+
+The molality is $m=2/0.76=2.63$ mol kg⁻¹, so 100 g water contains 0.263 mol solute. At the boiling point, $p^\circ=760$ mm Hg. The dilute approximation gives $(p^\circ-p)/p^\circ\approx n_2/n_1=0.263/(100/18)=0.0474$. Thus $p\approx760(1-0.0474)=\boxed{724}$ mm Hg.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/)
+</Quiz>
+
+<Quiz id="chem-solutions-iitjee-2011-p2-freezing-point" title="IIT-JEE 2011 · Paper 2 · freezing-point depression" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+Find the freezing point of a solution containing 0.1 g $K_3[Fe(CN)_6]$ (molar mass 329 g mol⁻¹) in 100 g water. Take $K_f=1.86$ K kg mol⁻¹ and assume complete dissociation.
+
+- [x] $-2.3\times10^{-2}$ °C
+- [ ] $-5.7\times10^{-2}$ °C
+- [ ] $-5.7\times10^{-3}$ °C
+- [ ] $-1.2\times10^{-2}$ °C
+
+---
+
+$K_3[Fe(CN)_6]$ produces four ions, so $i=4$. The molality is $(0.1/329)/0.100=3.04\times10^{-3}$ mol kg⁻¹. Hence $\Delta T_f=4(1.86)(3.04\times10^{-3})=0.0226$ K and the freezing point is approximately $\boxed{-2.3\times10^{-2}}$ °C.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/)
+</Quiz>
+
+<Quiz id="chem-solutions-iitjee-2009-p1-henry-law" title="IIT-JEE 2009 · Paper 1 · Henry's law" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+At 298 K, Henry's law constant for N₂ in water is $1.0\times10^5$ atm. Air contains 0.8 mole fraction N₂. How many moles of N₂ dissolve in 10 mol water at a total pressure of 5 atm?
+
+- [x] $4.0\times10^{-4}$ mol
+- [ ] $4.0\times10^{-5}$ mol
+- [ ] $5.0\times10^{-4}$ mol
+- [ ] $4.0\times10^{-6}$ mol
+
+---
+
+The nitrogen partial pressure is $0.8(5)=4$ atm. Henry's law gives $x_{N_2}=p/K_H=4/10^5=4\times10^{-5}$. Since the dissolved mole fraction is small, $n_{N_2}\approx x_{N_2}n_{\mathrm{water}}=4\times10^{-5}(10)=\boxed{4\times10^{-4}}$ mol.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/henry-law-and-gas-solubility/)
+</Quiz>
+
+<Quiz id="chem-solutions-iitjee-2008-p1-vapour-pressure" title="IIT-JEE 2008 · Paper 1 · shared passage · vapour pressure" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+Shared data: Mixture M contains ethanol with mole fraction 0.9 and water with mole fraction 0.1. Treat the stated solute as non-volatile and non-dissociating. Use $K_f(\mathrm{water})=1.86$, $K_f(\mathrm{ethanol})=2.0$, $K_b(\mathrm{water})=0.52$, $K_b(\mathrm{ethanol})=1.2$ K kg mol⁻¹; pure-water freezing/boiling points are 273/373 K, pure-ethanol freezing/boiling points are 155.7/351.5 K, vapour pressures of water/ethanol are 328/40 mm Hg, and molar masses of water/ethanol are 18/46 g mol⁻¹.
+
+Find the vapour pressure of mixture M.
+
+- [ ] 39.3 mm Hg
+- [x] 36.0 mm Hg
+- [ ] 29.5 mm Hg
+- [ ] 28.8 mm Hg
+
+---
+
+Ethanol is the solvent ($x_{\mathrm{ethanol}}=0.9$); water is treated as a non-volatile solute. Raoult's law gives $p=40(0.9)=\boxed{36.0}$ mm Hg.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/raoult-law-and-vapour-pressure/)
+</Quiz>
+
+<Quiz id="chem-solutions-iitjee-2008-p1-boiling-point" title="IIT-JEE 2008 · Paper 1 · shared passage · boiling point" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+Shared data: Mixture M contains ethanol with mole fraction 0.9 and water with mole fraction 0.1. Treat the stated solute as non-volatile and non-dissociating. Use $K_f(\mathrm{water})=1.86$, $K_f(\mathrm{ethanol})=2.0$, $K_b(\mathrm{water})=0.52$, $K_b(\mathrm{ethanol})=1.2$ K kg mol⁻¹; pure-water freezing/boiling points are 273/373 K, pure-ethanol freezing/boiling points are 155.7/351.5 K, vapour pressures of water/ethanol are 328/40 mm Hg, and molar masses of water/ethanol are 18/46 g mol⁻¹.
+
+Water is added to M until the mole fraction of water becomes 0.9. Find the new boiling point.
+
+- [ ] 380.4 K
+- [x] 376.2 K
+- [ ] 375.5 K
+- [ ] 354.7 K
+
+---
+
+Water is now the solvent ($x_w=0.9$) and ethanol is the non-volatile solute ($x_e=0.1$). For one mole of mixture, water mass is $0.9(18)=16.2$ g, so ethanol molality is $0.1/0.0162=6.17$ mol kg⁻¹. Then $\Delta T_b=0.52(6.17)=3.21$ K, giving $T_b=373+3.21=\boxed{376.2}$ K.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/)
+</Quiz>
+
+<Quiz id="chem-solutions-iitjee-2008-p1-freezing-point" title="IIT-JEE 2008 · Paper 1 · shared passage · freezing point" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+Shared data: Mixture M contains ethanol with mole fraction 0.9 and water with mole fraction 0.1. Treat the stated solute as non-volatile and non-dissociating. Use $K_f(\mathrm{water})=1.86$, $K_f(\mathrm{ethanol})=2.0$, $K_b(\mathrm{water})=0.52$, $K_b(\mathrm{ethanol})=1.2$ K kg mol⁻¹; pure-water freezing/boiling points are 273/373 K, pure-ethanol freezing/boiling points are 155.7/351.5 K, vapour pressures of water/ethanol are 328/40 mm Hg, and molar masses of water/ethanol are 18/46 g mol⁻¹.
+
+Find the freezing point of the original mixture M.
+
+- [ ] 268.7 K
+- [ ] 268.5 K
+- [ ] 234.2 K
+- [x] 150.9 K
+
+---
+
+In M, ethanol is the solvent ($x_e=0.9$) and water is the non-volatile solute ($x_w=0.1$). For one mole of mixture, ethanol mass is $0.9(46)=41.4$ g, so water molality is $0.1/0.0414=2.415$ mol kg⁻¹. Thus $\Delta T_f=2.0(2.415)=4.83$ K and the freezing point is $155.7-4.83=\boxed{150.9}$ K.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/colligative-properties/)
+</Quiz>
+
+<Quiz id="chem-solutions-iitjee-2007-p1-freezing-point" title="IIT-JEE 2007 · Paper 1 · freezing-point depression" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
+
+20 g naphthoic acid ($C_{11}H_8O_2$, molar mass 172 g mol⁻¹) is dissolved in 50 g benzene. The observed freezing-point depression is 2 K and $K_f=1.72$ K kg mol⁻¹. Find the van't Hoff factor.
+
+- [x] 0.5
 - [ ] 1
-- [x] 2
-- [ ] 4
+- [ ] 2
+- [ ] 3
 
 ---
 
-For dilute solutions, $\Pi=iCRT$. At the same concentration and temperature, the ratio equals $i_Y/i_X=2$.
+The molality without association is $(20/172)/0.050=2.326$ mol kg⁻¹, giving an ideal depression $1.72(2.326)\approx4.00$ K. The observed depression is 2 K, so $i=2/4=\boxed{0.5}$. This indicates dimerisation in benzene.
+
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/)
 </Quiz>
 
-<Quiz id="chem-solutions-adv-practice-13" title="Dissociation into three particles" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-solutions-iitjee-2006-freezing-point" title="IIT-JEE 2006 · phenol dimerisation" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · original official paper not independently inspected in this pass; answer recomputed from the secondary transcription.**
 
-One formula unit dissociates into three ions. If the degree of dissociation is 0.50, calculate the van’t Hoff factor.
+72.5 g phenol ($M=94$ g mol⁻¹) is dissolved in 1 kg solvent with $K_f=14$ K kg mol⁻¹. The freezing-point depression is 7 K. Find the percentage of phenol molecules that dimerise.
 
-- [ ] 1.25
-- [ ] 1.50
-- [x] 2.00
-- [ ] 2.50
+Enter the numerical value.
 
----
-
-$i=1+(\nu-1)\alpha=1+(3-1)(0.50)=2.00$.
-</Quiz>
-
-<Quiz id="chem-solutions-adv-practice-14" title="Degree of dimerisation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A solute forms dimers in solution and has $i=0.75$. Find the degree of association.
-
-- [ ] 0.25
-- [ ] 0.40
-- [x] 0.50
-- [ ] 0.75
+[[70]]
 
 ---
 
-For dimerisation, $i=1-\alpha/2$. Therefore $\alpha=2(1-i)=2(0.25)=0.50$.
-</Quiz>
+The initial molality is $(72.5/94)/1=0.7713$ mol kg⁻¹. The ideal depression would be $14(0.7713)=10.80$ K, so $i=7/10.80\approx0.648$. For dimerisation, $i=1-\alpha/2$, giving $\alpha=2(1-0.648)\approx0.704$. Therefore approximately $\boxed{70}\%$ of phenol dimerises.
 
-<Quiz id="chem-solutions-adv-practice-15" title="Apparent molar mass" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A solute has normal molar mass 100 g mol⁻¹ but associates so that $i=0.80$. What molar mass would be obtained from a colligative method if association were ignored?
-
-- [ ] 80 g mol⁻¹
-- [ ] 100 g mol⁻¹
-- [x] 125 g mol⁻¹
-- [ ] 200 g mol⁻¹
-
----
-
-$i=M_{\mathrm{normal}}/M_{\mathrm{observed}}$, so $M_{\mathrm{observed}}=100/0.80=125$ g mol⁻¹.
-</Quiz>
-
-<Quiz id="chem-solutions-adv-practice-16" title="Select correct colligative consequences" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A non-volatile solute is added to a solvent. Select all correct statements for a dilute solution.
-
-- [x] The solvent vapour pressure decreases.
-- [x] The boiling point increases.
-- [ ] The freezing point increases.
-- [x] Osmotic pressure is proportional to absolute temperature at fixed concentration.
-
----
-
-A non-volatile solute lowers solvent vapour pressure, raises boiling point and lowers freezing point. Since $\Pi=iCRT$, osmotic pressure is proportional to $T$ at fixed $i$ and $C$.
-</Quiz>
-
-<Quiz id="chem-solutions-adv-practice-17" title="Azeotrope behaviour" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which statement about an azeotrope is correct?
-
-- [x] Liquid and vapour compositions are equal at the azeotropic composition.
-- [ ] An azeotrope must be an ideal solution.
-- [ ] Fractional distillation always separates an azeotrope completely.
-- [ ] An azeotrope contains only one chemical component.
-
----
-
-At the azeotropic composition, vapour composition equals liquid composition and the mixture boils at constant temperature. It cannot be separated by ordinary fractional distillation.
-</Quiz>
-
-<Quiz id="chem-solutions-adv-practice-18" title="Calculate total pressure under Raoult’s law" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For a binary ideal solution, $x_A=0.25$, $p_A^\circ=40$ kPa and $p_B^\circ=100$ kPa. Calculate $P$.
-
-- [ ] 55 kPa
-- [ ] 70 kPa
-- [ ] 80 kPa
-- [x] 85 kPa
-
----
-
-$P=0.25(40)+0.75(100)=10+75=85$ kPa.
+[Source record](https://www.molsynapse.com/pyq/jee-advanced/solutions/van-t-hoff-factor-and-abnormal-molar-mass/)
 </Quiz>
 
 ## Results
 
 <QuizResults />
 
-JEE Advanced marking varies by question and paper. Native quiz feedback shows correctness; no universal raw score or partial-credit scheme is invented.
+**Scoring limitation:** The native quiz reports answer correctness; it does not reproduce each historical paper's year-specific marking rules, including partial credit and changing negative marks. Use the results for revision tracking, not as an official JEE Advanced score estimate.
 
-**Sources:** [JEE Advanced official syllabus page](https://jeeadv.ac.in/syllabus.html) · [2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) · [Official paper and answer archives](https://jeeadv.ac.in/archive.html).
+**Primary syllabus source:** [JEE Advanced 2026 Information Brochure — Chemistry syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=63) · **Official paper archive:** [JEE Advanced past question papers](https://jeeadv.ac.in/archive.html).
