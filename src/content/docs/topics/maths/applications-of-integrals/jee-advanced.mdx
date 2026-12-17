@@ -1,0 +1,312 @@
+---
+title: "Applications of the Integrals — JEE Advanced"
+description: "Progressive multiple-choice practice with checked answers and worked explanations."
+sidebar:
+  label: "JEE Advanced"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Applications of the Integrals — JEE Advanced
+
+<Quiz id="aoi-advanced-a01" title="Parabolic cap">
+**Original practice — not a PYQ**
+
+For $y^2=4px$ and chord $x=p$, find the cap area.
+
+- [ ] $4p^2/3$
+- [x] $8p^2/3$
+- [ ] $16p^2/3$
+- [ ] $2p^2$
+
+---
+
+Integrate the horizontal width $p-y^2/(4p)$ from $-2p$ to $2p$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a02" title="Parabola-pair lens">
+**Original practice — not a PYQ**
+
+Find the area enclosed by $x=y^2$ and $x=8-y^2$.
+
+- [ ] $16/3$
+- [x] $32/3$
+- [ ] $16\sqrt2/3$
+- [ ] $8\sqrt2$
+
+---
+
+Intersections are $y=\pm2$. $A=\int_{-2}^{2}(8-2y^2)dy=32/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a03" title="Ellipse segment">
+**Original practice — not a PYQ**
+
+Evaluate $\int_0^{a/2}b\sqrt{1-x^2/a^2}\,dx$.
+
+- [x] $ab(\pi/12+\sqrt3/8)$
+- [ ] $ab(\pi/6+\sqrt3/4)$
+- [ ] $\pi ab/4$
+- [ ] $ab/2$
+
+---
+
+Substitute $u=x/a$. The antiderivative gives $ab(\pi/12+\sqrt3/8)$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a04" title="Area parameter">
+**Original practice — not a PYQ**
+
+The left portion of the first-quadrant ellipse $x^2/a^2+y^2/b^2=1$ cut by $x=ka$ ($0<k<1$) is:
+
+- [x] $ab\int_0^k\sqrt{1-u^2}du$
+- [ ] $ab\int_k^1\sqrt{1-u^2}du$
+- [ ] $\pi abk^2/4$
+- [ ] $ab(1-k)$
+
+---
+
+Substitution $u=x/a$ in the vertical-strip integral produces the stated expression.
+</Quiz>
+
+<Quiz id="aoi-advanced-a05" title="Piecewise envelope">
+**Original practice — not a PYQ**
+
+For $y=\min(2x,6-x)$ above the axis on $[0,6]$, find area.
+
+- [ ] 6
+- [ ] 9
+- [x] 12
+- [ ] 18
+
+---
+
+The lines cross at $x=2$. Area $=\int_0^2 2x dx+\int_2^6(6-x)dx=4+8=12$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a06" title="Circle segment formula">
+**Original practice — not a PYQ**
+
+For $x^2+y^2=r^2$, the area to the right of $x=c$ ($0<c<r$) is:
+
+- [x] $\int_c^r2\sqrt{r^2-x^2}dx$
+- [ ] $\int_0^c2\sqrt{r^2-x^2}dx$
+- [ ] $\pi(r-c)^2$
+- [ ] $2\pi r(r-c)$
+
+---
+
+Each vertical strip has chord length $2\sqrt{r^2-x^2}$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a07" title="Quadratic lens">
+**Original practice — not a PYQ**
+
+Find the area between $y=x^2$ and $y=4-x^2$.
+
+- [x] $16\sqrt2/3$
+- [ ] $8\sqrt2/3$
+- [ ] $4\sqrt2$
+- [ ] $8$
+
+---
+
+Intersections are $\pm\sqrt2$. Integrate $4-2x^2$ to obtain $16\sqrt2/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a08" title="Parameterised area">
+**Original practice — not a PYQ**
+
+The area under $y=x^2$ from 0 to $t$ is $A$. Express $t$ in terms of $A$.
+
+- [ ] $(3A)^{1/2}$
+- [x] $(3A)^{1/3}$
+- [ ] $A^3/3$
+- [ ] $3A^2$
+
+---
+
+$A=t^3/3$, so $t=(3A)^{1/3}$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a09" title="Ellipse area identity">
+**Original practice — not a PYQ**
+
+For the ellipse $x^2/a^2+y^2/b^2=1$, evaluate the first-quadrant area.
+
+- [x] $\pi ab/4$
+- [ ] $\pi ab/2$
+- [ ] $ab$
+- [ ] $\pi(a+b)/4$
+
+---
+
+It is one quarter of the complete ellipse area.
+</Quiz>
+
+<Quiz id="aoi-advanced-a10" title="Area from an inequality">
+**Original practice — not a PYQ**
+
+The region $0\le y\le2$ between $x=y$ and $x=y^2/2$ has area:
+
+- [ ] $1/3$
+- [x] $2/3$
+- [ ] 1
+- [ ] $4/3$
+
+---
+
+Right minus left: $\int_0^2(y-y^2/2)dy=2/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a11" title="Area with modulus">
+**Original practice — not a PYQ**
+
+Find the area under $y=|x^2-1|$ on $[-2,2]$.
+
+- [ ] $4$
+- [ ] $16/3$
+- [x] $20/3$
+- [ ] 8
+
+---
+
+Use evenness: $2[\int_0^1(1-x^2)dx+\int_1^2(x^2-1)dx]=20/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a12" title="Circular semi-region">
+**Original practice — not a PYQ**
+
+The area inside $x^2+y^2\le4$ and $x\ge0$ is:
+
+- [ ] $\pi$
+- [x] $2\pi$
+- [ ] $4\pi$
+- [ ] $\pi/2$
+
+---
+
+A semicircle of radius 2 has area $2\pi$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a13" title="Axis-parallel rectangle">
+**Original practice — not a PYQ**
+
+For $y=4-x^2$, the area above the $x$-axis is:
+
+- [x] $16/3$
+- [ ] $32/3$
+- [ ] 8
+- [ ] 4
+
+---
+
+The roots are $\pm2$. Integrate $4-x^2$ from -2 to 2 to get $16/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a14" title="Circle and parabola">
+**Original practice — not a PYQ**
+
+Find the intersection $y$-coordinates of $x^2+y^2=2x$ and $y^2=x$.
+
+- [x] $0,\pm1$
+- [ ] $0,\pm2$
+- [ ] $\pm1$
+- [ ] $\pm\sqrt2$
+
+---
+
+Substitute $x=y^2$: $y^4+y^2=2y^2$, so $y^2(y^2-1)=0$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a15" title="Tangent area">
+**Original practice — not a PYQ**
+
+The tangent to $y=x^2$ at $x=1$ and the curve enclose area on $[0,1]$:
+
+- [x] $1/3$
+- [ ] $1/6$
+- [ ] $1/2$
+- [ ] $2/3$
+
+---
+
+The tangent is $2x-1$, below $x^2$ on $[0,1]$. Area $=\int_0^1[x^2-(2x-1)]dx=1/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a16" title="Horizontal parabolic wedge">
+**Original practice — not a PYQ**
+
+The area in the upper half-plane bounded by $y^2=4x$, $y=0$ and $x=1$ is:
+
+- [ ] $2/3$
+- [ ] $1$
+- [x] $4/3$
+- [ ] $8/3$
+
+---
+
+For $0\le y\le2$, width is $1-y^2/4$. Integrate to obtain $4/3$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a17" title="Ellipse minus rectangle">
+**Original practice — not a PYQ**
+
+Inside the first-quadrant ellipse with semi-axes $a,b$, remove the rectangle $0\le x\le a/2$, $0\le y\le b/2$. Remaining area:
+
+- [x] $\pi ab/4-ab/4$
+- [ ] $\pi ab/4-ab/2$
+- [ ] $\pi ab/2-ab/4$
+- [ ] $ab$
+
+---
+
+Subtract rectangle area $ab/4$ from quadrant area $\pi ab/4$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a18" title="Intersection requirement">
+**Original practice — not a PYQ**
+
+For two continuous curves to enclose a bounded lens region by themselves, a typical necessary geometric condition is:
+
+- [x] Two distinct intersection points
+- [ ] No intersections
+- [ ] One asymptotic intersection
+- [ ] Parallel tangents everywhere
+
+---
+
+A closed lens needs the two boundaries to meet at distinct endpoints and bound a finite region.
+</Quiz>
+
+<Quiz id="aoi-advanced-a19" title="Line intercept triangle">
+**Original practice — not a PYQ**
+
+The line through $(0,3)$ and $(4,0)$ with the axes encloses area:
+
+- [ ] 3
+- [ ] 4
+- [x] 6
+- [ ] 12
+
+---
+
+$A=\frac12(3)(4)=6$.
+</Quiz>
+
+<Quiz id="aoi-advanced-a20" title="Strip endpoints">
+**Original practice — not a PYQ**
+
+For $y^2=4x$ and chord $x=4$, the horizontal-strip limits are:
+
+- [ ] 0 to 4
+- [x] -4 to 4
+- [ ] -2 to 2
+- [ ] -8 to 8
+
+---
+
+At $x=4$, $y^2=16$, giving endpoints $-4,4$.
+</Quiz>
+
+<QuizResults />
