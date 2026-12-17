@@ -46,12 +46,12 @@ The bank contains 20 independently authored higher-difficulty questions and is l
 
 ## Revision-video audit
 
-- **Required quick revision (<30 min):** [Continuity and Differentiability Class 12 RAPID REVISION](https://youtu.be/YVL3WuTM_DY) — Next Toppers - 12th Science, Kuldeep Sir, **12:19**, published 28 January 2026. Runtime is shown in the official Next Toppers Telegram post; the video is positioned as a rapid revision, not a replacement for full notes.
-- **Required chapter one-shot (60–90 min):** not yet sourced. The Next Toppers chapter-level candidate checked in this pass is about 3 h 11 min and is not eligible.
+- **Required quick revision (<30 min):** [Continuity and Differentiability Class 12 RAPID REVISION](https://youtu.be/YVL3WuTM_DY) — Next Toppers - 12th Science, Kuldeep Sir, **12:19**, published 28 January 2026. Runtime is shown in the official Next Toppers Telegram post; this is the concise recap.
+- **Required chapter one-shot (60–90 min):** [Continuity & Differentiability One Shot 2024–25 Full NCERT with PYQs](https://youtu.be/cnpv-t2DGiw) — Science and Fun Education, Ushank Sir, published 26 July 2024. The [chapter video listing](https://www.skoolgenie.com/library/c12-mat-05) records the session at **1 h 30 min (90 min)**. This is a complete Class XII chapter session, unlike the much longer Next Toppers marathon checked earlier.
 - **Optional focused revision (15–20 min):** not yet sourced.
 - **Optional extended one-shot (120–150 min):** not yet sourced.
 
-Do not use the over-length full lecture to fill a shorter mandatory slot. Missing slots remain explicit gaps until an approved compliant video is verified.
+The videos are embedded as separate synced tabs in the chapter overview. No runtime or educator has been inferred from the title alone.
 
 ## Scope notes
 
