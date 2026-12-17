@@ -18,7 +18,7 @@ sidebar:
 
 ## Board-bank coverage decision
 
-The source audit found two numbered Exercise 10 parent stems with CHSE-compatible standard-curve subparts. Their subparts remain grouped under those parent question identities and are not counted separately. The required Board minimum is 30 distinct questions, but the current source and scope rules prohibit fabricated/adapted items, question splitting, other textbooks, and non-CHSE curves. This page is therefore **incomplete** and must not be described as a finished Board bank.
+The source audit found four numbered Exercise 10 parent stems with at least one CHSE-compatible standard-curve subpart. Their subparts remain grouped under those parent question identities and are not counted separately. The required Board minimum is 30 distinct questions, but the current source and scope rules prohibit fabricated/adapted items, question splitting, other textbooks, and non-CHSE curves. This page is therefore **incomplete** and must not be described as a finished Board bank.
 
 ## JEE Main
 
