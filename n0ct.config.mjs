@@ -85,7 +85,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 };
 
 /** @type {Array<[string, string]>} */
-const maths = [["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
+const maths = [["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
 /** @type {Array<[string, string]>} */
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
@@ -131,6 +131,17 @@ const config = {
       rotateInterval: 5000,
       showRotateIndicator: true,
       announcements: [
+        {
+          id: 'chapter-maths-cnd-2026-12-17',
+          content: 'Maths - Continuity and Differentiability has been added with CHSE notes and separate JEE practice.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/continuity-and-differentiability/',
+          },
+          endDate: '2027-02-17',
+        },
         {
           id: 'chapter-maths-aoi-2026-12-17',
           content: 'Maths - Applications of the Integrals has been added with CHSE area methods and separate JEE practice.',

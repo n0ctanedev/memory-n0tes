@@ -1,0 +1,312 @@
+---
+title: "Continuity and Differentiability — JEE Main"
+description: "Syllabus-scoped questions with checked answers and worked explanations."
+sidebar:
+  label: "JEE Main"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Continuity and Differentiability — JEE Main
+
+<Quiz id="cnd-main-p01" title="JEE Main 2025 · 7 Apr · Shift 1 · Q25">
+**Third-party paper record · NTA final-key locator**
+
+The number of points of discontinuity of $f(x)=\left[\frac{x^2}{2}\right]-[\sqrt{x}]$, $x\in[0,4]$, where brackets denote greatest integer, is:
+
+- [ ] 7
+- [x] 8
+- [ ] 9
+- [ ] 10
+
+---
+
+The first floor term jumps at $x=\sqrt{2k}$ for $k=1,\ldots,8$. At $x=4$, the jump is cancelled by the simultaneous jump of $[\sqrt x]$ at the endpoint. The second term adds a discontinuity at $x=1$. Total: 7 + 1 = 8. Source: https://www.lumineet.com/past-papers/jee-main/2025/apr-07-shift-1/q25
+</Quiz>
+
+<Quiz id="cnd-main-p02" title="JEE Main 2024 · 27 Jan · Shift 1 · Q23">
+**Third-party paper record · NTA final-key locator**
+
+Let differentiable $f:(0,\infty)\to\mathbb R$ satisfy $f(x)-f(y)\ge\ln(x/y)+x-y$ for all positive $x,y$. Find $\sum_{n=1}^{20}f'(1/n^2)$.
+
+- [ ] 2850
+- [x] 2890
+- [ ] 2891
+- [ ] 2900
+
+---
+
+Set $x=y+h$. Taking $h\to0^+$ gives $f'(y)\ge1+1/y$; taking $h\to0^-$ reverses the inequality and gives $f'(y)\le1+1/y$. Thus $f'(y)=1+1/y$. The sum is $20+\sum n^2=20+2870=2890$. Source: https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q23
+</Quiz>
+
+<Quiz id="cnd-main-p03" title="JEE Main 2024 · 27 Jan · Shift 1 · Q25">
+**Third-party paper record · NTA final-key locator**
+
+Let $f(x)=x^3+x^2f'(1)+xf''(2)+f'''(3)$ for real $x$. Find $f'(10)$.
+
+- [ ] 192
+- [x] 202
+- [ ] 212
+- [ ] 222
+
+---
+
+Let $A=f'(1)$ and $B=f''(2)$. Differentiating gives $f'=3x^2+2Ax+B$, $f''=6x+2A$, and $f'''=6$. Thus $B=12+2A$ and $A=3+2A+B=15+4A$, so $A=-5$, $B=2$. Therefore $f'(10)=300-100+2=202$. Source: https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q25
+</Quiz>
+
+<Quiz id="cnd-main-p04" title="JEE Main 2024 · 31 Jan · Shift 2 · Q9">
+**Third-party paper record · NTA final-key locator**
+
+Let $f:\mathbb R\to(0,\infty)$ be strictly increasing and $\lim_{x\to\infty}f(7x)/f(x)=1$. Find $\lim_{x\to\infty}[f(5x)/f(x)-1]$.
+
+- [ ] 1
+- [ ] $7/5$
+- [ ] 4
+- [x] 0
+
+---
+
+For positive large $x$, strict increase gives $f(x)\le f(5x)\le f(7x)$. Divide by $f(x)>0$ and use squeeze theorem: ratio tends to 1; subtract 1 gives 0. Source: https://www.lumineet.com/past-papers/jee-main/2024/jan-31-shift-2/q9
+</Quiz>
+
+<Quiz id="cnd-main-p05" title="Piecewise continuity parameter">
+**Original practice — not a PYQ**
+
+For $f(x)=\begin{cases}x^2+ax,&x<1\\3x+a,&x\ge1\end{cases}$, continuity at 1 requires:
+
+- [x] No real value of $a$
+- [ ] $a=0$
+- [ ] $a=2$
+- [ ] $a=3$
+
+---
+
+The left limit is $1+a$, whereas $f(1)=3+a$. Equality would require $1+a=3+a$, which is impossible.
+</Quiz>
+
+<Quiz id="cnd-main-p06" title="Differentiability at a junction">
+**Original practice — not a PYQ**
+
+For $f(x)=|x-2|$, which statement is correct?
+
+- [ ] It is discontinuous at 2
+- [x] It is continuous but not differentiable at 2
+- [ ] It is differentiable at 2 with derivative 0
+- [ ] It is differentiable everywhere
+
+---
+
+The one-sided derivatives at 2 are −1 and +1; the function itself is continuous.
+</Quiz>
+
+<Quiz id="cnd-main-p07" title="Oscillating quotient">
+**Original practice — not a PYQ**
+
+For $f(x)=x\sin(1/x)$ when $x\ne0$ and $f(0)=0$, the function at 0 is:
+
+- [ ] Discontinuous
+- [x] Continuous but not differentiable
+- [ ] Differentiable with derivative 1
+- [ ] Differentiable with derivative 0
+
+---
+
+Continuity follows from $|x\sin(1/x)|\le|x|$. The difference quotient is $\sin(1/x)$, which has no limit.
+</Quiz>
+
+<Quiz id="cnd-main-p08" title="Derivative from definition">
+**Original practice — not a PYQ**
+
+If $f(x)=x^2$, then $f'(a)$ from the definition is:
+
+- [ ] $a$
+- [x] $2a$
+- [ ] $a^2$
+- [ ] $2$
+
+---
+
+$( (a+h)^2-a^2)/h=2a+h$, which tends to $2a$.
+</Quiz>
+
+<Quiz id="cnd-main-p09" title="Inverse cosine derivative">
+**Original practice — not a PYQ**
+
+For $|x|<1$, $d(\cos^{-1}(3x))/dx$ equals:
+
+- [ ] $3/\sqrt{1-9x^2}$
+- [x] $-3/\sqrt{1-9x^2}$
+- [ ] $-3/(1+9x^2)$
+- [ ] $1/\sqrt{1-x^2}$
+
+---
+
+Apply the inverse-cosine derivative and chain rule.
+</Quiz>
+
+<Quiz id="cnd-main-p10" title="Implicit differentiation">
+**Original practice — not a PYQ**
+
+If $x^2+xy+y^2=7$, find $dy/dx$.
+
+- [x] $-(2x+y)/(x+2y)$
+- [ ] $(2x+y)/(x+2y)$
+- [ ] $-(x+2y)/(2x+y)$
+- [ ] $-x/y$
+
+---
+
+Differentiate: $2x+y+xy'+2yy'=0$; solve for $y'$.
+</Quiz>
+
+<Quiz id="cnd-main-p11" title="Logarithmic differentiation">
+**Original practice — not a PYQ**
+
+For $x>0$, $y=(1+x)^{\sqrt{x}}$. Then $y'/y$ equals:
+
+- [x] $\frac{1}{2\sqrt{x}}\ln(1+x)+\frac{\sqrt{x}}{1+x}$
+- [ ] $\sqrt{x}/(1+x)$
+- [ ] $\ln(1+x)$
+- [ ] $1/(1+x)$
+
+---
+
+Take logs: $\ln y=\sqrt{x}\ln(1+x)$ and differentiate by product rule.
+</Quiz>
+
+<Quiz id="cnd-main-p12" title="Parametric derivative">
+**Original practice — not a PYQ**
+
+If $x=a\cos t$, $y=a\sin t$, then $dy/dx$ is:
+
+- [ ] $\tan t$
+- [x] $-\cot t$
+- [ ] $\cot t$
+- [ ] $-\tan t$
+
+---
+
+The ratio is $a\cos t/(-a\sin t)=-\cot t$.
+</Quiz>
+
+<Quiz id="cnd-main-p13" title="Second derivative formula">
+**Original practice — not a PYQ**
+
+If $x=t^2$ and $y=t^3$, then $d^2y/dx^2$ is:
+
+- [ ] $3/(2t)$
+- [x] $3/(4t)$
+- [ ] $3t/2$
+- [ ] $6t$
+
+---
+
+$dy/dx=3t/2$. Differentiate with respect to $t$ and divide by $dx/dt=2t$, giving $3/(4t)$.
+</Quiz>
+
+<Quiz id="cnd-main-p14" title="Differentiability of modulus">
+**Original practice — not a PYQ**
+
+Which function is differentiable at $x=0$?
+
+- [ ] $|x|$
+- [x] $|x|^2$
+- [ ] $|x|/x$ for $x\ne0$, 0 at 0
+- [ ] $\sqrt{|x|}$
+
+---
+
+$|x|^2=x^2$, so derivative at 0 exists and is 0.
+</Quiz>
+
+<Quiz id="cnd-main-p15" title="Derivative of inverse tangent">
+**Original practice — not a PYQ**
+
+If $y=\tan^{-1}(2x/(1-x^2))$ and $|x|<1$, then $y'$ is:
+
+- [x] $2/(1+x^2)$
+- [ ] $1/(1+x^2)$
+- [ ] $-2/(1+x^2)$
+- [ ] $2/(1-x^2)$
+
+---
+
+Let $u=2x/(1-x^2)$; the chain rule simplifies $u'/(1+u^2)$ to $2/(1+x^2)$.
+</Quiz>
+
+<Quiz id="cnd-main-p16" title="Continuity composition">
+**Original practice — not a PYQ**
+
+If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then:
+
+- [x] $g\circ f$ is continuous at $a$
+- [ ] $g\circ f$ must be differentiable
+- [ ] $f$ is constant
+- [ ] $g$ is bounded globally
+
+---
+
+Continuity is preserved under composition at the corresponding points.
+</Quiz>
+
+<Quiz id="cnd-main-p17" title="Implicit exponential">
+**Original practice — not a PYQ**
+
+If $e^{xy}+y=2$, then $dy/dx$ equals:
+
+- [x] $-ye^{xy}/(xe^{xy}+1)$
+- [ ] $ye^{xy}/(xe^{xy}+1)$
+- [ ] $-xe^{xy}/(ye^{xy}+1)$
+- [ ] $-1$
+
+---
+
+Differentiate: $e^{xy}(y+xy')+y'=0$.
+</Quiz>
+
+<Quiz id="cnd-main-p18" title="Differentiable composition">
+**Original practice — not a PYQ**
+
+If $y=\ln(1+\sin x)$, then $y'$ is:
+
+- [ ] $\sin x/(1+\sin x)$
+- [x] $\cos x/(1+\sin x)$
+- [ ] $1/(1+\sin x)$
+- [ ] $\cos x$
+
+---
+
+Use $u'/u$ for the logarithm.
+</Quiz>
+
+<Quiz id="cnd-main-p19" title="Rational power">
+**Original practice — not a PYQ**
+
+For $x>0$, derivative of $x^{1/x}$ is:
+
+- [x] $x^{1/x}(1-\ln x)/x^2$
+- [ ] $x^{1/x}\ln x$
+- [ ] $x^{1/x}/x$
+- [ ] $x^{1/x}(1+\ln x)/x$
+
+---
+
+Take logs: $\ln y=(\ln x)/x$, giving $y'/y=(1-\ln x)/x^2$.
+</Quiz>
+
+<Quiz id="cnd-main-p20" title="Continuity and derivative">
+**Original practice — not a PYQ**
+
+If $f'(a)$ exists, which must hold?
+
+- [x] $f$ is continuous at $a$
+- [ ] $f$ has a local extremum at $a$
+- [ ] $f'(a)=0$
+- [ ] $f''(a)$ exists
+
+---
+
+Differentiability implies continuity only.
+</Quiz>
+
+<QuizResults />
