@@ -41,7 +41,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
 - Place the verified revision-video tabs at the top. The required rapid recap (<30 min) and full one-shot (60–90 min) are separate resources; optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show each actual runtime right-aligned in minutes. Record missing mandatory videos as outstanding gaps.
-- Curate notes from the correct subject source and the chapter's `SYLLABUS.md` entry. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required warning callout.
+- Curate notes from the correct subject source and the chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required N0ctane `Callout` warning component.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
 - In Maths chapter overviews, box reusable reference formulas, identities, standard forms and test criteria; keep worked-example calculations and their final answers unboxed. Put every reference formula in its own display block and add `{/* reference-formula */}` before each boxed block in migrated notes pages.
