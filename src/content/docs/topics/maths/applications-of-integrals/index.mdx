@@ -1,21 +1,25 @@
 ---
 title: "Applications of the Integrals"
-description: "Odisha CHSE Class XII Mathematics notes on area under and between standard lines, circles, parabolas and ellipses."
+description: "Odisha CHSE Class XII notes on area under and between standard lines, circles, parabolas and ellipses."
 sidebar:
   label: "Overview"
   order: 1
 tags:
-  - "Applications of integrals"
-  - "Area under curves"
-  - "Area between curves"
+  - "Applications of the integrals"
+  - "Definite integral as area"
+  - "Geometric area"
+  - "Signed integral"
   - "Vertical strips"
   - "Horizontal strips"
+  - "Area under a line"
+  - "Area under a parabola"
   - "Circle area"
   - "Ellipse area"
   - "Parabolic segment"
+  - "Area between curves"
+  - "Intersection points"
   - "Symmetry in area"
-  - "Definite integral as area"
-  - "Bounded regions"
+  - "Standard-form curves"
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
@@ -61,184 +65,337 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 ## Chapter map
 
-- [CHSE scope and method](#chse-scope-and-method)
+- [CHSE scope and geometric meaning](#chse-scope-and-geometric-meaning)
 - [Area as a definite integral](#area-as-a-definite-integral)
-- [Choosing strips](#choosing-strips)
+- [Choose the strips](#choose-the-strips)
 - [Area under a curve](#area-under-a-curve)
 - [Area between two curves](#area-between-two-curves)
 - [Standard curves](#standard-curves)
 - [Worked examples](#worked-examples)
-- [Final revision map](#final-revision-map)
+- [Common errors and final revision](#common-errors-and-final-revision)
 
-## CHSE scope and method
+## CHSE scope and geometric meaning
 
-The CHSE Class XII syllabus prescribes areas under simple curves, particularly **lines, circles, parabolas and ellipses in standard form only**. The chapter develops the definite-integral method geometrically. AOI is part of the 35-mark Calculus unit shared with four other chapters; CHSE does not publish a separate AOI mark allocation.
+The CHSE Class XII syllabus prescribes areas under simple curves, particularly **lines, circles, parabolas and ellipses in standard form only**. Use the definite integral to add the widths of thin strips across the required region.
 
-Method:
+AOI has **13 teaching periods** in the cited CHSE syllabus. It is part of the Calculus unit; no separate AOI chapter mark total is published.
 
-1. Draw or identify the boundaries and required region.
-2. Find all intersections and the interval on which the region is bounded.
-3. Choose vertical strips ($dx$) or horizontal strips ($dy$) so each strip has one clear pair of boundaries.
-4. Integrate upper minus lower, or right minus left.
-5. Split wherever the boundary order changes.
-6. Report non-negative area with square units.
+The chapter is a geometry problem before it is an integration problem. First identify the exact region, its intersections and its boundaries. Only then set up the integral.
+
+### What the integral represents
+
+A definite integral is a signed accumulation. A strip above the $x$-axis contributes positively; one below contributes negatively. Geometric area, however, is always non-negative.
+
+For a curve $y=f(x)$, the height of a vertical strip is the difference between its upper and lower boundaries. For a horizontal strip, its width is the difference between its right and left boundaries.
 
 ## Area as a definite integral
 
-For $y=f(x)\ge0$ on $[a,b]$, area between the curve and the $x$-axis is:
+### Curve and the $x$-axis
+
+If $f(x)\ge0$ on $[a,b]$, the area between the curve and the $x$-axis is:
 
 {/* reference-formula */}
 $
 \boxed{A=\int_a^b f(x)\,dx}
 $
 
-If the graph lies below the axis or crosses it, geometric area is:
+If the curve is below the axis, reverse the sign. If it crosses the axis, split the interval at every zero:
 
 {/* reference-formula */}
 $
 \boxed{A=\int_a^b|f(x)|\,dx}
 $
 
-For vertical strips, with $u(x)$ upper and $l(x)$ lower:
+**Important:** do not take the absolute value of the final signed integral after positive and negative pieces have cancelled. Split the interval first, or integrate $|f(x)|$.
+
+### Vertical strips
+
+Let $y=u(x)$ be the upper boundary and $y=l(x)$ the lower boundary. If the boundary order remains fixed on $[a,b]$, then:
 
 {/* reference-formula */}
 $
-\boxed{A=\int_a^b[u(x)-l(x)]\,dx}
+\boxed{A=\int_a^b\left[u(x)-l(x)\right]\,dx}
 $
 
-For horizontal strips, with $r(y)$ right and $l(y)$ left:
+The limits $a$ and $b$ are the leftmost and rightmost coordinates of the region. The strip height is always upper minus lower.
+
+### Horizontal strips
+
+Let $x=r(y)$ be the right boundary and $x=l(y)$ the left boundary. If the boundary order remains fixed on $[c,d]$, then:
 
 {/* reference-formula */}
 $
-\boxed{A=\int_c^d[r(y)-l(y)]\,dy}
+\boxed{A=\int_c^d\left[r(y)-l(y)\right]\,dy}
 $
 
-A definite integral is signed accumulation; geometric area is never negative. If two curves cross, split at every crossing before integrating.
+The limits $c$ and $d$ are the lowest and highest coordinates of the region. The strip width is always right minus left.
 
-## Choosing strips
+## Choose the strips
 
-Use **vertical strips** when the boundaries are naturally $y=f(x)$ and the upper/lower order stays fixed. Use **horizontal strips** when boundaries are simpler as $x=g(y)$, especially for sideways parabolas. The strip length must be written explicitly before the integral: $y_{top}-y_{bottom}$ for $dx$, or $x_{right}-x_{left}$ for $dy$.
+A good strip makes both boundaries simple functions of the integration variable.
+
+| Region or curve | Usually convenient | Strip length |
+|---|---|---|
+| Curve written as $y=f(x)$ | Vertical, $dx$ | Upper $-$ lower |
+| Sideways parabola $y^2=4ax$ | Horizontal, $dy$ | Right $-$ left |
+| Circle or ellipse with upper/lower branches | Vertical, $dx$ | Upper $-$ lower |
+| Two curves easier as $x=g(y)$ | Horizontal, $dy$ | Right $-$ left |
+| Boundary order changes inside the region | Split at intersection | Re-evaluate each piece |
+
+### Reliable setup
+
+1. Sketch the curves and shade only the required bounded region.
+2. Find every intersection by solving the boundary equations together.
+3. Choose vertical or horizontal strips; write the strip length before integrating.
+4. Split at every point where the upper/lower or right/left order changes.
+5. Integrate and simplify; use symmetry only after confirming the region is symmetric.
+6. State a non-negative area and include square units when the coordinates carry units.
 
 ## Area under a curve
 
-For a line $y=mx+c$, integrate over the interval where the region is bounded. If it changes sign, split at its zero.
+### A straight line
 
-For the standard right-opening parabola $y^2=4px$ ($p>0$), use $x=y^2/(4p)$ for horizontal strips. For the upward parabola $x^2=4py$, use $y=x^2/(4p)$.
+For $y=mx+c$, first find where the line meets the axis or the vertical boundaries. If the interval crosses the line's zero, split the integral there.
 
-For the circle $x^2+y^2=r^2$, the branches are $y=\pm\sqrt{r^2-x^2}$. For the standard ellipse $x^2/a^2+y^2/b^2=1$, the branches are $y=\pm b\sqrt{1-x^2/a^2}$.
+When the region is a right triangle with perpendicular base $b$ and height $h$, the integral agrees with the geometric result:
 
-Use symmetry only after confirming that the region is symmetric about the chosen axis.
+{/* reference-formula */}
+$
+\boxed{A=\frac12 bh}
+$
+
+For a trapezium with parallel sides $p$ and $q$, separated by perpendicular distance $h$:
+
+{/* reference-formula */}
+$
+\boxed{A=\frac12(p+q)h}
+$
+
+### A standard parabola
+
+For the right-opening parabola $y^2=4ax$ with $a>0$, write it as $x$ in terms of $y$:
+
+{/* reference-formula */}
+$
+\boxed{x=\frac{y^2}{4a}}
+$
+
+For the upward-opening parabola $x^2=4ay$:
+
+{/* reference-formula */}
+$
+\boxed{y=\frac{x^2}{4a}}
+$
+
+These forms reveal why horizontal strips are often simpler for a sideways parabola.
 
 ## Area between two curves
 
-If $y=f(x)$ and $y=g(x)$ meet at $a,b$, and $f$ remains above $g$, then:
+Suppose two curves meet at $x=a$ and $x=b$, and $f(x)$ remains above $g(x)$ throughout the interval. The enclosed area is:
 
 {/* reference-formula */}
 $
 \boxed{A=\int_a^b[f(x)-g(x)]\,dx}
 $
 
-For horizontal strips, when $x=r(y)$ lies to the right of $x=l(y)$:
+For horizontal strips, if the right boundary is $r(y)$ and the left boundary is $l(y)$:
 
 {/* reference-formula */}
 $
 \boxed{A=\int_c^d[r(y)-l(y)]\,dy}
 $
 
-Solve the intersection equation before choosing limits. Check whether the boundary order changes between consecutive intersection points.
+**Intersection points are the limits, not optional decorations.** Solve $f(x)=g(x)$ or $r(y)=l(y)$ before integrating. If the curves cross and exchange order, split the integral at the crossing.
 
 ## Standard curves
 
 ### Circle
 
-For $x^2+y^2=r^2$, the upper semicircle integral is:
+For a circle centred at the origin with radius $r$:
+
+$
+x^2+y^2=r^2
+$
+
+The upper and lower semicircle branches are:
 
 {/* reference-formula */}
 $
-\boxed{\int_{-r}^{r}\sqrt{r^2-x^2}\,dx=\frac{\pi r^2}{2}}
+\boxed{y=\pm\sqrt{r^2-x^2}}
 $
 
-The complete circle area is $\pi r^2$; half and quadrant results follow by symmetry.
+By symmetry, half of the circle and one quadrant have areas:
+
+{/* reference-formula */}
+$
+\boxed{A_{\text{semicircle}}=\frac{\pi r^2}{2}}
+$
+
+{/* reference-formula */}
+$
+\boxed{A_{\text{quadrant}}=\frac{\pi r^2}{4}}
+$
+
+The total circle area is:
+
+{/* reference-formula */}
+$
+\boxed{A_{\text{circle}}=\pi r^2}
+$
+
+For the textbook form $x^2+y^2=2ax$ ($a>0$), complete the square:
+
+$
+(x-a)^2+y^2=a^2.
+$
+
+Its centre is $(a,0)$ and its radius is $a$. Use the translated centre to identify the correct branch and limits.
 
 ### Ellipse
 
-For $x^2/a^2+y^2/b^2=1$, the total area and first-quadrant area are:
+For the standard ellipse with semi-axes $a,b>0$:
+
+$
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=1
+$
+
+The upper and lower branches are:
 
 {/* reference-formula */}
 $
-\boxed{A_{ellipse}=\pi ab}
+\boxed{y=\pm b\sqrt{1-\frac{x^2}{a^2}}}
+$
+
+The total area and the area in one quadrant are:
+
+{/* reference-formula */}
+$
+\boxed{A_{\text{ellipse}}=\pi ab}
 $
 
 {/* reference-formula */}
 $
-\boxed{A_{quadrant}=\frac{\pi ab}{4}}
+\boxed{A_{\text{quadrant}}=\frac{\pi ab}{4}}
 $
 
 ### Parabolic segment
 
-For $y^2=4px$ and the double ordinate $x=p$, endpoints are $y=\pm2p$. The cap area is:
+For $y^2=4ax$, the double ordinate through $(a,0)$ is $x=a$. Its endpoints on the parabola are $y=\pm2a$. The horizontal strip extends from $x=y^2/(4a)$ to $x=a$.
 
-{/* reference-formula */}
-$
-\boxed{A=\int_{-2p}^{2p}\left(p-\frac{y^2}{4p}\right)dy=\frac{8p^2}{3}}
-$
+Therefore:
 
-This is two-thirds of the rectangle of width $p$ and height $4p$.
+\[
+\begin{aligned}
+A&=\int_{-2a}^{2a}\left(a-\frac{y^2}{4a}\right)dy\\
+&=\left[ay-\frac{y^3}{12a}\right]_{-2a}^{2a}\\
+&=\frac{8a^2}{3}.
+\end{aligned}
+\]
+
+The result is two-thirds of the rectangle with width $a$ and height $4a$.
 
 ## Worked examples
 
-**Worked example — area under a parabola**
-
-Find the area under $y=x^2$ on $0\le x\le2$.
-
-$
-\begin{aligned}
-A&=\int_0^2x^2\,dx\\
-&=\left[\frac{x^3}{3}\right]_0^2=\frac83.
-\end{aligned}
-$
-
-**Worked example — line and parabola**
+### Example 1 — area between a line and a parabola
 
 Find the area enclosed by $y=2x$ and $y=x^2$.
 
+**Intersections**
+
 $
+2x=x^2\Rightarrow x(x-2)=0
+$
+
+The curves meet at $x=0$ and $x=2$. Between them, $2x$ is above $x^2$.
+
+**Area**
+
+\[
 \begin{aligned}
-2x&=x^2\Rightarrow x=0,2,\\
-A&=\int_0^2(2x-x^2)\,dx=\frac43.
+A&=\int_0^2(2x-x^2)\,dx\\
+&=\left[x^2-\frac{x^3}{3}\right]_0^2\\
+&=4-\frac83\\
+&=\frac43.
 \end{aligned}
-$
+\]
 
-**Worked example — first-quadrant ellipse**
+### Example 2 — first-quadrant area of an ellipse
 
-For $x^2/a^2+y^2/b^2=1$, the quadrant area is:
+Find the area in the first quadrant of the ellipse
+$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$.
 
-$
+Use the upper branch and integrate from $x=0$ to $x=a$:
+
+\[
 \begin{aligned}
 A&=\int_0^a b\sqrt{1-\frac{x^2}{a^2}}\,dx\\
-&=ab\int_0^1\sqrt{1-u^2}\,du=\frac{\pi ab}{4}.
+&=ab\int_0^1\sqrt{1-u^2}\,du\\
+&=\frac{\pi ab}{4}.
 \end{aligned}
-$
+\]
 
-**Worked example — parabolic cap**
+The substitution is $x=au$, so $dx=a\,du$. Multiplying this quadrant area by four gives the full ellipse area because the ellipse is symmetric about both coordinate axes.
 
-For $y^2=4px$ and $x=p$:
+### Example 3 — a parabolic cap
 
-$
+For $y^2=4ax$ and the double ordinate $x=a$, the endpoints are $y=\pm2a$:
+
+\[
 \begin{aligned}
-A&=\int_{-2p}^{2p}\left(p-\frac{y^2}{4p}\right)dy\\
-&=4p^2-\frac{4p^2}{3}=\frac{8p^2}{3}.
+A&=\int_{-2a}^{2a}\left(a-\frac{y^2}{4a}\right)dy\\
+&=\frac{8a^2}{3}.
 \end{aligned}
-$
+\]
 
-## Final revision map
+The same strip method works for any positive $a$; the chord coordinate determines the vertical limits.
 
-| Region cue | Strip | Setup |
+### Example 4 — a circle divided by a line
+
+The circle $x^2+y^2=4$ has radius $2$. The line $x+\sqrt3y=2$ is at distance
+
+\[
+d=\frac{2}{\sqrt{1+3}}=1
+\]
+
+from the centre. If $\theta$ is the minor central angle, then $d=2\cos(\theta/2)$, giving $\theta=2\pi/3$.
+
+The smaller region is the sector minus the triangle formed by its two radii:
+
+\[
+\begin{aligned}
+A_{\text{minor}}
+&=\frac12(2)^2\frac{2\pi}{3}
+-\frac12(2)^2\sin\frac{2\pi}{3}\\
+&=\frac{4\pi}{3}-\sqrt3.
+\end{aligned}
+\]
+
+The other region is the remainder of the circle:
+
+\[
+\begin{aligned}
+A_{\text{major}}
+&=4\pi-A_{\text{minor}}\\
+&=\frac{8\pi}{3}+\sqrt3.
+\end{aligned}
+\]
+
+## Common errors and final revision
+
+- A signed integral is not automatically a geometric area. Split wherever the integrand changes sign.
+- For vertical strips, write upper minus lower; for horizontal strips, write right minus left.
+- Use intersections to determine limits. Do not guess limits from a sketch that is not to scale.
+- A region bounded by a sideways parabola may be much simpler with $dy$ than with $dx$.
+- Symmetry reduces work only when the required region shares that symmetry.
+- If the boundary order changes, split the region before integrating.
+- State which of the two regions is being calculated when a line divides a circle.
+
+| Question cue | Setup | Check |
 |---|---|---|
-| Curve and $x$-axis | $dx$ | $\int |f(x)|dx$ |
-| Two curves given as $y=f(x),g(x)$ | $dx$ | $\int(y_{top}-y_{bottom})dx$ |
-| Sideways parabola / simple $x(y)$ boundaries | $dy$ | $\int(x_{right}-x_{left})dy$ |
-| Circle or ellipse symmetry | Half / quadrant | Confirm the region is symmetric |
-| Curves cross inside limits | Split the interval | Keep upper/lower order fixed per piece |
+| Curve and $x$-axis | $\int |f(x)|\,dx$ | Split at zeros |
+| Two curves as $y=f(x),g(x)$ | $\int(y_{\text{upper}}-y_{\text{lower}})\,dx$ | Find intersections first |
+| Sideways parabola | Horizontal strips | Right minus left |
+| Circle or ellipse | Standard branches | Confirm symmetry and limits |
+| Curves exchange order | Split the integral | Re-check each piece |
 
-[Formula Sheet](/topics/maths/applications-of-integrals/formula-sheet/) · [Boards Questions](/topics/maths/applications-of-integrals/boards-questions/) · [JEE Main](/topics/maths/applications-of-integrals/jee-mains/) · [JEE Advanced](/topics/maths/applications-of-integrals/jee-advanced/)
+[Chapter Formula Sheet](/topics/maths/applications-of-integrals/formula-sheet/) · [Elements Exercise 10 — Boards Questions](/topics/maths/applications-of-integrals/boards-questions/) · [JEE Main](/topics/maths/applications-of-integrals/jee-mains/) · [JEE Advanced](/topics/maths/applications-of-integrals/jee-advanced/) · [Resources](/topics/maths/applications-of-integrals/resources/)
