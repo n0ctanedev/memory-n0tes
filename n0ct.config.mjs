@@ -358,34 +358,256 @@ const config = {
         colors: {
           dark: {
             brandGradient: 'linear-gradient(115deg, #F25CFF 0%, #8C42FF 52%, #00E5FF 100%)',
-            palette: { primary:'#F25CFF', secondary:'#8C42FF', accent:'#00E5FF', surface:'#131626', text:'#E6EAF8', background:'#0B0D17', highlight:'#2A85FF', highlightText:'#080A15' },
-            codePalette: { background:'#0D1020', foreground:'#E6EAF8', comment:'#A3AED1', keyword:'#FF8DD6', string:'#9FE6B8', number:'#FFD18A', function:'#79DDF8', type:'#BDAAFF' },
+            palette: {
+              primary: '#F25CFF', secondary: '#8C42FF', accent: '#00E5FF',
+              surface: '#131626', text: '#E6EAF8', highlight: '#2A85FF',
+              highlightText: '#080A15', background: '#0B0D17',
+            },
+            codePalette: {
+              background: '#0D1020', foreground: '#E6EAF8',
+              comment: '#A3AED1', keyword: '#FF8DD6', string: '#9FE6B8',
+              number: '#FFD18A', function: '#79DDF8', type: '#BDAAFF',
+              variable: '#E8ECFA', tag: '#72DCEB', attribute: '#F6A8D8',
+              punctuation: '#C0CBE5', invalid: '#FF829A',
+            },
           },
           light: {
             brandGradient: 'linear-gradient(115deg, #B72DBF 0%, #7540CE 52%, #00AFC2 100%)',
-            palette: { primary:'#B72DBF', secondary:'#7540CE', accent:'#00AFC2', surface:'#FFFFFF', text:'#211D32', background:'#F6F5FB', highlight:'#286DCE', highlightText:'#FFFFFF' },
+            palette: {
+              primary: '#B72DBF', secondary: '#7540CE', accent: '#00AFC2',
+              surface: '#FFFFFF', text: '#211D32', highlight: '#286DCE',
+              highlightText: '#FFFFFF', background: '#F6F5FB',
+            },
+            codePalette: {
+              background: '#F3F1F8', foreground: '#29253D',
+              comment: '#68627F', keyword: '#92247E', string: '#08764D',
+              number: '#875400', function: '#00688F', type: '#5D3BA5',
+              variable: '#29253D', tag: '#006F88', attribute: '#92266B',
+              punctuation: '#514B64', invalid: '#B42345',
+            },
           },
         },
       },
       github: {
         label: 'GitHub',
         colors: {
-          dark: { brandGradient:'linear-gradient(115deg, #4493F8 0%, #8957E5 52%, #3FB950 100%)', palette:{ primary:'#4493F8',secondary:'#8957E5',accent:'#3FB950',surface:'#161B22',text:'#E6EDF3',background:'#0D1117',highlight:'#1F6FEB',highlightText:'#FFFFFF' } },
-          light: { palette:{ primary:'#0969DA',secondary:'#8250DF',accent:'#1A7F37',surface:'#FFFFFF',text:'#1F2328',background:'#F6F8FA' } },
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #4493F8 0%, #8957E5 52%, #3FB950 100%)',
+            palette: {
+              primary: '#4493F8', secondary: '#8957E5', accent: '#3FB950',
+              surface: '#161B22', text: '#E6EDF3', highlight: '#1F6FEB',
+              highlightText: '#FFFFFF', background: '#0D1117',
+            },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #0969DA 0%, #8250DF 52%, #1A7F37 100%)',
+            palette: {
+              primary: '#0969DA', secondary: '#8250DF', accent: '#1A7F37',
+              surface: '#FFFFFF', text: '#1F2328', highlight: '#DDF4FF',
+              highlightText: '#0550AE', background: '#F6F8FA',
+            },
+          },
         },
       },
-      dracula: {
-        label: 'Dracula',
-        colors: {
-          dark: { brandGradient:'linear-gradient(115deg, #BD93F9 0%, #FF79C6 52%, #8BE9FD 100%)', palette:{ primary:'#BD93F9',secondary:'#FF79C6',accent:'#8BE9FD',surface:'#343746',text:'#F8F8F2',background:'#282A36',highlight:'#44475A',highlightText:'#F8F8F2' } },
-          light: { palette:{ primary:'#644AC9',secondary:'#A3144D',accent:'#036A96',surface:'#ECE9DF',text:'#1F1F1F',background:'#FFFBEB' } },
-        },
-      },
+
       catppuccin: {
         label: 'Catppuccin',
         colors: {
-          dark: { brandGradient:'linear-gradient(115deg, #CBA6F7 0%, #F5C2E7 52%, #89DCEB 100%)', palette:{ primary:'#CBA6F7',secondary:'#F5C2E7',accent:'#89DCEB',surface:'#313244',text:'#CDD6F4',background:'#1E1E2E',highlight:'#89B4FA',highlightText:'#1E1E2E' } },
-          light: { palette:{ primary:'#8839EF',secondary:'#EA76CB',accent:'#179299',surface:'#E6E9EF',text:'#4C4F69',background:'#EFF1F5' } },
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #CBA6F7 0%, #F5C2E7 52%, #89DCEB 100%)',
+            palette: {
+              primary: '#CBA6F7', secondary: '#F5C2E7', accent: '#89DCEB',
+              surface: '#313244', text: '#CDD6F4', highlight: '#89B4FA',
+              highlightText: '#1E1E2E', background: '#1E1E2E',
+            },
+            codePalette: {
+              background: '#1E1E2E', foreground: '#CDD6F4',
+              comment: '#6C7086', keyword: '#CBA6F7', string: '#A6E3A1',
+              number: '#FAB387', function: '#89B4FA', type: '#F9E2AF',
+              variable: '#CDD6F4', tag: '#F38BA8', attribute: '#89DCEB',
+              punctuation: '#BAC2DE', invalid: '#F38BA8',
+            },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #8839EF 0%, #EA76CB 52%, #179299 100%)',
+            palette: {
+              primary: '#8839EF', secondary: '#EA76CB', accent: '#179299',
+              surface: '#E6E9EF', text: '#4C4F69', highlight: '#1E66F5',
+              highlightText: '#FFFFFF', background: '#EFF1F5',
+            },
+            codePalette: {
+              background: '#EFF1F5', foreground: '#4C4F69',
+              comment: '#9CA0B0', keyword: '#8839EF', string: '#40A02B',
+              number: '#FE640B', function: '#1E66F5', type: '#DF8E1D',
+              variable: '#4C4F69', tag: '#D20F39', attribute: '#179299',
+              punctuation: '#5C5F77', invalid: '#D20F39',
+            },
+          },
+        },
+      },
+      'rose-pine': {
+        label: 'Rosé Pine',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #C4A7E7 0%, #EBBCBA 52%, #9CCFD8 100%)',
+            palette: {
+              primary: '#C4A7E7', secondary: '#EBBCBA', accent: '#9CCFD8',
+              surface: '#1F1D2E', text: '#E0DEF4', highlight: '#403D52',
+              highlightText: '#E0DEF4', background: '#191724',
+            },
+            codePalette: {
+              background: '#191724', foreground: '#E0DEF4',
+              comment: '#6E6A86', keyword: '#C4A7E7', string: '#9CCFD8',
+              number: '#F6C177', function: '#31748F', type: '#EBBCBA',
+              variable: '#E0DEF4', tag: '#EB6F92', attribute: '#9CCFD8',
+              punctuation: '#908CAA', invalid: '#EB6F92',
+            },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #907AA9 0%, #D7827E 52%, #56949F 100%)',
+            palette: {
+              primary: '#907AA9', secondary: '#D7827E', accent: '#56949F',
+              surface: '#FFFAF3', text: '#464261', highlight: '#CEC9D6',
+              highlightText: '#464261', background: '#FAF4ED',
+            },
+            codePalette: {
+              background: '#FAF4ED', foreground: '#464261',
+              comment: '#9893A5', keyword: '#907AA9', string: '#286983',
+              number: '#EA9D34', function: '#286983', type: '#D7827E',
+              variable: '#464261', tag: '#B4637A', attribute: '#56949F',
+              punctuation: '#797593', invalid: '#B4637A',
+            },
+          },
+        },
+      },
+      evergreen: {
+        label: 'Evergreen',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #A9C89B 0%, #C5C69A 52%, #85B9A0 100%)',
+            palette: { primary: '#A9C89B', secondary: '#C5C69A', accent: '#85B9A0', surface: '#16221B', text: '#E1E9DF', highlight: '#31473A', highlightText: '#ECF2E8', background: '#0E1511' },
+            codePalette: { background: '#111A15', foreground: '#E1E9DF' },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #52764C 0%, #7A7442 52%, #367761 100%)',
+            palette: { primary: '#52764C', secondary: '#7A7442', accent: '#367761', surface: '#FBFCF7', text: '#29372C', highlight: '#DFE9D9', highlightText: '#2D3B2E', background: '#F1F5ED' },
+            codePalette: { background: '#F4F7EF', foreground: '#29372C' },
+          },
+        },
+      },
+      ember: {
+        label: 'Ember',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #E6A18B 0%, #D98C83 52%, #CDA4A0 100%)',
+            palette: { primary: '#E6A18B', secondary: '#D98C83', accent: '#CDA4A0', surface: '#231A1B', text: '#F0E3DE', highlight: '#4A3032', highlightText: '#F5E9E4', background: '#141011' },
+            codePalette: { background: '#1B1315', foreground: '#F0E3DE' },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #A84E4B 0%, #A85F53 52%, #875B63 100%)',
+            palette: { primary: '#A84E4B', secondary: '#A85F53', accent: '#875B63', surface: '#FFF9F5', text: '#392A2A', highlight: '#F1DEDA', highlightText: '#442A2B', background: '#FAF2ED' },
+            codePalette: { background: '#FFF6F1', foreground: '#392A2A' },
+          },
+        },
+      },
+      saffron: {
+        label: 'Saffron',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #E2C27A 0%, #D9A76D 52%, #B9BD8C 100%)',
+            palette: { primary: '#E2C27A', secondary: '#D9A76D', accent: '#B9BD8C', surface: '#231F16', text: '#EEE7D7', highlight: '#4A402B', highlightText: '#F2EBD7', background: '#14130C' },
+            codePalette: { background: '#1B1810', foreground: '#EEE7D7' },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #896629 0%, #96653A 52%, #667344 100%)',
+            palette: { primary: '#896629', secondary: '#96653A', accent: '#667344', surface: '#FFFCF4', text: '#383022', highlight: '#EFE4C8', highlightText: '#40331D', background: '#F8F4E8' },
+            codePalette: { background: '#FCF8ED', foreground: '#383022' },
+          },
+        },
+      },
+      blush: {
+        label: 'Blush',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(115deg, #DDA7C4 0%, #C79DBA 52%, #B9A4D0 100%)',
+            palette: { primary: '#DDA7C4', secondary: '#C79DBA', accent: '#B9A4D0', surface: '#221A21', text: '#EFE3EC', highlight: '#493447', highlightText: '#F5EAF2', background: '#141015' },
+            codePalette: { background: '#1B141B', foreground: '#EFE3EC' },
+          },
+          light: {
+            brandGradient: 'linear-gradient(115deg, #99577C 0%, #986486 52%, #75628D 100%)',
+            palette: { primary: '#99577C', secondary: '#986486', accent: '#75628D', surface: '#FFFAFC', text: '#3B2D38', highlight: '#F0DFE8', highlightText: '#43303B', background: '#F8F1F5' },
+            codePalette: { background: '#FCF5F8', foreground: '#3B2D38' },
+          },
+        },
+      },
+      nord: {
+        label: 'Nord',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(110deg, #88C0D0 0%, #81A1C1 55%, #8FBCBB 100%)',
+            palette: {
+              primary: '#88C0D0', secondary: '#81A1C1', accent: '#8FBCBB',
+              surface: '#3B4252', text: '#ECEFF4', highlight: '#5E81AC',
+              highlightText: '#ECEFF4', background: '#2E3440',
+            },
+            codePalette: {
+              background: '#2E3440', foreground: '#ECEFF4',
+              comment: '#7B88A1', keyword: '#81A1C1', string: '#A3BE8C',
+              number: '#B48EAD', function: '#88C0D0', type: '#EBCB8B',
+              variable: '#ECEFF4', tag: '#8FBCBB', attribute: '#D08770',
+              punctuation: '#D8DEE9', invalid: '#BF616A',
+            },
+          },
+          light: {
+            brandGradient: 'linear-gradient(110deg, #5E81AC 0%, #81A1C1 55%, #5E9FA6 100%)',
+            palette: {
+              primary: '#5E81AC', secondary: '#81A1C1', accent: '#5E9FA6',
+              surface: '#E5E9F0', text: '#2E3440', highlight: '#D8DEE9',
+              highlightText: '#2E3440', background: '#ECEFF4',
+            },
+            codePalette: {
+              background: '#ECEFF4', foreground: '#2E3440',
+              comment: '#68758A', keyword: '#5E81AC', string: '#3B6B45',
+              number: '#8C5B76', function: '#4C789E', type: '#8A641E',
+              variable: '#2E3440', tag: '#397B78', attribute: '#985B45',
+              punctuation: '#4C566A', invalid: '#B5484D',
+            },
+          },
+        },
+      },
+      flexoki: {
+        label: 'Flexoki',
+        colors: {
+          dark: {
+            brandGradient: 'linear-gradient(110deg, #DA702C 0%, #D0A215 52%, #879A39 100%)',
+            palette: {
+              primary: '#DA702C', secondary: '#D0A215', accent: '#879A39',
+              surface: '#1C1B1A', text: '#CECDC3', highlight: '#4385BE',
+              highlightText: '#100F0F', background: '#100F0F',
+            },
+            codePalette: {
+              background: '#100F0F', foreground: '#CECDC3',
+              comment: '#878580', keyword: '#DA702C', string: '#879A39',
+              number: '#D0A215', function: '#4385BE', type: '#BC5215',
+              variable: '#CECDC3', tag: '#66800B', attribute: '#CE5D97',
+              punctuation: '#B7B5AC', invalid: '#D14D41',
+            },
+          },
+          light: {
+            brandGradient: 'linear-gradient(110deg, #BC5215 0%, #DA702C 52%, #66800B 100%)',
+            palette: {
+              primary: '#BC5215', secondary: '#4385BE', accent: '#66800B',
+              surface: '#F2F0E5', text: '#100F0F', highlight: '#DAD8CE',
+              highlightText: '#100F0F', background: '#FFFCF0',
+            },
+            codePalette: {
+              background: '#FFFCF0', foreground: '#100F0F',
+              comment: '#6F6E69', keyword: '#BC5215', string: '#66800B',
+              number: '#8A6A00', function: '#205EA6', type: '#AF3029',
+              variable: '#100F0F', tag: '#3D6B3D', attribute: '#A02F6F',
+              punctuation: '#575653', invalid: '#AF3029',
+            },
+          },
         },
       },
     },
