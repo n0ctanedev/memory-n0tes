@@ -28,5 +28,4 @@
   gap: 0.5rem;
 }
 
-/* ThemeSvg.astro owns SVG sizing. Do not set an intrinsic minimum width here:
-   that would override its viewport-aware max-width/max-height and force scroll. */
+/* SVG rendering and viewport sizing are owned by Starlight-N0ct's ThemeSvg component. */
