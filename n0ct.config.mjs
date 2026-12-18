@@ -135,6 +135,17 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
+          id: 'chapter-maths-relations-functions-2026-12-18',
+          content: 'Maths - Relations and Functions notes have been added with CHSE-core relation and function properties, a separate JEE extension and verified revision sourcing.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open notes',
+            href: '/topics/maths/relations-and-functions/',
+          },
+          endDate: '2027-02-18',
+        },
+        {
           id: 'chapter-maths-cnd-notes-refactor-2026-12-17',
           content: 'Maths - Continuity and Differentiability notes have been refactored with CHSE explanations, synced revision videos and a filled JEE Main extension.',
           variant: 'tip',

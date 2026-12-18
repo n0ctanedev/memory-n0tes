@@ -1,0 +1,475 @@
+---
+title: "Relations and Functions"
+description: "Odisha CHSE Class XII Mathematics notes on relation properties, equivalence relations, and one-one and onto functions."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Relations"
+  - "Domain"
+  - "Codomain"
+  - "Range"
+  - "Reflexive relation"
+  - "Symmetric relation"
+  - "Transitive relation"
+  - "Equivalence relation"
+  - "Functions"
+  - "One-one function"
+  - "Injective function"
+  - "Onto function"
+  - "Surjective function"
+  - "Set operations"
+  - "Composition of functions"
+  - "Inverse function"
+  - "Even function"
+  - "Odd function"
+  - "Cartesian product"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Relations and Functions
+
+<small>Elements of Mathematics · Class XII · Chapter 1 · Odisha CHSE</small>
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="relations-and-functions-revision">
+    <TabItem label="Quick Revision · 27 min">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/aTilIIQvgJU"
+          title="Relations and Functions RAPID REVSION | Class 12 Maths Chapter-1 | CBSE 2026-27 | Kuldeep Sir"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: not listed</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+**Chapter One-Shot · 60–90 min:** Not yet sourced. No approved full-chapter video with a verified runtime in the required range was confirmed.
+
+## Chapter map
+
+- [Relations and ordered pairs](#relations-and-ordered-pairs)
+- [Types of relations on a set](#types-of-relations-on-a-set)
+- [Equivalence relations](#equivalence-relations)
+- [Functions](#functions)
+- [One-one and onto functions](#one-one-and-onto-functions)
+- [Worked checks](#worked-checks)
+- [Final revision map](#final-revision-map)
+
+## CHSE scope
+
+The CHSE Class XII syllabus prescribes **reflexive, symmetric, transitive and equivalence relations**, together with **one-one and onto functions**. The sections below keep those topics as the Board core. Set algebra, into functions, composition and inverse functions are kept in the final entrance-exam extension rather than mixed into the CHSE sequence.
+
+## Relations and ordered pairs
+
+A relation describes which elements of one set are connected to elements of another set. The ordered pair $(a,b)$ records the first element $a$ and the second element $b$; order matters.
+
+For sets $A$ and $B$, their Cartesian product is the set of all ordered pairs whose first component belongs to $A$ and second component belongs to $B$.
+
+{/* reference-formula */}
+$
+\boxed{A\times B=\{(a,b):a\in A,\ b\in B\}}
+$
+
+A relation $R$ from $A$ to $B$ is any subset of this Cartesian product.
+
+{/* reference-formula */}
+$
+\boxed{R\subseteq A\times B}
+$
+
+If $(a,b)\in R$, we say that $a$ is related to $b$ and write $aRb$. If both sets are the same, the relation is called a relation **on** $A$.
+
+{/* reference-formula */}
+$
+\boxed{R\text{ is a relation on }A\iff R\subseteq A\times A}
+$
+
+**Domain, codomain and range**
+
+- The **domain** contains the first components that actually occur in the relation.
+- The **codomain** is the target set specified in the relation, namely $B$.
+- The **range** contains the second components that actually occur. It is always a subset of the codomain.
+
+{/* reference-formula */}
+$
+\boxed{\operatorname{dom}(R)=\{a\in A:\exists b\in B,\ (a,b)\in R\}}
+$
+
+{/* reference-formula */}
+$
+\boxed{\operatorname{range}(R)=\{b\in B:\exists a\in A,\ (a,b)\in R\}}
+$
+
+**Worked example**
+
+Let $A=\{1,2,3\}$ and $R=\{(1,1),(1,2),(2,2)\}$.
+
+- Domain: $\{1,2\}$, because only $1$ and $2$ occur as first components.
+- Codomain: $A=\{1,2,3\}$, because the relation is defined on $A$.
+- Range: $\{1,2\}$, because only $1$ and $2$ occur as second components.
+
+The pair $(3,3)$ is absent, so this relation is not reflexive on $A$.
+
+## Types of relations on a set
+
+In this section, $R$ is a relation **on** a set $A$. Every variable in the definitions belongs to $A$.
+
+### Reflexive relation
+
+A relation is reflexive when every element is related to itself. The diagonal pair $(a,a)$ must be present for **every** element of $A$.
+
+{/* reference-formula */}
+$
+\boxed{(a,a)\in R\quad\forall a\in A}
+$
+
+For $A=\{1,2,3\}$, a reflexive relation must contain $(1,1)$, $(2,2)$ and $(3,3)$. Extra pairs may also be present.
+
+### Symmetric relation
+
+A relation is symmetric when reversing any related pair gives another pair in the relation.
+
+{/* reference-formula */}
+$
+\boxed{(a,b)\in R\Longrightarrow(b,a)\in R\quad\forall a,b\in A}
+$
+
+For example, if $(1,2)\in R$, then $(2,1)$ must also belong to $R$. A symmetric relation does not have to contain every diagonal pair.
+
+### Transitive relation
+
+A relation is transitive when two consecutive links imply the direct link from the first element to the last.
+
+{/* reference-formula */}
+$
+\boxed{(a,b)\in R\ \land\ (b,c)\in R\Longrightarrow(a,c)\in R}
+$
+
+For example, if $(1,2)$ and $(2,3)$ are in $R$, then $(1,3)$ must also be in $R$.
+
+### How to test a finite relation
+
+1. **Reflexive:** list the elements of $A$ and check that every required diagonal pair is present.
+2. **Symmetric:** for every pair $(a,b)$, check that its reverse $(b,a)$ is present.
+3. **Transitive:** whenever two pairs can be joined as $(a,b)$ and $(b,c)$, check that $(a,c)$ is present.
+
+A relation can satisfy one, two, all three or none of these properties. Do not infer one property from another.
+
+## Equivalence relations
+
+A relation on $A$ is an **equivalence relation** precisely when it is reflexive, symmetric and transitive.
+
+{/* reference-formula */}
+$
+\boxed{R\text{ is an equivalence relation}\iff R\text{ is reflexive, symmetric and transitive}}
+$
+
+**Worked example**
+
+On $A=\{1,2,3\}$, consider
+
+$
+R=\{(1,1),(2,2),(3,3),(1,2),(2,1)\}.
+$
+
+- It is reflexive: all three diagonal pairs are present.
+- It is symmetric: the extra pair $(1,2)$ is accompanied by $(2,1)$; the diagonal pairs are their own reverses.
+- It is transitive: the possible two-step links among $1$ and $2$ produce $(1,1)$, $(1,2)$, $(2,1)$ or $(2,2)$, all of which are present. The element $3$ is related only to itself, so its two-step link also remains in $R$.
+
+Therefore, $R$ is an equivalence relation.
+
+**Elements example — congruence modulo**
+
+For integers $a$ and $b$, and a fixed positive integer $m$, write $a\equiv b\pmod m$ when $m$ divides $a-b$.
+
+$
+\begin{aligned}
+a&\equiv a\pmod m && \text{(reflexive)},\\
+a\equiv b\pmod m&\Longrightarrow b\equiv a\pmod m && \text{(symmetric)},\\
+a\equiv b\pmod m,\ b\equiv c\pmod m
+&\Longrightarrow a\equiv c\pmod m && \text{(transitive)}.
+\end{aligned}
+$
+
+Thus congruence modulo $m$ is an equivalence relation on the integers. This is a useful concrete example of the three defining properties.
+
+## Functions
+
+A function is a special relation in which **each input has exactly one output**. For a function from $A$ to $B$, we write $f:A\to B$ and denote the image of $x$ by $f(x)$.
+
+{/* reference-formula */}
+$
+\boxed{\forall x\in A,\ \exists!\,y\in B\text{ such that }y=f(x)}
+$
+
+The symbol $\exists!$ means “there exists exactly one”.
+
+**Keep these three sets distinct**
+
+| Term | Meaning |
+|---|---|
+| Domain $A$ | All permitted inputs |
+| Codomain $B$ | The declared target set |
+| Range $f(A)$ | Values actually attained by the function |
+
+The range can equal the codomain, or it can be a proper subset of it. A value in the codomain need not be attained unless the function is onto.
+
+**Function or not?**
+
+- A domain element cannot have two different images.
+- Every domain element must have an image.
+- Different domain elements are allowed to share the same image. That does not stop the relation from being a function.
+- Several codomain elements may remain unused.
+
+For a finite function, inspect each input: it must have exactly one outgoing assignment. Do not reject a function merely because two inputs lead to the same output.
+
+## One-one and onto functions
+
+These are the two function properties explicitly named in the CHSE Class XII syllabus.
+
+### One-one function — injective
+
+A function is one-one when distinct inputs always have distinct images. Equivalently, equal images can come only from equal inputs.
+
+{/* reference-formula */}
+$
+\boxed{f(x_1)=f(x_2)\Longrightarrow x_1=x_2}
+$
+
+To **prove** one-one, begin with $f(x_1)=f(x_2)$ for arbitrary $x_1,x_2$ in the domain and show that $x_1=x_2$.
+
+To **disprove** one-one, find just one pair of distinct inputs with the same image.
+
+### Onto function — surjective
+
+A function $f:A\to B$ is onto when every element of the codomain is the image of at least one domain element.
+
+{/* reference-formula */}
+$
+\boxed{\forall y\in B,\ \exists x\in A:\ f(x)=y}
+$
+
+This is equivalent to saying that the range equals the codomain.
+
+{/* reference-formula */}
+$
+\boxed{f(A)=B\iff f\text{ is onto}}
+$
+
+To **prove** onto, take an arbitrary $y\in B$, solve $y=f(x)$ and verify that the resulting $x$ belongs to $A$.
+
+To **disprove** onto, identify one codomain element that has no preimage.
+
+### Bijective function
+
+A function that is both one-one and onto is called **bijective**. Check the two properties separately: injectivity concerns repeated images, while surjectivity concerns whether the whole codomain is reached.
+
+### Finite mapping comparison
+
+| Domain $A$ | Codomain $B$ | Assignments | One-one? | Onto? |
+|---|---|---|---|---|
+| $\{1,2,3\}$ | $\{a,b,c\}$ | $1\mapsto a,\ 2\mapsto b,\ 3\mapsto c$ | Yes | Yes |
+| $\{1,2,3\}$ | $\{a,b,c\}$ | $1\mapsto a,\ 2\mapsto a,\ 3\mapsto b$ | No | No |
+| $\{1,2,3\}$ | $\{a,b\}$ | $1\mapsto a,\ 2\mapsto b,\ 3\mapsto b$ | No | Yes |
+| $\{1,2\}$ | $\{a,b,c\}$ | $1\mapsto a,\ 2\mapsto b$ | Yes | No |
+
+The same assignment can change classification if its domain or codomain changes. Always read the complete declaration $f:A\to B$ before deciding.
+
+## Worked checks
+
+### Check 1 — proving a function is one-one and onto
+
+Let $f:\mathbb R\to\mathbb R$ be defined by $f(x)=3x-5$.
+
+**One-one:** Assume $f(x_1)=f(x_2)$.
+
+$
+\begin{aligned}
+3x_1-5&=3x_2-5,\\
+3x_1&=3x_2,\\
+x_1&=x_2.
+\end{aligned}
+$
+
+Hence $f$ is one-one.
+
+**Onto:** Take any $y\in\mathbb R$. Solve $y=3x-5$:
+
+$
+x=\frac{y+5}{3}.
+$
+
+Since $y$ is real, this $x$ is also real and belongs to the domain. Substituting it gives $f(x)=y$. Every real codomain value is attained, so $f$ is onto.
+
+Therefore, $f$ is bijective.
+
+### Check 2 — why the declared domain matters
+
+Consider $g:\mathbb R\to\mathbb R$, $g(x)=x^2$.
+
+$
+g(1)=1=g(-1),\qquad 1\ne-1.
+$
+
+Thus $g$ is not one-one. It is also not onto $\mathbb R$, because no real input produces a negative output.
+
+Now restrict both sets: $h:[0,\infty)\to[0,\infty)$, $h(x)=x^2$. This function is one-one on the restricted domain, and every non-negative real number has a non-negative square root. Hence $h$ is onto as well.
+
+The formula alone does not determine whether a function is one-one or onto; the domain and codomain are part of the definition.
+
+## Final revision map
+
+| What to check | Exact test |
+|---|---|
+| Relation from $A$ to $B$ | $R\subseteq A\times B$ |
+| Relation on $A$ | $R\subseteq A\times A$ |
+| Reflexive | Every $(a,a)$ is present |
+| Symmetric | $(a,b)\in R\Rightarrow(b,a)\in R$ |
+| Transitive | $(a,b),(b,c)\in R\Rightarrow(a,c)\in R$ |
+| Equivalence relation | Reflexive + symmetric + transitive |
+| Function | Every domain element has exactly one image |
+| One-one | $f(x_1)=f(x_2)\Rightarrow x_1=x_2$ |
+| Onto | Range = codomain |
+| Bijective | One-one and onto |
+
+## JEE-only extension — beyond the CHSE Board core
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  The following additions are included for JEE Main 2027 and the latest published JEE Advanced 2026 syllabus reference. They are not prescribed in the CHSE Class XII Relations and Functions chapter list. The JEE Advanced 2027 syllabus page still says “Coming soon”; do not treat the 2026 reference as confirmation of 2027 scope.
+</Callout>
+
+### Set operations and algebra — JEE Main 2027 and JEE Advanced 2026
+
+For a fixed universal set $U$, the complement $A'$ contains the elements of $U$ that are not in $A$.
+
+{/* reference-formula */}
+$
+\boxed{A\cup B=\{x:x\in A\text{ or }x\in B\}}
+$
+
+{/* reference-formula */}
+$
+\boxed{A\cap B=\{x:x\in A\text{ and }x\in B\}}
+$
+
+{/* reference-formula */}
+$
+\boxed{A-B=A\cap B'}
+$
+
+The power set contains every subset of $A$.
+
+{/* reference-formula */}
+$
+\boxed{\mathcal P(A)=\{S:S\subseteq A\}}
+$
+
+For two sets, the symmetric difference contains elements belonging to exactly one of the sets. It is explicitly listed in the JEE Advanced 2026 syllabus.
+
+{/* reference-formula */}
+$
+\boxed{A\triangle B=(A-B)\cup(B-A)}
+$
+
+De Morgan's laws:
+
+{/* reference-formula */}
+$
+\boxed{(A\cup B)'=A'\cap B'}
+$
+
+{/* reference-formula */}
+$
+\boxed{(A\cap B)'=A'\cup B'}
+$
+
+For finite sets, the Cartesian product has one ordered pair for each choice of a first and second component.
+
+{/* reference-formula */}
+$
+\boxed{|A\times B|=|A|\,|B|}
+$
+
+### Into functions — JEE Main 2027 and JEE Advanced 2026
+
+A function is into when at least one element of its codomain is not attained. In set notation, its range is a proper subset of its codomain.
+
+{/* reference-formula */}
+$
+\boxed{f(A)\subsetneq B\Longrightarrow f:A\to B\text{ is into}}
+$
+
+An into function may still be one-one. “Into” does not mean “not a function”; it describes how much of the codomain is reached.
+
+### Composition of functions — JEE Main 2027 and JEE Advanced 2026
+
+If the range of $g$ lies within the domain of $f$, the composition $f\circ g$ is defined by applying $g$ first and then $f$.
+
+{/* reference-formula */}
+$
+\boxed{(f\circ g)(x)=f(g(x))}
+$
+
+Composition is not commutative in general: $f\circ g$ and $g\circ f$ may be different, and one may be defined when the other is not. Check the domain and codomain before composing.
+
+### Inverse functions — JEE Advanced 2026 reference
+
+A function is invertible exactly when it is bijective. Its inverse reverses the input-output correspondence.
+
+{/* reference-formula */}
+$
+\boxed{f^{-1}:B\to A,\qquad f^{-1}(y)=x\iff f(x)=y}
+$
+
+The two identity relations are:
+
+{/* reference-formula */}
+$
+\boxed{f^{-1}\circ f=I_A}
+$
+
+{/* reference-formula */}
+$
+\boxed{f\circ f^{-1}=I_B}
+$
+
+### Even and odd functions — JEE Advanced 2026 reference
+
+These definitions apply when the domain is symmetric about zero.
+
+{/* reference-formula */}
+$
+\boxed{f(-x)=f(x)\Longrightarrow f\text{ is even}}
+$
+
+{/* reference-formula */}
+$
+\boxed{f(-x)=-f(x)\Longrightarrow f\text{ is odd}}
+$
+
+An even function has a graph symmetric about the $y$-axis; an odd function has a graph symmetric about the origin.
+
+### Algebra and common families of functions — JEE Advanced 2026 reference
+
+For functions with a common domain, define their sum, difference and product pointwise. The quotient is defined only where the denominator function is non-zero.
+
+$
+\begin{aligned}
+(f+g)(x)&=f(x)+g(x),\\
+(f-g)(x)&=f(x)-g(x),\\
+(fg)(x)&=f(x)g(x),\\
+\left(\frac fg\right)(x)&=\frac{f(x)}{g(x)},\qquad g(x)\ne0.
+\end{aligned}
+$
+
+The official Advanced list also names polynomial, trigonometric, exponential, logarithmic, power, absolute-value and greatest-integer functions. For any such function, check its natural domain and the effect of restricting the domain/codomain before making claims about injectivity, surjectivity or invertibility.

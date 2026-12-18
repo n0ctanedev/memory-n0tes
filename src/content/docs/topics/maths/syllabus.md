@@ -5,7 +5,7 @@ sidebar:
   label: "Syllabus"
 ---
 
-> Shared official-source sessions, examination weightage and the complete source register remain in the repository-level `SYLLABUS.md`. This subject page is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
+> Shared official-source sessions, examination weightage and the complete source register remain in the repository-level \`SYLLABUS.md\`. This subject page is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
 
 # Mathematics — Class XII syllabus
 
@@ -13,7 +13,7 @@ sidebar:
 
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE Main 2027 | NEET UG 2026 |
 |---|---|---|---|
-| Relations and Functions | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
+| [Relations and Functions](/topics/maths/relations-and-functions/) | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
 | Matrices | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
@@ -27,7 +27,7 @@ sidebar:
 | Linear Programming | Included; Unit V (5 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
 | [Probability](/topics/maths/probability/) | Included; Unit VI (8 marks) | Partial — probability is included in Unit 13, which also includes Statistics and probability distributions. | Not included. |
 
-Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching `index.mdx` actually exists; add the new link to this same table in the chapter-creation change.
+Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching \`index.mdx\` actually exists; add the new link to this same table in the chapter-creation change.
 
 ## 3.2 Detailed chapter syllabus and exam tags
 
@@ -42,6 +42,13 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Relations and types of relations; equivalence relations.
 - Functions: one-one, into and onto; composition of functions.
 - **JEE-only additions to this CHSE chapter:** set operations and composition/into-function coverage not enumerated in the CHSE Class XII chapter description.
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Sets and their representations; empty, finite and infinite sets; set algebra, intersection, complement, difference and symmetric difference; De Morgan's laws.
+- Cartesian products of finite sets, ordered pairs, relations, domains/codomains of relations and equivalence relations.
+- Functions as mappings; domain, codomain and range; invertible, even, odd, into, onto and one-one functions; polynomial, trigonometric, exponential, logarithmic, power, absolute-value and greatest-integer functions; sum, difference, product and composition.
+- **Advanced-only / expanded coverage:** symmetric difference, finite Cartesian-product coverage, inverse/invertible functions, even/odd functions and the explicitly named function families are retained in the final entrance section of the notes.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still says “Coming soon” (checked 18 December 2026). The 2026 list is a reference only, not confirmed 2027 scope.
 
 **NEET UG 2026:** Not applicable — no Mathematics paper.
 
@@ -218,7 +225,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 **Elements textbook context**
 - Bernoulli trials and the binomial distribution are retained as wider textbook study only; they are not listed in the checked JEE Main 2027 or JEE Advanced 2026 Probability syllabus units.
 
-**NEET UG 2026:** Not applicable.
+**NEET UG 2026:** Not applicable — no Mathematics paper.
 
 ### Mathematics syllabus guardrails
 
