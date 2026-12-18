@@ -5,7 +5,7 @@ sidebar:
   label: "Syllabus"
 ---
 
-> Shared official-source sessions, examination weightage and the complete source register remain in the repository-level \`SYLLABUS.md\`. This subject page is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
+> Shared official-source sessions, examination weightage and the complete source register remain in the repository-level `SYLLABUS.md`. This subject page is the detailed chapter/subtopic map and the required syllabus gate for all pages in this subject.
 
 # Mathematics — Class XII syllabus
 
@@ -27,7 +27,7 @@ sidebar:
 | Linear Programming | Included; Unit V (5 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
 | [Probability](/topics/maths/probability/) | Included; Unit VI (8 marks) | Partial — probability is included in Unit 13, which also includes Statistics and probability distributions. | Not included. |
 
-Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching \`index.mdx\` actually exists; add the new link to this same table in the chapter-creation change.
+Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching `index.mdx` actually exists; add the new link to this same table in the chapter-creation change.
 
 ## 3.2 Detailed chapter syllabus and exam tags
 
@@ -51,6 +51,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 - **Session boundary:** the official JEE Advanced 2027 syllabus page still says “Coming soon” (checked 18 December 2026). The 2026 list is a reference only, not confirmed 2027 scope.
 
 **NEET UG 2026:** Not applicable — no Mathematics paper.
+
 
 ### M2. Inverse Trigonometric Functions
 
@@ -225,7 +226,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 **Elements textbook context**
 - Bernoulli trials and the binomial distribution are retained as wider textbook study only; they are not listed in the checked JEE Main 2027 or JEE Advanced 2026 Probability syllabus units.
 
-**NEET UG 2026:** Not applicable — no Mathematics paper.
+**NEET UG 2026:** Not applicable.
 
 ### Mathematics syllabus guardrails
 
