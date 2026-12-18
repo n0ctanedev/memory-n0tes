@@ -1,0 +1,346 @@
+---
+title: "Relations and Functions — General MCQ"
+description: "Twenty-five progressive questions on relations, equivalence properties, and one-one and onto functions."
+sidebar:
+  label: "General MCQ"
+  order: 2
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Relations and Functions — General MCQ
+
+Twenty-five questions progress from relation notation and property checks to equivalence relations and function classification. The questions test the CHSE core and its prerequisite language; they are original practice, not past-paper questions.
+
+## Relations and ordered pairs
+
+<Quiz id="math-relfunc-general-01" title="Cartesian product">
+Let $A=\{1,2\}$ and $B=\{p,q\}$. Which is $A\times B$?
+
+- [ ] $\{(p,1),(p,2),(q,1),(q,2)\}$
+- [x] $\{(1,p),(1,q),(2,p),(2,q)\}$
+- [ ] $\{(1,1),(2,2),(p,p),(q,q)\}$
+- [ ] $\{(1,p),(2,q)\}$
+
+---
+
+The first component must come from $A$ and the second from $B$. Each choice of a first and second component forms one ordered pair.
+</Quiz>
+
+<Quiz id="math-relfunc-general-02" title="Number of ordered pairs">
+If $|A|=3$ and $|B|=4$, how many ordered pairs are in $A\times B$?
+
+- [ ] $7$
+- [ ] $9$
+- [x] $12$
+- [ ] $16$
+
+---
+
+There are $|A|\,|B|=3\times4=12$ independent choices of an ordered pair.
+</Quiz>
+
+<Quiz id="math-relfunc-general-03" title="Relation from one set to another">
+A relation from $A$ to $B$ is:
+
+- [ ] Always equal to $A\times B$
+- [x] Any subset of $A\times B$
+- [ ] Any subset of $A\cup B$
+- [ ] A subset of $B\times A$ only
+
+---
+
+A relation selects any collection of the ordered pairs in $A\times B$, including the empty collection.
+</Quiz>
+
+<Quiz id="math-relfunc-general-04" title="Domain of a finite relation">
+Let $A=\{1,2,3\}$ and $R=\{(1,a),(2,b),(2,c)\}$. What is the domain of $R$?
+
+- [ ] $\{a,b,c\}$
+- [ ] $\{1,2,3\}$
+- [x] $\{1,2\}$
+- [ ] $\{1,2,3,a,b,c\}$
+
+---
+
+The domain of a relation consists of the first components that actually occur. The element $3$ does not occur as a first component.
+</Quiz>
+
+<Quiz id="math-relfunc-general-05" title="Range of a finite relation">
+For $R=\{(1,2),(2,2),(3,1)\}$, its range is:
+
+- [ ] $\{1,2,3\}$
+- [x] $\{1,2\}$
+- [ ] $\{2,3\}$
+- [ ] $\{1,2,2,3\}$
+
+---
+
+The range contains the distinct second components that occur: $2$ and $1$.
+</Quiz>
+
+## Properties of relations
+
+<Quiz id="math-relfunc-general-06" title="Reflexive relation">
+On $A=\{1,2,3\}$, which relation is reflexive?
+
+- [ ] $\{(1,1),(2,2)\}$
+- [x] $\{(1,1),(2,2),(3,3),(1,2)\}$
+- [ ] $\{(1,2),(2,1),(2,3),(3,2)\}$
+- [ ] $\varnothing$
+
+---
+
+A reflexive relation must contain $(a,a)$ for every $a\in A$. The second option contains all three required diagonal pairs.
+</Quiz>
+
+<Quiz id="math-relfunc-general-07" title="Symmetric relation">
+Which condition defines a symmetric relation on $A$?
+
+- [ ] $(a,a)\in R$ for every $a\in A$
+- [x] $(a,b)\in R$ implies $(b,a)\in R$
+- [ ] $(a,b),(b,c)\in R$ imply $(a,c)\in R$
+- [ ] Every element has exactly one image
+
+---
+
+Symmetry requires every ordered pair to be accompanied by its reversed pair. It does not require all diagonal pairs.
+</Quiz>
+
+<Quiz id="math-relfunc-general-08" title="Transitive relation">
+A relation $R$ on $A$ is transitive when:
+
+- [ ] $(a,b)\in R$ implies $(b,a)\in R$
+- [ ] $(a,a)\in R$ for every $a\in A$
+- [x] $(a,b),(b,c)\in R$ imply $(a,c)\in R$
+- [ ] Every element is related to every other element
+
+---
+
+Transitivity joins two consecutive links and requires the direct link from the first element to the last.
+</Quiz>
+
+<Quiz id="math-relfunc-general-09" title="Testing symmetry">
+Let $R=\{(1,1),(2,2),(1,2),(2,1)\}$. Which statement is correct?
+
+- [ ] $R$ is not symmetric because $(1,1)$ is repeated
+- [x] $R$ is symmetric
+- [ ] $R$ is not symmetric because it lacks $(1,2)$
+- [ ] Symmetry cannot be tested without a function rule
+
+---
+
+The reverse of $(1,2)$ is $(2,1)$, which is present. Each diagonal pair is its own reverse, so the relation is symmetric.
+</Quiz>
+
+<Quiz id="math-relfunc-general-10" title="Reflexivity check">
+On $A=\{a,b,c\}$, a relation contains $(a,a)$ and $(b,b)$ but not $(c,c)$. It is:
+
+- [ ] Reflexive
+- [x] Not reflexive
+- [ ] Necessarily symmetric
+- [ ] Necessarily transitive
+
+---
+
+Reflexivity requires the diagonal pair for every element of the set. The missing pair $(c,c)$ is enough to disprove it.
+</Quiz>
+
+<Quiz id="math-relfunc-general-11" title="Transitivity check">
+Let $R=\{(1,2),(2,3),(1,3)\}$. Which property does this relation fail on $A=\{1,2,3\}$?
+
+- [ ] Transitivity only
+- [ ] Symmetry only
+- [x] Reflexivity and symmetry
+- [ ] None of these
+
+---
+
+The relation is not reflexive because none of the three required diagonal pairs is present. It is not symmetric because $(1,2)$ has no reverse $(2,1)$. The only two-step chain is $(1,2),(2,3)$, and its required pair $(1,3)$ is present, so it is transitive.
+</Quiz>
+
+<Quiz id="math-relfunc-general-12" title="Equivalence relation definition">
+A relation on a set is an equivalence relation if it is:
+
+- [ ] Reflexive and symmetric only
+- [ ] Symmetric and transitive only
+- [ ] Reflexive and transitive only
+- [x] Reflexive, symmetric and transitive
+
+---
+
+All three properties are necessary. A relation missing even one of them is not an equivalence relation.
+</Quiz>
+
+<Quiz id="math-relfunc-general-13" title="Equality relation">
+On any non-empty set $A$, the equality relation $R=\{(a,a):a\in A\}$ is:
+
+- [ ] Symmetric only
+- [ ] Transitive only
+- [x] An equivalence relation
+- [ ] Not reflexive
+
+---
+
+Every element is related to itself; each pair is a diagonal pair and reverses to itself; and two equality links imply equality. Thus all three properties hold.
+</Quiz>
+
+<Quiz id="math-relfunc-general-14" title="Congruence modulo">
+For integers, the relation $aRb$ defined by $a-b$ being divisible by $5$ is:
+
+- [ ] Not reflexive
+- [ ] Reflexive but not symmetric
+- [ ] Symmetric but not transitive
+- [x] An equivalence relation
+
+---
+
+For every integer $a$, $5$ divides $a-a=0$. If $5$ divides $a-b$, it divides $b-a$; and if it divides both $a-b$ and $b-c$, it divides their sum $a-c$. Hence the relation is reflexive, symmetric and transitive.
+</Quiz>
+
+## Functions and their properties
+
+<Quiz id="math-relfunc-general-15" title="Definition of a function">
+A relation from $A$ to $B$ is a function when:
+
+- [ ] Every element of $B$ has exactly one preimage
+- [ ] Distinct inputs always have distinct images
+- [x] Every element of $A$ has exactly one image in $B$
+- [ ] Every element of $A$ has at least two images
+
+---
+
+A function assigns exactly one output to each permitted input. Different inputs may still share the same output.
+</Quiz>
+
+<Quiz id="math-relfunc-general-16" title="Not a function">
+Let $A=\{1,2\}$ and $B=\{a,b\}$. Which relation is not a function from $A$ to $B$?
+
+- [ ] $\{(1,a),(2,b)\}$
+- [ ] $\{(1,b),(2,b)\}$
+- [x] $\{(1,a),(1,b),(2,a)\}$
+- [ ] $\{(1,a),(2,a)\}$
+
+---
+
+In the third relation, the input $1$ has two different images. A function cannot assign two outputs to the same input.
+</Quiz>
+
+<Quiz id="math-relfunc-general-17" title="Repeated images">
+A relation assigns $1\mapsto a$, $2\mapsto a$ and $3\mapsto b$. Which statement is correct?
+
+- [ ] It is not a function because two inputs share an image
+- [x] It is a function but is not one-one
+- [ ] It is one-one because every input has an image
+- [ ] It is onto every possible codomain
+
+---
+
+Each input has exactly one output, so the relation is a function. It is not one-one because the distinct inputs $1$ and $2$ have the same image.
+</Quiz>
+
+<Quiz id="math-relfunc-general-18" title="One-one criterion">
+A function $f:A\to B$ is one-one if:
+
+- [ ] Every element of $B$ is attained
+- [x] $f(x_1)=f(x_2)$ implies $x_1=x_2$
+- [ ] $f(x_1)=f(x_2)$ for all inputs
+- [ ] Its domain and codomain are equal
+
+---
+
+Equal outputs must come from equal inputs. Equivalently, distinct inputs have distinct images.
+</Quiz>
+
+<Quiz id="math-relfunc-general-19" title="Disproving one-one">
+For $f:\mathbb R\to\mathbb R$, $f(x)=x^2$, which pair disproves that $f$ is one-one?
+
+- [ ] $f(0)=0$ and $f(1)=1$
+- [x] $f(2)=4$ and $f(-2)=4$
+- [ ] $f(1)=1$ and $f(2)=4$
+- [ ] $f(0)=0$ and $f(-1)=1$
+
+---
+
+The inputs $2$ and $-2$ are distinct but have the same image. One counterexample is sufficient to show that a function is not one-one.
+</Quiz>
+
+<Quiz id="math-relfunc-general-20" title="Onto criterion">
+A function $f:A\to B$ is onto exactly when:
+
+- [ ] The domain contains only one element
+- [ ] Every input has a different image
+- [x] Its range equals its codomain
+- [ ] Its range is empty
+
+---
+
+Onto means every element of the declared codomain is attained by at least one input; this is precisely range = codomain.
+</Quiz>
+
+<Quiz id="math-relfunc-general-21" title="Onto linear function">
+Let $f:\mathbb R\to\mathbb R$ be $f(x)=2x+7$. Which statement is true?
+
+- [ ] It is not onto because $f(x)$ is positive
+- [ ] It is not onto because its range is finite
+- [x] It is onto because for every $y\in\mathbb R$, $x=(y-7)/2$ is real
+- [ ] It is onto only for $x>0$
+
+---
+
+For any real target value $y$, solving $y=2x+7$ gives the real preimage $x=(y-7)/2$. Every codomain value is therefore attained.
+</Quiz>
+
+<Quiz id="math-relfunc-general-22" title="Square function and codomain">
+For $f:\mathbb R\to\mathbb R$, $f(x)=x^2$, which statement is correct?
+
+- [ ] It is both one-one and onto
+- [ ] It is one-one but not onto
+- [x] It is neither one-one nor onto
+- [ ] It is onto but not one-one
+
+---
+
+It is not one-one because $f(1)=f(-1)$. It is not onto $\mathbb R$ because no real input has a negative square.
+</Quiz>
+
+<Quiz id="math-relfunc-general-23" title="Effect of restricting the domain">
+For $f:[0,\infty)\to[0,\infty)$ defined by $f(x)=x^2$, the function is:
+
+- [ ] Neither one-one nor onto
+- [x] Both one-one and onto
+- [ ] One-one but not onto
+- [ ] Onto but not one-one
+
+---
+
+On the non-negative domain, $x^2$ is strictly increasing, so it is one-one. For every $y\ge0$, $x=\sqrt y$ belongs to the domain and maps to $y$, so it is onto.
+</Quiz>
+
+<Quiz id="math-relfunc-general-24" title="Bijective function">
+A function is bijective when it is:
+
+- [ ] Only one-one
+- [ ] Only onto
+- [x] Both one-one and onto
+- [ ] Neither one-one nor onto
+
+---
+
+Bijectivity combines injectivity (no repeated images from distinct inputs) and surjectivity (the whole codomain is attained).
+</Quiz>
+
+<Quiz id="math-relfunc-general-25" title="Classifying a finite function">
+Let $A=\{1,2,3\}$, $B=\{a,b,c\}$ and define $f(1)=a$, $f(2)=b$, $f(3)=b$. Which classification is correct?
+
+- [ ] One-one and onto
+- [ ] One-one but not onto
+- [x] Neither one-one nor onto
+- [ ] Onto but not one-one
+
+---
+
+The function is not one-one because $2$ and $3$ share image $b$. Its range is $\{a,b\}$, which does not equal the codomain $\{a,b,c\}$, so it is not onto.
+</Quiz>
+
+<QuizResults />
