@@ -44,4 +44,4 @@ This video is labelled for CBSE. It is used only as a rapid recap of overlapping
 
 ## Scope and coverage note
 
-This contribution adds the chapter overview/notes and this source record. It does not create or imply the existence of Boards Questions, General MCQ, JEE Main or JEE Advanced question-bank pages. Those pages should be added only through a separate source-verified question-bank pass under the repository's question-bank rules.
+This contribution adds the chapter overview/notes, the required 25-question General MCQ page (original practice with checked answers and explanations), and this source record. It does not create a Boards Questions page or JEE Main/JEE Advanced PYQ banks. The Mathematics Board bank must be built only from exact Elements exercise sources, while entrance banks require a separate question-by-question paper/key verification pass under the repository's question-bank rules.
