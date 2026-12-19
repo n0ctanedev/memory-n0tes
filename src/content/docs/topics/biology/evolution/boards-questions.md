@@ -477,6 +477,6 @@ A vestigial structure is normally present as part of the species' anatomy; an at
 2. **Comparative anatomy and morphology:** homologous organs indicate common ancestry; analogous organs reveal independent adaptation; vestigial structures can retain evidence of ancestral features.
 3. **Embryological evidence:** shared early developmental patterns among related vertebrates can reflect inherited developmental programmes.
 4. **Molecular evidence:** similarities in DNA, proteins and conserved biochemical systems help infer evolutionary relationships.
-5. **Biogeographical patterns:** the geographical distribution of organisms, including island radiations, can be explained by descent, isolation and adaptation.
+
 
 No single category tells the entire story. Evolutionary relationships are strongest when several independent lines of evidence agree.
