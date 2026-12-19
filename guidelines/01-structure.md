@@ -13,6 +13,8 @@ The root `SYLLABUS.md` is the central index, shared source/session register and 
 
 Chemistry also has a subject-level incremental reference at `topics/chem/named-reactions.mdx`. It is maintained from chapter-sourced named reactions under `ORGANIC-CHEMISTRY-PLAN.md`; it is not a formula sheet or a substitute for chapter notes. While it remains draft/unpublished, keep it unlisted.
 
+The Class XI Organic Foundations are a specific exception to the normal multi-page chapter architecture: all GOC and Hydrocarbon prerequisites needed for Class XII live in one shallow `topics/chem/organic-basics/index.mdx` page. Do not create separate Hydrocarbons, video, entrance-bank, Board, MCQ, Rule Sheet, formula, derivation or resources pages for this foundation note. It begins with the required N0ctane Callout.
+
 ## Chapter files
 
 A chapter lives at topics/<subject>/<chapter-slug>/. Keep these filenames:
