@@ -60,7 +60,7 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 | Diagram | Source / author | Licence or source terms |
 |---|---|---|
 | DNA double helix | [Wikimedia Commons — DNA double helix.svg](https://commons.wikimedia.org/wiki/File:DNA_double_helix.svg), Biochemlife | CC BY-SA 4.0 |
-| Nucleosome and chromatin packaging | [Wikimedia Commons — Basic units of chromatin structure.svg](https://commons.wikimedia.org/wiki/File:Basic_units_of_chromatin_structure.svg), David O. Morgan | Attribution as stated on Commons file page |
+| Nucleosome and chromatin packaging | [Wikimedia Commons — Basic units of chromatin structure.svg](https://commons.wikimedia.org/wiki/File:Basic_units_of_chromatin_structure.svg), David O. Morgan | Copyright holder permits reuse for any purpose with attribution (Commons CC-notice; attribution-only permission) |
 | DNA replication fork | [Wikimedia Commons — Eukaryotic DNA replication.svg](https://commons.wikimedia.org/wiki/File:Eukaryotic_DNA_replication.svg), LadyofHats | CC0 1.0 |
 | Hershey–Chase experiment | [Wikimedia Commons — Hersheychaseexperiment.gif](https://commons.wikimedia.org/wiki/File:Hersheychaseexperiment.gif), Thomasione | Public domain, released by author |
 | Lac operon | [Wikimedia Commons — Lac Operon.svg](https://commons.wikimedia.org/wiki/File:Lac_Operon.svg), T. A. Raju | CC BY-SA 3.0 |
