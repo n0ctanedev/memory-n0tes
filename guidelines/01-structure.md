@@ -5,7 +5,7 @@
 Study content lives under src/content/docs/topics/<subject>/.
 
 Subject identifiers are maths, phys, chem and biology. Every subject MUST contain:
-- `topics/<subject>/index.mdx`: subject overview using Starlight-N0ct `DocGrid` and `DocCard` components. Show the subject syllabus, available subject Formula Sheet (if one exists), and only published chapter cards.
+- `topics/<subject>/index.mdx`: subject overview using Starlight-N0ct `DocGrid` and `DocCard` components. Show the subject syllabus, available subject Formula Sheet (if one exists), and only completed, validated chapter cards registered in the sidebar.
 - `topics/<subject>/syllabus.md`: authoritative detailed chapter and subtopic map for that subject. This is the mandatory syllabus gate for every chapter edit.
 - `topics/<subject>/formula-sheet.md`: compact subject-wide formula catalogue for subjects with existing chapter formula sheets.
 
@@ -39,14 +39,14 @@ Before generating a chapter, decide whether derivations/diagrams, a formula shee
 
 ## Sidebar registration
 
-- Register only real chapters and files that exist.
-- Chapter groups remain collapsed.
-- Preserve the established order where applicable: Overview → General MCQ → optional Formula/Rule Sheets → Derivations/Diagrams → Boards Questions → applicable JEE/NEET pages → Resources.
-- Optional page entries must be conditional on the corresponding file existing. Missing files must never create broken sidebar links.
-- **Draft/unpublished content is unlisted by default.** Generating or refactoring a chapter does not authorize subject-index cards, sidebar registration, syllabus links to its overview, or chapter announcements. Do not add these publication hooks unless the maintainer explicitly instructs the agent to **finalize and publish** the content.
-- Keep unlisted draft pages buildable by adding the topic integration's `topic: <subject-id>` frontmatter field to **every page** in the draft chapter (for example, `topic: maths`). This associates an unlisted page with the correct subject topic without adding it to that topic's sidebar.
-- **A PR merge is not a publication instruction.** Merging draft content to `main` does not authorize sidebar registration, subject-index listing or announcements.
-- Add a chapter to the subject index/sidebar only after explicit finalization/publication instruction and only when its overview and intended published pages are real.
+- **Completed chapters are registered by default.** Once a chapter contains its required real content, has passed its source/syllabus and question-bank checks, and passes repository validation, add its chapter group to the subject registry in `n0ct.config.mjs`. Do this in the same branch/PR as the chapter content; do not wait for a separate finalize-and-publish instruction.
+- Add the same completed chapter to the subject overview `index.mdx` using a DocCard, and link its overview from the subject `syllabus.md` wherever that file maintains chapter overview links. Keep all three navigation surfaces in sync.
+- Register only real pages. The sidebar helper should include optional page entries only when the corresponding file exists. Missing files must never create broken sidebar links; never add placeholder pages merely to fill the sidebar.
+- Keep chapter groups collapsed. Preserve the established order where applicable: Overview → General MCQ → optional Formula/Rule Sheets → Derivations/Diagrams → Boards Questions → applicable JEE/NEET pages → Resources.
+- Preserve the subject-topic association required by the sidebar-topics integration in chapter-page frontmatter (for example, `topic: biology`). The topic field associates a page with its subject; the subject registry controls whether the chapter is listed.
+- If the requested work is explicitly partial, or required content/validation remains incomplete, keep the chapter unlisted and state the exact gap. Do not list an incomplete chapter just because its overview file exists.
+- A PR being draft or awaiting merge does not defer navigation registration: a complete chapter must already appear in its chapter PR. Merge and deployment do not create announcements or push notifications.
+- **Announcements and PWA Chapter Updates are not part of sidebar registration.** Never add them during ordinary chapter creation/refactoring/listing. Only create a visible announcement or push update after a separate, explicit maintainer request.
 - When a chapter is reset or removed, update its subject index and sidebar registration in the same change.
 - Do not create empty folders to reserve future chapter paths.
 
