@@ -18,13 +18,17 @@ Before creating or refactoring Notes or a Formula Sheet, consult the matching su
 
 - Keep all topics prescribed by CHSE Odisha in the normal chapter sequence, even when they are also relevant to JEE or NEET.
 - Move only verified JEE/NEET-only topics, methods, derivations and formulas outside the CHSE scope into a separate final section at the very end of the Notes page or Formula Sheet.
-- Introduce that final section with the Starlight warning callout:
+- Introduce that final section with the N0ctane warning Callout. Import it at the top of the MDX page:
 
 ```mdx
-<Aside type="caution">
-  **Outside CHSE Odisha Board syllabus:** This content is included as additional preparation for JEE/NEET. It is not prescribed for the CHSE Board examination.
-</Aside>
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  This content is included as additional preparation for JEE/NEET. It is not prescribed for the CHSE Board examination.
+</Callout>
 ```
+
+Do not use native Starlight `<Aside>` for new or refactored content.
 
 - Do not classify material as an extension merely because it is difficult or advanced. Verify its status in `SYLLABUS.md`.
 - Do not remove useful entrance-exam content; separate it accurately. If scope is uncertain, research and record the uncertainty instead of guessing.
