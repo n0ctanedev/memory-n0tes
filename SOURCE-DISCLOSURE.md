@@ -50,6 +50,18 @@ Hindi revision videos may be selected from established educators/channels after 
 - **Rajwant Sir** — Physics educator; use a verified, chapter-relevant Hindi revision video.
 - **Tapur Ma'am** — NextToppers educator; use a verified, chapter-relevant Hindi revision video.
 
+## Biology chapter-specific diagram and question-discovery sources
+
+These sources were used for the Molecular Basis of Inheritance (Botany) draft. The chapter's own resources page records the individual figures, paper locators and verification limitations.
+
+- **International Rice Genome Sequencing Project (IRGSP)** — primary consortium publication on the Nipponbare rice genome sequence: https://www.nature.com/articles/nature03895
+- **DNA Data Bank of Japan (DDBJ)** — institutional record for the completion and publication of the rice genome analysis: https://www.ddbj.nig.ac.jp/news/en/2005-10-04_3-e.html
+- **National Agriculture and Food Research Organization (NARO)** — Rice Genomics / IRGSP project history: https://www.naro.go.jp/english/laboratory/nics/genomics/rice_genomics/index.html
+- **BrainIt** — secondary chapter-wise NEET question locator for Molecular Basis of Inheritance; the archive is not an official NTA paper or answer-key authority: https://brainit.pro/files/neet/chapter-pyqs/biology/molecular-basis-of-inheritance.pdf
+- **RJ Vision** — secondary NEET/AIPMT chapter-wise question archive used to discover historical paper records; verify all identities against original papers before calling them official-paper-verified: https://www.rjvision.org/files/catalog/PYQ%2011%20YEARS/Ch-5%28Molecular-Basis-of-Inheritance%29.pdf
+- **NEETprep** — secondary chapter-wise NEET/AIPMT archive used as a question-discovery cross-check: https://www.neetprep.com/questions/3264-Botany/637-Molecular-Basis-Inheritance
+- **Wikimedia Commons contributors** — externally hosted scientific figures used in the draft; see the chapter resources page for each filename, author and file-specific licence/attribution record: https://commons.wikimedia.org/
+
 ## Attribution and source tracking
 
 - Keep source names, original URLs, question locators and provenance accurate.
