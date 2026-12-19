@@ -43,7 +43,15 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Functions: one-one, into and onto; composition of functions.
 - **JEE-only additions to this CHSE chapter:** set operations and composition/into-function coverage not enumerated in the CHSE Class XII chapter description.
 
+**JEE Advanced 2026 — latest published syllabus reference**
+- Sets and their representations; empty, finite and infinite sets; set algebra, intersection, complement, difference and symmetric difference; De Morgan's laws.
+- Cartesian products of finite sets, ordered pairs, relations, domains/codomains of relations and equivalence relations.
+- Functions as mappings; domain, codomain and range; invertible, even, odd, into, onto and one-one functions; polynomial, trigonometric, exponential, logarithmic, power, absolute-value and greatest-integer functions; sum, difference, product and composition.
+- **Advanced-only / expanded coverage:** symmetric difference, finite Cartesian-product coverage, inverse/invertible functions, even/odd functions and the explicitly named function families are retained in the final entrance section of the notes.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still says “Coming soon” (checked 18 December 2026). The 2026 list is a reference only, not confirmed 2027 scope.
+
 **NEET UG 2026:** Not applicable — no Mathematics paper.
+
 
 ### M2. Inverse Trigonometric Functions
 

@@ -47,16 +47,25 @@ The content validator counts numbered `Q01`, `Q02`, … written-response heading
 
 A question whose source response cannot be represented faithfully remains a documented technical blocker; do not count it toward the page quota and do not weaken the validator to pass it.
 
+## Draft versus finalized publication
+
+- **Default state: draft/unpublished.** New chapters and chapter refactors remain unlisted until the maintainer explicitly instructs the agent to **finalize and publish** the content.
+- While a chapter is a draft, do not add it to the subject-root index cards, the subject sidebar chapter registry in `n0ct.config.mjs`, or a public subject-syllabus overview link. Do not add a chapter announcement or PWA Chapter Updates entry.
+- To keep an unlisted draft route associated with its subject topic and prevent the sidebar-topics integration from failing the build, put `topic: <subject-id>` in the frontmatter of **every page** in the draft chapter (for example, `topic: maths`). This field associates the route with the subject topic but does not list it in the topic's sidebar.
+- A PR merge or deployment does not mean that the work is finalized or published. Preserve its unlisted/unannounced state after merge until the maintainer explicitly requests publication.
+- Once explicitly instructed to finalize and publish, register the chapter in the subject index/sidebar and public syllabus links as appropriate, then create the chapter announcement and verify the PWA channel/manifest. Do not infer this instruction from a request to commit, open a PR, mark ready, or merge.
+
 ## Publication and notification channels
 
 Keep the two public notification channels separate:
 
-- **Chapter announcements:** Every newly published chapter and every substantial chapter update/refactor must add a corresponding entry to `integrations.announcement.announcements` in `n0ct.config.mjs` as part of the same publication change. Use a stable, unique ID, a concise subject-and-update message, and a link to the chapter. Remove or expire entries when they are no longer timely.
+- **Chapter announcements:** Add an entry to `integrations.announcement.announcements` only after an explicit finalize-and-publish instruction. Use a stable, unique ID containing the actual publication date in `YYYY-MM-DD`, a concise subject-and-update message, and a link to the chapter. Set `endDate` to exactly **seven calendar days after the publication date**; longer durations are not allowed.
+- **Expiry and stale cleanup:** At the start of every content-generation or content-refactor task, inspect the full announcement list. Use the current Asia/Kolkata date. An entry is expired when today's date is on or after its `endDate`; remove it, do not extend it. Correct any still-active entry with a duration longer than seven days to its original publication date plus seven days. Commit expiry cleanup separately (for example, `chore(announcements): expire stale chapter updates`) within the same task/PR.
 - Keep the Starlight Announcement integration enabled with `displayMode: 'rotate'`. When multiple chapter announcements are active, the banner cycles through them; retain the rotate indicator so readers can navigate the active updates.
 - **PWA Chapter Updates:** Keep `pwa.notifications.announcements` enabled and give the channel a clear sender label. The build-generated `n0ct-notifications.json` must contain the active chapter announcements and their chapter links. The Cloudflare Worker sends newly added entries to devices that have subscribed and enabled the Chapter Updates channel.
 - **Blog:** Keep `pwa.notifications.blog` connected to the Blog RSS feed. Blog posts and other non-chapter news belong in the Blog channel; do not add blog posts, release notes or general project news to the chapter-announcement list.
 - A visible announcement banner is public site content. A push notification is opt-in: the reader must have granted browser notification permission, subscribed to Web Push and enabled the relevant channel in PWA notification preferences. Never claim that every site visitor will receive a push.
-- Before publication, verify the announcement ID is new, its URL resolves under the configured site base path, its visibility dates are intentional, and both notification channels are represented correctly in the generated manifest. Confirm that the successful deployment workflow triggers the Worker.
+- Before an explicitly requested publication, verify the announcement ID/date, its seven-day end date, its URL under the configured site base path, and both notification channels in the generated manifest. Confirm that the successful deployment workflow triggers the Worker. Do not generate a chapter notification for draft work.
 
 ## Automated checks
 

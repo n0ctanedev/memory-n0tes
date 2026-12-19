@@ -58,6 +58,13 @@ The maintainer is the final authority on source selection and source-use directi
 - Add internal search tags to every subject/chapter overview (`index.md` / `index.mdx`) and every formula/rule sheet. Tags must be individual concepts/headings, not combined topic phrases; they are hidden on the live page and used only for search. Do not tag question banks, derivations, diagrams, resources or other pages.
 - Never claim a source, question, answer key, syllabus, page or build was verified unless it was actually checked.
 
+## Draft content, publication and announcement lifecycle
+
+- Generating or refactoring content defaults to **draft/unpublished**. Do not add a chapter card to a subject index, add the chapter to the sidebar registry, link it from the subject syllabus, or create a chapter announcement/PWA notification unless the maintainer explicitly instructs **finalize and publish**.
+- Keep unlisted draft pages buildable with `topic: <subject-id>` frontmatter on every page in the draft chapter. Do not add the chapter to the subject topic's sidebar registry merely to associate the topic.
+- Merging a PR is not finalization or publication. A merged chapter remains unlisted and unannounced until explicitly published.
+- On every content-generation/refactor task, inspect announcement end dates. Each announcement lasts exactly seven calendar days from the date encoded in its ID; set `endDate` to creation date plus seven days. Remove entries on/after their expiry using the current Asia/Kolkata date, and make a separate stale-cleanup commit in the same PR/task.
+
 ## Conflict resolution
 
 Follow the maintainer's current task instructions, then the applicable official syllabus/exam notice, then these guidelines. If a real conflict or syllabus-year ambiguity remains, ask rather than silently guessing.

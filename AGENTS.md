@@ -57,3 +57,10 @@ Before **any** academic creation, editing or refactoring, open the exact subject
 - Biology MUST use verified, scientifically accurate pre-made anatomy/process diagrams when available. SVG is preferred; clear PNG is allowed. Verify labels and structures. No improvised anatomical drawings.
 - Subject-root Maths/Physics/Chemistry Formula Sheets MUST show the actual compressed formulas from the published chapter sheets, with links to each detailed sheet. They MUST NOT be link-only indexes.
 - Search both approved Next Toppers and official PW/verified PW branch channels for Maths, Physics and Chemistry. For Biology, prioritise PW and verified PW branches/teachers. Never use an unverified channel to fill a slot or bypass the documented video runtime limits.
+
+## Draft content and publication lifecycle — mandatory
+
+- New content and chapter refactors are **draft/unpublished by default**. Do not add subject-index cards, sidebar chapter registry entries, public syllabus links, chapter announcements or PWA Chapter Updates notifications until the maintainer explicitly instructs **finalize and publish**.
+- Every page in an unlisted draft chapter must carry the subject topic association in frontmatter, e.g. `topic: maths`. This keeps it buildable without listing it in the subject sidebar.
+- A PR merge or deployment does not imply finalization/publication. Preserve the unlisted, unannounced state after merge until explicit publication instruction.
+- At the start of every content-generation/refactor task, audit all chapter announcements. Each announcement must expire exactly seven calendar days after its ID's publication date (`YYYY-MM-DD`). Remove entries whose `endDate` has been reached/passed according to the current Asia/Kolkata date. Correct still-active overlong entries to publication date + 7 days. Commit stale cleanup separately in the same task/PR.

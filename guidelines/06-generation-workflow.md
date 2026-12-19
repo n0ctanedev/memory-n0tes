@@ -2,6 +2,25 @@
 
 Follow this sequence whenever an AI or contributor is asked to generate/refactor a chapter.
 
+## 0. Draft state and announcement hygiene
+
+### Draft is the default
+
+- Treat every newly generated chapter and every chapter refactor as **draft/unpublished** unless the maintainer explicitly instructs: **finalize and publish**.
+- During drafting, do not add a chapter card to the subject-root `index.mdx`, do not add its slug to the `subjectTopic` chapter registry in `n0ct.config.mjs`, do not link its overview from the subject syllabus, and do not add a chapter announcement or PWA Chapter Updates entry.
+- Keep each draft page buildable but unlisted by setting the sidebar-topics frontmatter field `topic: <subject-id>` on every page in the draft chapter (for example, `topic: maths`). Do not register the chapter in the sidebar merely to make the topic association work.
+- A pull-request merge, branch merge or code deployment is **not** a finalization/publication instruction. Draft content remains unlisted and unannounced after merge until the maintainer explicitly asks to publish it.
+- After an explicit finalize-and-publish instruction, add the chapter to the subject index and sidebar as usual, add its announcement, and verify the PWA notification manifest and deployment notification flow under guideline 07.
+
+### Seven-day announcement housekeeping — every content task
+
+- At the start of **every content-generation or content-refactor task**, inspect all entries in `integrations.announcement.announcements` in `n0ct.config.mjs`, even when the requested task is not about announcements.
+- Every new chapter announcement has a **seven-calendar-day lifetime**. The announcement ID must include its creation/publication date as `YYYY-MM-DD`; set `endDate` to exactly seven calendar days after that date. Never use a longer default duration.
+- Treat an announcement as expired when the current Asia/Kolkata date is **on or after** its `endDate`. Remove expired entries rather than extending or renewing them.
+- If an existing unexpired entry has a duration longer than seven days, correct its `endDate` to its original announcement date plus seven days. Do not restart its lifetime just because a content task is underway.
+- Commit stale-announcement removal as a distinct cleanup commit in the current work branch (for example, `chore(announcements): expire stale chapter updates`). Include the cleanup in the same PR/task; do not silently leave stale entries behind.
+
+
 ## 1. Confirm chapter and optional pages
 
 ### Mandatory syllabus preflight — repeat for every type of academic edit
@@ -96,9 +115,15 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 - In chapter resources, report separate counts for official-paper-verified PYQs, third-party paper records, adapted items, sample-paper practice, publisher practice and original practice. Include syllabus source/year, official paper/key links where actually checked, secondary locators, sources searched, exclusions and visual audit. State explicitly where the original official paper or final key was unavailable.
 - Keep NEET content confined to Physics, Chemistry and Biology as present in the current NEET syllabus.
 
-## 9. Final audit, publication and PR
+## 9. Final audit, draft review, finalization and PR
 
-Check source alignment, syllabus coverage, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Before publishing a new chapter or a substantial chapter update, add its chapter-only announcement and verify the PWA notification manifest according to [Publication and notification channels](07-validation-and-release.md#publication-and-notification-channels). Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news. Run repository checks/build and prepare a focused PR. Report counts, PYQ/probable split, source coverage, notification changes, verification gaps and actual check results. Never merge unless the maintainer asks.
+Check source alignment, syllabus coverage, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Run repository checks/build and prepare a focused PR.
+
+- **For a draft PR:** keep all content unlisted and unannounced. Do not add subject-index cards, sidebar chapter registrations, public syllabus links or announcement/PWA entries. Report outstanding academic/resource gaps and confirm that every unlisted draft page has `topic: <subject-id>` frontmatter so the build associates it with the correct subject topic.
+- **Only after an explicit finalize-and-publish instruction:** add the subject-index card and sidebar chapter group, add the chapter announcement with a seven-day end date, verify its link and the generated PWA notification manifest, and confirm the deployment notification flow under [Publication and notification channels](07-validation-and-release.md#publication-and-notification-channels).
+- A PR merge is code integration only; it does not turn a draft into a finalized/published chapter and must not be used as a reason to add publication hooks.
+- Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news.
+- Report question counts, source coverage, outstanding gaps, cleanup performed and actual check results. Never merge unless the maintainer explicitly asks.
 
 
 ## 7. Presentation and visual preflight — mandatory
