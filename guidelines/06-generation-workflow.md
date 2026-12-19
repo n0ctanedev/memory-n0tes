@@ -7,19 +7,19 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 ### Completed chapters are listed by default
 
 - Treat subject-index and sidebar registration as part of completing a chapter, not as a separate finalize-and-publish stage.
-- Once all required chapter pages contain real content, syllabus/source verification is complete, applicable Boards/General MCQ/JEE/NEET quotas and formats are satisfied, and repository checks pass, add the chapter slug to the subject registry in \`n0ct.config.mjs\`.
-- In the same change, add a DocCard for the chapter to the subject-root \`index.mdx\` and add/update its overview link in the subject-root \`syllabus.md\` wherever overview links are maintained. Keep the three navigation surfaces consistent.
+- Once all required chapter pages contain real content, syllabus/source verification is complete, applicable Boards/General MCQ/JEE/NEET quotas and formats are satisfied, and repository checks pass, add the chapter slug to the subject registry in `n0ct.config.mjs`.
+- In the same change, add a DocCard for the chapter to the subject-root `index.mdx` and add/update its overview link in the subject-root `syllabus.md` wherever overview links are maintained. Keep the three navigation surfaces consistent.
 - The chapter sidebar helper already checks which page files exist. Register only the chapter itself; do not add optional-page entries for files that do not exist, and never create placeholders to fill the sidebar.
-- Preserve the chapter page's subject-topic association metadata required by the integration (for example, \`topic: biology\`). This metadata associates pages with a subject; it does not replace adding a completed chapter to the registry.
+- Preserve the chapter page's subject-topic association metadata required by the integration (for example, `topic: biology`). This metadata associates pages with a subject; it does not replace adding a completed chapter to the registry.
 - If the requested work is explicitly partial, or mandatory content, source verification, question quotas or checks remain incomplete, leave the chapter unlisted and report the exact outstanding gap. Do not list a chapter merely because an overview file exists.
 - A draft PR may contain a completed, listed chapter. PR draft status and merge/deployment status do not determine whether a complete chapter belongs in the sidebar. A complete chapter is registered in the chapter PR; incomplete work remains unlisted.
 
 ### Announcements and PWA notifications — opt-in only
 
 - Normal chapter generation, refactoring, sidebar listing, PR creation, merge and deployment must not create or publish a chapter announcement or PWA Chapter Updates notification.
-- Do not add or edit entries in \`integrations.announcement.announcements\`, change announcement integration settings, alter the PWA notification manifest/configuration, or perform stale-announcement cleanup during ordinary chapter work.
+- Do not add or edit entries in `integrations.announcement.announcements`, change announcement integration settings, alter the PWA notification manifest/configuration, or perform stale-announcement cleanup during ordinary chapter work.
 - Only create a visible announcement or push update when the maintainer explicitly asks for that specific notification. A request to create, complete, list, commit, PR, deploy or merge a chapter is not permission to announce it.
-- If a chapter announcement is explicitly requested, use a unique ID containing its actual publication date (\`YYYY-MM-DD\`) and set \`endDate\` to exactly seven calendar days later. Do not modify unrelated announcements. Perform expiry/cleanup only when announcement maintenance is explicitly requested.
+- If a chapter announcement is explicitly requested, use a unique ID containing its actual publication date (`YYYY-MM-DD`) and set `endDate` to exactly seven calendar days later. Do not modify unrelated announcements. Perform expiry/cleanup only when announcement maintenance is explicitly requested.
 - Keep Blog RSS notifications separate from chapter announcements; do not add blog posts or general project news to the chapter-announcement list.
 
 ## 1. Confirm chapter and optional pages
@@ -120,7 +120,7 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 Check source alignment, syllabus coverage, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Run repository checks/build and prepare a focused PR.
 
-- For every completed chapter, verify that its subject registry entry exists in \`n0ct.config.mjs\`, its DocCard appears in the subject-root \`index.mdx\`, and its overview link appears in the subject \`syllabus.md\` where applicable. Verify every generated sidebar link resolves and optional entries correspond to real files.
+- For every completed chapter, verify that its subject registry entry exists in `n0ct.config.mjs`, its DocCard appears in the subject-root `index.mdx`, and its overview link appears in the subject `syllabus.md` where applicable. Verify every generated sidebar link resolves and optional entries correspond to real files.
 - If the requested deliverable remains partial or has unresolved required content/validation gaps, keep it unlisted and report the exact outstanding items. Do not add placeholder entries.
 - Do not create chapter announcements or PWA Chapter Updates as part of this final audit. Do not audit, edit, expire or remove existing announcement entries as a side effect of chapter work. Notification work requires a separate explicit maintainer request under [Announcements and PWA notifications](07-validation-and-release.md#announcements-and-pwa-notifications).
 - Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news.
