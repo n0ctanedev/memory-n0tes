@@ -221,7 +221,7 @@ Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shall
 ## 9. Per-task workflow
 
 1. Read this plan, \`guidelines/08-organic-chemistry.md\`, root/agent guidelines and relevant generic guidelines.
-2. Inspect announcement expiry at the start of each content task; clean expired entries in a separate commit in the same PR.
+2. Do not inspect, edit or clean up chapter announcements during ordinary content work. Announcement maintenance is a separate task and requires an explicit maintainer request.
 3. For the Class XI foundation task, keep the page deliberately shallow and limited to Class XII prerequisites. Do not create video or examination content.
 4. For each Class XII chapter, read its exact Chemistry syllabus entry and build a separate CHSE/JEE Main/NEET/JEE Advanced session map.
 5. Inspect actual textbook, syllabus, paper and key sources; retain precise locators and honest provenance.
@@ -249,14 +249,14 @@ Complete when:
 
 A chapter is academically complete only when all applicable notes/pages/question banks meet the generic project minimums, the scope and sources are auditable, diagrams are accurate and screen-fit, and repository checks/build have passed or exact blockers are disclosed.
 
-### Publication
+### Navigation and notifications
 
-All new work defaults to draft/unpublished. Until explicit **finalize and publish** instruction:
-- Every page in the draft module has \`topic: chem\` frontmatter.
-- Do not add draft content to the Chemistry index, sidebar chapter registry or public syllabus overview links.
-- Do not add chapter announcements or PWA Chapter Updates.
-- A PR merge, CI success or deployment does not imply publication consent.
-
+- **Completed chapters/modules are listed by default.** Once the defined content is complete, syllabus/source checks are satisfied, applicable page requirements are met, and repository validation passes, add the module to the Chemistry sidebar registry, subject index and subject syllabus in the same PR.
+- The combined Class XI Organic Foundations note is intentionally complete as one page. It has no exam banks or revision videos by design; those omissions do not make it incomplete. Once validated, list it as a completed Chemistry learning module.
+- If a task is explicitly partial or has unresolved mandatory content/validation gaps, keep it unlisted and report the exact gap.
+- Preserve `topic: chem` on every page as required by the sidebar-topics integration.
+- **Announcements and PWA Chapter Updates are opt-in.** Do not create them during ordinary chapter generation, navigation listing, PR creation, merge or deployment. Only create a specific notification when the maintainer explicitly requests it.
+- A PR being marked draft or awaiting merge does not prevent a completed chapter from being listed. A merge or deployment does not itself create an announcement or push notification.
 ## 11. Plan maintenance
 
 - Update this plan and \`guidelines/08-organic-chemistry.md\` together whenever the maintainer changes the foundation scope or another Organic Chemistry rule.
