@@ -1,299 +1,266 @@
 # Memory N0tes — Organic Chemistry Long-Term Plan
 
 > **Status:** Maintainer-approved working plan  
-> **Plan date:** 19 December 2026  
-> **Scope:** Class XI Organic Chemistry foundations and five Class XII Chemistry chapters  
-> **Companion rules:** `guidelines/08-organic-chemistry.md`  
-> **Source of truth:** This document governs the Organic Chemistry workstream. Chapter pages and generic guidelines must not silently contradict it.
+> **Last updated:** 19 December 2026  
+> **Scope:** One compact Class XI prerequisite note plus five Class XII Chemistry chapters  
+> **Companion rules:** \`guidelines/08-organic-chemistry.md\`  
+> **Source of truth:** This document governs the Organic Chemistry workstream. Update it whenever the maintainer changes the scope or an official Class XII syllabus changes.
 
 ---
 
-## 1. Purpose and governing idea
+## 1. Purpose
 
-Organic Chemistry in Memory N0tes is a connected learning sequence, not a collection of isolated textbook summaries. Students should acquire structural and mechanistic foundations first, then learn how those foundations explain reactions across the Class XII functional-group chapters.
+Organic Chemistry in Memory N0tes should feel like one connected subject. The Class XI concepts are included only to give students the foundations needed to understand the prescribed Class XII chapters. The project is **not** trying to reproduce the full Class XI Organic Chemistry course.
 
-The workstream has four responsibilities:
+The workstream has three responsibilities:
 
-1. **Teach:** concise but complete, source-grounded notes that explain structures, reactivity, reagents, conditions and exceptions.
-2. **Connect:** reaction pathways, conversion maps, mechanisms and named reactions that help students recognise relationships across chapters.
-3. **Revise:** compact chapter Rule Sheets and one central, incrementally composed Named Reactions Sheet.
-4. **Test:** separate Board, General MCQ, JEE Main, JEE Advanced and NEET banks wherever the chapter belongs to that examination.
+1. **Prepare:** one compact Class XI prerequisite note, limited to the foundations genuinely needed for C6–C10.
+2. **Teach and practise:** five complete Class XII chapters with CHSE-centred notes and their applicable Board/JEE/NEET question banks.
+3. **Connect and revise:** chapter-local Rule Sheets where useful, plus one Chemistry-root Named Reactions Sheet maintained incrementally and without loss of source detail.
 
-New content defaults to draft/unpublished. This plan does not authorise publication.
+## 2. Approved structure and scope
 
-## 2. Approved scope
+### 2.1 One combined Class XI prerequisite module
 
-The maintainer selected five Class XII chapters and a separate Class XI foundation route:
+All Class XI Organic Chemistry foundations must live in **one folder and one notes page**:
 
-| ID | Module | CHSE XII theory marks | Periods |
+\`src/content/docs/topics/chem/organic-basics/index.mdx\`
+
+It combines, at a shallow level:
+- Essential GOC: carbon bonding/hybridisation, structures, functional groups, basic nomenclature, simple isomerism, bond polarity/fission, nucleophiles/electrophiles, common intermediates and the electronic effects needed to understand Class XII reactivity.
+- Essential Hydrocarbons: the basic distinction between alkanes, alkenes, alkynes and aromatic hydrocarbons; only the elementary reaction behaviour and benzene/aromatic-ring ideas needed to follow the later chapters.
+- A short bridge explaining how these ideas appear in C6–C10.
+
+**Depth limit:** include only what a student needs as prior knowledge to understand Class XII. Prefer short definitions, comparison tables and a few simple illustrative equations. Do not reproduce the full NCERT Class XI chapters, detailed reaction catalogues, lengthy mechanisms, exhaustive nomenclature rules, purification/elemental-analysis techniques, quantitative analysis, or entrance-level extensions.
+
+This module is a prerequisite refresher, not a standalone replacement for the complete Class XI Chemistry syllabus. It is not a CHSE Class XII chapter and has no Class XII chapter marks.
+
+### 2.2 Explicit exclusions for the Class XI prerequisite note
+
+The combined prerequisite note must not contain:
+- Hindi revision-video tabs or embedded revision videos.
+- JEE Main, JEE Advanced or NEET syllabus mapping, exam-specific extension sections, PYQs or entrance question banks.
+- Board Questions or General MCQ banks.
+- Separate Rule Sheet, formula sheet, derivations page or resources page.
+- Deep treatment of purification methods, Lassaigne's test, Dumas/Kjeldahl/Carius analysis, quantitative elemental estimation or empirical/molecular-formula calculations, unless a later Class XII chapter's actual prerequisite makes a specific item necessary.
+
+A N0ctane Callout immediately below the page title must state that this is a shallow Class XII prerequisite refresher, does not include revision videos, and does not provide JEE/NEET coverage or practice.
+
+### 2.3 Class XII chapter sequence
+
+| ID | Chapter | CHSE theory marks | Periods |
 |---|---|---:|---:|
-| XI-B | Organic Chemistry — Some Basic Principles and Techniques (Organic Basics) | Not applicable | Not applicable |
 | C6 | Haloalkanes and Haloarenes | 6 | 10 |
 | C7 | Alcohols, Phenols and Ethers | 6 | 10 |
 | C8 | Aldehydes, Ketones and Carboxylic Acids | 8 | 10 |
 | C9 | Amines | 6 | 10 |
 | C10 | Biomolecules | 7 | 12 |
 
-The four conventional functional-group chapters account for 26/70 CHSE Chemistry theory marks. Including Biomolecules, this Class XII workstream covers five chapters and 33/70 marks. These are official allocations in the current project source register, not estimates.
+C6–C9 account for 26/70 CHSE Chemistry theory marks. Including Biomolecules, the five Class XII chapters in this workstream account for 33/70 marks. These are the official allocations in the current project source register, not estimates.
 
-### 2.1 Class XI foundation route
+Class XI foundations are not additional chapters in this table and must never be assigned Class XII marks.
 
-- **Organic Basics** is the first foundation module. Its NCERT baseline is Class XI Chemistry Part II, “Organic Chemistry — Some Basic Principles and Techniques”.
-- **Hydrocarbons** is a separate future Class XI module. Do not merge its notes, question banks or chapter identity into Organic Basics.
-- These are prerequisite/entrance-preparation modules, not extra CHSE Class XII chapters. Do not allocate Class XII marks to them or create a Class XII Board Questions page for Organic Basics.
-- The current Class XII source register does not establish a cohort-specific regular CHSE Class XI syllabus. Do not claim CHSE Class XI alignment without checking the applicable separate CHSE XI document.
+## 3. Class XII examination boundaries
 
-### 2.2 Advanced-only supporting content
+The Class XI prerequisite note is deliberately exam-neutral. Examination mapping and practice belong to the applicable Class XII chapters.
 
-JEE Advanced 2026 separately lists some topics beyond the NCERT Organic Basics chapter and the CHSE XII sequence, including selected stereochemistry depth, Grignard chemistry, named transformations, practical organic detection, Polymers and Chemistry in Everyday Life. Add these only where the official Advanced syllabus actually requires them. Do not turn these into fake CHSE XII chapter content.
-
-## 3. Examination sessions and independent scope boundaries
-
-One exam's syllabus must never be used as a substitute for another. Class placement is a learning organisation decision; exam inclusion is determined by the exact official syllabus and session.
-
-| Examination | Session/source currently used | Governing rule |
+| Examination | Current reference | Rule |
 |---|---|---|
-| CHSE Odisha +2 Science Class XII | Regular subject-specific 2023–24 Chemistry syllabus, plus later applicable CHSE notices | Governs C6–C10 Board scope and chapter marks. Vocational BFC PCMB is not a substitute. |
-| JEE Main | Official Paper 1 syllabus 2027 | Organic Basics covers Units 13–14; Hydrocarbons is separate Unit 15. |
-| NEET UG | Official syllabus 2026 | Organic Basics covers Units 13–14; Hydrocarbons is separate Unit 15. Unit 20 Practical Chemistry must be mapped separately where relevant. Do not call this the 2027 syllabus. |
-| JEE Advanced | Official 2026 Information Brochure/syllabus | Provisional only until official 2027 syllabus publication. Never label 2026 scope as confirmed 2027 scope. |
+| CHSE Odisha +2 Science Class XII | Regular subject-specific Chemistry syllabus 2023–24, plus later applicable CHSE notices | Governs C6–C10 Board scope and chapter marks. Do not substitute the vocational BFC PCMB syllabus. |
+| JEE Main | Official Paper 1 syllabus 2027 | Map each Class XII chapter independently against the exact 2027 syllabus. |
+| NEET UG | Official syllabus 2026 | Map each Class XII chapter independently against the exact 2026 syllabus; do not call it the 2027 syllabus. |
+| JEE Advanced | Official 2026 Information Brochure/syllabus | Provisional reference only until official 2027 syllabus publication. Never label the 2026 map as confirmed 2027 coverage. |
 
 Official references:
 - [CHSE Odisha syllabus portal](https://chseodisha.nic.in/syllabus/)
 - [Regular CHSE Class XI–XII Chemistry syllabus 2023–24](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf)
 - [JEE Main 2027 Paper 1 syllabus](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf)
 - [JEE Main official documents](https://jeemain.nta.nic.in/documents/)
-- [NEET UG 2026 syllabus](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf)
+- [NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/)
 - [NEET UG official documents](https://neet.nta.nic.in/documents/)
 - [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf)
 - [JEE Advanced syllabus status](https://jeeadv.ac.in/syllabus.html)
 
-### 3.1 Organic Basics scope map
+Recheck the applicable official syllabus at the start of every new Class XII chapter. Keep Board, JEE Main, NEET and JEE Advanced boundaries independent. The 2026 JEE Advanced syllabus remains provisional until the 2027 syllabus is officially released.
 
-The Organic Basics chapter is based on NCERT Class XI Chemistry Part II, but each exam bank must respect its own official syllabus.
+## 4. Source and academic policy
 
-| Content | JEE Main 2027 | NEET UG 2026 | JEE Advanced 2026 (provisional) |
-|---|---|---|---|
-| Purification: crystallisation, sublimation, distillation, differential extraction, chromatography | Unit 13 | Unit 13 | Not separately listed in the Advanced Organic Basics section |
-| Qualitative detection of N, S, P and halogens | Unit 13 | Unit 13 | Practical Organic Chemistry separately lists N, S and halogens |
-| Quantitative analysis / empirical and molecular formula | Unit 13: estimation of C, H, N, halogens, S and P | Unit 13: basic principles and numerical problems | Combustion method for empirical/molecular formula of simple compounds only |
-| Carbon tetravalency, shapes, s/p hybridisation | Unit 14 | Unit 14 | Basic Principles of Organic Chemistry |
-| Classification and homologous series | Unit 14 | Unit 14 | Include only concepts explicitly required by Advanced wording |
-| Structural and stereoisomerism | Unit 14 | Unit 14 | Structural/geometrical/stereoisomer relationships up to two asymmetric centres; R,S and E,Z configurations explicitly excluded |
-| Trivial and IUPAC nomenclature | Unit 14 | Unit 14 | IUPAC nomenclature of hydrocarbons and simple cyclic, mono-functional and bi-functional derivatives |
-| Bond fission, reaction intermediates, electrophiles and nucleophiles | Unit 14 | Unit 14 | Homolytic/heterolytic cleavage; carbocations, carbanions and free radicals |
-| Electronic effects | Inductive, electromeric, resonance and hyperconjugation | Same four effects | Inductive, resonance and hyperconjugation; electromeric effect is not separately listed |
-| Reaction types | Substitution, addition, elimination and rearrangement | Same four broad types | Do not infer extra requirements beyond the official Advanced list |
-| Hydrocarbons | Separate Unit 15 | Separate Unit 15 | Separate Alkanes, Alkenes/Alkynes and Benzene entries |
+The maintainer's explicit source direction is authoritative for this repository. Follow sources the maintainer names or supplies, preserve accurate attribution and locators, and report genuine technical access/readability issues separately. Never invent verification or provenance.
 
-Do not tag a topic as an Advanced requirement merely because it appears in NCERT or JEE Main. Likewise, do not remove NCERT teaching context from the notes just because an entrance syllabus omits a detail; classify it correctly and keep it out of that exam bank.
+### 4.1 Class XI prerequisite note
 
-## 4. Source policy
+- Use NCERT Class XI Organic Chemistry and Hydrocarbons chapters as the conceptual source, but deliberately select and compress only the prior knowledge needed for Class XII.
+- Do not treat NCERT chapter completeness as the target. The target is **Class XII readiness**.
+- Use clear terminology and simple examples, not exhaustive coaching-level treatment.
+- Do not introduce JEE/NEET syllabus claims, examination-specific material or entrance questions in this note.
+- Do not embed revision videos. The Callout at the top explicitly records this boundary.
 
-The maintainer's explicit source direction is authoritative for this repository. Follow a source the maintainer names or supplies, preserve accurate attribution and locators, and report genuine technical access/readability problems separately. Never invent verification or provenance.
+### 4.2 Class XII chapters
 
-### 4.1 Notes
+- PCB notes use NCERT terminology and treatment while respecting the regular CHSE Class XII syllabus.
+- Identify the complete CHSE subtopic list before drafting. Keep all Board-prescribed material in the main notes sequence.
+- Identify JEE Main, NEET and JEE Advanced additions separately using the exact session sources.
+- Put verified entrance-only content at the end of the notes under the required N0ctane warning Callout.
+- Do not classify material as entrance-only merely because it is difficult. Do not infer syllabus coverage from a different examination.
+- Preserve reaction conditions, reagents, substrate limits, products, exceptions, mechanisms and stereochemical outcomes where the applicable syllabus requires them.
 
-- Class XI and XII PCB notes use NCERT terminology and treatment as the academic baseline.
-- The Chemistry subject syllabus determines CHSE and entrance scope.
-- CHSE-prescribed Class XII material remains in the normal C6–C10 sequence.
-- JEE Main, NEET and JEE Advanced additions are classified independently.
-- A topic is not an extension merely because it is difficult. A topic is not CHSE XII core merely because it appears in NCERT.
-- Preserve exact conditions, exceptions, reagents, products, stereochemical outcomes and substrate restrictions. Avoid universal claims where reactivity depends on substrate or conditions.
+### 4.3 Question banks
 
-### 4.2 Question banks
+For completed Class XII chapters, apply the repository-wide requirements:
+- Boards Questions: at least 30 distinct written-response questions with fully worked answers per CHSE chapter.
+- General MCQ: at least 25 distinct native Quiz questions.
+- JEE Main, JEE Advanced and NEET: at least 20 distinct syllabus-valid questions on each applicable exam page. The minimum is a completion gate, not a stopping target.
+- Source order: official-paper-verified PYQs → third-party paper records → published sample/publisher questions → original challenging practice for documented gaps.
+- Preserve question response formats, visual information and honest provenance. Never fabricate paper identity, year, shift, question number or official-key verification.
+- Do not create any of these question-bank pages for the combined Class XI prerequisite note.
 
-Apply repository-wide rules without weakening them:
+### 4.4 Revision videos
 
-- Board questions: at least 30 distinct written-response questions with complete worked answers for each completed CHSE Class XII chapter C6–C10. Use actual CHSE papers and source-grounded CHSE-pattern material. No Board bank for Organic Basics.
-- General MCQ: at least 25 distinct native Quiz questions per module, with checked answers and explanations.
-- JEE Main, JEE Advanced and NEET: at least 20 distinct questions on each applicable exam page. Twenty is a minimum, not a target.
-- Research official papers and final keys first, then third-party paper records, then published sample/publisher material, and only then original high-difficulty practice for a documented gap.
-- Preserve source response format and visual information. Never invent year, shift, question number, paper identity or official-key verification.
-- Do not create an exam page if the current exam syllabus does not include the chapter. Where scope is partial, include only mapped content.
+Class XII Chemistry chapters follow the strict Hindi/Hinglish source and runtime policy in \`guidelines/05-revision-videos.md\`. Search both official PW/verified PW branches and official Next Toppers channels; Tapur Ma'am remains the preferred Chemistry educator subject to verification. Do not extend these video requirements to the combined Class XI prerequisite note.
 
-### 4.3 Revision videos
+## 5. Page architecture
 
-Use Hindi/Hinglish content from the strict approved whitelist. For Chemistry, search both official PW channels/verified branches and the official Next Toppers Class 12 / 12th Science channel. Tapur Ma'am is the preferred Chemistry educator subject to verification. Required slots remain separate: Quick Revision under 30 minutes and a full chapter one-shot of 60–90 minutes. Optional slots are a focused 15–20 minute revision and a 120–150 minute extended one-shot. Verify actual runtime, language, channel, educator, publication date and chapter coverage. Never use an unsuitable video to fill a slot.
+### 5.1 Combined Class XI prerequisite module
 
-## 5. Module file architecture
+The folder contains one real notes page only:
 
-Create only files with real content. Do not generate placeholder files.
+\`src/content/docs/topics/chem/organic-basics/index.mdx\`
 
-### 5.1 Organic Basics
+No other Class XI Organic Chemistry module or duplicate Hydrocarbons folder is to be created. The page may use short tables and equations, but should remain a single coherent set of shallow notes.
 
-`src/content/docs/topics/chem/organic-basics/`
+The page begins with:
+1. H1 title.
+2. N0ctane Callout stating the purpose and explicit exclusions: no revision videos and no JEE/NEET coverage or question banks.
+3. Short contents map.
+4. Essential foundations, in the learning order below.
+5. A short Class XII connection map.
 
-| File | Purpose |
-|---|---|
-| `index.mdx` | Complete Class XI foundation notes, scope checkpoint, video slots, chapter map and rapid revision |
-| `general-mcq.mdx` | At least 25 native Quiz questions |
-| `rule-sheet.md` | Compact nomenclature, electronic effects, intermediates, purification and analysis reference |
-| `resources.md` | Textbook, official syllabus, video and question-source provenance |
-| `assets/` | Useful structures, mechanisms or figures actually used |
+Recommended learning order:
+1. Carbon valency, basic hybridisation, sigma/pi bonds.
+2. Structural representations and common functional groups.
+3. Basic IUPAC naming conventions needed to read Class XII names.
+4. Basic chain/position/functional-group isomerism and the idea of chirality/geometrical isomerism.
+5. Bond polarity, bond fission, nucleophiles/electrophiles and the common reactive intermediates.
+6. Inductive effect, resonance and hyperconjugation at recognition level.
+7. Basic reaction classes: substitution, addition, elimination, oxidation and reduction.
+8. Hydrocarbon families: alkanes, alkenes, alkynes and benzene/aromatic rings; only basic structural and reaction behaviour.
+9. How the foundations support halo compounds, alcohols/phenols/ethers, carbonyl compounds, carboxylic acids, amines and diazonium salts.
 
-Create JEE Main, JEE Advanced and NEET pages only after their respective research is sufficient to produce at least 20 distinct syllabus-valid questions on each page. Do not create half-empty placeholder banks. Do not create `boards-questions.md`, formula sheets or derivations for this foundation module unless a later genuine academic need is identified.
+Do not create a separate Rule Sheet, formula page, derivation page, resources page, Board Questions, General MCQ, JEE Main, JEE Advanced or NEET page for this module.
 
-### 5.2 Class XII C6–C9
+### 5.2 Class XII chapters C6–C9
 
-Each chapter gets:
-- `index.mdx`, `general-mcq.mdx`, `boards-questions.md`
-- Applicable `jee-mains.mdx`, `jee-advanced.mdx`, and `neet.mdx`
-- `rule-sheet.md` when it adds meaningful revision value
-- `resources.md` and `assets/` as needed
+Each chapter has its own folder and focused PR. Usual pages:
+- \`index.mdx\` for complete notes and required revision-video tabs.
+- \`boards-questions.md\` for CHSE written-response practice.
+- \`general-mcq.mdx\` for native Quiz practice.
+- Applicable \`jee-mains.mdx\`, \`jee-advanced.mdx\` and \`neet.mdx\` pages.
+- \`rule-sheet.md\` when it materially helps revision.
+- \`resources.md\` and \`assets/\` as needed.
 
-Rule sheets should focus on reagents/conditions, reaction families, named transformations, tests, exceptions, directing effects and conversion relationships. Do not create formula or derivation sheets just for uniformity.
+Do not create formula sheets or derivations merely to fill a folder. Chapter rule sheets should focus on actual useful reaction/reference tables: reagents, conditions, named transformations, tests, exceptions, directing effects and conversion relationships.
 
 ### 5.3 Biomolecules
 
-Maintain Biomolecules as its own biochemical chapter. Create a Rule Sheet only if it offers meaningful classification/reference value; do not force an organic reaction sheet into it.
+Keep Biomolecules as its own biochemical chapter. Its Board and applicable entrance requirements still follow generic project rules. Add a reference sheet only when it materially improves revision; do not force a reaction Rule Sheet into it.
 
-## 6. Notes and scientific presentation
+## 6. Class XII notes and scientific presentation
 
-### 6.1 Teaching sequence
+- Keep revision-video tabs at the top of each Class XII chapter and verify them using the strict video rules.
+- State the exact CHSE and examination-scope checkpoint.
+- Keep CHSE core in the normal learning sequence.
+- Put only verified JEE/NEET-only content in a separate final section with N0ctane \`Callout tone="warning"\`.
+- Place reaction schemes beside their explanations.
+- Preserve substrates, reagents, catalysts, solvent, temperature/light/pressure, products, mechanisms, selectivity and limitations where relevant.
+- Use correct chemical formulae and mhchem notation inside single-dollar KaTeX.
+- Store chapter-local assets in the chapter's \`assets/\` directory.
+- Diagrams must be chemically accurate, labelled, attributable when sourced, responsive, and screen-fit within article width and normally \`min(70vh, 760px)\`.
+- Do not include decorative or ambiguous molecular drawings.
 
-- Put verified Hindi revision-video tabs at the top; do not fabricate player embeds.
-- State the exact module and exam-scope checkpoint.
-- Provide a concise chapter map.
-- Teach in prerequisite order.
-- Place reaction schemes next to their explanations.
-- Put reagents and conditions visibly around the reaction arrow.
-- Explain the reason for a transformation where that is a learning objective.
-- Keep exceptions and limitations beside the rule they qualify.
-- End with a compact revision summary.
-- Put verified JEE/NEET-only content in a separate final section introduced by N0ctane `Callout tone="warning"`.
+## 7. Chemistry-root Named Reactions Sheet — incremental and lossless
 
-### 6.2 Reaction and mechanism completeness
+**Path:** \`src/content/docs/topics/chem/named-reactions.mdx\`
 
-For every important transformation preserve, where relevant:
-- Substrate class and required structural features.
-- Reagents, catalysts, solvent, temperature, light, pressure and other conditions.
-- Reaction class and mechanism where prescribed.
-- Major product and selectivity/regio-/stereochemical outcome.
-- Important limitations, competing pathways and named exceptions.
-- Correct formulas, charges and electron movement.
+This is one central Chemistry-root reference, not a bulk-generated list. It is composed as Class XII Organic Chemistry chapters are researched. Do not populate it all at once.
 
-Do not reduce a mechanism to an unexplained arrow when the syllabus tests the mechanism. Conversely, do not over-explain a mechanism when only recognition is required and extra detail obscures the learning objective.
-
-### 6.3 Structures and diagrams
-
-- Prefer simple, accurate, legible SVG structures and reaction maps when they materially aid understanding.
-- Use the project's theme-aware SVG component for custom assets where appropriate.
-- Store chapter-local visuals in that chapter's `assets/` folder.
-- Keep every diagram within article width, preserve aspect ratio and normally constrain height to `min(70vh, 760px)`.
-- Use chemically correct skeletal conventions: implicit carbon/hydrogen placement, heteroatoms, formal charges, bond order, wedge/dash stereochemistry and arrow direction.
-- Avoid decorative, ambiguous or scientifically incorrect molecular drawings.
-
-### 6.4 Chemical notation
-
-Use valid single-dollar KaTeX delimiters and mhchem for species/equations. Check charges, subscripts, stoichiometry, reversible arrows, reaction conditions and state labels. Do not use plain Unicode subscripts as a substitute for chemical math where equations are involved.
-
-## 7. Chemistry-root Named Reactions Sheet — incremental composition
-
-**Path:** `src/content/docs/topics/chem/named-reactions.mdx`
-
-The central catalogue is a Chemistry-root reference page, not a bulk encyclopaedia and not a chapter-local Rule Sheet.
-
-Every entry must use the three student-facing fields requested by the maintainer:
+Every entry uses the three student-facing fields:
 
 | Name | Reaction skeleton / example | Word definition |
 |---|---|---|
 
-A compact source/provenance note follows each chapter-origin section. Source details must not be removed merely to simplify the reaction line.
+For each C6–C9 chapter:
+1. Research the chapter's actual textbook, official syllabus and relevant verified question sources.
+2. Identify named organic transformations genuinely encountered in those sources.
+3. Check that each item is a named reaction/synthesis, not a generic reaction class, named analytical test, reagent or purification technique.
+4. Add eligible verified reactions to the central sheet in the same PR as the chapter.
+5. Record source chapter and exact source locator.
+6. Preserve defining reaction skeleton, essential reagents/conditions, substrate restrictions, product relationship and selectivity.
+7. If a reaction is encountered again, retain one canonical entry and append verified examples, variants and provenance. Never overwrite or discard existing details.
+8. Keep materially distinct variants separate; aliases belong with the canonical name and do not create duplicate entries.
+9. If no qualifying reaction is found in a chapter, make no addition and record that result in the chapter's resources audit.
 
-### 7.1 Incremental source process
-
-Do not populate the whole sheet at once. Build it as a loss-less composition across chapter PRs:
-
-1. Research one module using its designated textbook, syllabus and relevant verified question sources.
-2. Identify every named organic transformation actually encountered in that module's sources.
-3. Check whether it is genuinely a named reaction/synthesis, rather than a named test, reagent, purification technique or general reaction class.
-4. Add the verified reaction to the central sheet in the same PR as the chapter work.
-5. Record the originating module/chapter and exact source locator.
-6. Repeat when the next module is researched.
-
-If a chapter contains no eligible named reaction, do not invent an entry. Record that the chapter contributed no qualifying reaction in its `resources.md` audit.
-
-### 7.2 Loss-less composition rules
-
-- Retain all chemically meaningful information from the verified source record. Never over-generalise a detailed reaction to a vague arrow.
-- Include the defining reagent(s), catalyst, solvent, temperature, pressure/light condition and stoichiometric features where they distinguish the transformation.
-- Preserve substrate restrictions, orientation, selectivity, product family and known limitations in the skeleton/example or word definition.
-- Where the same reaction is encountered again, keep one canonical entry and append the additional example, variant or provenance. Never overwrite or discard earlier source detail.
-- Preserve materially distinct variants as separate examples/notes. Do not merge distinct transformations merely because they share an eponym or similar reagent.
-- Keep canonical name and recognised aliases together; aliases do not create duplicate entries.
-- Named tests, analytical techniques, purification methods, reagents and generic mechanisms do not belong in this reaction catalogue. They belong in chapter notes/rule sheets where useful.
-- Every entry must be source-traceable. A global source bibliography alone is insufficient; record the chapter-origin source beside its section or entry.
-
-### 7.3 Initial contribution
-
-The Organic Basics source chapter records Wöhler's synthesis of urea from ammonium cyanate. It is an eligible historical named synthesis and may be the first entry:
-`NH4OCN → NH2CONH2`.
-
-Do not classify Lassaigne's test, Dumas method, Kjeldahl method or Carius method as named organic reactions. They are named analytical tests/methods, not transformations for this sheet.
-
-### 7.4 Ordering
-
-Group entries by the module in which they were first sourced, maintaining a stable order within each group. Later variants and examples append to the canonical record. Do not alphabetically reorder the entire sheet on every chapter PR. Update search tags as genuine content grows, remaining within the 20-tag maximum.
+The combined Class XI prerequisite note is not the source of a new catalogue-building exercise. Preserve the already existing Wöhler synthesis entry as historical catalogue content; do not add more entries from the shallow prerequisite note simply to expand the sheet. Future incremental contributions come from the individual Class XII Organic Chemistry chapter sources.
 
 ## 8. Implementation roadmap
 
-Each module is one focused PR. Do not mix unrelated chapters.
+Work one module at a time. Each Class XII chapter gets a focused PR. Do not mix unrelated chapters.
 
-| Order | Work item | Expected result |
+| Order | Work item | Main outcome |
 |---:|---|---|
-| 0 | Plan and guideline alignment | This plan, Organic Chemistry-specific guideline and links from agent instructions |
-| 1 | Class XI Organic Basics | Complete notes, Rule Sheet, General MCQ and initial named-reaction contribution |
-| 2 | Class XI Hydrocarbons | Separate foundations module |
-| 3 | C6 Haloalkanes and Haloarenes | Board core, entrance extensions, Rule Sheet and chapter-sourced named reactions |
-| 4 | C7 Alcohols, Phenols and Ethers | Board core, entrance extensions, Rule Sheet and named-reaction contributions |
-| 5 | C8 Aldehydes, Ketones and Carboxylic Acids | Board core, reaction-rich notes, Rule Sheet and named-reaction contributions |
-| 6 | C9 Amines | Board core, tests, transformations, Rule Sheet and named-reaction contributions |
-| 7 | C10 Biomolecules | Separate biochemical chapter and applicable banks |
-| 8 | Integration audit | Reconcile all Organic chapters and the central Named Reactions Sheet |
+| 0 | Scope/guideline alignment | This plan and the companion rules accurately describe the compact foundation decision |
+| 1 | Combined Class XI Organic Foundations | One shallow GOC + Hydrocarbons prerequisite note in one folder, with the required top Callout |
+| 2 | C6 Haloalkanes and Haloarenes | Complete CHSE notes, separate entrance extensions/banks, useful Rule Sheet and C6-sourced named reactions |
+| 3 | C7 Alcohols, Phenols and Ethers | Complete CHSE notes, separate entrance extensions/banks, useful Rule Sheet and C7-sourced named reactions |
+| 4 | C8 Aldehydes, Ketones and Carboxylic Acids | Complete CHSE notes, reaction-focused practice, useful Rule Sheet and C8-sourced named reactions |
+| 5 | C9 Amines | Complete CHSE notes, applicable banks, useful Rule Sheet and C9-sourced named reactions |
+| 6 | C10 Biomolecules | Complete distinct biochemical chapter and applicable banks |
+| 7 | Integration audit | Reconcile five Class XII chapters, subject Formula Sheet if relevant, and the central Named Reactions Sheet |
 
-## 9. Per-module workflow
+Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shallow prerequisite section only.
 
-1. Read this plan, `guidelines/08-organic-chemistry.md`, root/agent guidelines, subject syllabus and relevant generic guidelines.
-2. Inspect the current announcement list and perform any required stale-expiry cleanup as a separate commit.
-3. Create a topic-by-topic matrix for CHSE, JEE Main, NEET and JEE Advanced using exact session labels.
-4. Inspect actual textbooks, official syllabi, original papers and final keys; record page/question locators.
-5. Make a full content outline and coverage matrix before writing.
-6. Write notes with definitions, structures, reactions, conditions, mechanisms, exceptions and figures.
-7. Add a Rule Sheet only where it materially aids revision.
-8. Extract chapter-sourced named reactions and update the root Named Reactions Sheet in the same PR.
-9. Research official PYQs, then third-party records, then published pools, then original practice only for a real gap.
-10. Build only complete applicable banks with correct Quiz response formats and checked explanations.
-11. Write `resources.md` with all sources, search scope, provenance, visual audit, video checks and outstanding gaps.
-12. Validate links, chemistry, KaTeX, Quiz IDs, counts, source labels, assets, build and content checks.
-13. Open a focused draft PR. Do not merge unless asked.
+## 9. Per-task workflow
+
+1. Read this plan, \`guidelines/08-organic-chemistry.md\`, root/agent guidelines and relevant generic guidelines.
+2. Inspect announcement expiry at the start of each content task; clean expired entries in a separate commit in the same PR.
+3. For the Class XI foundation task, keep the page deliberately shallow and limited to Class XII prerequisites. Do not create video or examination content.
+4. For each Class XII chapter, read its exact Chemistry syllabus entry and build a separate CHSE/JEE Main/NEET/JEE Advanced session map.
+5. Inspect actual textbook, syllabus, paper and key sources; retain precise locators and honest provenance.
+6. Draft the full CHSE topic outline before writing.
+7. Add only genuinely useful optional Rule Sheets and assets.
+8. For C6–C9, update the central Named Reactions Sheet from that chapter's verified sources in the same PR.
+9. Research question banks in the required source order and build only complete applicable pages.
+10. Validate chemistry, conditions, notation, tags, source provenance, question counts, Quiz IDs, diagrams, links and draft frontmatter.
+11. Open a focused PR. Do not merge unless explicitly instructed.
 
 ## 10. Completion and publication gates
 
-A module is academically complete only when:
-- All required notes and applicable page types exist.
-- Exam boundaries are accurately classified.
-- General MCQ contains at least 25 distinct questions.
-- Every applicable exam bank contains at least 20 distinct questions.
-- Each CHSE XII Board bank contains at least 30 distinct written-response questions with complete worked answers.
-- Questions, source tiers and solutions are auditable.
-- Every chapter-sourced named reaction has been reconciled with the central Named Reactions Sheet.
-- Assets are accurate, attributed, legible and screen-fit.
-- Mandatory video gaps and other outstanding resources are explicitly reported.
-- Repository checks/build have passed, or unavailable checks and exact blockers are disclosed.
+### Combined Class XI prerequisite note
 
-Publication is separate. Until explicit **finalize and publish** instruction:
-- Every draft page has `topic: chem` frontmatter.
-- Do not add draft modules or the Named Reactions Sheet to the subject index, public sidebar chapter registry or syllabus overview-link table.
-- Do not add announcements or PWA Chapter Updates.
-- Keep draft pages buildable and unlisted.
-- PR merge, CI success or deployment is not publication consent.
+Complete when:
+- There is exactly one module folder with one notes page.
+- The note combines selected GOC and Hydrocarbons foundations in a single shallow narrative.
+- Every included topic supports understanding of one or more C6–C10 chapters.
+- It does not become full Class XI course notes or add unrequested analytical/entrance content.
+- The N0ctane Callout appears immediately below the H1 and clearly states no revision videos and no JEE/NEET content/practice are included.
+- No separate video, question-bank, Rule Sheet, formula, derivation or resource pages exist for this module.
+- The page is buildable and remains unlisted unless publication is explicitly requested.
+
+### Class XII chapters
+
+A chapter is academically complete only when all applicable notes/pages/question banks meet the generic project minimums, the scope and sources are auditable, diagrams are accurate and screen-fit, and repository checks/build have passed or exact blockers are disclosed.
+
+### Publication
+
+All new work defaults to draft/unpublished. Until explicit **finalize and publish** instruction:
+- Every page in the draft module has \`topic: chem\` frontmatter.
+- Do not add draft content to the Chemistry index, sidebar chapter registry or public syllabus overview links.
+- Do not add chapter announcements or PWA Chapter Updates.
+- A PR merge, CI success or deployment does not imply publication consent.
 
 ## 11. Plan maintenance
 
-- Recheck official syllabi at the start of each new module.
-- When JEE Advanced 2027 is published, inspect the actual document before replacing the provisional 2026 map.
-- When the applicable CHSE cohort/syllabus changes, re-audit Board scope, marks and question style.
-- Update this plan and `guidelines/08-organic-chemistry.md` together when an Organic Chemistry-specific rule changes.
-- Update the root Named Reactions Sheet only from source-verified chapter contributions, never from a one-off bulk memory list.
-- Keep root `SYLLABUS.md` as the shared source/session/weightage register and Chemistry `syllabus.md` as the detailed Chemistry map.
+- Update this plan and \`guidelines/08-organic-chemistry.md\` together whenever the maintainer changes the foundation scope or another Organic Chemistry rule.
+- Recheck CHSE, JEE Main, NEET and JEE Advanced official sessions before each Class XII chapter.
+- When JEE Advanced 2027 is published, inspect the actual official document before replacing the provisional 2026 map.
+- Update the root Named Reactions Sheet only from source-verified Class XII chapter contributions, preserving previous material.
+- Keep root \`SYLLABUS.md\` as the shared source/session/weightage register and Chemistry \`syllabus.md\` as the detailed Chemistry scope map.
