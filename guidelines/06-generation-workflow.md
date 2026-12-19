@@ -23,9 +23,13 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 
 ## Organic Chemistry-specific preflight
 
-For any Organic Chemistry module, first read the root `ORGANIC-CHEMISTRY-PLAN.md` and `guidelines/08-organic-chemistry.md`. Keep Class XI Organic Basics and Hydrocarbons separate from the CHSE Class XII C6–C10 chapter sequence. Map CHSE, JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 independently; Advanced 2026 remains provisional until the 2027 syllabus is published.
+For any Organic Chemistry task, first read the root `ORGANIC-CHEMISTRY-PLAN.md` and `guidelines/08-organic-chemistry.md`.
 
-For every Organic Chemistry module, source eligible named reactions from that module's checked source material and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve defining conditions, substrate/product limits, aliases, variants and source provenance. Do not bulk-fill the sheet from memory. If the module has no qualifying named reaction, leave the central sheet unchanged and record that finding in its `resources.md`.
+- **Class XI foundation exception:** all GOC and Hydrocarbon prerequisites needed for Class XII belong in one shallow page, `src/content/docs/topics/chem/organic-basics/index.mdx`. Do not create a separate Hydrocarbons module or any revision-video, JEE/NEET, Board Questions, General MCQ, Rule Sheet, formula, derivation or resources page for it. Place the required N0ctane Callout immediately below the H1, explaining that videos and JEE/NEET coverage/practice are excluded.
+- The foundation note is not a CHSE Class XII chapter and has no Class XII marks.
+- **Class XII C6–C10:** read the exact Chemistry syllabus entry, check CHSE/JEE Main/NEET/JEE Advanced independently, and follow the regular chapter, revision-video and question-bank rules.
+- For C6–C9, source named reactions from the chapter's inspected sources and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve full defining reaction skeletons, conditions, substrate/product limits, aliases, variants and provenance. Do not bulk-fill the sheet from memory. If a chapter has no qualifying named transformation, make no addition and record that finding in its resource/audit page.
+- Keep the existing Wöhler entry in the catalogue; the shallow foundation note is not a new Named Reactions Sheet source sweep.
 
 ## 1. Confirm chapter and optional pages
 
