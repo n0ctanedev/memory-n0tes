@@ -13,7 +13,7 @@ sidebar:
 
 <figure class="anatomy-figure">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_double_helix.svg" alt="Scientific illustration of a DNA double helix showing two intertwined nucleotide strands and paired bases." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
-  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:DNA_double_helix.svg">Wikimedia Commons — DNA double helix.svg</a> · Biochemlife · CC BY-SA 4.0.</figcaption>
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:DNA_double_helix.svg">Wikimedia Commons — DNA double helix.svg</a> · Biochemlife · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 
 **Label checklist:** antiparallel strands; 5′ and 3′ ends; sugar-phosphate backbone on the outside; A–T and G–C pairs on the inside; two hydrogen bonds in A–T and three in G–C.
@@ -31,7 +31,7 @@ sidebar:
 
 <figure class="anatomy-figure">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eukaryotic_DNA_replication.svg" alt="DNA replication fork diagram showing parental templates, newly synthesised strands and the replication fork." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
-  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Eukaryotic_DNA_replication.svg">Wikimedia Commons — Eukaryotic DNA replication.svg</a> · LadyofHats · CC0 1.0.</figcaption>
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Eukaryotic_DNA_replication.svg">Wikimedia Commons — Eukaryotic DNA replication.svg</a> · LadyofHats · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
 </figure>
 
 ### Replication sequence
@@ -124,7 +124,7 @@ flowchart TD
 
 <figure class="anatomy-figure">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lac_Operon.svg" alt="Lac operon schematic comparing repressor binding when lactose is absent with inducer-bound repressor and transcription when lactose is present." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
-  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Lac_Operon.svg">Wikimedia Commons — Lac Operon.svg</a> · T. A. Raju · CC BY-SA 3.0.</figcaption>
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Lac_Operon.svg">Wikimedia Commons — Lac Operon.svg</a> · T. A. Raju · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
 ~~~mermaid
@@ -151,7 +151,7 @@ flowchart TD
 
 <figure class="anatomy-figure">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_Profiling_-_RFLP_Analysis.svg" alt="DNA profiling illustration showing sample lanes and different fragment-band patterns in an agarose gel for comparing DNA samples." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
-  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:DNA_Profiling_-_RFLP_Analysis.svg">Wikimedia Commons — DNA Profiling - RFLP Analysis.svg</a> · Phoenix_src · CC BY-SA 4.0.</figcaption>
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:DNA_Profiling_-_RFLP_Analysis.svg">Wikimedia Commons — DNA Profiling - RFLP Analysis.svg</a> · Phoenix_src · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 
 ~~~mermaid
