@@ -127,4 +127,4 @@ For each Class XII chapter PR, report:
 - Validation/build commands actually run and their results.
 - Draft/unpublished state and outstanding issues.
 
-Every page in an unlisted draft has `topic: chem` frontmatter. Do not add draft content or the central Named Reactions Sheet to the visible Chemistry index, sidebar, public syllabus links or announcements until the maintainer explicitly says **finalize and publish**.
+Every page has `topic: chem` frontmatter as required by the sidebar-topics integration. Once the one-page Class XI foundation module is complete within its intentionally shallow scope and repository checks pass, list it in the Chemistry sidebar registry, subject overview and subject syllabus in the same PR. Incomplete work remains unlisted. Do not create announcements or PWA Chapter Updates as part of listing; those require a separate explicit maintainer request.
