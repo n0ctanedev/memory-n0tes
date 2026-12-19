@@ -30,9 +30,9 @@ The chapter marks above are from the CHSE Class XII table and total 70. JEE Main
 
 The project provides one **shallow Class XI prerequisite note** to prepare students for the Class XII Organic Chemistry chapters. It combines selected GOC and Hydrocarbons foundations in one page:
 
-`/topics/chem/organic-basics/`
+[Class XI Organic Foundations](/topics/chem/organic-basics/)
 
-This is not a separate CHSE Class XII chapter, carries no Class XII marks, and is not intended to replace the complete Class XI NCERT course. Include only the prior knowledge needed to understand C6–C10: carbon bonding and hybridisation, basic structures and functional groups, elementary nomenclature and isomerism, bond polarity and common reactive species, recognition-level electronic effects, basic reaction classes, and introductory alkane/alkene/alkyne/benzene behaviour.
+This is not a separate CHSE Class XII chapter, carries no Class XII marks, and is not intended to replace the complete Class XI NCERT course. It is a completed prerequisite learning module listed in the Chemistry subject navigation; it does not have its own exam syllabus or question banks. Include only the prior knowledge needed to understand C6–C10: carbon bonding and hybridisation, basic structures and functional groups, elementary nomenclature and isomerism, bond polarity and common reactive species, recognition-level electronic effects, basic reaction classes, and introductory alkane/alkene/alkyne/benzene behaviour.
 
 **Module exclusions:** no revision videos; no JEE Main/JEE Advanced/NEET syllabus mapping, extension content or question banks; no Boards Questions, General MCQ, standalone Rule Sheet, formula sheet, derivations or resources page. A N0ctane Callout immediately below the notes H1 states these boundaries. Hydrocarbons is included in this same prerequisite note and must not be made into a separate folder/module.
 
