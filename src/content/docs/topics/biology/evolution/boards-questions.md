@@ -1,6 +1,6 @@
 ---
 title: "Evolution — Boards Questions"
-description: "32 Evolution written-response practice questions with fully worked CHSE-style answers."
+description: "35 Evolution written-response practice questions with fully worked CHSE-style answers."
 topic: biology
 sidebar:
   label: "Boards Questions"
@@ -9,7 +9,7 @@ sidebar:
 
 # Evolution · Boards Questions
 
-**32 distinct written-response questions · source-grounded CHSE practice · worked answers**
+**35 distinct written-response questions · source-grounded CHSE practice · worked answers**
 
 Practice mark styles are guidance, not official CHSE allocations. No question below is claimed to be an annual CHSE examination PYQ. The questions are independently worded from the CHSE Zoology Question Bank 2023 topic families and NCERT Class XII Biology.
 
