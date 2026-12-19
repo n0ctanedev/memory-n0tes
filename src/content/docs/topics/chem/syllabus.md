@@ -26,6 +26,19 @@ sidebar:
 
 The chapter marks above are from the CHSE Class XII table and total 70. JEE Main/NEET official chapter-wise marks are **Not officially specified**.
 
+## 5.2 Class XI Organic Chemistry foundation route
+
+The Organic Chemistry workstream includes a separate Class XI prerequisite route. These modules are foundation/entrance-preparation material, **not additional CHSE Class XII chapters** and do not carry marks in the 70-mark Class XII Chemistry table above.
+
+| Foundation module | NCERT basis | JEE Main 2027 | NEET UG 2026 | JEE Advanced 2026 (provisional) |
+|---|---|---|---|---|
+| Organic Chemistry — Some Basic Principles and Techniques (Organic Basics) | Class XI Chemistry Part II, Unit 8 (2025–26 reprint) | Units 13–14: Purification and Characterisation; Some Basic Principles | Units 13–14: Purification and Characterisation; Some Basic Principles | Basic Principles of Organic Chemistry; selected Practical Organic Chemistry detection topics. Purification is not separately listed as a full unit in the Advanced organic syllabus. |
+| Hydrocarbons | Separate Class XI NCERT chapter | Unit 15 | Unit 15 | Separate Alkanes, Alkenes/Alkynes and Benzene sections |
+
+**Exam boundary:** Organic Basics follows the NCERT chapter as its teaching baseline, but entrance coverage is not identical. JEE Main 2027 and NEET UG 2026 separately list purification/characterisation; JEE Advanced 2026 has a narrower Basic Principles section and separately specifies practical organic detection. Keep each exam bank within its own syllabus. Hydrocarbons remains a separate future module and must not be merged into Organic Basics.
+
+**CHSE Class XI limitation:** the current project source register maps the regular CHSE Class XII Chemistry syllabus. Do not claim these foundation modules are verified against a particular CHSE Class XI cohort until the applicable CHSE Class XI syllabus is separately checked.
+
 ## 5.2 Detailed chapter syllabus and exam tags
 
 ### C1. Solutions
