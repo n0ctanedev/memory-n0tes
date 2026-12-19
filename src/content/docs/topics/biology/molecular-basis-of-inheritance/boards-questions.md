@@ -17,11 +17,11 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 ## Quick navigation
 
-- [A · Short answers](#a-short-answers)
-- [B · Connections and comparisons](#b-connections-and-comparisons)
-- [C · Long answers](#c-long-answers)
+- [Short answers](#short-answers)
+- [Connections and comparisons](#connections-and-comparisons)
+- [Long answers](#long-answers)
 
-## A · Short answers
+## Short answers
 
 ### Q01 — Nucleoside and nucleotide
 
@@ -136,7 +136,7 @@ DNA also replicates to produce DNA. Reverse transcription occurs in certain viru
 
 **Answer:** Reverse transcription is the synthesis of DNA using RNA as a template. It is carried out by reverse transcriptase in retroviruses such as HIV. It is a special pathway and is distinct from the usual DNA→RNA→protein flow of information.
 
-## B · Connections and comparisons
+## Connections and comparisons
 
 ### Q14 — DNA and RNA
 
@@ -270,7 +270,7 @@ Together, these RNAs convert the nucleotide sequence of mRNA into the amino-acid
 
 The CHSE syllabus lists both projects. Rice Genome Project is not separately named in the NEET UG 2026 syllabus.
 
-## C · Long answers
+## Long answers
 
 ### Q23 — Double-helical structure of DNA
 
