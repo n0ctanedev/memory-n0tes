@@ -115,8 +115,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 **Answer:** The usual flow of genetic information during gene expression is:
 
 $
-\text{DNA}\xrightarrow{\text{transcription}}\text{RNA}
-\xrightarrow{\text{translation}}\text{Protein}
+\text{DNA}\xrightarrow{\text{transcription}}\text{RNA}\xrightarrow{\text{translation}}\text{Protein}
 $
 
 DNA also replicates to produce DNA. Reverse transcription occurs in certain viruses as a special route from RNA to DNA.
