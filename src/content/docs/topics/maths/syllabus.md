@@ -232,6 +232,6 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 - Do not add JEE-only topics such as complex numbers, permutations/combinations, binomial theorem, sequences/series, coordinate geometry or statistics to CHSE Board Notes merely because they appear in JEE Main. They belong to their actual JEE syllabus units; include them in a Class XII chapter only after confirming the applicable class placement and chapter relevance.
 - The CHSE Mathematics chapter marks are **not** separately specified within each unit. For example, 35 marks belongs to the complete Calculus unit, not to Applications of Derivatives alone.
-- CHSE Mathematics Board Questions must be sourced **only from direct questions in the Elements / CHSE Odisha Class XII Mathematics textbook**. Do not invent, adapt, curate or present a publisher/coaching question as an Elements exercise. Preserve the textbook exercise/section locator.
+- CHSE Mathematics Board Questions should prefer direct, unmodified questions from the Elements / CHSE Odisha Class XII Mathematics textbook, but may additionally use verified official CHSE Odisha question banks, actual CHSE Board papers/PYQs and Odisha Government CHSE-pattern workbooks/question banks. Preserve exact provenance and scope; do not label workbook practice as a historical PYQ.
 
 ---
