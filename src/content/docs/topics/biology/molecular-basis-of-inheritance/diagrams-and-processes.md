@@ -22,7 +22,7 @@ sidebar:
 
 <figure class="anatomy-figure">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basic_units_of_chromatin_structure.svg" alt="Scientific schematic of a histone octamer, DNA wrapped into a nucleosome and higher levels of chromatin packing." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
-  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Basic_units_of_chromatin_structure.svg">Wikimedia Commons — Basic units of chromatin structure.svg</a> · David O. Morgan, <i>The Cell Cycle: Principles of Control</i> (2007); attribution as stated on the file page.</figcaption>
+  <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Basic_units_of_chromatin_structure.svg">Wikimedia Commons — Basic units of chromatin structure.svg</a> · David O. Morgan, <i>The Cell Cycle: Principles of Control</i> (2007); reuse permitted by the copyright holder for any purpose with attribution (Commons CC-notice).</figcaption>
 </figure>
 
 **Remember:** histone octamer = 2 × H2A + 2 × H2B + 2 × H3 + 2 × H4. DNA is negatively charged; histones are positively charged. Histone H1 associates with linker DNA and helps higher-order packing.
