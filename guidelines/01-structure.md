@@ -41,7 +41,10 @@ Before generating a chapter, decide whether derivations/diagrams, a formula shee
 - Chapter groups remain collapsed.
 - Preserve the established order where applicable: Overview → General MCQ → optional Formula/Rule Sheets → Derivations/Diagrams → Boards Questions → applicable JEE/NEET pages → Resources.
 - Optional page entries must be conditional on the corresponding file existing. Missing files must never create broken sidebar links.
-- Add a chapter to the subject index/sidebar only when its overview and intended published pages are real.
+- **Draft/unpublished content is unlisted by default.** Generating or refactoring a chapter does not authorize subject-index cards, sidebar registration, syllabus links to its overview, or chapter announcements. Do not add these publication hooks unless the maintainer explicitly instructs the agent to **finalize and publish** the content.
+- Keep unlisted draft pages buildable by adding the topic integration's `topic: <subject-id>` frontmatter field to **every page** in the draft chapter (for example, `topic: maths`). This associates an unlisted page with the correct subject topic without adding it to that topic's sidebar.
+- **A PR merge is not a publication instruction.** Merging draft content to `main` does not authorize sidebar registration, subject-index listing or announcements.
+- Add a chapter to the subject index/sidebar only after explicit finalization/publication instruction and only when its overview and intended published pages are real.
 - When a chapter is reset or removed, update its subject index and sidebar registration in the same change.
 - Do not create empty folders to reserve future chapter paths.
 
