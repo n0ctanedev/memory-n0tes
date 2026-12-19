@@ -49,6 +49,16 @@ The content validator counts numbered `Q01`, `Q02`, … written-response heading
 
 A question whose source response cannot be represented faithfully remains a documented technical blocker; do not count it toward the page quota and do not weaken the validator to pass it.
 
+## Organic Foundations — Class XI single-page exception
+
+The combined Class XI Organic Foundations module is intentionally complete as one shallow note; it is not a full Class XI course and has no question-bank or video requirements.
+
+- Its folder contains only `organic-basics/index.mdx`.
+- The N0ctane Callout must immediately follow the H1 and state that the page is a shallow Class XII prerequisite refresher with no revision videos and no JEE Main/JEE Advanced/NEET coverage, extensions or question banks.
+- It must contain only the GOC/Hydrocarbon concepts needed to understand Class XII C6–C10; do not add full purification/elemental-analysis content or deep Class XI syllabus coverage.
+- Do not expect Board Questions, General MCQ, JEE Main, JEE Advanced, NEET, Rule Sheet, formula, derivation or resources pages for this module.
+- Once the single page passes content and repository validation, list it in Chemistry navigation as a completed module. Do not create announcements or PWA notifications without a separate explicit request.
+
 ## Chapter navigation registration
 
 - **Completed chapters are listed by default.** Navigation is part of chapter completion. Once required chapter content, source/syllabus review, question-bank quotas and repository checks are complete, register the chapter in the subject's `subjectTopic` chapter list in `n0ct.config.mjs`.

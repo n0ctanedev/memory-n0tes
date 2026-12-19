@@ -1,626 +1,248 @@
 ---
-title: "Organic Chemistry — Some Basic Principles and Techniques"
-description: "Class XI Organic Chemistry foundations: structures, nomenclature, isomerism, reaction mechanisms, purification and analysis."
+title: "Organic Chemistry — Class XI Foundations"
+description: "A shallow refresher of the Class XI GOC and Hydrocarbon concepts needed to understand Class XII Organic Chemistry."
 topic: chem
 sidebar:
-  label: "Organic Basics"
+  label: "Organic Foundations"
   order: 1
 tags:
-  - "Organic chemistry"
-  - "Tetravalency of carbon"
+  - "Organic chemistry foundations"
+  - "Carbon bonding"
   - "Hybridisation"
-  - "Sigma bonds"
-  - "Pi bonds"
-  - "Structural representations"
+  - "Sigma and pi bonds"
   - "Functional groups"
-  - "Homologous series"
   - "IUPAC nomenclature"
   - "Isomerism"
-  - "Homolytic cleavage"
-  - "Heterolytic cleavage"
+  - "Chirality"
+  - "Nucleophiles"
+  - "Electrophiles"
   - "Carbocations"
-  - "Carbanions"
-  - "Free radicals"
   - "Inductive effect"
   - "Resonance"
   - "Hyperconjugation"
-  - "Chromatography"
-  - "Lassaigne test"
+  - "Alkanes"
+  - "Alkenes"
+  - "Alkynes"
+  - "Benzene"
+  - "Substitution reactions"
+  - "Addition reactions"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
-# Organic Chemistry — Some Basic Principles and Techniques
+# Organic Chemistry — Class XI Foundations
 
-<small>Class XI foundation module · NCERT Chemistry Part II · Organic Chemistry Unit 8 in the 2025–26 reprint</small>
-
-## Revision videos
-
-- **Quick Revision (under 30 min): Not yet sourced.** Search results included a titled 15-minute recap, but its actual platform runtime and full-chapter coverage have not yet been verified.
-- **Chapter One-Shot (60–90 min): Not yet sourced.** The checked PW and Next Toppers candidates were longer than the permitted slot.
-- Optional focused and extended slots are not yet selected.
-
-No video player is embedded until an approved channel, educator, language, complete runtime and chapter coverage have been verified.
-
-## Scope and how to use this module
-
-This is the shared Class XI foundation for the later Class XII Organic Chemistry chapters. It is **not** a CHSE Class XII chapter, has no Class XII chapter-wise mark allocation, and does not receive a Class XII Boards Questions page.
-
-The NCERT chapter is the teaching baseline. Examination coverage is not identical:
-
-| Examination | Applicable scope in this module |
-|---|---|
-| JEE Main 2027 | Unit 13: Purification and Characterisation; Unit 14: Some Basic Principles of Organic Chemistry |
-| NEET UG 2026 | Unit 13: Purification and Characterisation; Unit 14: Some Basic Principles of Organic Chemistry |
-| JEE Advanced 2026 | Basic Principles of Organic Chemistry, within the exact Advanced topic list; selected practical organic detection and combustion-formula topics only |
-| CHSE Class XII | Foundation only. Use the later C6–C10 chapters for the prescribed Class XII Board sequence. No CHSE Class XI cohort claim is made here. |
-
-<Callout tone="info" title="Keep the boundaries separate">
-  Purification and qualitative/quantitative analysis are included in JEE Main 2027 and NEET UG 2026 Unit 13. They are not a licence to add every such topic to JEE Advanced: the Advanced 2026 Basic Principles section is narrower, with some practical detection requirements listed separately. JEE Advanced 2026 is provisional until the official 2027 syllabus is released.
+<Callout tone="info" title="Class XII prerequisite refresher only">
+  This page combines the **GOC and Hydrocarbon basics** needed to understand the Class XII Organic Chemistry chapters. It is intentionally shallow and is not a complete set of Class XI notes. **No revision videos are included. No JEE Main, JEE Advanced or NEET syllabus coverage, extensions or question banks are included.** This page is only a short foundation bridge for Class XII.
 </Callout>
 
-## Chapter map
+<small>**Academic baseline:** selected Class XI concepts from NCERT Chemistry Part II — *Organic Chemistry: Some Basic Principles and Techniques* and *Hydrocarbons*. This is a selective prerequisite summary, not a replacement for either full chapter.</small>
 
-- [1. Organic Chemistry and the carbon atom](#1-organic-chemistry-and-the-carbon-atom)
-- [2. Structural representations](#2-structural-representations)
-- [3. Classification and functional groups](#3-classification-and-functional-groups)
-- [4. Nomenclature](#4-nomenclature)
-- [5. Isomerism](#5-isomerism)
-- [6. Fundamentals of reaction mechanisms](#6-fundamentals-of-reaction-mechanisms)
-- [7. Electronic effects](#7-electronic-effects)
-- [8. Types of organic reactions](#8-types-of-organic-reactions)
-- [9. Purification of organic compounds](#9-purification-of-organic-compounds)
-- [10. Qualitative analysis](#10-qualitative-analysis)
-- [11. Quantitative analysis](#11-quantitative-analysis)
-- [Rapid revision](#rapid-revision)
-- [Entrance-only scope notes](#entrance-only-scope-notes)
+## What you need to know
 
----
+The aim is not to study all of Class XI Organic Chemistry again. Learn the basic language of structures, functional groups, electron movement and hydrocarbon behaviour so the Class XII chapters make sense.
 
-## 1. Organic Chemistry and the carbon atom
+## 1. Carbon bonding
 
-**Organic chemistry** studies carbon compounds, especially those containing C–C and C–H bonds and their derivatives. Carbon forms an exceptionally large number of compounds because it shows:
+Carbon is **tetravalent**: it normally forms four covalent bonds. It also forms stable C–C chains and rings (**catenation**), which is why organic molecules can have many different structures.
 
-- **Tetravalency:** four covalent bonds can be formed by a carbon atom.
-- **Catenation:** carbon atoms form stable C–C chains, branches and rings.
-- **Multiple bonding:** carbon forms single, double and triple bonds.
-- **Bonding with heteroatoms:** common partners include H, O, N, S, P and halogens.
+| Hybridisation | Basic shape | Approximate bond angle | Familiar example |
+|---|---|---:|---|
+| $sp^3$ | Tetrahedral | $109.5^\circ$ | $\ce{CH4}$ |
+| $sp^2$ | Trigonal planar | $120^\circ$ | $\ce{C2H4}$ |
+| $sp$ | Linear | $180^\circ$ | $\ce{C2H2}$ |
 
-### 1.1 The Wöhler synthesis
+- A **sigma ($\sigma$) bond** forms by head-on orbital overlap.
+- A **pi ($\pi$) bond** forms by sideways overlap of parallel p orbitals.
+- Single bond: $1\sigma$; double bond: $1\sigma+1\pi$; triple bond: $1\sigma+2\pi$.
+- Rotation is generally possible around a single bond. Rotation around a double bond is restricted because it disrupts the pi overlap.
 
-In 1828, Friedrich Wöhler prepared urea, an organic compound, from ammonium cyanate. This challenged the idea that organic compounds could only be made by living organisms through a special “vital force”.
+The $sp^3 \rightarrow sp^2 \rightarrow sp$ sequence has increasing s-character. This affects bond length, bond strength and the acidity of some C–H bonds.
+
+## 2. Reading organic structures
+
+Three common ways to show the same molecule:
+
+- **Displayed structure:** shows atoms and bonds explicitly.
+- **Condensed structure:** groups atoms together, e.g. $\ce{CH3CH2OH}$.
+- **Skeletal (bond-line) structure:** each line end and corner is a carbon; carbon-bound hydrogens are omitted. Heteroatoms, charges and multiple bonds are shown.
+
+Carbon normally completes four bonds. Oxygen commonly forms two bonds, nitrogen commonly forms three, and halogens commonly form one in neutral organic structures. Check formal charges where these usual valencies are exceeded.
+
+## 3. Functional groups used in Class XII
+
+A **functional group** is the atom or group of atoms responsible for characteristic reactions of an organic family.
+
+| Class XII family | Functional group / general pattern | Recognition |
+|---|---|---|
+| Haloalkane | $\ce{R-X}$ | Halogen attached to an aliphatic carbon |
+| Haloarene | $\ce{Ar-X}$ | Halogen directly attached to an aromatic ring |
+| Alcohol | $\ce{R-OH}$ | –OH attached to an aliphatic carbon |
+| Phenol | $\ce{Ar-OH}$ | –OH directly attached to an aromatic ring |
+| Ether | $\ce{R-O-R'}$ | Oxygen between two carbon groups |
+| Aldehyde | $\ce{R-CHO}$ | Terminal carbonyl group |
+| Ketone | $\ce{R-CO-R'}$ | Carbonyl group within a carbon chain |
+| Carboxylic acid | $\ce{R-COOH}$ | Carboxyl group |
+| Amine | $\ce{R-NH2}$, $\ce{R2NH}$, $\ce{R3N}$ | Nitrogen bonded to carbon groups |
+
+Here $R$ denotes an aliphatic carbon group, $Ar$ an aromatic group, and $X$ a halogen. An alcohol and a phenol both contain –OH, but their attachment to carbon is different; they therefore have different properties.
+
+## 4. Basic IUPAC naming
+
+The name should tell you the parent carbon chain, its important bonds, the main functional group and its substituents.
+
+**A simple naming sequence:**
+
+1. Choose the longest suitable parent chain containing the principal functional group.
+2. Number it to give the principal functional group the lowest possible locant.
+3. Identify branches, halogens and other substituents with their positions.
+4. Use the parent root and bond infix: **-an-** for single, **-en-** for double and **-yn-** for triple bonds.
+5. Use the principal functional-group suffix.
+
+| Group | Common suffix | Example |
+|---|---|---|
+| Alcohol $-OH$ | **-ol** | ethanol |
+| Aldehyde $-CHO$ | **-al** | ethanal |
+| Ketone $>C=O$ | **-one** | propanone |
+| Carboxylic acid $-COOH$ | **-oic acid** | ethanoic acid |
+| Amine $-NH_2$ | **-amine** | ethanamine |
+
+Halogens are written as prefixes such as fluoro-, chloro-, bromo- and iodo-. An ether is commonly named using an alkoxy prefix, e.g. methoxyethane.
+
+For the Class XII chapters, learn to recognise the parent chain, functional group and numbering. Exhaustive priority rules and complicated polyfunctional nomenclature are not needed in this refresher.
+
+## 5. Isomerism — the basic idea
+
+**Isomers** have the same molecular formula but differ in structure or spatial arrangement.
+
+- **Chain isomerism:** the carbon skeleton is different.
+- **Position isomerism:** the position of a functional group or multiple bond differs.
+- **Functional-group isomerism:** the same formula represents different functional groups, e.g. an aldehyde and a ketone.
+- **Geometrical isomerism:** restricted rotation gives different spatial arrangements, as in suitable alkenes.
+- **Optical isomerism:** a chiral molecule and its non-superimposable mirror image can exist as a pair of enantiomers.
+
+A tetrahedral carbon attached to four different groups is a common **chiral carbon**. This basic idea is useful when the haloalkane chapter discusses optical rotation. Detailed stereochemical naming conventions are outside this refresher.
+
+## 6. Electron movement and reactivity
+
+### 6.1 Polar bonds
+
+When two bonded atoms have different electronegativities, the bond is polar. The more electronegative atom attracts electron density.
+
+A polar bond can make one atom electron-rich and the other electron-poor. This helps predict which part of a molecule may be attacked during a reaction.
+
+**Hydrogen bonding:** when hydrogen is covalently bonded to a strongly electronegative atom such as O or N, it can be attracted to a lone pair on another suitable atom. This intermolecular or intramolecular attraction affects properties such as boiling point, solubility and the structures of biomolecules. It is weaker than a typical covalent bond.
+
+### 6.2 Nucleophiles and electrophiles
+
+- A **nucleophile** donates an electron pair. Examples: $\ce{OH-}$, $\ce{CN-}$, $\ce{NH3}$ and water.
+- An **electrophile** accepts an electron pair. Examples: $\ce{H+}$, carbocations and the electron-poor carbon of a polar carbonyl group.
+
+In a curved-arrow mechanism, a full curved arrow starts where an electron pair is available and points to where that pair moves. It does not represent movement of an atom.
+
+### 6.3 Common reactive intermediates
+
+| Intermediate | Basic feature | Simple stability idea |
+|---|---|---|
+| Carbocation, $\ce{R3C+}$ | Carbon has a positive charge and is electron-deficient | Alkyl groups can stabilise it |
+| Carbanion, $\ce{R3C-}$ | Carbon carries a negative charge and a lone pair | Electron-withdrawing groups can stabilise it |
+| Free radical, $\ce{R3C.}$ | Carbon has one unpaired electron | Stability depends on substitution and resonance |
+
+For simple alkyl carbocations, the introductory order is usually $3^\circ>2^\circ>1^\circ>\ce{CH3+}$. Do not apply this blindly: resonance stabilisation and the reaction environment can change the comparison.
+
+### 6.4 Bond breaking
+
+- **Homolytic cleavage:** each atom takes one electron; two radicals form.
+- **Heterolytic cleavage:** one atom takes both bonding electrons; ions form.
+
+These ideas help distinguish radical reactions from ionic mechanisms.
+
+### 6.5 Electronic effects you will meet again
+
+| Effect | Essential meaning | Why it matters |
+|---|---|---|
+| Inductive effect ($I$) | Electron displacement through sigma bonds due to electronegativity | Affects bond polarity, acidity and stability; weakens with distance |
+| Resonance ($R$) | Delocalisation of pi electrons or a lone pair in a conjugated system | Stabilises suitable structures and changes electron density |
+| Hyperconjugation | Delocalisation involving an adjacent sigma bond and a pi system or vacant p orbital | Helps explain stability of some carbocations and alkenes |
+
+A resonance hybrid is the real structure; its canonical forms are not separate molecules in equilibrium. These effects are qualitative tools: always compare structures with the same relevant conditions and substitution pattern.
+
+**Acid/base reminder:** a stronger acid generally has a more stable conjugate base. A stronger base has a more available electron pair for accepting a proton. Electron-withdrawing groups and resonance can change these properties, so compare the actual structures rather than memorising an unqualified order.
+
+## 7. Hydrocarbon families
+
+Hydrocarbons contain only carbon and hydrogen. The four families below provide the basic reaction language used later.
+
+| Family | Key bond | Simple open-chain formula | Basic behaviour |
+|---|---|---|---|
+| Alkane | C–C single bonds | $\ce{C_nH_{2n+2}}$ | Relatively less reactive; can undergo substitution |
+| Alkene | At least one C=C | $\ce{C_nH_{2n}}$ for one double bond | Pi bond commonly undergoes addition |
+| Alkyne | At least one C≡C | $\ce{C_nH_{2n-2}}$ for one triple bond | Pi bonds undergo addition |
+| Aromatic hydrocarbon | Aromatic conjugated ring | Benzene: $\ce{C6H6}$ | Commonly undergoes substitution while retaining aromatic stability |
+
+The formulae shown are for simple open-chain hydrocarbons with one indicated unsaturation; they are not universal formulae for every ring, substituted or polyunsaturated compound.
+
+### 7.1 Alkanes
+
+Alkanes have only C–C and C–H single bonds. Their relatively strong, non-polar bonds make them less reactive than alkenes and alkynes in many ordinary reactions.
+
+A simple example is free-radical substitution of methane with chlorine in light:
 
 $
-\ce{NH4OCN ->[\Delta] NH2CONH2}
+CH_4+Cl_2 \xrightarrow{h\nu} CH_3Cl+HCl
 $
 
-**Important distinction:** this historical synthesis is the Wöhler synthesis of urea. It is the first source-verified contribution to the Chemistry-root Named Reactions Sheet. Named analytical methods such as Lassaigne, Dumas, Kjeldahl and Carius are not named organic reactions.
+The key idea is that a hydrogen atom is replaced by a halogen. Detailed chain steps are not needed here.
 
-### 1.2 Hybridisation and molecular shape
+### 7.2 Alkenes and alkynes
 
-Carbon has valence-shell configuration $2s^2 2p^2$. In common organic bonding, its $s$ and $p$ orbitals mix to form equivalent hybrid orbitals.
+Their pi bonds make them common sites for addition reactions. In a simple addition, atoms or groups attach to the atoms of the multiple bond and its bond order decreases.
 
-| Hybridisation | Orbitals mixed | Geometry around carbon | Ideal angle | Example |
-|---|---|---|---:|---|
-| $sp^3$ | 1 s + 3 p | Tetrahedral | $109.5^\circ$ | $\ce{CH4}$ |
-| $sp^2$ | 1 s + 2 p | Trigonal planar | $120^\circ$ | $\ce{C2H4}$ |
-| $sp$ | 1 s + 1 p | Linear | $180^\circ$ | $\ce{C2H2}$ |
+$
+CH_2=CH_2+H_2 \xrightarrow{Ni} CH_3-CH_3
+$
 
-- $sp^3$ carbon retains four hybrid orbitals and commonly forms four $sigma$ bonds.
-- $sp^2$ carbon has three coplanar hybrid orbitals and one unhybridised p orbital.
-- $sp$ carbon has two hybrid orbitals along a straight line and two unhybridised p orbitals.
+This is a simple hydrogenation example. It illustrates addition across a carbon–carbon double bond; it is not intended as a full reaction list.
 
-**s-character:** $sp$ (50%) is greater than $sp^2$ (33.3%), which is greater than $sp^3$ (25%). Greater s-character holds electron density closer to the nucleus and generally makes the hybrid orbital more electronegative. This affects bond length, bond strength and acidity in suitable comparisons.
+### 7.3 Benzene and aromatic rings
 
-### 1.3 Sigma and pi bonds
+Benzene is a planar six-carbon ring with a delocalised pi-electron system. Its bonding is not accurately represented by one localised arrangement of alternating single and double bonds.
 
-- A **sigma ($\sigma$) bond** forms by head-on overlap along the internuclear axis. It is the first bond between two atoms and is generally stronger than a pi bond.
-- A **pi ($\pi$) bond** forms by sideways overlap of parallel unhybridised p orbitals. Its electron cloud lies above and below the plane of the bonded nuclei.
+Aromatic stabilisation helps explain why benzene commonly undergoes **electrophilic substitution** rather than ordinary addition: substitution can preserve the aromatic ring system.
 
-| Bond between two atoms | Composition |
+This is the only aromatic-ring background needed here. Detailed directing effects and chapter-specific aromatic reactions belong in the relevant Class XII notes.
+
+## 8. Reaction types — quick recognition
+
+| Reaction type | What changes? | Simple description |
+|---|---|---|
+| Substitution | One atom/group is replaced | $\ce{R-X}$ becomes $R-Nu$ |
+| Addition | Groups add across a multiple bond | A C=C or C≡C bond becomes less unsaturated |
+| Elimination | Groups are removed from neighbouring atoms | A multiple bond may form |
+| Oxidation | Often more bonds to O / fewer to H | Alcohols can be oxidised to carbonyl compounds or acids, depending on conditions |
+| Reduction | Often more bonds to H / fewer to O | Carbonyl compounds can be reduced to alcohols |
+
+These are broad descriptions. The actual product depends on the substrate and reagent conditions.
+
+## 9. How these foundations connect to Class XII
+
+| Class XII chapter | Foundation concepts used |
 |---|---|
-| Single | 1 $\sigma$ |
-| Double | 1 $\sigma$ + 1 $\pi$ |
-| Triple | 1 $\sigma$ + 2 $\pi$ |
-
-Rotation about a C–C single bond is usually possible because the sigma overlap is maintained. Rotation about a C=C bond is restricted because it would disrupt the sideways p-orbital overlap. The exposed pi electron density also makes multiple bonds common reaction sites.
-
-## 2. Structural representations
-
-The same molecule can be represented in several ways. Choose the form that preserves the information needed for the question.
-
-### 2.1 Complete structural formula
-
-Every atom and bond is shown. It is useful for checking valency, connectivity and the position of functional groups.
-
-### 2.2 Condensed structural formula
-
-Some bonds are omitted while atom groups are written in sequence.
-
-- Ethane: $\ce{CH3-CH3}$ or $\ce{CH3CH3}$
-- Propan-1-ol: $\ce{CH3CH2CH2OH}$
-- Propanone: $\ce{CH3COCH3}$
-
-The order of groups still communicates connectivity. A molecular formula alone does not.
-
-### 2.3 Bond-line (skeletal) formula
-
-- Each line end and each vertex represents a carbon atom.
-- Carbon symbols are omitted.
-- Hydrogens attached to carbon are omitted and are understood to complete carbon valency four.
-- Heteroatoms such as O, N, S and halogens are written explicitly.
-- Hydrogens attached to heteroatoms are usually shown.
-- Multiple bonds, formal charges and stereochemical bonds must be drawn explicitly.
-
-A bond-line drawing is not a different compound from its complete or condensed representation; it is a compact way to show the same connectivity.
-
-### 2.4 Three-dimensional wedge-and-dash representation
-
-| Bond symbol | Meaning |
-|---|---|
-| Straight line | Bond lies approximately in the plane of the page |
-| Solid wedge | Bond projects towards the observer |
-| Hashed/dashed wedge | Bond projects away from the observer |
-
-These conventions show spatial arrangement. They are essential when discussing stereoisomers; changing a wedge to a dash can change the represented stereochemical arrangement.
-
-## 3. Classification and functional groups
-
-### 3.1 Classification by carbon skeleton
-
-- **Acyclic / open-chain:** straight or branched chains.
-- **Alicyclic:** non-aromatic carbon rings.
-- **Aromatic:** compounds containing an aromatic conjugated ring system, such as benzene.
-- **Homocyclic:** the ring contains only carbon atoms.
-- **Heterocyclic:** at least one ring atom is a heteroatom, such as O, N or S.
-
-Acyclic and alicyclic compounds are often grouped as aliphatic. Aromatic compounds form a distinct class because their delocalised ring bonding gives characteristic stability and reactivity.
-
-### 3.2 Classification by saturation
-
-- **Saturated:** carbon skeleton contains only C–C single bonds.
-- **Unsaturated:** carbon skeleton contains at least one C=C or C≡C bond.
-
-This is a description of the carbon framework, not of whether the molecule contains any other functional group.
-
-### 3.3 Functional groups
-
-A **functional group** is an atom or group of atoms that gives a family of organic compounds characteristic chemical behaviour.
-
-| Functional group | General representation | Compound class |
-|---|---|---|
-| Halo | $\ce{-X}$, $X=F,Cl,Br,I$ | Halo compounds |
-| Hydroxyl | $\ce{-OH}$ | Alcohols / phenols, depending on attachment |
-| Ether | $\ce{-O-}$ | Ethers |
-| Aldehyde | $\ce{-CHO}$ | Aldehydes |
-| Carbonyl | $\ce{>C=O}$ within a chain | Ketones |
-| Carboxyl | $\ce{-COOH}$ | Carboxylic acids |
-| Ester | $\ce{-COOR}$ | Esters |
-| Amino | $\ce{-NH2}$ (and substituted forms) | Amines |
-| Nitro | $\ce{-NO2}$ | Nitro compounds |
-| Nitrile | $\ce{-C#N}$ | Nitriles |
-
-Compounds with the same functional group often undergo related reactions, even when their carbon skeletons differ. This is why functional-group classification is useful for predicting chemical behaviour.
-
-### 3.4 Homologous series
-
-A **homologous series** is a family of organic compounds with the same functional group and a common general formula, in which consecutive members differ by one $\ce{-CH2-}$ unit.
-
-Members generally show:
-- Similar chemical properties because the functional group is the same.
-- Gradual changes in physical properties with increasing molecular size.
-- A difference of 14 u in molar mass between consecutive members.
-
-For example, the first alcohol homologues include methanol, ethanol and propanol.
-
-## 4. Nomenclature
-
-A compound needs a name that identifies its structure unambiguously. **Trivial/common names** often come from origin, source or historical usage. **IUPAC names** use a systematic set of rules so that a structure can be reconstructed from the name.
-
-### 4.1 Parent-chain roots
-
-| Number of carbon atoms | Root | Number of carbon atoms | Root |
-|---:|---|---:|---|
-| 1 | meth- | 6 | hex- |
-| 2 | eth- | 7 | hept- |
-| 3 | prop- | 8 | oct- |
-| 4 | but- | 9 | non- |
-| 5 | pent- | 10 | dec- |
-
-Common connecting elements:
-- **an** — only C–C single bonds.
-- **en** — at least one C=C bond.
-- **yn** — at least one C≡C bond.
-- A suffix identifies the principal characteristic group: for example, **-ol**, **-al**, **-one** or **-oic acid**.
-
-### 4.2 A practical IUPAC naming sequence
-
-1. **Identify the principal characteristic group.** In a polyfunctional compound, use the priority order to decide which group takes the suffix.
-2. **Choose the parent chain** containing the principal group. Within the applicable naming rules, include the maximum relevant multiple bonds and choose the appropriate longest chain.
-3. **Number the parent chain** from the end that gives the principal characteristic group the lowest possible locant. Then resolve multiple-bond and substituent locants according to the naming rules.
-4. **Identify and locate substituents** such as methyl, ethyl, bromo, chloro, nitro or methoxy.
-5. **Arrange substituent prefixes alphabetically.** Multiplicative prefixes such as di-, tri- and tetra- are not considered for alphabetising.
-6. **Assemble the name** with locants, prefixes, parent root, unsaturation infix and principal suffix.
-
-### 4.3 Functional-group priority used in the NCERT naming sequence
-
-The following is the decreasing priority order shown in the NCERT chapter. Use it to select the principal group when more than one of these groups is present:
-
-$
-\ce{-COOH > -SO3H > -COOR > -COCl > -CONH2 > -CN > -CHO > >C=O > -OH > -NH2 > C=C > C#C}
-$
-
-Halogens, nitro and alkoxy groups are written as prefixes in this system. When a higher-priority group is selected as the suffix, a lower-priority functional group is expressed as a prefix where appropriate.
-
-Examples:
-- $\ce{CH3CH(CH3)CH2OH}$ → **2-methylpropan-1-ol**.
-- $\ce{CH3COCH2CH3}$ → **butan-2-one**.
-- $\ce{HOCH2CH2COOH}$ → **3-hydroxypropanoic acid**.
-
-### 4.4 Substituents and numbering
-
-- Number the parent to give the lowest set of locants to the features with higher naming priority.
-- Identical substituents use di-, tri-, tetra- etc., with all locants stated: e.g. 2,3-dimethyl.
-- Different substituents are listed alphabetically: e.g. 3-ethyl-2-methylhexane.
-- When otherwise equivalent locant choices remain, the substituent cited first alphabetically receives the lower number.
-- A saturated monocyclic parent is named using **cyclo-** before the parent hydrocarbon name.
-- For disubstituted benzene, **ortho (o-)**, **meta (m-)** and **para (p-)** denote 1,2-, 1,3- and 1,4- relationships respectively. In systematic names, use ring locants.
-
-## 5. Isomerism
-
-**Isomers** have the same molecular formula but differ in the arrangement of their atoms or in their spatial arrangement. They need not have the same physical or chemical properties.
-
-### 5.1 Structural isomerism
-
-Structural isomers differ in how their atoms are connected.
-
-| Type | What changes? | Illustrative example |
-|---|---|---|
-| Chain isomerism | Carbon skeleton / branching | Two different carbon skeletons of $\ce{C5H12}$ |
-| Position isomerism | Position of a substituent, multiple bond or functional group | Propan-1-ol and propan-2-ol |
-| Functional-group isomerism | Functional group | Propanal and propanone: both $\ce{C3H6O}$ |
-| Metamerism | Alkyl groups on either side of a polyvalent functional group | Methoxypropane and ethoxyethane: both $\ce{C4H10O}$ |
-
-### 5.2 Stereoisomerism
-
-Stereoisomers have the same atom connectivity but differ in the three-dimensional arrangement of atoms.
-
-- **Geometrical isomerism:** restricted rotation (usually around a double bond or within a ring) allows different spatial arrangements. For an alkene to show geometrical isomerism, each double-bonded carbon must carry two different substituents.
-- **Optical isomerism:** commonly arises when a molecule contains a chiral centre, often a tetrahedral carbon attached to four different groups. Non-superimposable mirror-image forms are enantiomers.
-
-A molecular formula and connectivity diagram alone may not distinguish stereoisomers; wedge-and-dash or other stereochemical notation is needed.
-
-## 6. Fundamentals of reaction mechanisms
-
-An organic reaction usually involves a **substrate**, an attacking **reagent**, one or more possible **intermediates**, and the final **product(s)**.
-
-A **reaction mechanism** is the stepwise account of bond breaking and bond formation, including electron movement and the formation or consumption of intermediates. It explains how the transformation occurs rather than only stating the net reaction.
-
-### 6.1 Covalent-bond fission
-
-| Feature | Homolytic cleavage | Heterolytic cleavage |
-|---|---|---|
-| Electron split | Each atom takes one electron | One fragment takes both bonding electrons |
-| Products | Two radicals | A cation and an anion |
-| Arrow notation | Two single-headed fish-hook arrows | One double-headed curved arrow |
-| Common conditions | Heat, light or radical initiators may promote it | Favoured by polar bonds/solvents and suitable ionic conditions |
-
-Examples:
-
-$
-\ce{Cl-Cl ->[h\nu] 2Cl.}
-$
-
-$
-\ce{CH3-Br -> CH3+ + Br-}
-$
-
-The second equation is a simplified heterolytic cleavage representation; actual formation of a free carbocation depends on the reaction environment and substrate.
-
-### 6.2 Reactive intermediates
-
-| Intermediate | General electronic feature | Key behaviour |
-|---|---|---|
-| Carbocation, $\ce{R3C+}$ | Electron-deficient carbon; commonly a sextet | Electrophilic; accepts an electron pair |
-| Carbanion, $\ce{R3C-}$ | Carbon bears a lone pair and negative charge | Commonly nucleophilic/basic; donates an electron pair |
-| Free radical, $\ce{R3C.}$ | Carbon has one unpaired electron | Highly reactive; participates in radical-chain steps |
-
-For simple alkyl carbocations, alkyl substitution usually stabilises the positive centre through electron donation and hyperconjugation. A useful introductory trend is $3^\circ > 2^\circ > 1^\circ > \ce{CH3+}$.
-
-For simple alkyl carbanions, electron-releasing alkyl groups tend to destabilise the negative charge; the simple trend is therefore broadly reversed. Do not use either sequence without checking resonance, neighbouring groups, solvent and structure: allylic, benzylic and other resonance-stabilised intermediates can change the comparison.
-
-### 6.3 Nucleophiles and electrophiles
-
-- A **nucleophile** is an electron-pair donor. It attacks an electron-deficient centre. Examples include $\ce{OH-}$, $\ce{CN-}$, $\ce{NH3}$ and molecules with an available lone pair.
-- An **electrophile** is an electron-pair acceptor. Examples include carbocations and the electrophilic carbon of polar $\ce{C=O}$ or $\ce{C-X}$ bonds.
-
-A curved double-headed arrow starts at the electron pair (or bond) that moves and points to where that pair forms a bond or is relocated. A single-headed fish-hook arrow shows movement of one electron, as in radical chemistry.
-
-## 7. Electronic effects
-
-Electron displacement changes electron density, bond polarity and the reactivity of a molecule. Do not treat all four effects as interchangeable.
-
-| Effect | How it operates | Key memory point |
-|---|---|---|
-| Inductive (I) | Permanent polarisation transmitted through $\sigma$ bonds because of electronegativity differences | Decreases rapidly with distance |
-| Electromeric (E) | Temporary complete displacement of a $\pi$-electron pair under the influence of an attacking reagent | Appears during reagent approach; vanishes when the reagent is removed |
-| Resonance (R/M) | Delocalisation of $\pi$ electrons or a lone pair across a conjugated system | Real molecule is a resonance hybrid, not a rapidly switching set of structures |
-| Hyperconjugation | Delocalisation involving a neighbouring $\sigma$ bond and an adjacent $\pi$ system or vacant p orbital | Often called no-bond resonance; helps stabilise suitable carbocations and alkenes |
-
-### 7.1 Inductive effect
-
-A polar covalent bond is formed when bonded atoms have different electronegativities. The electron density is displaced towards the more electronegative atom.
-
-- **–I groups** withdraw electron density through sigma bonds. Common examples include $\ce{-NO2}$, $\ce{-CN}$, carbonyl-containing groups and halogens.
-- **+I groups** release electron density through sigma bonds. Alkyl groups generally show +I character relative to hydrogen.
-- The effect weakens as the number of intervening sigma bonds increases.
-
-The inductive effect changes bond polarisation and can affect acidity, basicity and stability of charged intermediates.
-
-### 7.2 Electromeric effect
-
-The electromeric effect is a temporary, complete displacement of a pi-electron pair in a multiple bond when an attacking reagent approaches.
-
-- In a **+E effect**, the pi pair shifts towards the atom to which the attacking reagent becomes attached.
-- In a **–E effect**, the pi pair shifts away from the atom to which the attacking reagent becomes attached.
-
-This is a temporary reagent-induced effect, unlike the permanent inductive effect.
-
-### 7.3 Resonance
-
-Some molecules cannot be represented adequately by a single Lewis structure. Two or more valid canonical structures differ only in electron placement, not atom positions.
-
-- The actual structure is a **resonance hybrid**.
-- Canonical structures are not separate molecules in equilibrium.
-- Equivalent or more stable contributors make a larger contribution.
-- Resonance generally stabilises a system by delocalising electron density.
-
-**+R groups** donate electron density into a conjugated system through resonance; examples include $\ce{-OH}$, $\ce{-OR}$ and amino groups attached directly to the conjugated system.
-
-**–R groups** withdraw electron density by resonance; examples include $\ce{-NO2}$, $\ce{-CHO}$, $\ce{-COOH}$ and $\ce{-CN}$.
-
-### 7.4 Hyperconjugation
-
-Hyperconjugation involves interaction of a sigma bond (commonly C–H) with an adjacent pi system or vacant p orbital. This delocalisation can stabilise carbocations and substituted alkenes.
-
-In simple alkyl carbocations, greater availability of suitable adjacent C–H bonds and alkyl substitution generally provides greater hyperconjugative stabilisation. The effect must be assessed from the actual geometry and orbitals; it is not merely a count of carbon atoms.
-
-### 7.5 Acidity and basicity — the structural idea
-
-- An acid donates a proton; its conjugate base is formed after loss of $\ce{H+}$.
-- A base accepts a proton or donates an electron pair.
-- A more stable conjugate base generally corresponds to a stronger acid, when comparing acids under the same conditions.
-- Electron-withdrawing groups can stabilise a negative conjugate base through inductive or resonance effects; electron-releasing groups can destabilise it.
-- A base is stronger when its electron pair is more available for bonding to a proton. Resonance delocalisation can reduce lone-pair availability.
-
-Use these as structural principles, not as a substitute for a correctly specified solvent, substituent and molecular comparison. Detailed comparative basicity and acidity applications belong in the later functional-group chapters or the specifically mapped entrance sections.
-
-## 8. Types of organic reactions
-
-### 8.1 Substitution
-
-One atom or group in a molecule is replaced by another.
-
-$
-\ce{R-X + Nu- -> R-Nu + X-}
-$
-
-### 8.2 Addition
-
-Atoms or groups add across a multiple bond, reducing its bond order.
-
-$
-\ce{A=B + X-Y -> X-A-B-Y}
-$
-
-This is a generic bond-change pattern; the actual products and mechanism depend on the substrate and reagent.
-
-### 8.3 Elimination
-
-Two atoms/groups are removed from neighbouring atoms, commonly producing a multiple bond.
-
-$
-\ce{R-CH2-CH2-X -> R-CH=CH2 + HX}
-$
-
-### 8.4 Rearrangement
-
-An atom or group migrates within a molecule, changing the carbon skeleton or the position of a bond/charge to form a more stable or otherwise favoured structure.
-
-The reaction class describes the net structural change. A named mechanism or reaction must still be assigned from the actual substrate and conditions.
-
-## 9. Purification of organic compounds
-
-Purification separates a desired compound from unreacted materials, by-products, solvent and other impurities. The best method depends on the physical properties of the compound and the impurity.
-
-| Method | Separation principle | Typical use |
-|---|---|---|
-| Sublimation | A sublimable solid passes directly from solid to vapour; non-sublimable impurity remains | Suitable volatile solids from non-volatile impurities |
-| Crystallisation | Solubility changes with temperature; the desired solid crystallises on cooling | Purification of solid compounds |
-| Simple distillation | Difference in volatility/boiling point | Volatile liquid from non-volatile impurity or liquids with sufficiently different boiling points |
-| Fractional distillation | Repeated vaporisation-condensation in a fractionating column | Miscible liquids with closer boiling points |
-| Distillation under reduced pressure | Lower external pressure lowers boiling temperature | High-boiling liquids that may decompose near their normal boiling point |
-| Steam distillation | Co-distillation with steam allows some water-immiscible organic compounds to distil below their normal boiling point | Steam-volatile, water-immiscible compounds |
-| Differential extraction | Different solubilities in two immiscible solvents; layers separate in a separating funnel | Transfer of a solute into the solvent in which it is more soluble |
-| Chromatography | Different adsorption or partition between stationary and mobile phases | Separation, identification and purity checking of mixture components |
-
-### 9.1 Chromatography
-
-The **stationary phase** remains in place; the **mobile phase** moves through or over it. Components travel at different rates because they interact differently with the two phases.
-
-- **Adsorption chromatography:** components adsorb to a solid stationary phase to different extents. Examples: column chromatography and thin-layer chromatography (TLC); silica gel and alumina are common adsorbents.
-- **Partition chromatography:** components distribute differently between two phases. Paper chromatography is a common example.
-
-For TLC, the retention factor is:
-
-$
-R_f=\frac{\text{distance travelled by the component}}{\text{distance travelled by the solvent front}}
-$
-
-Measure both distances from the same baseline. Under identical experimental conditions, an $R_f$ value can help compare substances; it is not a universal constant independent of solvent, stationary phase and temperature.
-
-Pure compounds generally show sharp melting or boiling ranges. A broadened or shifted range can indicate impurities, although the interpretation depends on the material and experimental conditions.
-
-## 10. Qualitative analysis
-
-Qualitative analysis asks **which elements or functional groups are present**. In the NCERT elemental tests, carbon and hydrogen are detected by oxidation with copper(II) oxide; nitrogen, sulphur and halogens are converted into ionic species by sodium fusion before testing.
-
-### 10.1 Carbon and hydrogen
-
-Heat the compound with copper(II) oxide:
-- Carbon is oxidised to $\ce{CO2}$; passing it through lime water gives turbidity due to $\ce{CaCO3}$.
-- Hydrogen is oxidised to water; anhydrous white copper sulphate becomes blue on hydration.
-
-$
-\ce{CO2 + Ca(OH)2 -> CaCO3 v + H2O}
-$
-
-### 10.2 Sodium fusion (Lassaigne's) extract
-
-Covalently bonded N, S and halogens are not directly detected by the usual ionic tests. Fusion with sodium converts them into water-soluble ionic salts in the sodium fusion extract.
-
-$
-\ce{Na + C + N -> NaCN}
-$
-
-$
-\ce{2Na + S -> Na2S}
-$
-
-$
-\ce{Na + X -> NaX}
-$
-
-Here $X$ represents a halogen in the simplified fusion scheme. The extract is prepared by boiling the fused mass with distilled water and filtering.
-
-### 10.3 Nitrogen
-
-Treat the sodium fusion extract with freshly prepared iron(II) sulphate and then acidify appropriately. A Prussian-blue colour/precipitate indicates nitrogen. The chemistry involves formation of ferrocyanide followed by the ferric ferrocyanide complex.
-
-### 10.4 Sulphur
-
-Two common tests:
-- Acidify the extract with acetic acid and add lead acetate: black $\ce{PbS}$ indicates sulphide and therefore sulphur.
-- Add sodium nitroprusside: a violet colour indicates sulphide.
-
-If nitrogen and sulphur are both present, sodium thiocyanate may form and give a blood-red complex with $\ce{Fe^{3+}}$. Excess sodium during fusion can decompose thiocyanate into cyanide and sulphide.
-
-### 10.5 Halogens
-
-Acidify the sodium fusion extract with nitric acid, then add silver nitrate.
-
-| Precipitate | Inference | Behaviour in ammonium hydroxide |
-|---|---|---|
-| White $\ce{AgCl}$ | Chlorine | Soluble |
-| Pale yellow / cream $\ce{AgBr}$ | Bromine | Sparingly soluble |
-| Yellow $\ce{AgI}$ | Iodine | Insoluble |
-
-If nitrogen or sulphur is also present, boil the extract with concentrated nitric acid before the silver nitrate test to remove cyanide/sulphide interference.
-
-### 10.6 Phosphorus
-
-Oxidise phosphorus in the compound to phosphate, then treat the solution with nitric acid and ammonium molybdate. A yellow colour/precipitate indicates phosphate and therefore phosphorus.
-
-## 11. Quantitative analysis
-
-Quantitative analysis determines **how much** of each element is present. The percentage composition can be used to calculate the empirical formula and then the molecular formula.
-
-### 11.1 Carbon and hydrogen — combustion method
-
-A known mass of compound is burnt in excess oxygen with copper(II) oxide. Carbon becomes $\ce{CO2}$ and hydrogen becomes $\ce{H2O}$.
-
-- Water is absorbed in anhydrous calcium chloride.
-- Carbon dioxide is absorbed in concentrated potassium hydroxide.
-- The increases in absorber masses give the masses of water and carbon dioxide.
-
-For sample mass $m$ g, carbon dioxide mass $m_{CO2}$ g and water mass $m_{H2O}$ g:
-
-$
-\%C=\frac{12}{44}\times\frac{m_{CO2}}{m}\times100
-$
-
-$
-\%H=\frac{2}{18}\times\frac{m_{H2O}}{m}\times100
-$
-
-### 11.2 Nitrogen
-
-**Dumas method:** the organic compound is heated with copper(II) oxide; nitrogen-containing products are converted to molecular nitrogen, which is measured after removal of other gases. The nitrogen quantity is calculated from the corrected volume at the stated temperature and pressure.
-
-**Kjeldahl method:** digest the compound with concentrated sulphuric acid so nitrogen is converted into ammonium sulphate. On making the digest alkaline, ammonia is liberated, absorbed in a known amount of standard acid and estimated by back-titration.
-
-**Kjeldahl limitation:** the method is not suitable for all nitrogen-containing compounds. It does not estimate nitrogen correctly when nitrogen is present in nitro or azo groups or in a ring such as pyridine, because this nitrogen is not converted to ammonium sulphate under the method conditions.
-
-### 11.3 Halogens — Carius method
-
-Heat a known mass of the organic compound with fuming nitric acid and silver nitrate in a Carius tube. The halogen forms silver halide $\ce{AgX}$, which is isolated and weighed. Convert the mass of $\ce{AgX}$ to the mass of the halogen using its molar-mass fraction.
-
-### 11.4 Sulphur and phosphorus
-
-- **Sulphur:** oxidise sulphur to sulphuric acid and precipitate it as $\ce{BaSO4}$ using barium chloride. The mass of $\ce{BaSO4}$ gives the sulphur amount.
-- **Phosphorus:** oxidise phosphorus to phosphate and precipitate it as ammonium phosphomolybdate or magnesium ammonium phosphate; ignition can yield $\ce{Mg2P2O7}$ for weighing.
-
-### 11.5 Oxygen
-
-Oxygen is commonly obtained **by difference**:
-
-$
-\%O=100-\left(\%C+\%H+\%N+\%S+\%X+\%P+\cdots\right)
-$
-
-Include only the elements actually determined in the sample. Direct oxygen estimation is possible by specialised methods, but the difference method is the routine calculation approach taught here.
-
-### 11.6 Empirical and molecular formula
-
-1. Assume 100 g of compound if percentages are given; each percentage then represents grams of that element.
-2. Convert each element's mass to moles by dividing by its atomic mass.
-3. Divide each mole value by the smallest value.
-4. Convert the ratios to the smallest whole-number ratio. This gives the **empirical formula**, the simplest whole-number atom ratio.
-5. Calculate the empirical formula mass (EFM).
-6. If molar mass is known:
-
-$
-n=\frac{\text{molar mass}}{\text{empirical formula mass}}
-$
-
-7. Multiply every empirical-formula subscript by $n$ to obtain the **molecular formula**.
-
-The molecular formula is an integer multiple of the empirical formula. Always check that the resulting formula agrees with the measured molar mass and any valency/structural information supplied.
-
----
-
-## Rapid revision
-
-- Carbon forms many stable compounds because of tetravalency, catenation and multiple bonding.
-- $sp^3$, $sp^2$ and $sp$ carbon are associated with tetrahedral, trigonal-planar and linear geometries.
-- A double bond is $1\sigma+1\pi$; a triple bond is $1\sigma+2\pi$.
-- Bond-line formulae omit carbon symbols and carbon-bound hydrogens, not heteroatoms or charges.
-- A functional group controls characteristic reactions; homologues differ successively by $\ce{CH2}$.
-- IUPAC naming selects a principal group, parent chain, numbering and substituent order before assembling prefixes and suffix.
-- Structural isomers have different connectivity; stereoisomers have the same connectivity but different spatial arrangement.
-- Homolysis gives radicals; heterolysis gives ions. Double-headed arrows move electron pairs; fish-hook arrows move one electron.
-- Inductive, electromeric, resonance and hyperconjugation effects differ in origin and duration.
-- Substitution replaces; addition adds across a multiple bond; elimination removes groups to form a multiple bond; rearrangement changes internal connectivity.
-- Purification techniques rely on differences in volatility, solubility, sublimability, adsorption or partition.
-- Lassaigne's sodium fusion makes covalently bonded N/S/halogens detectable by ionic tests.
-- Quantitative analysis turns measured product masses/volumes into elemental percentages, then empirical and molecular formulae.
-
-## Entrance-only scope notes
-
-<Callout tone="warning" title="Outside the CHSE Class XII Board syllabus">
-  This entire module is a Class XI prerequisite resource, not a CHSE Class XII chapter. The following boundaries apply to entrance preparation; they must not be presented as additional CHSE Class XII prescribed topics.
-</Callout>
-
-- **JEE Main 2027 and NEET UG 2026:** include the purification methods, qualitative detection of N/S/P/halogens, elemental estimation, empirical/molecular-formula calculations and Unit 14 core principles listed in their official syllabi. For NEET, also map organic functional-group detection and named preparations only within its separate Unit 20 Practical Chemistry.
-- **JEE Advanced 2026 (provisional):** the Basic Principles section explicitly includes hybridisation, sigma/pi bonds, shapes, aromaticity, structural/geometrical/stereo-isomer relationships within the stated limit, IUPAC nomenclature, hydrogen bonding, inductive/resonance/hyperconjugative effects, acidity/basicity, bond fission and intermediate stability. It explicitly excludes R,S and E,Z configurations. It specifies combustion-method empirical/molecular formula determination for simple compounds only. Practical Organic Chemistry is a separate syllabus section.
-### JEE Advanced 2026 — aromaticity and hydrogen bonding
-
-**Aromaticity** is a special stabilisation associated with a cyclic, planar, continuously conjugated pi system that contains $4n+2$ pi electrons (Hückel rule). A planar, fully conjugated system with $4n$ pi electrons is antiaromatic; a system that is non-planar or lacks continuous conjugation is non-aromatic. Apply the rule only after checking cyclicity, planarity and continuous conjugation.
-
-**Hydrogen bonding** is an attractive interaction involving hydrogen covalently attached to a strongly electronegative atom (commonly N, O or F) and a lone-pair-bearing acceptor atom. It may be intermolecular or intramolecular. It can change boiling point, solubility and molecular association; it is not a replacement for the covalent bond within the molecule.
-
-These topics are included here as an explicitly labelled JEE Advanced 2026 extension. Do not automatically add them to JEE Main or NEET banks unless their applicable official syllabus or a clearly in-scope question requires them.
-
-- Do not use JEE Main/NEET Unit 13 purification/quantitative-analysis questions in the JEE Advanced bank unless the current Advanced syllabus independently includes the exact requirement.
-- Hydrocarbons is the next separate Class XI foundation module. Its detailed preparation/reaction material is intentionally not expanded into this page.
-
+| **C6 — Haloalkanes and Haloarenes** | C–X bond polarity, nucleophiles/electrophiles, substitution, elimination, aromatic-ring basics and optical activity |
+| **C7 — Alcohols, Phenols and Ethers** | Functional-group recognition, nomenclature, bond polarity, acidity, hydrogen bonding and aromatic-ring basics |
+| **C8 — Aldehydes, Ketones and Carboxylic Acids** | Carbonyl-group polarity, nucleophilic attack, oxidation/reduction, resonance and acidity |
+| **C9 — Amines** | Nitrogen lone pairs, nucleophilicity/basicity, inductive and resonance effects, aromatic-ring basics |
+| **C10 — Biomolecules** | Functional groups, hydroxyl/carbonyl/carboxyl groups, amines, condensation and hydrolysis as basic reaction ideas |
+
+## Quick recap
+
+- Carbon is tetravalent and forms chains, rings, single, double and triple bonds.
+- A double bond is one sigma plus one pi bond; a triple bond is one sigma plus two pi bonds.
+- Functional groups identify organic families and help predict reactions.
+- IUPAC names identify the parent chain, substituents, unsaturation and principal group.
+- Isomers share a formula but differ in connectivity or spatial arrangement.
+- Nucleophiles donate electron pairs; electrophiles accept them.
+- Homolysis forms radicals; heterolysis forms ions.
+- Inductive effect, resonance and hyperconjugation help explain reactivity and stability.
+- Alkanes commonly show substitution; alkenes and alkynes commonly show addition; benzene commonly shows substitution that retains aromaticity.
+- These are prerequisites only. Learn the chapter-specific reactions, mechanisms, reagents and exceptions in C6–C10 themselves.

@@ -14,11 +14,14 @@ The maintainer is the final authority on source selection and source-use directi
 - Read GUIDELINES.md and the relevant files under guidelines/ before editing study content. Consult the matching chapter entry in `src/content/docs/topics/<subject>/syllabus.md` before creating or modifying any academic content; verify CHSE, JEE and NEET scope separately.
 ## Organic Chemistry plan and module rules
 
-Before Organic Chemistry work, read the root [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md) and [guidelines/08-organic-chemistry.md](guidelines/08-organic-chemistry.md). These are the source of truth for the Class XI foundation route, Class XII C6–C10 scope, separate JEE Main/NEET/JEE Advanced session boundaries, focused module PR sequence and incremental Named Reactions Sheet.
+Before Organic Chemistry work, read the root [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md) and [guidelines/08-organic-chemistry.md](guidelines/08-organic-chemistry.md). These govern the single shallow Class XI Organic Foundations note, the Class XII C6–C10 chapters, independent Class XII examination boundaries and the incremental Named Reactions Sheet.
 
-- Class XI Organic Basics is a foundation module, not a CHSE Class XII chapter; do not create a Class XII Board Questions page or assign it Class XII marks.
-- Keep Hydrocarbons as a separate future Class XI module. Do not merge its notes or question banks into Organic Basics.
-- For each Organic Chemistry module, source named reactions from that module's checked source material and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve the full reaction skeleton/conditions, definition, aliases, variants and provenance; never fill the catalogue wholesale from memory.
+- All Class XI GOC and Hydrocarbon prerequisites needed for Class XII belong in one shallow page: `src/content/docs/topics/chem/organic-basics/index.mdx`. Do not create a separate Hydrocarbons folder or a complete Class XI course.
+- The foundation note contains no revision videos, JEE/NEET mapping, exam extensions or question banks, Board Questions, General MCQ, Rule Sheet, formula, derivation or resources pages. Its N0ctane Callout must appear immediately below the H1 and state these exclusions.
+- The foundation note is not a CHSE Class XII chapter and has no Class XII marks or Board-question bank.
+- Once this deliberately single-page foundation module is complete and passes checks, list it in the Chemistry subject index, sidebar registry and subject syllabus in the same PR. This is its complete intended scope; do not leave it unlisted merely because it has no exam banks or videos.
+- Do not create an announcement or PWA Chapter Updates notification unless the maintainer separately requests that specific notification.
+- For each Class XII Organic chapter, source named reactions from that chapter's checked source material and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve the full reaction skeleton/conditions, definition, aliases, variants and provenance; never bulk-fill the catalogue from memory.
 
 ## Mandatory syllabus gate
 
