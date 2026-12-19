@@ -22,6 +22,12 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 - If a chapter announcement is explicitly requested, use a unique ID containing its actual publication date (`YYYY-MM-DD`) and set `endDate` to exactly seven calendar days later. Do not modify unrelated announcements. Perform expiry/cleanup only when announcement maintenance is explicitly requested.
 - Keep Blog RSS notifications separate from chapter announcements; do not add blog posts or general project news to the chapter-announcement list.
 
+## Organic Chemistry-specific preflight
+
+For any Organic Chemistry module, first read the root `ORGANIC-CHEMISTRY-PLAN.md` and `guidelines/08-organic-chemistry.md`. Keep Class XI Organic Basics and Hydrocarbons separate from the CHSE Class XII C6–C10 chapter sequence. Map CHSE, JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 independently; Advanced 2026 remains provisional until the 2027 syllabus is published.
+
+For every Organic Chemistry module, source eligible named reactions from that module's checked source material and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve defining conditions, substrate/product limits, aliases, variants and source provenance. Do not bulk-fill the sheet from memory. If the module has no qualifying named reaction, leave the central sheet unchanged and record that finding in its `resources.md`.
+
 ## 1. Confirm chapter and optional pages
 
 ### Mandatory syllabus preflight — repeat for every type of academic edit
