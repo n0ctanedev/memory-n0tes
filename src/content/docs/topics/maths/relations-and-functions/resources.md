@@ -1,6 +1,7 @@
 ---
 title: "Relations and Functions — Resources"
 description: "Official CHSE and entrance syllabus references, Elements textbook source and revision-video verification record."
+topic: maths
 sidebar:
   label: "Resources"
   order: 7
