@@ -15,8 +15,16 @@ Read this index and the relevant topic-specific guidelines before editing a chap
 5. [Hindi revision videos](guidelines/05-revision-videos.md)
 6. [Chapter-generation workflow](guidelines/06-generation-workflow.md)
 7. [Validation and pull requests](guidelines/07-validation-and-release.md)
+8. [Organic Chemistry module rules](guidelines/08-organic-chemistry.md)
+
+The Organic Chemistry roadmap and long-term source of truth is [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md). Read it and guideline 08 before any Organic Chemistry module work.
 
 Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](SOURCE-DISCLOSURE.md).
+
+## Organic Chemistry composition rules
+
+- Follow [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md) and [guidelines/08-organic-chemistry.md](guidelines/08-organic-chemistry.md) for the Class XI foundation route, Class XII C6–C10 sequence, independent examination boundaries and module-by-module PR workflow.
+- Maintain the Chemistry-root `topics/chem/named-reactions.mdx` as a **lossless incremental composition**. Add only named reactions sourced and verified in the current chapter; update it in the same PR. Preserve aliases, variants, defining conditions and provenance. Never bulk-populate it from memory.
 
 ## Mandatory presentation, diagrams and reference rules
 
