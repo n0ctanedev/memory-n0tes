@@ -173,4 +173,4 @@ Optional focused micro-revision (15–20 minutes) and extended one-shot (120–1
 | Formula / Rule Sheet | Not created; the chapter's only compact quantitative reference is the Hardy–Weinberg relationship, already included in Notes. |
 | Resources | Source map, question locator table, visual provenance and revision-video audit included. |
 
-This chapter remains a draft/unpublished. It is not added to the subject overview, public syllabus link list or sidebar registry, and no chapter announcement is created as part of this content change.
+Evolution is registered in the Biology subject overview, subject sidebar and Biology syllabus overview link. This pull request itself remains a draft; no chapter announcement or PWA Chapter Updates entry has been created or modified.
