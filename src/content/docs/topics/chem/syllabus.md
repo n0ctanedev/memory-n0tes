@@ -26,20 +26,19 @@ sidebar:
 
 The chapter marks above are from the CHSE Class XII table and total 70. JEE Main/NEET official chapter-wise marks are **Not officially specified**.
 
-## 5.2 Class XI Organic Chemistry foundation route
+## 5.2 Class XI Organic Foundations — prerequisite note
 
-The Organic Chemistry workstream includes a separate Class XI prerequisite route. These modules are foundation/entrance-preparation material, **not additional CHSE Class XII chapters** and do not carry marks in the 70-mark Class XII Chemistry table above.
+The project provides one **shallow Class XI prerequisite note** to prepare students for the Class XII Organic Chemistry chapters. It combines selected GOC and Hydrocarbons foundations in one page:
 
-| Foundation module | NCERT basis | JEE Main 2027 | NEET UG 2026 | JEE Advanced 2026 (provisional) |
-|---|---|---|---|---|
-| Organic Chemistry — Some Basic Principles and Techniques (Organic Basics) | Class XI Chemistry Part II, Unit 8 (2025–26 reprint) | Units 13–14: Purification and Characterisation; Some Basic Principles | Units 13–14: Purification and Characterisation; Some Basic Principles | Basic Principles of Organic Chemistry; selected Practical Organic Chemistry detection topics. Purification is not separately listed as a full unit in the Advanced organic syllabus. |
-| Hydrocarbons | Separate Class XI NCERT chapter | Unit 15 | Unit 15 | Separate Alkanes, Alkenes/Alkynes and Benzene sections |
+`/topics/chem/organic-basics/`
 
-**Exam boundary:** Organic Basics follows the NCERT chapter as its teaching baseline, but entrance coverage is not identical. JEE Main 2027 and NEET UG 2026 separately list purification/characterisation; JEE Advanced 2026 has a narrower Basic Principles section and separately specifies practical organic detection. Keep each exam bank within its own syllabus. Hydrocarbons remains a separate future module and must not be merged into Organic Basics.
+This is not a separate CHSE Class XII chapter, carries no Class XII marks, and is not intended to replace the complete Class XI NCERT course. Include only the prior knowledge needed to understand C6–C10: carbon bonding and hybridisation, basic structures and functional groups, elementary nomenclature and isomerism, bond polarity and common reactive species, recognition-level electronic effects, basic reaction classes, and introductory alkane/alkene/alkyne/benzene behaviour.
 
-**CHSE Class XI limitation:** the current project source register maps the regular CHSE Class XII Chemistry syllabus. Do not claim these foundation modules are verified against a particular CHSE Class XI cohort until the applicable CHSE Class XI syllabus is separately checked.
+**Module exclusions:** no revision videos; no JEE Main/JEE Advanced/NEET syllabus mapping, extension content or question banks; no Boards Questions, General MCQ, standalone Rule Sheet, formula sheet, derivations or resources page. A N0ctane Callout immediately below the notes H1 states these boundaries. Hydrocarbons is included in this same prerequisite note and must not be made into a separate folder/module.
 
-## 5.2 Detailed chapter syllabus and exam tags
+**CHSE Class XI limitation:** this subject syllabus is the detailed map for the regular CHSE Class XII Chemistry course. This prerequisite note is a project learning aid; it does not claim alignment to an independently verified CHSE Class XI cohort syllabus.
+
+## 5.3 Detailed chapter syllabus and exam tags
 
 ### C1. Solutions
 
