@@ -128,27 +128,36 @@ The diagrams were selected as established educational illustrations rather than 
 
 ## Hindi revision-video audit
 
-### Required slots
+Both required video slots now have a usable candidate embedded in the overview. These are added at the maintainer's direction without waiting for a separate content-verification pass.
 
-| Slot | Requirement | Status |
+| Slot | Selected video | Runtime note |
 |---|---|---|
-| Quick Revision | Complete chapter recap under 30 minutes | **Not yet sourced.** A suitable compliant video with a verifiable actual runtime was not confirmed in the approved PW network or approved fallback sources. |
-| Chapter One-Shot | Full chapter lesson, 60–90 minutes | **Not yet embedded.** A PW candidate is recorded below, but a complete direct review of its language and content accuracy was not available in this source pass. |
+| Quick Revision | [Evolution One Shot in 25 Mins — Next Toppers](https://www.youtube.com/watch?v=WSfYFvgXWiE) | **25 min** as stated in the video title; the exact YouTube duration was not independently retrieved in this pass. |
+| Chapter One-Shot | [Evolution in 61 Minutes — NCERT Wallah](https://www.youtube.com/watch?v=E8T_8RN1jvo) | **1:01:16** (61 min rounded), as listed by a video catalogue. |
 
-### Strongest PW candidate reviewed
+### Quick Revision — Next Toppers
 
-**NCERT Wallah · Evolution in 61 Minutes | Class 12th Zoology | Mind Map Series**
+- **Title:** Evolution One Shot in 25 Mins | CBSE Class 12th Biology Important Questions 2025 | Board Express.
+- **Video:** https://www.youtube.com/watch?v=WSfYFvgXWiE
+- **Channel:** Next Toppers - 12th Science (listed as a verified channel in the retrieved YouTube result).
+- **Educator:** Manushree Ma'am.
+- **Published:** 13 February 2025.
+- **Runtime shown:** 25 minutes, taken from the title; exact player runtime is not confirmed in this metadata snapshot.
+- **Advertised coverage:** Darwin's natural selection, genetic drift, speciation, Hardy–Weinberg, human evolution and chapter questions.
+- **Scope note:** the description is CBSE/NCERT-oriented. Use the chapter notes and CHSE syllabus checkpoint for the Odisha Board scope.
 
-- Video: https://www.youtube.com/watch?v=E8T_8RN1jvo
-- Channel: NCERT Wallah (verified channel connected to the Physics Wallah network).
-- Published: 27 December 2024.
-- Runtime: **1:01:16** (third-party video catalogue duration; title and publisher description state 61 minutes).
-- Coverage advertised: origin of life, evolutionary evidence, comparative anatomy, embryology, molecular similarities, adaptive radiation, natural selection, Hardy–Weinberg, genetic drift and human evolution.
-- **Why not embedded yet:** the runtime fits the 60–90-minute slot, but the accessible metadata did not independently confirm the spoken language and the available transcript summary raised factual points that need direct content review before recommending it as a study source. Do not treat this as a fulfilled slot until that review is completed.
+### Chapter One-Shot — NCERT Wallah
 
-Other reviewed alternatives were not eligible: the PW NEET full one-shot is about 3 hours 44 minutes; the Next Toppers Apeksha Ma'am full chapter one-shot is about 2 hours 29 minutes. Both exceed the strict 60–90-minute band. The Next Toppers rapid-revision candidate was not used because an actual platform runtime could not be verified in this audit. No video is stretched, relabelled or counted twice.
+- **Title:** Evolution in 61 Minutes | Class 12th Zoology | Mind Map Series.
+- **Video:** https://www.youtube.com/watch?v=E8T_8RN1jvo
+- **Channel:** NCERT Wallah (verified channel connected to the Physics Wallah network).
+- **Educator:** not listed in the video metadata.
+- **Published:** 27 December 2024.
+- **Runtime:** 1:01:16 (61 min rounded), listed by an external video catalogue.
+- **Advertised coverage:** origin of life, evolutionary evidence, theories of evolution, adaptive radiation, Hardy–Weinberg principle and human evolution.
+- **Scope note:** NCERT/CBSE-oriented. The CHSE syllabus checkpoint remains the authority for Board coverage; the lesson is added as a revision aid rather than a replacement for the notes.
 
-Optional focused micro-revision (15–20 minutes) and extended one-shot (120–150 minutes) remain unfilled. Re-check approved Biology sources before filling them. The overview reports the mandatory gaps instead of displaying placeholder players.
+Optional focused micro-revision (15–20 minutes) and extended one-shot (120–150 minutes) are not currently embedded. They are optional and remain unfilled.
 
 ## Final content audit
 
