@@ -68,7 +68,7 @@ This video is labelled for CBSE. It is used only as a rapid recap of overlapping
 
 **Required — Chapter One-Shot (60–90 min)**
 
-- **Not yet sourced.** The Next Toppers complete-chapter one-shot checked for this chapter is listed at 3 h 04 min 41 sec, outside the required 60–90-minute band. A Physics Wallah Gulf video is titled “Relations and Functions in 70 Minutes”, but its exact YouTube runtime could not be verified from the source metadata available in this pass. It is therefore not counted as a compliant slot. No duration rule was relaxed.
+- **Full one-shot slot remains unverified.** The Next Toppers complete-chapter session is 3 h 04 min 41 sec, outside the 60–90-minute band. The PW Gulf video titled “Relations and Functions in 70 Minutes” and the NCERT Wallah session [Relations and Functions in 90 Minutes](https://www.youtube.com/watch?v=qXZoCe_8Dfo) are candidates, but their actual runtimes could not be independently verified from YouTube metadata; the PW page's 90-minute title is not treated as runtime evidence. They are not counted as compliant slots. No duration rule was relaxed.
 
 **Optional — Focused Revision (15–20 min)**
 
