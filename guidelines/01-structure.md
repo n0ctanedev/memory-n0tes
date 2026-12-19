@@ -11,6 +11,8 @@ Subject identifiers are maths, phys, chem and biology. Every subject MUST contai
 
 The root `SYLLABUS.md` is the central index, shared source/session register and official examination-weightage reference; it is not the detailed subject syllabus.
 
+Chemistry also has a subject-level incremental reference at `topics/chem/named-reactions.mdx`. It is maintained from chapter-sourced named reactions under `ORGANIC-CHEMISTRY-PLAN.md`; it is not a formula sheet or a substitute for chapter notes. While it remains draft/unpublished, keep it unlisted.
+
 ## Chapter files
 
 A chapter lives at topics/<subject>/<chapter-slug>/. Keep these filenames:
