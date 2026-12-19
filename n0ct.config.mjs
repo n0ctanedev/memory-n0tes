@@ -94,7 +94,7 @@ const physics = [["electric-charges-and-fields","Electric Charges and Fields"],[
 /** @type {Array<[string, string]>} */
 const chemistry = [["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
 /** @type {Array<[string, string]>} */
-const biology = [["human-reproduction","Human Reproduction"]];
+const biology = [["human-reproduction","Human Reproduction"],["molecular-basis-of-inheritance","Molecular Basis of Inheritance"]];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
