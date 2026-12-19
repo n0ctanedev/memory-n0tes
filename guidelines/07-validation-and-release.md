@@ -51,8 +51,8 @@ A question whose source response cannot be represented faithfully remains a docu
 
 ## Chapter navigation registration
 
-- **Completed chapters are listed by default.** Navigation is part of chapter completion. Once required chapter content, source/syllabus review, question-bank quotas and repository checks are complete, register the chapter in the subject's \`subjectTopic\` chapter list in \`n0ct.config.mjs\`.
-- In the same branch/PR, add a DocCard to the subject-root \`index.mdx\` and add/update the chapter overview link in the subject-root \`syllabus.md\` where overview paths are maintained. Verify all sidebar and index links resolve.
+- **Completed chapters are listed by default.** Navigation is part of chapter completion. Once required chapter content, source/syllabus review, question-bank quotas and repository checks are complete, register the chapter in the subject's `subjectTopic` chapter list in `n0ct.config.mjs`.
+- In the same branch/PR, add a DocCard to the subject-root `index.mdx` and add/update the chapter overview link in the subject-root `syllabus.md` where overview paths are maintained. Verify all sidebar and index links resolve.
 - The chapter helper conditionally creates entries for optional pages. Only register real chapters and do not create empty/placeholder files to produce navigation entries.
 - If the maintainer explicitly requests partial work, or required content/validation remains incomplete, keep it unlisted and document the gap. A complete chapter should not be left unlisted merely because its PR is marked draft or has not yet merged.
 - Keep subject-topic frontmatter association metadata as required by the integration. It is distinct from the subject sidebar registry.
@@ -62,14 +62,14 @@ A question whose source response cannot be represented faithfully remains a docu
 
 These channels are separate from chapter navigation and are **opt-in only**.
 
-- **No default chapter announcements:** ordinary chapter generation, refactoring, subject-index/sidebar registration, PR creation, merge and deployment must not create or publish an entry in \`integrations.announcement.announcements\`.
+- **No default chapter announcements:** ordinary chapter generation, refactoring, subject-index/sidebar registration, PR creation, merge and deployment must not create or publish an entry in `integrations.announcement.announcements`.
 - **No default PWA Chapter Updates:** do not add or publish PWA Chapter Updates entries, modify the generated notification manifest, or change notification settings as part of ordinary chapter work.
 - Do not inspect, expire, shorten, remove or otherwise clean up existing announcement entries during ordinary chapter tasks. Leave notification configuration and existing announcements untouched unless the maintainer explicitly requests announcement maintenance.
 - Only create a visible chapter announcement or PWA push update when the maintainer explicitly requests that specific channel. A request to create, complete, list, commit, PR, deploy or merge a chapter is not permission to announce it.
-- When an announcement is explicitly requested, use a unique ID containing the actual publication date (\`YYYY-MM-DD\`), a concise subject/update message and a correct chapter link. Set \`endDate\` to exactly seven calendar days after the publication date. Do not alter unrelated announcements.
-- When announcement expiry/cleanup is explicitly requested, use the current Asia/Kolkata date and remove entries whose \`endDate\` has been reached/passed; do not silently extend them. Do not perform this cleanup as part of a normal content task.
+- When an announcement is explicitly requested, use a unique ID containing the actual publication date (`YYYY-MM-DD`), a concise subject/update message and a correct chapter link. Set `endDate` to exactly seven calendar days after the publication date. Do not alter unrelated announcements.
+- When announcement expiry/cleanup is explicitly requested, use the current Asia/Kolkata date and remove entries whose `endDate` has been reached/passed; do not silently extend them. Do not perform this cleanup as part of a normal content task.
 - Keep the Starlight Announcement integration and PWA notification infrastructure configured as the maintainer has set it; do not disable the integrations merely because no chapter announcement is being created.
-- Keep \`pwa.notifications.blog\` connected to the Blog RSS feed. Blog posts and general project news belong in the Blog channel, not the chapter-announcement list.
+- Keep `pwa.notifications.blog` connected to the Blog RSS feed. Blog posts and general project news belong in the Blog channel, not the chapter-announcement list.
 - A banner announcement is public site content. A push notification is opt-in and requires browser notification permission, a Web Push subscription and the user's enabled channel preference. Never claim every site visitor receives a push.
 
 ## Automated checks
