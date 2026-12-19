@@ -6,6 +6,7 @@ Before a PR, confirm:
 
 - Only the requested chapter was edited, except for necessary shared infrastructure/sidebar registration.
 - Academic source and exact `topics/<subject>/syllabus.md` were followed; root `SYLLABUS.md` was used for shared session/source/weightage context.
+- Maintainer-specified textbook PDFs were downloaded as binary files and inspected from page images; edition/ISBN, contents, chapter boundary, exercise wording and both printed/PDF page numbers were checked. An empty text extraction or failed blob preview was not treated as proof of source inaccessibility.
 - Every mathematical expression uses valid single-dollar KaTeX delimiters; no raw TeX commands remain outside math.
 - Chemical species/reactions use mhchem inside KaTeX.
 - Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed. Each boxed display result is preceded by `<!-- formula-result -->`, and the validator checks each marked result rather than every mathematical expression.
@@ -18,6 +19,7 @@ Before a PR, confirm:
 - Each chapter has a distinct required rapid chapter recap under 30 minutes and a distinct required 60–90-minute full chapter one-shot. Optional slots are a focused 15–20-minute subtopic recap and a 120–150-minute extended one-shot. The actual runtime is shown on the right of each tab label in minutes. Missing required slots are reported as outstanding; duration bands and the source/teacher whitelist are never relaxed.
 - Video titles, channels, teachers, language, accessibility and chapter scope are verified. Any unavailable duration tier or curriculum mismatch is disclosed, not hidden.
 - Boards Questions begins with a section index, contains at least **30 distinct numbered written-response questions**, and supplies complete, checked worked answers in the established Markdown format. Use 2-, 3- and 5-mark styles; no MCQs or native Quiz blocks.
+- Maths Board source pool was exhausted in order: Elements textbook first, then official CHSE question banks/actual CHSE papers, then Odisha Government CHSE-pattern workbooks/question banks, and finally clearly labelled original practice only for a documented remaining gap. Each item has verified provenance and CHSE M1 scope.
 - General MCQ contains at least **25 distinct native Quiz blocks**, with stable unique IDs, keyed answers and explanations.
 - Every applicable JEE Main page and JEE Advanced page contains at least **20 distinct questions**; every applicable NEET page also contains at least **20**.
 - Each question bank covers the full applicable syllabus, with varied question types and a progressive spread of difficulty.
