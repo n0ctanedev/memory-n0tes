@@ -1,0 +1,154 @@
+---
+title: "JEE Advanced — Historical IIT-JEE"
+description: "Sourced historical IIT-JEE semiconductor questions from predecessor papers; not current JEE Advanced syllabus coverage."
+topic: phys
+tags:
+  - Physics
+  - Semiconductor Electronics
+  - Historical IIT-JEE
+  - JEE Advanced
+  - PYQ
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import historicalNetwork from './assets/iit-jee-1997-diode-network.svg?raw';
+
+# JEE Advanced — Historical IIT-JEE Questions
+
+<Callout tone="warning" title="Historical practice only — not current syllabus coverage">
+  This page contains **seven historical IIT-JEE paper records from 1988–1998**. They predate the present JEE Advanced examination. The latest published JEE Advanced syllabus reviewed for this update (2026) does not list Semiconductor Electronics / Electronic Devices; the official 2027 syllabus page still showed “Coming soon” on 20 December 2026. Do not treat these questions as a statement that the topic is in the current JEE Advanced syllabus.
+</Callout>
+
+**Provenance:** the questions below are transcribed in the *Semiconductor* chapter compilation by Vedantu / Selfstudys, Exercise 4, “Previous Year JEE Advanced Questions”, printed pages 39–40. The compilation's answer key is on printed page 41. The original IIT-JEE paper PDFs were not independently matched during this update, so each item is labelled as a historical record from a third-party compilation. No original question has been written to fill the page.
+
+<Quiz id="sem-adv-01">
+**Historical IIT-JEE paper record · 1993 · fill in the blank.**
+
+In a ______ biased p–n junction, the net flow of holes is from the n-region towards the p-region.
+
+[[Reverse]]
+
+---
+
+Reverse bias raises the potential barrier and widens the depletion region. The historical compilation lists **Reverse** as the answer.
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q2 · printed page 39](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=39). Answer key: printed page 41.
+</Quiz>
+
+<Quiz id="sem-adv-02">
+**Historical IIT-JEE paper record · 1995 · single correct.**
+
+For an intrinsic semiconductor at a fixed temperature, how does the probability of an electron occupying the conduction band depend on the forbidden energy gap?
+
+- [ ] It increases exponentially as the gap increases.
+- [x] It decreases exponentially as the gap increases.
+- [ ] It decreases as temperature increases.
+- [ ] It is independent of both temperature and band gap.
+
+---
+
+The conduction-band population contains a Boltzmann factor that decreases exponentially as the energy required to reach the conduction band increases.
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q6 · printed page 39](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=39). Answer key: option (b), printed page 41.
+</Quiz>
+
+<Quiz id="sem-adv-03">
+**Historical IIT-JEE paper record · 1997 · single correct.**
+
+Light with wavelengths shorter than $2480\,\text{nm}$ increases the conductivity of a semiconductor through photo-excitation. What is its band gap?
+
+- [ ] $0.9\,\text{eV}$
+- [ ] $0.7\,\text{eV}$
+- [x] $0.5\,\text{eV}$
+- [ ] $1.1\,\text{eV}$
+
+---
+
+At the threshold wavelength,
+
+$
+E_g=\frac{hc}{\lambda_0}
+\approx\frac{1240\,\text{eV nm}}{2480\,\text{nm}}
+=0.50\,\text{eV}.
+$
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q7 · printed page 39](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=39). Answer key: option (c), printed page 41.
+</Quiz>
+
+<Quiz id="sem-adv-04">
+**Historical IIT-JEE paper record · 1997 · diode network.**
+
+Two ideal diodes each have a forward resistance of $50\,\Omega$ and infinite reverse resistance. The upper branch has diode $D_1$ in series with $150\,\Omega$; the middle branch has oppositely directed diode $D_2$ in series with $50\,\Omega$. The lower branch contains a $6\,\text{V}$ battery and a $100\,\Omega$ resistor. Find the current through the $100\,\Omega$ resistor.
+
+<ThemeSvg svg={historicalNetwork} />
+
+- [ ] $0.036\,\text{A}$
+- [x] $0.020\,\text{A}$
+- [ ] $0.027\,\text{A}$
+- [ ] $0.030\,\text{A}$
+
+---
+
+With the indicated battery polarity, $D_1$ is forward-biased and $D_2$ is reverse-biased. The conducting upper path is $50+150=200\,\Omega$. This is in series with the lower $100\,\Omega$ resistor:
+
+$
+I=\frac{6}{200+100}=0.020\,\text{A}.
+$
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q9 · printed page 40](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=40). Answer key: option (b), printed page 41. The same question is reproduced as PW Lakshya JEE (2025) DPP 2 Q11; it is counted once here, not duplicated as publisher practice.
+</Quiz>
+
+<Quiz id="sem-adv-05">
+**Historical IIT-JEE paper record · 1998 · single correct.**
+
+An unbiased p–n junction diode is not connected to an external circuit. Which statement about the electric field in its depletion region is correct?
+
+- [ ] The potential is identical throughout both regions.
+- [ ] The p-side is at a higher potential than the n-side.
+- [x] The electric field points from the n-side towards the p-side.
+- [ ] The electric field points from the p-side towards the n-side.
+
+---
+
+The uncovered positive donor ions on the n-side and negative acceptor ions on the p-side establish an electric field directed from n to p.
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q10 · printed page 40](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=40). Answer key: option (c), printed page 41.
+</Quiz>
+
+<Quiz id="sem-adv-06">
+**Historical IIT-JEE paper record · 1988 · multiple correct.**
+
+Which impurity atoms can be added to pure silicon to produce a p-type semiconductor?
+
+- [ ] Phosphorus
+- [x] Boron
+- [ ] Antimony
+- [x] Aluminium
+
+---
+
+Boron and aluminium are trivalent acceptors. Phosphorus and antimony are pentavalent donors and produce n-type silicon.
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q12 · printed page 40](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=40). Answer key: options (b) and (d), printed page 41.
+</Quiz>
+
+<Quiz id="sem-adv-07">
+**Historical IIT-JEE paper record · 1996 · multiple correct.**
+
+In which of the following materials are holes charge carriers?
+
+- [x] Intrinsic semiconductors
+- [ ] Ionic solids
+- [x] p-type semiconductors
+- [ ] Metals
+
+---
+
+Intrinsic semiconductors conduct through both electrons and holes. Holes are the majority carriers in p-type semiconductors.
+
+**Source:** [Vedantu / Selfstudys · Semiconductor · Exercise 4, Q14 · printed page 40](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN#page=40). Answer key: options (a) and (c), printed page 41.
+</Quiz>
+
+<QuizResults />
