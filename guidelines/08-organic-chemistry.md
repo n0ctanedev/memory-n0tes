@@ -124,7 +124,7 @@ For each Class XII chapter PR, report:
 - Question counts and provenance tiers for each applicable bank.
 - Named reactions added/enriched or the reason for no addition.
 - Rule Sheets/assets created and why they are useful.
-- Video slots verified and outstanding gaps.
+- Video candidates added, metadata actually available, and any known slot gaps or unavailable candidates.
 - Validation/build commands actually run and their results.
 - Draft/unpublished state and outstanding issues.
 
