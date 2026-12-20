@@ -31,17 +31,17 @@ flowchart TD
 
 ## Restriction digestion and sticky ends
 
-```text
-EcoRI recognition site
-
-5' — G | A A T T C — 3'
-3' — C T T A A | G — 5'
-
-Cutting creates complementary 5' overhangs.
-When compatible ends pair, DNA ligase seals the backbone.
+```mermaid
+flowchart TD
+  A["EcoRI recognition site<br/>5′–GAATTC–3′<br/>3′–CTTAAG–5′"]
+  B["EcoRI cuts between G and A on both strands<br/>5′–G | AATTC–3′<br/>3′–CTTAA | G–5′"]
+  C["Staggered cuts leave complementary 5′-AATT overhangs"]
+  D["Matching sticky ends pair by complementary base pairing"]
+  E["DNA ligase seals the sugar-phosphate backbones"]
+  A --> B --> C --> D --> E
 ```
 
-The sequence is palindromic when each strand is read in the 5′→3′ direction. The vertical bars show the cut positions schematically.
+The EcoRI recognition sequence is palindromic: both strands have the same sequence when read in the 5′→3′ direction. EcoRI cuts the two strands at staggered positions, leaving short single-stranded 5′ overhangs (sticky ends). Matching overhangs can base-pair; DNA ligase then seals the sugar-phosphate backbone to make the recombinant DNA molecule.
 
 ## Polymerase chain reaction (PCR)
 
