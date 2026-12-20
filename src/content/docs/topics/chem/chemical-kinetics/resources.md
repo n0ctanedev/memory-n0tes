@@ -31,14 +31,14 @@ sidebar:
 - [JEE Advanced 2026 information brochure and syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) — latest complete official syllabus used provisionally. Chemical Kinetics includes zero- and first-order differential/integrated forms, half-life, Arrhenius/activation energy and catalysis, including solid-catalyst activity/selectivity and enzyme catalysis. Re-audit when the 2027 syllabus is released.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — official past-paper and solution archive.
 
-## Revision-video audit — 14 December 2026
+## Revision-video candidates — 20 December 2026
 
-- **Quick Revision (under 30 min): not sourced.** No verified complete-chapter rapid recap under the strict 30-minute maximum was found from the preferred Next Toppers source.
-- **Chapter One-Shot (60–90 min) — selected:** [Chemical Kinetics in 62 Minutes | Class 12th Chemistry | Mind Map Series](https://www.youtube.com/watch?v=zCB43wAC-6o) — NCERT Wallah, verified official PW channel; approximately 62 min (the complete topic record reaches 1:02:20); published 30 October 2024. The topic list covers reaction rate, order, rate law, zero/first order, pseudo-first-order and Arrhenius equation. Educator is not listed in the video metadata.
-- **Focused Revision (15–20 min, optional): selected.** [Next Toppers — Collision Theory and Arrhenius Equation in 15 Min](https://www.youtube.com/watch?v=VmZXkdJeq2I), 15:38. This is a focused extension recap, not a complete chapter recap.
-- **Extended Chapter One-Shot (120–150 min, optional): not sourced.** The approved full chapter session is 154:52, 4:52 beyond the maximum.
+- **Quick Revision — embedded:** [Chemical Kinetics Class 12 RAPID REVISION | 12th Chemistry Chapter-3](https://www.youtube.com/watch?v=eEcLOTEH1g4) — Next Toppers - 12th Science, Tapur Ma'am, published 24 October 2026. The public listing identifies a chapter-level rapid recap; a runtime is not listed in the available metadata.
+- **Chapter One-Shot — embedded:** [Chemical Kinetics in 62 Minutes | Class 12th Chemistry | Mind Map Series](https://www.youtube.com/watch?v=zCB43wAC-6o) — NCERT Wallah, published 30 October 2024. The complete topic record reaches 1:02:20 and covers reaction rates, order, rate law, zero/first order, pseudo-first-order and Arrhenius equation. Educator is not listed.
+- **Focused Revision — embedded:** [Collision Theory and Arrhenius Equation in 15 Min](https://www.youtube.com/watch?v=VmZXkdJeq2I) — Next Toppers - 12th Science. The available public source record lists 15:38; educator and publication date are not listed.
+- **Extended Chapter One-Shot:** No candidate currently selected.
+- The older candidates `eEcLOTEH1g4`, `dSkvQBNT9NA` and `WuARVOxfRNQ` had been left out in the previous pass because full metadata validation was incomplete. The updated rule no longer blocks a relevant candidate for missing metadata; this is why the public `eEcLOTEH1g4` rapid-revision listing is now included. Unknown metadata remains unclaimed.
 
-The former `eEcLOTEH1g4`, `dSkvQBNT9NA` and `WuARVOxfRNQ` embeds were removed because their channel, educator, publication date and/or runtimes were not adequately verified. The verified PW Mind Map Series session above now fills the one-shot slot; no complete-chapter under-30-minute recap has been selected.
 
 ## Diagrams and source integrity
 
