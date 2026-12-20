@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
-  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue">
   <title id="title">Four graph options for a first-order reaction</title>
   <desc id="desc">Four panels show candidate first-order plots. Option A incorrectly curves product concentration upward; option B incorrectly gives a positive slope for reactant concentration derivative against concentration; option C correctly shows product-formation rate proportional to reactant concentration; option D correctly shows the rate constant constant with time.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
   <rect width="1200" height="760" fill="var(--n0ct-base)"/>
   <text x="600" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="30" font-weight="700">First-order reaction: R → P</text>
   <text x="600" y="82" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="19">At fixed temperature: [P] = [R]₀(1 − e⁻ᵏᵗ)  ·  d[P]/dt = k[R]  ·  k is constant</text>

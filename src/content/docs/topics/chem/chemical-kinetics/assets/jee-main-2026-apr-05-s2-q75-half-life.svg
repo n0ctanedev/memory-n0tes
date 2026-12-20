@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
-  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue">
   <title id="title">Half-life versus initial concentration for a zero-order reaction</title>
   <desc id="desc">A straight line through the origin plots half-life against initial concentration. It passes through 4.0 times ten to the minus three molar at 240 seconds and 1.5 times ten to the minus three molar at 90 seconds, consistent with the zero-order relation t half equals initial concentration divided by two k.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
   <rect width="1000" height="620" fill="var(--n0ct-base)"/>
   <text x="500" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="29" font-weight="700">Half-life against initial concentration</text>
   <text x="500" y="82" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="18">Zero-order signature: t₁/₂ = [A]₀ / 2k</text>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
-  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue">
 <title id="title">Electric field lines for positive charge, negative charge and dipole</title>
 <desc id="desc">Three panels show field lines radiating from a positive charge, pointing inward to a negative charge, and curving from positive to negative charge in a dipole.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary)"/></marker><style>.f{fill:none;stroke:var(--n0ct-primary);stroke-width:2.5;marker-end:url(#a)}.p{stroke:var(--n0ct-base);stroke-width:2}.t{font:600 18px system-ui,sans-serif;fill:var(--n0ct-text-primary)}</style></defs>
 <rect width="900" height="330" rx="18" fill="var(--n0ct-base)"/>
 <g transform="translate(150 155)"><circle r="24" fill="var(--n0ct-secondary)" class="p"/><text text-anchor="middle" y="9" font-size="30" fill="var(--n0ct-text-primary)">+</text><g class="f"><path d="M0 -36V-119M0 36V119M36 0H119M-36 0H-119M25 -25L90 -90M-25 -25L-90 -90M25 25L90 90M-25 25L-90 90"/></g></g>
