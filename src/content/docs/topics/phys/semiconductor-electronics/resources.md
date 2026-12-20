@@ -45,8 +45,9 @@ tags:
 
 - **Syllabus:** NTA JEE Main 2027, Unit 19 — Electronic Devices. Check the syllabus applicable to the candidate's exam year.
 - **Primary-paper search and provenance:** Lumi's question archive identifies the question text as taken from the NTA-published paper and its answers as taken from the NTA final answer key. The repository has not re-opened every original NTA PDF/key independently, so the relevant entries are identified as **third-party archive transcriptions of NTA questions**, not as independently audited primary-source copies. Each question page records the exact date, shift and question locator.
-- **Lumi archive paper records (15):**
+- **Lumi archive paper records (16):**
   - [2026 · 5 April · Shift 2 · Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-2/q45) — asymmetric depletion-width extension into the more lightly doped side.
+  - [2026 · 4 April · Shift 2 · Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q45) — reverse-bias assertion–reason; assertion true, reason false.
   - [2026 · 4 April · Shift 2 · Physics Q46](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q46) — safe minimum series resistance from Zener power rating.
   - [2025 · 7 April · Shift 1 · Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-1/q45) — Zener-regulated load/ammeter circuit.
   - [2025 · 4 April · Shift 2 · Physics Q43](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q43) — n-type semiconductor statements and mass-action law.
@@ -64,9 +65,9 @@ tags:
 - **Additional paper reproductions (2):**
   - [PrepWiser · JEE Main 2021 · 20 July · Shift 2 · Q26](https://prepwiser.in/pyq-pdfs/jee-main/2021/20-jul-shift-2/PrepWiser_JEE-Main-2021-20-Jul-Shift-2_Question-Paper.pdf#page=6) — diode dynamic resistance from the forward I–V curve. Its graph is redrawn from the paper's nearby data points.
   - [FIITJEE · JEE Main 2021 · 26 February · Shift 2 · Physics Q8](https://cms.fiitjee.com/Resources/DownloadCentre/JEE-Main-feb-2021/6-jee-main-2021-Feb-26-second-shift-paper.pdf#page=7) — 30 V Zener regulator with a 90 V supply and parallel 5 kΩ load.
-- **Published publisher material (1):** [Physics Wallah · Lakshya JEE 2025 · Semiconductor DPP 3 · Q8](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/050829d6-1b4b-415f-affe-5784e31192c0.pdf#page=2) — calculate Zener power in a loaded 15 V regulator. It is labelled **Publisher practice**, not PYQ. Its figure is redrawn in assets/pw-dpp3-zener.svg.
+- **Published publisher material (2):** [Physics Wallah · Lakshya JEE 2025 · Semiconductor DPP 3 · Q8](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/050829d6-1b4b-415f-affe-5784e31192c0.pdf#page=2) — calculate Zener power in a loaded 15 V regulator. It is labelled **Publisher practice**, not PYQ. Its figure is redrawn in assets/pw-dpp3-zener.svg.
 - **Excluded material:** the old draft's self-written JEE Main items were removed. The bank does not retain fabricated question/year/shift labels. The 22 July 2021 Zener-resistance candidate was excluded because the accessible problem record did not provide enough load-current information to establish the answer uniquely. The 6 April 2026 LED/series-resistor problem was not included because the available figure transcription was insufficient to reconstruct the complete current split with confidence. The 2023 Zener candidate with an inconsistent input-range transcription was also excluded rather than silently correcting the original.
-- **JEE Main bank count:** **15 third-party archive transcriptions + 2 third-party paper reproductions + 1 publisher DPP = 18 sourced questions**. Independently authored questions: **0**. Official NTA PDFs/key independently rechecked in this repo: **0**. The former 20-question target is not padded; the page remains two items below it.
+- **JEE Main bank count:** **16 third-party archive transcriptions + 2 third-party paper reproductions + 2 publisher DPP questions = 20 sourced questions**. Independently authored questions: **0**. Official NTA PDFs/key independently rechecked in this repo: **0**. The former 20-question target is not padded; the page remains two items below it.
 
 ### JEE Advanced — historical IIT-JEE only
 
