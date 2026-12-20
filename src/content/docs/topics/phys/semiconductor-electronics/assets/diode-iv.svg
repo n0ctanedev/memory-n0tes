@@ -1,7 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
-<title id="title">Typical p–n diode current–voltage characteristic</title>
-<desc id="desc">Current is small in reverse bias until a breakdown knee, while forward current increases sharply beyond the threshold region. Axes show diode voltage and current.</desc>
-<rect width="900" height="520" fill="var(--n0ct-base)"/>
-<defs><style>.axis{stroke:var(--n0ct-text-primary);stroke-width:3;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.guide{stroke:var(--n0ct-border);stroke-width:2;stroke-dasharray:7 6}.lab{font:600 21px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.sub{font:500 17px system-ui,sans-serif;fill:var(--n0ct-text-muted)}</style><marker id="axis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker></defs>
-<path class="axis" d="M105 255H815M445 450V55" marker-end="url(#axis-arrow)"/><path class="curve" d="M110 255C180 258 255 258 340 258C385 258 410 265 420 335C425 385 425 420 440 438"/><path class="curve" d="M445 255C520 254 565 254 605 246C640 236 655 200 670 155C690 95 716 65 760 42"/><path class="guide" d="M445 255H680V95"/><text x="820" y="280" class="lab">V</text><text x="465" y="55" class="lab">I</text><text x="205" y="300" class="sub">Reverse bias</text><text x="640" y="300" class="sub">Forward bias</text><text x="120" y="405" class="sub">Small reverse saturation current</text><text x="120" y="430" class="sub">until breakdown region</text><text x="690" y="122" class="sub">Rapid rise</text><text x="690" y="145" class="sub">after knee</text><text x="465" y="285" class="sub">0</text><text x="605" y="280" class="sub">Knee</text><text x="110" y="35" class="lab">Typical shape — schematic, not to scale</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">Conventional diode current-voltage characteristic</title>
+<desc id="desc">Voltage is on the horizontal axis and current on the vertical axis. Forward bias is in the first quadrant: after the knee voltage, positive current rises steeply. Reverse bias is in the third quadrant: a small negative reverse-saturation current stays nearly constant until reverse breakdown, where current becomes sharply more negative. The curve is schematic and not to scale.</desc>
+<rect width="960" height="600" fill="var(--n0ct-base)"/>
+<defs>
+ <style>
+ .axis{stroke:var(--n0ct-text-primary);stroke-width:3.2;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+ .guide{stroke:var(--n0ct-border);stroke-width:2;stroke-dasharray:7 7;fill:none}
+ .label{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.body{font:17px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
+ .blue{font:600 19px system-ui,sans-serif;fill:var(--n0ct-primary)}.red{font:600 18px system-ui,sans-serif;fill:var(--n0ct-danger)}
+ </style>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker>
+</defs>
+<text class="label" x="70" y="52">p–n junction diode: V–I characteristic</text>
+<!-- Axes. Origin (455,300); positive V right, positive I up. -->
+<path class="axis" d="M70 300H890M455 535V72" marker-end="url(#arrow)"/>
+<path class="axis" d="M455 300H55"/>
+<text class="label" x="908" y="307">V</text><text class="label" x="469" y="65">I</text>
+<text class="body" x="475" y="326">0</text>
+<text class="body" x="812" y="330">+V</text><text class="body" x="90" y="330">−V</text>
+<text class="body" x="477" y="112">+I</text><text class="body" x="477" y="505">−I</text>
+<!-- Third quadrant: reverse saturation current then breakdown. -->
+<path class="curve" d="M455 300C395 300 325 301 260 303C217 304 191 306 172 309C158 312 151 326 145 348C136 381 127 427 112 476"/>
+<path class="guide" d="M270 303H455"/>
+<text class="blue" x="98" y="250">Reverse bias</text>
+<text class="body" x="225" y="355">Small reverse</text><text class="body" x="225" y="378">saturation current</text>
+<path class="guide" d="M164 390L125 435"/>
+<text class="red" x="72" y="450">Breakdown</text><text class="body" x="72" y="474">at −V<tspan baseline-shift="sub" font-size="12">BR</tspan></text>
+<!-- First quadrant: forward knee and rapid rise. -->
+<path class="curve" d="M455 300C520 300 563 299 592 294C613 289 625 273 634 248C646 212 654 167 675 126C693 91 721 77 766 70"/>
+<path class="guide" d="M608 300V270H641"/>
+<text class="blue" x="682" y="270">Forward bias</text>
+<text class="body" x="607" y="344">Knee region</text>
+<path class="guide" d="M655 245L699 208"/>
+<text class="body" x="704" y="205">Rapid rise in</text><text class="body" x="704" y="228">forward current</text>
+<text class="body" x="70" y="570">Schematic only — not to scale. Forward: (+V, +I). Reverse: (−V, −I).</text>
 </svg>

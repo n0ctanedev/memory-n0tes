@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">PW Lakshya JEE Semiconductor DPP 3 question 11 Zener regulator</title>
+<desc id="desc">A 9 volt source feeds a 200 ohm series resistor. At the regulated output node, a Zener diode with reverse breakdown voltage 5.6 volts and an 800 ohm load resistor are connected in parallel across the return rail. The Zener current equals the 17 milliamp series current minus the 7 milliamp load current.</desc>
+<rect width="780" height="440" fill="var(--n0ct-base)"/>
+<defs><style>.w{stroke:var(--n0ct-text-primary);stroke-width:3.5;fill:none}.z{stroke:var(--n0ct-primary);stroke-width:3.3;fill:none}.t{font:20px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.a{font:600 18px system-ui,sans-serif;fill:var(--n0ct-primary)}</style></defs>
+<text class="b" x="48" y="44">9 V Zener regulator · Rₛ = 200 Ω · Rₗ = 800 Ω</text>
+<!-- Positive supply and series resistor. -->
+<path class="w" d="M130 130V190M130 248V340H690"/>
+<path class="w" d="M130 130H230"/>
+<path class="w" d="M230 130L250 110L270 150L290 110L310 150L330 110L350 150L370 130H690"/>
+<text class="t" x="48" y="220">9 V</text><text class="t" x="242" y="94">200 Ω</text>
+<!-- Positive output rail. -->
+<path class="w" d="M430 130V195"/>
+<!-- Zener diode: cathode at the upper (+) node; bent cathode bar. -->
+<path class="z" d="M405 195H455M405 187L417 195L405 203M455 187L443 195L455 203"/>
+<path class="w" d="M430 205L408 250L452 250Z"/>
+<path class="w" d="M430 250V340"/>
+<text class="t" x="477" y="215">Zener: 5.6 V</text><text class="a" x="477" y="243">I<tspan baseline-shift="sub" font-size="12">Z</tspan> ↓</text>
+<!-- Parallel load resistor. -->
+<path class="w" d="M690 130V185L670 200L710 220L670 240L710 260L670 280L710 300L690 315V340"/>
+<text class="t" x="715" y="246">800 Ω</text>
+<text class="t" x="48" y="395">I<tspan baseline-shift="sub" font-size="12">S</tspan> = 17 mA; I<tspan baseline-shift="sub" font-size="12">L</tspan> = 7 mA; I<tspan baseline-shift="sub" font-size="12">Z</tspan> = 10 mA.</text>
+</svg>
