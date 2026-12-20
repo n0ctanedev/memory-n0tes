@@ -88,7 +88,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 };
 
 /** @type {Array<[string, string]>} */
-const maths = [["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
+const maths = [["relations-and-functions","Relations and Functions"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
 /** @type {Array<[string, string]>} */
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
@@ -134,6 +134,17 @@ const config = {
       rotateInterval: 5000,
       showRotateIndicator: true,
       announcements: [
+        {
+          id: 'chapter-maths-relations-and-functions-2026-12-20',
+          content: 'Maths - Relations and Functions is now available with CHSE-focused notes, a complete practice set, and separate JEE Main and Advanced question banks.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Open chapter',
+            href: '/topics/maths/relations-and-functions/',
+          },
+          endDate: '2026-12-27',
+        },
         {
           id: 'chapter-maths-cnd-notes-refactor-2026-12-17',
           content: 'Maths - Continuity and Differentiability notes have been refactored with CHSE explanations, synced revision videos and a filled JEE Main extension.',
