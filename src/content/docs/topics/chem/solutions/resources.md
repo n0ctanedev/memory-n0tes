@@ -221,28 +221,11 @@ The 30-question Boards Questions page has now been re-audited against the regula
 
 Chapter-wise entrance PYQ locators are for identity and verification; the student-facing questions are concise adaptations. The original paper and official final key remain the verification authorities.
 
-## Revision-video audit — 14 December 2026
+## Revision-video candidates — 20 December 2026
 
-**Required — Quick Revision (under 30 min)**
-
-- **Not yet sourced.** [Next Toppers / Tapur Ma'am rapid revision](https://www.youtube.com/watch?v=o-lIa1pW8eo) is a verified official-channel upload published 9 October 2026, but runs approximately 47 minutes and cannot be relabelled into a strict under-30-minute slot.
-- [Next Toppers / Tapur Ma'am — 45-minute revision](https://www.youtube.com/watch?v=wONsfq3rw1w), published 2 February 2025, also exceeds the rapid-slot limit.
-
-**Required — Chapter One-Shot (60–90 min)**
-
-- **Selected PW chapter one-shot:** [Competition Wallah — “Solutions in 70 minutes”](https://www.youtube.com/watch?v=YEA9y7F59Gk), an official PW channel/branch upload with topic timestamps covering the full chapter through 1:15:40 (approximately 76 minutes). The educator is not named in the video metadata; the official-channel exception in `guidelines/05-revision-videos.md` applies, and the player credit therefore says `Educator not listed`.
-- [Next Toppers / Tapur Ma'am — full chapter one-shot](https://www.youtube.com/watch?v=wLE1BT_wDo4) is an approved-channel resource but runs 3 h 1 min 54 sec, beyond the 60–90-minute requirement.
-- [NCERT Wallah / Aakash Sir — full chapter one-shot](https://www.youtube.com/watch?v=rAchBEU49SQ) is an approved PW-channel resource, but its full lesson runs to approximately 2 h 57 min 45 sec, also outside the required band.
-
-**Optional — Focused Revision (15–20 min)**
-
-- No approved and verified 15–20-minute subtopic-specific Solutions recap was identified. The 47-minute Next Toppers rapid recap covers the whole chapter and is not a focused micro-revision.
-
-**Optional — Extended Chapter One-Shot (120–150 min)**
-
-- No suitable approved full-chapter session in the 120–150-minute extended range was verified. The selected approximately 76-minute Competition Wallah session fills the required 60–90-minute slot and is not counted a second time.
-
-Do not create placeholder players or relax runtime/teacher rules. Recheck official Next Toppers and PW channels for new uploads before filling a missing slot.
+- **Quick Revision — embedded:** [Solutions in 30 Minutes | CHSE +2 Class 12 Chemistry](https://www.youtube.com/watch?v=dNx0M-orC48) — PW Odisha 11th & 12th, Swaraj Sir, published 10 August 2026. The public video title identifies a 30-minute board-oriented chapter recap.
+- **Chapter One-Shot — embedded:** [Solutions in 60 Minutes | Class 12th Chemistry | Mind Map Series](https://www.youtube.com/watch?v=3M9NQ0fhzJQ) — verified NCERT Wallah channel, published 16 October 2024. Public YouTube description and topic timestamps identify full-chapter coverage.
+- The previous Competition Wallah link has been replaced by a public NCERT Wallah video listing with a clear title, channel and coverage description.
 
 ## Source integrity
 
