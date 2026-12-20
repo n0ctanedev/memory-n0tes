@@ -15,7 +15,7 @@ tags:
 
 # Boards Questions
 
-These are written-response questions, not MCQs. The bank mixes 2-, 3- and 5-mark response lengths and stays inside the CHSE Odisha Chapter 14 scope.
+These are written-response questions, not MCQs. The bank mixes 2-, 3- and 5-mark response lengths and stays inside the CHSE Odisha Chapter 14 scope. Suggested marks indicate answer depth, not an official chapter-wise mark allocation.
 
 **Provenance:** Every item below is **Original practice — not a PYQ**. The questions are independently written against the CHSE Physics syllabus P14 and NCERT Class XII Physics Part II Chapter 14. The official CHSE Physics Question Bank is listed in the source register; its semiconductor objective items are kept in the General MCQ/entrance banks rather than falsely rewritten as Board PYQs.
 

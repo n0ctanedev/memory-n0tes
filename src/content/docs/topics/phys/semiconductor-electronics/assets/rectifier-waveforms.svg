@@ -6,7 +6,7 @@
 <text x="42" y="42" class="title">AC input</text><text x="42" y="218" class="title">Half-wave</text><text x="42" y="398" class="title">Full-wave</text>
 <path class="ax" d="M180 115H900M180 65V165M180 290H900M180 245V335M180 470H900M180 425V515"/>
 <path class="in" d="M180 115 C240 25 300 25 360 115 S480 205 540 115 S660 25 720 115 S840 205 900 115"/>
-<path class="out" d="M180 290 C240 200 300 200 360 290 L420 290 C480 380 540 380 600 290 C660 200 720 200 780 290 L840 290"/>
+<path class="out" d="M180 290 C240 200 300 200 360 290 L540 290 C600 200 660 200 720 290 L900 290"/>
 <path class="out" d="M180 470 C240 380 300 380 360 470 C420 380 480 380 540 470 C600 380 660 380 720 470 C780 380 840 380 900 470"/>
 <text x="550" y="145" class="sub" text-anchor="middle">Time →</text><text x="550" y="320" class="sub" text-anchor="middle">One pulse per input cycle</text><text x="550" y="500" class="sub" text-anchor="middle">Two pulses per input cycle</text>
 </svg>
