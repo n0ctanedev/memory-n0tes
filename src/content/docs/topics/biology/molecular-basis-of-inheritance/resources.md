@@ -40,19 +40,14 @@ The notes distinguish completion of the sequence work (2004) from publication of
 
 ## Revision-video source record
 
-**Source note:** PW is the preferred Biology source. Candidates are added from public listings without waiting for a complete metadata pass; unknown runtime and credit details are left unclaimed.
+Both video slots are now from PW. The quick-revision candidate is linked from PW's chapter guide; the full-chapter one-shot is explicitly marked Pure Hindi.
 
-| Required slot | Status | Source record |
-|---|---|---|
-| Quick Revision | **Added** | [Revise Important Concepts of Molecular Basis of Inheritance in Last Minute](https://www.youtube.com/embed/sni7voq6RAk) — linked as a public video player from PW's topic guide; runtime, educator and publication date are not listed in the available player metadata. |
-| Chapter One-Shot · 60–90 min | **Verified** | [Molecular Basis of Inheritance in 65 Minutes — Full Chapter Revision](https://www.youtube.com/watch?v=0S5jWfsPTQE), Competition Wallah (verified PW channel), Vipin Sharma Sir, published 15 December 2023. The published listing/timestamps cover genetic material, DNA structure and packaging, experiments, replication, transcription, genetic code, translation, lac operon, HGP and DNA fingerprinting. |
+| Slot | Embedded candidate | Channel and language | Public metadata |
+|---|---|---|---|
+| Quick Revision | [Revise Important Concepts of Molecular Basis of Inheritance in Last Minute](https://www.youtube.com/watch?v=sni7voq6RAk) | Physics Wallah; Hindi instruction with English molecular-biology terms | Educator, publication date and runtime not listed in the available PW guide |
+| Chapter One-Shot | [वंशागति के आणविक आधार — Pure Hindi](https://www.youtube.com/watch?v=-l2e9VfIMc4) | PW Hindi Medium; explicitly labelled Pure Hindi | Pragya Ma'am; 23 March 2022; runtime not listed |
 
-Candidates rejected for the mandatory 60–90-minute slot:
-- [Molecular Basis of Inheritance — Complete Chapter in 1 Shot](https://www.youtube.com/watch?v=zhgxP1r7Ndk), NCERT Wallah, Aarushi Ma'am, published 21 January 2026. Its published timestamps run to 4:43:22; this exceeds the required duration band.
-- [Molecular Basis of Inheritance — Complete Chapter for NEET](https://www.youtube.com/watch?v=RGvValyDmOE), Competition Wallah, published 13 February 2023. The listing identifies a 120-minute session, outside the 60–90-minute slot.
-
-No non-approved channel or over-length lecture is used as a substitute for the missing quick-revision resource.
-
+No non-PW channel is embedded. The one-shot is an older Hindi-medium lecture; compare its coverage with the current CHSE syllabus and these notes.
 ## Diagrams and image credits
 
 The overview uses externally hosted figures from Wikimedia Commons rather than hand-drawn biological approximations. Source pages and their attribution/licence records were checked. The images are embedded with responsive width and maximum-height constraints.
