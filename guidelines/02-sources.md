@@ -85,7 +85,7 @@ Different pages serve different examinations. Do not apply one source restrictio
 | Boards Questions — all subjects | Applicable CHSE Odisha syllabus and actual CHSE examination style | Verified CHSE papers and suitable CHSE-pattern test-paper/question-bank material |
 | JEE Main / JEE Advanced | Latest applicable NTA/JEE Advanced syllabus and notices | NCERT plus reputable entrance material |
 | NEET | Latest applicable NTA syllabus and notices | NCERT plus reputable entrance material |
-| General MCQ | Relevant chapter concepts and level | Any reliable, checkable academic source |
+| General MCQ | Relevant chapter concepts and level | Official PYQs/papers first; then prescribed textbooks, published question banks, sample papers and reputable coaching material; original questions only for a genuine documented gap after this search |
 
 The NCERT baseline for PCB notes must not be used to reject a genuine CHSE PYQ or valid CHSE-syllabus topic. A CBSE-only topic must not be silently presented as CHSE scope.
 
