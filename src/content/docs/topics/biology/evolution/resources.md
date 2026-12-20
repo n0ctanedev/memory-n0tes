@@ -136,6 +136,7 @@ The short rapid-revision slot uses Next Toppers because the PW search did not su
 | Chapter One-Shot | [Evolution in One Shot — विकास](https://www.youtube.com/watch?v=TAMt4sY9bhA) | NEET Wallah हिन्दी माध्यम (Physics Wallah); Hindi-medium lesson | Educator not listed; published 24 April 2024; 3:07:03 (187 min) listed |
 
 Next Toppers is used only as the Quick Revision fallback; the complete lesson uses PW. The PW Hindi-medium listing identifies the chapter as Evolution and labels the lecture Hindi. The lecture is NEET-oriented; use the CHSE syllabus checkpoint to keep Board preparation within Odisha's prescribed scope. No other channel is embedded.
+
 ## Final content audit
 
 | Item | Result |
