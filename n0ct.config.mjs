@@ -141,6 +141,17 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
+          id: 'science-release-2026-12-20-physics-chemistry-biology-roundup',
+          content: 'Science update: new Physics chapters, both Unit IX Biotechnology chapters, Chemistry C6 and Organic reference sheets, plus NCERT-aligned Biology revisions.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Read the science update',
+            href: '/blog/science-roundup-physics-chemistry-biology-december-2026/',
+          },
+          endDate: '2026-12-27',
+        },
+        {
           id: 'science-release-2026-12-20-organic-foundations-and-biology',
           content: 'New on Memory N0tes: Chemistry Class XI Organic Foundations, plus Biology chapters Molecular Basis of Inheritance and Evolution.',
           variant: 'tip',
