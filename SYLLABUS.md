@@ -2,7 +2,7 @@
 
 > **Audit date:** 16 December 2026  
 > **Coverage:** CHSE Odisha +2 Science Class XII, with explicit alignment to JEE Main 2027, the latest published JEE Advanced syllabus (2026 reference only), and NEET UG 2026.  
-> **Purpose:** This file is the central syllabus index, shared official-source register, session boundary and examination-weightage reference. Detailed CHSE/JEE/NEET chapter scope lives in each subject-root `syllabus.md`.
+> **Purpose:** This file is the central syllabus index, shared official-source register, session boundary and examination-weightage reference. Detailed CHSE/JEE/NEET chapter scope lives in each subject-root `syllabus.md`. The Chemistry subject syllabus also records one combined, shallow Class XI Organic Foundations prerequisite note; it is not part of the Class XII chapter marks or weightage tables.
 
 ## 1. Official source register and session boundaries
 

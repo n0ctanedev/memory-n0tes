@@ -5,6 +5,10 @@ const errors = [];
 let pageCount = 0;
 let chapterCount = 0;
 
+// These modules are intentionally single-page prerequisites, not full chapter folders.
+// They must not be forced to contain a General MCQ bank.
+const singlePagePrerequisiteModules = new Set(["chem/organic-basics"]);
+
 async function readDir(directory) {
   try { return await readdir(directory, { withFileTypes: true }); }
   catch { return []; }
@@ -297,8 +301,14 @@ for (const subjectEntry of await readDir(root)) {
     if (names.includes("index.mdx") && names.includes("index.md")) {
       errors.push(subject + "/" + chapter + ": duplicate index.md and index.mdx; keep only index.mdx");
     }
-    if (!names.includes("general-mcq.mdx")) {
-      errors.push(subject + "/" + chapter + ": missing general-mcq.mdx");
+    const moduleKey = subject + "/" + chapter;
+    if (singlePagePrerequisiteModules.has(moduleKey)) {
+      const nestedFolders = chapterFiles.filter(item => item.isDirectory());
+      if (names.length !== 1 || names[0] !== "index.mdx" || nestedFolders.length) {
+        errors.push(moduleKey + ": this prerequisite module must contain only index.mdx (no question banks or standalone reference pages)");
+      }
+    } else if (!names.includes("general-mcq.mdx")) {
+      errors.push(moduleKey + ": missing general-mcq.mdx");
     }
 
     chapterCount++;

@@ -12,6 +12,17 @@ The maintainer is the final authority on source selection and source-use directi
 - This rule takes precedence over any conflicting copyright, licence, reuse-permission, or source-clearance wording elsewhere in this plan or the contributor guidelines.
 
 - Read GUIDELINES.md and the relevant files under guidelines/ before editing study content. Consult the matching chapter entry in `src/content/docs/topics/<subject>/syllabus.md` before creating or modifying any academic content; verify CHSE, JEE and NEET scope separately.
+## Organic Chemistry plan and module rules
+
+Before Organic Chemistry work, read the root [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md) and [guidelines/08-organic-chemistry.md](guidelines/08-organic-chemistry.md). These govern the single shallow Class XI Organic Foundations note, the Class XII C6–C10 chapters, independent Class XII examination boundaries and the incremental Named Reactions Sheet.
+
+- All Class XI GOC and Hydrocarbon prerequisites needed for Class XII belong in one shallow page: `src/content/docs/topics/chem/organic-basics/index.mdx`. Do not create a separate Hydrocarbons folder or a complete Class XI course.
+- The foundation note contains no revision videos, JEE/NEET mapping, exam extensions or question banks, Board Questions, General MCQ, Rule Sheet, formula, derivation or resources pages. Its N0ctane Callout must appear immediately below the H1 and state these exclusions.
+- The foundation note is not a CHSE Class XII chapter and has no Class XII marks or Board-question bank.
+- Once this deliberately single-page foundation module is complete and passes checks, list it in the Chemistry subject index, sidebar registry and subject syllabus in the same PR. This is its complete intended scope; do not leave it unlisted merely because it has no exam banks or videos.
+- Do not create an announcement or PWA Chapter Updates notification unless the maintainer separately requests that specific notification.
+- For each Class XII Organic chapter, source named reactions from that chapter's checked source material and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve the full reaction skeleton/conditions, definition, aliases, variants and provenance; never bulk-fill the catalogue from memory.
+
 ## Mandatory syllabus gate
 
 Before **any** academic creation, editing or refactoring, open the exact subject/chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Do not rely on memory, a generic NCERT chapter outline or another examination's scope.
@@ -52,15 +63,20 @@ Before **any** academic creation, editing or refactoring, open the exact subject
 ## Strict follow-up rules — content structure and presentation
 
 - Each subject root MUST contain its own `syllabus.md`; the root `SYLLABUS.md` is only the shared session/source/weightage index. Read the subject-root syllabus before editing any chapter in that subject.
-- Each subject overview MUST be `index.mdx` and use N0ctane `DocGrid` + `DocCard` for the syllabus, its available formula sheet and only published chapters.
+- Each subject overview MUST be `index.mdx` and use N0ctane `DocGrid` + `DocCard` for the syllabus, its available formula sheet and completed chapters that have passed the chapter checks and are listed in the sidebar.
 - Every custom or sourced diagram/image MUST be responsive and screen-fit; no ordinary figure may require horizontal scrolling. Scale it to the content width, preserve aspect ratio and normally cap it at `min(70vh, 760px)`. Split unreadable figures.
 - Biology MUST use verified, scientifically accurate pre-made anatomy/process diagrams when available. SVG is preferred; clear PNG is allowed. Verify labels and structures. No improvised anatomical drawings.
 - Subject-root Maths/Physics/Chemistry Formula Sheets MUST show the actual compressed formulas from the published chapter sheets, with links to each detailed sheet. They MUST NOT be link-only indexes.
 - Search both approved Next Toppers and official PW/verified PW branch channels for Maths, Physics and Chemistry. For Biology, prioritise PW and verified PW branches/teachers. Never use an unverified channel to fill a slot or bypass the documented video runtime limits.
 
-## Draft content and publication lifecycle — mandatory
+## Chapter listing and notification lifecycle — mandatory
 
-- New content and chapter refactors are **draft/unpublished by default**. Do not add subject-index cards, sidebar chapter registry entries, public syllabus links, chapter announcements or PWA Chapter Updates notifications until the maintainer explicitly instructs **finalize and publish**.
-- Every page in an unlisted draft chapter must carry the subject topic association in frontmatter, e.g. `topic: maths`. This keeps it buildable without listing it in the subject sidebar.
-- A PR merge or deployment does not imply finalization/publication. Preserve the unlisted, unannounced state after merge until explicit publication instruction.
-- At the start of every content-generation/refactor task, audit all chapter announcements. Each announcement must expire exactly seven calendar days after its ID's publication date (`YYYY-MM-DD`). Remove entries whose `endDate` has been reached/passed according to the current Asia/Kolkata date. Correct still-active overlong entries to publication date + 7 days. Commit stale cleanup separately in the same task/PR.
+- **Completed chapters must be listed by default.** Listing is part of chapter completion, not a separate finalize-and-publish step. When a chapter is complete, syllabus/source-checked, satisfies its required page and question-bank criteria, and passes repository checks, add its chapter group to the subject registry in `n0ct.config.mjs`, add a DocCard to the subject-root `index.mdx`, and add/update its overview link in the subject syllabus where applicable. Commit these navigation changes with the chapter content in the same branch/PR.
+- This rule applies to chapter folders, not standalone subject reference pages such as the Chemistry named-reactions reference; those follow their own applicable listing rules.
+- Do not register incomplete work, placeholders, empty pages, or a chapter with unresolved mandatory content/validation gaps. If the maintainer explicitly requests a partial draft, keep it unlisted and report what remains.
+- Preserve the subject-topic frontmatter association required by the sidebar-topics integration (for example, `topic: maths`) on the chapter pages as applicable. Topic association metadata is not a substitute for adding a completed chapter to the sidebar registry.
+- PR draft status and merge status do not change the listing rule. A completed chapter is listed in its chapter PR; incomplete work remains unlisted. Merge/deployment alone never sends an announcement or push update.
+- **Never announce chapters by default.** Ordinary chapter generation, refactoring, navigation listing, PR creation, merge and deployment must not create or publish entries in `integrations.announcement.announcements` or `pwa.notifications.announcements`. Do not alter the notification manifest/configuration or clean up old announcements as a side effect of chapter work.
+- Create a visible chapter announcement or PWA Chapter Updates push only when the maintainer explicitly requests that particular notification. A request to complete or list a chapter is not an announcement request. Keep banner announcements and opt-in push notifications separate.
+- For an explicitly requested chapter announcement, use a unique ID containing its actual publication date (`YYYY-MM-DD`) and set `endDate` to exactly seven calendar days after publication. Perform announcement expiry/cleanup only when explicitly requested; do not change unrelated announcements.
+- Keep the Blog RSS notification channel separate and do not use chapter announcements for general project news.

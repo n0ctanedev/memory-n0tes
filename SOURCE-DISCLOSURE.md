@@ -12,6 +12,10 @@ This file acknowledges organisations, educators and publishers referenced or con
 - **Odisha State Bureau of Text Book Preparation and Production** — Elements of Mathematics and state textbook references: https://textbookbureau.odisha.gov.in/
 - **Itzzakb / Books-pdf** — maintainer-supplied mirror containing the +2 Science 2nd Year textbook PDFs: [Mathematics Part 1](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf) and [Mathematics Part 2](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf).
 - **National Council of Educational Research and Training (NCERT)** — official textbooks: https://ncert.nic.in/textbook.php
+- **NCERT Class XI Chemistry Part II — Organic Chemistry: Some Basic Principles and Techniques** — academic baseline for the Class XI Organic Basics foundation module. See the [official NCERT textbook portal](https://ncert.nic.in/textbook.php) and the [National Digital Library of India catalogue record](https://ndl.iitkgp.ac.in/se_document/ncert/ncert/27c2c4aaf70e8f77f8344dd2b48087db).
+- **NTA — JEE Main 2027 Paper 1 Chemistry syllabus** — Units 13–15, including Purification and Characterisation, Some Basic Principles of Organic Chemistry and Hydrocarbons: https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
+- **NMC/NTA — NEET UG 2026 syllabus** — Chemistry Units 13–15 and Unit 20 Practical Chemistry: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf.
+- **JEE Advanced organising institute — 2026 Chemistry syllabus** — provisional Advanced reference for Organic Chemistry and Practical Organic Chemistry until the official 2027 syllabus is released: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
 - **National Testing Agency (NTA)** — JEE Main and NEET syllabi, notices, papers and answer keys: https://jeemain.nta.nic.in/ and https://neet.nta.nic.in/
 - **JEE (Advanced) organising institutes** — official past-paper archive: https://jeeadv.ac.in/archive.html
 - **Wikimedia Commons** — sourced comparative forelimb and Darwin's finches diagrams used in the Evolution chapter; retain each file's individual author and licence credit on the page: [Homology vertebrates](https://commons.wikimedia.org/wiki/File:Homology_vertebrates-en.svg) and [Finch adaptive radiation](https://commons.wikimedia.org/wiki/File:Finchadaptiveradiation.png)
@@ -52,6 +56,18 @@ Hindi revision videos may be selected from established educators/channels after 
 - **All About Mathematics (Nitin Goyal)** — Hindi Class XII Maths revision material: https://www.youtube.com/watch?v=Ru_MxfyVyzQ
 - **Rajwant Sir** — Physics educator; use a verified, chapter-relevant Hindi revision video.
 - **Tapur Ma'am** — NextToppers educator; use a verified, chapter-relevant Hindi revision video.
+
+## Biology chapter-specific diagram and question-discovery sources
+
+These sources were used for the Molecular Basis of Inheritance (Botany) draft. The chapter's own resources page records the individual figures, paper locators and verification limitations.
+
+- **International Rice Genome Sequencing Project (IRGSP)** — primary consortium publication on the Nipponbare rice genome sequence: https://www.nature.com/articles/nature03895
+- **DNA Data Bank of Japan (DDBJ)** — institutional record for the completion and publication of the rice genome analysis: https://www.ddbj.nig.ac.jp/news/en/2005-10-04_3-e.html
+- **National Agriculture and Food Research Organization (NARO)** — Rice Genomics / IRGSP project history: https://www.naro.go.jp/english/laboratory/nics/genomics/rice_genomics/index.html
+- **BrainIt** — secondary chapter-wise NEET question locator for Molecular Basis of Inheritance; the archive is not an official NTA paper or answer-key authority: https://brainit.pro/files/neet/chapter-pyqs/biology/molecular-basis-of-inheritance.pdf
+- **RJ Vision** — secondary NEET/AIPMT chapter-wise question archive used to discover historical paper records; verify all identities against original papers before calling them official-paper-verified: https://www.rjvision.org/files/catalog/PYQ%2011%20YEARS/Ch-5%28Molecular-Basis-of-Inheritance%29.pdf
+- **NEETprep** — secondary chapter-wise NEET/AIPMT archive used as a question-discovery cross-check: https://www.neetprep.com/questions/3264-Botany/637-Molecular-Basis-Inheritance
+- **Wikimedia Commons contributors** — externally hosted scientific figures used in the draft; see the chapter resources page for each filename, author and file-specific licence/attribution record: https://commons.wikimedia.org/
 
 ## Attribution and source tracking
 

@@ -92,9 +92,9 @@ const maths = [["continuity-and-differentiability","Continuity and Differentiabi
 /** @type {Array<[string, string]>} */
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
-const chemistry = [["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
+const chemistry = [["organic-basics","Organic Foundations"],["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
 /** @type {Array<[string, string]>} */
-const biology = [["human-reproduction","Human Reproduction"],["evolution","Evolution"]];
+const biology = [["human-reproduction","Human Reproduction"],["evolution","Evolution"],["molecular-basis-of-inheritance","Molecular Basis of Inheritance"]];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
