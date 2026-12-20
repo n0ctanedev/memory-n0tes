@@ -1,26 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 460" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">JEE Main 2024 potential divider with LED and Zener diode</title>
-<desc id="desc">A 20 volt source is connected across a uniform resistive wire PR of total length 20 centimetres. A slider Q is located along the wire. An LED with 1.8 volt glow voltage and a Zener diode with 3.2 volt breakdown are in series between P and Q. The threshold voltage across PQ is 5 volts and the required wire length is 5 centimetres.</desc>
-<rect width="850" height="460" fill="#fff"/>
-<defs><style>.w{stroke:#252b34;stroke-width:3.2;fill:none}.res{stroke:#245fc4;stroke-width:3.5;fill:none}.t{font:19px system-ui,sans-serif;fill:#252b34}.b{font:600 22px system-ui,sans-serif;fill:#252b34}</style></defs>
-<text class="b" x="55" y="42">Potential divider: LED + Zener threshold</text>
-<!-- P-R wire is uniform; Q is one quarter of the way down. -->
-<path class="w" d="M270 100V350"/>
-<path class="res" d="M270 100L250 115L290 130L250 145L290 160L250 175L290 190L250 205L290 220L250 235L290 250L250 265L290 280L250 295L290 310L270 325"/>
-<path class="w" d="M270 100H155M270 350H155"/>
-<text class="b" x="242" y="83">P</text><text class="b" x="242" y="383">R</text><text class="t" x="300" y="190">Uniform wire PR = 20 cm</text>
-<!-- Battery across P and R, positive at P. -->
-<path class="w" d="M155 100V205M155 275V350M135 205H175M145 275H165"/>
-<text class="t" x="60" y="230">20 V DC</text>
-<!-- Slider contact at 1/4 of the length from P. -->
-<path class="w" d="M270 162H350L365 148L380 176L395 148L410 176L425 162H470"/>
-<text class="b" x="242" y="158">Q</text>
-<text class="t" x="300" y="138">PQ = 5 cm</text>
-<!-- Series LED and Zener path from P to Q, clearly shown as separate devices. -->
-<path class="w" d="M270 100V65H500"/>
-<path class="w" d="M500 65L526 45L526 85Z"/>
-<path class="w" d="M532 65H620"/>
-<path class="w" d="M620 65L644 45L668 85L692 45L716 85L740 65H780V162H470"/>
-<text class="t" x="490" y="112">LED · 1.8 V</text><text class="t" x="640" y="112">Zener · 3.2 V</text>
-<text class="t" x="55" y="420">At the threshold: V<tspan baseline-shift="sub" font-size="12">PQ</tspan> = 1.8 + 3.2 = 5.0 V; wire gradient = 1 V cm⁻¹.</text>
+<desc id="desc">A 20 volt source is connected across a uniform resistive wire PR of length 20 centimetres, with P at the positive end and R at the negative end. A slider Q is five centimetres below P. A forward-biased LED and a reverse-biased Zener diode are connected in series between P and the slider Q. Their threshold voltages add to 5 volts.</desc>
+<rect width="900" height="500" fill="var(--n0ct-base)"/>
+<defs><style>
+.w{stroke:var(--n0ct-text-primary);stroke-width:3.2;fill:none}
+.res{stroke:var(--n0ct-primary);stroke-width:3.6;fill:none}
+.t{font:19px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
+.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
+.m{font:17px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
+</style></defs>
+<text class="b" x="55" y="42">Potential divider: LED + reverse-biased Zener</text>
+<!-- Uniform wire PR and 20 V supply. -->
+<path class="res" d="M190 115L170 130L210 145L170 160L210 175L170 190L210 205L170 220L210 235L170 250L210 265L170 280L210 295L170 310L210 325L190 340"/>
+<path class="w" d="M190 115V90H110V365H190V340"/>
+<path class="w" d="M90 215H130M100 235H120"/>
+<text class="b" x="166" y="86">P</text><text class="b" x="165" y="375">R</text><text class="t" x="48" y="207">20 V DC</text>
+<text class="m" x="225" y="245">Uniform resistive wire PR = 20 cm</text>
+<!-- Slider Q at one quarter of the wire length from P. -->
+<path class="w" d="M190 171H245L260 158L275 184L290 158L305 184L320 171H340"/>
+<path class="w" d="M190 171L170 156"/>
+<text class="b" x="164" y="160">Q</text><text class="m" x="225" y="151">PQ = 5 cm</text>
+<!-- Series branch P -> forward LED -> reverse Zener -> Q. -->
+<path class="w" d="M190 115H395"/>
+<!-- LED: anode left, cathode right, emission arrows outward. -->
+<path class="w" d="M395 115L430 90L430 140Z M438 90V140"/>
+<path class="w" d="M414 84L400 70M414 84L415 66M414 84L396 84M420 145L405 160M420 145L420 163M420 145L402 145"/>
+<path class="w" d="M438 115H535"/>
+<!-- Zener: cathode on the left (towards P), anode on the right (towards Q). -->
+<path class="w" d="M560 115L535 90L535 140Z M528 90L538 98L528 106 M528 140L538 132L528 124"/>
+<path class="w" d="M560 115H620V171H340"/>
+<text class="t" x="375" y="205">LED: 1.8 V</text><text class="t" x="525" y="205">Zener: 3.2 V</text>
+<text class="m" x="55" y="435">At the glow threshold: V<tspan baseline-shift="sub" font-size="12">PQ</tspan> = 1.8 + 3.2 = 5.0 V.</text>
+<text class="m" x="55" y="462">Wire gradient = 20 V / 20 cm = 1 V cm⁻¹, so PQ = 5 cm.</text>
 </svg>
