@@ -58,25 +58,25 @@ sidebar:
 
 **Current question-bank split:** JEE Main: 6 third-party paper records + 14 original practice; JEE Advanced: 3 third-party paper records + 17 independently authored advanced practice. A publisher preview-book chapter test was located during source search, but no item from it was selected as a sourced question in this bank. The official-paper authentication count is zero in both banks because this pass did not independently compare every selected PYQ stem against the corresponding original official paper and final key. Do not upgrade these records to “official-paper-verified” without that check. This is an explicit provenance limitation, not a claim that the source questions are fabricated.
 
-## Revision-video audit — 18 December 2026
+## Revision-video audit — 20 December 2026
 
-**Required — Quick Revision (under 30 min)**
+**Chapter One-Shot**
 
-- [Relations and Functions RAPID REVSION | Class 12 Maths Chapter-1 | CBSE 2026-27 | Kuldeep Sir](https://www.youtube.com/watch?v=aTilIIQvgJU) — 27 min 30 sec. Verified on the Next Toppers - 12th Science channel listing; educator Kuldeep Sir is on the approved Mathematics roster. Publication date was not listed in the available source metadata. Selected for the overview's Quick Revision slot.
+- [Relations and Functions — Full Chapter One-Shot](https://youtu.be/zyFucmwc2gY) — direct link supplied by the maintainer and embedded in the chapter overview. Available listing metadata did not reliably expose the channel, educator, publication date or exact runtime, so those details are not inferred.
 
-This video is labelled for CBSE. It is used only as a rapid recap of overlapping relation/function concepts; it does not establish CHSE syllabus coverage.
+**Quick Revision**
 
-**Required — Chapter One-Shot (60–90 min)**
+- [Relations and Functions RAPID REVSION | Class 12 Maths Chapter-1 | CBSE 2026-27 | Kuldeep Sir](https://www.youtube.com/watch?v=aTilIIQvgJU) — 27 min 30 sec. Verified on the Next Toppers - 12th Science channel listing; educator Kuldeep Sir is on the approved Mathematics roster. Publication date was not listed in the available source metadata. Embedded in the chapter overview's Quick Revision tab.
 
-- **Full one-shot slot remains unverified.** The Next Toppers complete-chapter session is 3 h 04 min 41 sec, outside the 60–90-minute band. The PW Gulf video titled “Relations and Functions in 70 Minutes” and the NCERT Wallah session [Relations and Functions in 90 Minutes](https://www.youtube.com/watch?v=qXZoCe_8Dfo) are candidates, but their actual runtimes could not be independently verified from YouTube metadata; the PW page's 90-minute title is not treated as runtime evidence. They are not counted as compliant slots. No duration rule was relaxed.
+This quick-revision video is labelled for CBSE. It is used only as a rapid recap of overlapping relation/function concepts; it does not establish CHSE syllabus coverage.
 
-**Optional — Focused Revision (15–20 min)**
+**Optional — Focused Revision**
 
-- No approved, chapter-specific 15–20-minute subtopic video with verified runtime and scope was confirmed.
+- No separate, approved, chapter-specific 15–20-minute subtopic video with verified runtime and scope was confirmed.
 
-**Optional — Extended Chapter One-Shot (120–150 min)**
+**Optional — Extended One-Shot**
 
-- [PW Hindi Medium — Relations and Functions one-shot](https://www.youtube.com/watch?v=k5BoI7c2Lr8) is listed at 2 h 33 min 52 sec (153 min 52 sec), just outside the 120–150-minute band; it is not counted as a compliant slot. No video in the required band was confirmed.
+- No separate extended-session resource was added; the Chapter One-Shot above is the full-chapter session selected for this chapter.
 
 ## Scope and coverage note
 
