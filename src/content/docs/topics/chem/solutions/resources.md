@@ -223,7 +223,7 @@ Chapter-wise entrance PYQ locators are for identity and verification; the studen
 
 ## Revision-video candidates — 20 December 2026
 
-- **Quick Revision — embedded:** [Solutions Chemistry Class 12 RAPID REVISION | 12th Chemistry Chapter-1 | CBSE 2026-27 | Tapur Ma\’am](https://www.youtube.com/watch?v=o-lIa1pW8eo) — Next Toppers - 12th Science, Tapur Ma\’am, published 9 October 2026, runtime 47:29. The public listing identifies this as the channel’s 2026–27 Rapid Revision for the complete Solutions chapter.
+- **Quick Revision — embedded:** [Solutions Chemistry Class 12 RAPID REVISION | 12th Chemistry Chapter-1 | CBSE 2026-27 | Tapur Ma’am](https://www.youtube.com/watch?v=o-lIa1pW8eo) — Next Toppers - 12th Science, Tapur Ma’am, published 9 October 2026, runtime 47:29. The public listing identifies this as the channel’s 2026–27 Rapid Revision for the complete Solutions chapter.
 - **Chapter One-Shot — embedded:** [Solutions in 60 Minutes | Class 12th Chemistry | Mind Map Series](https://www.youtube.com/watch?v=3M9NQ0fhzJQ) — verified NCERT Wallah channel, published 16 October 2024. Public YouTube description and topic timestamps identify full-chapter coverage.
 - The previous Competition Wallah link has been replaced by a public NCERT Wallah video listing with a clear title, channel and coverage description.
 
