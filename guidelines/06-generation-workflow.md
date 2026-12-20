@@ -143,7 +143,7 @@ Check source alignment, syllabus coverage, every embedded video's permitted chan
 ### Mermaid diagram re-verification — mandatory
 
 - Whenever Biology content is generated or refactored, recheck every Mermaid block in every Biology `.md`/`.mdx` page, not only the diagram that triggered the change.
-- Run `npm run check:mermaid`. This must parse and render each discovered Mermaid block; a syntax parse alone is not sufficient when rendering can fail.
+- Run `npm run check:mermaid`. This must parse and render every discovered Mermaid block in real Chromium at desktop (1440 px) and mobile (390 px) widths; a syntax parse alone is not sufficient when rendering can fail. CI installs Playwright and Chromium for this check. The validator rejects missing SVG geometry, empty text-label bounds and horizontal overflow.
 - Inspect the resulting site/build output for every changed diagram. Check labels, arrows, branches, loops, sequence direction, biological terminology and the claim represented by each relationship against NCERT and the applicable CHSE syllabus.
 - Fix malformed fences, parser/render errors, clipped labels, unreadable nodes and scientifically incorrect relationships. Report the number of diagrams checked and any remaining blockers.
 
