@@ -18,6 +18,7 @@ This file acknowledges organisations, educators and publishers referenced or con
 - **JEE Advanced organising institute — 2026 Chemistry syllabus** — provisional Advanced reference for Organic Chemistry and Practical Organic Chemistry until the official 2027 syllabus is released: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
 - **National Testing Agency (NTA)** — JEE Main and NEET syllabi, notices, papers and answer keys: https://jeemain.nta.nic.in/ and https://neet.nta.nic.in/
 - **JEE (Advanced) organising institutes** — official past-paper archive: https://jeeadv.ac.in/archive.html
+- **Wikimedia Commons** — sourced comparative forelimb and Darwin's finches diagrams used in the Evolution chapter; retain each file's individual author and licence credit on the page: [Homology vertebrates](https://commons.wikimedia.org/wiki/File:Homology_vertebrates-en.svg) and [Finch adaptive radiation](https://commons.wikimedia.org/wiki/File:Finchadaptiveradiation.png)
 
 ## Educational publishers and question-bank references
 
@@ -42,6 +43,8 @@ These archives are used to discover question identities, locate paper scans and 
 - **JEE Visionary** — session-wise question discovery and worked-solution cross-checks: https://jeevisionary.in/previous-year-papers/jee-main/
 
 - **ExamArc / JEE Arc** — chapter-wise JEE Main question and paper records with worked-solution locators; used as third-party discovery/cross-check material, not as a substitute for inspecting original NTA papers and final keys: https://examarc.in/jee-main/topics/integral-calculus
+- **Turron** — secondary chapter-wise NEET/AIPMT question archive used as Evolution paper-record locators. Its Evolution page states that questions are from published copies rather than NTA's own booklets; authenticate paper identity and keys independently before labelling an item official-paper-verified: https://www.turron.in/neet/pyq/biology/evolution
+- **NEET Coaching** — secondary chapter-wise NEET/AIPMT Evolution archive consulted for cross-checking topic coverage and question-family discovery: https://neetcoaching.com/neet/pyq/biology/evolution/
 
 ## Educators and revision-video references
 

@@ -17,8 +17,8 @@ sidebar:
 | [Human Reproduction](/topics/biology/human-reproduction/) (Zoology) | Included; Unit VI Zoology = 11 marks shared with Reproductive Health | Not included. | Included — Unit 6 |
 | Reproductive Health (Zoology) | Included; same Unit VI Zoology 11-mark group | Not included. | Included — Unit 6 |
 | Principles of Inheritance and Variation (Botany + Zoology) | Included; Unit VII Botany 11 + Zoology 9 marks shared with Molecular Basis/Evolution | Not included. | Included — Unit 7, Genetics and Evolution |
+| [Evolution](/topics/biology/evolution/) (Zoology) | Included; Unit VII Zoology = 9 marks shared | Not included. | Included — Unit 7 |
 | [Molecular Basis of Inheritance](/topics/biology/molecular-basis-of-inheritance/) (Botany) | Included; Unit VII Botany = 11 marks shared | Not included. | Included — Unit 7 |
-| Evolution (Zoology) | Included; Unit VII Zoology = 9 marks shared | Not included. | Included — Unit 7 |
 | Human Health and Disease (Zoology) | Included; Unit VIII Zoology = 6 marks shared with Microbes in Human Welfare | Not included. | Included — Unit 8, Biology and Human Welfare |
 | Microbes in Human Welfare (Botany) | Included; Unit VIII Botany = 6 marks shared | Not included. | Included — Unit 8 |
 | Biotechnology — Principles and Processes (Zoology) | Included; Unit IX Zoology = 6 marks shared with Biotechnology and its Applications | Not included. | Included — Unit 9, Biotechnology and its Applications |
