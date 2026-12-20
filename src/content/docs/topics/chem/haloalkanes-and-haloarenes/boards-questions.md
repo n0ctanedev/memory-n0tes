@@ -1,6 +1,6 @@
 ---
 title: "Haloalkanes and Haloarenes — Boards Questions"
-description: "30 written-response practice questions aligned to the regular CHSE Class XII Chemistry Unit VI syllabus."
+description: "30 written-response practice questions aligned to regular CHSE Class XII Chemistry Unit VI."
 topic: chem
 sidebar:
   label: "Boards Questions"
@@ -9,7 +9,7 @@ sidebar:
 
 # Haloalkanes and Haloarenes — Boards Questions
 
-30 independently worded **Probable** written-response questions aligned to regular CHSE +2 Science Chemistry Unit VI. No question is presented as an annual-paper PYQ. Answers are written to the 2-, 3- and 5-mark depth used in the chapter bank.
+30 written-response practice questions on the regular CHSE +2 Science Unit VI outline. Items are independently phrased from NCERT chapter and syllabus concepts; they are not represented as annual CHSE PYQs. Mark bands indicate intended answer depth, not official allocation for each question.
 
 ## Sections
 
@@ -19,187 +19,246 @@ sidebar:
 
 ## Two-mark questions
 
-### Q01 — Define a haloalkane and a haloarene. Give one example of each.
+### Q01 — Define haloalkanes and haloarenes. Give one example of each.
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 2 marks**
 
-**Answer:** A haloalkane has a halogen attached to an aliphatic $sp^3$ carbon, e.g. $\ce{CH3CH2Cl}$. A haloarene has a halogen directly attached to an aromatic ring, e.g. chlorobenzene $\ce{C6H5Cl}$. A benzylic halide such as $\ce{C6H5CH2Cl}$ is not an aryl halide.
+**Answer:** A haloalkane has a halogen attached to an aliphatic carbon, e.g. $\ce{CH3CH2Cl}$. A haloarene has a halogen directly attached to an aromatic ring carbon, e.g. $\ce{C6H5Cl}$.
 
-### Q02 — Distinguish between allylic and vinylic halides with one structure each.
+<small>Source basis: NCERT Class XII Chemistry Part II — opening classification.</small>
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q02 — Distinguish between a benzylic halide and an aryl halide with examples.
 
-**Answer:** In an allylic halide, X is bonded to a carbon adjacent to a $\ce{C=C}$ bond: $\ce{CH2=CH-CH2Cl}$. In a vinylic halide, X is directly bonded to an alkene carbon: $\ce{CH2=CHCl}$.
+**Practice · 2 marks**
 
-### Q03 — Write the C–X bond length and bond enthalpy trends for methyl halides.
+**Answer:** In a benzylic halide, X is on the carbon next to benzene, e.g. $\ce{C6H5CH2Cl}$. In an aryl halide, X is directly on the ring, e.g. $\ce{C6H5Cl}$.
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+<small>Source basis: NCERT — haloalkane/haloarene classification.</small>
 
-**Answer:** Bond length increases down the group: $\ce{C-F < C-Cl < C-Br < C-I}$. Bond enthalpy decreases: $\ce{C-F > C-Cl > C-Br > C-I}$.
+### Q03 — What is meant by a primary, secondary and tertiary haloalkane?
 
-### Q04 — Why are alkyl iodides generally more reactive than the corresponding alkyl chlorides in nucleophilic substitution?
+**Practice · 2 marks**
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Answer:** Classify by the number of carbon groups attached to the carbon bearing X: one for 1°, two for 2° and three for 3°. Examples: $\ce{CH3CH2Cl}$, $\ce{(CH3)2CHCl}$ and $\ce{(CH3)3CCl}$.
 
-**Answer:** The C–I bond is weaker and longer than C–Cl, so iodide leaves more readily. $\ce{I^-}$ is also a more stable, weaker base than $\ce{Cl^-}$, making it the better leaving group.
+<small>Source basis: NCERT — classification.</small>
 
-### Q05 — What is the Finkelstein reaction? Write one equation.
+### Q04 — Write the polarity of a carbon–halogen bond and identify the partially negative atom.
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 2 marks**
 
-**Answer:** It converts an alkyl chloride or bromide to an alkyl iodide using sodium iodide in dry acetone: $\ce{RBr + NaI ->[dry\ acetone] RI + NaBr v}$.
+**Answer:** The bond is polarised $\ce{C^{\delta+}-X^{\delta-}}$. The halogen X is partially negative because it is more electronegative than carbon.
 
-### Q06 — State the reagent used in the Swarts reaction and its purpose.
+<small>Source basis: NCERT — nature of C–X bond.</small>
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q05 — Arrange C–X bonds in increasing bond length.
 
-**Answer:** Metallic fluorides such as $\ce{AgF}$, $\ce{SbF3}$ or $\ce{Hg2F2}$ replace chlorine/bromine in an alkyl halide to form an alkyl fluoride.
+**Practice · 2 marks**
 
-### Q07 — Why is thionyl chloride a preferred reagent for preparing alkyl chlorides from alcohols?
+**Answer:** $\ce{C-F < C-Cl < C-Br < C-I}$. The halogen atom becomes larger down the group, increasing bond length.
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+<small>Source basis: NCERT — nature of C–X bond.</small>
 
-**Answer:** The reaction forms gaseous $\ce{SO2}$ and $\ce{HCl}$, which escape from the reaction mixture. This helps obtain a relatively pure alkyl chloride.
+### Q06 — Arrange methyl halides in decreasing order of C–X bond enthalpy.
 
-### Q08 — Write the Sandmeyer reaction for preparing chlorobenzene from benzenediazonium chloride.
+**Practice · 2 marks**
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Answer:** $\ce{CH3F > CH3Cl > CH3Br > CH3I}$. Bond length increases down the group and the bond becomes weaker.
 
-**Answer:** $\ce{C6H5N2+Cl- ->[CuCl/HCl] C6H5Cl + N2 ^}$. The diazonium group is replaced by chlorine.
+<small>Source basis: NCERT — nature of C–X bond.</small>
 
-### Q09 — Why are haloalkanes only sparingly soluble in water?
+### Q07 — Why are haloalkanes sparingly soluble in water?
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 2 marks**
 
-**Answer:** They cannot form strong hydrogen bonds with water. The energy released by hydration is insufficient to compensate for breaking water–water hydrogen bonds, so most haloalkanes are only sparingly soluble.
+**Answer:** They cannot form strong hydrogen bonds with water. Hydration interactions are insufficient to compensate for disrupting water–water hydrogen bonds.
 
-### Q10 — Name the major alkene-forming reaction of haloalkanes and state the usual reagent condition.
+<small>Source basis: NCERT — physical properties.</small>
 
-**Probable · 2 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q08 — Define an optically active substance.
 
-**Answer:** Dehydrohalogenation (β-elimination). Heating a haloalkane with alcoholic KOH removes H and X from adjacent carbons to form an alkene.
+**Practice · 2 marks**
+
+**Answer:** An optically active substance rotates the plane of plane-polarised light. The rotation may be clockwise (+) or anticlockwise (−).
+
+<small>Source basis: NCERT — optical rotation.</small>
+
+### Q09 — Define a racemic mixture.
+
+**Practice · 2 marks**
+
+**Answer:** A racemic mixture contains equal amounts of two enantiomers. Their equal and opposite rotations cancel, giving zero net optical rotation.
+
+<small>Source basis: NCERT — optical rotation.</small>
+
+### Q10 — State the stereochemical result of an SN2 reaction at a chiral carbon.
+
+**Practice · 2 marks**
+
+**Answer:** Backside attack causes inversion of configuration at the reacting stereogenic carbon, called Walden inversion.
+
+<small>Source basis: NCERT — stereochemical aspects of substitution.</small>
 
 ## Three-mark questions
 
-### Q11 — Explain the polarity of the C–X bond and its consequence in substitution reactions.
+### Q11 — Explain why carbon in a C–X bond is susceptible to nucleophilic attack.
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 3 marks**
 
-**Answer:** Halogens are more electronegative than carbon, so the bond is polarised $\ce{C^{\delta+}-X^{\delta-}}$. The carbon becomes electrophilic and can be attacked by a nucleophile. The halide leaves as $\ce{X^-}$; the ease of leaving follows approximately $\ce{I^- > Br^- > Cl^- >> F^-}$.
+**Answer:** X is more electronegative than carbon, polarising the bond as $\ce{C^{\delta+}-X^{\delta-}}$. The carbon is electron-deficient and electrophilic. A nucleophile donates an electron pair to this carbon while the halide leaves with the bonding pair.
 
-### Q12 — Give three differences between $S_N1$ and $S_N2$ reactions.
+<small>Source basis: NCERT — nature of C–X bond.</small>
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q12 — Why does leaving-group ability generally increase from fluoride to iodide?
 
-**Answer:** $S_N1$ is two-step and proceeds through a carbocation; its rate depends only on substrate concentration. $S_N2$ is concerted and its rate depends on substrate and nucleophile concentrations. $S_N1$ is favoured by stable carbocations and often gives racemisation, whereas $S_N2$ is favoured by less hindered substrates and gives inversion at a reacting stereocentre.
+**Practice · 3 marks**
 
-### Q13 — Why does a tertiary alkyl halide usually react faster by $S_N1$ than a primary alkyl halide?
+**Answer:** The C–X bond becomes longer and weaker down the group. The larger halide ion is more stable and less basic, so it accommodates negative charge more readily. General order: $\ce{I^- > Br^- > Cl^- >> F^-}$.
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+<small>Source basis: NCERT — C–X bond and substitution.</small>
 
-**Answer:** The slow ionisation step forms a carbocation. A tertiary carbocation is stabilised by the electron-releasing inductive effect and hyperconjugation from three alkyl groups. A primary carbocation is much less stable, so its formation is unfavourable.
+### Q13 — Explain the general boiling-point trend in a homologous series of haloalkanes.
 
-### Q14 — Explain inversion of configuration in an $S_N2$ reaction.
+**Practice · 3 marks**
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Answer:** Increasing molecular size and polarisability strengthen dispersion forces. More energy is needed to separate the molecules, so boiling point generally rises. Branching usually lowers boiling point among isomers by reducing surface contact.
 
-**Answer:** The nucleophile attacks the carbon from the side opposite the C–X bond. The transition state has partial bonds to the incoming nucleophile and leaving group. As X departs, the arrangement at the stereogenic carbon flips, giving inversion (Walden inversion).
+<small>Source basis: NCERT — physical properties.</small>
 
-### Q15 — Why do haloarenes resist ordinary nucleophilic substitution? Give two reasons.
+### Q14 — What are enantiomers? State their optical behaviour.
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 3 marks**
 
-**Answer:** The halogen lone pair overlaps with the aromatic π system, giving the C–X bond partial double-bond character and making it shorter/stronger. Also, backside attack at the $sp^2$ aromatic carbon is not the normal $S_N2$ pathway, while formation of an aryl carbocation is highly unfavourable for $S_N1$.
+**Answer:** Enantiomers are non-superimposable mirror-image stereoisomers. Under identical conditions they rotate plane-polarised light by equal magnitudes in opposite directions.
 
-### Q16 — Why is chlorine deactivating but ortho/para directing in electrophilic substitution of chlorobenzene?
+<small>Source basis: NCERT — optical activity.</small>
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q15 — Distinguish between SN1 and SN2 reactions using their rate laws.
 
-**Answer:** Chlorine withdraws electron density by its strong $-I$ effect, deactivating the ring overall. Its lone pair donates by resonance, increasing electron density at ortho and para positions and stabilising the corresponding σ-complexes. Hence it is deactivating but ortho/para directing.
+**Practice · 3 marks**
 
-### Q17 — Differentiate aqueous KOH and alcoholic KOH reactions of a typical alkyl halide.
+**Answer:** SN1 is two-step and includes a carbocation intermediate; its rate is $r=k[RX]$. SN2 is concerted and its rate is $r=k[RX][Nu^-]$.
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+<small>Source basis: NCERT — nucleophilic substitution.</small>
 
-**Answer:** Aqueous KOH provides strongly solvated $\ce{OH^-}$ and commonly promotes nucleophilic substitution to an alcohol: $\ce{R-X -> R-OH}$. Alcoholic KOH with heat favours β-elimination, giving an alkene. The actual outcome also depends on substrate structure and temperature.
+### Q16 — Why can an SN1 reaction of a chiral substrate lead to racemisation?
 
-### Q18 — What is the difference between KCN and AgCN in reactions with an alkyl halide?
+**Practice · 3 marks**
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Answer:** The leaving group departs first and forms an approximately planar carbocation. Nucleophilic attack can occur from either face, creating both configurations. The product may be racemic or partially racemised.
 
-**Answer:** Ionic $\ce{KCN}$ supplies free $\ce{CN^-}$, which attacks mainly through carbon to give a nitrile $\ce{R-CN}$. Covalent $\ce{AgCN}$ has the carbon end involved in bonding to silver, so attack through nitrogen is favoured and an isonitrile $\ce{R-NC}$ is formed.
+<small>Source basis: NCERT — stereochemical aspects of substitution.</small>
 
-### Q19 — State why ortho/para nitro groups activate a haloarene for nucleophilic substitution.
+### Q17 — Why does a tertiary haloalkane generally favour SN1 more than a primary haloalkane?
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 3 marks**
 
-**Answer:** The nucleophile adds to the aromatic carbon bearing halogen, producing a negatively charged intermediate. A nitro group at ortho or para positions withdraws by resonance and stabilises this intermediate. A meta nitro group cannot stabilise the same resonance forms effectively.
+**Answer:** The rate-determining step forms a carbocation. A tertiary carbocation is stabilised by the electron-releasing effect and hyperconjugation of three alkyl groups. A primary carbocation is much less stable, so its formation is unfavourable.
 
-### Q20 — Write equations for Wurtz and Wurtz–Fittig reactions.
+<small>Source basis: NCERT — substitution mechanisms.</small>
 
-**Probable · 3 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q18 — State two reasons why haloarenes resist ordinary nucleophilic substitution.
 
-**Answer:** Wurtz: $\ce{2R-X + 2Na ->[dry\ ether] R-R + 2NaX}$. Wurtz–Fittig: $\ce{Ar-X + R-X + 2Na ->[dry\ ether] Ar-R + 2NaX}$. Both are sodium-mediated coupling reactions in dry ether.
+**Practice · 3 marks**
+
+**Answer:** Resonance donation from the halogen gives the C–X bond partial double-bond character and makes it shorter/stronger. The halogen is attached to an sp2 carbon, so backside SN2 attack is difficult and a free aryl carbocation is unstable.
+
+<small>Source basis: NCERT — haloarene C–X bond.</small>
+
+### Q19 — Why are halogens deactivating but ortho/para directing in electrophilic substitution?
+
+**Practice · 3 marks**
+
+**Answer:** Their -I effect withdraws electron density and deactivates the ring overall. Lone-pair donation by resonance increases electron density at ortho and para positions and stabilises the corresponding sigma complexes.
+
+<small>Source basis: NCERT — directive influence of halogen.</small>
+
+### Q20 — Why can p-dichlorobenzene have a higher melting point than o-dichlorobenzene?
+
+**Practice · 3 marks**
+
+**Answer:** The para isomer is more symmetrical and packs more efficiently in the crystal lattice. Better packing increases lattice stability and raises melting point relative to the ortho isomer.
+
+<small>Source basis: NCERT — physical properties of haloarenes.</small>
 
 ## Five-mark questions
 
-### Q21 — Describe the $S_N2$ mechanism using bromoethane and hydroxide ion. State its rate law and stereochemical feature.
+### Q21 — Describe the SN2 mechanism and explain its stereochemical result.
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 5 marks**
 
-**Answer:** Hydroxide attacks the carbon bonded to bromine from the backside while the C–Br bond breaks in the same concerted step: $\ce{CH3CH2Br + OH^- -> CH3CH2OH + Br^-}$. No carbocation intermediate is formed. The rate law is $r=k[\ce{CH3CH2Br}][\ce{OH^-}]$. When the reacting carbon is stereogenic, backside attack causes inversion of configuration.
+**Answer:** The nucleophile approaches the carbon bearing X from the side opposite the leaving group. Bond formation and C–X bond cleavage occur simultaneously through one transition state; no discrete carbocation forms. Rate law is $r=k[RX][Nu^-]$. At a stereogenic carbon, backside attack causes inversion of configuration (Walden inversion).
 
-### Q22 — Describe the $S_N1$ mechanism of tert-butyl bromide hydrolysis and explain the product stereochemistry.
+<small>Source basis: NCERT — SN2 mechanism.</small>
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q22 — Describe the SN1 mechanism and explain why it often produces racemisation.
 
-**Answer:** First, the C–Br bond ionises slowly: $\ce{(CH3)3CBr -> (CH3)3C+ + Br^-}$. The tertiary carbocation is stabilised by three methyl groups. Water then attacks the planar carbocation, followed by deprotonation to form tert-butanol. The rate-determining ionisation gives $r=k[\ce{(CH3)3CBr}]$. If the reacting carbon is stereogenic, attack from both faces often leads to racemisation/partial racemisation.
+**Practice · 5 marks**
 
-### Q23 — Explain the conversion of ethanol into chloroethane using thionyl chloride. Why is the method useful?
+**Answer:** The C–X bond ionises slowly to form a carbocation and halide ion. This is rate-determining, so $r=k[RX]$. The nucleophile then attacks the carbocation. Because it is approximately planar, attack can occur from either face, giving both configurations at a chiral carbon. The result is racemisation or partial racemisation depending on ion-pair and solvent effects.
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+<small>Source basis: NCERT — SN1 mechanism.</small>
 
-**Answer:** Ethanol reacts with thionyl chloride: $\ce{CH3CH2OH + SOCl2 -> CH3CH2Cl + SO2 ^ + HCl ^}$. The hydroxyl group is replaced by chlorine. The gaseous by-products escape from the reaction vessel, which helps separate the alkyl chloride from inorganic residues and gives a cleaner product.
+### Q23 — Explain the physical-property trends of haloalkanes with reference to solubility and boiling point.
 
-### Q24 — Describe the preparation of an aryl halide from an aromatic diazonium salt. Include two examples.
+**Practice · 5 marks**
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Answer:** Haloalkanes are sparingly soluble in water because they cannot form strong hydrogen bonds with it. They dissolve better in organic solvents. Within a homologous series, boiling point generally rises with molecular size/polarisability because dispersion forces strengthen. Branching generally lowers boiling point among isomers by reducing surface contact.
 
-**Answer:** Benzenediazonium chloride reacts with copper(I) chloride/HCl to give chlorobenzene: $\ce{C6H5N2+Cl- ->[CuCl/HCl] C6H5Cl + N2}$. With copper(I) bromide/HBr it gives bromobenzene: $\ce{C6H5N2+Cl- ->[CuBr/HBr] C6H5Br + N2}$. These are Sandmeyer reactions. Iodobenzene can be formed directly with KI.
+<small>Source basis: NCERT — physical properties.</small>
 
-### Q25 — Explain why chlorobenzene is ortho/para directing even though chlorine deactivates the benzene ring.
+### Q24 — Explain optical activity, enantiomers and racemic mixtures.
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 5 marks**
 
-**Answer:** Chlorine withdraws electron density through the σ-bond by the $-I$ effect, reducing the ring's overall reactivity. Its lone pair also overlaps with the ring π system and donates by resonance. Resonance forms increase electron density at ortho and para positions and stabilise the σ-complex formed by attack there. Thus the group is deactivating but ortho/para directing.
+**Answer:** An optically active substance rotates plane-polarised light. Enantiomers are non-superimposable mirror images and rotate light by equal magnitudes in opposite directions. A 1:1 mixture is racemic; the rotations cancel, giving zero net rotation. The (+)/(−) sign does not by itself specify R/S configuration.
 
-### Q26 — Compare aqueous and alcoholic KOH reactions of 2-bromobutane and show the principal products.
+<small>Source basis: NCERT — optical rotation.</small>
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+### Q25 — Explain the difference between the C–X bonds in chloroethane and chlorobenzene.
 
-**Answer:** With aqueous KOH, substitution commonly replaces Br by OH to form butan-2-ol: $\ce{CH3CHBrCH2CH3 + OH^- -> CH3CHOHCH2CH3 + Br^-}$. With alcoholic KOH and heat, β-elimination forms alkenes. The more substituted but-2-ene is generally the major product (E/Z forms may occur), with but-1-ene as a minor product. The solvent/base and heat change the dominant pathway.
+**Practice · 5 marks**
 
-### Q27 — Explain the formation of a Grignard reagent and why it must be prepared under anhydrous conditions.
+**Answer:** In chloroethane, chlorine is attached to an sp3 carbon and the C–Cl bond is a conventional polar single bond. In chlorobenzene, chlorine is attached to an sp2 aromatic carbon. Its lone pair overlaps with the ring π system, producing resonance structures with partial C–Cl double-bond character. The aryl C–Cl bond is shorter/stronger, so ordinary nucleophilic substitution is difficult.
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+<small>Source basis: NCERT — haloarene C–X bond.</small>
 
-**Answer:** An alkyl halide reacts with magnesium in dry ether: $\ce{R-X + Mg ->[dry\ ether] R-MgX}$. The C–Mg bond is strongly polar, so the carbon behaves as a nucleophilic/basic centre. Water or another proton donor destroys it: $\ce{R-MgX + H2O -> RH + Mg(OH)X}$. Therefore glassware and ether must be dry and moisture must be excluded.
+### Q26 — Explain the directive influence of chlorine in chlorobenzene.
 
-### Q28 — Explain three reasons for the low reactivity of chlorobenzene towards nucleophilic substitution and describe one way to activate it.
+**Practice · 5 marks**
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Answer:** Chlorine withdraws electron density by the -I effect, deactivating the ring. Its lone pair also donates by resonance. Resonance forms increase electron density at ortho and para positions and stabilise the sigma complexes formed by attack there. Therefore chlorine is deactivating but ortho/para directing. Para product may be favoured due to lower steric crowding.
 
-**Answer:** The C–Cl bond has partial double-bond character due to resonance donation from chlorine; it is attached to an $sp^2$ carbon and is shorter/stronger than an alkyl C–Cl bond; normal backside $S_N2$ attack is unfavourable, while an aryl carbocation for $S_N1$ is unstable. An ortho/para nitro group activates the ring for $S_NAr$ by stabilising the anionic addition intermediate.
+<small>Source basis: NCERT — directive influence of halogen.</small>
 
-### Q29 — Write short notes on the uses and environmental effects of chloroform, carbon tetrachloride, freons and DDT.
+### Q27 — Write short notes on dichloromethane, chloroform and carbon tetrachloride, including one concern for each.
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 5 marks**
 
-**Answer:** Chloroform ($\ce{CHCl3}$) was historically used as an anaesthetic and is now mainly a solvent/intermediate; it is toxic and can form phosgene on oxidation. Carbon tetrachloride ($\ce{CCl4}$) was used as a solvent and in fire extinguishers but is hepatotoxic and environmentally harmful. CFC freons were refrigerants/propellants; they release chlorine radicals that deplete stratospheric ozone. DDT is a persistent insecticide that bioaccumulates and harms non-target wildlife, including birds.
+**Answer:** Dichloromethane ($\ce{CH2Cl2}$) is a volatile solvent; inhalation exposure can affect the central nervous system. Chloroform ($\ce{CHCl3}$) was historically used as an anaesthetic and is now mainly a solvent/intermediate; it is toxic and can form phosgene on oxidation. Carbon tetrachloride ($\ce{CCl4}$) was used as a solvent/fire-extinguisher fluid but is toxic, particularly to the liver, and environmentally harmful.
 
+<small>Source basis: NCERT — polyhalogen compounds.</small>
 
-### Q30 — Explain why CFCs were replaced in many refrigeration and aerosol applications.
+### Q28 — Explain the uses and environmental effects of freons and DDT.
 
-**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+**Practice · 5 marks**
 
-**Answer:** Chlorofluorocarbons are chemically stable in the lower atmosphere, so they can persist long enough to reach the stratosphere. UV radiation releases chlorine radicals from them. These radicals catalytically convert ozone into oxygen and are regenerated, so a single radical can destroy many ozone molecules. CFCs therefore contribute to stratospheric ozone depletion and were phased out/restricted under international controls.
+**Answer:** Freons such as CFCs were used as refrigerants and aerosol propellants. UV radiation can release chlorine radicals in the stratosphere, and these catalyse ozone depletion. DDT is a persistent organochlorine insecticide; it bioaccumulates and can become concentrated along food chains, harming non-target wildlife.
+
+<small>Source basis: NCERT — polyhalogen compounds.</small>
+
+### Q29 — Write a short note on iodoform and explain why CFCs are environmentally significant.
+
+**Practice · 5 marks**
+
+**Answer:** Iodoform ($\ce{CHI3}$) is a yellow crystalline solid with a characteristic smell and was historically used in antiseptic preparations. CFCs (freons) were used as refrigerants/propellants but release chlorine radicals under stratospheric UV radiation. These radicals participate in catalytic ozone-destruction cycles.
+
+<small>Source basis: NCERT — polyhalogen compounds.</small>
+
+### Q30 — A sample of an optically active alkyl halide reacts by SN2. Explain what can be concluded about the product, and contrast it with SN1.
+
+**Practice · 5 marks**
+
+**Answer:** In SN2, the nucleophile attacks from the backside as the leaving group departs, inverting configuration at the reacting stereogenic carbon. A clean SN2 process is stereospecific. In SN1, the intermediate carbocation is planar and can be attacked from either face, so both configurations may form. It gives a racemisation tendency rather than the single inversion of SN2.
+
+<small>Source basis: NCERT — stereochemical aspects of substitution.</small>
