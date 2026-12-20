@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">PW Lakshya JEE Semiconductor DPP3 Q8 Zener regulator circuit</title>
 <desc id="desc">A 22 volt source is connected through a 35 ohm series resistor to an output node. A 15 volt Zener diode and a 90 ohm load resistor are connected in parallel from the output node to the return rail. The Zener current is the series current minus load current.</desc>
-<rect width="820" height="430" fill="#fff"/>
-<defs><style>.w{stroke:#252b34;stroke-width:3.6;fill:none}.t{font:19px system-ui,sans-serif;fill:#252b34}.b{font:600 22px system-ui,sans-serif;fill:#252b34}</style></defs>
+<rect width="820" height="430" fill="var(--n0ct-base)"/>
+<defs><style>.w{stroke:var(--n0ct-text-primary);stroke-width:3.6;fill:none}.t{font:19px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}</style></defs>
 <text class="b" x="55" y="42">PW Lakshya JEE 2025 · Semiconductor DPP 3 · Q8</text>
 <!-- Supply and series resistor. -->
 <path class="w" d="M120 132V315M120 132H210"/>
@@ -10,10 +10,10 @@
 <path class="w" d="M120 315H690"/>
 <text class="t" x="55" y="225">22 V</text><text class="t" x="230" y="92">Rₛ = 35 Ω</text>
 <!-- Zener branch at middle: diode triangle points up to the cathode bar. -->
-<path class="w" d="M470 132V200"/>
-<path class="w" d="M448 200L492 200L470 240Z"/>
-<path class="w" d="M446 246L458 238L470 246L482 238L494 246"/>
-<path class="w" d="M470 246V315"/>
+<path class="w" d="M470 132V195"/>
+<path class="w" d="M448 200H492M448 192L458 200L448 208M492 192L482 200L492 208"/>
+<path class="w" d="M470 210L448 250L492 250Z"/>
+<path class="w" d="M470 250V315"/>
 <text class="t" x="505" y="220">V<tspan baseline-shift="sub" font-size="13">Z</tspan> = 15 V</text>
 <!-- Load resistor branch. -->
 <path class="w" d="M690 132V175L670 190L710 205L670 220L710 235L670 250L710 265L690 280V315"/>
