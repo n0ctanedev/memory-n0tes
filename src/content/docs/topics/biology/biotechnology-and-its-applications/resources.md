@@ -20,8 +20,8 @@ sidebar:
 
 ## Current GEAC terminology
 
-- [GEAC — official About page](https://geacindia.gov.in/about-geac-india.aspx) — current name: Genetic Engineering Appraisal Committee; functions under the Ministry of Environment, Forest and Climate Change.
-- [Department of Biotechnology — competent authorities under Rules, 1989](https://ibkp.dbt.gov.in/Content/Commitee) — confirms GEAC's current name and role, and notes the 2010 renaming from Genetic Engineering Approval Committee.
+- [GEAC — official About page](https://geacindia.gov.in/functions.aspx) — current name: Genetic Engineering Appraisal Committee; functions under the Ministry of Environment, Forest and Climate Change.
+- [Department of Biotechnology — competent authorities under Rules, 1989](https://www.ibkp.dbt.gov.in/Content/Commitee?AspxAutoDetectCookieSupport=1) — confirms GEAC's current name and role, and notes the 2010 renaming from Genetic Engineering Approval Committee.
 - [PIB / Ministry of Environment, Forest and Climate Change — 25 July 2022](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1844666&lang=2&reg=48) — confirms GEAC clearance is required for environmental release of GM crops.
   
 Older textbook material may expand GEAC as “Genetic Engineering Approval Committee”. The current official name is **Genetic Engineering Appraisal Committee**. The notes distinguish the two rather than silently perpetuating the outdated expansion.
