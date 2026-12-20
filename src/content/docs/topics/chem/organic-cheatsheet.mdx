@@ -29,6 +29,8 @@ tags:
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../components/ThemeSvg.astro';
+import organicReactionBridgeSvg from './organic-reaction-bridge.svg?raw';
 
 # Organic Chemistry — Quick Reference
 
@@ -51,7 +53,7 @@ Use the scope labels carefully:
 | Metallic fluoride (for example, $\ce{AgF}$ or $\ce{SbF3}$) | $\ce{R-Cl/R-Br -> R-F}$ | **Entrance extension — Swarts.** The exact fluoride depends on the method. |
 | $\ce{CuCl/HCl}$ or $\ce{CuBr/HBr}$ | $\ce{ArN2+ -> ArCl/ArBr}$ | **Entrance extension — Sandmeyer:** replacement of diazonium by halogen; $\ce{N2}$ is released. |
 | Aqueous $\ce{KOH}$ / $\ce{NaOH}$ | Haloalkane $	o$ alcohol | **CHSE-core context.** Hydroxide acts mainly as a nucleophile under aqueous substitution conditions. |
-| Alcoholic $\ce{KOH}$, heat | Haloalkane $	o$ alkene | **Entrance extension.** Favours $eta$-elimination (dehydrohalogenation); identify the available $eta$-hydrogen. |
+| Alcoholic $\ce{KOH}$, heat | Haloalkane $	o$ alkene | **Entrance extension.** Favours $\beta$-elimination (dehydrohalogenation); identify the available $\beta$-hydrogen. |
 | $\ce{Na}$, dry ether | Coupling of organic halides | **Entrance extension — Wurtz/Fittig/Wurtz–Fittig:** choose the substrate combination before predicting the product. |
 | $\ce{KCN}$ (alcoholic) | Haloalkane $	o$ nitrile | Carbon-end attack gives $\ce{R-CN}$; this adds one carbon to the chain. Entrance-extension reaction. |
 | $\ce{AgCN}$ | Haloalkane $	o$ isocyanide | Predominantly nitrogen-end attachment gives $\ce{R-NC}$; do not confuse with $\ce{KCN}$. Entrance-extension reaction. |
@@ -79,7 +81,7 @@ The carbon bonded to magnesium behaves as a strongly nucleophilic/basic carbon c
 | Starting material | Reagent / condition | Main product | Selectivity cue |
 |---|---|---|---|
 | $\ce{R-X}$ | $\ce{OH^-}$, aqueous | $\ce{R-OH}$ | **CHSE core:** nucleophilic substitution; substrate and solvent decide the pathway. |
-| $\ce{R-X}$ | Alcoholic $\ce{KOH}$, heat | Alkene | **Entrance extension:** elimination; check $eta$-H and possible alkene regioisomers. |
+| $\ce{R-X}$ | Alcoholic $\ce{KOH}$, heat | Alkene | **Entrance extension:** elimination; check $\beta$-H and possible alkene regioisomers. |
 | $\ce{R-X}$ | $\ce{Mg}$, dry ether | $\ce{R-MgX}$ | **Entrance extension:** Grignard formation; keep dry. |
 | $\ce{2 R-X}$ | $\ce{2 Na}$, dry ether | $\ce{R-R}$ | **Entrance extension:** Wurtz coupling; best suited to symmetrical alkane synthesis. |
 | $\ce{2 Ar-X}$ | $\ce{2 Na}$, dry ether | $\ce{Ar-Ar}$ | **Entrance extension:** Fittig coupling. |
@@ -123,7 +125,7 @@ Halogens on an aromatic ring are **deactivating but ortho/para-directing**:
 
 The same starting functional group can lead to different products depending on the reagent and work-up. This **entrance-extension** map joins C6 halo-compound chemistry to the alcohol chemistry developed in C7; it is not a CHSE Unit VI requirement.
 
-![White-background reaction map linking haloalkanes, Grignard reagents and alcohol products.](./organic-reaction-bridge.svg)
+<ThemeSvg svg={organicReactionBridgeSvg} />
 
 ## 7. Named transformations
 
