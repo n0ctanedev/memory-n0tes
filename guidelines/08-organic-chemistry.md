@@ -51,8 +51,8 @@ C6–C10 remain separate Class XII chapters and must follow the ordinary reposit
 
 ### Current chapter queue — 20 December 2026
 
-- **C6 — Haloalkanes and Haloarenes:** in draft PR [#74](https://github.com/n0ctanedev/memory-n0tes/pull/74). The chapter content and question-bank quotas are drafted; treat it as pending until post-sync `npm run check` and `npm run build` both pass and the PR is reviewed/merged.
-- **Next chapter: C7 — Alcohols, Phenols and Ethers.** Do not start a second Organic chapter in parallel with C6. Continue with C7 after C6 is validated and the maintainer has reviewed/merged PR #74.
+- **C6 — Haloalkanes and Haloarenes:** merged into `main` through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74) on 20 December 2026. Its final post-sync CI run [#50613251448](https://github.com/n0ctanedev/memory-n0tes/actions/runs/50613251448) completed successfully.
+- **Next chapter: C7 — Alcohols, Phenols and Ethers.** C6 is closed and integrated, so C7 is now the active chapter. Keep its chapter work in a focused PR, and update both Chemistry-root Organic reference sheets in that chapter PR.
 - Do not create an announcement or PWA push for C6 or C7 unless the maintainer requests that specific notification.
 
 - C6–C9: CHSE-centred notes; distinct JEE Main, NEET and JEE Advanced session mapping; complete applicable Board/General MCQ/entrance banks; useful Rule Sheet where appropriate.
@@ -120,7 +120,23 @@ For each C6–C9 chapter:
 
 The combined Class XI prerequisite page is not a new source sweep for the Named Reactions Sheet. Retain the already existing Wöhler entry, but do not add further items from the shallow foundation note simply to grow the catalogue.
 
-## 8. Required PR reporting
+## 8. Chemistry-root Organic Cheatsheet — cumulative and cross-chapter
+
+**Path:** `src/content/docs/topics/chem/organic-cheatsheet.mdx`
+
+This is the quick-use reference for high-frequency Organic Chemistry. It must be organised by the type of information a student needs to recall, **not** by chapter. Use stable subject-matter sections such as:
+- Reagents and the transformations they perform (including reagent preparation, work-up and moisture/solvent restrictions).
+- Important reaction families and conversion skeletons.
+- Mechanism-selection cues and stereochemical outcomes.
+- Reaction orders, acidity/basicity, stability, directing effects and other selectivity rules.
+- Diagnostic tests and observations when they are prescribed/useful.
+- Short reaction/conversion maps that connect functional groups.
+
+For each C6–C9 chapter, add only verified high-frequency items from its inspected textbook, official syllabus and relevant question sources to the **existing category**. Do not create a new chapter section or duplicate the full chapter Rule Sheet. Keep each item concise but retain substrate limitations, exact reagent/conditions, product and work-up. Mark CHSE-core and entrance-only scope accurately. Include a source/chapter cue so each reference remains traceable. Grignard is a reagent family and belongs in the reagent/conversion sections; it is not a named reaction.
+
+Use a small number of clear, chemically accurate diagrams where a pathway or comparison is easier to understand visually. All static science assets require an explicit solid white background, dark legible labels, alt text and screen-fit styling. Link this page from the Chemistry sidebar, Chemistry overview and Chemistry syllabus. Update it in the same PR as each Organic chapter; do not bulk-fill future chapters.
+
+## 9. Required PR reporting
 
 For the combined Class XI foundation update, report that it is one shallow note, confirm that there are no video/exam/question-bank pages, and verify the required Callout is immediately below the title.
 
