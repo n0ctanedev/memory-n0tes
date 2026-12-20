@@ -71,8 +71,10 @@ where $a_0$ is the Bohr radius.
 Using $m v_n r_n=nh/(2\pi)$ with $r_n=a_0n^2$:
 
 $
-\boxed{v_n=\frac{e^2}{2\varepsilon_0h}\frac1n
-\approx\frac{2.19\times10^6}{n}\ \mathrm{m\,s^{-1}}}
+\boxed{\begin{aligned}
+v_n&=\frac{e^2}{2\varepsilon_0h}\frac1n\\
+&\approx\frac{2.19\times10^6}{n}\ \mathrm{m\,s^{-1}}
+\end{aligned}}
 $
 
 ### Step 4 — Obtain total energy
@@ -80,15 +82,19 @@ $
 The kinetic energy is
 
 $
-K_n=\frac12mv_n^2
-=\frac{e^2}{8\pi\varepsilon_0r_n}
+\begin{aligned}
+K_n&=\frac12mv_n^2\\
+&=\frac{e^2}{8\pi\varepsilon_0r_n}
+\end{aligned}
 $
 
 The electrostatic potential energy is
 
 $
-U_n=-\frac{e^2}{4\pi\varepsilon_0r_n}
-=-2K_n
+\begin{aligned}
+U_n&=-\frac{e^2}{4\pi\varepsilon_0r_n}\\
+&=-2K_n
+\end{aligned}
 $
 
 Therefore the total energy is
@@ -100,8 +106,10 @@ $
 Substituting $r_n=a_0n^2$ gives
 
 $
-\boxed{E_n=-\frac{me^4}{8\varepsilon_0^2h^2}\frac1{n^2}
-=-\frac{13.6}{n^2}\ \mathrm{eV}}
+\boxed{\begin{aligned}
+E_n&=-\frac{me^4}{8\varepsilon_0^2h^2}\frac1{n^2}\\
+&=-\frac{13.6}{n^2}\ \mathrm{eV}
+\end{aligned}}
 $
 
 **Scope note:** CHSE asks for the hydrogen-atom radius, velocity and energy expressions. The hydrogen line spectrum remains qualitative. The derivation above is included as a reproducible reference; it should not be read as a separate CHSE derivation requirement.
