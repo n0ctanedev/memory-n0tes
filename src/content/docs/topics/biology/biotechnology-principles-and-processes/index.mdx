@@ -1,0 +1,228 @@
+---
+title: "Biotechnology — Principles and Processes"
+description: "Class XII Zoology notes on genetic engineering, recombinant DNA tools, cloning vectors and the complete rDNA workflow."
+topic: biology
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - Biotechnology
+  - Genetic engineering
+  - Recombinant DNA technology
+  - Restriction endonuclease
+  - Palindromic sequence
+  - DNA ligase
+  - Cloning vector
+  - Plasmid
+  - pBR322
+  - PCR
+  - Gel electrophoresis
+  - Bioreactor
+  - Downstream processing
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="biology-biotechnology-principles-processes-revision">
+    <TabItem label="Quick Revision">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/BwoRcg6i_iY" title="Biotechnology Principles and Processes — Quick Revision, Jwalpa Coaching Classes" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>Jwalpa Coaching Classes · Educator not listed · Published: 18 March 2026</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot · 187 min">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/PqzJfOddRWE" title="Biotechnology: Principles and Process One Shot — Class 12 Biology, NCERT Wallah" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>NCERT Wallah · Educator not listed · Published: 3 February 2025</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+## Syllabus checkpoint
+
+**CHSE Odisha Class XII · Unit IX — Biotechnology and its Applications · Zoology chapter.** Prescribed scope: genetic engineering, specifically recombinant DNA (rDNA) technology. NEET UG 2026 Unit 9 includes the same principle/process area. The companion Botany chapter covers applications.
+
+**Weightage:** use the unit-level CHSE allocation as context only. The syllabus does not establish a guaranteed chapter-wise marks split.
+
+## Chapter map
+
+- [1. What biotechnology means](#what-biotechnology-means)
+- [2. Two core principles](#two-core-principles)
+- [3. Tools of recombinant DNA technology](#tools-of-recombinant-dna-technology)
+- [4. Steps in recombinant DNA technology](#steps-in-recombinant-dna-technology)
+- [5. Quick recall](#quick-recall)
+
+## What biotechnology means
+
+**Biotechnology** is the use of living organisms, cells, enzymes or biological systems to develop useful products and processes. Modern biotechnology commonly combines:
+
+1. **Genetic engineering:** deliberate modification of genetic material and transfer of DNA between organisms.
+2. **Bioprocess engineering:** maintenance of sterile, controlled conditions so that cells or enzymes produce a useful product at scale.
+
+Traditional fermentation uses organisms without necessarily modifying their genetic material. Modern biotechnology uses molecular tools to identify, isolate, recombine and express selected genes.
+
+## Two core principles
+
+### 1. Genetic engineering
+
+- A desired gene is identified and isolated from its source.
+- The gene and a suitable vector are cut/joined to form **recombinant DNA**.
+- The recombinant DNA is introduced into a competent host cell.
+- The host replicates the inserted DNA and may express the encoded product.
+
+**Recombinant DNA (rDNA):** DNA molecule formed by joining DNA segments originating from different sources.
+
+**Gene cloning:** production of many identical copies of a selected DNA sequence by placing it in a replicating vector and propagating it in a host.
+
+### 2. Bioprocess engineering
+
+- A genetically modified host is grown in a controlled vessel called a **bioreactor**.
+- Conditions such as temperature, pH, oxygen transfer, nutrient supply and agitation are controlled.
+- The desired product is recovered, purified and formulated. These recovery/purification steps are called **downstream processing**.
+
+## Tools of recombinant DNA technology
+
+### 1. Restriction enzymes — molecular scissors
+
+Restriction endonucleases cut DNA at specific recognition sequences. They are part of the natural defence system of many bacteria against invading DNA.
+
+| Enzyme type | Action |
+|---|---|
+| Exonuclease | Removes nucleotides from the ends of DNA |
+| Endonuclease | Cuts phosphodiester bonds at internal positions |
+| Restriction endonuclease | Recognises a specific DNA sequence and cuts at/near it |
+
+- Type II restriction enzymes are especially useful because they cut DNA at defined recognition sites.
+- Many recognise **palindromic sequences**: the base sequence reads the same in the 5′→3′ direction on both complementary strands.
+- Example: EcoRI recognises 5′-GAATTC-3′ and cuts between G and A on each strand, producing staggered **sticky ends**.
+- Sticky ends with complementary overhangs can pair by hydrogen bonding; DNA ligase seals the sugar-phosphate backbone.
+- Some enzymes produce **blunt ends**, with no overhang.
+
+### 2. DNA ligase — molecular joining enzyme
+
+DNA ligase joins compatible DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone. It seals the nicks after complementary ends have annealed.
+
+### 3. DNA polymerases
+
+DNA polymerases synthesise DNA using a template and primer. They are used in DNA amplification and DNA synthesis steps. **Taq polymerase**, obtained from the thermophilic bacterium *Thermus aquaticus*, is thermostable and remains active through repeated high-temperature PCR cycles.
+
+### 4. Cloning vectors
+
+A **vector** is a DNA molecule that carries a foreign DNA fragment into a host and allows its replication.
+
+| Feature | Why it is needed |
+|---|---|
+| Origin of replication (ori) | Initiates replication; influences copy number |
+| Selectable marker | Identifies transformants / helps distinguish cells |
+| Cloning or restriction site | Allows insertion of the foreign DNA |
+| Small size / suitable host range | Easier manipulation and propagation |
+
+**pBR322** is a commonly taught *E. coli* plasmid vector. It carries antibiotic-resistance markers for ampicillin ($amp^R$) and tetracycline ($tet^R$), an origin of replication and the $rop$ region. Insertion within a marker gene can inactivate that marker, helping identify recombinant cells.
+
+**Insertional inactivation:** insertion of foreign DNA disrupts a marker gene; its function is lost and the recombinant can be distinguished from a non-recombinant.
+
+**Blue–white screening:** insertion into the lacZ reporter region disrupts β-galactosidase activity. With a chromogenic substrate, non-recombinant colonies are typically blue and recombinant colonies white. Colony colour is a screening readout, not proof that every white colony contains the correct insert; further confirmation may be required.
+
+**Other vectors:** bacteriophages, cosmids and engineered Ti plasmids are used for different cloning purposes. The Ti plasmid of *Agrobacterium tumefaciens* is adapted as a plant gene-transfer vector.
+
+### 5. Competent host cells
+
+Host cells must be able to take up foreign DNA. For bacterial transformation, cells may be made competent using divalent cations such as calcium ions, followed by a brief heat-shock step. Other DNA-delivery methods include:
+
+- **Microinjection:** DNA is injected directly into a cell/nucleus.
+- **Biolistics / gene gun:** DNA-coated gold or tungsten microparticles are accelerated into cells.
+- **Agrobacterium-mediated transfer:** modified Ti plasmid delivers DNA into plant cells.
+
+### 6. Other laboratory tools
+
+- **Agarose gel electrophoresis:** separates DNA fragments by size.
+- **Ethidium bromide or another suitable DNA stain:** makes separated DNA bands visible under the appropriate illumination.
+- **PCR:** amplifies a selected DNA sequence in vitro.
+- **Elution:** recovery of a desired DNA fragment from an excised gel band.
+
+## Steps in recombinant DNA technology
+
+### 1. Isolation of genetic material
+
+- Cells are broken open to release DNA.
+- Cell walls may be removed using lysozyme (bacteria), cellulase (plants) or chitinase (fungi), as appropriate.
+- RNA is removed using RNase; proteins are removed using proteases.
+- DNA is separated and precipitated, commonly using chilled ethanol, then collected and dissolved in a suitable buffer.
+
+### 2. Cutting DNA at specific sites
+
+- The isolated DNA and vector are treated with the same suitable restriction enzyme.
+- This produces compatible ends.
+- Restriction digestion is checked using agarose gel electrophoresis.
+
+### 3. Separation and isolation of the desired fragment
+
+- DNA, being negatively charged, migrates towards the positive electrode (anode).
+- Smaller fragments move faster/farther through the agarose matrix than larger fragments.
+- DNA bands are stained and visualised; the required band is cut from the gel.
+- The DNA is recovered from the gel by **elution**.
+
+### 4. Amplification of the gene of interest — PCR
+
+A typical PCR cycle has three repeating stages:
+
+1. **Denaturation:** high temperature separates the two DNA strands.
+2. **Annealing:** cooling allows primers to bind to complementary target sequences.
+3. **Extension:** Taq DNA polymerase extends primers and synthesises new strands.
+
+Repeated cycles amplify the selected region exponentially under ideal conditions. From one double-stranded target molecule, the idealised number of copies after $n$ cycles is $2^n$; actual yield is lower because reactions are not perfectly efficient.
+
+### 5. Ligation into a vector
+
+- The desired DNA fragment and the opened vector are mixed.
+- Complementary ends pair.
+- DNA ligase joins them, producing recombinant DNA.
+
+### 6. Introduction into the host cell
+
+Recombinant DNA is transferred into a suitable host by transformation or another appropriate delivery method. Cells that receive DNA are called **transformants**.
+
+### 7. Selection and multiplication
+
+- Selectable markers help identify cells that received the vector.
+- Insertional inactivation / blue–white screening can distinguish recombinants from non-recombinants.
+- A selected recombinant cell is multiplied; the vector and inserted DNA are replicated.
+- If the inserted gene is expressed, the host may produce the encoded protein.
+
+### 8. Expression at scale and product recovery
+
+- Selected host cells are grown in large quantities in a bioreactor.
+- Growth conditions are monitored and controlled.
+- The product is separated from cells or culture medium, purified and formulated through downstream processing.
+- Product quality, activity and safety are checked before use.
+
+## Bioreactors
+
+A **bioreactor** is a vessel that provides controlled conditions for large-scale growth of cells or microorganisms and production of a biological product.
+
+A common design is the **stirred-tank bioreactor**. Its parts may include:
+- Agitator/stirrer: mixes culture and improves uniformity.
+- Sparger: introduces sterile air for aerobic culture.
+- Baffles: reduce vortex formation and improve mixing.
+- Foam breaker: controls excessive foam.
+- Sensors and control systems: monitor pH, temperature, dissolved oxygen and other conditions.
+- Inlet/outlet ports: provide controlled addition and removal of materials.
+
+## Quick recall
+
+| Term | Recall point |
+|---|---|
+| rDNA | DNA joined from different sources |
+| Restriction endonuclease | Recognises and cuts a specific DNA sequence |
+| Palindrome | Same 5′→3′ reading on both complementary strands |
+| Sticky ends | Single-stranded complementary overhangs |
+| DNA ligase | Seals the DNA backbone |
+| ori | Starting point for vector replication |
+| Selectable marker | Helps identify transformants |
+| PCR | In-vitro amplification of a selected DNA sequence |
+| Taq polymerase | Thermostable DNA polymerase |
+| Elution | Recovery of DNA from an agarose gel |
+| Bioreactor | Controlled large-scale biological production |
+| Downstream processing | Product recovery, purification and formulation |

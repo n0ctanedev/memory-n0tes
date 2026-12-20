@@ -90,11 +90,11 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 /** @type {Array<[string, string]>} */
 const maths = [["relations-and-functions","Relations and Functions"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
 /** @type {Array<[string, string]>} */
-const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["semiconductor-electronics","Semiconductor Electronics"]];
+const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["atoms-and-nuclei","Atoms and Nuclei"], ["semiconductor-electronics","Semiconductor Electronics"]];
 /** @type {Array<[string, string]>} */
 const chemistry = [["organic-basics","Organic Foundations"],["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
 /** @type {Array<[string, string]>} */
-const biology = [["human-reproduction","Human Reproduction"],["evolution","Evolution"],["molecular-basis-of-inheritance","Molecular Basis of Inheritance"]];
+const biology = [["human-reproduction","Human Reproduction"],["evolution","Evolution"],["molecular-basis-of-inheritance","Molecular Basis of Inheritance"],["biotechnology-principles-and-processes","Biotechnology — Principles and Processes"],["biotechnology-and-its-applications","Biotechnology and its Applications"]];
 
 /** @satisfies {import('@n0ctanedev/starlight-n0ct').N0ctConfig} */
 const config = {
