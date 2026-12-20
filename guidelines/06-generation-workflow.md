@@ -64,7 +64,7 @@ Build a source plan before drafting:
 - Applicable CHSE syllabus and official examination notices for board content.
 - Elements for Mathematics notes; NCERT for PCB notes.
 - Current NTA/JEE Advanced syllabus and official paper/key sources for entrance content.
-- Four distinct revision-video slots: required complete-chapter rapid recap under 30 minutes; required full chapter one-shot with a duration appropriate to chapter size and no fixed upper limit; optional focused 15–20-minute micro-revision; optional 120–150-minute extended one-shot. Follow the whitelist, maintainer-supplied override and metadata-verification rules in 05-revision-videos.md. Do not count one video twice or relax fixed-duration slots.
+- Search for distinct Quick Revision and Chapter One-Shot candidates, plus optional Focused Revision and Extended Chapter One-Shot resources. Add relevant public candidates as soon as found; do not wait for full metadata validation. Prefer the sources and runtimes in 05-revision-videos.md, but do not treat them as hard gates. Private/deleted/unavailable YouTube videos are prohibited. Record only metadata actually found.
 - Actual graph/diagram-based PYQs, official paper images and reusable visual assets.
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures, their source identity, original visual information and attribution metadata.
@@ -74,7 +74,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 ## 3. Write chapter notes
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
-- Place the revision-video tabs at the top. The required rapid recap (<30 min) and full chapter one-shot are separate resources; the one-shot duration should fit the chapter and has no fixed upper limit. Optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show actual runtimes only when verified; omit unknown durations. Record genuinely missing required videos without placeholder players.
+- Place revision-video tabs at the top except for the Organic Foundations single-page exception, which has no videos. Add the best relevant public candidate found for each available slot without waiting for complete metadata validation. Keep Quick Revision, Chapter One-Shot, Focused Revision and Extended Chapter One-Shot distinct. Runtime bands are preferences, not blockers; show a runtime only when supported and use not listed for unknown credits. Never embed a video explicitly marked private, deleted or unavailable.
 - Curate notes from the correct subject source and the chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required N0ctane `Callout` warning component.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
@@ -132,7 +132,7 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 ## 9. Final audit, navigation registration and PR
 
-Check source alignment, syllabus coverage, revision videos, question wording, PYQ identity, answers, calculations, diagrams, labels, links and KaTeX. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Run repository checks/build and prepare a focused PR.
+Check source alignment, syllabus coverage, video IDs for confirmed private/deleted/unavailable status, question wording, PYQ identity, answers, calculations, white-background scientific images, labels, links and KaTeX. Do not hold a video candidate for a full metadata-verification pass; keep unknown details unclaimed. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Run repository checks/build and prepare a focused PR.
 
 - For every completed chapter, verify that its subject registry entry exists in `n0ct.config.mjs`, its DocCard appears in the subject-root `index.mdx`, and its overview link appears in the subject `syllabus.md` where applicable. Verify every generated sidebar link resolves and optional entries correspond to real files.
 - If the requested deliverable remains partial or has unresolved required content/validation gaps, keep it unlisted and report the exact outstanding items. Do not add placeholder entries.
