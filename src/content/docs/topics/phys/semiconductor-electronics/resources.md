@@ -13,6 +13,7 @@ tags:
   - Diode
   - Rectifier
   - JEE Main
+  - JEE Advanced
   - NEET
 ---
 
@@ -26,7 +27,7 @@ tags:
 
 - **NTA / NMC — NEET UG 2026 syllabus, Unit 19: Electronic Devices.** [NEET UG official documents](https://neet.nta.nic.in/documents/). The current unit lists diode forward/reverse I–V characteristics and rectification; LED, photodiode and solar-cell characteristics; Zener diode as voltage regulator; and OR, AND, NOT, NAND and NOR gates.
 
-- **JEE Advanced 2026 syllabus and 2027 publication status.** The [official 2026 brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) does not list Semiconductor Electronics / Electronic Devices. The [JEE Advanced 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) displayed “Coming soon” when checked on 20 December 2026. Therefore no Advanced question-bank page is included; do not infer 2027 coverage from JEE Main.
+- **JEE Advanced 2026 syllabus and 2027 publication status.** The [official 2026 brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) does not list Semiconductor Electronics / Electronic Devices. The [JEE Advanced 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) displayed “Coming soon” when checked on 20 December 2026. The added Advanced page is therefore explicitly **historical IIT-JEE practice only**, not a claim of current syllabus coverage.
 
 ## Textbook basis
 
