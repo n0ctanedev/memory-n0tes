@@ -1,7 +1,7 @@
 # Memory N0tes — Organic Chemistry Long-Term Plan
 
 > **Status:** Maintainer-approved working plan  
-> **Last updated:** 19 December 2026  
+> **Last updated:** 20 December 2026  
 > **Scope:** One compact Class XI prerequisite note plus five Class XII Chemistry chapters  
 > **Companion rules:** \`guidelines/08-organic-chemistry.md\`  
 > **Source of truth:** This document governs the Organic Chemistry workstream. Update it whenever the maintainer changes the scope or an official Class XII syllabus changes.
@@ -16,7 +16,7 @@ The workstream has three responsibilities:
 
 1. **Prepare:** one compact Class XI prerequisite note, limited to the foundations genuinely needed for C6–C10.
 2. **Teach and practise:** five complete Class XII chapters with CHSE-centred notes and their applicable Board/JEE/NEET question banks.
-3. **Connect and revise:** chapter-local Rule Sheets where useful, plus one Chemistry-root Named Reactions Sheet maintained incrementally and without loss of source detail.
+3. **Connect and revise:** chapter-local Rule Sheets where useful, plus two Chemistry-root references: a lossless Named Reactions Sheet and a cumulative Organic Cheatsheet arranged by concept rather than chapter.
 
 ## 2. Approved structure and scope
 
@@ -57,6 +57,15 @@ A N0ctane Callout immediately below the page title must state that this is a sha
 | C10 | Biomolecules | 7 | 12 |
 
 C6–C9 account for 26/70 CHSE Chemistry theory marks. Including Biomolecules, the five Class XII chapters in this workstream account for 33/70 marks. These are the official allocations in the current project source register, not estimates.
+
+### 2.4 Chemistry-root Organic reference sheets
+
+The Chemistry subject root maintains two shared, incrementally updated revision pages:
+
+- `src/content/docs/topics/chem/organic-cheatsheet.mdx` — a cumulative cross-chapter cheatsheet organised by concept (reagents, transformations, mechanisms, orders/selectivity, tests and conversion maps), never by chapter. It receives researched contributions from C6–C9 as each chapter is completed. A Grignard reagent is recorded here as a reagent/conversion tool, not as a named reaction.
+- `src/content/docs/topics/chem/named-reactions.mdx` — the source-checked named organic transformation catalogue, using the fields Name, Reaction skeleton/example and Word definition. It is grouped by source module and updated without losing earlier entries.
+
+Both pages are linked from the Chemistry sidebar, subject overview and subject syllabus. They are reference aids, not additional CHSE chapters or extra syllabus scope. Update them in the same PR as the chapter that contributes the new material; do not pre-fill future chapters.
 
 Class XI foundations are not additional chapters in this table and must never be assigned Class XII marks.
 
@@ -158,7 +167,7 @@ Each chapter has its own folder and focused PR. Usual pages:
 - \`rule-sheet.md\` when it materially helps revision.
 - \`resources.md\` and \`assets/\` as needed.
 
-Do not create formula sheets or derivations merely to fill a folder. Chapter rule sheets should focus on actual useful reaction/reference tables: reagents, conditions, named transformations, tests, exceptions, directing effects and conversion relationships.
+Do not create formula sheets or derivations merely to fill a folder. Chapter Rule Sheets should focus on local revision needs. The two Chemistry-root Organic references handle cross-chapter accumulation so that reagent/order knowledge is not fragmented into chapter-wise duplicates.
 
 ### 5.3 Biomolecules
 
