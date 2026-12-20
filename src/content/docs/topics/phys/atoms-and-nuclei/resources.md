@@ -35,32 +35,39 @@ sidebar:
 
 ### Board written practice
 
-- **Q01–Q10:** CHSE Question Bank, Atoms section (PDF page 20 / printed page 20): atomic models, Rutherford observations, Bohr quantisation and hydrogen energy-level relationships.
-- **Q11–Q18:** CHSE Question Bank, Atoms section and P12/P13 definitions: radius/closest approach, nuclear size and composition, isotopes/isobars/isotones.
-- **Q19–Q30:** CHSE Question Bank, Nuclei section (PDF pages 21–23 / printed pages 21–23): nuclear radius, binding-energy-per-nucleon trend, mass defect, binding energy and nuclear forces.
-- **Q31–Q35:** CHSE syllabus P13 and CHSE Question Bank nuclear reaction items: fission, fusion, reaction-energy reasoning and interpretation of the binding-energy curve.
-- Board questions are labelled **Practice**. No question is represented as an annual CHSE PYQ without an independently checked annual paper and locator.
+- **Q01–Q18:** authored written practice aligned with CHSE P12: alpha-particle scattering, Rutherford's model, Bohr's postulates and orbit expressions, and the qualitative hydrogen spectrum.
+- **Q19–Q36:** authored written practice aligned with CHSE P13: nuclear notation and size, nuclear force, mass defect, binding energy, the binding-energy curve, fission and fusion.
+- The CHSE Question Bank was used as the topic-and-style reference: Atoms section (PDF p. 20) and Nuclei section (PDF pp. 21–23), alongside the official P12/P13 syllabus. [Official CHSE Physics Question Bank](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf).
+- The 36 answers are chapter-specific practice questions written for this site. They are not verbatim copies and are **not claimed to be annual CHSE PYQs**. The labels 2/3/5 marks describe answer depth only.
 
-### JEE Main
+### General MCQ
 
-- Third-party paper records are identified item by item with year, date/shift and question number, and are **not labelled official-paper-verified** unless checked against the official paper.
-- The bank filters out older radioactive-decay questions because radioactive decay is not listed in JEE Main 2027 Unit 18.
-- Publisher/government practice is labelled separately from PYQs. Original practice is explicitly marked and does not claim past-paper provenance.
-- Sources used for cross-check/discovery: [Padhai Karlo Atoms and Nuclei JEE Main archive (2019–2026)](https://www.padhaikarlo.com/jee-main-pyq/physics/atoms-and-nuclei/), [PracBee JEE Main question record — 24 January 2025, Morning Shift](https://hive.pracbee.com/jee-main/questions/2025/physics/atoms-and-nuclei/m6ulvj2v), and the Delhi Directorate of Education 2026–27 support material linked above.
+- 30 original single-best-answer concept checks, with explanations.
+- Not presented as Board or entrance PYQs.
 
-### JEE Advanced
+### JEE Main 2027
 
-- **Official-paper-verified:** JEE Advanced 2026 Paper 2, Q2 — radioactive nuclide produced at a constant rate, with decay energy converted to heat; official final answer A.
-- Advanced 2026 scope only: decay law, decay constant, alpha/beta/gamma, half-life, mean life and hydrogen-like atom extensions.
-- Published practice items are labelled with the Delhi Directorate of Education support-material page/question locator. Original Advanced items are clearly labelled as original practice.
-- The 2027 Advanced syllabus was not published at the audit date; do not use this bank as a claim about the 2027 syllabus.
+- **Third-party paper records (8):** JEE Main 2026, 4 April Shift 2 Q43 (Rutherford scattering), 4 April Shift 1 Q29 (binding-energy change), 2 April Shift 2 Q44 (Bi-209 binding energy), 2 April Shift 1 Q44 (Bohr angular momentum/energy), 6 April Shift 1 Q44 (Balmer photon momentum), 6 April evening Q41 (deuterium fusion), and JEE Main 2023, 13 April Shift 2 Q48 (binding-energy plateau/nuclear force) and 10 April Shift 2 Q56 (series-limit wavelength). Each question carries its own source locator. These are labelled **not official-paper-verified** because the original NTA paper was not independently matched for every one.
+- **Published sample practice (4):** Directorate of Education, Delhi, Class XII Physics Support Material 2026–27, Chapter 12–13, MCQ 2, 4, 5 and 6 (PDF p. 180). [Official support-material PDF](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Physics.pdf#page=180). These are not JEE PYQs.
+- **Original practice (8):** separately labelled original; not PYQs.
+- Radioactive-decay questions from older archives were filtered out because radioactive decay is not listed in JEE Main 2027 Unit 18.
 
-### NEET UG
+### JEE Advanced — 2026 syllabus reference only
 
-- Third-party NEET paper records are identified by exam year, date/code and question number and are **not labelled official-paper-verified** without the original NTA/NTA-hosted paper.
-- Older half-life/radioactivity questions are excluded from the current NEET UG 2026 bank because that topic is not listed in Unit 18.
-- Published practice is labelled separately from PYQs; original questions are marked as original practice.
-- Discovery/cross-check pools: [NEET Arc Atoms and Nuclei PYQ archive](https://examarc.in/neet/blog/neet-atoms-and-nuclei-pyqs-with-solutions) and [MyBubbleSheet Atoms and Nuclei archive](https://neet.mybubblesheet.com/neet-pyq/atoms-and-nuclei). The visible archive includes NEET 2025 Code 45 Q30, NEET 2026 re-exam Code 50 Q7 and NEET 2024 Code R3 Q24. Only topics within the current NEET syllabus are selected.
+- **Official-paper-verified PYQs (2):**
+  - JEE Advanced 2026, Paper 2, Physics Q2: a nuclide produced at a constant rate and decaying while its emitted energy heats a liquid. The stem and final answer A were checked against the official paper and final solutions. [Official 2026 paper](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) · [Official final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf#page=10).
+  - JEE Advanced 2023, Paper 2, Physics Q11: a He⁺ transition between specified Bohr-orbit radii. Checked against the official paper, p. 27. [Official 2023 Paper 2](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page=27).
+- **Published sample practice (5):** Directorate of Education, Delhi, Class XII Physics Support Material 2026–27, Chapter 12–13, MCQ 1, 2, 4, 5 and 6 (PDF p. 180). [Official support-material PDF](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Physics.pdf#page=180). These are published practice items, not Advanced PYQs.
+- **Original Advanced-level practice (16):** multi-step items labelled not PYQs; the decay and hydrogen-like-ion questions sit only in the Advanced section.
+- The official [JEE Advanced 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still stated “Coming soon” on **20 December 2026**. Do not treat the 2026 reference bank as a confirmed 2027 syllabus bank.
+- The 2026-reference extension covers radioactive decay, decay constant, alpha/beta/gamma radiation, half-life, mean life, nuclear binding and hydrogen-like atoms.
+
+### NEET UG 2026
+
+- **Third-party paper records (7):** NEET 2024 Code R3 Q24 (Balmer transition/wavelength matching), NEET 2022 Q35 (hydrogen excited-state energy ratio), NEET 2021 Q29 (fission/binding-energy gain), NEET 2020 Code B Q18 (validity of Bohr's model), NEET 2017 Code W Q110 (Balmer/Lyman series-limit ratio), and NEET 2016 Q11/Q12 (Rutherford closest-approach scaling and Balmer-series limit). Individual links and locators appear in each quiz. They are **not labelled official-paper-verified** because the original NTA paper was not independently matched for every item.
+- **Published sample practice (5):** Directorate of Education, Delhi, Class XII Physics Support Material 2026–27, Chapter 12–13, MCQ 1, 2, 4, 5 and 6 (PDF p. 180). These are published practice, not NEET PYQs.
+- **Original practice (8):** labelled not PYQs and restricted to current Unit 18 concepts.
+- NEET 2025 Code 45 Q30 on Bohr quantisation under a constant central force was excluded from the current-syllabus bank because it is not the hydrogen atom specified by the NEET UG 2026 unit. Radioactive-decay/alpha-decay questions in older papers and the 2026 re-exam archive were also excluded because radioactive decay is not listed in current Unit 18.
 
 ## Revision video provenance
 
