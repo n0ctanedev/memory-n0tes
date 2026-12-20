@@ -127,7 +127,7 @@ NEET Biology includes Botany and Zoology content. Preserve the source's section 
 
 ## Revision-video sources
 
-Use Hindi/Hinglish revision videos only. Select exclusively from the strict channel/teacher whitelist and subject-specific preference order in 05-revision-videos.md. Check the preferred source first; verify channel ownership, educator/roster status, actual runtime, chapter coverage and public accessibility. If a mandatory slot has no compliant candidate, record it as not yet sourced in the overview and resources page. Never widen the whitelist or runtime bands to fill a slot.
+Use Hindi/Hinglish revision videos as the default. For ordinary discovery, select from the strict channel/teacher whitelist and subject-specific preference order in 05-revision-videos.md. A direct video link explicitly supplied by the maintainer for a named chapter may be embedded as a one-off, chapter-specific override; do not treat it as a general whitelist change. Verify chapter relevance and public accessibility where possible, and never invent channel, educator, publication-date or runtime metadata. Fixed duration bands apply only to slots that explicitly define them; a full-chapter one-shot has no fixed upper runtime limit and should be long enough for the chapter scope. If a required resource is genuinely unavailable, record that gap without adding a placeholder.
 
 ## Reference records
 
