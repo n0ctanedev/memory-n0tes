@@ -61,7 +61,7 @@ Boards Questions are **written-response board-exam practice**, not MCQ banks. Pr
 
 ### Coverage and question quality
 
-- Include at least **30 distinct questions** covering the full applicable CHSE chapter syllabus.
+- Target **30 distinct questions** covering the full applicable CHSE chapter syllabus. This is not permission to invent or pad; report the source-backed shortfall if no suitable published material or genuine high-quality original question remains.
 - Cover every examinable subtopic, core skill and meaningful written-response form. Do not let one popular subtopic consume the entire bank.
 - Include verified CHSE Odisha PYQs wherever identifiable papers are available, then add source-grounded CHSE-pattern probable/practice questions where the subject rules permit them.
 - For non-Mathematics Board banks, probable questions must be grounded in an actual textbook exercise, official workbook, CHSE-style test paper or reputable Odisha/CHSE practice book. Do not label a self-invented problem as a sourced probable.
@@ -81,7 +81,7 @@ Boards Questions are **written-response board-exam practice**, not MCQ banks. Pr
 
 Keep the existing native Starlight Quiz format. Do not create a second quiz interface.
 
-- Include at least **25 distinct MCQs** with a keyed answer and a useful explanation in every item.
+- Target **25 distinct MCQs** with a keyed answer and a useful explanation in every item; do not add easy questions merely to meet the count.
 - Group questions into concise sections that collectively cover the full chapter.
 - Increase complexity progressively: foundational recall and direct application → relationships/conditions → multi-step applications → challenging synthesis.
 - Include variety in the reasoning and distractors: conceptual, algebraic, graphical, numerical, condition/domain and application-based items where the syllabus permits.
