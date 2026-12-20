@@ -37,7 +37,7 @@ async function walk(directory) {
   for (const entry of entries) {
     const fullPath = path.join(directory, entry.name);
     if (entry.isDirectory()) files.push(...await walk(fullPath));
-    else if (/\\.(?:md|mdx)$/i.test(entry.name)) files.push(fullPath);
+    else if (/\.(?:md|mdx)$/i.test(entry.name)) files.push(fullPath);
   }
   return files.sort();
 }
@@ -47,14 +47,14 @@ const diagrams = [];
 
 for (const sourcePath of pages) {
   const source = await readFile(sourcePath, 'utf8');
-  const lines = source.split(/\\r?\\n/);
+  const lines = source.split(/\r?\n/);
   let heading = 'Unlabelled diagram';
 
   for (let lineIndex = 0; lineIndex < lines.length; lineIndex += 1) {
-    const currentHeading = lines[lineIndex].match(/^#{1,6}\\s+(.+)$/);
+    const currentHeading = lines[lineIndex].match(/^#{1,6}\s+(.+)$/);
     if (currentHeading) heading = currentHeading[1].trim();
 
-    const fence = lines[lineIndex].match(/^\\s*(`{3,}|~{3,})\\s*mermaid\\s*$/i);
+    const fence = lines[lineIndex].match(/^\s*(`{3,}|~{3,})\s*mermaid\s*$/i);
     if (!fence) continue;
 
     const marker = fence[1];
@@ -74,7 +74,7 @@ for (const sourcePath of pages) {
       throw new Error(`Unclosed Mermaid fence in ${sourcePath} at line ${startLine} (heading: ${heading}).`);
     }
 
-    const text = definition.join('\\n').trim();
+    const text = definition.join('\n').trim();
     if (!text) {
       throw new Error(`Empty Mermaid diagram in ${sourcePath} at line ${startLine} (heading: ${heading}).`);
     }
@@ -98,10 +98,10 @@ for (const [index, diagram] of diagrams.entries()) {
     if (typeof rendered.svg !== 'string' || !rendered.svg.includes('<svg')) {
       throw new Error('Mermaid did not return a rendered SVG.');
     }
-    process.stdout.write(`✓ ${label} (${parsed.diagramType})\\n`);
+    process.stdout.write(`✓ ${label} (${parsed.diagramType})\n`);
   } catch (error) {
     throw new Error(`Mermaid validation failed for ${label}: ${error?.message ?? error}`, { cause: error });
   }
 }
 
-process.stdout.write(`Validated ${diagrams.length} Mermaid diagrams across ${pages.length} Biology pages.\\n`);
+process.stdout.write(`Validated ${diagrams.length} Mermaid diagrams across ${pages.length} Biology pages.\n`);
