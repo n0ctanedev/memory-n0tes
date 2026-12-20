@@ -64,7 +64,7 @@ Build a source plan before drafting:
 - Applicable CHSE syllabus and official examination notices for board content.
 - Elements for Mathematics notes; NCERT for PCB notes.
 - Current NTA/JEE Advanced syllabus and official paper/key sources for entrance content.
-- Search for distinct Quick Revision and Chapter One-Shot candidates, plus optional Focused Revision and Extended Chapter One-Shot resources. Add relevant public candidates as soon as found; do not wait for full metadata validation. Prefer the sources and runtimes in 05-revision-videos.md, but do not treat them as hard gates. Private/deleted/unavailable YouTube videos are prohibited. Record only metadata actually found.
+- Search PW official channels first for each Quick Revision and Chapter One-Shot slot, then the official Next Toppers - 12th Science channel only if no suitable PW candidate exists for that slot. These are the only permitted channel families. Spoken instruction must be Hindi; English technical terms are acceptable, but English-medium narration and other channels are prohibited. Verify both channel family and Hindi-language evidence before embedding. Add eligible public candidates without waiting for complete runtime/educator/date metadata. Private/deleted/unavailable YouTube videos are prohibited. Record only metadata actually found.
 - Actual graph/diagram-based PYQs, official paper images and reusable visual assets.
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures, their source identity, original visual information and attribution metadata.
@@ -74,7 +74,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 ## 3. Write chapter notes
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
-- Place revision-video tabs at the top except for the Organic Foundations single-page exception, which has no videos. Add the best relevant public candidate found for each available slot without waiting for complete metadata validation. Keep Quick Revision, Chapter One-Shot, Focused Revision and Extended Chapter One-Shot distinct. Runtime bands are preferences, not blockers; show a runtime only when supported and use not listed for unknown credits. Never embed a video explicitly marked private, deleted or unavailable.
+- Place revision-video tabs at the top except for the Organic Foundations single-page exception, which has no videos. Follow the mandatory PW-first, Next Toppers-second, Hindi-only and no-other-channel rules in 05-revision-videos.md for every slot. Keep Quick Revision, Chapter One-Shot, Focused Revision and Extended Chapter One-Shot distinct. Runtime bands are preferences, not blockers; show a runtime only when supported and use not listed for unknown credits. Never embed a video explicitly marked private, deleted or unavailable. Leave a slot unfilled when neither permitted source has an eligible Hindi candidate; document the gap rather than substituting another channel.
 - Curate notes from the correct subject source and the chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required N0ctane `Callout` warning component.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
@@ -132,13 +132,20 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 ## 9. Final audit, navigation registration and PR
 
-Check source alignment, syllabus coverage, video IDs for confirmed private/deleted/unavailable status, question wording, PYQ identity, answers, calculations, white-background scientific images, labels, links and KaTeX. Do not hold a video candidate for a full metadata-verification pass; keep unknown details unclaimed. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Run repository checks/build and prepare a focused PR.
+Check source alignment, syllabus coverage, every embedded video's permitted channel and Hindi language, video IDs for confirmed private/deleted/unavailable status, question wording, PYQ identity, answers, calculations, white-background scientific images, labels, links and KaTeX. Do not hold an eligible video candidate for missing runtime/educator/date metadata; keep unknown details unclaimed. Confirm the Board, General-MCQ and per-exam 20-question minima mechanically; audit entrance banks for provenance, difficulty, syllabus coverage and mandatory visual-source review. Re-parse and re-render every Biology Mermaid diagram, then inspect each rendered diagram for scientific correctness, readable labels, directionality and responsive fit. Run repository checks/build and prepare a focused PR.
 
 - For every completed chapter, verify that its subject registry entry exists in `n0ct.config.mjs`, its DocCard appears in the subject-root `index.mdx`, and its overview link appears in the subject `syllabus.md` where applicable. Verify every generated sidebar link resolves and optional entries correspond to real files.
 - If the requested deliverable remains partial or has unresolved required content/validation gaps, keep it unlisted and report the exact outstanding items. Do not add placeholder entries.
 - Do not create chapter announcements or PWA Chapter Updates as part of this final audit. Do not audit, edit, expire or remove existing announcement entries as a side effect of chapter work. Notification work requires a separate explicit maintainer request under [Announcements and PWA notifications](07-validation-and-release.md#announcements-and-pwa-notifications).
 - Keep blog posts in the Blog channel; do not use the chapter-announcement list for unrelated news.
 - Report question counts, source coverage, outstanding gaps and actual check results. Never merge unless the maintainer explicitly asks.
+
+### Mermaid diagram re-verification — mandatory
+
+- Whenever Biology content is generated or refactored, recheck every Mermaid block in every Biology `.md`/`.mdx` page, not only the diagram that triggered the change.
+- Run `npm run check:mermaid`. This must parse and render every discovered Mermaid block in real Chromium at desktop (1440 px) and mobile (390 px) widths; a syntax parse alone is not sufficient when rendering can fail. CI installs Playwright and Chromium for this check. The validator rejects missing SVG geometry, empty text-label bounds and horizontal overflow.
+- Inspect the resulting site/build output for every changed diagram. Check labels, arrows, branches, loops, sequence direction, biological terminology and the claim represented by each relationship against NCERT and the applicable CHSE syllabus.
+- Fix malformed fences, parser/render errors, clipped labels, unreadable nodes and scientifically incorrect relationships. Report the number of diagrams checked and any remaining blockers.
 
 ## 7. Presentation and visual preflight — mandatory
 

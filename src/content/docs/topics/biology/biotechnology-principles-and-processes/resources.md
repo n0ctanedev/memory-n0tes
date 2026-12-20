@@ -20,11 +20,14 @@ sidebar:
 
 ## Revision-video source record
 
-| Slot | Candidate | Available listing details |
-|---|---|---|
-| Quick Revision | [Biotechnology Principles and Processes — Quick Revision](https://www.youtube.com/watch?v=BwoRcg6i_iY) | Jwalpa Coaching Classes; published 18 March 2026. Public YouTube search listing; educator and runtime not listed. |
-| Chapter One-Shot | [Biotechnology: Principles and Process One Shot](https://www.youtube.com/watch?v=PqzJfOddRWE) | NCERT Wallah (verified channel); published 3 February 2025; listed runtime 3:07:30. Coverage listing includes genetic engineering, recombinant DNA construction, restriction enzymes, gel electrophoresis, PCR, vectors, transformation, bioreactors and downstream processing. |
+Both required slots use Hindi-medium PW channels. The quick revision is a line-by-line recap; the one-shot is a dedicated full-chapter Hindi lecture.
 
+| Slot | Embedded candidate | Channel and language | Public metadata |
+|---|---|---|---|
+| Quick Revision | [Biotechnology: Principles and Processes — NCERT Line by Line](https://www.youtube.com/watch?v=oBaOpFT3EDE) | PW Vidyapeeth हिंदी माध्यम; Hindi-medium line-by-line revision | Educator not listed; 1 February 2026; 51:37 (52 min) listed |
+| Chapter One-Shot | [Biotechnology: Principles and Processes in One Shot — जैव प्रौद्योगिकी](https://www.youtube.com/watch?v=RIfWQHCFTTM) | NEET Wallah हिन्दी माध्यम (Physics Wallah); Hindi-medium lesson | Educator and publication date not listed; 2:43:02 (163 min) listed |
+
+No non-PW channel is embedded. The one-shot is an entrance-oriented lesson; keep the CHSE boundary in the notes as the authority for Board scope.
 ## Biology figures and process assets
 
 - The diagrams page uses original Mermaid flowcharts and text schematics for sequences and mechanisms. No static external scientific image is embedded; therefore no raster/SVG background or source-licence dependency is introduced.

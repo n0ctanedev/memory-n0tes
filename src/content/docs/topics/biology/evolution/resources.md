@@ -128,36 +128,14 @@ The diagrams were selected as established educational illustrations rather than 
 
 ## Hindi revision-video audit
 
-Both required video slots now have a usable candidate embedded in the overview. These are added at the maintainer's direction without waiting for a separate content-verification pass.
+Both required video slots now use PW-owned channels. The NCERT Wallah mind-map provides the quick chapter recap; the Hindi-medium NEET Wallah lecture provides a complete one-shot.
 
-| Slot | Selected video | Runtime note |
-|---|---|---|
-| Quick Revision | [Evolution - Class 12 Rapid Revision](https://www.youtube.com/watch?v=y0sM7NF7-nA) | Public Next Toppers listing; actual runtime not listed in the available metadata. |
-| Chapter One-Shot | [Evolution in 61 Minutes — NCERT Wallah](https://www.youtube.com/watch?v=E8T_8RN1jvo) | **1:01:16** (61 min rounded), as listed by a video catalogue. |
+| Slot | Embedded candidate | Channel and language | Public metadata |
+|---|---|---|---|
+| Quick Revision | [Evolution in 61 Minutes — Mind Map Series](https://www.youtube.com/watch?v=E8T_8RN1jvo) | NCERT Wallah (Physics Wallah); Hindi classroom explanation with English Biology terms | Educator not listed; 27 December 2024; 1:01:16 listed |
+| Chapter One-Shot | [Evolution in One Shot — विकास](https://www.youtube.com/watch?v=TAMt4sY9bhA) | NEET Wallah हिन्दी माध्यम (Physics Wallah); Hindi-medium lesson | Educator not listed; published 24 April 2024; 3:07:03 (187 min) listed |
 
-### Quick Revision — Next Toppers
-
-- **Title:** Evolution - Class 12 RAPID REVISION | 12th Biology Chapter-5 One Shot
-- **Video:** https://www.youtube.com/watch?v=y0sM7NF7-nA
-- **Channel:** Next Toppers - 12th Science (verified channel in the public YouTube result).
-- **Educator:** Apeksha Ma'am.
-- **Published:** 19 December 2026.
-- **Runtime shown:** Not listed in the available public video metadata.
-- **Advertised coverage:** Darwin's natural selection, genetic drift, speciation, Hardy–Weinberg, human evolution and chapter questions.
-- **Scope note:** the description is CBSE/NCERT-oriented. Use the chapter notes and CHSE syllabus checkpoint for the Odisha Board scope.
-
-### Chapter One-Shot — NCERT Wallah
-
-- **Title:** Evolution in 61 Minutes | Class 12th Zoology | Mind Map Series.
-- **Video:** https://www.youtube.com/watch?v=E8T_8RN1jvo
-- **Channel:** NCERT Wallah (verified channel connected to the Physics Wallah network).
-- **Educator:** not listed in the video metadata.
-- **Published:** 27 December 2024.
-- **Runtime:** 1:01:16 (61 min rounded), listed by an external video catalogue.
-- **Advertised coverage:** origin of life, evolutionary evidence, theories of evolution, adaptive radiation, Hardy–Weinberg principle and human evolution.
-- **Scope note:** NCERT/CBSE-oriented. The CHSE syllabus checkpoint remains the authority for Board coverage; the lesson is added as a revision aid rather than a replacement for the notes.
-
-Optional focused micro-revision (15–20 minutes) and extended one-shot (120–150 minutes) are not currently embedded. They are optional and remain unfilled.
+The mind-map is a quick-revision aid rather than an exhaustive course. The NEET Hindi-medium lesson is entrance-oriented; use the CHSE syllabus checkpoint to keep Board preparation within Odisha's prescribed scope. No non-PW channel is embedded.
 
 ## Final content audit
 
