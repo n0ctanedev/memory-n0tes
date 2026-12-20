@@ -13,7 +13,7 @@ sidebar:
 
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE Main 2027 | NEET UG 2026 |
 |---|---|---|---|
-| Relations and Functions | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
+| [Relations and Functions](/topics/maths/relations-and-functions/) | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
 | Matrices | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
