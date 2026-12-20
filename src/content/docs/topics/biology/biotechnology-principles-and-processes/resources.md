@@ -16,7 +16,7 @@ sidebar:
 - [NCERT Class XII Biology, Chapter 9 — Biotechnology: Principles and Processes](https://ncert.nic.in/textbook/pdf/lebo109.pdf) — scientific terminology, tool descriptions and process sequence used as the notes baseline.
 - [CHSE Odisha Zoology Question Bank 2023 — official PDF](https://chseodisha.nic.in/sites/default/files/2023-10/Zoology%20Qn%20Bank.pdf) — official question bank, not an annual examination paper. Its Biotechnology section includes short-answer prompts on essential vector features, gene cloning, recombinant DNA, plasmids, genetic engineering, PCR, gel electrophoresis and palindromes; comparison prompts on DNA polymerase/ligase and plasmid/cosmid; and a long-answer prompt on the mechanism of recombinant DNA technology. This source grounds the Board practice bank.
 
-**Weightage note:** CHSE Unit IX Zoology carries 6 marks shared with the Botany chapter *Biotechnology and its Applications*. The syllabus does not give a separate official chapter-level allocation. No marks are predicted here.
+**Weightage note:** use the unit-level CHSE allocation as context only. The syllabus does not establish a guaranteed chapter-wise marks split. No marks are predicted here.
 
 ## Revision-video source record
 
