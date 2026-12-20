@@ -1,6 +1,6 @@
 ---
 title: "JEE Main"
-description: "Sourced JEE Main Semiconductor Electronics paper records and a separately labelled published DPP problem. No invented filler questions."
+description: "Sourced JEE Main Semiconductor Electronics paper records and separately labelled published DPP questions. No invented filler questions."
 topic: phys
 tags:
   - Physics
@@ -21,6 +21,7 @@ import dynamic2021 from './assets/jee-main-2021-dynamic-resistance.svg?raw';
 import solar2022 from './assets/jee-main-2022-solar-cell.svg?raw';
 import potentialDivider from './assets/jee-main-2024-potentiometer.svg?raw';
 import dppZener from './assets/pw-dpp3-zener.svg?raw';
+import dppZenerCurrent from './assets/pw-dpp3-q11-zener.svg?raw';
 
 # JEE Main — Semiconductor Electronics
 
@@ -333,6 +334,27 @@ $
 **Source record:** [Lumi archive · 27 August 2021, Shift 2, Physics Q30](https://www.lumiprep.com/past-papers/jee-main/2021/aug-27-shift-2/q30). The archive identifies the NTA final-key answer as 20.
 </Quiz>
 
+<Quiz id="sem-main-16">
+**Third-party archive transcription · JEE Main 2026 · 4 April · Shift 2 · Physics Q45 · assertion–reason.**
+
+Assertion (A): A diode under reverse bias provides a very small current that is nearly independent of voltage until a critical limit, at which the current increases drastically.
+
+Reason (R): Below the critical voltage limit, only majority charge carriers flow, and their flow increases drastically above the critical voltage.
+
+Choose the correct option.
+
+- [ ] Both A and R are true, and R is the correct explanation of A.
+- [ ] Both A and R are true, but R is not the correct explanation of A.
+- [x] A is true, but R is false.
+- [ ] A is false, but R is true.
+
+---
+
+The assertion is true: the small reverse saturation current is due mainly to minority carriers and remains nearly constant before breakdown. The reason is false because it incorrectly attributes the pre-breakdown reverse current to majority carriers. In breakdown, the reverse current rises sharply.
+
+**Source record:** [Lumi archive · 4 April 2026, Shift 2, Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q45). The archive states that the question text is from the NTA paper and the answer is from the NTA final key (option 3); original NTA PDF/key not independently re-opened for this repository.
+</Quiz>
+
 ## Additional third-party paper records
 
 <Quiz id="sem-main-16">
@@ -388,6 +410,37 @@ A $22\,\text{V}$ source feeds a $35\,\Omega$ series resistor. A $15\,\text{V}$ Z
 The series current is $(22-15)/35=0.2\,\text{A}$. The load current is $15/90=1/6\,\text{A}$. Therefore $I_Z=0.2-1/6=1/30\,\text{A}$. The Zener power is $P_Z=15/30=0.5\,\text{W}=5\times10^{-1}\,\text{W}$, so $x=5$.
 
 **Source:** [Physics Wallah · Lakshya JEE (2025), Semiconductor DPP 3, Q8 (PDF page 2)](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/050829d6-1b4b-415f-affe-5784e31192c0.pdf#page=2). Published publisher practice; this item is not a PYQ.
+</Quiz>
+
+<Quiz id="sem-main-20">
+**Publisher practice · Physics Wallah, Lakshya JEE (2025) · Physics · Semiconductor DPP 3 · Q11.**
+
+A Zener diode with reverse breakdown voltage $5.6\,\text{V}$ is connected in the circuit shown. Find the Zener current $I_Z$.
+
+<ThemeSvg svg={dppZenerCurrent} />
+
+- [x] $10\,\text{mA}$
+- [ ] $17\,\text{mA}$
+- [ ] $15\,\text{mA}$
+- [ ] $7\,\text{mA}$
+
+---
+
+The output voltage is clamped at $5.6\,\text{V}$. The series current is
+
+$
+I_S=\frac{9-5.6}{200}=17\,\text{mA}.
+$
+
+The load current is
+
+$
+I_L=\frac{5.6}{800}=7\,\text{mA}.
+$
+
+Therefore $I_Z=I_S-I_L=10\,\text{mA}$.
+
+**Source:** [Physics Wallah · Lakshya JEE (2025), Physics, Semiconductor DPP 3, Q11 (PDF page 2)](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/050829d6-1b4b-415f-affe-5784e31192c0.pdf#page=2). Published publisher practice; this is not a PYQ.
 </Quiz>
 
 <QuizResults />
