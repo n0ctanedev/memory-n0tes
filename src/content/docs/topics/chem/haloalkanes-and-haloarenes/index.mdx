@@ -1,6 +1,6 @@
 ---
 title: "Haloalkanes and Haloarenes"
-description: "Class XII Chemistry notes on organic halogen compounds: C–X bonding, preparation, substitution, elimination, haloarene chemistry and environmental effects."
+description: "Class XII Chemistry notes on C–X bonding, physical properties, optical activity, substitution mechanisms, haloarene behaviour and polyhalogen compounds."
 topic: chem
 sidebar:
   label: "Overview"
@@ -8,24 +8,24 @@ sidebar:
 tags:
   - "Haloalkanes"
   - "Haloarenes"
-  - "Organic compounds containing halogens"
   - "Alkyl halides"
   - "Aryl halides"
-  - "Allylic halides"
-  - "Benzylic halides"
-  - "Vinylic halides"
   - "C-X bond"
-  - "Finkelstein reaction"
-  - "Swarts reaction"
-  - "Sandmeyer reaction"
+  - "Bond polarity"
+  - "Physical properties"
+  - "Optical activity"
+  - "Enantiomers"
+  - "Racemic mixture"
   - "Nucleophilic substitution"
   - "SN1 mechanism"
   - "SN2 mechanism"
-  - "Optical activity"
-  - "Dehydrohalogenation"
-  - "Wurtz reaction"
-  - "Grignard reagent"
+  - "Walden inversion"
+  - "Carbocation"
+  - "Haloarene resonance"
+  - "Electrophilic substitution"
+  - "Ortho para directing"
   - "Polyhalogen compounds"
+  - "Ozone depletion"
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
@@ -39,31 +39,13 @@ import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
   <Tabs syncKey="chem-haloalkanes-revision">
     <TabItem label="Quick Revision · 36 min">
       <div class="not-content">
-        <iframe
-          width="100%"
-          height="315"
-          src="https://www.youtube-nocookie.com/embed/SUOBNBE-wBI"
-          title="Haloalkanes and Haloarenes Class 12 Rapid Revision — Tapur Ma’am — Next Toppers"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-        ></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/SUOBNBE-wBI" title="Haloalkanes and Haloarenes Class 12 Rapid Revision — Tapur Ma’am — Next Toppers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
       <small>Next Toppers - 12th Science · Tapur Ma’am · Published: 7 February 2025</small>
     </TabItem>
     <TabItem label="Chapter One-Shot">
       <div class="not-content">
-        <iframe
-          width="100%"
-          height="315"
-          src="https://www.youtube-nocookie.com/embed/CyC5v-5a1-4"
-          title="Haloalkanes and Haloarenes — Class 12 Full Chapter Revision — Tapur Ma’am — Next Toppers"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-        ></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/CyC5v-5a1-4" title="Haloalkanes and Haloarenes — Class 12 Full Chapter Revision — Tapur Ma’am — Next Toppers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
       </div>
       <small>Next Toppers - 12th Science · Tapur Ma’am · Published: 14 September 2025</small>
     </TabItem>
@@ -71,126 +53,215 @@ import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 </div>
 
 <Callout title="Syllabus boundary" tone="info">
-  The main learning sequence follows the regular CHSE Odisha +2 Science Chemistry syllabus and NCERT Class XII treatment. JEE Main, JEE Advanced and NEET additions are separated at the end; they do not expand the Board core.
+  The main notes below are centred on the regular CHSE Odisha +2 Science Chemistry syllabus. Additional preparation routes and reactions that extend beyond its stated C6 outline are placed in the final section and are not Board requirements.
 </Callout>
 
 ## Syllabus checkpoint
 
-**CHSE Odisha — regular +2 Science Chemistry, Unit VI (10 periods, 6 marks):** nomenclature; nature of the C–X bond; physical and chemical properties of haloalkanes; optical rotation; substitution mechanisms; haloarene C–X bond and substitution; directive influence of halogen in monosubstituted compounds; and uses/environmental effects of dichloromethane, trichloromethane, tetrachloromethane, iodoform, freons and DDT.
+**CHSE Odisha — regular +2 Science Chemistry, Unit VI:** 10 periods and 6 theory marks. The detailed syllabus lists nomenclature; nature of the C–X bond; physical and chemical properties of haloalkanes; optical rotation; substitution-reaction mechanisms; nature of the C–X bond and substitution reactions of haloarenes; directive influence of halogen in monosubstituted compounds; and uses/environmental effects of dichloromethane, trichloromethane, tetrachloromethane, iodoform, freons and DDT.
 
-**Wording note:** the CHSE unit table is titled *Haloalkanes and Haloarenes*, while its detailed syllabus prose says “Halo alkanes and Halo alkenes”. That source inconsistency is preserved in the syllabus record; this chapter follows the unit title and the NCERT haloarene treatment.
+**Source wording note:** the official unit table is titled *Haloalkanes and Haloarenes*, while its detailed prose says “Halo alkanes and Halo alkenes”. The inconsistency is preserved in the subject syllabus; this chapter follows the unit-table title and NCERT haloarene treatment.
 
 ## 1 · Classification and nomenclature
 
-A **haloalkane** has one or more halogen atoms attached to an $sp^3$ carbon of an aliphatic group. A **haloarene** has a halogen attached directly to an aromatic ring.
+A **haloalkane** has a halogen attached to an aliphatic carbon atom. A **haloarene** has a halogen directly attached to an aromatic ring carbon.
 
-| Class | General structure | Example |
+| Class | Structural feature | Example |
 |---|---|---|
-| Primary (1°) haloalkane | $\ce{R-CH2-X}$ | $\ce{CH3CH2Cl}$ |
-| Secondary (2°) haloalkane | $\ce{R2CH-X}$ | $\ce{(CH3)2CHBr}$ |
-| Tertiary (3°) haloalkane | $\ce{R3C-X}$ | $\ce{(CH3)3CCl}$ |
-| Allylic halide | X on carbon next to $\ce{C=C}$ | $\ce{CH2=CH-CH2Cl}$ |
-| Benzylic halide | X on carbon next to benzene | $\ce{C6H5CH2Cl}$ |
-| Vinylic halide | X directly on alkene carbon | $\ce{CH2=CHCl}$ |
-| Aryl halide | X directly on aromatic carbon | $\ce{C6H5Cl}$ |
+| Primary (1°) haloalkane | X-bearing carbon attached to one other carbon | $\ce{CH3CH2Cl}$ |
+| Secondary (2°) haloalkane | X-bearing carbon attached to two carbons | $\ce{(CH3)2CHBr}$ |
+| Tertiary (3°) haloalkane | X-bearing carbon attached to three carbons | $\ce{(CH3)3CCl}$ |
+| Allylic halide | X on a carbon next to $\ce{C=C}$ | $\ce{CH2=CHCH2Cl}$ |
+| Benzylic halide | X on a carbon next to benzene | $\ce{C6H5CH2Cl}$ |
+| Vinylic halide | X directly on an alkene carbon | $\ce{CH2=CHCl}$ |
+| Aryl halide | X directly on an aromatic carbon | $\ce{C6H5Cl}$ |
 
-**Do not confuse:** $\ce{C6H5CH2Cl}$ is a benzylic halide (reactive side-chain carbon); $\ce{C6H5Cl}$ is an aryl halide (halogen directly on the ring).
+**Key distinction:** benzyl chloride, $\ce{C6H5CH2Cl}$, is benzylic; chlorobenzene, $\ce{C6H5Cl}$, is an aryl halide. They do not have the same C–Cl bond environment.
 
 ### Basic IUPAC naming
 
-1. Choose the longest carbon chain containing the carbon attached to halogen.
-2. Number to give the lowest possible locant to the substituents.
-3. Write halogens as prefixes: fluoro-, chloro-, bromo-, iodo-.
-4. Use di-, tri- etc. for repeated halogens; list substituents alphabetically (ignore multiplicative prefixes for alphabetising).
+Use the longest suitable parent carbon chain, number it to give substituents the lowest locants, and name halogens as prefixes: fluoro-, chloro-, bromo- and iodo-.
 
-Examples: $\ce{CH3CH2CH2Br}$ = 1-bromopropane; $\ce{CH3CHBrCH3}$ = 2-bromopropane; $\ce{(CH3)2CHCH2Cl}$ = 1-chloro-2-methylpropane; $\ce{C6H5Cl}$ = chlorobenzene.
+| Formula | IUPAC name |
+|---|---|
+| $\ce{CH3CH2CH2Br}$ | 1-bromopropane |
+| $\ce{CH3CHBrCH3}$ | 2-bromopropane |
+| $\ce{(CH3)2CHCH2Cl}$ | 1-chloro-2-methylpropane |
+| $\ce{C6H5Cl}$ | chlorobenzene |
 
-## 2 · The carbon–halogen bond
+## 2 · Nature of the C–X bond
 
-Halogens are more electronegative than carbon. The C–X bond is polar:
+Halogens are more electronegative than carbon. The bond is polarised towards the halogen:
 
 $
 \ce{C^{\delta+}-X^{\delta-}}
 $
 
-The carbon is electrophilic, so a nucleophile can attack it. For the same alkyl group:
+The carbon attached to X is electron-deficient and can be attacked by an electron-rich nucleophile.
+
+For methyl halides:
 
 - **Bond length:** $\ce{C-F < C-Cl < C-Br < C-I}$.
 - **Bond enthalpy:** $\ce{C-F > C-Cl > C-Br > C-I}$.
-- **Leaving-group ability:** $\ce{I^- > Br^- > Cl^- >> F^-}$ in ordinary nucleophilic substitution.
-- **Typical substitution reactivity:** $\ce{R-I > R-Br > R-Cl >> R-F}$, when the carbon skeleton and mechanism are comparable.
+- **Leaving-group ability:** $\ce{I^- > Br^- > Cl^- >> F^-}$.
 
-A strong C–F bond makes alkyl fluorides relatively unreactive in ordinary nucleophilic substitution. Iodide leaves most readily because the C–I bond is weakest and $\ce{I^-}$ is stable.
+The C–I bond is relatively weak, and iodide is stable after departure. Thus, for the same carbon skeleton and comparable conditions, alkyl iodides generally undergo substitution more readily than bromides and chlorides.
 
-## 3 · Preparation of haloalkanes
+## 3 · Physical properties
 
-### From alcohols
+- Lower haloalkanes include gases and volatile liquids; higher members are liquids or solids.
+- Haloalkanes and haloarenes are generally sparingly soluble in water. They do not form hydrogen bonds with water strongly enough to compensate for disrupting water–water interactions.
+- They dissolve more readily in many organic solvents.
+- Within a homologous series, increasing molecular size/polarisability generally strengthens dispersion forces and raises boiling point.
+- Branching usually lowers boiling point among isomers by reducing effective surface contact.
+- Density depends on both halogen and carbon skeleton; many bromides and iodides are denser than water.
 
-The hydroxyl group is replaced by halogen.
+Do not use one trend as a substitute for every physical-property comparison: melting point also depends strongly on crystal packing and molecular symmetry.
+
+## 4 · Optical activity and stereochemistry
+
+A tetrahedral carbon attached to four different groups is a **stereogenic centre**. A pair of non-superimposable mirror-image molecules are **enantiomers**.
+
+- Enantiomers rotate plane-polarised light by equal magnitudes in opposite directions under identical conditions.
+- A sample containing only one enantiomer can be optically active.
+- A 1:1 mixture of enantiomers is a **racemic mixture**. The rotations cancel, so its net optical rotation is zero.
+- Optical rotation is an experimental property; the signs (+)/(−) do not directly identify R/S configuration.
+
+### Stereochemical result of substitution
+
+**$S_N2$ — inversion:** The nucleophile attacks from the side opposite the leaving group. The reaction is concerted, and configuration at the reacting carbon inverts (Walden inversion).
+
+**$S_N1$ — racemisation tendency:** The leaving group first departs to form a planar carbocation. A nucleophile can attack from either face, giving both configurations. Ion-pair effects can make the product partially racemised rather than perfectly 1:1.
+
+## 5 · Nucleophilic substitution mechanisms
+
+A nucleophile donates an electron pair to the carbon attached to the leaving group:
 
 $
-\ce{ROH + HX -> RX + H2O}
+\ce{R-X + Nu^- -> R-Nu + X^-}
 $
 
-Useful reagents include $\ce{HCl/ZnCl2}$, $\ce{HBr}$, $\ce{HI}$, $\ce{PCl3}$, $\ce{PCl5}$ and $\ce{SOCl2}$. Thionyl chloride is especially useful for preparing alkyl chlorides because gaseous $\ce{SO2}$ and $\ce{HCl}$ escape, helping leave a cleaner product.
+### $S_N2$ — bimolecular, one-step
+
+- The nucleophile approaches from the backside while the C–X bond breaks.
+- No discrete carbocation intermediate forms.
+- Rate depends on both substrate and nucleophile:
+
+$
+r=k[\ce{R-X}][\ce{Nu^-}]
+$
+
+- Steric crowding obstructs backside attack. For simple alkyl halides, the general order is methyl > primary > secondary; tertiary substrates are strongly hindered.
+- A stereogenic reacting carbon inverts.
+
+### $S_N1$ — unimolecular, two-step
+
+The slow ionisation step forms a carbocation:
+
+$
+\ce{R-X -> R+ + X^-}
+$
+
+The nucleophile then attacks:
+
+$
+\ce{R+ + Nu -> R-Nu}
+$
+
+- Rate depends on substrate concentration:
+
+$
+r=k[\ce{R-X}]
+$
+
+- Formation of a more stable carbocation favours the pathway. For simple alkyl carbocations, tertiary > secondary >> primary.
+- Resonance stabilisation can also favour benzylic and allylic carbocations.
+- A planar carbocation explains the tendency towards racemisation at a stereogenic centre.
+
+### Mechanism comparison
+
+| Feature | $S_N1$ | $S_N2$ |
+|---|---|---|
+| Number of steps | Two | One |
+| Rate depends on | Substrate | Substrate and nucleophile |
+| Intermediate | Carbocation | No discrete intermediate |
+| Favoured substrate | Stable carbocation | Low steric hindrance |
+| Stereochemical result | Racemisation tendency | Inversion |
+| Rearrangement | Possible after ionisation | Not expected |
+
+## 6 · Haloarenes: C–X bond and substitution
+
+The C–X bond in a haloarene differs from the bond in an alkyl halide.
+
+- A halogen lone pair can overlap with the aromatic π system. Resonance gives the aryl C–X bond partial double-bond character.
+- The halogen is attached to an $sp^2$ aromatic carbon, and the C–X bond is shorter/stronger than a typical alkyl C–X bond.
+- Ordinary backside $S_N2$ attack at the aromatic carbon is difficult.
+- Formation of a free phenyl carbocation is highly unfavourable, so the ordinary $S_N1$ route is also disfavoured.
+
+### Directive influence of halogen
+
+In electrophilic substitution on a monosubstituted haloarene, halogen has two apparently opposite effects:
+
+- Its strong $-I$ effect withdraws electron density and **deactivates** the ring overall.
+- Lone-pair donation by resonance increases electron density at the **ortho** and **para** positions and directs incoming electrophiles there.
+
+Thus, halogens are **deactivating but ortho/para-directing**. The para product may be favoured over the ortho product because it is less sterically crowded.
+
+## 7 · Polyhalogen compounds: uses and environmental effects
+
+| Compound | Formula | Use / concern |
+|---|---|---|
+| Dichloromethane (methylene chloride) | $\ce{CH2Cl2}$ | Volatile solvent; inhalation exposure can affect the central nervous system. |
+| Trichloromethane (chloroform) | $\ce{CHCl3}$ | Former anaesthetic; now mainly solvent/intermediate. Toxic; can form phosgene on oxidation. |
+| Tetrachloromethane (carbon tetrachloride) | $\ce{CCl4}$ | Former solvent/fire-extinguisher fluid; toxic, especially to the liver, and environmentally harmful. |
+| Iodoform | $\ce{CHI3}$ | Yellow solid with a characteristic smell; historically used as an antiseptic. |
+| Freons (CFCs) | e.g. $\ce{CCl2F2}$ | Former refrigerants/propellants; chlorine radicals released in the stratosphere catalyse ozone depletion. |
+| DDT | $\ce{(ClC6H4)2CHCCl3}$ | Persistent insecticide; bioaccumulates and can harm non-target wildlife. |
+
+### Ozone depletion by CFCs
+
+CFCs can persist in the lower atmosphere and reach the stratosphere. UV radiation can release chlorine radicals from them. These radicals participate in catalytic cycles that convert ozone into oxygen and are regenerated, allowing one radical to destroy many ozone molecules.
+
+## CHSE recap
+
+- Identify whether X is attached to an alkyl carbon, benzylic/allylic carbon, vinylic carbon or aromatic carbon.
+- Remember C–X polarity, bond-length/strength trends and leaving-group order.
+- Use the rate law and substrate structure to distinguish $S_N1$ from $S_N2$.
+- Connect $S_N2$ with inversion and $S_N1$ with racemisation tendency.
+- Explain why haloarenes resist ordinary substitution and why halogens direct electrophiles to ortho/para positions.
+- Know the uses and environmental effects of the six polyhalogen compounds listed in the syllabus.
+
+<Callout tone="warning" title="Entrance-exam and expanded textbook extension — not CHSE core">
+  These topics extend beyond the explicit CHSE C6 outline: preparation of haloalkanes from alcohols/alkanes/alkenes; Finkelstein and Swarts exchanges; Sandmeyer and other diazonium conversions; dehydrohalogenation and alkene orientation; cyanide/ambident-nucleophile product selection; Wurtz, Fittig and Wurtz–Fittig coupling; Grignard preparation/applications; activated nucleophilic aromatic substitution; detailed carbocation rearrangements and extended stereochemical reaction sequences. Use the separate entrance banks for these topics.
+</Callout>
+
+## Selected reaction extensions
+
+### Preparation and halogen exchange
+
+Alcohols can be converted to alkyl halides using suitable hydrogen halides or halogenating reagents. A useful alkyl-chloride preparation is:
 
 $
 \ce{ROH + SOCl2 -> RCl + SO2 ^ + HCl ^}
 $
 
-The reaction pathway depends on the alcohol and reagent. Do not apply one universal order to every reagent combination.
+The gaseous by-products escape from the mixture.
 
-### From alkanes
-
-Free-radical halogenation replaces a hydrogen by halogen in light/heat:
-
-$
-\ce{RH + Cl2 ->[h\nu] RCl + HCl}
-$
-
-This often gives a mixture of positional and sometimes stereoisomeric products, so it is not always a selective laboratory preparation.
-
-### From alkenes
-
-Addition of hydrogen halide gives a haloalkane. In the absence of peroxide, $\ce{HBr}$ generally follows Markovnikov addition; peroxide changes the orientation for HBr (not HCl or HI).
-
-$
-\ce{CH3CH=CH2 + HBr -> CH3CHBrCH3}
-$
-
-### Halogen exchange
-
-**Finkelstein reaction — alkyl iodides**
+**Finkelstein exchange:**
 
 $
 \ce{RCl/RBr + NaI ->[dry\ acetone] RI + NaCl/NaBr v}
 $
 
-Precipitation of sodium chloride/bromide drives the exchange.
-
-**Swarts reaction — alkyl fluorides**
+**Swarts exchange:**
 
 $
 \ce{RCl/RBr ->[metal\ fluoride] RF}
 $
 
-Common fluorinating agents include $\ce{AgF}$, $\ce{Hg2F2}$, $\ce{CoF2}$ and $\ce{SbF3}$.
+### Diazonium conversion
 
-## 4 · Preparation of haloarenes
-
-### Direct halogenation of benzene
-
-$
-\ce{C6H6 + Cl2 ->[anhyd.\ FeCl3] C6H5Cl + HCl}
-$
-
-The Lewis-acid catalyst polarises the halogen and enables electrophilic aromatic substitution.
-
-### From diazonium salts
-
-Aryl diazonium salts allow conversion of an aromatic amine into a haloarene.
-
-**Sandmeyer reaction**
+Aryl diazonium salts can be converted into aryl chloride or bromide using copper(I) salts (Sandmeyer reaction):
 
 $
 \ce{ArN2+Cl- ->[CuCl/HCl] ArCl + N2}
@@ -200,140 +271,27 @@ $
 \ce{ArN2+Cl- ->[CuBr/HBr] ArBr + N2}
 $
 
-Iodobenzene is commonly obtained by treating an aryl diazonium salt with potassium iodide:
+### Elimination and coupling
 
-$
-\ce{ArN2+Cl- + KI -> ArI + KCl + N2}
-$
-
-## 5 · Physical properties
-
-- Most simple haloalkanes and haloarenes are colourless liquids or gases; some higher members are solids.
-- They are generally only sparingly soluble in water because they cannot form hydrogen bonds effectively with water, but they dissolve in many organic solvents.
-- For the same alkyl group, boiling point generally rises with halogen mass/polarisability: iodide > bromide > chloride > fluoride.
-- Among isomeric haloalkanes, branching usually lowers boiling point by reducing surface contact.
-- Many bromo- and iodo-compounds are denser than water; density trends depend on both the halogen and carbon skeleton.
-
-## 6 · Nucleophilic substitution
-
-A nucleophile ($\ce{Nu^-}$ or a neutral electron-pair donor) replaces the halide leaving group:
-
-$
-\ce{R-X + Nu^- -> R-Nu + X^-}
-$
-
-### $S_N2$ — one-step, concerted
-
-- Nucleophile attacks from the side opposite the leaving group (backside attack).
-- Bond formation and C–X bond breaking occur in the same step.
-- Rate law: $r=k[\ce{R-X}][\ce{Nu^-}]$.
-- Steric hindrance slows the reaction: methyl > 1° > 2°; ordinary 3° substrates are strongly hindered.
-- At a stereogenic carbon, backside attack gives **inversion of configuration** (Walden inversion).
-
-### $S_N1$ — two-step, carbocation pathway
-
-$
-\ce{R-X -> R+ + X^-}
-$
-$
-\ce{R+ + Nu -> R-Nu}
-$
-
-- Ionisation gives a carbocation; nucleophile attacks in a later step.
-- Rate law: $r=k[\ce{R-X}]$.
-- Carbocation stabilisation favours the pathway: 3° > 2° >> 1° for simple alkyl carbocations; resonance-stabilised benzylic/allylic substrates can react rapidly.
-- A planar carbocation can be attacked from either face, often producing racemisation or partial racemisation at the reacting stereocentre.
-- Polar protic solvents favour ionisation; polar aprotic solvents often increase the reactivity of anionic nucleophiles in $S_N2$ reactions.
-
-### Fast mechanism comparison
-
-| Feature | $S_N1$ | $S_N2$ |
-|---|---|---|
-| Steps | Two | One |
-| Rate depends on | Substrate only | Substrate and nucleophile |
-| Intermediate | Carbocation | No isolable intermediate |
-| Favoured substrate | Stable carbocation | Low steric hindrance |
-| Stereochemical result | Often racemisation | Inversion at reacting centre |
-| Rearrangement | Possible | Not expected |
-
-**Leaving-group order:** $\ce{I^- > Br^- > Cl^- >> F^-}$. Good leaving groups are weak bases and stabilise the negative charge after departure.
-
-## 7 · Elimination: dehydrohalogenation
-
-Alcoholic KOH and heat favour elimination of $\ce{HX}$ from adjacent carbon atoms:
+Alcoholic KOH and heat can promote loss of HX from adjacent carbons:
 
 $
 \ce{CH3CHBrCH2CH3 ->[alc.\ KOH,\ \Delta] CH3CH=CHCH3 + KBr + H2O}
 $
 
-The major alkene is often the more substituted alkene (Saytzeff/Zaitsev orientation), provided the substrate and base do not impose a different stereochemical or steric outcome.
-
-**Substitution vs elimination**
-
-| Conditions/substrate | Usually favours |
-|---|---|
-| Aqueous KOH, primary haloalkane | Substitution |
-| Alcoholic KOH, heat | Elimination |
-| Methyl/primary substrate + strong nucleophile | $S_N2$ |
-| Tertiary substrate + strong bulky base/heat | Elimination is often competitive or dominant |
-| Tertiary substrate + weak nucleophile in polar protic medium | $S_N1$/E1 competition |
-
-Never identify the product from “KOH” alone: solvent, substrate, temperature and steric demand matter.
-
-## 8 · Haloarenes: structure and reactions
-
-### Why haloarenes resist ordinary nucleophilic substitution
-
-- Resonance donation from halogen gives the C–X bond partial double-bond character.
-- The halogen is bonded to an $sp^2$ aromatic carbon; this bond is shorter/stronger than a typical alkyl C–X bond.
-- Backside attack at an aromatic $sp^2$ carbon is not the ordinary $S_N2$ pathway.
-- Formation of an aryl carbocation is highly unfavourable, so ordinary $S_N1$ is also disfavoured.
-
-### Electrophilic substitution on haloarenes
-
-Halogens are **deactivating** by the $-I$ effect but **ortho/para directing** by resonance donation.
-
-$
-\ce{C6H5Cl + HNO3 ->[conc.\ H2SO4] o-/p-ClC6H4NO2 + H2O}
-$
-
-The ortho and para products are favoured over meta products; the para product can be favoured by steric effects.
-
-### Nucleophilic aromatic substitution
-
-A strong electron-withdrawing group such as $\ce{NO2}$ at an ortho/para position activates a haloarene towards nucleophilic substitution. Example:
-
-$
-\ce{1-chloro-2,4-dinitrobenzene + OH^- -> 2,4-dinitrophenol + Cl^-}
-$
-
-The nitro group stabilises the negatively charged intermediate. A nitro group only meta to the leaving group does not provide the same activation.
-
-## 9 · Reactions of haloalkanes and haloarenes
-
-### Wurtz coupling
+Sodium-mediated coupling transformations include Wurtz, Fittig and Wurtz–Fittig reactions:
 
 $
 \ce{2R-X + 2Na ->[dry\ ether] R-R + 2NaX}
 $
 
-Best for symmetrical alkanes from identical alkyl-halide fragments. Different halides can give mixtures.
-
-### Fittig coupling
-
 $
 \ce{2Ar-X + 2Na ->[dry\ ether] Ar-Ar + 2NaX}
 $
 
-Two aryl-halide fragments couple to form a biaryl.
-
-### Wurtz–Fittig coupling
-
 $
 \ce{Ar-X + R-X + 2Na ->[dry\ ether] Ar-R + 2NaX}
 $
-
-An aryl halide and an alkyl halide couple to form an alkylbenzene; side products can occur.
 
 ### Grignard reagent
 
@@ -341,41 +299,10 @@ $
 \ce{R-X + Mg ->[dry\ ether] R-MgX}
 $
 
-The C–Mg bond is strongly polar. Grignard reagents are powerful carbon nucleophiles/bases and must be protected from water, alcohols and other proton donors:
+Moisture destroys the reagent:
 
 $
 \ce{R-MgX + H2O -> RH + Mg(OH)X}
 $
 
-## 10 · Polyhalogen compounds and uses
-
-| Compound | Formula | Important use / concern |
-|---|---|---|
-| Dichloromethane (methylene chloride) | $\ce{CH2Cl2}$ | Solvent and paint-removal applications; vapour exposure can affect the central nervous system. |
-| Trichloromethane (chloroform) | $\ce{CHCl3}$ | Former anaesthetic; now used mainly as a solvent/intermediate. Toxic; can oxidise in air/light to poisonous phosgene. |
-| Tetrachloromethane (carbon tetrachloride) | $\ce{CCl4}$ | Former solvent/fire-extinguisher fluid; toxic to liver and restricted due to environmental harm. |
-| Iodoform | $\ce{CHI3}$ | Antiseptic-related historical use; characteristic yellow solid and smell. |
-| Freons (CFCs) | e.g. $\ce{CCl2F2}$ | Former refrigerants/propellants; chlorine radicals catalyse stratospheric ozone depletion. |
-| DDT | $\ce{(ClC6H4)2CHCCl3}$ | Persistent insecticide; bioaccumulates and harms wildlife, including birds. |
-
-Use and environmental-effect facts are part of the CHSE scope. Do not infer that a compound is safe merely because it was once used commercially.
-
-## CHSE recap
-
-- Identify the carbon type attached to X before predicting reactivity.
-- Learn bond strength and leaving-group trends separately.
-- Distinguish $S_N1$, $S_N2$, elimination and aromatic substitution by substrate, reagent, solvent and conditions.
-- Keep optical rotation/stereochemical consequences tied to the reacting carbon.
-- Know the named exchange/coupling reactions and the environmental effects of the listed polyhalogen compounds.
-
-<Callout tone="warning" title="Entrance-only / expanded syllabus material">
-  The following additions are not to be treated as CHSE Board requirements: broader entrance-exam preparation routes and reaction coverage; JEE Advanced 2026 reference topics such as alkyl-carbocation rearrangements, additional Grignard applications and deeper stereochemical reasoning in nucleophilic substitution; and extended benzyne/cine-substitution discussions unless a later official syllabus explicitly prescribes them. JEE Advanced 2027 syllabus status must be rechecked when its official syllabus is released.
-</Callout>
-
-## JEE Main 2027 and NEET UG 2026 extensions
-
-The official entrance syllabi include broader methods of preparation, properties and reactions of organic halogen compounds, together with substitution mechanisms and the specified halogenated-compound use/environment topics. Use the separate entrance banks for the additional reaction-sequence and application practice; do not add those details to the CHSE core merely because a PYQ contains them.
-
-## JEE Advanced 2026 reference extension
-
-The latest published JEE Advanced syllabus reference adds alkyl-carbocation rearrangements, Grignard reactions and nucleophilic substitution with stereochemical aspects. JEE Advanced 2027 syllabus was not yet published at the time of this chapter audit; 2026 must not be relabelled as the 2027 syllabus.
+The C–Mg bond makes carbon strongly nucleophilic/basic; Grignard reagents are used for carbon–carbon bond formation.
