@@ -24,7 +24,7 @@ This single page includes selected GOC, Hydrocarbons and only the background con
 - Do not go deeply into reaction mechanisms, exhaustive nomenclature, purification, elemental analysis, quantitative analysis or other topics not needed to understand C6–C10.
 - Do not create a separate Hydrocarbons folder or chapter. Do not create separate Rule Sheet, formula, derivation, resources, question-bank or Boards Questions pages for this foundation module.
 - `scripts/check-content.mjs` treats `chem/organic-basics` as a single-page prerequisite exception: it requires only `index.mdx` and does not require the chapter-wide General MCQ bank.
-- Do not include Hindi revision-video tabs or embedded revision videos.
+- Do not include revision-video tabs or embedded revision videos.
 - Do not include JEE Main, JEE Advanced or NEET syllabus mapping, entrance-only extensions, PYQs or JEE/NEET question banks.
 - Immediately below the H1, display a N0ctane Callout explaining that the page is a shallow Class XII prerequisite refresher, has no revision videos, and contains no JEE/NEET coverage or practice.
 
