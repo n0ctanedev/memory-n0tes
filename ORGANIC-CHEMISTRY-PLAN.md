@@ -218,6 +218,12 @@ Work one module at a time. Each Class XII chapter gets a focused PR. Do not mix 
 
 Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shallow prerequisite section only.
 
+### Current workstream status — 20 December 2026
+
+- **C6 — Haloalkanes and Haloarenes:** chapter content, all required question banks, Rule Sheet, source ledger, Named Reactions Sheet contribution and navigation are drafted in [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74). The PR remains draft/unmerged until its post-sync repository checks and build pass.
+- **Next:** C7 — Alcohols, Phenols and Ethers. Begin only after C6 has passed validation and the maintainer has reviewed/merged its PR.
+- No announcement or PWA Chapter Updates notification is implied by the PR or navigation registration.
+
 ## 9. Per-task workflow
 
 1. Read this plan, \`guidelines/08-organic-chemistry.md\`, root/agent guidelines and relevant generic guidelines.

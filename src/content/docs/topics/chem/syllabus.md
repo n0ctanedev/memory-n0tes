@@ -133,6 +133,8 @@ This is not a separate CHSE Class XII chapter, carries no Class XII marks, and i
 
 ### C6. Haloalkanes and Haloarenes
 
+**Memory N0ctane chapter:** [Haloalkanes and Haloarenes](/topics/chem/haloalkanes-and-haloarenes/)
+
 **CHSE Odisha**
 - The unit table title is “Haloalkanes and Haloarenes”; the detailed prose says “Halo alkanes and Halo alkenes”. Preserve this source wording inconsistency.
 - Haloalkanes: nomenclature, nature of the C–X bond, physical/chemical properties, optical rotation and substitution-reaction mechanism.
