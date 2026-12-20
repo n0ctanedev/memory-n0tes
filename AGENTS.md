@@ -65,7 +65,7 @@ Before **any** academic creation, editing or refactoring, open the exact subject
 - Every custom or sourced diagram/image MUST be responsive and screen-fit; no ordinary figure may require horizontal scrolling. Scale it to the content width, preserve aspect ratio and normally cap it at `min(70vh, 760px)`. Split unreadable figures.
 - Biology MUST use verified, scientifically accurate pre-made anatomy/process diagrams when available. SVG is preferred; clear PNG is allowed. Verify labels and structures. No improvised anatomical drawings.
 - Subject-root Maths/Physics/Chemistry Formula Sheets MUST show the actual compressed formulas from the published chapter sheets, with links to each detailed sheet. They MUST NOT be link-only indexes.
-- Search both approved Next Toppers and official PW/verified PW branch channels for Maths, Physics and Chemistry. For Biology, prioritise PW and verified PW branches/teachers. Never use an unverified channel to fill a slot or bypass the documented video runtime limits.
+- Search both approved Next Toppers and official PW/verified PW branch channels for Maths, Physics and Chemistry. For Biology, prioritise PW and verified PW branches/teachers. Full chapter one-shots have no fixed upper duration limit; show runtimes only when verified. A direct link explicitly supplied by the maintainer may be used as a one-off chapter-specific override, with unknown source metadata left unclaimed.
 
 ## Chapter listing and notification lifecycle — mandatory
 
