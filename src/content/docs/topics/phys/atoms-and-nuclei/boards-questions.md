@@ -115,8 +115,10 @@ The radius of the first Bohr orbit of hydrogen is $a_0=5.29\times10^{-11}\,\math
 **Answer:** For hydrogen, $r_n=a_0n^2$.
 
 $
-r_2=5.29\times10^{-11}\times 2^2
-=2.116\times10^{-10}\,\mathrm m
+\begin{aligned}
+r_2&=5.29\times10^{-11}\times 2^2\\
+&=2.116\times10^{-10}\,\mathrm m
+\end{aligned}
 $
 
 ### Q10 — Ratio of Bohr orbit radii
@@ -142,8 +144,10 @@ The speed of the electron in the first Bohr orbit of hydrogen is $2.19\times10^6
 **Answer:** For hydrogen, $v_n=v_1/n$.
 
 $
-v_2=\frac{2.19\times10^6}{2}
-=1.095\times10^6\,\mathrm{m\,s^{-1}}
+\begin{aligned}
+v_2&=\frac{2.19\times10^6}{2}\\
+&=1.095\times10^6\,\mathrm{m\,s^{-1}}
+\end{aligned}
 $
 
 ### Q12 — Energy of the third orbit
@@ -155,8 +159,10 @@ Calculate the energy of the electron in the third stationary orbit of hydrogen. 
 **Answer:**
 
 $
-E_3=-\frac{13.6}{3^2}
-=-1.51\,\mathrm{eV}
+\begin{aligned}
+E_3&=-\frac{13.6}{3^2}\\
+&=-1.51\,\mathrm{eV}
+\end{aligned}
 $
 
 The negative sign indicates a bound state.
@@ -178,8 +184,10 @@ The ground-state energy of hydrogen is $-13.6$ eV. Find the minimum energy neede
 **Answer:** At the ionisation limit the electron has zero total energy. Hence,
 
 $
-\Delta E=E_{\infty}-E_1
-=0-(-13.6)=13.6\,\mathrm{eV}
+\begin{aligned}
+\Delta E&=E_{\infty}-E_1\\
+&=0-(-13.6)=13.6\,\mathrm{eV}
+\end{aligned}
 $
 
 The required energy is $13.6$ eV.
@@ -193,16 +201,20 @@ An electron in hydrogen moves from $n=3$ to $n=2$. Calculate the energy of the e
 **Answer:**
 
 $
-E_3=-\frac{13.6}{9}\,\mathrm{eV},\qquad
-E_2=-\frac{13.6}{4}\,\mathrm{eV}
+\begin{aligned}
+E_3&=-\frac{13.6}{9}\,\mathrm{eV}\\
+E_2&=-\frac{13.6}{4}\,\mathrm{eV}
+\end{aligned}
 $
 
 The emitted photon energy is the decrease in atomic energy:
 
 $
-E_\gamma=|E_2-E_3|
-=13.6\left(\frac14-\frac19\right)
-=1.89\,\mathrm{eV}
+\begin{aligned}
+E_\gamma&=|E_2-E_3|\\
+&=13.6\left(\frac14-\frac19\right)\\
+&=1.89\,\mathrm{eV}
+\end{aligned}
 $
 
 ### Q16 — Absorption and emission
@@ -265,8 +277,10 @@ Write the empirical relation between nuclear radius and mass number. What is the
 **Answer:**
 
 $
-\boxed{R=R_0A^{1/3}},\qquad
-R_0\approx1.2\times10^{-15}\,\mathrm m
+\begin{aligned}
+\boxed{R=R_0A^{1/3}}\\
+R_0&\approx1.2\times10^{-15}\,\mathrm m
+\end{aligned}
 $
 
 The radius constant is approximately $1.2$ fm.
@@ -280,9 +294,10 @@ Two nuclei have mass numbers $A_1=27$ and $A_2=216$. Find the ratio of their rad
 **Answer:** Since $R\propto A^{1/3}$,
 
 $
-\frac{R_2}{R_1}
-=\left(\frac{216}{27}\right)^{1/3}
-=8^{1/3}=2
+\begin{aligned}
+\frac{R_2}{R_1}&=\left(\frac{216}{27}\right)^{1/3}\\
+&=8^{1/3}=2
+\end{aligned}
 $
 
 The ratio is $R_1:R_2=1:2$.
@@ -296,15 +311,19 @@ Show briefly why nuclear density is approximately independent of mass number.
 **Answer:** Nuclear mass is approximately proportional to $A$, while
 
 $
-V=\frac43\pi R^3
-=\frac43\pi R_0^3A
+\begin{aligned}
+V&=\frac43\pi R^3\\
+&=\frac43\pi R_0^3A
+\end{aligned}
 $
 
 because $R=R_0A^{1/3}$. Therefore,
 
 $
-\rho\approx\frac{Am_N}{(4/3)\pi R_0^3A}
-=\frac{3m_N}{4\pi R_0^3}
+\begin{aligned}
+\rho&\approx\frac{Am_N}{(4/3)\pi R_0^3A}\\
+&=\frac{3m_N}{4\pi R_0^3}
+\end{aligned}
 $
 
 The mass number cancels, so nuclear density is approximately constant.
@@ -403,8 +422,10 @@ A nucleus has a mass defect of $0.025\,\mathrm u$. Calculate its binding energy 
 **Answer:**
 
 $
-B=0.025\times931.5
-=23.2875\,\mathrm{MeV}
+\begin{aligned}
+B&=0.025\times931.5\\
+&=23.2875\,\mathrm{MeV}
+\end{aligned}
 $
 
 Therefore the binding energy is approximately $23.3$ MeV.
@@ -418,8 +439,10 @@ A nucleus has mass number 40 and total binding energy 320 MeV. Calculate its bin
 **Answer:**
 
 $
-\frac BA=\frac{320}{40}
-=8.0\,\mathrm{MeV}
+\begin{aligned}
+\frac BA&=\frac{320}{40}\\
+&=8.0\,\mathrm{MeV}
+\end{aligned}
 $
 
 The binding energy per nucleon is $8.0$ MeV.
@@ -469,8 +492,7 @@ Explain, using the binding-energy-per-nucleon curve, why suitable nuclear fissio
 The increase in total binding energy is released as kinetic energy of the products and radiation. In mass–energy terms,
 
 $
-\boxed{Q=(m_{\mathrm{initial}}-m_{\mathrm{final}})c^2
-=B_{\mathrm{products}}-B_{\mathrm{reactants}}}
+\boxed{Q=(m_{\mathrm{initial}}-m_{\mathrm{final}})c^2=B_{\mathrm{products}}-B_{\mathrm{reactants}}}
 $
 
 A positive $Q$ denotes energy release. Both nucleon number and electric charge are conserved.
