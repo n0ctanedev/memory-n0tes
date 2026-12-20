@@ -215,3 +215,11 @@ This is not a separate CHSE Class XII chapter, carries no Class XII marks, and i
 The following JEE Main/NEET units appear in the entrance syllabi but are not CHSE Class XII Chemistry chapters in the cited CHSE course list. Do not insert them into a CHSE XII chapter as prescribed Board content: Basic Concepts in Chemistry, Atomic Structure, Chemical Bonding and Molecular Structure, Chemical Thermodynamics, Equilibrium, Classification/Periodicity, p-Block Elements, Purification/Characterisation of Organic Compounds, Some Basic Principles of Organic Chemistry, Hydrocarbons, and Principles Related to Practical Chemistry. Some are Class XI foundations or practical syllabus. Use the actual entrance syllabus and class placement before producing an extension.
 
 ---
+
+
+## 5.4 Organic Chemistry cross-chapter reference sheets
+
+These two Chemistry-root pages support revision across C6–C9. They are **reference aids, not additional CHSE chapters**, and do not create new syllabus scope:
+
+- [Organic Chemistry Cheatsheet](/topics/chem/organic-cheatsheet/) — organised by concept (reagents, transformations, mechanisms, orders, tests and selectivity), not by chapter. It grows incrementally as each Organic chapter is researched.
+- [Named Reactions Sheet](/topics/chem/named-reactions/) — a source-checked catalogue of named organic transformations. Each entry retains its chapter/source provenance and defining conditions.
