@@ -196,3 +196,10 @@ sidebar:
 **Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
 
 **Answer:** Chloroform ($\ce{CHCl3}$) was historically used as an anaesthetic and is now mainly a solvent/intermediate; it is toxic and can form phosgene on oxidation. Carbon tetrachloride ($\ce{CCl4}$) was used as a solvent and in fire extinguishers but is hepatotoxic and environmentally harmful. CFC freons were refrigerants/propellants; they release chlorine radicals that deplete stratospheric ozone. DDT is a persistent insecticide that bioaccumulates and harms non-target wildlife, including birds.
+
+
+### Q30 — Explain why CFCs were replaced in many refrigeration and aerosol applications.
+
+**Probable · 5 marks · CHSE Class XII Chemistry Unit VI / NCERT chapter concept**
+
+**Answer:** Chlorofluorocarbons are chemically stable in the lower atmosphere, so they can persist long enough to reach the stratosphere. UV radiation releases chlorine radicals from them. These radicals catalytically convert ozone into oxygen and are regenerated, so a single radical can destroy many ozone molecules. CFCs therefore contribute to stratospheric ozone depletion and were phased out/restricted under international controls.

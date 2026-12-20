@@ -55,8 +55,8 @@ Discovery/record archives: [Lumi JEE Main chapter archive](https://www.lumineet.
 ## JEE Advanced provenance
 
 20 questions:
-- Third-party paper records are drawn from 2025, 2023, 2021, 2018, 2017, 2013 and IIT-JEE 2011 records where the question's tested chemistry and answer are sufficiently recoverable.
-- Original Advanced-style problems complete the bank and are labelled as original practice, never as PYQs.
+- Five third-party paper-record adaptations are drawn from 2025, 2023, 2021, 2018 and 2017 records where the tested chemistry and answer are sufficiently recoverable.
+- Fifteen original Advanced-style problems complete the bank and are labelled as original practice, never as PYQs.
 - Structure-image questions whose structures/options cannot be faithfully reproduced are not silently converted into guessed questions.
 - The 2026 official syllabus is used as the latest published reference. The 2027 syllabus is not claimed.
 
