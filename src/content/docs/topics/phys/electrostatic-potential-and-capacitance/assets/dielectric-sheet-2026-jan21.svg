@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
-  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue">
 <title id="title">Dielectric sheet of thickness one-third of plate separation</title>
 <desc id="desc">A dielectric slab of thickness d over 3 fills the full plate area in a parallel-plate capacitor with plate separation d. The upper and lower air gaps each have thickness d over 3.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
 <defs>
   <style>
     .plate{fill:none;stroke:var(--n0ct-primary);stroke-width:14}

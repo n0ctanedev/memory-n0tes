@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
-  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue">
 <title id="title">Perpendicular electric dipoles A and B with observation point X</title>
 <desc id="desc">Dipole A lies horizontally with its positive charge on the left and negative charge on the right. Dipole B lies vertically through the same centre O, with positive charge above and negative charge below. Point X lies to the right of O on the horizontal axial line of A and equatorial line of B.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
 <defs>
   <marker id="axisArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-muted)"/></marker>
   <style>
