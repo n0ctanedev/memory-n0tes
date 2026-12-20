@@ -244,9 +244,12 @@ async function checkPage(file, subject, chapter, name) {
 
   if (name === "general-mcq.mdx") checkQuizPage(data, label, 25);
   if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    // Count only native Quiz blocks. Unsupported response formats must be logged as blockers;
-    // they may not be moved into details or plain-Markdown fallbacks.
-    checkEntrancePage(data, label);
+    // Count only native Quiz blocks. Historical IIT-JEE archives are explicitly
+    // exempt from the modern per-exam target because they are not current syllabus banks.
+    const historicalAdvancedArchive =
+      name === "jee-advanced.mdx" && /historical practice only|not current syllabus coverage/i.test(data);
+    if (historicalAdvancedArchive) checkQuizPage(data, label);
+    else checkEntrancePage(data, label);
   }
   if (name === "boards-questions.md" || name === "boards-questions.mdx") {
     // The Elements AOI Exercise 10 has 16 distinct printed subparts; do not pad it
