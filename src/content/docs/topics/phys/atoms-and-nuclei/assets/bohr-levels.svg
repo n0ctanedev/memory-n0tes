@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">Hydrogen atom Bohr energy levels</title>
+<desc id="desc">Horizontal energy levels approach zero at the top as n increases. The ground state n equals 1 is shown at minus 13.6 electronvolts; an arrow from n equals 3 to n equals 2 indicates photon emission.</desc>
+<rect width="900" height="420" fill="var(--n0ct-base)"/>
+<defs>
+  <marker id="down" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 10L10 0Z" fill="var(--n0ct-secondary)"/></marker>
+  <style>
+    .level{stroke:var(--n0ct-primary);stroke-width:4}
+    .axis{stroke:var(--n0ct-border);stroke-width:2}
+    .text{fill:var(--n0ct-text-primary);font:600 21px system-ui,sans-serif}
+    .note{fill:var(--n0ct-text-muted);font:16px system-ui,sans-serif}
+  </style>
+</defs>
+<path d="M145 65V355" class="axis"/>
+<path d="M138 70H155M138 150H155M138 235H155M138 335H155" class="axis"/>
+<text x="120" y="76" class="note" text-anchor="end">0 eV</text>
+<text x="120" y="156" class="note" text-anchor="end">−0.85 eV</text>
+<text x="120" y="241" class="note" text-anchor="end">−3.40 eV</text>
+<text x="120" y="341" class="note" text-anchor="end">−13.6 eV</text>
+<path d="M230 70H785" class="level"/>
+<path d="M230 150H785" class="level"/>
+<path d="M230 235H785" class="level"/>
+<path d="M230 335H785" class="level"/>
+<text x="800" y="77" class="text">n = ∞</text>
+<text x="800" y="157" class="text">n = 4</text>
+<text x="800" y="242" class="text">n = 2</text>
+<text x="800" y="342" class="text">n = 1</text>
+<path d="M505 155V226" stroke="var(--n0ct-secondary)" stroke-width="4" marker-end="url(#down)"/>
+<text x="525" y="184" class="text">Emission</text>
+<text x="525" y="205" class="note">photon carries ΔE</text>
+<text x="510" y="390" class="note" text-anchor="middle">Energy levels are not drawn to vertical scale.</text>
+</svg>
