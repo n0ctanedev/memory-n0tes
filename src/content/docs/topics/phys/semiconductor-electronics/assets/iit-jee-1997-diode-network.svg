@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">Historical IIT-JEE 1997 diode-resistor network</title>
 <desc id="desc">Three branches connect left and right rails. The upper branch has a diode directed left to right, with 50 ohm forward resistance, in series with 150 ohms. The middle branch has an oppositely directed diode with 50 ohm forward resistance in series with an external 50 ohm resistor. The lower branch contains a 6 volt battery, positive on the left, and a 100 ohm resistor. The asked current is through the 100 ohm resistor.</desc>
-<rect width="820" height="470" fill="#fff"/>
-<defs><style>.w{stroke:#222a34;stroke-width:3.8;fill:none}.t{font:20px system-ui,sans-serif;fill:#222a34}.b{font:600 22px system-ui,sans-serif;fill:#222a34}.accent{font:600 20px system-ui,sans-serif;fill:#245fc4}</style></defs>
+<rect width="820" height="470" fill="var(--n0ct-base)"/>
+<defs><style>.w{stroke:var(--n0ct-text-primary);stroke-width:3.8;fill:none}.t{font:20px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.accent{font:600 20px system-ui,sans-serif;fill:var(--n0ct-primary)}</style></defs>
 <text class="b" x="55" y="44">Historical IIT-JEE 1997 · diode network</text>
 <path class="w" d="M100 95V350M720 95V350"/>
 <!-- D1 conducts left to right; diode forward resistance 50 ohms. -->
