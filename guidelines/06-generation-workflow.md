@@ -7,11 +7,11 @@ Follow this sequence whenever an AI or contributor is asked to generate/refactor
 ### Completed chapters are listed by default
 
 - Treat subject-index and sidebar registration as part of completing a chapter, not as a separate finalize-and-publish stage.
-- Once all required chapter pages contain real content, syllabus/source verification is complete, applicable Boards/General MCQ/JEE/NEET quotas and formats are satisfied, and repository checks pass, add the chapter slug to the subject registry in `n0ct.config.mjs`.
+- Once all required chapter pages contain real content, syllabus/source verification is complete, applicable Boards/General MCQ/JEE/NEET question targets and formats are met or source-backed shortfalls are documented, and repository checks pass, add the chapter slug to the subject registry in `n0ct.config.mjs`.
 - In the same change, add a DocCard for the chapter to the subject-root `index.mdx` and add/update its overview link in the subject-root `syllabus.md` wherever overview links are maintained. Keep the three navigation surfaces consistent.
 - The chapter sidebar helper already checks which page files exist. Register only the chapter itself; do not add optional-page entries for files that do not exist, and never create placeholders to fill the sidebar.
 - Preserve the chapter page's subject-topic association metadata required by the integration (for example, `topic: biology`). This metadata associates pages with a subject; it does not replace adding a completed chapter to the registry.
-- If the requested work is explicitly partial, or mandatory content, source verification, question quotas or checks remain incomplete, leave the chapter unlisted and report the exact outstanding gap. Do not list a chapter merely because an overview file exists.
+- If the requested work is explicitly partial, or mandatory content, source verification, question-target accounting/shortfalls or checks remain incomplete, leave the chapter unlisted and report the exact outstanding gap. Do not list a chapter merely because an overview file exists.
 - A draft PR may contain a completed, listed chapter. PR draft status and merge/deployment status do not determine whether a complete chapter belongs in the sidebar. A complete chapter is registered in the chapter PR; incomplete work remains unlisted.
 
 ### Announcements and PWA notifications — opt-in only
