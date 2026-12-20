@@ -30,7 +30,7 @@ Native Starlight Quiz blocks are required for **General MCQ, JEE Main, JEE Advan
 
 ### Interactive Quiz banks
 
-Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question only counts toward its page quota when it is represented by a valid Quiz block.
+Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question only counts toward its page target when it is represented by a valid Quiz block.
 
 - Single-correct and multiple-correct questions use the plugin's native checkbox-list syntax (`- [x]` / `- [ ]`). Multiple correct answers are represented by multiple checked choices.
 - Exact-response questions may use the plugin's fill-in-the-blank syntax (`[[answer]]`) only when the original response can be faithfully and deterministically graded by its exact-match behaviour. State any required unit, sign and rounding format in the stem. Do not assume numerical tolerance, aliases or symbolic equivalence.
@@ -169,7 +169,7 @@ A deliberate visual-source audit is required for every chapter whose concepts na
 - Inspect the original paper page/figure, not only OCR or text extraction. Preserve a source diagram's labels, axes, points, units, scale, shading and orientation when adapting a PYQ; do not redraw it in a way that changes the problem.
 - Search for graph-dependent questions in official papers and reputable chapter-wise PYQ collections. Record the year/paper/shift and source where the source can be verified.
 - When a suitable verified PYQ is diagrammatic, retain the actual source diagram. If the maintainer requests a redraw, or the diagram must be redrawn for faithful accessible/theme-adaptive presentation, create a faithful, clearly attributed version without changing its information. Do not omit or substitute a maintainer-specified diagram because of an independent licensing assessment.
-- When the selected PYQs contain no suitable visual problem, write original **Practice** questions that genuinely require reading a graph/diagram. Do not fabricate a PYQ or imply that an original illustration appeared in an official paper.
+- Search both the official/third-party PYQ pool and the published sample/publisher pool for suitable visual questions. Only after both pools are exhausted may an original graph/diagram problem be written to address a genuine uncovered skill, and it must meet the target exam's real difficulty. Do not write a visual merely to satisfy a visual or question-count target. Clearly label original practice and never imply that its illustration appeared in an official paper.
 - Prefer graphs that carry essential information: an AOD graph of $f$ or $f'$ for monotonicity/extrema/concavity, or an Integrals graph of an integrand for signed area, symmetry or definite-integral properties. Include geometry/curve diagrams where the question depends on intersections or a bounded region.
 - Do not add decorative figures merely to meet a quota. A diagram must change, constrain or clarify the reasoning required to solve the question.
 - Include a concise alt description and ensure the image remains legible on mobile. Use original SVGs for mathematical plots when appropriate.
