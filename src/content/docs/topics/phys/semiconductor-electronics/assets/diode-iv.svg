@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">Conventional diode current-voltage characteristic</title>
 <desc id="desc">Voltage is on the horizontal axis and current on the vertical axis. Forward bias is in the first quadrant: after the knee voltage, positive current rises steeply. Reverse bias is in the third quadrant: a small negative reverse-saturation current stays nearly constant until reverse breakdown, where current becomes sharply more negative. The curve is schematic and not to scale.</desc>
-<rect width="960" height="600" fill="#fff"/>
+<rect width="960" height="600" fill="var(--n0ct-base)"/>
 <defs>
  <style>
- .axis{stroke:#242a33;stroke-width:3.2;fill:none}.curve{stroke:#205fc2;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
- .guide{stroke:#77808e;stroke-width:2;stroke-dasharray:7 7;fill:none}
- .label{font:600 22px system-ui,sans-serif;fill:#242a33}.body{font:17px system-ui,sans-serif;fill:#475161}
- .blue{font:600 19px system-ui,sans-serif;fill:#205fc2}.red{font:600 18px system-ui,sans-serif;fill:#a52b2b}
+ .axis{stroke:var(--n0ct-text-primary);stroke-width:3.2;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+ .guide{stroke:var(--n0ct-border);stroke-width:2;stroke-dasharray:7 7;fill:none}
+ .label{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.body{font:17px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
+ .blue{font:600 19px system-ui,sans-serif;fill:var(--n0ct-primary)}.red{font:600 18px system-ui,sans-serif;fill:var(--n0ct-danger)}
  </style>
- <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#242a33"/></marker>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker>
 </defs>
 <text class="label" x="70" y="52">p–n junction diode: V–I characteristic</text>
 <!-- Axes. Origin (455,300); positive V right, positive I up. -->
