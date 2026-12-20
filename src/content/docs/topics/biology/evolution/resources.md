@@ -29,7 +29,7 @@ The updated chapter overview follows NCERT Biology Class XII, Chapter 6, section
 | 6.1 Origin of life | Big Bang / Earth timeline; special creation, spontaneous generation, panspermia and biogenesis; Oparin–Haldane; Pasteur; Miller's 1953 experiment; non-cellular and first cellular forms. |
 | 6.2 Evolution of life forms — a theory | Darwin's Beagle observations, Wallace, common ancestry, geological time and reproductive fitness. |
 | 6.3 Evidences for evolution | Fossils and radioactive dating; Haeckel and von Baer; homologous and analogous organs with NCERT examples; biochemical similarities; artificial selection; industrial melanism. |
-| 6.4 Adaptive radiation | Darwin's finches; Australian marsupials; placental–marsupial convergent examples. |
+| 6.4 Adaptive radiation | Darwin's finches; NCERT's Australian marsupial list; placental–marsupial convergent examples. |
 | 6.5 Biological evolution | Bacterial colony selection example; inherited fitness; Lamarck's giraffe proposal; Malthus and struggle for existence. |
 | 6.6 Mechanism of evolution | Hugo de Vries, evening primrose, mutation and saltation; Darwinian gradualism. |
 | 6.7 Hardy–Weinberg principle | Allele/genotype frequencies; all five disturbing factors; founder effect; microbial selection; stabilising, directional and disruptive selection. |
