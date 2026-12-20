@@ -7,7 +7,7 @@ Keep the existing overview's content structure and presentation. The extension c
 - Keep concise, complete, exam-oriented notes.
 - Preserve definitions, laws, conditions, assumptions, units, exceptions, sign conventions, notation, diagrams, graphs, classifications and useful textbook examples.
 - Use headings, tables, callouts and short explanations. Avoid filler, generic study advice and repeated explanations.
-- Put the Hindi revision-video tabs at the very top of the chapter, before the notes.
+- Put the synced revision-video tabs at the very top of the chapter, before the notes; prefer Hindi/Hinglish candidates when suitable, but do not block another relevant public candidate solely because of language.
 - Keep the existing chapter map/quick navigation and final revision summary when present.
 - Maths follows Elements notation and treatment; distinguish CHSE scope from textbook extensions where relevant.
 - PCB notes use NCERT terminology and treatment while respecting CHSE scope.
