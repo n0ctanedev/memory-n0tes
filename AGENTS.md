@@ -22,6 +22,8 @@ Before Organic Chemistry work, read the root [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC
 - Once this deliberately single-page foundation module is complete and passes checks, list it in the Chemistry subject index, sidebar registry and subject syllabus in the same PR. This is its complete intended scope; do not leave it unlisted merely because it has no exam banks or videos.
 - Do not create an announcement or PWA Chapter Updates notification unless the maintainer separately requests that specific notification.
 - For each Class XII Organic chapter, source named reactions from that chapter's checked source material and update `src/content/docs/topics/chem/named-reactions.mdx` in the same PR. Preserve the full reaction skeleton/conditions, definition, aliases, variants and provenance; never bulk-fill the catalogue from memory.
+- Incrementally maintain `src/content/docs/topics/chem/organic-cheatsheet.mdx` as a cross-chapter reference. Section it by subject matter—not chapter sequence—with clear sections for reagents, transformations/reaction families, mechanisms, orders/selectivity, tests and conversions. A reagent (for example, Grignard reagent) belongs here, not in the named-reaction list. Add new content to existing categories, record its source chapter and keep CHSE and entrance-only scope distinct.
+- Keep both Chemistry-root reference pages listed in Chemistry navigation, the Chemistry overview and the Chemistry syllabus reference section.
 
 ## Mandatory syllabus gate
 
