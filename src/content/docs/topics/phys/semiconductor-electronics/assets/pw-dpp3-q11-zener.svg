@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">PW Lakshya JEE Semiconductor DPP 3 question 11 Zener regulator</title>
 <desc id="desc">A 9 volt source feeds a 200 ohm series resistor. At the regulated output node, a Zener diode with reverse breakdown voltage 5.6 volts and an 800 ohm load resistor are connected in parallel across the return rail. The Zener current equals the 17 milliamp series current minus the 7 milliamp load current.</desc>
-<rect width="780" height="440" fill="#fff"/>
-<defs><style>.w{stroke:#252b34;stroke-width:3.5;fill:none}.z{stroke:#245fc4;stroke-width:3.3;fill:none}.t{font:20px system-ui,sans-serif;fill:#252b34}.b{font:600 22px system-ui,sans-serif;fill:#252b34}.a{font:600 18px system-ui,sans-serif;fill:#245fc4}</style></defs>
+<rect width="780" height="440" fill="var(--n0ct-base)"/>
+<defs><style>.w{stroke:var(--n0ct-text-primary);stroke-width:3.5;fill:none}.z{stroke:var(--n0ct-primary);stroke-width:3.3;fill:none}.t{font:20px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.a{font:600 18px system-ui,sans-serif;fill:var(--n0ct-primary)}</style></defs>
 <text class="b" x="48" y="44">9 V Zener regulator · Rₛ = 200 Ω · Rₗ = 800 Ω</text>
 <!-- Positive supply and series resistor. -->
 <path class="w" d="M130 130V190M130 248V340H690"/>
