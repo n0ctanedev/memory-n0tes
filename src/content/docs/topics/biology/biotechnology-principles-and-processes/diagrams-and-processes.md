@@ -46,11 +46,13 @@ The sequence is palindromic when each strand is read in the 5′→3′ directio
 ## Polymerase chain reaction (PCR)
 
 ```mermaid
-flowchart LR
-  A["Template DNA + primers + dNTPs + Taq polymerase"] --> B["Denaturation<br/>DNA strands separate"]
-  B --> C["Annealing<br/>Primers bind target"]
-  C --> D["Extension<br/>Taq extends primers"]
-  D --> E["New double-stranded DNA"]
+flowchart TD
+  A["Template DNA + primers + dNTPs + Taq polymerase"]
+  B["Denaturation: heat separates DNA strands"]
+  C["Annealing: primers bind complementary target sites"]
+  D["Extension: Taq polymerase synthesises DNA 5'-to-3'"]
+  E["New double-stranded DNA"]
+  A --> B --> C --> D --> E
   E -->|"Repeat cycles"| B
 ```
 
