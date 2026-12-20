@@ -1,0 +1,74 @@
+---
+title: "Biotechnology — Principles and Processes — Resources"
+description: "NCERT/CHSE source register, chapter videos, question provenance and validation notes."
+topic: biology
+sidebar:
+  label: "Resources"
+  order: 8
+---
+
+# Biotechnology — Principles and Processes · Source and verification record
+
+## Syllabus authority and notes
+
+- [CHSE Odisha Biology syllabus — official PDF](https://chseodisha.nic.in/wp-content/uploads/2024/11/Biology-CHSE-2023.pdf) — 2023–24 subject syllabus. Unit IX Zoology includes genetic engineering (recombinant DNA technology).
+- [Biology subject syllabus map](/topics/biology/syllabus/) — B9, Biotechnology — Principles and Processes (Zoology); NEET UG 2026 Unit 9 covers genetic engineering / recombinant DNA technology.
+- [NCERT Class XII Biology, Chapter 9 — Biotechnology: Principles and Processes](https://ncert.nic.in/textbook/pdf/lebo109.pdf) — scientific terminology, tool descriptions and process sequence used as the notes baseline.
+- [CHSE Odisha Zoology Question Bank 2023 — official PDF](https://chseodisha.nic.in/sites/default/files/2023-10/Zoology%20Qn%20Bank.pdf) — official question bank, not an annual examination paper. Its Biotechnology section includes short-answer prompts on essential vector features, gene cloning, recombinant DNA, plasmids, genetic engineering, PCR, gel electrophoresis and palindromes; comparison prompts on DNA polymerase/ligase and plasmid/cosmid; and a long-answer prompt on the mechanism of recombinant DNA technology. This source grounds the Board practice bank.
+
+**Weightage note:** CHSE Unit IX Zoology carries 6 marks shared with the Botany chapter *Biotechnology and its Applications*. The syllabus does not give a separate official chapter-level allocation. No marks are predicted here.
+
+## Revision-video source record
+
+| Slot | Candidate | Available listing details |
+|---|---|---|
+| Quick Revision | [Biotechnology Principles and Processes — Quick Revision](https://www.youtube.com/watch?v=BwoRcg6i_iY) | Jwalpa Coaching Classes; published 18 March 2026. Public YouTube search listing; educator and runtime not listed. |
+| Chapter One-Shot | [Biotechnology: Principles and Process One Shot](https://www.youtube.com/watch?v=PqzJfOddRWE) | NCERT Wallah (verified channel); published 3 February 2025; listed runtime 3:07:30. Coverage listing includes genetic engineering, recombinant DNA construction, restriction enzymes, gel electrophoresis, PCR, vectors, transformation, bioreactors and downstream processing. |
+
+## Biology figures and process assets
+
+- The diagrams page uses original Mermaid flowcharts and text schematics for sequences and mechanisms. No static external scientific image is embedded; therefore no raster/SVG background or source-licence dependency is introduced.
+- Verify labels and process order against NCERT Chapter 9 before relying on the diagrams in revision.
+
+## Boards Questions provenance
+
+- **30 written-response questions** in Q01–Q30 format; 2-, 3- and 5-mark styles.
+- The principal source is the official CHSE Odisha Zoology Question Bank 2023, Biotechnology section (printed/PDF page 14 for core short notes; comparison prompts on DNA polymerase/ligase and plasmid/cosmid; long-answer prompt on recombinant DNA technology appears in the following section of the PDF).
+- Questions are written-response practice, adapted from the question bank's chapter prompts and the NCERT process sequence. They are not represented as verbatim annual Board PYQs and no official marks are implied.
+
+## NEET question-bank source-status ledger
+
+**20 questions · 0 official-paper-verified PYQs · 20 Tier 2 third-party paper records · 0 published sample-paper items · 0 original filler.**
+
+The question-level paper locators below are reported by the [NEET JEE Master Academy chapter archive](https://www.neetmaster.academy/neet-chapter-wise-pyqs/biology/biotechnology-principles-and-processes). The source is a secondary archive, not NTA. The original official booklet and final key were not individually matched in this chapter pass; all items remain Tier 2 even where the archive states that its solutions use official keys.
+
+| Quiz ID | Reported paper locator | Topic |
+|---|---|---|
+| bio-bpp-neet-01 | NEET 2025 Q95 | DNA separation, gel electrophoresis and elution |
+| bio-bpp-neet-02 | NEET 2025 Q101 | Blue–white screening |
+| bio-bpp-neet-03 | NEET 2025 Q117 | Enzymes used in gene cloning |
+| bio-bpp-neet-04 | NEET 2025 Q149 | PCR amplification |
+| bio-bpp-neet-05 | NEET 2025 Q173 | Recombinant colony selection |
+| bio-bpp-neet-06 | NEET 2024 Q111 | Vector/origin of replication |
+| bio-bpp-neet-07 | NEET 2024 Q132 | Restriction recognition sequences |
+| bio-bpp-neet-08 | NEET 2024 Q163 | Ti plasmid |
+| bio-bpp-neet-09 | NEET 2024 Q183 | pBR322 ori and rop |
+| bio-bpp-neet-10 | NEET 2023 Q106 | Chilled ethanol and DNA precipitation |
+| bio-bpp-neet-11 | NEET 2023 Q109 | Biolistics / gene gun |
+| bio-bpp-neet-12 | NEET 2023 Q123 | Ethidium bromide visualisation |
+| bio-bpp-neet-13 | NEET 2023 Q150 | Recombinant DNA workflow |
+| bio-bpp-neet-14 | NEET 2023 Q180 | Cloning vector vs labelled probe |
+| bio-bpp-neet-15 | NEET 2022 Q106 | PCR application |
+| bio-bpp-neet-16 | NEET 2022 Q112 | Gel electrophoresis and elution |
+| bio-bpp-neet-17 | NEET 2022 Q142 | EcoRI palindromic site |
+| bio-bpp-neet-18 | NEET 2022 Q186 | Vector features |
+| bio-bpp-neet-19 | NEET 2021 Q115 | PCR sequence |
+| bio-bpp-neet-20 | NEET 2019 Q113 | Bioreactor |
+
+## Validation record
+
+- Scope used: CHSE Biology 2023–24 and NMC/NEET UG 2026 Unit 9; no JEE Biology page is created because JEE has no Biology paper.
+- Question quotas: General MCQ 25; Boards Questions 30; NEET 20.
+- All NEET records are visibly Tier 2 and linked to the chapter-wise archive. No selected record is represented as independently paper/key verified.
+- Diagrams use Mermaid flowcharts; no static image assets are embedded.
+- Repository validation commands npm run check and npm run build should be run after the chapter files and navigation are in place; actual results are reported in the PR.
