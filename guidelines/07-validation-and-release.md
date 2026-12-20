@@ -13,7 +13,7 @@ Before a PR, confirm:
 - Distinct formula variants/cases are separated by blank lines and are not crammed into one dense display.
 - Derivations show reproducible steps and assumptions.
 - Diagrams are scientifically/academically accurate, labelled, legible, use meaningful alt text and have visible source attribution/provenance. Premade Biology diagrams are preferred; a clear PNG is allowed. Do not use hand-drawn anatomical approximations.
-- Every Biology Mermaid block is parsed and rendered by `npm run check:mermaid`; all Biology Markdown/MDX pages are included in the scan. Each rendered diagram also receives a visual and scientific review for correct relationships, arrows, sequence, labels and responsive fit.
+- Every Biology Mermaid block is parsed and rendered in real Chromium by `npm run check:mermaid` at desktop (1440 px) and mobile (390 px) widths; all Biology Markdown/MDX pages are included in the scan. The check confirms non-empty SVG/text geometry and no horizontal overflow. Each changed diagram also receives a visual and scientific review for correct relationships, arrows, sequence, labels and responsive fit.
 - Every diagram/image is screen-fit at common viewport sizes, preserves aspect ratio, remains within content width and ordinarily fits within 70vh without horizontal scrolling. If labels are unreadable when scaled, split or replace the source.
 - Subject overview pages use Starlight-N0ct DocGrid/DocCard; all cautions and syllabus warnings use N0ctane Callout rather than native Aside/Markdown callout syntax.
 - JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
