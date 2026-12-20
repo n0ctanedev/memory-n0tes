@@ -15,14 +15,14 @@ These are mandatory search preferences within the strict source/teacher whitelis
 
 ## Strict source and teacher whitelist
 
-Revision videos may come **only** from these sources:
+Revision videos should come from these approved sources. A direct link explicitly supplied by the maintainer for a named chapter is also permitted as a one-off, chapter-specific override; this does not approve that provider for general video discovery:
 
 1. **Official Physics Wallah (PW) YouTube channels and their verified branch channels**, including Physics Wallah, JEE Wallah, PW JEE English, PW Hindi Medium, NCERT Wallah and any additional branch channel whose official ownership/network status is demonstrably verified. The named examples are not an exhaustive list.
 2. **Verified personal YouTube channels of established PW teachers**. Channel ownership and the teacher's PW affiliation must both be independently verified.
 3. **The official Next Toppers Class 12 / 12th Science channel**.
 4. **The official Science and Fun Education channel**.
 
-Do not use other coaching providers, aggregators, unofficial re-upload channels or individual tutors—even when their videos match the desired duration. In particular, do not use All About Mathematics, VidyaWise / CBSEClass Videos, JEE Nexus / Unacademy, Vora Classes, Dear Sir or random recommendation-site channels.
+Do not independently source other coaching providers, aggregators, unofficial re-upload channels or individual tutors—even when their videos match a desired duration. In particular, do not use All About Mathematics, VidyaWise / CBSEClass Videos, JEE Nexus / Unacademy, Vora Classes, Dear Sir or random recommendation-site channels, except when the maintainer explicitly supplies a specific link for one named chapter under the one-off override above.
 
 ### Approved Mathematics teachers
 
