@@ -4,7 +4,7 @@
 
 Use this source order for every subject and every revision-video slot:
 
-1. **Physics Wallah (PW) first.** Search official PW channels and official PW-owned subchannels/verified branches. Relevant examples include Physics Wallah, PW Hindi Medium, PW Vidyapeeth Hindi Medium, NCERT Wallah and Competition Wallah.
+1. **Physics Wallah (PW) first.** Search official PW channels and official PW-owned subchannels/verified branches. Relevant examples include Physics Wallah, PW Hindi Medium, PW Vidyapeeth Hindi Medium, NEET Wallah हिन्दी माध्यम, NCERT Wallah and Competition Wallah.
 2. **Next Toppers second.** Use the official **Next Toppers - 12th Science** channel only when no suitable Hindi PW candidate is available for that specific slot.
 
 These are the only permitted channel families. **Do not embed content from any other channel**, including independent educators, teacher-owned channels, other coaching institutes or otherwise reputable public educational channels. A maintainer-supplied link from another channel does not override this rule unless the maintainer explicitly asks for that specific exception.
