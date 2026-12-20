@@ -13,10 +13,11 @@ Before a PR, confirm:
 - Distinct formula variants/cases are separated by blank lines and are not crammed into one dense display.
 - Derivations show reproducible steps and assumptions.
 - Diagrams are scientifically/academically accurate, labelled, legible, use meaningful alt text and have visible source attribution/provenance. Premade Biology diagrams are preferred; a clear PNG is allowed. Do not use hand-drawn anatomical approximations.
+- Every Biology Mermaid block is parsed and rendered by `npm run check:mermaid`; all Biology Markdown/MDX pages are included in the scan. Each rendered diagram also receives a visual and scientific review for correct relationships, arrows, sequence, labels and responsive fit.
 - Every diagram/image is screen-fit at common viewport sizes, preserves aspect ratio, remains within content width and ordinarily fits within 70vh without horizontal scrolling. If labels are unreadable when scaled, split or replace the source.
 - Subject overview pages use Starlight-N0ct DocGrid/DocCard; all cautions and syllabus warnings use N0ctane Callout rather than native Aside/Markdown callout syntax.
 - JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
-- Each chapter should search for distinct Quick Revision and Chapter One-Shot candidates; Focused Revision and Extended Chapter One-Shot are optional. Under-30-minute, 15–20-minute and 120–150-minute bands are preferences, not hard gates. Add a relevant public candidate as soon as it is found rather than waiting for full metadata validation. Keep unknown duration, educator, publication date and coverage details unclaimed. Never embed a video explicitly marked private, members-only, deleted or unavailable.
+- Each chapter should search for distinct Quick Revision and Chapter One-Shot candidates; Focused Revision and Extended Chapter One-Shot are optional. Under-30-minute, 15–20-minute and 120–150-minute bands are preferences, not hard gates. For every slot, search official PW channels first and the official Next Toppers - 12th Science channel second. No other channels are permitted. Spoken instruction must be Hindi; English technical terms are acceptable, but English-medium narration is not. Verify channel family and language before embedding. Add eligible public candidates without waiting for full metadata; keep unknown duration, educator, publication date and coverage details unclaimed. Never embed a video explicitly marked private, members-only, deleted or unavailable.
 - Record the public video title, channel, educator, language, runtime and chapter scope to the extent those details are available. A public YouTube result or channel post is sufficient to add a useful candidate; a fetch/preview error does not prove that a video is private. Do not invent missing metadata.
 - Boards Questions begins with a section index, contains at least **30 distinct numbered written-response questions**, and supplies complete, checked worked answers in the established Markdown format. Use 2-, 3- and 5-mark styles; no MCQs or native Quiz blocks.
 - Maths Board source priority was followed: Elements textbook first, then verified official CHSE question banks/actual CHSE papers, then Odisha Government CHSE-pattern workbooks/question banks, and clearly labelled original practice only for a documented remaining gap. Each item has verified provenance and CHSE M1 scope.
@@ -37,7 +38,7 @@ Before a PR, confirm:
 - Ordinary chapter work has not added or modified chapter announcements or PWA Chapter Updates entries.
 - All four subject roots have their own `syllabus.md`; root `SYLLABUS.md` remains the shared source/session/weightage index.
 - Maths/Physics/Chemistry root Formula Sheets contain actual compacted formulas from every currently available chapter sheet plus links to detailed references; they are not link-only indexes.
-- PCM video discovery should search both Next Toppers and PW; Biology should prioritise PW. These are preferences rather than exclusive source gates.
+- All revision videos follow a strict source order: PW first, then Next Toppers - 12th Science only as fallback. Spoken content must be Hindi. No other channel family is permitted.
 - Subject/chapter indexes, overview/notes pages and formula/rule sheets each have a focused, unique `tags` array of no more than 20 entries.
 - Search tags identify individual heading concepts, named laws, formulas, reactions, definitions and methods; separate items are not combined into broad multi-topic tags.
 - `integrations.tags.show` is false so internal search tags are not displayed as page chips.
@@ -96,6 +97,7 @@ These channels are separate from chapter navigation and are **opt-in only**.
 - Private, members-only, deleted, removed or explicitly unavailable videos must never be embedded.
 - Add useful candidates without waiting for full metadata validation. A public YouTube result or public channel post is sufficient to proceed; unknown credits/runtime must remain unknown, not guessed.
 - A fetch/preview error by itself does not prove that a video is private. Do not label it private without evidence. When public availability is uncertain and no public listing supports it, choose another candidate.
+- The mandatory channel whitelist is official PW channels first, then official Next Toppers - 12th Science only as fallback. Every embedded lecture must be Hindi-language in its spoken instruction. Do not embed videos from other channels or English-medium videos; leave the slot unfilled when no eligible public candidate exists.
 
 ## Automated checks
 
