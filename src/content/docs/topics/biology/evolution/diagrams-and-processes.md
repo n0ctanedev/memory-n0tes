@@ -179,6 +179,8 @@ The selective condition favours a pre-existing inherited variant. Bacteria can m
 - Different beak forms are associated with seed-eating, insectivorous and vegetarian diets.
 - Australian marsupials are another NCERT example of adaptive radiation.
 
+**NCERT Australian marsupial forms:** Tasmanian wolf, sugar glider, tiger cat, marsupial mole, banded anteater, koala, marsupial rat, bandicoot, wombat and kangaroo.
+
 ### Convergent evolution — placental and Australian marsupial forms
 
 | Placental mammal | Australian marsupial |
