@@ -92,7 +92,7 @@ const maths = [["relations-and-functions","Relations and Functions"],["continuit
 /** @type {Array<[string, string]>} */
 const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
 /** @type {Array<[string, string]>} */
-const chemistry = [["organic-basics","Organic Foundations"],["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
+const chemistry = [["organic-basics","Organic Foundations"],["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"],["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"]];
 /** @type {Array<[string, string]>} */
 const biology = [["human-reproduction","Human Reproduction"],["evolution","Evolution"],["molecular-basis-of-inheritance","Molecular Basis of Inheritance"]];
 
