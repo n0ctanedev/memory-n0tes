@@ -86,6 +86,7 @@ The overview now follows the source order: the short Hindi rapid-revision slot u
 | Chapter One-Shot | [मानव जनन — One Shot](https://www.youtube.com/watch?v=7oGvrT6oC1w) | PW Hindi Medium; Hindi-medium lesson | Educator not listed; 10 October 2022; runtime not listed |
 
 The Next Toppers video is a fallback for Quick Revision only; the full-chapter tab uses PW. The PW Hindi Medium page and the Hindi title identify the one-shot as Hindi-medium. Both are chapter-specific revision aids; check the notes and CHSE syllabus for exact Odisha Board scope. No other channel is embedded.
+
 ## Scientific diagram and asset audit
 
 - The Biology branch contains one chapter: Human Reproduction, with a subject-root Biology index and a dedicated Diagrams & Processes page. The chapter overview now uses two externally hosted, pre-made anatomy SVGs instead of the former hand-drawn chapter assets.
