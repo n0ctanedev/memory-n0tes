@@ -33,9 +33,9 @@ jobs:
       - name: Install dependencies
         id: install_dependencies
         run: npm install --no-audit --no-fund
-      - name: Install headless DOM for Mermaid syntax validation
-        run: npm install --no-save --no-package-lock jsdom@26.1.0
-      - name: Validate Human Reproduction Mermaid syntax
+      - name: Install Chromium for Mermaid browser validation
+        run: npx playwright install --with-deps chromium
+      - name: Validate all Biology Mermaid diagrams
         run: npm run check:mermaid
       - name: Type and content checks
         run: npm run check

@@ -12,7 +12,7 @@
     "check:content": "node scripts/check-content.mjs",
     "check:katex": "node scripts/check-katex.mjs",
     "check:assets": "node scripts/check-svg-assets.mjs",
-    "check:mermaid": "node scripts/check-human-reproduction-mermaid.mjs"
+    "check:mermaid": "node scripts/check-biology-mermaid.mjs"
   },
   "engines": {
     "node": ">=22.22.0"
@@ -36,7 +36,8 @@
   },
   "devDependencies": {
     "dompurify": "^3.5.1",
-    "mermaid": "^12.2.0"
+    "mermaid": "^12.2.0",
+    "playwright": "1.66.1"
   },
   "overrides": {
     "katex": "^0.19.1"
