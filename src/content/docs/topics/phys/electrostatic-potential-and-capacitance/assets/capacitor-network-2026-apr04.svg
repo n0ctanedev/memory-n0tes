@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
+  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
 <title id="title">Capacitor network for JEE Main 2026 April 4 Shift 2 question 37</title>
 <desc id="desc">A top bridge wire connects terminal A to node N. C1 connects A to midpoint M and C2 connects M to N, so C1 and C2 are in parallel. C4 connects M to terminal B; C3 connects N to terminal B.</desc>
 <defs>

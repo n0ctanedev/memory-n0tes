@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc" style="--n0ct-base:#fff;--n0ct-surface:#fff;--n0ct-background:#fff;--n0ct-text-primary:#111827;--n0ct-text-muted:#475569;--n0ct-border:#64748b;--n0ct-primary:#1d4ed8;--n0ct-secondary:#b45309;--n0ct-accent:#0f766e;--n0ct-highlight:#dbeafe">
+  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF"/>
 <title id="title">Positive and negative deviations from Raoult's law</title>
 <desc id="desc">The ideal total-pressure line connects pure-component endpoints. A positive-deviation curve lies above it, and a negative-deviation curve lies below it.</desc>
 <rect width="900" height="560" fill="var(--n0ct-base)"/>
