@@ -28,11 +28,14 @@ Older textbook material may expand GEAC as “Genetic Engineering Approval Commi
 
 ## Revision-video source record
 
-| Slot | Candidate | Available listing details |
-|---|---|---|
-| Quick Revision | [Biotechnology and its Applications — Quick Revision](https://www.youtube.com/watch?v=PryW21BFF9Y) | Jwalpa Coaching Classes; public listing dated 18 March 2026; educator/runtime not listed. |
-| Chapter One-Shot | [Biotechnology and its Applications Class 12 One Shot](https://www.youtube.com/watch?v=ZVEEGaM7Hp0) | NCERT Wallah (verified channel), Aarushi Ma'am; published 2 February 2026. Public listing timestamps cover GM crops, RNA silencing, insulin, gene therapy, molecular diagnosis, transgenic animals and ethical issues; runtime is not listed here. |
+Both slots now use PW content. The quick-revision slot is a concise NCERT Wallah mind-map recap; the full chapter uses the explicitly Hindi-medium NEET Wallah channel.
 
+| Slot | Embedded candidate | Channel and language | Public metadata |
+|---|---|---|---|
+| Quick Revision | [Biotechnology and Its Applications in 45 Minutes](https://www.youtube.com/watch?v=l5i-F7Usr50) | NCERT Wallah (Physics Wallah); Hindi classroom explanation with English Biology terms | Educator not listed; 20 December 2024; 45:33 (45 min) listed |
+| Chapter One-Shot | [Biotechnology and its Applications in One Shot — जैव प्रौद्योगिकी एवं उसके उपयोग](https://www.youtube.com/watch?v=oa5jICcQ5kM) | NEET Wallah हिन्दी माध्यम (Physics Wallah); Hindi-medium lesson | Educator and publication date not listed; 1:35:10 (95 min) listed |
+
+No non-PW channel is embedded. The one-shot is NEET-oriented; use the chapter notes and CHSE syllabus for the Odisha Board scope.
 ## Diagrams and process assets
 
 - The diagrams/process page uses original Mermaid flowcharts for Bt toxin action, RNAi, recombinant insulin, ex-vivo ADA gene therapy, molecular diagnosis and transgenic-animal applications.

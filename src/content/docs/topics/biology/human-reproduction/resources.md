@@ -78,10 +78,14 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 
 ## Hindi revision-video audit
 
-- **Quick Revision — found:** [Human Reproduction in 25 Min. | Class 12th Biology Chapter-2 Rapid Revision](https://www.youtube.com/watch?v=DWqg0kodkuU) — Next Toppers - 12th Science, Apeksha Ma'am, published 29 September 2026; listed runtime 25:13. This is within the required under-30-minute slot and is from the approved channel list.
-- **Selected full-chapter one-shot (PW):** [Human Reproduction in 100 Minutes | Class 12th Zoology | Mind Map Series](https://www.youtube.com/watch?v=Ib4tV0h0Zys) — verified NCERT Wallah / PW channel, published 21 October 2024; runtime **1:41:25 (101 min)** on the channel's video listing. The full timestamp record runs through parturition and the final recap at 1:40:50. Coverage includes male/female systems, gametogenesis, menstrual cycle, fertilisation, implantation, embryonic development and parturition. The presenter is not named in the video metadata, so the page credits `Educator not listed`. It is an NCERT/CBSE-oriented mind-map lesson; compare with the CHSE syllabus list above for board-specific wording.
-- **Full chapter one-shot — filled:** the PW / NCERT Wallah 101-minute lesson is embedded in the Chapter One-Shot tab. The existing Next Toppers 25:13 lesson remains in the Quick Revision tab.
-- Optional focused micro-revision (15–20 minutes) and extended one-shot (120–150 minutes) were not selected. Re-check approved channels for new uploads before filling those slots.
+Both required video slots now use PW-owned channels. The short mind-map recap is used for Quick Revision, while the Hindi Medium lecture provides the chapter-level one-shot.
+
+| Slot | Embedded candidate | Channel and language | Public metadata |
+|---|---|---|---|
+| Quick Revision | [Human Reproduction in 30 Minutes — Revision Mind-Map](https://www.youtube.com/watch?v=siiBf14wIpo) | NCERT Wallah (Physics Wallah); Hindi classroom explanation with English Biology terms | Educator not listed; 4 November 2022; 34:53 listed |
+| Chapter One-Shot | [मानव जनन — One Shot](https://www.youtube.com/watch?v=7oGvrT6oC1w) | PW Hindi Medium; Hindi-medium lesson | Educator not listed; 10 October 2022; runtime not listed |
+
+The NCERT Wallah mind-map is a revision aid, not a substitute for the chapter notes. The PW Hindi Medium listing and Hindi title identify the one-shot as Hindi-medium. Both are chapter-specific revision aids; check the notes and CHSE syllabus for exact Odisha Board scope. No non-PW channel is embedded.
 
 ## Scientific diagram and asset audit
 

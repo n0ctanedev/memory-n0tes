@@ -84,12 +84,13 @@ flowchart TD
   A --> D["Gene flow"]
   A --> E["Genetic drift"]
   A --> F["Natural selection"]
-  B --> G["Allele / genotype frequencies may change"]
-  C --> G
+  B --> G["Allele frequencies may change"]
   D --> G
   E --> G
   F --> G
-  G --> H["Evolution across generations"]
+  C --> H["New allele combinations / genotype frequencies"]
+  G --> I["Evolution across generations"]
+  H --> I
 ~~~
 
 - Mutation introduces new alleles.
@@ -143,11 +144,11 @@ flowchart TD
 
 ~~~mermaid
 flowchart TD
-  A["Early hominoid forms"] --> B["Australopithecines"]
-  B --> C["Early Homo: Homo habilis"]
-  C --> D["Homo erectus"]
-  D --> E["Homo neanderthalensis"]
-  D --> F["Homo sapiens"]
+  A["Early hominin ancestors"] --> B["Australopithecines"]
+  B --> C["Early Homo lineages"]
+  C --> D["Several later Homo populations"]
+  D --> E["Neanderthal lineage"]
+  D --> F["Homo sapiens lineage"]
 ~~~
 
 This is a simplified teaching sequence, not a literal single-file ancestor-to-descendant chain. Human evolution is branching, and several hominin lineages overlapped in time.
