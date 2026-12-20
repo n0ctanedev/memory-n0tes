@@ -49,6 +49,12 @@ Anything that does not support one or more Class XII chapters should be omitted.
 
 C6–C10 remain separate Class XII chapters and must follow the ordinary repository standards.
 
+### Current chapter queue — 20 December 2026
+
+- **C6 — Haloalkanes and Haloarenes:** in draft PR [#74](https://github.com/n0ctanedev/memory-n0tes/pull/74). The chapter content and question-bank quotas are drafted; treat it as pending until post-sync `npm run check` and `npm run build` both pass and the PR is reviewed/merged.
+- **Next chapter: C7 — Alcohols, Phenols and Ethers.** Do not start a second Organic chapter in parallel with C6. Continue with C7 after C6 is validated and the maintainer has reviewed/merged PR #74.
+- Do not create an announcement or PWA push for C6 or C7 unless the maintainer requests that specific notification.
+
 - C6–C9: CHSE-centred notes; distinct JEE Main, NEET and JEE Advanced session mapping; complete applicable Board/General MCQ/entrance banks; useful Rule Sheet where appropriate.
 - C10 Biomolecules: retain its own biochemical content and applicable exam boundaries; do not force an Organic Reaction Rule Sheet if it adds no value.
 - CHSE Class XII scope comes from the regular +2 Science subject-specific Chemistry syllabus, not the vocational BFC PCMB document.
