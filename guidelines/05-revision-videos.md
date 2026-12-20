@@ -2,95 +2,75 @@
 
 ## Subject-level source preferences
 
-Check these preferred sources first when selecting a suitable revision resource:
+Use these as search priorities, not hard gates:
 
 | Subject | Preferred source |
 |---|---|
-| Mathematics | Use both the official Next Toppers Class 12 / 12th Science channel and official PW channels/verified PW branches. Check Next Toppers first for the approved Maths teacher roster, then PW; use the best verified fit. |
-| Physics | Use both official PW channels/verified PW branches and the official Next Toppers Class 12 / 12th Science channel. Prefer the verified PW/approved subject teacher where coverage and runtime fit. |
-| Chemistry | Use both official PW channels/verified PW branches and the official Next Toppers Class 12 / 12th Science channel. Prefer the verified PW/approved subject teacher where coverage and runtime fit. |
-| Biology | **PW is the first-choice and preferred source.** Search official PW channels, verified PW branch channels and verified PW teacher channels before considering another already-approved source.
+| Mathematics | Search the official Next Toppers Class 12 / 12th Science channel and official PW channels/verified PW branches. |
+| Physics | Search official PW channels/verified PW branches and the official Next Toppers Class 12 / 12th Science channel. |
+| Chemistry | Search official PW channels/verified PW branches and the official Next Toppers Class 12 / 12th Science channel. |
+| Biology | Search PW official channels, verified PW branches and PW-affiliated teacher channels first; then use another relevant public educational source when it is the best available candidate. |
 
-These are mandatory search preferences within the strict source/teacher whitelist below, not permission to use an unverified channel or unsuitable video. PCM must search both PW and Next Toppers; Biology must prioritise PW. A PW branch channel is eligible when it is demonstrably part of the official PW network; do not reject it merely because it is not the flagship Physics Wallah channel. If no video meets chapter coverage, teacher, language and applicable fixed-slot runtime criteria, use another already-approved source or report the resource gap. Do not relax the whitelist or fixed bands for slots that define them.
+A suitable candidate should be added when found. Do not leave a required video slot empty merely because a preferred channel has not finished publishing, some metadata is missing, or a full verification pass has not been completed.
 
-## Strict source and teacher whitelist
+## Preferred channels and educators
 
-Revision videos should come from these approved sources. A direct link explicitly supplied by the maintainer for a named chapter is also permitted as a one-off, chapter-specific override; this does not approve that provider for general video discovery:
+Prefer these sources when they have a relevant candidate:
 
-1. **Official Physics Wallah (PW) YouTube channels and their verified branch channels**, including Physics Wallah, JEE Wallah, PW JEE English, PW Hindi Medium, NCERT Wallah and any additional branch channel whose official ownership/network status is demonstrably verified. The named examples are not an exhaustive list.
-2. **Verified personal YouTube channels of established PW teachers**. Channel ownership and the teacher's PW affiliation must both be independently verified.
-3. **The official Next Toppers Class 12 / 12th Science channel**.
-4. **The official Science and Fun Education channel**.
+1. Official Physics Wallah (PW) YouTube channels and verified branch channels, including Physics Wallah, JEE Wallah, PW JEE English, PW Hindi Medium, NCERT Wallah and Competition Wallah.
+2. Public channels of established PW teachers and the official teacher-owned channel where identifiable.
+3. The official Next Toppers Class 12 / 12th Science channel.
+4. The official Science and Fun Education channel.
 
-Do not independently source other coaching providers, aggregators, unofficial re-upload channels or individual tutors—even when their videos match a desired duration. In particular, do not use All About Mathematics, VidyaWise / CBSEClass Videos, JEE Nexus / Unacademy, Vora Classes, Dear Sir or random recommendation-site channels, except when the maintainer explicitly supplies a specific link for one named chapter under the one-off override above.
+These providers are preferred, not an exclusive whitelist. When a useful candidate is found from another established educational provider, it may be embedded rather than delaying the chapter. Record the channel as it is presented by YouTube; do not imply affiliation or endorsement that has not been confirmed. A link supplied directly by the maintainer for a named chapter may always be used as a one-off chapter-specific override.
 
-### Approved Mathematics teachers
-
-Prefer the established roster: **Tarun Khandelwal Sir, Sachin Jakhar Sir, Deependra Sir, Kuldeep Sir and Ushank Sir**. For other subjects, preserve the known subject-teacher preferences recorded by the project: **Rajwant Sir is preferred for Physics, with Ravi Sir explicitly approved by the maintainer as an alternative**, and **Tapur Ma'am for Chemistry**.
-
-Do not select an unfamiliar teacher just to fill a slot. Adding a teacher or expanding the approved source list requires explicit maintainer approval. A teacher's personal channel is allowed only when ownership and affiliation are verified.
+Known teacher preferences remain useful hints: for Mathematics, prefer Tarun Khandelwal Sir, Sachin Jakhar Sir, Deependra Sir, Kuldeep Sir and Ushank Sir; for Physics, Rajwant Sir is preferred and Ravi Sir is an approved alternative; for Chemistry, Tapur Ma'am is a preferred teacher. These preferences must not prevent a relevant public candidate from being added.
 
 ## Required and optional video slots
 
-Every chapter overview must aim to provide the following four distinct resources. The first two are **mandatory**; the last two are optional enrichment.
+Every chapter overview should aim to provide these distinct resources:
 
-| Slot | Status | Runtime | Purpose |
-|---|---|---:|---|
-| Rapid chapter revision | **Required** | Under 30 minutes | A complete, compressed pass through the chapter's core ideas and essential results |
-| Full chapter one-shot | **Required** | Appropriate to chapter scope; no fixed upper limit | A coherent chapter-level teaching/revision session with examples |
-| Focused micro-revision | Optional | 15–20 minutes | A genuinely focused subtopic recap; state its exact scope |
-| Extended one-shot | Optional | 2–2.5 hours | A slower, more detailed chapter session with worked questions |
+| Slot | Purpose | Runtime guidance |
+|---|---|---|
+| Quick Revision | A short recap of the chapter's main ideas and essential results | Prefer under 30 minutes when a suitable candidate exists |
+| Chapter One-Shot | A coherent chapter-level teaching or revision session | Prefer a duration appropriate to chapter scope |
+| Focused Revision | Optional recap of a named subtopic | Usually 15–20 minutes |
+| Extended Chapter One-Shot | Optional slower session with worked questions | Usually 120–150 minutes |
 
-- The required rapid recap and required full one-shot are separate resources. Do not count one video twice to fill two slots.
-- The full one-shot must be a genuine chapter-level lesson. Its duration should match the chapter's actual scope; large or difficult chapters may need a longer session. A single-subtopic class, a whole-subject marathon or a session covering unrelated chapters does not qualify.
-- The optional micro-revision must focus on a clearly named subtopic. A complete-chapter rapid recap does not automatically count as the focused micro-revision.
-- The optional extended video may be between 120 and 150 minutes. It is optional and does not replace the full one-shot requirement.
-- Fixed runtime bands apply only to slots that explicitly specify a duration. Do not reject a suitable full-chapter one-shot merely because it runs longer than 90 minutes.
-- If a required resource genuinely cannot be found, document the gap without adding a placeholder player. Never invent a video or claim a resource was verified when it was not.
-- Optional slots may remain unfilled. State briefly when no suitable approved source was found; do not add a placeholder player.
-- Use different approved channels for the rapid recap and full one-shot where suitable, and avoid repeating the same video in multiple slots.
-- A direct video link explicitly supplied by the maintainer for a named chapter may be embedded as a one-off, chapter-specific source override. Preserve the link, do not infer missing metadata, and do not treat the exception as a change to the normal channel whitelist.
+Runtime bands are selection guidance, not validation gates. Add the best relevant candidate available even when it falls outside a preferred duration. Label the resource by what it actually covers; do not pretend a long class is a short recap or that a subtopic lesson covers the whole chapter. Never use the same video twice in one chapter.
 
-## Verification requirements
+The Class XI Organic Foundations module is an explicit exception: it is a shallow prerequisite note and must not receive revision-video tabs or video resources.
 
-Before including a video, verify:
+## Best-effort inclusion — do not wait for validation
 
-- Exact title and direct YouTube URL/video ID.
-- The channel is one of the approved official channels, or the teacher-owned channel is independently verified.
-- If a presenter is named, verify identity and approved-roster status. For videos uploaded directly by an official PW channel/verified PW branch or the official Next Toppers channel, an otherwise verified lesson may be selected when the video metadata does not name its educator; credit it as `Educator not listed` and do not guess the speaker. A named unapproved educator remains ineligible. A personal teacher channel still requires verified ownership and affiliation.
-- Hindi/Hinglish language.
-- Actual runtime, using YouTube metadata or a reliable complete duration record.
-- Chapter coverage against the intended slot.
-- Public accessibility; it must not be deleted, private, blocked or unrelated.
+- Add a relevant candidate as soon as it is found. Do not wait for a complete verification pass of title, channel ownership, teacher identity, publication date, exact runtime, language, or every chapter timestamp.
+- Search results, a public official-channel post, or another accessible public listing are enough to identify a candidate and proceed. A YouTube page that a research tool cannot fetch is not, by itself, evidence that the video is private.
+- Keep any metadata that is actually available. For unknown fields, use "not listed" or omit the field; never guess a teacher, publication date, duration, channel affiliation or coverage details.
+- Show an actual runtime in the tab label only when a reliable duration is available. Otherwise omit the duration rather than infer it from a title or partial timestamps.
+- Keep a short source note in resources.md when a candidate's metadata or exact scope is incomplete. Do not put verification disclaimers, methodology notes or syllabus caveats underneath the embedded player.
+- The preferred providers and teachers above guide discovery; a missing preferred-source result is not a reason to stop searching or leave the tab empty.
 
-Show the verified actual runtime rounded to the nearest minute when it is available. If the runtime cannot be verified, omit it rather than guessing. Mark a runtime approximate only when it comes from a complete timestamp record rather than the platform's own duration metadata. Never infer runtime from the title or partial chapter timestamps.
+## Public-access requirement — private videos are prohibited
 
-A focused subtopic video must be labelled **Focused micro-revision** and name the exact subtopic. Do not imply that a focused video covers the full chapter.
-
-Match the current Class XII chapter and exam scope. A CBSE/NCERT/JEE resource may cover overlapping concepts but does not prove CHSE-specific coverage. State curriculum and syllabus differences plainly.
+- **Never embed a video that is explicitly marked Private, members-only, deleted, removed or unavailable to the public.**
+- Prefer candidates with a public YouTube watch page, public search listing or a link published by the channel itself. If an available source explicitly reports that the video is private or unavailable, discard it and choose another candidate.
+- Do not infer that a video is private from a tool/network fetch error, an unavailable preview, an embed restriction or a temporary playback problem. These are not equivalent signals.
+- Do not claim that a video's public status was verified unless a public page or public channel listing was actually observed. When status is unresolved, choose a different candidate with a public signal rather than claiming certainty.
+- Recheck existing embedded IDs when refactoring. Replace any confirmed private/deleted/unavailable video and update its source note.
 
 ## Tabs and presentation
 
-- Place the video selector at the very top of each chapter's `index.mdx`, before the chapter notes.
-- Use Starlight `Tabs` and `TabItem` imported from `@astrojs/starlight/components`, with a chapter-specific `syncKey`.
-- Use semantic slot labels rather than channel names: `Quick Revision`, `Chapter One-Shot`, `Focused Revision` (when applicable), and `Extended Chapter One-Shot`. Put the actual runtime directly in the tab label when verified, for example `Quick Revision · 18 min`; omit the duration when it is not verifiable.
-- Embed videos with a descriptive title using `youtube-nocookie.com`; keep the direct-watch link out of the tab body when the embedded player is already available.
-- Under each player, show exactly one concise credit line in this format: `<Channel-name> · <educator name> · Published: <date>`. Do not add summaries, syllabus caveats, scope notes, language labels, verification/validation statements, sourcing notes, slot-status explanations or other editorial text below the player or after the tab group.
-- Use the exact channel, educator and publication date only when they can be verified. When publication date is unavailable, write `Published: not listed`; do not estimate or invent a date. Do not invent a channel or teacher attribution—use an explicit `not listed` marker when a field cannot be verified.
-- Show missing mandatory slots as text outside the tab group only when the maintainer asks for resource-gap reporting. Never create a fake player or placeholder tab.
-- Preserve the actual videos and their direct IDs when changing labels or presentation. Keep the layout responsive and only load/show the selected tab's player.
+- Place the video selector at the top of a chapter's index.mdx, before the notes. Keep the Organic Foundations exception described above.
+- Use Starlight Tabs and TabItem imported from @astrojs/starlight/components, with a chapter-specific syncKey.
+- Use these semantic labels: Quick Revision, Chapter One-Shot, Focused Revision and Extended Chapter One-Shot. Add a runtime only when known.
+- Embed with https://www.youtube-nocookie.com/embed/<video-id>. Use a descriptive iframe title and responsive player dimensions.
+- Under each player, show exactly one concise credit line: <Channel> · <Educator> · Published: <date>. Use "not listed" for unknown metadata. Do not invent a value.
+- Do not add summaries, syllabus caveats, scope notes, verification claims or other editorial text below a player or after the tab group.
+- Keep only candidates that are relevant to the chapter. A public candidate is preferred over an empty slot; it is acceptable to document an imperfect fit accurately.
 
+## Search and source recording
 
-## Non-negotiable multi-channel search procedure
-
-- For Mathematics, Physics and Chemistry, search both the official Next Toppers Class 12 / 12th Science channel and PW's official channel network before marking a mandatory slot unavailable. Do not provide only Next Toppers simply because it was the previous default.
-- For Biology, start with the PW channel network and PW-affiliated verified teachers. Only move to another already-whitelisted source after checking that PW does not have a candidate meeting the slot's syllabus, language, runtime and coverage requirements.
-- For PW branch channels, verify official affiliation through PW cross-links, verified channel metadata or another authoritative PW channel. A familiar channel name alone is not verification.
-- Keep one candidate per required slot unless the existing page has a valid reason to show additional options. Use Next Toppers and PW strategically across the chapter rather than embedding duplicate videos.
-
-
-## Preferred-source fallback — strict
-
-- If PW is the required preferred provider (always for Biology) but no candidate meets the fixed slot duration/coverage rules, do not stretch, relabel or silently count an over-length video as a compliant slot.
-- Record the strongest verified PW alternative in that chapter's `resources.md` with exact channel, teacher when listed, publication date, actual/verified runtime, direct link and an explicit note explaining which required slot it exceeds or why it is not eligible.
-- For Biology, keep the compliant approved-source fallback in the slot only when no eligible PW video exists; the PW alternative must still be documented and surfaced as supplementary. This preserves PW-first sourcing without corrupting the duration rules.
+- For Mathematics, Physics and Chemistry, search both Next Toppers and PW where practical. For Biology, prioritise PW, then broaden to other relevant public education channels.
+- Record direct watch URL, video ID, the title/channel information available, any known runtime/date/presenter and a brief note when the fit is imperfect.
+- A video's presence in the overview is a revision aid, not proof that its entire content matches the CHSE syllabus. Keep the CHSE syllabus as the authority for exam scope.
+- Keep the overview clean: source and discovery notes belong in resources.md, not below the player.

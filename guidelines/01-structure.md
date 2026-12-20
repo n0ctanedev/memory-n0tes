@@ -68,6 +68,13 @@ src/content/docs/topics/<subject>/<chapter>/assets/
 
 Use descriptive filenames and meaningful alt text. Keep each asset beside the chapter that uses it, avoid duplicate downloads, and reference it with a relative path. Do not scatter chapter assets in the repository root or public folder.
 
+### Scientific image background
+
+- Every static scientific image MUST be displayed on a solid white (#FFFFFF) background, regardless of whether the file is PNG, JPEG, WebP, GIF, SVG or another image format, or whether it is hosted remotely.
+- Prefer source images that already have a white background. For transparent images, add an explicit white canvas in the image itself or a white wrapper around the image; never let the site's dark theme show through a scientific figure.
+- For authored SVGs, make the canvas explicitly white and use dark, high-contrast labels, axes, outlines and annotations. A transparent SVG or a theme-dependent/dark canvas is not acceptable for a science figure.
+- Preserve the source figure's information and attribution. Do not crop, recolour or redraw in a way that changes scientific meaning. Keep the image responsive and screen-fit.
+
 
 ## Required subject-root pages
 
