@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="title desc">
+<title id="title">PW Lakshya JEE Semiconductor DPP3 Q8 Zener regulator circuit</title>
+<desc id="desc">A 22 volt input passes through a 35 ohm series resistor to a parallel branch containing a 15 volt Zener diode and a 90 ohm load. The Zener current is the difference between the 200 milliamp series current and the 166.7 milliamp load current, giving 33.3 milliamp and 0.5 watt power.</desc>
+<rect width="820" height="430" fill="#fff"/>
+<defs><style>.w{stroke:#242a33;stroke-width:3.5;fill:none}.r{stroke:#245fc4;stroke-width:3.5;fill:none}.t{font:19px system-ui,sans-serif;fill:#252b34}.b{font:600 22px system-ui,sans-serif;fill:#252b34}</style></defs>
+<text class="b" x="55" y="42">PW Lakshya JEE 2025 · Semiconductor DPP 3 · Q8</text>
+<path class="w" d="M120 130V330M120 130H250M120 330H690"/>
+<path class="w" d="M250 130L270 110L290 150L310 110L330 150L350 130H690"/>
+<path class="w" d="M250 130H690"/>
+<path class="w" d="M450 130V195L430 215L470 235L430 255L470 275L450 295V330"/>
+<path class="w" d="M690 130V330"/>
+<text class="t" x="56" y="220">22 V</text><text class="t" x="265" y="94">Rₛ = 35 Ω</text><text class="t" x="476" y="232">V<tspan baseline-shift="sub" font-size="13">Z</tspan> = 15 V</text><text class="t" x="710" y="245">R<tspan baseline-shift="sub" font-size="13">L</tspan> = 90 Ω</text>
+<text class="t" x="62" y="385">Output is regulated at 15 V; I<tspan baseline-shift="sub" font-size="13">Z</tspan> = I<tspan baseline-shift="sub" font-size="13">S</tspan> − I<tspan baseline-shift="sub" font-size="13">L</tspan>.</text>
+</svg>
