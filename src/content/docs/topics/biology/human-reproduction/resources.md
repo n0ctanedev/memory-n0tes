@@ -78,14 +78,14 @@ The 32 board questions are labelled **Probable** and are independently worded fr
 
 ## Hindi revision-video audit
 
-The overview now follows the source order: the short Hindi rapid-revision slot uses Next Toppers only because the PW search did not surface a suitable short Hindi recap; the full chapter lesson is from PW Hindi Medium.
+Both required video slots now use PW-owned channels. The short mind-map recap is used for Quick Revision, while the Hindi Medium lecture provides the chapter-level one-shot.
 
 | Slot | Embedded candidate | Channel and language | Public metadata |
 |---|---|---|---|
-| Quick Revision | [Human Reproduction in 25 Minutes](https://www.youtube.com/watch?v=DWqg0kodkuU) | Next Toppers - 12th Science; Hindi classroom explanation with English Biology terms | Apeksha Ma'am; 29 September 2026; 25:13 listed |
+| Quick Revision | [Human Reproduction in 30 Minutes — Revision Mind-Map](https://www.youtube.com/watch?v=siiBf14wIpo) | NCERT Wallah (Physics Wallah); Hindi classroom explanation with English Biology terms | Educator not listed; 4 November 2022; 34:53 listed |
 | Chapter One-Shot | [मानव जनन — One Shot](https://www.youtube.com/watch?v=7oGvrT6oC1w) | PW Hindi Medium; Hindi-medium lesson | Educator not listed; 10 October 2022; runtime not listed |
 
-The Next Toppers video is a fallback for Quick Revision only; the full-chapter tab uses PW. The PW Hindi Medium page and the Hindi title identify the one-shot as Hindi-medium. Both are chapter-specific revision aids; check the notes and CHSE syllabus for exact Odisha Board scope. No other channel is embedded.
+The NCERT Wallah mind-map is a revision aid, not a substitute for the chapter notes. The PW Hindi Medium listing and Hindi title identify the one-shot as Hindi-medium. Both are chapter-specific revision aids; check the notes and CHSE syllabus for exact Odisha Board scope. No non-PW channel is embedded.
 
 ## Scientific diagram and asset audit
 
