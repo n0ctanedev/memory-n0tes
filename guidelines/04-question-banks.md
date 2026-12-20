@@ -1,10 +1,10 @@
 # 4. Question banks
 
-Question counts are hard minimums for all required practice-page types. Each applicable JEE Main, JEE Advanced and NEET chapter/exam bank must contain at least 20 distinct questions; the minimum applies separately to each exam page, never to a combined total.
+Question counts are quality-controlled targets for the required practice-page types. A target applies separately to each exam page; it is never permission to invent material or pad a weak bank. A page may remain below target when the source pool is exhausted and no further question meets the quality bar.
 
-## Mandatory minimums
+## Target counts and research priorities
 
-| Page | Minimum distinct questions |
+| Page | Target distinct questions |
 |---|---:|
 | General MCQ | 25 |
 | Boards Questions | 30 |
@@ -12,7 +12,7 @@ Question counts are hard minimums for all required practice-page types. Each app
 | JEE Advanced | 20 |
 | NEET | 20 |
 
-The 20-question minimum is a completion requirement, not permission to pad. Exhaust all relevant, syllabus-valid PYQ sources first. If fewer than 20 suitable PYQs can be verified, search pre-made sample papers and published question banks (PW, Next Toppers, Cengage, Arihant and other credible publishers) and use distinct, high-quality sample questions to fill the gap. Only after that source search is exhausted may independently authored questions be used for the remaining places. Such original items must be genuinely challenging JEE/NEET-level problems with multi-step reasoning, not routine or 2-mark board-style questions. Record the search and source split in chapter resources. Never fabricate PYQ metadata or label a sample question as a PYQ.
+Treat 20 as a research target, not a padding quota. Search official exam papers and final answer keys first, corroborate candidates against multiple reputable third-party PYQ records, then inspect real published sample papers, publisher exercises and coaching DPPs (PW, Next Toppers, Cengage, Arihant and other credible providers). Only after all relevant source pools have been exhausted may an original question be written to address a genuine, documented coverage gap. Original work must be authentic exam-standard and require meaningful reasoning; board-level recall, one-step substitution, cosmetic number-swaps and easy fillers are prohibited. If no strong original problem is justified, leave the bank below target and report the shortfall. Keep the source tiers separate and never fabricate PYQ metadata.
 
 Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics paper; Mathematics entrance banks are JEE Main and JEE Advanced only.
 
@@ -65,7 +65,7 @@ Boards Questions are **written-response board-exam practice**, not MCQ banks. Pr
 - Cover every examinable subtopic, core skill and meaningful written-response form. Do not let one popular subtopic consume the entire bank.
 - Include verified CHSE Odisha PYQs wherever identifiable papers are available, then add source-grounded CHSE-pattern probable/practice questions where the subject rules permit them.
 - For non-Mathematics Board banks, probable questions must be grounded in an actual textbook exercise, official workbook, CHSE-style test paper or reputable Odisha/CHSE practice book. Do not label a self-invented problem as a sourced probable.
-- For Mathematics Boards Questions, **Elements of Mathematics, Class XII remains the preferred and primary textbook source, but it is not the exclusive source**. Use direct, unmodified Elements exercise questions wherever they fit the current CHSE chapter scope. To reach the 30-question minimum and cover the full syllabus, additional questions may be selected from verified official CHSE Odisha question banks, actual CHSE Board papers/PYQs, and Odisha Government-issued CHSE-pattern workbooks/question banks. Preserve each source's exact question identity, original data, conditions, subparts and mathematical task; do not relabel a government workbook item as a PYQ unless its own source explicitly identifies the exam/year and that claim is independently checked. Do not invent or disguise an original question as sourced. When all applicable verified source pools are exhausted, independently authored CHSE-pattern practice may fill a remaining gap, clearly labelled **Original practice — not a PYQ**.
+- For Mathematics Boards Questions, **Elements of Mathematics, Class XII remains the preferred and primary textbook source, but it is not the exclusive source**. Use direct, unmodified Elements exercise questions wherever they fit the current CHSE chapter scope. To reach the 30-question minimum and cover the full syllabus, additional questions may be selected from verified official CHSE Odisha question banks, actual CHSE Board papers/PYQs, and Odisha Government-issued CHSE-pattern workbooks/question banks. Preserve each source's exact question identity, original data, conditions, subparts and mathematical task; do not relabel a government workbook item as a PYQ unless its own source explicitly identifies the exam/year and that claim is independently checked. Do not invent or disguise an original question as sourced. Only after applicable official and published source pools have been exhausted may a genuinely challenging original CHSE-pattern problem address a documented gap; never add an easy count filler.
 - Accepted Mathematics source edition: **Elements of Mathematics, Class XII, 2017 edition (ISBN 978-81-8005-397-9), prescribed for CHSE from 2018 onwards**. For this project, the later two-part presentation is treated as the same unchanged textbook content, not as a replacement edition, unless the maintainer later supplies evidence of a content revision.
 - Keep Mathematics Board questions inside the applicable CHSE chapter boundary even when the textbook contains additional sections. For Applications of Derivatives, the CHSE M6 core maps to Elements Chapter 8 Exercises 8(a), 8(c) and 8(d); do not include 8(b), 8(e) or 8(f) as CHSE Board questions because they cover topics outside the listed M6 core.
 - Increase difficulty progressively and include variety across 2-, 3- and 5-mark written responses: definitions with explanation, distinctions, reasoning/proofs, calculations, multi-step applications and optimisation where relevant. Use only formats supported by the current CHSE pattern.
@@ -90,7 +90,7 @@ Keep the existing native Starlight Quiz format. Do not create a second quiz inte
 - Use stable, unique Quiz IDs and the installed plugin's documented API.
 - Retain the existing native answer/result behaviour and project quiz defaults. Do not add separate scoring systems, duplicate answer models or custom quiz UI unless explicitly requested.
 
-General MCQ may use any reliable, checkable source; it does not share the same source restrictions as a CHSE PYQ bank. Distinguish sourced question adaptations from independently authored practice in the internal source record; never imply a practice item is an actual PYQ.
+General MCQ may use any reliable, checkable source; it does not share the same source restrictions as a CHSE PYQ bank. Distinguish source-derived and independently authored practice in the source record; never imply a practice item is an actual PYQ. General MCQ questions should be sourced or grounded in checked material and must not become easy filler.
 
 ## JEE Main, JEE Advanced and NEET
 
@@ -118,21 +118,23 @@ The source ledger in `resources.md` must report separate counts for official-pap
 - Reputable chapter-wise PYQ indexes and coaching solutions are **discovery/cross-check sources**, not proof of PYQ identity. Follow their locators back to an official paper whenever possible.
 - Record exact exam, year, paper, date, shift, question number and response type only when verified. When one element cannot be confirmed, do not invent it; keep the item out of the authenticated-PYQ set or label the uncertainty clearly.
 - A question whose numbers, wording, diagram, conditions or structure have materially changed is **Adapted PYQ**, not a verbatim/verified PYQ. Link the source and state what was adapted.
-- Use **Original practice — not a PYQ** for a genuinely independently authored question. Use **Probable** only when the item is traceably based on a named syllabus, textbook exercise, official workbook or documented exam pattern. Do not call an invented question a likely future exam question.
+- Use **Original practice — not a PYQ** only for a genuinely new, independently authored question created after the applicable source-pool audit. Use **Probable** only when the exact item is traceably based on a named syllabus, textbook exercise, official workbook or documented exam pattern. Do not call an invented question a likely future exam question.
 
-### Mandatory 20-question minimum and source-first selection
+### Source-first question selection and genuine original problems
 
-- Each JEE Main, JEE Advanced or NEET bank must contain at least **20 distinct questions**. This is a per-page minimum; it cannot be met by combining Main and Advanced, counting linked subparts separately, or duplicating an item elsewhere.
-- Choose the strongest questions first. Preserve a well-authenticated PYQ even when it is foundational, but do not surround it with dozens of easy direct-substitution or one-line recall examples.
-- Original practice should normally require a meaningful chain of reasoning: combining two or more chapter skills, interpreting conditions/domains/parameters, reasoning from a graph/figure, or selecting an efficient method. Routine one-step exercises belong in notes or formula drills, not a high-level entrance bank.
-- A set should demonstrate range (foundational-to-hard) without becoming a collection of routine examples. Include a harder tail, not only template problems.
-- Audit every examinable subtopic and core skill. Do not mistake a large count for coverage. Keep distinct methods and question families; remove duplicate ideas, cosmetic number changes and near-identical variants.
-- Keep a visible and truthful PYQ / Adapted PYQ / Original practice split in the chapter resources. If a category has no authentic source question, say so; do not manufacture one.
-- Research PYQs exhaustively before selecting sample material. Search official archives and keys, multiple chapter-wise PYQ indexes, coaching archives and paper scans. Track inspected years/papers and reject duplicate topic-bank entries that map to the same exam question.
-- Once the relevant PYQ pool has been exhausted, search published sample papers, mock papers and chapter-wise question banks (for example Physics Wallah/PW, Next Toppers, Cengage, Arihant and other credible publishers). Sample items must have a traceable title/edition/year or stable URL and must be labelled **Sample paper practice** or **Publisher practice**, never PYQ.
-- Only after both PYQ and pre-made sample-paper searches have been exhausted may original questions be authored to fill the remaining places. Record which publishers/collections were checked and why the selected sources did not supply enough usable items.
-- Original questions must meet the target exam's actual difficulty: multi-step, non-routine, parameter/condition-sensitive, diagram-dependent or concept-combining as appropriate. Board-level two-mark drills, direct substitutions, recall-only items and easy number-swapped clones do not qualify.
-- The minimum is mandatory but does not cap the bank. Do not stop research or selection as soon as the count reaches 20: continue checking relevant years, shifts, official archives and reputable paper indexes, and include additional authentic PYQs when they improve coverage. Follow the maintainer-directed source authority rule for any source the maintainer names or supplies; preserve the question's identity, original data and conditions, and record accurate attribution and provenance. Where an original official paper is not publicly available, disclose that the question was checked against a third-party paper record; do not call it official-paper-verified.
+- Target 20 distinct questions separately for each applicable entrance exam. The count is a research target, not a quota; a high-quality bank may remain below 20.
+- Follow this strict selection order and keep each tier visible and separate:
+  1. **Official-paper-verified PYQs:** inspect the original NTA/IIT paper and official final answer key. Label exactly what was inspected.
+  2. **Third-party paper records:** use traceable date/year/shift/question locators. Unless the official paper and key were independently checked, label the item **Third-party paper record — not independently verified against the official paper/key**.
+  3. **Published sample/publisher practice:** inspect the actual question in a named sample paper, mock, textbook, publisher exercise or coaching DPP. Preserve its item locator and label it **Sample-paper practice** or **Publisher practice**, never PYQ.
+  4. **Original practice — not a PYQ:** only after the relevant official and published source pools have been exhausted may an original question address a genuine, documented syllabus-coverage gap. Record which archives, years, shifts, papers and publishers were searched and why no suitable published item covered that skill.
+- Original questions must be authentic to the target examination: meaningful multi-step reasoning, non-routine interpretation, interacting concepts, parameter/condition sensitivity or genuine graph/circuit analysis where appropriate. Do not write board-style exercises, one-line recall, direct substitutions, superficial number swaps, artificial distractors or questions whose only purpose is reaching 20.
+- When the source pool already covers the relevant skill, do not create another question for it. When no original problem of sufficient quality can be designed, stop below target and report the precise remaining gap.
+- Do not silently modify a source question's data, conditions, diagram, response format or mathematical task. If materially adapted, label it **Adapted PYQ**, disclose the exact change and retain its underlying provenance tier.
+- Every selected problem needs a checked answer and worked explanation. Independently recompute the result and compare with the official final key when available. If the source figure or key is missing, unclear or contradictory, record the limitation or exclude the item; do not guess.
+- Audit every source for graph, circuit and other visual questions. Preserve labels, values, scales, units, polarity, orientation and geometry in a faithful, accessible white-background SVG redraw when needed.
+- In resources.md, record the source search, populated tiers, number of unique questions by tier, duplicates/exclusions, graph/diagram audit and any shortfall. Never count the same paper question twice.
+- Never create NEET Mathematics or JEE Biology pages.
 
 ### Match the actual examination format
 
