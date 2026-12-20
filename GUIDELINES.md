@@ -28,6 +28,8 @@ Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](S
 - The foundation page is a complete single-page prerequisite module when it meets its defined scope and passes checks. Register it in the Chemistry sidebar, subject overview and subject syllabus in the same PR; do not wait for a separate publication instruction.
 - Ordinary Organic Chemistry work does not create announcements or PWA Chapter Updates. Those remain opt-in and require a separate explicit maintainer request.
 - Maintain the Chemistry-root `topics/chem/named-reactions.mdx` as a **lossless incremental composition** from Class XII Organic chapters. Add only named reactions sourced and verified in the current chapter; update it in the same PR. Preserve aliases, variants, defining conditions and provenance. Never bulk-populate it from memory.
+- Incrementally maintain `src/content/docs/topics/chem/organic-cheatsheet.mdx` as a cross-chapter reference. Section it by subject matter—not chapter sequence—with clear sections for reagents, transformations/reaction families, mechanisms, orders/selectivity, tests and conversions. A reagent (for example, Grignard reagent) belongs here, not in the named-reaction list. Add new content to existing categories, record its source chapter and keep CHSE and entrance-only scope distinct.
+- Keep both Chemistry-root reference pages listed in Chemistry navigation, the Chemistry overview and the Chemistry syllabus reference section.
 
 ## Mandatory presentation, diagrams and reference rules
 

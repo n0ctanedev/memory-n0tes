@@ -1,0 +1,142 @@
+---
+title: "Organic Chemistry — Quick Reference"
+description: "A cumulative, cross-chapter reference for high-frequency organic reagents, transformations, mechanisms and reaction orders."
+topic: chem
+sidebar:
+  label: "Organic Cheatsheet"
+  order: 3
+tags:
+  - "Organic chemistry"
+  - "Organic reagents"
+  - "Grignard reagent"
+  - "Nucleophilic substitution"
+  - "SN1"
+  - "SN2"
+  - "Elimination"
+  - "Finkelstein reaction"
+  - "Swarts reaction"
+  - "Sandmeyer reaction"
+  - "Wurtz reaction"
+  - "Fittig reaction"
+  - "Wurtz-Fittig reaction"
+  - "C-X bond"
+  - "Leaving-group ability"
+  - "Carbocation stability"
+  - "Reaction conditions"
+  - "Organic conversions"
+  - "Haloalkanes"
+  - "Haloarenes"
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../components/ThemeSvg.astro';
+import organicReactionBridgeSvg from './organic-reaction-bridge.svg?raw';
+
+# Organic Chemistry — Quick Reference
+
+<Callout title="How this sheet is organised" tone="info">
+  This is the **cumulative Chemistry-root cheat sheet** for Class XII Organic Chemistry. It is deliberately organised by what you need to recall—**reagents, transformations, mechanisms, orders and selectivity**—not by chapter. New chapters add to the relevant existing sections; they do not create chapter-wise copies.
+</Callout>
+
+Use the scope labels carefully:
+
+- **CHSE core (C6):** the nature of the C–X bond, prescribed substitution-reaction mechanisms and the directive influence of halogens on an aromatic ring.
+- **Entrance extension (C6):** Grignard preparation/applications; Finkelstein, Swarts and Sandmeyer reactions; Wurtz/Fittig/Wurtz–Fittig coupling; cyanide vs isocyanide selection; alcoholic-KOH elimination; and expanded substrate/leaving-group orders. These are not CHSE Unit VI Board requirements.
+- **Cross-chapter:** a reagent or conversion that is useful in more than one Organic Chemistry chapter.
+
+## 1. Reagents — what they do
+
+| Reagent / conditions | Main use | What to remember |
+|---|---|---|
+| $\ce{Mg}$, **strictly dry ether** | $\ce{R-X -> R-MgX}$ | **Entrance extension.** Forms a Grignard reagent. Water, alcohols and other acidic proton sources destroy it. |
+| $\ce{NaI}$ in dry acetone | $\ce{R-Cl/R-Br -> R-I}$ | **Entrance extension — Finkelstein.** Precipitation of $\ce{NaCl/NaBr}$ drives the reaction. |
+| Metallic fluoride (for example, $\ce{AgF}$ or $\ce{SbF3}$) | $\ce{R-Cl/R-Br -> R-F}$ | **Entrance extension — Swarts.** The exact fluoride depends on the method. |
+| $\ce{CuCl/HCl}$ or $\ce{CuBr/HBr}$ | $\ce{ArN2+ -> ArCl/ArBr}$ | **Entrance extension — Sandmeyer:** replacement of diazonium by halogen; $\ce{N2}$ is released. |
+| Aqueous $\ce{KOH}$ / $\ce{NaOH}$ | Haloalkane $	o$ alcohol | **CHSE-core context.** Hydroxide acts mainly as a nucleophile under aqueous substitution conditions. |
+| Alcoholic $\ce{KOH}$, heat | Haloalkane $	o$ alkene | **Entrance extension.** Favours $\beta$-elimination (dehydrohalogenation); identify the available $\beta$-hydrogen. |
+| $\ce{Na}$, dry ether | Coupling of organic halides | **Entrance extension — Wurtz/Fittig/Wurtz–Fittig:** choose the substrate combination before predicting the product. |
+| $\ce{KCN}$ (alcoholic) | Haloalkane $	o$ nitrile | Carbon-end attack gives $\ce{R-CN}$; this adds one carbon to the chain. Entrance-extension reaction. |
+| $\ce{AgCN}$ | Haloalkane $	o$ isocyanide | Predominantly nitrogen-end attachment gives $\ce{R-NC}$; do not confuse with $\ce{KCN}$. Entrance-extension reaction. |
+
+### Grignard reagent — the carbon-chain builder (entrance extension)
+
+$
+\ce{R-X + Mg ->[dry\ ether] R-MgX}
+$
+
+The carbon bonded to magnesium behaves as a strongly nucleophilic/basic carbon centre. The reagent is prepared and handled under anhydrous conditions.
+
+| Electrophile followed by acidic work-up | Product class |
+|---|---|
+| $\ce{HCHO}$ | Primary alcohol, $\ce{R-CH2OH}$ |
+| Other aldehyde, $\ce{R'CHO}$ | Secondary alcohol, $\ce{R-CH(OH)-R'}$ |
+| Ketone, $\ce{R'COR''}$ | Tertiary alcohol, $\ce{R-C(OH)(R')(R'')}$ |
+| $\ce{CO2}$ | Carboxylic acid, $\ce{R-COOH}$ (one carbon added) |
+| $\ce{D2O}$ | Deuterated hydrocarbon, $\ce{R-D}$ |
+
+**Quench rule:** an $\ce{O-H}$, $\ce{N-H}$, $\ce{S-H}$ or other sufficiently acidic proton consumes $\ce{RMgX}$. Complete the carbon–carbon bond-forming step before adding $\ce{H3O+}$.
+
+## 2. High-frequency transformations
+
+| Starting material | Reagent / condition | Main product | Selectivity cue |
+|---|---|---|---|
+| $\ce{R-X}$ | $\ce{OH^-}$, aqueous | $\ce{R-OH}$ | **CHSE core:** nucleophilic substitution; substrate and solvent decide the pathway. |
+| $\ce{R-X}$ | Alcoholic $\ce{KOH}$, heat | Alkene | **Entrance extension:** elimination; check $\beta$-H and possible alkene regioisomers. |
+| $\ce{R-X}$ | $\ce{Mg}$, dry ether | $\ce{R-MgX}$ | **Entrance extension:** Grignard formation; keep dry. |
+| $\ce{2 R-X}$ | $\ce{2 Na}$, dry ether | $\ce{R-R}$ | **Entrance extension:** Wurtz coupling; best suited to symmetrical alkane synthesis. |
+| $\ce{2 Ar-X}$ | $\ce{2 Na}$, dry ether | $\ce{Ar-Ar}$ | **Entrance extension:** Fittig coupling. |
+| $\ce{Ar-X + R-X}$ | $\ce{2 Na}$, dry ether | $\ce{Ar-R}$ | **Entrance extension:** Wurtz–Fittig coupling; mixtures can form. |
+| $\ce{Ar-N2+}$ | $\ce{CuCl/HCl}$ or $\ce{CuBr/HBr}$ | $\ce{ArCl}$ or $\ce{ArBr}$ | **Entrance extension:** Sandmeyer reaction; nitrogen leaves as gas. |
+
+## 3. Mechanism cues — choose the pathway before the product
+
+| Feature | $S_N1$ | $S_N2$ |
+|---|---|---|
+| Elementary steps | Two | One, concerted |
+| Rate law | $k[\ce{R-X}]$ | $k[\ce{R-X}][\ce{Nu^-}]$ |
+| Key event | Leaving-group departure forms a carbocation | Backside nucleophilic attack as the leaving group leaves |
+| Favoured substrate | Stable carbocation; often 3° | Least hindered; methyl/1° |
+| Stereochemical result | Racemisation tendency at a stereogenic centre | Inversion at the reacting stereogenic centre |
+| Rearrangement | Possible after carbocation formation | No discrete carbocation rearrangement |
+
+<Callout title="Do not over-apply the simple orders" tone="warning">
+  Benzylic and allylic substrates can be unusually reactive because of resonance stabilisation. Solvent, nucleophile strength, leaving group and steric effects also matter. The tables below are comparison rules for appropriately comparable substrates—not universal rankings for every reaction mixture.
+</Callout>
+
+## 4. Orders worth memorising
+
+| Property | Order |
+|---|---|
+| C–X bond length | $\ce{C-F} < \ce{C-Cl} < \ce{C-Br} < \ce{C-I}$ (**CHSE core**) |
+| C–X bond enthalpy | $\ce{C-F} > \ce{C-Cl} > \ce{C-Br} > \ce{C-I}$ (**CHSE core**) |
+| Leaving-group ability | $\ce{I^-} > \ce{Br^-} > \ce{Cl^-} \gg \ce{F^-}$ (**entrance extension**) |
+| Simple alkyl $S_N2$ reactivity | $\ce{CH3X} > 1^\circ > 2^\circ \gg 3^\circ$ (**entrance extension**) |
+| Simple alkyl carbocation stability / $S_N1$ tendency | $3^\circ > 2^\circ \gg 1^\circ > \ce{CH3+}$ (**entrance extension**) |
+
+## 5. Aromatic-ring direction — halogen exception
+
+Halogens on an aromatic ring are **deactivating but ortho/para-directing**:
+
+- Strong $-I$ effect withdraws electron density and reduces the overall rate of electrophilic substitution.
+- Lone-pair resonance donation increases electron density at the ortho and para positions.
+- The para product is often less sterically crowded than the ortho product.
+
+## 6. Conversion map
+
+The same starting functional group can lead to different products depending on the reagent and work-up. This **entrance-extension** map joins C6 halo-compound chemistry to the alcohol chemistry developed in C7; it is not a CHSE Unit VI requirement.
+
+<ThemeSvg svg={organicReactionBridgeSvg} />
+
+## 7. Named transformations
+
+Do not learn these as isolated names only. Learn the substrate, the reagent, the product bond and the condition together.
+
+See the separate [Named Reactions Sheet](/topics/chem/named-reactions/) for the full reaction skeleton, defining description and source provenance of each named transformation.
+
+## 8. Cumulative coverage log
+
+| Source chapter | Added reference families |
+|---|---|
+| C6 — Haloalkanes and Haloarenes | Grignard formation; halogen exchange; Sandmeyer; sodium coupling; substitution/elimination choice; C–X and substrate orders |
+
+**Source and scope basis:** NCERT Class XII Chemistry Part II, “Haloalkanes and Haloarenes”; regular CHSE Odisha Chemistry syllabus, Unit VI; JEE Main 2027 Chemistry Unit 16; NEET UG 2026 Chemistry Unit 16. Exact chapter-specific boundaries remain in the [Chemistry syllabus](/topics/chem/syllabus/).

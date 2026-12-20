@@ -36,7 +36,8 @@
   },
   "devDependencies": {
     "dompurify": "^3.5.1",
-    "mermaid": "^12.2.0"
+    "mermaid": "^12.2.0",
+    "playwright": "1.66.1"
   },
   "overrides": {
     "katex": "^0.19.1"

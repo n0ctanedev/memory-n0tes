@@ -69,6 +69,12 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
   if (formulaSheet && hasDoc(slug, 'formula-sheet')) {
     items.push({ slug: 'topics/' + slug + '/formula-sheet', label: 'Formula Sheet' });
   }
+
+  if (slug === 'chem') {
+    for (const [page, pageLabel] of [['organic-cheatsheet', 'Organic Cheatsheet'], ['named-reactions', 'Named Reactions']]) {
+      if (hasDoc(slug, page)) items.push({ slug: 'topics/' + slug + '/' + page, label: pageLabel });
+    }
+  }
   if (hasDoc(slug, 'calculus-formula-sheet')) {
     items.push({ slug: 'topics/' + slug + '/calculus-formula-sheet', label: 'Calculus Formula Sheet' });
   }
