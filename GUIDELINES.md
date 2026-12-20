@@ -23,8 +23,11 @@ Repository-wide source acknowledgement is maintained in [SOURCE-DISCLOSURE.md](S
 
 ## Organic Chemistry composition rules
 
-- Follow [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md) and [guidelines/08-organic-chemistry.md](guidelines/08-organic-chemistry.md) for the Class XI foundation route, Class XII C6–C10 sequence, independent examination boundaries and module-by-module PR workflow.
-- Maintain the Chemistry-root `topics/chem/named-reactions.mdx` as a **lossless incremental composition**. Add only named reactions sourced and verified in the current chapter; update it in the same PR. Preserve aliases, variants, defining conditions and provenance. Never bulk-populate it from memory.
+- Follow [ORGANIC-CHEMISTRY-PLAN.md](ORGANIC-CHEMISTRY-PLAN.md) and [guidelines/08-organic-chemistry.md](guidelines/08-organic-chemistry.md) for one shallow Class XI Organic Foundations note and the separate Class XII C6–C10 chapters.
+- All Class XI GOC and Hydrocarbon prerequisites needed for Class XII belong in one `topics/chem/organic-basics/index.mdx` page. It has no revision videos, JEE/NEET mapping or banks, Board Questions, General MCQ, Rule Sheet, formula, derivation or resources pages. A N0ctane Callout immediately below its H1 must state these exclusions.
+- The foundation page is a complete single-page prerequisite module when it meets its defined scope and passes checks. Register it in the Chemistry sidebar, subject overview and subject syllabus in the same PR; do not wait for a separate publication instruction.
+- Ordinary Organic Chemistry work does not create announcements or PWA Chapter Updates. Those remain opt-in and require a separate explicit maintainer request.
+- Maintain the Chemistry-root `topics/chem/named-reactions.mdx` as a **lossless incremental composition** from Class XII Organic chapters. Add only named reactions sourced and verified in the current chapter; update it in the same PR. Preserve aliases, variants, defining conditions and provenance. Never bulk-populate it from memory.
 
 ## Mandatory presentation, diagrams and reference rules
 
