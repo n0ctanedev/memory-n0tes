@@ -58,7 +58,7 @@ Build a source plan before drafting:
 - Applicable CHSE syllabus and official examination notices for board content.
 - Elements for Mathematics notes; NCERT for PCB notes.
 - Current NTA/JEE Advanced syllabus and official paper/key sources for entrance content.
-- Four distinct revision-video slots: required complete-chapter rapid recap under 30 minutes; required full chapter one-shot of 60–90 minutes; optional focused 15–20-minute micro-revision; optional 120–150-minute extended one-shot. Follow the strict whitelist and verification rules in 05-revision-videos.md. Do not count one video twice or relax a duration to fill a slot.
+- Four distinct revision-video slots: required complete-chapter rapid recap under 30 minutes; required full chapter one-shot with a duration appropriate to chapter size and no fixed upper limit; optional focused 15–20-minute micro-revision; optional 120–150-minute extended one-shot. Follow the whitelist, maintainer-supplied override and metadata-verification rules in 05-revision-videos.md. Do not count one video twice or relax fixed-duration slots.
 - Actual graph/diagram-based PYQs, official paper images and reusable visual assets.
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures, their source identity, original visual information and attribution metadata.
@@ -68,7 +68,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 ## 3. Write chapter notes
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
-- Place the verified revision-video tabs at the top. The required rapid recap (<30 min) and full one-shot (60–90 min) are separate resources; optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show each actual runtime right-aligned in minutes. Record missing mandatory videos as outstanding gaps.
+- Place the revision-video tabs at the top. The required rapid recap (<30 min) and full chapter one-shot are separate resources; the one-shot duration should fit the chapter and has no fixed upper limit. Optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show actual runtimes only when verified; omit unknown durations. Record genuinely missing required videos without placeholder players.
 - Curate notes from the correct subject source and the chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required N0ctane `Callout` warning component.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
