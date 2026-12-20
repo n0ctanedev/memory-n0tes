@@ -141,6 +141,17 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
+          id: 'science-update-2026-12-20-december-roundup',
+          content: 'Memory N0tes has added more Physics, Chemistry and Biology chapters, expanded Organic Chemistry references, and improved question sourcing and Biology diagram checks.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Read the project update',
+            href: '/blog/more-science-chapters-and-stronger-revision-tools/',
+          },
+          endDate: '2026-12-27',
+        },
+        {
           id: 'science-release-2026-12-20-organic-foundations-and-biology',
           content: 'New on Memory N0tes: Chemistry Class XI Organic Foundations, plus Biology chapters Molecular Basis of Inheritance and Evolution.',
           variant: 'tip',
