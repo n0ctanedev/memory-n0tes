@@ -128,14 +128,14 @@ The diagrams were selected as established educational illustrations rather than 
 
 ## Hindi revision-video audit
 
-The short rapid-revision slot uses Next Toppers because the PW search did not surface a suitable short Hindi recap. The full chapter is from PW's Hindi-medium channel.
+Both required video slots now use PW-owned channels. The NCERT Wallah mind-map provides the quick chapter recap; the Hindi-medium NEET Wallah lecture provides a complete one-shot.
 
 | Slot | Embedded candidate | Channel and language | Public metadata |
 |---|---|---|---|
-| Quick Revision | [Evolution — Class 12 Rapid Revision](https://www.youtube.com/watch?v=y0sM7NF7-nA) | Next Toppers - 12th Science; Hindi classroom explanation with English Biology terms | Apeksha Ma'am; 19 December 2026; runtime not listed |
+| Quick Revision | [Evolution in 61 Minutes — Mind Map Series](https://www.youtube.com/watch?v=E8T_8RN1jvo) | NCERT Wallah (Physics Wallah); Hindi classroom explanation with English Biology terms | Educator not listed; 27 December 2024; 1:01:16 listed |
 | Chapter One-Shot | [Evolution in One Shot — विकास](https://www.youtube.com/watch?v=TAMt4sY9bhA) | NEET Wallah हिन्दी माध्यम (Physics Wallah); Hindi-medium lesson | Educator not listed; published 24 April 2024; 3:07:03 (187 min) listed |
 
-Next Toppers is used only as the Quick Revision fallback; the complete lesson uses PW. The PW Hindi-medium listing identifies the chapter as Evolution and labels the lecture Hindi. The lecture is NEET-oriented; use the CHSE syllabus checkpoint to keep Board preparation within Odisha's prescribed scope. No other channel is embedded.
+The mind-map is a quick-revision aid rather than an exhaustive course. The NEET Hindi-medium lesson is entrance-oriented; use the CHSE syllabus checkpoint to keep Board preparation within Odisha's prescribed scope. No non-PW channel is embedded.
 
 ## Final content audit
 
