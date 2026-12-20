@@ -21,8 +21,8 @@ sidebar:
 | [Molecular Basis of Inheritance](/topics/biology/molecular-basis-of-inheritance/) (Botany) | Included; Unit VII Botany = 11 marks shared | Not included. | Included — Unit 7 |
 | Human Health and Disease (Zoology) | Included; Unit VIII Zoology = 6 marks shared with Microbes in Human Welfare | Not included. | Included — Unit 8, Biology and Human Welfare |
 | Microbes in Human Welfare (Botany) | Included; Unit VIII Botany = 6 marks shared | Not included. | Included — Unit 8 |
-| Biotechnology — Principles and Processes (Zoology) | Included; Unit IX Zoology = 6 marks shared with Biotechnology and its Applications | Not included. | Included — Unit 9, Biotechnology and its Applications |
-| Biotechnology and its Applications (Botany) | Included; Unit IX Botany = 6 marks shared | Not included. | Included — Unit 9 |
+| [Biotechnology — Principles and Processes](/topics/biology/biotechnology-principles-and-processes/) (Zoology) | Included; Unit IX Zoology weightage is unit-level, not a chapter-wise guarantee | Not included. | Included — Unit 9, Biotechnology and its Applications |
+| [Biotechnology and its Applications](/topics/biology/biotechnology-and-its-applications/) (Botany) | Included; Unit IX Botany weightage is unit-level, not a chapter-wise guarantee | Not included. | Included — Unit 9 |
 | Organisms and Populations (Botany) | Included; Unit X Botany = 7 marks shared with Ecosystem | Not included. | Included — Unit 10, Ecology and Environment |
 | Ecosystem (Botany) | Included; Unit X Botany = 7 marks shared | Not included. | Included — Unit 10 |
 | Biodiversity and its Conservation (Zoology) | Included; Unit X Zoology = 3 marks | Not included. | Included — Unit 10 |
