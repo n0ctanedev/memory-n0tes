@@ -23,11 +23,11 @@
 <!-- Series branch P -> forward LED -> reverse Zener -> Q. -->
 <path class="w" d="M190 115H395"/>
 <!-- LED: anode left, cathode right, emission arrows outward. -->
-<path class="w" d="M395 115L430 90L430 140Z M438 90V140"/>
+<path class="w" d="M395 90L430 115L395 140Z M438 90V140"/>
 <path class="w" d="M414 84L400 70M414 84L415 66M414 84L396 84M420 145L405 160M420 145L420 163M420 145L402 145"/>
 <path class="w" d="M438 115H535"/>
 <!-- Zener: cathode on the left (towards P), anode on the right (towards Q). -->
-<path class="w" d="M560 115L535 90L535 140Z M528 90L538 98L528 106 M528 140L538 132L528 124"/>
+<path class="w" d="M535 115L560 90L560 140Z M528 90L538 98L528 106 M528 140L538 132L528 124"/>
 <path class="w" d="M560 115H620V171H340"/>
 <text class="t" x="375" y="205">LED: 1.8 V</text><text class="t" x="525" y="205">Zener: 3.2 V</text>
 <text class="m" x="55" y="435">At the glow threshold: V<tspan baseline-shift="sub" font-size="12">PQ</tspan> = 1.8 + 3.2 = 5.0 V.</text>
