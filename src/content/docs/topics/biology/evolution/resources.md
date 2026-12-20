@@ -22,28 +22,46 @@ sidebar:
 
 ### Exact topic coverage
 
-The chapter overview follows the Evolution (Zoology) entry in the Biology subject-root syllabus:
+The updated chapter overview follows NCERT Biology Class XII, Chapter 6, sections **6.1–6.9**, while retaining the CHSE subject-syllabus boundary. The detailed topic order is now:
 
-- Origin of life.
-- Biological evolution and evidence from palaeontology, comparative anatomy, embryology and molecular evidence.
-- Darwin's contribution and the modern synthetic theory.
-- Variation through mutation and recombination; natural selection, examples and types.
-- Gene flow and genetic drift.
-- Hardy–Weinberg principle.
-- Adaptive radiation.
-- Human evolution.
+| NCERT section | Required content checked in the overview |
+|---|---|
+| 6.1 Origin of life | Big Bang / Earth timeline; special creation, spontaneous generation, panspermia and biogenesis; Oparin–Haldane; Pasteur; Miller's 1953 experiment; non-cellular and first cellular forms. |
+| 6.2 Evolution of life forms — a theory | Darwin's Beagle observations, Wallace, common ancestry, geological time and reproductive fitness. |
+| 6.3 Evidences for evolution | Fossils and radioactive dating; Haeckel and von Baer; homologous and analogous organs with NCERT examples; biochemical similarities; artificial selection; industrial melanism. |
+| 6.4 Adaptive radiation | Darwin's finches; Australian marsupials; placental–marsupial convergent examples. |
+| 6.5 Biological evolution | Bacterial colony selection example; inherited fitness; Lamarck's giraffe proposal; Malthus and struggle for existence. |
+| 6.6 Mechanism of evolution | Hugo de Vries, evening primrose, mutation and saltation; Darwinian gradualism. |
+| 6.7 Hardy–Weinberg principle | Allele/genotype frequencies; all five disturbing factors; founder effect; microbial selection; stabilising, directional and disruptive selection. |
+| 6.8 A brief account of evolution | NCERT plant and vertebrate history, with the textbook's geological markers and examples. |
+| 6.9 Origin and evolution of man | Dryopithecus/Ramapithecus, early upright primates, Australopithecines, Homo habilis, Homo erectus, Neanderthals and modern Homo sapiens with NCERT dates and brain-capacity values. |
 
-No Evolution topic in this subject-syllabus entry is classified as NEET-only; the topics remain in the main Board sequence.
+The earlier draft omitted or underdeveloped several named NCERT examples and the 6.5–6.9 narrative. These have been restored. No additional non-NCERT evolutionary theory or independent syllabus extension has been added to the notes.
 
 ## Academic sources
 
 ### Core sources
 
 1. **CHSE Odisha — Biology Classes XI–XII subject-specific syllabus (2023–24):** [official Biology syllabus PDF](https://chseodisha.nic.in/wp-content/uploads/2024/11/Biology-CHSE-2023.pdf). Used for the exact chapter scope and the Botany/Zoology unit-level mark table.
-2. **NCERT — Biology Textbook for Class XII, Reprint 2026–27:** [official textbook portal](https://ncert.nic.in/textbook.php). Baseline for the PCB terminology, conceptual explanations, figures and Class XII Evolution treatment.
+2. **NCERT — Biology Textbook for Class XII, Reprint 2026–27, Chapter 6: Evolution:** [official chapter PDF](https://ncert.nic.in/textbook/pdf/lebo106.pdf) · [official textbook portal](https://ncert.nic.in/textbook.php). This is the controlling source for the notes and diagrams. The chapter is followed in NCERT section order 6.1–6.9; years, examples, terminology and approximate geological markers are taken from this edition.
 3. **NMC/NTA — NEET UG 2026 syllabus:** [official NMC/NTA syllabus PDF](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) and [NTA NEET documents](https://neet.nta.nic.in/documents/). Used to confirm the current Unit 7 examination scope.
 4. **CHSE Zoology Question Bank 2023:** [official Government of Odisha Zoology Question Bank PDF](https://chseodisha.nic.in/sites/default/files/2023-10/Zoology%20Qn%20Bank.pdf). Used as the source of Board-practice topic families and the written-response pattern.
 
+### NCERT coverage and dated-detail audit
+
+The notes and Diagrams & Processes page were checked against the nine NCERT sections in the 2026–27 reprint. The following explicit dates / time markers are retained rather than being flattened into undated generic descriptions:
+
+| NCERT date / time | Content recorded |
+|---|---|
+| **1953** | S. L. Miller's experiment; CH₄, H₂, NH₃ and water vapour; electric discharge; about 800°C; amino acids. |
+| **1850s** and **1920** | Industrial melanism collections before and after industrialisation. |
+| **First decade of the 20th century** | Hugo de Vries' evening-primrose work and saltation proposal. |
+| **1938** | Coelacanth caught in South Africa. |
+| **1891** | Discovery year of the Java fossils associated with Homo erectus; the fossils are dated to about 1.5 million years ago. |
+| **18,000** and **10,000 years ago** | Prehistoric cave art and the beginning of agriculture / human settlements, respectively. |
+| Geological markers | 3 billion years (non-cellular forms); 2,000 million years (first cellular forms); 500, 350 and 320 million years; 200 million years; 65 million years. |
+
+Dates are labelled as discovery years, experiment years or approximate geological time as appropriate. The **1891** fossil discovery year is not confused with the approximate **1.5-million-year** age assigned to the fossils. The **1938** coelacanth record is a catch/discovery date, not an evolutionary origin date.
 ### CHSE Zoology Question Bank topic families
 
 The Board bank is an official workbook/question-bank resource, not an annual CHSE examination paper. The Board questions are independently worded practice based on these source families; no question is labelled as a verified annual PYQ.
