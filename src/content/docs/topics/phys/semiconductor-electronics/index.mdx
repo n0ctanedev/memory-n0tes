@@ -1,0 +1,303 @@
+---
+title: "Semiconductor Electronics"
+description: "Energy bands, intrinsic and extrinsic semiconductors, p–n junctions, diode characteristics and rectification — CHSE Class XII Unit IX."
+topic: phys
+tags:
+  - Physics
+  - Class XII Physics
+  - Semiconductor Electronics
+  - Electronic Devices
+  - Energy Bands
+  - Intrinsic Semiconductor
+  - Extrinsic Semiconductor
+  - Doping
+  - N-type Semiconductor
+  - P-type Semiconductor
+  - P-N Junction
+  - Depletion Region
+  - Semiconductor Diode
+  - Forward Bias
+  - Reverse Bias
+  - V-I Characteristics
+  - Rectifier
+  - CHSE Odisha
+  - JEE Main
+  - NEET
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import bands from './assets/energy-bands.svg?raw';
+import junction from './assets/pn-junction.svg?raw';
+import diodeCurve from './assets/diode-iv.svg?raw';
+import rectifier from './assets/rectifier-waveforms.svg?raw';
+
+# Semiconductor Electronics
+
+## Revision videos
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="phys-semiconductor-revision">
+    <TabItem label="Quick Revision">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/W3-xzKartaA" title="Semiconductor Class 12 Rapid Revision — Next Toppers, Ravi Sir" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Ravi Sir · Published 11 February 2026. Board-focused recap; CBSE/NCERT framing, so use the CHSE checkpoint above for Odisha scope.</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/XGc2OCsjIdk" title="Semiconductor 12 Physics One Shot — NCERT Wallah, Akshay Sir" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>NCERT Wallah · Akshay Sir · Published 7 February 2026. Covers the CHSE core plus Zener diode and logic-gate extensions; those extensions remain entrance-only here.</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+
+<Callout tone="info" title="Syllabus checkpoint">
+  **CHSE Odisha · Chapter 14 · Unit IX: Electronic Devices · 10 periods · 7 grouped marks.** The Board scope is energy bands (qualitative), intrinsic/extrinsic semiconductors, p- and n-type material, the p–n junction, diode I–V characteristics in forward/reverse bias, and the diode as a rectifier. The seven marks belong to Unit IX as a whole; CHSE does not publish a guaranteed chapter-wise split.
+</Callout>
+
+<Callout tone="warning" title="Keep the entrance extension separate">
+  LED, photodiode, solar-cell characteristics, Zener regulation and logic gates are **JEE Main 2027 / NEET UG 2026 extension topics**, not part of the CHSE chapter description. They are placed in the final extension section and in the separate entrance question banks. JEE Advanced 2026 does not list this chapter; its 2027 syllabus is not published yet.
+</Callout>
+
+## 1. Semiconductor: the key idea
+
+A semiconductor has electrical conductivity between that of a good conductor and an insulator. Its conductivity is controllable: temperature, light, doping and an applied electric field can change the number and motion of mobile charge carriers.
+
+- **Conductor:** many mobile electrons are available even at low temperature.
+- **Insulator:** the valence electrons remain strongly bound; very few carriers reach conducting states under ordinary conditions.
+- **Semiconductor:** a relatively small energy gap allows some electrons to become mobile when energy is supplied.
+
+Common elemental semiconductors are **silicon (Si)** and **germanium (Ge)**. Both are Group 14 elements with four valence electrons. Their atoms form a covalent-bond network.
+
+## 2. Energy bands in solids
+
+In an isolated atom, electrons occupy discrete energy levels. In a solid, the interaction of a very large number of atoms produces closely spaced allowed energy levels that form **bands**.
+
+- **Valence band (VB):** the highest band normally occupied by valence electrons at low temperature.
+- **Conduction band (CB):** the band in which electrons can move through the solid and contribute to conduction.
+- **Forbidden energy gap:** the energy interval between the top of the valence band and the bottom of the conduction band, where no allowed electron states occur in the ideal band model. Its width is $E_g$.
+
+<ThemeSvg svg={bands} />
+
+| Material | Band picture | Electrical behaviour |
+|---|---|---|
+| Conductor | Valence and conduction bands overlap, or a band is partially filled | Many mobile carriers; high conductivity |
+| Semiconductor | Small forbidden gap | Some electrons can be excited into the conduction band |
+| Insulator | Large forbidden gap | Negligible carrier generation under ordinary conditions |
+
+**Temperature effect:** at $0\,\text{K}$, an ideal intrinsic semiconductor has a full valence band and an empty conduction band. At higher temperature, some electrons gain enough energy to cross the gap. Each excited electron leaves behind a **hole** in the valence band, creating an electron–hole pair.
+
+**Do not mix up:** a hole is not a positively charged proton. It is an electron vacancy in the valence band that behaves as a mobile positive charge when neighbouring electrons successively fill it.
+
+## 3. Intrinsic semiconductor
+
+An **intrinsic semiconductor** is a chemically pure semiconductor without intentional impurity doping.
+
+- Thermal energy breaks some covalent bonds.
+- Each broken bond produces one free conduction electron and one hole.
+- Electron and hole concentrations are equal:
+
+$
+n_e=n_h=n_i
+$
+
+Here $n_i$ is the intrinsic carrier concentration.
+
+Both electrons and holes take part in conduction. Under an electric field, electrons drift opposite to the field; holes drift along it. Their conventional current contributions are in the same direction.
+
+**Temperature trend:** raising temperature creates more electron–hole pairs, so conductivity increases and resistivity decreases. This is the negative temperature coefficient of resistance characteristic of semiconductors.
+
+## 4. Extrinsic semiconductor: doping
+
+An **extrinsic semiconductor** is made by adding a very small, controlled amount of impurity to an intrinsic semiconductor. This process is called **doping**. The impurity is chosen to increase the number of useful mobile carriers.
+
+### N-type semiconductor
+
+Dope Si or Ge with a **pentavalent (Group 15) donor** impurity, such as phosphorus, arsenic or antimony.
+
+- Four of the impurity's five valence electrons form covalent bonds with neighbouring atoms.
+- The fifth electron is weakly bound and can become a conduction electron.
+- The donor atom becomes a fixed positive ion after donating the electron.
+- **Majority carriers:** electrons. **Minority carriers:** holes.
+
+### P-type semiconductor
+
+Dope Si or Ge with a **trivalent (Group 13) acceptor** impurity, such as boron, aluminium, gallium or indium.
+
+- The impurity has one fewer valence electron than the host atom.
+- One covalent bond is incomplete; the resulting vacancy behaves as a hole.
+- The acceptor atom can accept an electron and becomes a fixed negative ion.
+- **Majority carriers:** holes. **Minority carriers:** electrons.
+
+| Property | N-type | P-type |
+|---|---|---|
+| Dopant | Pentavalent donor | Trivalent acceptor |
+| Majority carrier | Electron | Hole |
+| Minority carrier | Hole | Electron |
+| Fixed ion left by ionisation | Positive donor ion | Negative acceptor ion |
+| Whole crystal | Electrically neutral | Electrically neutral |
+
+**Trap:** “n-type” and “p-type” do not mean the crystal has a net negative or positive charge. Ionised dopant ions balance the mobile carriers; each bulk sample remains electrically neutral.
+
+## 5. P–N junction and depletion region
+
+A **p–n junction** is formed when p-type and n-type regions are joined in one semiconductor crystal. The junction is not simply two separate pieces pressed together.
+
+Immediately after formation:
+
+1. Electrons diffuse from the n-side (higher electron concentration) to the p-side.
+2. Holes diffuse from the p-side to the n-side.
+3. Electrons and holes recombine near the junction.
+4. This leaves immobile negative acceptor ions on the p-side and positive donor ions on the n-side.
+
+The region near the junction becomes depleted of mobile charge carriers. It is called the **depletion region** or **depletion layer**. The uncovered fixed ions create an electric field and a potential barrier that opposes further majority-carrier diffusion.
+
+<ThemeSvg svg={junction} />
+
+At equilibrium, diffusion current and drift current balance. The **net current is zero** when no external bias is applied.
+
+- **Diffusion:** carrier motion caused by a concentration gradient.
+- **Drift:** carrier motion caused by an electric field.
+- **Barrier potential:** the built-in potential difference across the depletion region; its value depends on the semiconductor and conditions.
+- The depletion region is not a perfectly empty vacuum: it contains fixed ionised dopant atoms.
+
+## 6. Biasing a p–n junction diode
+
+A semiconductor diode is a two-terminal p–n junction device. The p-side is the **anode** and the n-side is the **cathode**.
+
+### Forward bias
+
+Connect the **p-side to the positive terminal** and the **n-side to the negative terminal** of the battery.
+
+- The applied field opposes the built-in junction field.
+- Barrier potential decreases.
+- Depletion-layer width decreases.
+- Majority carriers cross the junction more easily.
+- A large current flows after the applied voltage reaches the knee/threshold region.
+
+### Reverse bias
+
+Connect the **p-side to the negative terminal** and the **n-side to the positive terminal**.
+
+- The applied field reinforces the built-in junction field.
+- Barrier potential increases.
+- Depletion-layer width increases.
+- Majority-carrier diffusion is strongly suppressed.
+- A very small reverse saturation current flows due to minority carriers.
+
+| Feature | Forward bias | Reverse bias |
+|---|---|---|
+| Battery connection | p to $+$, n to $−$ | p to $−$, n to $+$ |
+| Barrier | Decreases | Increases |
+| Depletion width | Decreases | Increases |
+| Resistance | Low (after turn-on) | Very high |
+| Current | Large | Very small |
+| Dominant carriers | Injected majority carriers | Minority-carrier drift |
+
+**Memory cue:** forward bias = **p-positive**, barrier down, layer narrow, current high. Reverse bias = **p-negative**, barrier up, layer wide, current tiny.
+
+## 7. Diode V–I characteristics
+
+The V–I characteristic shows how diode current $I$ changes with applied diode voltage $V$.
+
+<ThemeSvg svg={diodeCurve} />
+
+**Forward characteristic**
+- Current is very small at first.
+- Around the knee/threshold voltage, current rises rapidly for a small further increase in voltage.
+- The knee voltage is not a universal exact constant; it depends on material, temperature and current. A typical silicon value is around $0.7\,\text{V}$, and a typical germanium value is around $0.3\,\text{V}$.
+
+**Reverse characteristic**
+- A small, nearly constant reverse saturation current flows over a wide voltage range.
+- At sufficiently high reverse voltage, breakdown occurs and reverse current rises sharply.
+- An ordinary diode may be damaged if breakdown current is not limited. A Zener diode is specially designed to operate safely in its breakdown region.
+
+**Dynamic resistance** describes the local slope of the V–I curve:
+
+$
+r_d=\frac{\Delta V}{\Delta I}
+$
+
+This is a definition/reference relation, not a CHSE derivation requirement.
+
+## 8. Junction diode as a rectifier
+
+A rectifier converts alternating current (AC) into **unidirectional, pulsating DC**. The diode works because it conducts easily in forward bias and strongly opposes current in reverse bias.
+
+### Half-wave rectifier
+
+- A single diode is placed in series with the load.
+- During one input half-cycle the diode is forward biased and current flows through the load.
+- During the opposite half-cycle it is reverse biased and blocks current.
+- Output consists of one pulse per input cycle; the other half-cycle is absent.
+
+### Full-wave rectifier
+
+A centre-tapped full-wave rectifier uses two diodes and a centre-tapped transformer secondary.
+
+- During the first half-cycle, one diode conducts and the other is reverse biased.
+- During the next half-cycle, their roles interchange.
+- Current through the load has the **same direction during both half-cycles**.
+- Both halves of the AC input contribute to the output, so the ripple frequency is twice the input frequency.
+
+<ThemeSvg svg={rectifier} />
+
+| Rectifier | Conducting half-cycles | Ripple frequency for input $f$ | Output |
+|---|---|---:|---|
+| Half-wave | One of two | $f$ | Pulsating DC |
+| Full-wave | Both | $2f$ | Pulsating DC, smoother than half-wave |
+
+A capacitor connected in parallel with the load charges near output peaks and discharges between them, reducing ripple. It is a **filter**, not the rectifying element.
+
+## 9. CHSE last-minute recall
+
+- Semiconductor conductivity lies between conductor and insulator; it increases with temperature.
+- Intrinsic: $n_e=n_h$; each generated electron has a corresponding hole.
+- N-type: pentavalent donor; electrons majority. P-type: trivalent acceptor; holes majority.
+- Doping changes carrier concentration; it does not make the crystal electrically charged overall.
+- Depletion region contains immobile ionised dopants and has a built-in electric field.
+- Unbiased junction: diffusion and drift currents balance.
+- Forward bias: p to $+$, n to $−$; barrier and depletion width decrease.
+- Reverse bias: p to $−$, n to $+$; barrier and depletion width increase.
+- Forward current is large; reverse saturation current is small.
+- A rectifier converts AC into pulsating unidirectional output; full-wave uses both input half-cycles.
+
+## 10. Entrance-only extension — JEE Main 2027 / NEET UG 2026
+
+<Callout tone="warning" title="Not part of the CHSE chapter description">
+  Learn this section for the current JEE Main / NEET syllabus mapping. Do not write it as a compulsory CHSE topic unless the applicable CHSE syllabus or question explicitly includes it.
+</Callout>
+
+### Special-purpose semiconductor devices
+
+- **LED (light-emitting diode):** emits light when forward biased; electron–hole recombination releases energy as photons. The approximate photon energy is the band-gap energy, $E_g\approx hc/\lambda$.
+- **Photodiode:** usually reverse biased; incident light creates electron–hole pairs and changes the reverse current. It is used as a light detector.
+- **Solar cell:** a large-area p–n junction that converts light energy into electrical energy by the photovoltaic effect. It operates without an external bias source.
+- **Zener diode:** a heavily doped junction designed to operate in reverse breakdown. In a shunt regulator it is reverse biased across the load; a series resistor limits current. The load voltage is approximately the Zener voltage while regulation is maintained.
+
+### Logic gates
+
+Logic inputs and outputs are binary: LOW = 0, HIGH = 1.
+
+| Gate | Boolean expression | Output = 1 when |
+|---|---|---|
+| NOT | $Y=\overline A$ | $A=0$ |
+| AND | $Y=A\cdot B$ | Both inputs are 1 |
+| OR | $Y=A+B$ | At least one input is 1 |
+| NAND | $Y=\overline{A\cdot B}$ | At least one input is 0 |
+| NOR | $Y=\overline{A+B}$ | Both inputs are 0 |
+
+**Fast identification:** NAND is NOT-AND; NOR is NOT-OR. NAND and NOR are universal gates: either one can be used to construct the other basic gates.
+
+
+## Practice and references
+
+- [General MCQ](/topics/phys/semiconductor-electronics/general-mcq/)
+- [Boards Questions](/topics/phys/semiconductor-electronics/boards-questions/)
+- [JEE Main](/topics/phys/semiconductor-electronics/jee-mains/)
+- [NEET](/topics/phys/semiconductor-electronics/neet/)
+- [Source and video records](/topics/phys/semiconductor-electronics/resources/)

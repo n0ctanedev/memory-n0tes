@@ -1,0 +1,312 @@
+---
+title: "NEET"
+description: "20 Semiconductor Electronics questions combining third-party NEET paper records and syllabus-aligned original practice."
+topic: phys
+tags:
+  - Physics
+  - Semiconductor Electronics
+  - NEET
+  - PYQ
+  - Zener Diode
+  - P-N Junction
+  - Logic Gates
+  - Solar Cell
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# NEET — Semiconductor Electronics
+
+20 questions · NEET UG 2026 Unit 19 scope
+
+**Source note:** The reviewed chapter-wise index lists 23 semiconductor questions across NEET papers from 2019–2026. This set uses source-record questions that can be represented accurately without missing circuit figures, then adds original practice to reach the required 20-question bank size. The cancelled 3 May 2026 NEET paper is excluded because it has no NTA final key.
+
+## Third-party paper records
+
+<Quiz id="sem-neet-01">
+**NEET UG Re-NEET 2026 Q16.** An ideal reverse-biased Zener diode has breakdown voltage 3 V and is connected in a circuit with a 5 V source. Once it is in breakdown, what magnitude of voltage appears across the series resistor?
+
+- [ ] 1 V
+- [x] 2 V
+- [ ] 3 V
+- [ ] 5 V
+
+---
+
+The ideal Zener clamps 3 V across itself. The remaining source voltage is 5−3 = 2 V, which appears across the series resistor.
+
+**Source record:** [NEET JEE Master Academy — NEET UG Re-NEET 2026 Q16](https://www.neetmaster.academy/neet-previous-year-papers/re-neet-2026/q/16-zener-diode-as-a-voltage-regulator). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-02">
+**NEET UG Re-NEET 2026 Q42.** Three identical p–n junctions are connected across the same source. D1 is forward biased, D2 is unbiased because its branch is open, and D3 is reverse biased. Compare their depletion widths.
+
+- [ ] W1 > W2 > W3
+- [ ] W3 = W1 > W2
+- [x] W3 > W2 > W1
+- [ ] W2 > W1 = W3
+
+---
+
+Forward bias narrows the depletion region, no bias leaves it at equilibrium width, and reverse bias widens it. Hence W3 > W2 > W1.
+
+**Source record:** [NEET JEE Master Academy — NEET UG Re-NEET 2026 Q42](https://www.neetmaster.academy/neet-previous-year-papers/re-neet-2026/q/42-p-n-junction-biasing-and-depletion-width). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-03">
+**NEET UG 2024 Q3.** Consider two statements: (A) the I–V characteristic of a solar cell lies in the fourth quadrant; (B) the small reverse current of a reverse-biased p–n junction is due to majority carriers. Which is correct?
+
+- [ ] Both A and B are correct
+- [ ] Both A and B are incorrect
+- [x] A is correct but B is incorrect
+- [ ] A is incorrect but B is correct
+
+---
+
+A solar cell delivers power and its characteristic lies in the fourth quadrant under the stated sign convention. Reverse saturation current is due to minority carriers, so B is false.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2024 Q3](https://www.neetmaster.academy/neet-previous-year-papers/neet-2024/q/3-solar-cell-i-v-curve-and-reverse-bias). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-04">
+**NEET UG 2024 Q12.** A logic circuit has truth table 00→1, 01→0, 10→1, 11→0. Which expression gives its output?
+
+- [x] NOT B
+- [ ] B
+- [ ] A·B + NOT A
+- [ ] A·NOT B + NOT A
+
+---
+
+The output depends only on B: it is 1 for B=0 and 0 for B=1. Therefore Y = NOT B.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2024 Q12](https://www.neetmaster.academy/neet-previous-year-papers/neet-2024/q/12-logic-gates-reading-an-expression-from-a-truth). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-05">
+**NEET UG 2023 Q7.** Statement I: photovoltaic devices convert optical radiation into electricity. Statement II: a Zener diode is designed to operate in reverse bias in the breakdown region. Choose the correct option.
+
+- [ ] Both statements are incorrect
+- [ ] I is correct, II is incorrect
+- [ ] I is incorrect, II is correct
+- [x] Both statements are correct
+
+---
+
+Photovoltaic devices convert light into electrical energy, and a Zener regulator operates in reverse breakdown. Both statements are correct.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2023 Q7](https://www.neetmaster.academy/neet-previous-year-papers/neet-2023/q/7-solar-cell-action-and-zener-diode-operation). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-06">
+**NEET UG 2022 Q6.** In half-wave rectification, if the input frequency is 60 Hz, what is the output ripple frequency?
+
+- [ ] 120 Hz
+- [ ] 0 Hz
+- [ ] 30 Hz
+- [x] 60 Hz
+
+---
+
+A half-wave rectifier produces one output pulse per input cycle, so its ripple frequency equals the input frequency: 60 Hz.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2022 Q6](https://www.neetmaster.academy/neet-previous-year-papers/neet-2022/q/6-output-ripple-frequency-of-a-half-wave-rectifier). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-07">
+**NEET UG 2021 Q10.** Statement A: a Zener diode is reverse biased when used as a voltage regulator. Statement B: the potential barrier of a p–n junction is 0.1–0.3 V. Which option is correct?
+
+- [ ] A is incorrect; B is correct
+- [ ] Both are correct
+- [ ] Both are incorrect
+- [x] A is correct; B is incorrect
+
+---
+
+A Zener is reverse biased in regulation. A barrier range of 0.1–0.3 V is not generally correct for the usual Si/Ge junction values; A is true and B false.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2021 Q10](https://www.neetmaster.academy/neet-previous-year-papers/neet-2021/q/10-zener-diode-as-voltage-regulator-potential-barrier). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-08">
+**NEET UG 2021 Q23.** An n-type sample has the same electron concentration as the hole concentration in a p-type sample. Equal electric fields are applied. Which sample carries the larger current density?
+
+- [ ] No current flows in p-type
+- [ ] The current densities are equal
+- [ ] P-type carries larger current
+- [x] N-type carries larger current
+
+---
+
+For equal carrier concentration and field, J = q n μ E. Electron mobility is greater than hole mobility, so the n-type sample carries the larger current density.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2021 Q23](https://www.neetmaster.academy/neet-previous-year-papers/neet-2021/q/23-conductivity-of-n-type-and-p-type-semiconductors). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-09">
+**NEET UG 2020 Q28.** The depletion-region width of a p–n junction increases due to:
+
+- [x] Reverse bias only
+- [ ] Both forward and reverse bias
+- [ ] Increase in forward current
+- [ ] Forward bias only
+
+---
+
+Reverse bias pulls majority carriers away from the junction and increases the depletion width. Forward bias narrows it.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2020 Q28](https://www.neetmaster.academy/neet-previous-year-papers/neet-2020/q/28-p-n-junction-biasing). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-10">
+**NEET UG 2019 Q18.** For a p-type semiconductor, which statement is true?
+
+- [ ] Electrons are majority carriers and trivalent atoms are dopants
+- [x] Holes are majority carriers and trivalent atoms are dopants
+- [ ] Holes are majority carriers and pentavalent atoms are dopants
+- [ ] Electrons are majority carriers and pentavalent atoms are dopants
+
+---
+
+Trivalent acceptor impurities create holes; holes are the majority carriers in p-type material.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2019 Q18](https://www.neetmaster.academy/neet-previous-year-papers/neet-2019/q/18-extrinsic-semiconductors). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-11">
+**NEET UG 2019 Q39.** In the recorded switch-resistor logic circuit, the output is high unless both switches A and B are closed. Which Boolean gate does it implement?
+
+- [ ] AND
+- [ ] OR
+- [x] NAND
+- [ ] NOR
+
+---
+
+The output is low only for A=B=1 and high for 00, 01 and 10. This is the NAND truth table.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2019 Q39](https://www.neetmaster.academy/neet-previous-year-papers/neet-2019/q/39-logic-gates). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+<Quiz id="sem-neet-12">
+**NEET UG 2020 Q30.** A logic circuit has output table 00→0, 01→0, 10→0, 11→1. Which operation does the table represent?
+
+- [ ] OR
+- [ ] NAND
+- [ ] NOR
+- [x] AND
+
+---
+
+The output is 1 only when both inputs are 1; this is AND. The source question's truth table has precisely this output pattern.
+
+**Source record:** [NEET JEE Master Academy — NEET UG 2020 Q30](https://www.neetmaster.academy/neet-previous-year-papers/neet-2020/q/30-logic-gates-not-nor). Third-party transcription/solution index; NTA paper and key remain the official authority.
+</Quiz>
+
+## Original practice — not PYQs
+
+<Quiz id="sem-neet-13">
+**Original practice — not a PYQ.** An ideal Zener diode clamps the load voltage at 8 V. The source voltage is 20 V and the series resistor is 600 Ω. Find the series current.
+
+- [ ] 10 mA
+- [ ] 15 mA
+- [x] 20 mA
+- [ ] 30 mA
+
+---
+
+The resistor drop is 20−8 = 12 V, so current is 12/600 = 0.020 A = 20 mA.
+</Quiz>
+
+<Quiz id="sem-neet-14">
+**Original practice — not a PYQ.** Which device is most suitable for converting incident light directly into electrical power without an external bias supply?
+
+- [ ] LED
+- [x] Solar cell
+- [ ] Reverse-biased photodiode
+- [ ] Zener diode
+
+---
+
+A solar cell uses the photovoltaic effect and supplies electrical energy without external bias.
+</Quiz>
+
+<Quiz id="sem-neet-15">
+**Original practice — not a PYQ.** A photodiode is commonly operated in reverse bias because:
+
+- [ ] It emits light in that mode
+- [x] The depletion-region field sweeps photogenerated carriers efficiently
+- [ ] It then behaves as a battery
+- [ ] It stops all current
+
+---
+
+Reverse bias widens the depletion region and its field separates photogenerated electron–hole pairs, producing photocurrent.
+</Quiz>
+
+<Quiz id="sem-neet-16">
+**Original practice — not a PYQ.** Which statement about an LED is correct?
+
+- [ ] It normally emits light in reverse bias
+- [x] It emits light when forward biased
+- [ ] It converts light into current
+- [ ] It clamps voltage at its breakdown value
+
+---
+
+Forward injection of electrons and holes allows radiative recombination and photon emission in an LED.
+</Quiz>
+
+<Quiz id="sem-neet-17">
+**Original practice — not a PYQ.** A full-wave rectifier is supplied by 50 Hz AC. Its output ripple frequency is:
+
+- [ ] 25 Hz
+- [ ] 50 Hz
+- [x] 100 Hz
+- [ ] 150 Hz
+
+---
+
+Both half-cycles produce pulses, so ripple frequency is twice input frequency: 100 Hz.
+</Quiz>
+
+<Quiz id="sem-neet-18">
+**Original practice — not a PYQ.** A NAND gate gives output 0 for which input pair?
+
+- [ ] 00 only
+- [ ] 01 only
+- [ ] 10 only
+- [x] 11 only
+
+---
+
+NAND is the complement of AND, so the output is 0 only when both inputs are 1.
+</Quiz>
+
+<Quiz id="sem-neet-19">
+**Original practice — not a PYQ.** An OR gate receives A=0 and B=1. What is its output?
+
+- [ ] 0
+- [x] 1
+- [ ] Undefined
+- [ ] Depends on frequency
+
+---
+
+OR is high when at least one input is high.
+</Quiz>
+
+<Quiz id="sem-neet-20">
+**Original practice — not a PYQ.** Which pair correctly describes a Zener regulator?
+
+- [ ] Forward bias; Zener in series with load
+- [x] Reverse bias; Zener across the load
+- [ ] Reverse bias; Zener replaces the load
+- [ ] No series resistor is required
+
+---
+
+The Zener is reverse biased in parallel with the load, while a series resistor limits current.
+</Quiz>
+
+<QuizResults />

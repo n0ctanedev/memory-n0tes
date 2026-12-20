@@ -26,7 +26,7 @@ sidebar:
 | Dual Nature of Radiation and Matter | Included; combined group VII+VIII = 12 marks shared with Chapters 12–13 | Included — Unit 17, Dual Nature | Included — Unit 17, Dual Nature |
 | [Atoms](/topics/phys/atoms-and-nuclei/) | Included; same 12-mark combined group | Included — Unit 18, Atoms and Nuclei | Included — Unit 18, Atoms and Nuclei |
 | [Nuclei](/topics/phys/atoms-and-nuclei/) | Included; same 12-mark combined group | Included — Unit 18 | Included — Unit 18 |
-| Semiconductor Electronics: Materials, Devices and Simple Circuits | Included; Unit IX = 7 marks | Included — Unit 19, Electronic Devices | Included — Unit 19, Electronic Devices |
+| [Semiconductor Electronics: Materials, Devices and Simple Circuits](/topics/phys/semiconductor-electronics/) | Included; Unit IX = 7 marks | Included — Unit 19, Electronic Devices | Included — Unit 19, Electronic Devices |
 
 No Physics chapter-wise marks are published by CHSE. The five grouped allocations in Section 2 are the only valid marks to quote.
 

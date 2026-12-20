@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">Half-wave and full-wave rectifier output waveforms</title>
+<desc id="desc">Three stacked graphs show sinusoidal AC input, half-wave rectified output with alternate half cycles missing, and full-wave rectified output with every half cycle positive.</desc>
+<rect width="960" height="560" fill="var(--n0ct-base)"/>
+<defs><style>.ax{stroke:var(--n0ct-text-primary);stroke-width:2.5;fill:none}.in{stroke:var(--n0ct-secondary);stroke-width:4;fill:none}.out{stroke:var(--n0ct-primary);stroke-width:4;fill:none}.title{font:600 21px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.sub{font:500 16px system-ui,sans-serif;fill:var(--n0ct-text-muted)}</style></defs>
+<text x="42" y="42" class="title">AC input</text><text x="42" y="218" class="title">Half-wave</text><text x="42" y="398" class="title">Full-wave</text>
+<path class="ax" d="M180 115H900M180 65V165M180 290H900M180 245V335M180 470H900M180 425V515"/>
+<path class="in" d="M180 115 C240 25 300 25 360 115 S480 205 540 115 S660 25 720 115 S840 205 900 115"/>
+<path class="out" d="M180 290 C240 200 300 200 360 290 L540 290 C600 200 660 200 720 290 L900 290"/>
+<path class="out" d="M180 470 C240 380 300 380 360 470 C420 380 480 380 540 470 C600 380 660 380 720 470 C780 380 840 380 900 470"/>
+<text x="550" y="145" class="sub" text-anchor="middle">Time →</text><text x="550" y="320" class="sub" text-anchor="middle">One pulse per input cycle</text><text x="550" y="500" class="sub" text-anchor="middle">Two pulses per input cycle</text>
+</svg>
