@@ -90,7 +90,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 /** @type {Array<[string, string]>} */
 const maths = [["relations-and-functions","Relations and Functions"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
 /** @type {Array<[string, string]>} */
-const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"]];
+const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["atoms-and-nuclei","Atoms and Nuclei"]];
 /** @type {Array<[string, string]>} */
 const chemistry = [["organic-basics","Organic Foundations"],["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"]];
 /** @type {Array<[string, string]>} */
