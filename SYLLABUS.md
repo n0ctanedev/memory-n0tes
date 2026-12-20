@@ -285,7 +285,7 @@ The chapter-wise tables in each subject's `syllabus.md` are the single source of
 1. Before academic editing, read the exact chapter in the matching subject-root `syllabus.md` and consult the shared official-source register and session boundaries in this file.
 2. Keep the main Notes and Formula Sheet sequence within CHSE scope. Put JEE/NEET-only content in a clearly labelled final section with the required warning callout.
 3. For a question bank, confirm that the chapter/topic is in the target examination syllabus and retain the exact examination/session tag.
-4. For Mathematics Boards Questions, use only direct Elements / CHSE Odisha Class XII textbook questions.
+4. For Mathematics Boards Questions, prefer direct Elements / CHSE Odisha Class XII textbook questions, but also use verified official CHSE question banks, actual CHSE Board papers/PYQs and Odisha Government CHSE-pattern workbooks/question banks when they fit the current chapter scope; preserve provenance and never mislabel workbook practice as a PYQ.
 5. For every new overview, update its existing row in this file with a link to the actual overview path.
 6. When official syllabi change, update this shared source register/session record, the affected subject-root syllabus, chapter tables, detailed topics and any affected Notes/Formula Sheets/question banks. Record the commit or audit date.
 7. Never infer chapter-wise marks from unit marks. Never present estimates as official. If a historical estimate is later added, state paper years, sample size, counting rules and source papers.

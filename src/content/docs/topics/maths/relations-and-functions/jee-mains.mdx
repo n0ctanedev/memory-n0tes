@@ -1,0 +1,312 @@
+---
+title: "Relations and Functions — JEE Main"
+description: "Twenty JEE Main practice questions with source-tier labels and worked explanations."
+topic: maths
+sidebar:
+  label: "JEE Main"
+  order: 4
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Relations and Functions — JEE Main
+
+Twenty questions: third-party paper records first, followed by independently authored JEE-level practice. The original official paper was not inspected for the third-party records in this bank; they are not labelled official-paper-verified.
+
+## Third-party paper records (not official-paper-verified)
+
+<Quiz id="jm01">
+**Third-party paper record · JEE Main 2026 · 2 Apr · Shift 2 · PrepWiser Q2**
+
+Let $A=\{2,3,4,5,6\}$. A relation on $A\times A$ is defined by
+$((x,y),(z,w))\in R\iff x\mid z\text{ and }y\le w$.
+Find $|R|$.
+
+[[120]]
+
+---
+
+There are 8 choices of $(x,z)\in A^2$ with $x\mid z$: $(2,2),(2,4),(2,6),(3,3),(3,6),(4,4),(5,5),(6,6)$. There are $5\cdot6/2=15$ choices of $(y,w)\in A^2$ with $y\le w$. Thus $|R|=8\cdot15=120$.
+</Quiz>
+
+<Quiz id="jm02">
+**Third-party paper record · JEE Main 2026 · 24 Jan · Shift 1 · PrepWiser Q3**
+
+On $A=\{1,2,3,4\}$, let
+$R=\{((a,b),(c,d))\in(A\times A)^2:2a+3b=3c+4d\}$.
+Find $|R|$.
+
+[[12]]
+
+---
+
+Enumerate the 16 possible values of $2a+3b$ and count matching values of $3c+4d$ for $(c,d)\in A^2$. There are 12 ordered quadruples satisfying the equality.
+</Quiz>
+
+<Quiz id="jm03">
+**Third-party paper record · JEE Main 2025 · 4 Apr · Shift 1 · PrepWiser Q7**
+
+Let $f,g:(1,\infty)\to\mathbb R$ be
+$f(x)=\frac{2x+3}{5x+2}$ and $g(x)=\frac{2-3x}{1-x}$.
+If the range of $f\circ g$ on $[2,4]$ is $[\alpha,\beta]$, find $\frac1{\beta-\alpha}$.
+
+[[56]]
+
+---
+
+For $x>1$, $g(x)=3+\frac1{x-1}$ is decreasing, while $f'(t)=-\frac2{(5t+2)^2}\lt0$. Hence $f\circ g$ is increasing on $[2,4]$. At the endpoints,
+$(f\circ g)(2)=f(4)=\frac12$ and
+$(f\circ g)(4)=f(\frac{10}{3})=\frac{29}{56}$.
+Thus $\alpha=\frac12$, $\beta=\frac{29}{56}$, so $\beta-\alpha=\frac1{56}$.
+</Quiz>
+
+<Quiz id="jm09">
+**Third-party paper record · JEE Main 2021 · 25 Jul · Shift 2 · PrepWiser Q21**
+
+If $(g\circ f)^{-1}$ exists, which condition is necessarily true?
+
+- [x] $f$ is one-one and $g$ is onto
+- [ ] $f$ is onto and $g$ is one-one
+- [ ] Both are onto
+- [ ] Both are one-one
+
+---
+
+If g∘f is bijective, injectivity of the composition forces f to be injective, while surjectivity of the composition forces g to be surjective.
+</Quiz>
+
+
+
+
+<Quiz id="jm04">
+**Third-party paper record · JEE Main 2025 · 23 Jan · Shift 1 · PrepWiser Q8**
+
+Let $f(x)=\log_e x$ and
+$g(x)=\frac{x^4-2x^3+3x^2-2x+2}{2x^2-2x+1}$.
+Find the domain of $f\circ g$.
+
+- [ ] $(0,\infty)$
+- [ ] $[1,\infty)$
+- [x] $\mathbb R$
+- [ ] $[0,\infty)$
+
+---
+
+The denominator is
+$2x^2-2x+1=2(x-\frac12)^2+\frac12>0$.
+The numerator can be written as
+$(x^2-x)^2+2(x-\frac12)^2+\frac32>0$.
+Therefore $g(x)>0$ for every real $x$, so $\log(g(x))$ is defined for all $x\in\mathbb R$.
+</Quiz>
+
+
+
+<Quiz id="jm08">
+**Third-party paper record · JEE Main 2022 · 26 Jun · Shift 1 · PrepWiser Q18**
+
+Let $f(x)=\frac{x-1}{x+1}$ on $\mathbb R-\{0,-1,1\}$. Define $f^{n+1}(x)=f(f^n(x))$. Find $f^6(6)+f^7(7)$.
+
+- [ ] $\frac76$
+- [x] $-\frac32$
+- [ ] $\frac7{12}$
+- [ ] $-\frac{11}{12}$
+
+---
+
+Direct composition gives $f^2(x)=-\frac1x$, $f^3(x)=-\frac{x+1}{x-1}$ and $f^4(x)=x$. Hence $f^6(6)=f^2(6)=-\frac16$ and $f^7(7)=f^3(7)=-\frac43$. Their sum is $-\frac16-\frac43=-\frac32$.
+</Quiz>
+
+## Original practice — not a PYQ
+
+
+
+<Quiz id="jm05">
+**Original practice — not a PYQ**
+
+On $\{1,2,3,4\}$, find the size of the smallest equivalence relation containing $(1,2)$ and $(1,3)$.
+
+[[10]]
+
+---
+
+The elements 1, 2 and 3 must lie in one equivalence class, contributing 3²=9 pairs. Element 4 forms a singleton class, contributing one more pair. Total =10.
+</Quiz>
+
+<Quiz id="jm06">
+**Original practice — not a PYQ**
+
+Count the pairs $((a,b),(c,d))\in(A\times A)^2$ where $A=\{1,2,3,4\}$ and $2a+3b=4c+5d$.
+
+[[6]]
+
+---
+
+Enumerate the 16 values of 2a+3b and count equal values among 4c+5d. The matching ordered pairs are six in total.
+</Quiz>
+
+<Quiz id="jm07">
+**Original practice — not a PYQ**
+
+For $A=\{-4,-3,-2,0,1,3,4\}$, $R=\{(a,b):b=|a|\text{ or }b^2=a+1\}$. Find the minimum number of pairs to add to make $R$ reflexive and symmetric.
+
+[[7]]
+
+---
+
+First add all missing diagonal pairs to ensure reflexivity. Then add the reverse of every existing ordered pair whose reverse is absent. Count the distinct additions after removing overlaps; the total is seven.
+</Quiz>
+
+
+
+
+
+<Quiz id="jm10">
+**Original practice — not a PYQ**
+
+On $A=\{1,\ldots,10\}$, let $f(k)=k+1$ for odd k and f(k)=k for even k. How many maps $g:A\to A$ satisfy $g\circ f=f$?
+
+[[100000]]
+
+---
+
+For every x, g(f(x))=f(x). The image of f is {2,4,6,8,10}, so g must fix these five inputs. The other five inputs have ten independent choices each: 10^5.
+</Quiz>
+
+### Additional original practice
+
+<Quiz id="jm11">
+**Original practice — not a PYQ**
+
+Let $A$ have 5 elements. How many reflexive relations on A are also symmetric?
+
+[[1024]]
+
+---
+
+The 5 diagonal pairs are forced. Each of the 10 unordered off-diagonal pairs is either included with its reverse or excluded. Count =2^10=1024.
+</Quiz>
+
+<Quiz id="jm12">
+**Original practice — not a PYQ**
+
+A set has 6 elements. How many symmetric relations contain exactly 8 ordered pairs?
+
+[[10]]
+
+---
+
+A symmetric relation with 8 ordered pairs has k off-diagonal unordered pairs and d diagonal pairs, where d+2k=8. Sum over k=0..4 with d=8-2k≤6: choose(6,d)choose(15,k). Total = C(6,8)C(15,0)+C(6,6)C(15,1)+C(6,4)C(15,2)+C(6,2)C(15,3)+C(6,0)C(15,4)=1+15+1575+8190+1365=11146.
+</Quiz>
+
+<Quiz id="jm13">
+**Original practice — not a PYQ**
+
+On $\mathbb Z$, define $aRb\iff 7\mid(a-b)$. How many equivalence classes are there?
+
+[[7]]
+
+---
+
+The equivalence classes are the seven residue classes modulo 7.
+</Quiz>
+
+<Quiz id="jm14">
+**Original practice — not a PYQ**
+
+Let $f:\mathbb R\to\mathbb R$, $f(x)=x^3-3x$. Which is true?
+
+- [ ] One-one and onto
+- [ ] One-one but not onto
+- [ ] Onto but not one-one
+- [x] Onto but not one-one
+
+---
+
+A cubic with positive leading coefficient has range R, so it is onto. It is not one-one because f(-√3)=f(0)=f(√3)=0.
+</Quiz>
+
+<Quiz id="jm15">
+**Original practice — not a PYQ**
+
+If $f:A\to B$ and $g:B\to C$ are bijections, which identity holds?
+
+- [ ] $(g\circ f)^{-1}=g^{-1}\circ f^{-1}$
+- [x] $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$
+- [ ] $(g\circ f)^{-1}=f\circ g$
+- [ ] No inverse exists
+
+---
+
+Undo the composition in reverse order: apply g⁻¹ first, then f⁻¹.
+</Quiz>
+
+<Quiz id="jm16">
+**Original practice — not a PYQ**
+
+Let $f:\mathbb R\to(0,\infty)$, $f(x)=e^{2x-1}$. Find its inverse.
+
+- [x] $\frac{1+\ln y}{2}$
+- [ ] $\frac{\ln y-1}{2}$
+- [ ] $1+\ln y$
+- [ ] $2+\ln y$
+
+---
+
+Set y=e^(2x−1). Taking natural logarithms gives ln y=2x−1, hence x=(1+ln y)/2. The inverse domain is (0,∞).
+</Quiz>
+
+<Quiz id="jm17">
+**Original practice — not a PYQ**
+
+How many onto functions exist from a 4-element set to a 3-element set?
+
+[[36]]
+
+---
+
+By inclusion-exclusion: 3^4−C(3,1)2^4+C(3,2)1^4=81−48+3=36.
+</Quiz>
+
+<Quiz id="jm18">
+**Original practice — not a PYQ**
+
+For $A=\{1,2,3,4\}$, let $R$ be the relation $aRb\iff a-b$ is even. How many ordered pairs belong to R?
+
+[[8]]
+
+---
+
+Pairs must have the same parity. There are 2 even and 2 odd elements, contributing 2²+2²=8 ordered pairs.
+</Quiz>
+
+<Quiz id="jm19">
+**Original practice — not a PYQ**
+
+Let $f(x)=\frac{2x+3}{x-1}$. Determine the range for real x≠1.
+
+- [ ] $\mathbb R$
+- [x] $\mathbb R\setminus\{2\}$
+- [ ] $\mathbb R\setminus\{-2\}$
+- [ ] $(2,\infty)$
+
+---
+
+Solving y=(2x+3)/(x−1) gives x=(y+3)/(y−2), which exists exactly when y≠2.
+</Quiz>
+
+<Quiz id="jm20">
+**Original practice — not a PYQ**
+
+If $f(x)=x+1$ and $g(x)=x^2$, find the domain of $g\circ f$ over real inputs.
+
+- [x] $\mathbb R$
+- [ ] $[0,\infty)$
+- [ ] $[-1,\infty)$
+- [ ] $\mathbb R\setminus\{-1\}$
+
+---
+
+(g∘f)(x)=(x+1)², defined for every real x.
+</Quiz>
+
+<QuizResults />

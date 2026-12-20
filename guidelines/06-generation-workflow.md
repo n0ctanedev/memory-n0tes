@@ -44,10 +44,12 @@ Open the chapter entry in the matching subject-root `syllabus.md` before draftin
 |---|---|
 | Notes | Read CHSE subtopics and verified exclusions; inspect JEE and/or NEET tags; keep Board sequence separate from entrance-only material and add the warning callout at the very end. |
 | Formula Sheet | Check every formula/method/condition against CHSE; classify entrance-only formulas by exam; cross-check with Notes; keep extensions last; register in the root sheet only after the chapter sheet is complete and checked. |
-| Question bank | Verify the selected exam/session and topic inclusion; keep entrance-only material out of Board scope. Boards Questions use 2/3/5-mark written-response questions with worked answers in Markdown; native Quiz is reserved for General MCQ and entrance banks. Maths Board items must be direct questions from the accepted Elements 2017 edition only. |
+| Question bank | Verify the selected exam/session and topic inclusion; keep entrance-only material out of Board scope. Boards Questions use 2/3/5-mark written-response questions with worked answers in Markdown; native Quiz is reserved for General MCQ and entrance banks. Maths Board items prefer direct questions from the accepted Elements 2017 edition, then verified official CHSE question banks/actual CHSE papers and Odisha Government CHSE-pattern workbooks; original practice is a clearly labelled last-resort gap filler. |
 | Existing-content refactor | Audit every section/question/formula against the chapter entry first; retain and relocate useful entrance material, repair omissions and remove only genuinely out-of-scope/incorrect content. |
 
-For an uncertain topic, inspect the cited official syllabus document. Record the ambiguity and avoid placing it in the CHSE core until resolved. Update the relevant subject-root `syllabus.md`, root `SYLLABUS.md` shared source/session register when required, and affected content together when an official session document changes.
+For an uncertain topic, inspect the cited official syllabus document. Record the ambiguity and avoid placing it in the CHSE core until resolved.
+
+- **Repository-hosted textbook PDFs:** download the raw binary from the maintainer-specified URL and inspect rendered pages. A failed GitHub blob preview, text-only fetch or local DNS lookup is not a source-access blocker. Use the temporary GitHub Actions artifact fallback in [02-sources.md](02-sources.md#retrieving-repository-hosted-textbook-pdfs--mandatory) when the isolated shell cannot access the host. For scanned PDFs, visually inspect the title/edition, contents, chapter and exercise pages; empty `pdftotext` output is not proof that the source is unreadable. Record source hash and both printed-page/PDF-page locators. Update the relevant subject-root `syllabus.md`, root `SYLLABUS.md` shared source/session register when required, and affected content together when an official session document changes.
 
 - Identify the exact subject and requested scope.
 - Before any academic drafting or refactoring, read the matching chapter entry in the relevant subject-root `syllabus.md`; classify CHSE Board content separately from JEE/NEET-only extensions.
@@ -62,7 +64,7 @@ Build a source plan before drafting:
 - Applicable CHSE syllabus and official examination notices for board content.
 - Elements for Mathematics notes; NCERT for PCB notes.
 - Current NTA/JEE Advanced syllabus and official paper/key sources for entrance content.
-- Four distinct revision-video slots: required complete-chapter rapid recap under 30 minutes; required full chapter one-shot of 60–90 minutes; optional focused 15–20-minute micro-revision; optional 120–150-minute extended one-shot. Follow the strict whitelist and verification rules in 05-revision-videos.md. Do not count one video twice or relax a duration to fill a slot.
+- Four distinct revision-video slots: required complete-chapter rapid recap under 30 minutes; required full chapter one-shot with a duration appropriate to chapter size and no fixed upper limit; optional focused 15–20-minute micro-revision; optional 120–150-minute extended one-shot. Follow the whitelist, maintainer-supplied override and metadata-verification rules in 05-revision-videos.md. Do not count one video twice or relax fixed-duration slots.
 - Actual graph/diagram-based PYQs, official paper images and reusable visual assets.
 - Actual PYQs, workbooks, test papers and chapter-wise question collections.
 - Suitable diagrams/figures, their source identity, original visual information and attribution metadata.
@@ -72,7 +74,7 @@ Inspect sources, not just search-result titles. Check chapter mapping, syllabus 
 ## 3. Write chapter notes
 
 - Keep the established overview structure and migrate the chapter overview to index.mdx.
-- Place the verified revision-video tabs at the top. The required rapid recap (<30 min) and full one-shot (60–90 min) are separate resources; optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show each actual runtime right-aligned in minutes. Record missing mandatory videos as outstanding gaps.
+- Place the revision-video tabs at the top. The required rapid recap (<30 min) and full chapter one-shot are separate resources; the one-shot duration should fit the chapter and has no fixed upper limit. Optional focused micro-revision (15–20 min) and extended one-shot (120–150 min) may be added. Show actual runtimes only when verified; omit unknown durations. Record genuinely missing required videos without placeholder players.
 - Curate notes from the correct subject source and the chapter entry in `src/content/docs/topics/<subject>/syllabus.md`. Keep CHSE topics in the main notes sequence and place only verified JEE/NEET-only material in a distinct final section introduced by the required N0ctane `Callout` warning component.
 - Preserve important conditions, exceptions, units, notation and conceptual relationships.
 - Use valid KaTeX for all mathematical expressions and inspect the rendered result.
@@ -96,7 +98,7 @@ Create relevant formula, rule and resources pages only when useful. Formula shee
 
 ## 7. Create Boards Questions and General MCQ
 
-- Boards Questions must contain **at least 30 distinct numbered written-response questions**, with complete worked answers in the established Markdown question/answer format. Use a balanced range of 2-, 3- and 5-mark styles; do not use MCQs or native Quiz blocks. Cover the full CHSE chapter scope and include verified CHSE PYQs where available. Mathematics Board questions must be direct, unmodified Elements of Mathematics Class XII 2017-edition exercise questions; preserve exact exercise locators and original data/conditions; never substitute invented or adapted items.
+- Boards Questions must contain **at least 30 distinct numbered written-response questions**, with complete worked answers in the established Markdown question/answer format. Use a balanced range of 2-, 3- and 5-mark styles; do not use MCQs or native Quiz blocks. Cover the full CHSE chapter scope and include verified CHSE PYQs where available. Mathematics Board questions must prefer direct, unmodified Elements of Mathematics Class XII 2017-edition exercise questions, then use verified official CHSE Odisha question banks/actual CHSE papers and Odisha Government CHSE-pattern workbooks/question banks when they fit the CHSE scope. Preserve exact provenance, distinguish PYQs from workbook practice, and label any independently authored gap-filler as Original practice — not a PYQ.
 - General MCQ must contain **at least 25 distinct native Quiz questions**, each with a checked answer and explanation. Cover the chapter progressively from foundational understanding to challenging application/synthesis.
 - Audit every JEE Main and JEE Advanced question source for graphs/diagrams; include a few genuine graph/diagram-dependent items where relevant, using verified source diagrams for PYQs or original SVGs for clearly labelled Practice.
 - Use stable Q01/Q02/... headings for Boards Questions and stable unique Quiz IDs for General MCQ and entrance banks.

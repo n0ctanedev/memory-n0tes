@@ -1,0 +1,308 @@
+---
+title: "Relations and Functions — JEE Advanced"
+description: "Twenty advanced questions combining secondary paper records and independently authored practice."
+topic: maths
+sidebar:
+  label: "JEE Advanced"
+  order: 5
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Relations and Functions — JEE Advanced
+
+The first three items are third-party paper records linked to official-paper locators in the source register. The remaining seventeen are independently authored advanced practice; no question is represented as an official-paper-verified PYQ. Third-party metadata is not represented as an official-paper audit unless the original paper was inspected.
+
+## Third-party paper records (not official-paper-verified)
+
+The following records were matched to a secondary chapter-wise index; the original official paper was not independently inspected for this pass.
+
+<Quiz id="ja01">
+**Third-party paper record · JEE Advanced 2025 · Paper 1 · Q8**
+
+On a six-element set, how many reflexive symmetric relations contain exactly ten ordered pairs?
+
+[[105]]
+
+---
+
+All six diagonal pairs are compulsory. Ten total pairs leave four off-diagonal ordered pairs, i.e. two unordered pairs, each accompanied by its reverse. Choose those two edges from the 15 possible: C(15,2)=105.
+</Quiz>
+
+<Quiz id="ja02">
+**Third-party paper record · JEE Advanced 2023 · Paper 1 · Q1**
+
+Let $S=(0,1)\cup(1,2)\cup(3,4)$, $T=\{0,1,2,3\}$. Which statements are true?
+
+(I) There are infinitely many functions S→T.
+(II) There are infinitely many strictly increasing functions S→T.
+(III) There are at most 120 continuous functions S→T.
+(IV) Every continuous function S→T is differentiable.
+
+- [x] I, III and IV only
+- [ ] I and II only
+- [ ] II and III only
+- [ ] All four
+
+---
+
+There are infinitely many arbitrary maps from an infinite set to a finite set. A strictly increasing map into four values cannot be defined on infinitely many ordered inputs. A continuous map from each connected interval component to discrete T must be constant, giving 4³=64 maps. Such maps are locally constant and differentiable.
+</Quiz>
+
+<Quiz id="ja03">
+**Third-party paper record · JEE Advanced 2020 · Paper 1 · Q2**
+
+For $f:\mathbb R\to\mathbb R$, $f(x)=|x|(x-\sin x)$, classify injectivity and surjectivity.
+
+- [x] Both one-one and onto
+- [ ] One-one but not onto
+- [ ] Onto but not one-one
+- [ ] Neither
+
+---
+
+For $x>0$, $f(x)=x(x−\sin x)$; for $x\lt0$, $f(x)=−x(x−\sin x)$. The derivative is positive for x≠0 (use |sin x|≤|x| and 2−cos x≥1), and f is continuous through 0. Also f(x)→∞ as x→∞ and f(x)→−∞ as x→−∞. Thus f is strictly increasing with range R.
+</Quiz>
+
+## Original advanced practice — not PYQs
+
+<Quiz id="ja04">
+**Original practice — not a PYQ**
+
+For a piecewise-defined function assembled from indicator-like terms and reflected arguments, which method is essential to test injectivity, surjectivity, differentiability and range?
+
+- [x] Evaluate each coefficient case separately and determine range/regularity from the piecewise definition
+- [ ] Assume every linear combination is bijective
+- [ ] Use only the value at zero
+- [ ] Treat all indicator functions as continuous
+
+---
+
+Each term is active on its stated subinterval. Split the real line at every breakpoint, simplify the function on each interval, and check endpoint values separately before determining range or regularity.
+</Quiz>
+
+<Quiz id="ja05">
+**Original practice — not a PYQ**
+
+A symmetric relation on an n-element set contains exactly d diagonal pairs and 2k off-diagonal ordered pairs. Which count gives the number of such relations?
+
+- [x] $\binom{n}{d}\binom{\binom n2}{k}$
+- [ ] $\binom{n^2}{d+2k}$
+- [ ] $n!$
+- [ ] $2^{n^2}$
+
+---
+
+Choose the d diagonal pairs from n elements. Choose k unordered off-diagonal edges from C(n,2); each contributes both orientations. Multiply the independent choices.
+</Quiz>
+
+<Quiz id="ja06">
+**Original practice — not a PYQ**
+
+For $|A|=3$ and $|B|=5$, count the injective maps $A\to B$.
+
+[[60]]
+
+---
+
+Assign distinct images: 5 choices for the first element, 4 for the second, and 3 for the third. The count is 5·4·3=60.
+</Quiz>
+
+### Additional advanced practice
+
+<Quiz id="ja07">
+**Original practice — not a PYQ**
+
+Let $f:\mathbb R\to\mathbb R$ satisfy $f(x+y)=f(x)+f(y)$ and be continuous at one point. If $f(2)=7$, find $f(\sqrt 2)$.
+
+- [x] $\frac{7\sqrt2}{2}$
+- [ ] $7\sqrt2$
+- [ ] $\frac{7}{2\sqrt2}$
+- [ ] $\frac{7}{4}$
+
+---
+
+Additivity and continuity at one point imply f(x)=cx for all real x. Since f(2)=7, c=7/2. Thus f(√2)=7√2/2.
+</Quiz>
+
+<Quiz id="ja08">
+**Original practice — not a PYQ**
+
+Let $A=\{1,2,3,4,5\}$. Count equivalence relations on A having exactly two equivalence classes.
+
+[[15]]
+
+---
+
+An equivalence relation corresponds to a partition. Two nonempty blocks on five labelled elements are counted by the Stirling number S(5,2)=2^(5−1)−1=15.
+</Quiz>
+
+<Quiz id="ja09">
+**Original practice — not a PYQ**
+
+Let a symmetric relation on a six-element set contain exactly eight off-diagonal ordered pairs. How many such relations exist?
+
+[[1365]]
+
+---
+
+Each of the eight off-diagonal ordered pairs must be paired with its reverse, so choose four unordered edges from C(6,2)=15. The count is C(15,4)=1365.
+</Quiz>
+
+<Quiz id="ja10">
+**Original practice — not a PYQ**
+
+Let $f(x)=x+\frac1x$ on $(0,\infty)$. Determine its range.
+
+- [ ] $\mathbb R$
+- [ ] $(0,\infty)$
+- [x] $[2,\infty)$
+- [ ] $(2,\infty)$
+
+---
+
+By AM–GM, x+1/x≥2, with equality at x=1. The function tends to infinity at both ends, so its range is [2,∞).
+</Quiz>
+
+<Quiz id="ja11">
+**Original practice — not a PYQ**
+
+Let $f:\mathbb R\to\mathbb R$ be $f(x)=x^3-3x$. How many real solutions does $f(x)=0$ have?
+
+[[3]]
+
+---
+
+Factor x(x²−3)=0. The distinct real roots are 0, √3 and −√3.
+</Quiz>
+
+<Quiz id="ja12">
+**Original practice — not a PYQ**
+
+If $f:\mathbb R\to\mathbb R$ is odd and injective, and $f(a)=f(b)$, what follows?
+
+- [x] $a=b$
+- [ ] $a=-b$ only
+- [ ] $a+b=0$
+- [ ] No conclusion
+
+---
+
+Injectivity directly gives a=b. Oddness is additional information and is not needed for this implication.
+</Quiz>
+
+<Quiz id="ja13">
+**Original practice — not a PYQ**
+
+Let $f(x)=\frac{x-1}{x+1}$, on its natural domain. Find $f(f(x))$.
+
+- [ ] $x$
+- [x] $-1/x$
+- [ ] $1/x$
+- [ ] $-x$
+
+---
+
+Substitute: [(x−1)/(x+1)−1]/[(x−1)/(x+1)+1]=[−2/(x+1)]/[2x/(x+1)]=−1/x. Exclude inputs where an intermediate denominator vanishes.
+</Quiz>
+
+<Quiz id="ja14">
+**Original practice — not a PYQ**
+
+Let $f:A\to B$, $g:B\to C$. If $g\circ f$ is bijective, which must hold?
+
+- [x] f is injective and g is surjective
+- [ ] f is surjective and g is injective
+- [ ] Both f and g are bijective
+- [ ] Neither condition follows
+
+---
+
+If f(a)=f(b), then g(f(a))=g(f(b)); injectivity of g∘f gives a=b. For every c∈C, surjectivity gives c=g(f(a)) for some a, so g is onto.
+</Quiz>
+
+<Quiz id="ja15">
+**Original practice — not a PYQ**
+
+Let $f(x)=x^2$ on $[-2,3]$. Find the range.
+
+- [ ] $[0,4]$
+- [x] $[0,9]$
+- [ ] $[-2,3]$
+- [ ] $[0,3]$
+
+---
+
+The minimum is 0 at x=0 and the maximum is 9 at x=3. Hence the range is [0,9].
+</Quiz>
+
+<Quiz id="ja16">
+**Original practice — not a PYQ**
+
+Let $A$ have 4 elements and $B$ have 6 elements. How many onto maps $A\to B$ exist?
+
+[[0]]
+
+---
+
+A function from a four-element set cannot cover all six elements of B. Therefore no onto function exists.
+</Quiz>
+
+<Quiz id="ja17">
+**Original practice — not a PYQ**
+
+Let $R$ be an equivalence relation on $A=\{1,2,3,4,5,6\}$ with classes of sizes 2 and 4. How many ordered pairs are in R?
+
+[[20]]
+
+---
+
+Each equivalence class of size k contributes k² ordered pairs. Thus |R|=2²+4²=4+16=20.
+</Quiz>
+
+<Quiz id="ja18">
+**Original practice — not a PYQ**
+
+Let $f:\mathbb R\to\mathbb R$ be continuous and satisfy $f(x+1)=f(x)$. If f is also strictly increasing, what can be concluded?
+
+- [x] No such function exists
+- [ ] f is constant and strictly increasing
+- [ ] f is bijective
+- [ ] f is odd
+
+---
+
+Strict increase gives f(x+1)>f(x), contradicting periodicity f(x+1)=f(x).
+</Quiz>
+
+<Quiz id="ja19">
+**Original practice — not a PYQ**
+
+Let $f(x)=\frac{ax+b}{cx+d}$ with $ad-bc\ne0$. On its natural domain, is f injective?
+
+- [x] Yes
+- [ ] No, never
+- [ ] Only if a=d
+- [ ] Only if b=c
+
+---
+
+If f(x₁)=f(x₂), cross multiplication and cancellation give (ad−bc)(x₁−x₂)=0. Since ad−bc≠0, x₁=x₂.
+</Quiz>
+
+<Quiz id="ja20">
+**Original practice — not a PYQ**
+
+Let $A$ have n elements. How many equivalence relations on A have exactly n−1 classes?
+
+- [x] $\binom n2$
+- [ ] $n(n-1)$
+- [ ] $n^2$
+- [ ] $2^n$
+
+---
+
+A partition into n−1 nonempty blocks has exactly one block of size 2 and n−2 singleton blocks. Choose the paired elements in C(n,2) ways.
+</Quiz>
+
+<QuizResults />
