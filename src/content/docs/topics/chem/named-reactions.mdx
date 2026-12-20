@@ -1,5 +1,5 @@
 ---
-title: "Chemistry — Named Reaction Sheet"
+title: "Chemistry — Named Reactions Quick Sheet"
 description: "A source-checked, incrementally maintained reference of named organic transformations from the Memory N0tes Class XII chapters."
 topic: chem
 sidebar:
@@ -22,7 +22,14 @@ tags:
   - "Reaction conditions"
 ---
 
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
 # Named Reactions — Quick Sheet
+
+
+<Callout title="Keep the CHSE boundary clear" tone="warning">
+  The six C6 transformations listed below are **entrance-extension material**, not items explicitly listed in the checked CHSE Odisha Unit VI outline. Wöhler synthesis is retained as Class XI foundation context, not as a Class XII CHSE requirement. These reference entries do not expand the Board syllabus.
+</Callout>
 
 A **named reaction** is a transformation recognised by a conventional name. Learn each one as a complete unit: **starting material → reagent/condition → product**, plus the defining selectivity or limitation. A reagent, generic reaction class or named test is not automatically a named reaction.
 
@@ -36,29 +43,27 @@ This sheet is updated only when a Class XII chapter is researched. Entries remai
 | Halogen exchange | Finkelstein, Swarts |
 | Diazonium substitution | Sandmeyer |
 | Sodium-mediated coupling | Wurtz, Fittig, Wurtz–Fittig |
-| Phenol formylation / carboxylation | To be added from the C7 source audit |
-| Ether formation | To be added from the C7 source audit |
 
 ## Class XI — Organic Chemistry: Some Basic Principles and Techniques
 
 | Name | Reaction skeleton / example | Word definition |
 |---|---|---|
-| **Wöhler synthesis of urea** (Wöhler urea synthesis) | $ce{NH4OCN ->[\Delta] NH2CONH2}$ — ammonium cyanate, heated, gives urea. | The thermal isomerisation of ammonium cyanate into urea. It demonstrated that an organic compound could be synthesised from an inorganic starting material and challenged the vital-force explanation of organic compounds. |
+| **Wöhler synthesis of urea** (Wöhler urea synthesis) | $\ce{NH4OCN ->[\Delta] NH2CONH2}$ — ammonium cyanate, heated, gives urea. | The thermal isomerisation of ammonium cyanate into urea. It demonstrated that an organic compound could be synthesised from an inorganic starting material and challenged the vital-force explanation of organic compounds. |
 
 **Source provenance:** NCERT, *Chemistry Part II — Class XI*, “Organic Chemistry — Some Basic Principles and Techniques”, General Introduction, 2025–26 reprint. The chapter records Wöhler's 1828 synthesis of urea from ammonium cyanate.
 
 **Scope note:** Lassaigne's test and the Dumas, Kjeldahl and Carius methods are named analytical tests/methods, not named organic transformations. They do not belong in this reaction catalogue.
 
-## Class XII — Haloalkanes and Haloarenes (C6)
+## Class XII — Haloalkanes and Haloarenes (C6 · entrance extension)
 
 | Name | Reaction skeleton / example | Word definition |
 |---|---|---|
-| **Finkelstein reaction** | $ce{R-Cl/R-Br + NaI ->[dry\ acetone] R-I + NaCl/NaBr v}$ | Halogen exchange in which an alkyl chloride or bromide is converted into an alkyl iodide using sodium iodide in dry acetone. |
-| **Swarts reaction** | $ce{R-Cl/R-Br ->[metal\ fluoride] R-F}$ | Halogen exchange used to prepare alkyl fluorides from alkyl chlorides or bromides using a metallic fluoride. |
-| **Sandmeyer reaction** | $ce{ArN2+Cl- ->[CuCl/HCl] ArCl + N2}$ (or $ce{CuBr/HBr}$ for $ce{ArBr}$) | Replacement of the diazonium group in an aryl diazonium salt by chlorine or bromine using a copper(I) salt, with nitrogen released. |
-| **Wurtz reaction** | $ce{2R-X + 2Na ->[dry\ ether] R-R + 2NaX}$ | Sodium-mediated coupling of alkyl-halide fragments to form a higher alkane, usually most useful for symmetrical products. |
-| **Fittig reaction** | $ce{2Ar-X + 2Na ->[dry\ ether] Ar-Ar + 2NaX}$ | Sodium-mediated coupling of aryl-halide fragments to form a biaryl. |
-| **Wurtz–Fittig reaction** | $ce{Ar-X + R-X + 2Na ->[dry\ ether] Ar-R + 2NaX}$ | Sodium-mediated coupling between an aryl halide and an alkyl halide to form an alkyl-substituted aromatic compound. |
+| **Finkelstein reaction** | $\ce{R-Cl/R-Br + NaI ->[dry\ acetone] R-I + NaCl/NaBr \downarrow}$ | Halogen exchange in which an alkyl chloride or bromide is converted into an alkyl iodide using sodium iodide in dry acetone. |
+| **Swarts reaction** | $\ce{R-Cl/R-Br ->[metal\ fluoride] R-F}$ | Halogen exchange used to prepare alkyl fluorides from alkyl chlorides or bromides using a metallic fluoride. |
+| **Sandmeyer reaction** | $\ce{ArN2+Cl- ->[CuCl/HCl] ArCl + N2}$ (or $\ce{CuBr/HBr}$ for $\ce{ArBr}$) | Replacement of the diazonium group in an aryl diazonium salt by chlorine or bromine using a copper(I) salt, with nitrogen released. |
+| **Wurtz reaction** | $\ce{2R-X + 2Na ->[dry\ ether] R-R + 2NaX}$ | Sodium-mediated coupling of alkyl-halide fragments to form a higher alkane, usually most useful for symmetrical products. |
+| **Fittig reaction** | $\ce{2Ar-X + 2Na ->[dry\ ether] Ar-Ar + 2NaX}$ | Sodium-mediated coupling of aryl-halide fragments to form a biaryl. |
+| **Wurtz–Fittig reaction** | $\ce{Ar-X + R-X + 2Na ->[dry\ ether] Ar-R + 2NaX}$ | Sodium-mediated coupling between an aryl halide and an alkyl halide to form an alkyl-substituted aromatic compound. |
 
 ### Conditions and distinctions to retain
 
@@ -78,6 +83,8 @@ The following are important, but they are not counted as extra named transformat
 - Grignard reagent formation: preparation of an organomagnesium reagent; the reagent is not itself a named reaction.
 - A named reagent or test: record it in the Organic Cheatsheet or the relevant chapter, not as a named-reaction entry.
 
+Future chapter contributions are intentionally absent until their textbook and syllabus source audits are complete.
+
 ## Incremental source log
 
 | Source module | Contribution |
@@ -85,8 +92,4 @@ The following are important, but they are not counted as extra named transformat
 | Class XI — Organic Chemistry: Some Basic Principles and Techniques | 1 named synthesis: Wöhler synthesis of urea |
 | Class XI — Hydrocarbons | No additional named transformations added; this source was not used for a bulk catalogue sweep |
 | C6 — Haloalkanes and Haloarenes | 6 named transformations: Finkelstein, Swarts, Sandmeyer, Wurtz, Fittig and Wurtz–Fittig |
-| C7 — Alcohols, Phenols and Ethers | To be audited and added with the C7 chapter update |
-| C8 — Aldehydes, Ketones and Carboxylic Acids | To be audited when C8 is researched |
-| C9 — Amines | To be audited when C9 is researched |
-| C10 — Biomolecules | No named organic transformation sweep planned unless the source chapter warrants one |
 
