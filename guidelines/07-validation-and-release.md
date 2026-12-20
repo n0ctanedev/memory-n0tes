@@ -84,6 +84,19 @@ These channels are separate from chapter navigation and are **opt-in only**.
 - Keep `pwa.notifications.blog` connected to the Blog RSS feed. Blog posts and general project news belong in the Blog channel, not the chapter-announcement list.
 - A banner announcement is public site content. A push notification is opt-in and requires browser notification permission, a Web Push subscription and the user's enabled channel preference. Never claim every site visitor receives a push.
 
+## Scientific image backgrounds — mandatory
+
+- Every static scientific image must render on a solid white #FFFFFF background, including SVG, PNG, JPEG, WebP, GIF and externally hosted images.
+- Prefer source images with a white background. For transparent diagrams, add a white canvas to the SVG/raster export or a white wrapper around the image. Never expose the site's dark or theme-dependent surface through a scientific figure.
+- Authored SVGs must use a white background shape and dark, readable text/labels; theme palette variables must not turn the image background dark. Preserve source content, labels, axes, orientation and geometry.
+- Audit each existing static figure during a science refactor and replace or update any image without an explicit white display background.
+
+## YouTube availability — mandatory
+
+- Private, members-only, deleted, removed or explicitly unavailable videos must never be embedded.
+- Add useful candidates without waiting for full metadata validation. A public YouTube result or public channel post is sufficient to proceed; unknown credits/runtime must remain unknown, not guessed.
+- A fetch/preview error by itself does not prove that a video is private. Do not label it private without evidence. When public availability is uncertain and no public listing supports it, choose another candidate.
+
 ## Automated checks
 
 Run:
