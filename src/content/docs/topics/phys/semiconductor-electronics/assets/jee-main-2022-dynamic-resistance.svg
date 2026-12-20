@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" role="img" aria-labelledby="title desc">
-<title id="title">JEE Main 2022 diode graph for dynamic resistance ratio</title>
-<desc id="desc">Forward current versus voltage plot. Marked values are 5 mA at 2 V, 10 mA at 2.1 V, 200 mA at 4 V, and 250 mA at 4.2 V. The local dynamic-resistance ratio at 2 V and 4 V is 5 to 1.</desc>
-<rect width="880" height="560" fill="#fff"/>
-<defs><style>.axis{stroke:#20242b;stroke-width:3;fill:none}.curve{stroke:#245fc4;stroke-width:4;fill:none}.guide{stroke:#737d89;stroke-width:2;stroke-dasharray:7 6;fill:none}.t{font:18px system-ui,sans-serif;fill:#252b34}.b{font:600 21px system-ui,sans-serif;fill:#252b34}.p{fill:#245fc4;stroke:white;stroke-width:2}</style><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20242b"/></marker></defs>
-<text class="b" x="70" y="45">Forward-biased diode characteristic</text>
-<path class="axis" d="M100 455H810M100 455V80" marker-end="url(#arr)"/>
-<text class="b" x="815" y="478">V (V)</text><text class="b" x="38" y="83">I (mA)</text>
-<path class="curve" d="M100 454C180 448 240 434 285 405C316 386 330 375 360 368C445 345 525 318 580 290C655 245 720 153 760 92"/>
-<!-- Exact source points from the graph. -->
-<path class="guide" d="M155 448H155V448M150 448H155M100 448H155M100 441H180M180 441V455M100 448H155"/>
-<path class="guide" d="M145 448H145V455M160 441V455M145 448H160"/>
-<!-- Plot the four original coordinates with explicit labels. -->
-<path class="guide" d="M155 448V455M182 441V455M650 166V455M705 95V455"/>
-<path class="guide" d="M100 448H155M100 441H182M100 166H650M100 95H705"/>
-<circle class="p" cx="155" cy="448" r="6"/><circle class="p" cx="182" cy="441" r="6"/><circle class="p" cx="650" cy="166" r="6"/><circle class="p" cx="705" cy="95" r="6"/>
-<text class="t" x="133" y="487">2</text><text class="t" x="166" y="487">2.1</text><text class="t" x="640" y="487">4</text><text class="t" x="697" y="487">4.2</text>
-<text class="t" x="66" y="454">5</text><text class="t" x="66" y="436">10</text><text class="t" x="52" y="172">200</text><text class="t" x="52" y="101">250</text>
-<text class="t" x="205" y="395">(2 V, 5 mA)</text><text class="t" x="205" y="420">(2.1 V, 10 mA)</text>
-<text class="t" x="540" y="135">(4 V, 200 mA)</text><text class="t" x="540" y="160">(4.2 V, 250 mA)</text>
-<text class="t" x="100" y="535">Source values redrawn; schematic interpolation between the marked points.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">JEE Main 2022 p–n diode forward I–V graph for dynamic resistance</title>
+<desc id="desc">Current in milliamperes versus forward voltage in volts. Marked points are 5 milliamperes at 2 volts, 10 milliamperes at 2.1 volts, 200 milliamperes at 4 volts and 250 milliamperes at 4.2 volts. The local dynamic resistance ratio is 5 to 1.</desc>
+<rect width="900" height="560" fill="#fff"/>
+<defs>
+ <style>
+ .axis{stroke:#252b34;stroke-width:3;fill:none}.curve{stroke:#245fc4;stroke-width:4.5;fill:none;stroke-linecap:round}
+ .guide{stroke:#77808b;stroke-width:2;stroke-dasharray:7 6;fill:none}.tick{stroke:#252b34;stroke-width:2}
+ .text{font:18px system-ui,sans-serif;fill:#252b34}.strong{font:600 21px system-ui,sans-serif;fill:#252b34}
+ .point{fill:#245fc4;stroke:#fff;stroke-width:2}
+ </style>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#252b34"/></marker>
+</defs>
+<text class="strong" x="68" y="45">Forward-biased p–n diode</text>
+<path class="axis" d="M105 445H820M105 445V72" marker-end="url(#arrow)"/>
+<text class="strong" x="825" y="470">V (V)</text><text class="strong" x="28" y="72">I (mA)</text>
+<!-- The point locations preserve the values and ordering in the source plot. -->
+<path class="curve" d="M105 445C190 444 260 439 340 405C350 397 355 382 378 370C455 331 540 251 640 170C655 154 665 130 670 115"/>
+<path class="guide" d="M340 405V445M355 382V445M640 170V445M670 115V445M105 405H340M105 382H355M105 170H640M105 115H670"/>
+<circle class="point" cx="340" cy="405" r="6"/><circle class="point" cx="355" cy="382" r="6"/><circle class="point" cx="640" cy="170" r="6"/><circle class="point" cx="670" cy="115" r="6"/>
+<path class="tick" d="M340 439V451M355 439V451M640 439V451M670 439V451M99 405H111M99 382H111M99 170H111M99 115H111"/>
+<text class="text" x="324" y="478">2</text><text class="text" x="344" y="504">2.1</text><text class="text" x="630" y="478">4</text><text class="text" x="660" y="504">4.2</text>
+<text class="text" x="63" y="411">5</text><text class="text" x="54" y="388">10</text><text class="text" x="36" y="176">200</text><text class="text" x="36" y="121">250</text>
+<text class="text" x="90" y="535">Source values and point positions are redrawn; curve between points is schematic.</text>
 </svg>
