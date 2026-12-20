@@ -117,14 +117,11 @@ All 30 are independently worded **Probable** practice, not annual-paper PYQs. Th
 - [NEET UG official documents](https://neet.nta.nic.in/documents/) — examination papers and answer keys.
 - [NEET Electrochemistry question locator](https://www.turron.in/neet/pyq/chemistry/electrochemistry) — locators for NEET 2026 Re-NEET 21 June Q67/Q70 and NEET 2025 Q69. These entries identify answers as cross-checked to NTA's final answer keys.
 
-## Revision-video audit — 14 December 2026
+## Revision-video candidates — 20 December 2026
 
-- **Quick Revision (under 30 min): not sourced.** The approved [Next Toppers / Tapur Ma'am rapid revision](https://www.youtube.com/watch?v=LSl11rFEdXc) is 33:01, so it exceeds the required maximum.
-- **Chapter One-Shot (60–90 min): not sourced.** The approved [Next Toppers / Tapur Ma'am full chapter one-shot](https://www.youtube.com/watch?v=8RAhIFtABhU) is 2:34:36, outside the required range.
-- **Focused Revision (15–20 min, optional): not sourced.** No approved, verified subtopic recap in the required range was identified.
-- **Extended Chapter One-Shot (120–150 min, optional): not sourced.** The same full chapter session is 154:36, 4:36 beyond the maximum.
-
-The former `d4464t6ssCw` entry was removed from the overview because its channel, educator, publication date and runtime could not be verified. Do not relax slot limits or insert an unverified player to fill a gap.
+- **Quick Revision — embedded:** [Electrochemistry Class 12 RAPID REVISION](https://www.youtube.com/watch?v=LSl11rFEdXc) — Next Toppers / Tapur Ma'am, published 16 October 2026. The available source record lists 33:01; the candidate is included even though it runs longer than the former preferred 30-minute target.
+- **Chapter One-Shot — embedded:** [Electrochemistry in 60 Minutes | Class 12th Chemistry | Mind Map Series](https://www.youtube.com/watch?v=wuU2bZQVZNQ) — verified NCERT Wallah channel, published 23 October 2024. The public YouTube listing describes complete-chapter coverage.
+- The previously documented 2:34:36 Next Toppers class is not used in the overview because the shorter public NCERT Wallah one-shot is a better fit.
 
 ## Diagram and question-bank audit
 

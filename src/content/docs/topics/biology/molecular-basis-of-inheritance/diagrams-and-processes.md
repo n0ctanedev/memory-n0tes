@@ -12,7 +12,7 @@ sidebar:
 ## DNA double helix
 
 <figure class="anatomy-figure">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_double_helix.svg" alt="Scientific illustration of a DNA double helix showing two intertwined nucleotide strands and paired bases." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_double_helix.svg" alt="Scientific illustration of a DNA double helix showing two intertwined nucleotide strands and paired bases." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;" />
   <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:DNA_double_helix.svg">Wikimedia Commons — DNA double helix.svg</a> · Biochemlife · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ sidebar:
 ## DNA packaging: nucleosome
 
 <figure class="anatomy-figure">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basic_units_of_chromatin_structure.svg" alt="Scientific schematic of a histone octamer, DNA wrapped into a nucleosome and higher levels of chromatin packing." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basic_units_of_chromatin_structure.svg" alt="Scientific schematic of a histone octamer, DNA wrapped into a nucleosome and higher levels of chromatin packing." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;" />
   <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Basic_units_of_chromatin_structure.svg">Wikimedia Commons — Basic units of chromatin structure.svg</a> · David O. Morgan, <i>The Cell Cycle: Principles of Control</i> (2007); reuse permitted by the copyright holder for any purpose with attribution (Commons CC-notice).</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ sidebar:
 ## DNA replication
 
 <figure class="anatomy-figure">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eukaryotic_DNA_replication.svg" alt="DNA replication fork diagram showing parental templates, newly synthesised strands and the replication fork." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eukaryotic_DNA_replication.svg" alt="DNA replication fork diagram showing parental templates, newly synthesised strands and the replication fork." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;" />
   <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Eukaryotic_DNA_replication.svg">Wikimedia Commons — Eukaryotic DNA replication.svg</a> · LadyofHats · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ flowchart TD
 ## Search for genetic material: Hershey–Chase
 
 <figure class="anatomy-figure">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hersheychaseexperiment.gif" alt="Diagram of the Hershey–Chase bacteriophage experiment comparing radioactive phosphorus-labelled DNA with radioactive sulphur-labelled protein." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hersheychaseexperiment.gif" alt="Diagram of the Hershey–Chase bacteriophage experiment comparing radioactive phosphorus-labelled DNA with radioactive sulphur-labelled protein." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;" />
   <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Hersheychaseexperiment.gif">Wikimedia Commons — Hersheychaseexperiment.gif</a> · Thomasione · public domain, released by author.</figcaption>
 </figure>
 
@@ -123,7 +123,7 @@ flowchart TD
 ## Lac operon
 
 <figure class="anatomy-figure">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lac_Operon.svg" alt="Lac operon schematic comparing repressor binding when lactose is absent with inducer-bound repressor and transcription when lactose is present." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lac_Operon.svg" alt="Lac operon schematic comparing repressor binding when lactose is absent with inducer-bound repressor and transcription when lactose is present." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;" />
   <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:Lac_Operon.svg">Wikimedia Commons — Lac Operon.svg</a> · T. A. Raju · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ flowchart TD
 ## DNA fingerprinting: classical VNTR method
 
 <figure class="anatomy-figure">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_Profiling_-_RFLP_Analysis.svg" alt="DNA profiling illustration showing sample lanes and different fragment-band patterns in an agarose gel for comparing DNA samples." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_Profiling_-_RFLP_Analysis.svg" alt="DNA profiling illustration showing sample lanes and different fragment-band patterns in an agarose gel for comparing DNA samples." loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;margin-inline:auto;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;" />
   <figcaption>Source: <a href="https://commons.wikimedia.org/wiki/File:DNA_Profiling_-_RFLP_Analysis.svg">Wikimedia Commons — DNA Profiling - RFLP Analysis.svg</a> · Phoenix_src · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 

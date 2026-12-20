@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">Qualitative conductivity and molar conductivity on dilution</title>
 <desc id="desc">As dilution increases to the right, specific conductivity decreases while molar conductivity increases, approaching its limiting value. Curves are qualitative and not to scale.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
 <rect width="900" height="560" fill="var(--n0ct-base)"/>
 <g stroke="var(--n0ct-text-muted)" stroke-width="3" fill="none"><path d="M120 70 V445 H820"/><path d="M120 150 H820 M120 250 H820 M120 350 H820" stroke="var(--n0ct-border)" stroke-dasharray="5 8"/></g>
 <g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22"><text x="470" y="500" text-anchor="middle">Increasing dilution</text><text x="40" y="260" text-anchor="middle" transform="rotate(-90 40 260)">Relative magnitude</text></g>

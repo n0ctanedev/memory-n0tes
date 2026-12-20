@@ -30,7 +30,7 @@ This is a simplified conceptual model, not a proven, fully reconstructed histori
     src="https://commons.wikimedia.org/wiki/Special:FilePath/Homology_vertebrates-en.svg"
     alt="Comparative forelimb diagram showing corresponding bones in dog, bird, whale and human; the shared structural plan illustrates homology."
     loading="lazy"
-    style="max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;"
+    style="max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;"
   />
   <figcaption>
     **Homologous forelimbs:** the same basic skeletal plan is modified for different functions. Source: <a href="https://commons.wikimedia.org/wiki/File:Homology_vertebrates-en.svg">Wikimedia Commons — Homology vertebrates-en.svg</a>, author Волков Владислав Петрович, CC BY-SA 4.0. <a href="https://creativecommons.org/licenses/by-sa/4.0/">Licence</a>.
@@ -46,7 +46,7 @@ This is a simplified conceptual model, not a proven, fully reconstructed histori
     src="https://commons.wikimedia.org/wiki/Special:FilePath/Finchadaptiveradiation.png"
     alt="Adaptive radiation diagram showing a large-billed ancestral Galápagos finch giving rise to finch forms with different beaks and ecological specialisations."
     loading="lazy"
-    style="max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;"
+    style="max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;display:block;width:100%;max-width:100%;height:auto;max-height:min(70vh,760px);object-fit:contain;background-color:#FFFFFF;padding:0.75rem;box-sizing:border-box;margin-inline:auto;"
   />
   <figcaption>
     **Darwin's finches:** beak and body differences are associated with different food niches. Source: <a href="https://commons.wikimedia.org/wiki/File:Finchadaptiveradiation.png">Wikimedia Commons — Finchadaptiveradiation.png</a>, Jackie Malvin, CC BY-SA 4.0. <a href="https://creativecommons.org/licenses/by-sa/4.0/">Licence</a>.

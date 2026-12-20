@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">Stepped parallel-plate capacitor</title>
 <desc id="desc">A flat lower plate faces three coplanar sections of one connected upper stepped electrode. The three equal horizontal areas A over 3 have separations d, 2d and 3d, so their capacitances are in parallel.</desc>
+  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
 <defs>
   <style>
     .plate{fill:none;stroke:var(--n0ct-primary);stroke-width:14;stroke-linecap:square;stroke-linejoin:miter}

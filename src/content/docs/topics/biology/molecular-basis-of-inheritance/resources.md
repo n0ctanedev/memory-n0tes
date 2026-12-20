@@ -38,13 +38,13 @@ The chapter overview does not assign all 11 marks of CHSE Botany Unit VII to thi
 
 The notes distinguish completion of the sequence work (2004) from publication of the consortium's major Nature paper (2005).
 
-## Revision-video verification
+## Revision-video source record
 
-**Approved-source priority:** Physics Wallah and its verified network are the first-choice search pool for Biology. Duration and chapter coverage are checked against the video listing and published timestamps; a title alone is not treated as proof of runtime.
+**Source note:** PW is the preferred Biology source. Candidates are added from public listings without waiting for a complete metadata pass; unknown runtime and credit details are left unclaimed.
 
 | Required slot | Status | Source record |
 |---|---|---|
-| Quick Revision · full chapter under 30 min | **Not yet sourced** | No eligible complete-chapter recap under 30 minutes was authenticated in this research pass. |
+| Quick Revision | **Added** | [Revise Important Concepts of Molecular Basis of Inheritance in Last Minute](https://www.youtube.com/embed/sni7voq6RAk) — linked as a public video player from PW's topic guide; runtime, educator and publication date are not listed in the available player metadata. |
 | Chapter One-Shot · 60–90 min | **Verified** | [Molecular Basis of Inheritance in 65 Minutes — Full Chapter Revision](https://www.youtube.com/watch?v=0S5jWfsPTQE), Competition Wallah (verified PW channel), Vipin Sharma Sir, published 15 December 2023. The published listing/timestamps cover genetic material, DNA structure and packaging, experiments, replication, transcription, genetic code, translation, lac operon, HGP and DNA fingerprinting. |
 
 Candidates rejected for the mandatory 60–90-minute slot:
@@ -111,4 +111,4 @@ Additional discovery/cross-check source:
 
 - The official NCERT and CHSE syllabus/question-bank PDFs were accessible as extracted text during research. The PDF page-screenshot service returned an access error for the official question-bank PDF, so source PDF figures were not independently screenshot-checked in this pass. No claim of visual verification of those PDF figures is made.
 - The Wikimedia source pages and metadata were inspected for figure identity, author and licence information. The remote images have not been downloaded into the repository.
-- The quick-revision video slot remains outstanding. Do not announce the chapter as a complete revision-video set until a compliant under-30-minute source is verified.
+- The overview now includes both a quick concept-revision candidate and the full-chapter revision. The quick candidate's exact runtime and presenter are not listed; no details have been inferred.

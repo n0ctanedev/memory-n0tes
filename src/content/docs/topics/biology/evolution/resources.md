@@ -132,17 +132,17 @@ Both required video slots now have a usable candidate embedded in the overview. 
 
 | Slot | Selected video | Runtime note |
 |---|---|---|
-| Quick Revision | [Evolution One Shot in 25 Mins — Next Toppers](https://www.youtube.com/watch?v=WSfYFvgXWiE) | **25 min** as stated in the video title; the exact YouTube duration was not independently retrieved in this pass. |
+| Quick Revision | [Evolution - Class 12 Rapid Revision](https://www.youtube.com/watch?v=y0sM7NF7-nA) | Public Next Toppers listing; actual runtime not listed in the available metadata. |
 | Chapter One-Shot | [Evolution in 61 Minutes — NCERT Wallah](https://www.youtube.com/watch?v=E8T_8RN1jvo) | **1:01:16** (61 min rounded), as listed by a video catalogue. |
 
 ### Quick Revision — Next Toppers
 
-- **Title:** Evolution One Shot in 25 Mins | CBSE Class 12th Biology Important Questions 2025 | Board Express.
-- **Video:** https://www.youtube.com/watch?v=WSfYFvgXWiE
-- **Channel:** Next Toppers - 12th Science (listed as a verified channel in the retrieved YouTube result).
-- **Educator:** Manushree Ma'am.
-- **Published:** 13 February 2025.
-- **Runtime shown:** 25 minutes, taken from the title; exact player runtime is not confirmed in this metadata snapshot.
+- **Title:** Evolution - Class 12 RAPID REVISION | 12th Biology Chapter-5 One Shot
+- **Video:** https://www.youtube.com/watch?v=y0sM7NF7-nA
+- **Channel:** Next Toppers - 12th Science (verified channel in the public YouTube result).
+- **Educator:** Apeksha Ma'am.
+- **Published:** 19 December 2026.
+- **Runtime shown:** Not listed in the available public video metadata.
 - **Advertised coverage:** Darwin's natural selection, genetic drift, speciation, Hardy–Weinberg, human evolution and chapter questions.
 - **Scope note:** the description is CBSE/NCERT-oriented. Use the chapter notes and CHSE syllabus checkpoint for the Odisha Board scope.
 

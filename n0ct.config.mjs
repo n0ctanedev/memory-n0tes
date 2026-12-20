@@ -135,6 +135,17 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
+          id: 'science-release-2026-12-20-organic-foundations-and-biology',
+          content: 'New on Memory N0tes: Chemistry Class XI Organic Foundations, plus Biology chapters Molecular Basis of Inheritance and Evolution.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Read the release post',
+            href: '/blog/class-xi-organic-foundations-and-two-new-biology-chapters/',
+          },
+          endDate: '2026-12-27',
+        },
+        {
           id: 'chapter-maths-relations-and-functions-2026-12-20',
           content: 'Maths - Relations and Functions is now available with CHSE-focused notes, a complete practice set, and separate JEE Main and Advanced question banks.',
           variant: 'tip',
