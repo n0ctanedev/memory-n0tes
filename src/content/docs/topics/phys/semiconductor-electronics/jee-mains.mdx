@@ -1,316 +1,392 @@
 ---
 title: "JEE Main"
-description: "20 Semiconductor Electronics questions: recorded JEE Main paper questions and original practice mapped to current Unit 19."
+description: "Sourced JEE Main Semiconductor Electronics paper records and a separately labelled published DPP problem. No invented filler questions."
 topic: phys
 tags:
   - Physics
   - Semiconductor Electronics
   - JEE Main
-  - PYQ
+  - Previous Year Questions
   - Zener Diode
   - LED
-  - Logic Gates
+  - Photodiode
   - Solar Cell
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import dynamic2022 from './assets/jee-main-2022-dynamic-resistance.svg?raw';
+import solar2022 from './assets/jee-main-2022-solar-cell.svg?raw';
+import potentialDivider from './assets/jee-main-2024-potentiometer.svg?raw';
+import dppZener from './assets/pw-dpp3-zener.svg?raw';
 
 # JEE Main — Semiconductor Electronics
 
-20 questions · JEE Main 2027 Unit 19 extension scope
+<Callout tone="warning" title="Provenance and question count">
+  This bank contains **15 paper-question records transcribed by a third-party archive, 2 additional third-party paper reproductions, and 1 published DPP question**. The archive labels its question text as taken from NTA-published papers and its answers as taken from NTA final keys, but the original NTA PDF and key were not independently re-opened for every item in this repository. These are therefore presented as **sourced paper records**, not falsely upgraded to independently verified official-paper copies. There are **no independently authored questions** here. The bank stops at 18 sourced items rather than inventing two fillers to reach 20.
+</Callout>
 
-**Scope:** diode I–V characteristics and rectification; LED, photodiode and solar-cell characteristics; Zener regulation; OR, AND, NOT, NAND and NOR gates. These device and logic-gate topics are separate from the CHSE Board scope.
+**Syllabus mapping:** JEE Main Unit 19 — Electronic Devices. Check the syllabus for the year of your actual examination.
 
-**Source order:** third-party paper records with date/shift/question locators are first; original practice follows. The source distinguishes questions copied from NTA-published papers from January 2026 questions reproduced from public records. These are labelled as third-party records rather than claiming every item was independently checked against an NTA-hosted paper.
+## Sourced paper records — NTA paper text and final-key archive
 
-## Third-party paper records
+The individual source pages below identify the exact date, shift, question locator, answer and the archive's stated NTA-paper / final-key provenance.
 
-<Quiz id="sem-jee-01">
-**Third-party paper record · JEE Main 2026, 24 January, Shift 1, Q48.** A Zener regulator has breakdown voltage 10 V and maximum power dissipation 0.4 W. It is supplied from 15 V. Estimate the minimum protective series resistance that limits Zener current to its maximum rated value.
+<Quiz id="sem-main-01">
+**JEE Main 2026 · 5 April · Shift 2 · Physics Q45 · single correct.**
 
-- [ ] 100 Ω
-- [x] 125 Ω
-- [ ] 150 Ω
-- [ ] 200 Ω
+In a semiconductor p–n diode, the doping concentrations on the p-side and n-side are $10^{15}$ and $10^{18}\,\text{atoms cm}^{-3}$, respectively. Which statement is true?
+
+- [ ] The depletion-region widths on the two sides are equal.
+- [x] The depletion region is wider on the p-side than on the n-side.
+- [ ] The depletion region is wider on the n-side than on the p-side.
+- [ ] No depletion region forms because the doping concentrations are unequal.
 
 ---
 
-At the maximum rating, I_Z,max = P_Z/V_Z = 0.4/10 = 0.04 A. The resistor must drop 15−10 = 5 V, so R = 5/0.04 = 125 Ω.
+Charge neutrality requires $N_A x_p=N_D x_n$. Hence $x_p/x_n=N_D/N_A=10^3$: the depletion region extends farther into the more lightly doped p-side.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2026 · 24 January · Shift 1 · Q48.
+**Source record:** [Lumi archive · 5 April 2026, Shift 2, Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2026/apr-05-shift-2/q45). The archive states that the question text is from the NTA-published paper and the answer is from the NTA final key (option 2).
 </Quiz>
 
-<Quiz id="sem-jee-02">
-**Third-party paper record · JEE Main 2025, 2 April, Shift 1, Q45.** A Zener regulator has V_Z = 5 V, input 25 V and a 400 Ω series resistor. The Zener current is four times the load current. Find I_L and R_L.
+<Quiz id="sem-main-02">
+**JEE Main 2026 · 4 April · Shift 2 · Physics Q46 · numerical value.**
 
-- [ ] I_L = 20 mA; R_L = 250 Ω
-- [x] I_L = 10 mA; R_L = 500 Ω
-- [ ] I_L = 10 mA; R_L = 250 Ω
-- [ ] I_L = 0.02 mA; R_L = 250 Ω
+A Zener diode has breakdown voltage $10\,\text{V}$ and maximum power dissipation $0.5\,\text{W}$. Find the minimum series resistance required for safety when it is connected to a $25\,\text{V}$ supply. Give the answer in ohms.
+
+[[300]]
 
 ---
 
-The series current is (25−5)/400 = 50 mA. Since I_Z = 4I_L, the total is 5I_L, giving I_L = 10 mA. Then R_L = 5/0.01 = 500 Ω.
+The maximum safe Zener current is $I_{Z,\max}=P_{\max}/V_Z=0.5/10=0.05\,\text{A}$. Therefore,
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2025 · 2 April · Shift 1 · Q45.
+$
+R_{s,\min}=\frac{25-10}{0.05}=300\,\Omega.
+$
+
+**Source record:** [Lumi archive · 4 April 2026, Shift 2, Physics Q46](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q46). The archive states that the question text is from the NTA paper and the answer is from the NTA final key.
 </Quiz>
 
-<Quiz id="sem-jee-03">
-**Third-party paper record · JEE Main 2025, 24 January, Shift 1, Q37.** Consider these statements: (A) a solar-cell junction area is made very narrow compared with a photodiode; (B) a solar cell operates without an external bias; (C) an LED is made using a lightly doped p–n junction; (D) LED light intensity rises continuously without limit as forward current increases; (E) an LED must be forward biased for emission. Which set is correct?
+<Quiz id="sem-main-03">
+**JEE Main 2025 · 7 April · Shift 1 · Physics Q45 · single correct.**
 
-- [ ] A, C and E only
-- [x] B and E only
-- [ ] A, B and D only
-- [ ] B, D and E only
+In the following circuit, the ammeter reading is required. Take the Zener breakdown voltage as $4\,\text{V}$. The $12\,\text{V}$ battery is in series with a $100\,\Omega$ resistor; across the regulated output are the Zener diode and a $400\,\Omega$ resistor containing the ammeter in series.
+
+- [ ] $24\,\text{mA}$
+- [ ] $80\,\text{mA}$
+- [x] $10\,\text{mA}$
+- [ ] $60\,\text{mA}$
 
 ---
 
-The recorded answer is B and E only. A solar cell operates without an external bias, and an LED emits in forward bias. The other statements are not correct as worded.
+The Zener clamps the load voltage to $4\,\text{V}$. The ammeter is in the $400\,\Omega$ load branch:
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2025 · 24 January · Shift 1 · Q37.
+$
+I_A=\frac{4}{400}=0.01\,\text{A}=10\,\text{mA}.
+$
+
+**Source record:** [Lumi archive · 7 April 2025, Shift 1, Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2025/apr-07-shift-1/q45). The archive states that the question text is from the NTA paper and the answer is from the NTA final key (option 3).
 </Quiz>
 
-<Quiz id="sem-jee-04">
-**Third-party paper record · JEE Main 2025, 4 April, Shift 2, Q43.** For an n-type semiconductor, consider: (A) holes are minority carriers; (B) the dopant is pentavalent; (C) the equilibrium relation n_e n_h = n_i² is violated; (D) n_e n_h is greater than n_i²; (E) holes are not generated by the donor action. Which combination is correct?
+<Quiz id="sem-main-04">
+**JEE Main 2025 · 4 April · Shift 2 · Physics Q43 · statement combination.**
 
-- [x] A, B and E only
-- [ ] A, B and C only
-- [ ] A and C only
-- [ ] B, C and D only
+Consider an n-type semiconductor. Let $n_e$ and $n_h$ be the electron and hole concentrations, and $n_i$ the intrinsic carrier concentration.
+
+(A) Holes are minority carriers.  
+(B) The dopant is a pentavalent atom.  
+(C) $n_e n_h\ne n_i^2$.  
+(D) $n_e n_h\ge n_i^2$.  
+(E) Holes are not generated due to the donors.
+
+Choose the correct set.
+
+- [x] (A), (B), (E) only
+- [ ] (A), (B), (C) only
+- [ ] (A), (C), (E) only
+- [ ] (A), (C), (D) only
 
 ---
 
-Donor doping makes electrons the majority and holes the minority. Donors are pentavalent. The mass-action relation n_e n_h = n_i² still holds at thermal equilibrium, so C and D are false. A, B and E are true.
+At thermal equilibrium, the mass-action law holds: $n_e n_h=n_i^2$. Donors are pentavalent; electrons are majority carriers and holes are minority carriers. The correct statements are A, B and E.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2025 · 4 April · Shift 2 · Q43.
+**Source record:** [Lumi archive · 4 April 2025, Shift 2, Physics Q43](https://www.lumiprep.com/past-papers/jee-main/2025/apr-04-shift-2/q43). The archive identifies the NTA final-key answer as option 1.
 </Quiz>
 
-<Quiz id="sem-jee-05">
-**Third-party paper record · JEE Main 2024, 9 April, Shift 1, Q6.** An LED is made from GaAs with band gap 1.42 eV. Using hc = 1242 eV·nm, estimate the emitted wavelength.
+<Quiz id="sem-main-05">
+**JEE Main 2025 · 2 April · Shift 1 · Physics Q45 · single correct.**
 
-- [ ] 650 nm
-- [x] 875 nm
-- [ ] 1243 nm
-- [ ] 1400 nm
+A Zener diode with breakdown voltage $5\,\text{V}$ regulates an unregulated $25\,\text{V}$ DC input. A $400\,\Omega$ resistor is in series. The Zener current is four times the load current. Find the load current $I_L$ and load resistance $R_L$.
+
+- [ ] $I_L=0.02\,\text{mA}$; $R_L=250\,\Omega$
+- [ ] $I_L=20\,\text{mA}$; $R_L=250\,\Omega$
+- [x] $I_L=10\,\text{mA}$; $R_L=500\,\Omega$
+- [ ] $I_L=10\,\text{A}$; $R_L=0.5\,\Omega$
 
 ---
 
-For photon emission, E ≈ E_g = hc/λ. Thus λ = 1242/1.42 nm ≈ 875 nm.
+The series current is $(25-5)/400=50\,\text{mA}$. Since $I_Z=4I_L$, $I=I_Z+I_L=5I_L$ and $I_L=10\,\text{mA}$. Thus $R_L=5/(0.01)=500\,\Omega$.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2024 · 9 April · Shift 1 · Q6.
+**Source record:** [Lumi archive · 2 April 2025, Shift 1, Physics Q45](https://www.lumiprep.com/past-papers/jee-main/2025/apr-02-shift-1/q45). The archive identifies the NTA final-key answer as option 3.
 </Quiz>
 
-<Quiz id="sem-jee-06">
-**Third-party paper record · JEE Main 2024, 8 April, Shift 2, Q24.** A potential-divider circuit has a 20 V source and a uniform 20 cm resistive wire PR. The LED glow voltage is 1.8 V and the Zener breakdown voltage is 3.2 V. Find the minimum wire length PQ required to provide their combined threshold drop.
+<Quiz id="sem-main-06">
+**JEE Main 2024 · 9 April · Shift 1 · Physics Q48 · single correct.**
 
-- [ ] 2 cm
-- [ ] 4 cm
-- [x] 5 cm
-- [ ] 8 cm
+A light-emitting diode is fabricated using GaAs, whose band gap is $1.42\,\text{eV}$. Find the wavelength of emitted light.
+
+- [ ] $1400\,\text{nm}$
+- [ ] $1243\,\text{nm}$
+- [ ] $650\,\text{nm}$
+- [x] $875\,\text{nm}$
 
 ---
 
-The required combined drop is 1.8 + 3.2 = 5.0 V. The potential gradient is 20/20 = 1 V cm⁻¹, so PQ = 5 cm.
+$
+\lambda=\frac{hc}{E_g}\approx\frac{1242\,\text{eV nm}}{1.42\,\text{eV}}
+\approx874.6\,\text{nm}.
+$
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2024 · 8 April · Shift 2 · Q24.
+**Source record:** [Lumi archive · 9 April 2024, Shift 1, Physics Q48](https://www.lumiprep.com/past-papers/jee-main/2024/apr-09-shift-1/q48). The archive identifies the NTA final-key answer as option 4.
 </Quiz>
 
-<Quiz id="sem-jee-07">
-**Third-party paper record · JEE Main 2024, 6 April, Shift 2, Q6.** The acceptor level of a p-type semiconductor is 6 eV below the reference level in the question. With hc = 1242 eV·nm, find the maximum wavelength of light able to supply this energy.
+<Quiz id="sem-main-07">
+**JEE Main 2024 · 8 April · Shift 2 · Physics Q60 · numerical value.**
 
-- [ ] 103.5 nm
-- [x] 207 nm
-- [ ] 414 nm
-- [ ] 1242 nm
+A potential-divider circuit uses a $20\,\text{V}$ DC source across a uniform resistive wire $PR$ of length $20\,\text{cm}$. A light-emitting diode with glow voltage $1.8\,\text{V}$ and a Zener diode with breakdown voltage $3.2\,\text{V}$ are in series between $P$ and the sliding contact $Q$. Find the minimum length $PQ$ required to just glow the LED, in centimetres.
+
+<ThemeSvg svg={potentialDivider} />
+
+[[5]]
 
 ---
 
-The threshold photon energy is 6 eV. λ_max = hc/E = 1242/6 nm = 207 nm.
+At the glow threshold, the slider must provide $V_{PQ}=1.8+3.2=5\,\text{V}$. The uniform wire has a potential gradient $20/20=1\,\text{V cm}^{-1}$, so $PQ=5\,\text{cm}$.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2024 · 6 April · Shift 2 · Q6.
+**Source record:** [Lumi archive · 8 April 2024, Shift 2, Physics Q60](https://www.lumiprep.com/past-papers/jee-main/2024/apr-08-shift-2/q60). The archive identifies the NTA final-key answer as 5.
 </Quiz>
 
-<Quiz id="sem-jee-08">
-**Third-party paper record · JEE Main 2024, 9 April, Shift 2, Q10.** A device has a V–I curve with a sharp rise of current in the reverse direction after a characteristic breakdown voltage. Which device is identified?
+<Quiz id="sem-main-08">
+**JEE Main 2024 · 1 February · Shift 2 · Physics Q48 · single correct.**
 
-- [ ] Solar cell
-- [ ] Transistor used as an amplifier
-- [ ] Ordinary rectifier diode only
-- [x] Zener diode used as a voltage regulator
+The conductivity of a photodiode starts changing only when the incident wavelength is below $660\,\text{nm}$. Its band gap is $(X/8)\,\text{eV}$. Given $h=6.6\times10^{-34}\,\text{J s}$ and $e=1.6\times10^{-19}\,\text{C}$, find $X$.
+
+- [ ] 11
+- [ ] 13
+- [x] 15
+- [ ] 21
 
 ---
 
-A Zener diode is designed to operate in reverse breakdown. Its nearly fixed breakdown voltage makes it useful for voltage regulation.
+At the threshold, $E_g=hc/\lambda$:
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2024 · 9 April · Shift 2 · Q10.
+$
+E_g=\frac{6.6\times10^{-34}\times3\times10^8}
+{660\times10^{-9}\times1.6\times10^{-19}}
+=1.875\,\text{eV}=\frac{15}{8}\,\text{eV}.
+$
+
+Hence $X=15$.
+
+**Source record:** [Lumi archive · 1 February 2024, Shift 2, Physics Q48](https://www.lumiprep.com/past-papers/jee-main/2024/feb-01-shift-2/q48). The archive identifies the NTA final-key answer as option 3.
 </Quiz>
 
-<Quiz id="sem-jee-09">
-**Third-party paper record · JEE Main 2024, 5 April, Shift 2, Q15.** A two-input circuit has output Y = 0 only when A = 0 and B = 0. Identify its Boolean function.
+<Quiz id="sem-main-09">
+**JEE Main 2024 · 30 January · Shift 1 · Physics Q48 · single correct.**
 
-- [ ] AND
-- [x] OR
-- [ ] NAND
-- [ ] NOR
+A Zener diode of breakdown voltage $10\,\text{V}$ is used as a voltage regulator. A $20\,\text{V}$ source feeds a $200\,\Omega$ series resistor and a $500\,\Omega$ load; the Zener diode is connected in parallel with the load. Find the Zener current.
+
+- [ ] $0$
+- [ ] $20\,\text{mA}$
+- [x] $30\,\text{mA}$
+- [ ] $50\,\text{mA}$
 
 ---
 
-OR gives 0 only for inputs 00 and gives 1 for 01, 10 and 11.
+The series current is $(20-10)/200=50\,\text{mA}$. The load current is $10/500=20\,\text{mA}$. Thus $I_Z=50-20=30\,\text{mA}$.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2024 · 5 April · Shift 2 · Q15.
+**Source record:** [Lumi archive · 30 January 2024, Shift 1, Physics Q48](https://www.lumiprep.com/past-papers/jee-main/2024/jan-30-shift-1/q48). The archive identifies the NTA final-key answer as option 3.
 </Quiz>
 
-<Quiz id="sem-jee-10">
-**Third-party paper record · JEE Main 2025, 29 January, Shift 2, Q39.** The truth table of a two-input circuit is 00→0, 01→1, 10→1, 11→0. Identify the operation.
+<Quiz id="sem-main-10">
+**JEE Main 2024 · 29 January · Shift 1 · Physics Q48 · single correct.**
 
-- [ ] AND
-- [ ] OR
-- [x] XOR
-- [ ] NOR
+In the shown Zener regulator circuit, the breakdown voltage is $3.0\,\text{V}$. A $10\,\text{V}$ source feeds a $1\,\text{k}\Omega$ series resistor; a $2\,\text{k}\Omega$ load is in parallel with the Zener diode. Find $I_Z$.
+
+- [ ] $3.3\,\text{mA}$
+- [ ] $10\,\text{mA}$
+- [ ] $7\,\text{mA}$
+- [x] $5.5\,\text{mA}$
 
 ---
 
-The output is 1 only when the inputs differ; this is exclusive OR (XOR).
+The series current is $(10-3)/1000=7\,\text{mA}$. The load current is $3/2000=1.5\,\text{mA}$. Hence $I_Z=7-1.5=5.5\,\text{mA}$.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2025 · 29 January · Shift 2 · Q39.
+**Source record:** [Lumi archive · 29 January 2024, Shift 1, Physics Q48](https://www.lumiprep.com/past-papers/jee-main/2024/jan-29-shift-1/q48). The archive identifies the NTA final-key answer as option 4.
 </Quiz>
 
-<Quiz id="sem-jee-11">
-**Third-party paper record · JEE Main 2025, 3 April, Shift 2, Q45.** A recorded logic-circuit truth table gives outputs 0, 0, 1, 1 for input rows 00, 01, 10, 11. Which input determines the output?
+<Quiz id="sem-main-11">
+**JEE Main 2022 · 30 July · Shift 2 · Physics Q18 · graph interpretation.**
 
-- [x] A
-- [ ] B
-- [ ] NOT A
-- [ ] NOT B
+The I–V characteristic shown below is related to which device?
+
+<ThemeSvg svg={solar2022} />
+
+- [ ] Photodiode in reverse bias
+- [ ] LED in forward bias
+- [ ] Zener diode
+- [x] Solar cell
 
 ---
 
-The output matches A in every row: when A=0, Y=0; when A=1, Y=1. The Boolean function is Y=A.
+A solar cell delivers power in the fourth quadrant: terminal voltage is positive while current, under the passive sign convention, is negative. The plotted characteristic is therefore that of a solar cell.
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2025 · 3 April · Shift 2 · Q45.
+**Source record:** [Lumi archive · 30 July 2022, Shift 2, Physics Q18](https://www.lumiprep.com/past-papers/jee-main/2022/jul-30-shift-2/q18). The source figure is redrawn from the archive's description; the NTA final-key answer is option 4.
 </Quiz>
 
-<Quiz id="sem-jee-12">
-**Third-party paper record · JEE Main 2026, 23 January, Shift 2, Q42.** The recorded output table is 00→1, 01→0, 10→0, 11→0. Which gate matches it?
+<Quiz id="sem-main-12">
+**JEE Main 2022 · 29 July · Shift 2 · Physics Q58 · numerical value.**
 
-- [ ] AND
-- [ ] OR
-- [ ] NAND
-- [x] NOR
+An $8\,\text{V}$ Zener diode and a series resistance $R$ are connected across a $20\,\text{V}$ supply. If the maximum Zener current is $25\,\text{mA}$, find the minimum value of $R$ in ohms.
+
+[[480]]
 
 ---
 
-NOR gives a high output only when both inputs are low. The table is exactly the NOR truth table.
+At the maximum input, the resistor must drop $20-8=12\,\text{V}$ at no more than $25\,\text{mA}$:
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2026 · 23 January · Shift 2 · Q42.
+$
+R_{\min}=\frac{12}{0.025}=480\,\Omega.
+$
+
+**Source record:** [Lumi archive · 29 July 2022, Shift 2, Physics Q58](https://www.lumiprep.com/past-papers/jee-main/2022/jul-29-shift-2/q58). The archive identifies the NTA final-key answer as 480.
 </Quiz>
 
-<Quiz id="sem-jee-13">
-**Third-party paper record · JEE Main 2026, 24 January, Shift 2, Q31.** A circuit's output is 1 only for input AB = 10 and 0 for 00, 01 and 11. Which Boolean function represents it?
+<Quiz id="sem-main-13">
+**JEE Main 2022 · 26 July · Shift 1 · Physics Q60 · numerical value.**
 
-- [ ] A·B
-- [x] A·B̅
-- [ ] A̅+B
-- [ ] A+B
+A Zener regulator has a variable input from $100$ to $120\,\text{V}$, a $4\,\text{k}\Omega$ series resistor, a $60\,\text{V}$ Zener diode and a $10\,\text{k}\Omega$ load in parallel with the Zener. Find the maximum Zener current in mA.
+
+[[9]]
 
 ---
 
-The output is high only when A=1 and B=0, so Y=A·B̅.
+The largest series current occurs at $V_i=120\,\text{V}$:
 
-**Source record:** [AcceleratePhysics — JEE Main Semiconductor paper records](https://acceleratephysics.in/semiconductor-electronics-jee-main-physics-pyq/) · 2026 · 24 January · Shift 2 · Q31.
+$
+I=\frac{120-60}{4000}=15\,\text{mA}.
+$
+
+The load current is $60/10\,000=6\,\text{mA}$. Thus $I_{Z,\max}=15-6=9\,\text{mA}$.
+
+**Source record:** [Lumi archive · 26 July 2022, Shift 1, Physics Q60](https://www.lumiprep.com/past-papers/jee-main/2022/jul-26-shift-1/q60). The archive identifies the NTA final-key answer as 9.
 </Quiz>
 
-## Original practice — not PYQs
+<Quiz id="sem-main-14">
+**JEE Main 2022 · 26 June · Shift 1 · Physics Q49 · graph-based.**
 
-<Quiz id="sem-jee-14">
-**Original practice — not a PYQ.** A Zener diode of V_Z = 6 V is connected across a 600 Ω load. The input is 18 V and the series resistor is 300 Ω. Assuming ideal regulation, find the Zener current.
+The forward-biased p–n diode characteristic is shown below. Find the ratio of dynamic resistance at forward voltages $2\,\text{V}$ and $4\,\text{V}$, respectively.
 
-- [ ] 10 mA
-- [ ] 20 mA
-- [x] 30 mA
-- [ ] 40 mA
+<ThemeSvg svg={dynamic2022} />
+
+- [ ] $1:2$
+- [x] $5:1$
+- [ ] $1:40$
+- [ ] $20:1$
 
 ---
 
-The series current is (18−6)/300 = 40 mA. The load takes 6/600 = 10 mA, so I_Z = 40−10 = 30 mA.
+At $2\,\text{V}$, the local slope gives
+
+$
+r_{d1}=\frac{2.1-2.0}{(10-5)\times10^{-3}}=20\,\Omega.
+$
+
+At $4\,\text{V}$,
+
+$
+r_{d2}=\frac{4.2-4.0}{(250-200)\times10^{-3}}=4\,\Omega.
+$
+
+Therefore $r_{d1}:r_{d2}=20:4=5:1$.
+
+**Source record:** [Lumi archive · 26 June 2022, Shift 1, Physics Q49](https://www.lumiprep.com/past-papers/jee-main/2022/jun-26-shift-1/q49). The source's marked coordinates and NTA final-key answer (option 2) are retained in the redraw.
 </Quiz>
 
-<Quiz id="sem-jee-15">
-**Original practice — not a PYQ.** An LED has a forward voltage of 2.0 V and is connected to a 5 V source through a 150 Ω resistor. Assuming a fixed LED drop, what current flows?
+<Quiz id="sem-main-15">
+**JEE Main 2021 · 27 August · Shift 2 · Physics Q30 · numerical value.**
 
-- [ ] 10 mA
-- [ ] 15 mA
-- [x] 20 mA
-- [ ] 30 mA
+A Zener diode of power rating $2\,\text{W}$ and breakdown voltage $10\,\text{V}$ is used as a voltage regulator for an input fluctuating between $6$ and $14\,\text{V}$. Find the series resistance $R_S$ for safe operation, in ohms.
+
+[[20]]
 
 ---
 
-The resistor has 5−2 = 3 V across it. I = V/R = 3/150 = 0.020 A = 20 mA.
+The maximum Zener current is $I_{Z,\max}=P_{max}/V_Z=2/10=0.2\,\text{A}$. At the maximum input, the series resistor drops $14-10=4\,\text{V}$:
+
+$
+R_S=\frac{4}{0.2}=20\,\Omega.
+$
+
+**Source record:** [Lumi archive · 27 August 2021, Shift 2, Physics Q30](https://www.lumiprep.com/past-papers/jee-main/2021/aug-27-shift-2/q30). The archive identifies the NTA final-key answer as 20.
 </Quiz>
 
-<Quiz id="sem-jee-16">
-**Original practice — not a PYQ.** Which device is normally reverse biased so that incident light produces a measurable photocurrent?
+## Additional third-party paper reproductions
 
-- [ ] LED
-- [x] Photodiode
-- [ ] Solar cell
-- [ ] Ordinary forward diode
+<Quiz id="sem-main-16">
+**Third-party paper record · JEE Main 2021 · 20 July · Shift 2 · Q26.**
+
+For the forward-biased diode characteristic shown in the paper, estimate the dynamic resistance at $I_D=3\,\text{mA}$.
+
+<ThemeSvg svg={dynamic2022} />
+
+[[25]]
 
 ---
 
-A photodiode is commonly operated in reverse bias. Light-generated electron–hole pairs increase its reverse current.
+The graph's nearby points are approximately $(0.65\,\text{V},1\,\text{mA})$ and $(0.75\,\text{V},5\,\text{mA})$:
+
+$
+r_d\approx\frac{0.75-0.65}{(5-1)\times10^{-3}}=25\,\Omega.
+$
+
+**Source record:** [PrepWiser · JEE Main 2021 · 20 July · Shift 2 · Q26](https://prepwiser.in/pyq-pdfs/jee-main/2021/20-jul-shift-2/PrepWiser_JEE-Main-2021-20-Jul-Shift-2_Question-Paper.pdf#page=6). This is a third-party paper reproduction, not independently matched to NTA's original paper/key here. The displayed plot uses the same nearby coordinate values and is a schematic redraw, not a reproduction of the exact source graph.
 </Quiz>
 
-<Quiz id="sem-jee-17">
-**Original practice — not a PYQ.** A solar cell supplies a current of 0.4 A at 0.5 V to a load. What electrical power is delivered?
+<Quiz id="sem-main-17">
+**Third-party paper record · JEE Main 2021 · 26 February · Shift 2 · Physics Q8.**
 
-- [ ] 0.08 W
-- [x] 0.20 W
-- [ ] 0.45 W
-- [ ] 0.90 W
+A $30\,\text{V}$ Zener diode is connected in parallel with a $5\,\text{k}\Omega$ load. A $90\,\text{V}$ supply feeds the parallel combination through a $4\,\text{k}\Omega$ series resistor. Find the Zener current in mA.
+
+[[9]]
 
 ---
 
-P = VI = 0.5 × 0.4 = 0.20 W.
+Series current: $(90-30)/4000=15\,\text{mA}$. Load current: $30/5000=6\,\text{mA}$. Hence the Zener current is $15-6=9\,\text{mA}$.
+
+**Source record:** [FIITJEE · JEE Main 26 February 2021 · Shift 2 · Physics paper PDF](https://cms.fiitjee.com/Resources/DownloadCentre/JEE-Main-feb-2021/6-jee-main-2021-Feb-26-second-shift-paper.pdf#page=7). Third-party copy; the official NTA PDF and final key were not independently matched here.
 </Quiz>
 
-<Quiz id="sem-jee-18">
-**Original practice — not a PYQ.** A full-wave rectifier is supplied with AC at 50 Hz. What is its output ripple frequency?
+## Published coaching material — not PYQs
 
-- [ ] 25 Hz
-- [ ] 50 Hz
-- [x] 100 Hz
-- [ ] 200 Hz
+<Quiz id="sem-main-18">
+**Publisher practice · Physics Wallah, Lakshya JEE (2025) · Physics · Semiconductor DPP 3 · Q8.**
 
----
+A $22\,\text{V}$ source feeds a $35\,\Omega$ series resistor. A $15\,\text{V}$ Zener diode is connected in parallel with a $90\,\Omega$ load. The Zener power is $x\times10^{-1}\,\text{W}$. Find $x$ to the nearest integer.
 
-A full-wave rectifier produces two output pulses per input cycle. Therefore f_ripple = 2f = 100 Hz.
-</Quiz>
+<ThemeSvg svg={dppZener} />
 
-<Quiz id="sem-jee-19">
-**Original practice — not a PYQ.** Which statement about a Zener regulator is correct?
-
-- [ ] The Zener is forward biased in breakdown
-- [x] The series resistor limits current and absorbs excess voltage
-- [ ] The load voltage rises with input without limit
-- [ ] The Zener must be placed in series with the load
+- [ ] 2
+- [ ] 3
+- [ ] 4
+- [x] 5
 
 ---
 
-The Zener is reverse biased across the load. A series resistor limits current; in regulation the load voltage is approximately the Zener voltage.
-</Quiz>
+The series current is $(22-15)/35=0.2\,\text{A}$. The load current is $15/90=1/6\,\text{A}$. Therefore $I_Z=0.2-1/6=1/30\,\text{A}$. The Zener power is $P_Z=15/30=0.5\,\text{W}=5\times10^{-1}\,\text{W}$, so $x=5$.
 
-<Quiz id="sem-jee-20">
-**Original practice — not a PYQ.** A NAND gate receives A=1 and B=1. What is its output?
-
-- [x] 0
-- [ ] 1
-- [ ] Undefined
-- [ ] Depends on frequency
-
----
-
-NAND is the complement of AND. Since 1·1=1, the NAND output is 0.
+**Source:** [Physics Wallah · Lakshya JEE (2025), Semiconductor DPP 3, Q8 (PDF page 2)](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/050829d6-1b4b-415f-affe-5784e31192c0.pdf#page=2). Published publisher practice; this item is not a PYQ.
 </Quiz>
 
 <QuizResults />
