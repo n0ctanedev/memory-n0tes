@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2017 Paper 2 Question 4 star-shaped current loop</title>
+<desc id="desc">Two overlapping equilateral triangular wire loops form a six-pointed star. Current flows around both triangles. The centre is marked O and the distance between opposite outer vertices is 4a.</desc>
+<rect width="440" height="360" fill="#ffffff"/>
+<g stroke="#1f2937" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M220 34L65 300L375 300Z"/><path d="M220 326L65 60L375 60Z"/></g>
+<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M144 166l-22 38M296 166l22 38M220 270l0 25"/></g>
+<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="232" y="185">O</text><text x="220" y="22" text-anchor="middle">A</text><text x="52" y="316">B</text><text x="387" y="316">C</text><text x="220" y="350" text-anchor="middle">Opposite vertices: 4a</text><text x="18" y="180">I</text></g>
+<g stroke="#1f2937" stroke-width="1.8" fill="none"><path d="M220 44v28m-6-8 6 8 6-8"/><path d="M76 285l18-31m-8 3 8-3-1 9"/></g>
+</svg>
