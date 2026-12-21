@@ -72,7 +72,7 @@ sidebar:
 - [NEET UG 2025 official final answer key](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/06/2025061450.pdf) — official key source; the chapterwise question record is separately labelled third-party.
 - [NEET 2025 chapterwise Physics records — NEETMaster](https://www.neetmaster.academy/neet-previous-year-papers/neet-2025/physics) — secondary question locator.
 - Other year-specific third-party locators are attached to their individual quiz blocks.
-- The bank contains **20 records**: two 2023 Code F3 questions are checked against the Aakash scan of the original booklet and the official NTA final answer key; the other 18 are clearly labelled third-party paper records.
+- The bank contains **20 third-party paper records**. Two 2023 Code F3 answers are additionally cross-checked against the official NTA final answer key; their question text comes from an Aakash scan of the original booklet, so they remain in the third-party tier.
 
 
 ### Entrance-bank source-tier counts
