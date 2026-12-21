@@ -1,0 +1,233 @@
+---
+title: "JEE Advanced"
+description: "Five official-paper-verified Electromagnetic Induction questions from 2018, 2020, 2023, 2025 and 2026. Below the 20-question quota; no padding."
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import coils from './assets/adv-2026-q2-coils.svg?raw';
+
+# JEE Advanced — Electromagnetic Induction
+
+<Callout tone="warning" title="Research status — intentionally below quota">
+  **5 official-paper-verified questions, not 20.** The bank contains only genuine EMI questions that have been inspected in the official JEE Advanced question papers and cross-checked against official final keys where published. Unsupported matching/graph question formats and unverified archive records are not padded into this bank. The latest published JEE Advanced syllabus is 2026; the 2027 syllabus page is not yet available.
+</Callout>
+
+Question response types and option selections follow the original paper format: single-correct, multiple-correct, or non-negative integer. The five items are listed newest first.
+
+## Official question-paper records
+
+### JEE Advanced 2026 · Paper 1 · Q2 · single correct
+
+<Quiz id="emi-adv-2026-q2">
+A capacitor of capacitance $C$ is connected to a coil with $N$ turns per unit length, cross-sectional area $S$ and length $d$, where $d^2\gg S$. A second coil of length $d/2$, cross-sectional area $S/2$ and $2N$ turns per unit length lies completely inside the larger coil. The ends of the smaller coil are connected together by an insulated conducting wire. The self-inductance of the larger coil is $L$. Neglect edge effects and all Ohmic resistance. The resonant frequency of the circuit is:
+
+<ThemeSvg svg={coils} />
+
+- [ ] $\dfrac{4}{\sqrt{15LC}}$
+- [ ] $\dfrac{6}{\sqrt{5LC}}$
+- [x] $\dfrac{2}{\sqrt{3LC}}$
+- [ ] $\sqrt{\dfrac{2}{3LC}}$
+
+---
+
+The two coils have equal self-inductance. For the inner solenoid,
+
+$
+L_2=\mu_0(2N)^2\frac{S}{2}\frac{d}{2}
+=\mu_0N^2Sd=L.
+$
+
+The mutual inductance is determined by the common field region:
+
+$
+M=\mu_0(N)(2N)\frac{S}{2}\frac{d}{2}
+=\frac L2.
+$
+
+With the secondary short-circuited, the effective inductance seen by the capacitor is
+
+$
+L_{eff}=L-\frac{M^2}{L_2}
+=L-\frac{L^2/4}{L}
+=\frac{3L}{4}.
+$
+
+Therefore
+
+$
+\omega_0=\frac{1}{\sqrt{L_{eff}C}}
+=\boxed{\frac{2}{\sqrt{3LC}}}.
+$
+
+**Official source:** [JEE Advanced 2026 Paper 1 · Q2 · page 2](https://jeeadv.ac.in/documents/p1_english.pdf#page=2).
+</Quiz>
+
+### JEE Advanced 2025 · Paper 1 · Q5 · multiple correct
+
+<Quiz id="emi-adv-2025-q5">
+A conducting square loop of side $L$, mass $M$ and resistance $R$ moves in the $XY$-plane with edges parallel to the axes. The region $y\geq0$ contains a uniform field $\vec B=B_0\hat k$; the field is zero elsewhere. At $t=0$ the loop begins entering the field with initial velocity $v_0\hat j$. Define
+
+$
+K=\frac{B_0^2L^2}{RM}.
+$
+
+Ignoring self-inductance and gravity, which statements are correct?
+
+- [ ] **(A)** If $v_0=1.5KL$, the loop stops before it enters completely into the field.
+- [x] **(B)** When the complete loop is inside the field, the net force on it is zero.
+- [ ] **(C)** If $v_0=KL/10$, the loop comes to rest at $t=\dfrac1K\ln\left(\dfrac52\right)$.
+- [x] **(D)** If $v_0=3KL$, the loop enters completely at $t=\dfrac1K\ln\left(\dfrac32\right)$.
+
+---
+
+While the loop is entering, the induced current produces a magnetic braking force
+
+$
+F=\frac{B_0^2L^2}{R}v=MKv,
+\qquad
+\frac{dv}{dt}=-Kv.
+$
+
+Thus $v=v_0e^{-Kt}$ and the distance travelled during entry is
+
+$
+s(t)=\frac{v_0}{K}(1-e^{-Kt}).
+$
+
+- **(A) false:** for $v_0=1.5KL$, the asymptotic entering distance is $v_0/K=1.5L$, enough to complete entry.
+- **(B) true:** once fully inside a uniform field, the flux through the rigid loop is constant; induced emf and magnetic braking force are zero.
+- **(C) false:** for $v_0=KL/10$, the limiting entering distance is only $L/10$ and the speed approaches zero asymptotically; the loop does not stop at the stated finite time.
+- **(D) true:** setting $s=L$ and $v_0=3KL$ gives $1=3(1-e^{-Kt})$, hence $t=K^{-1}\ln(3/2)$.
+
+**Official source:** [JEE Advanced 2025 Paper 1 · Q5 · page 5](https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=5). **Official final key:** [Paper 1 final answer key · Q5 = B, D](https://www.jeeadv.ac.in/documents/p1_solutions_final.pdf#page=5).
+</Quiz>
+
+### JEE Advanced 2023 · Paper 2 · Q9 · non-negative integer
+
+<Quiz id="emi-adv-2023-q9">
+A rectangular conducting loop of length $4\,\mathrm{cm}$ and width $2\,\mathrm{cm}$ lies in the $xy$-plane near a long straight wire carrying steady current $I=10\,\mathrm A$ along $+x$. The loop moves away from the wire with constant speed $v$ in the direction
+
+$
+\frac{\sqrt3}{2}\hat x+\frac12\hat y.
+$
+
+The near edge is at distance $d=4\,\mathrm{cm}$ from the wire. The induced current in the loop is $10\,\mu\mathrm A$ when the loop resistance is $0.1\,\Omega$. Given $\mu_0=4\pi\times10^{-7}\,\mathrm{N\,A^{-2}}$, find $v$ in $\mathrm{m\,s^{-1}}$.
+
+[[4]]
+
+---
+
+The wire's magnetic field at distance $y$ is $B(y)=\mu_0I/(2\pi y)$, perpendicular to the loop. Its flux through the loop (width $w=0.02\,\mathrm m$ along $x$ and length $l=0.04\,\mathrm m$ along $y$) is
+
+$
+\Phi=\frac{\mu_0Iw}{2\pi}
+\ln\left(\frac{d+l}{d}\right).
+$
+
+Only the velocity component normal to the wire changes the flux: $v_y=v/2$. Therefore,
+
+$
+|\mathcal E|
+=\frac{\mu_0Iw}{2\pi}\frac v2
+\left(\frac1d-\frac1{d+l}\right).
+$
+
+The measured current gives $|\mathcal E|=IR=(10^{-5})(0.1)=10^{-6}\,\mathrm V$. Substituting $d=0.04\,\mathrm m$, $l=0.04\,\mathrm m$, $w=0.02\,\mathrm m$ and $I=10\,\mathrm A$ gives
+
+$
+10^{-6}=2.5\times10^{-7}v
+\quad\Rightarrow\quad
+\boxed{v=4\,\mathrm{m\,s^{-1}}}.
+$
+
+**Official source:** [JEE Advanced 2023 Paper 2 · Q9 · page 6](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page=6).
+</Quiz>
+
+### JEE Advanced 2020 · Paper 2 · Q17 · non-negative integer
+
+<Quiz id="emi-adv-2020-q17">
+Two mutually coupled $LR$ circuits are switched on simultaneously. Their values are:
+
+| Quantity | Circuit 1 | Circuit 2 |
+|---|---:|---:|
+| Resistance | $R_1=5\,\Omega$ | $R_2=10\,\Omega$ |
+| Self-inductance | $L_1=10\,\mathrm{mH}$ | $L_2=20\,\mathrm{mH}$ |
+| Battery | $V_1=5\,\mathrm V$ | $V_2=20\,\mathrm V$ |
+
+Mutual inductance is $M=5\,\mathrm{mH}$. Find the total work done by the batteries against the induced emfs until both currents reach their steady values, in mJ.
+
+[[55]]
+
+---
+
+The steady currents are $I_1=V_1/R_1=1\,\mathrm A$ and $I_2=V_2/R_2=2\,\mathrm A$. The coil orientations in the paper make the mutual fluxes aiding, so the final stored magnetic energy is
+
+$
+U=\frac12L_1I_1^2+\frac12L_2I_2^2+MI_1I_2.
+$
+
+$
+U=\frac12(10\times10^{-3})(1)^2
++\frac12(20\times10^{-3})(2)^2
++(5\times10^{-3})(1)(2)
+=0.055\,\mathrm J.
+$
+
+The work done against the induced emfs becomes this stored field energy:
+
+$
+\boxed{W=55\,\mathrm{mJ}}.
+$
+
+**Official source:** [JEE Advanced 2020 Paper 2 · Q17 · page 9](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=9).
+</Quiz>
+
+### JEE Advanced 2018 · Paper 1 · Q4 · multiple correct
+
+<Quiz id="emi-adv-2018-q4">
+Two $LR$ branches share a central wire. Each battery has emf $V$ and the indicated polarities are opposite in the two loops. The left branch contains $R$ and $L$ in series; the right branch contains $R$ and $2L$ in series. The switches close simultaneously at $t=0$; ignore mutual inductance. The current in the central wire is $I$.
+
+Which statements are true?
+
+- [ ] **(A)** $I_{max}=\dfrac{V}{2R}$
+- [x] **(B)** $I_{max}=\dfrac{V}{4R}$
+- [ ] **(C)** $\tau=\dfrac LR\ln2$
+- [x] **(D)** $\tau=\dfrac{2L}{R}\ln2$
+
+---
+
+The currents in the separate branches are
+
+$
+I_1=\frac VR(1-e^{-Rt/L}),
+\qquad
+I_2=\frac VR(1-e^{-Rt/(2L)}).
+$
+
+They oppose in the central wire, so
+
+$
+I=I_1-I_2=\frac VR(e^{-Rt/(2L)}-e^{-Rt/L}).
+$
+
+Let $u=e^{-Rt/(2L)}$. Then $I=(V/R)(u-u^2)$, maximised at $u=1/2$. Therefore,
+
+$
+I_{max}=\frac{V}{4R},
+\qquad
+\tau=\frac{2L}{R}\ln2.
+$
+
+**Official source:** [JEE Advanced 2018 Paper 1 · Q4 · page 3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page=3). Official paper contains the complete circuit diagram; answer B, D is independently derived above.
+</Quiz>
+
+## Scope and exclusions
+
+- JEE Advanced 2026 is the latest published syllabus used here. It includes electromagnetic induction and AC applications of inductors; the 2027 syllabus was not yet available when this chapter was researched.
+- JEE Advanced 2026 Paper 1 Q2 is used above as an EMI/LR–LC coupling application.
+- The 2025 graph-plot question and older graph/matching formats were not converted into an MCQ by inventing a new format. Where a question depends on a figure or a matching list, use the linked original paper.
+- This page has **5/20** of the repository's requested question-bank target. It is intentionally not padded with invented or unverified questions.
+
+<QuizResults />
