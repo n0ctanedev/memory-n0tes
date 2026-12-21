@@ -19,7 +19,7 @@ The questions below are transcribed from the Odisha Government Class XII Physics
 
 ### Q01 — Intensity of magnetisation
 
-**Odisha Government Physics Workbook · Chapter Five · Section B · 2 marks**
+**Odisha Government Physics Workbook · Chapter Five · Section B · source Q1 · 2 marks**
 
 Define intensity of magnetisation. How is it related to magnetic field intensity $H$?
 
@@ -39,7 +39,7 @@ where $\chi_m$ is the magnetic susceptibility. SI unit of $M$ and $H$ is $\mathr
 
 ### Q02 — Properties of magnetic field lines
 
-**Odisha Government Physics Workbook · Chapter Five · Section B · 2 marks**
+**Odisha Government Physics Workbook · Chapter Five · Section B · source Q2 · 2 marks**
 
 State any two properties of magnetic lines of induction.
 
@@ -53,7 +53,7 @@ State any two properties of magnetic lines of induction.
 
 ### Q03 — Magnetic susceptibility
 
-**Odisha Government Physics Workbook · Chapter Five · Section B · 2 marks**
+**Odisha Government Physics Workbook · Chapter Five · Section B · source Q4 · 2 marks**
 
 Define susceptibility. How is it related to magnetic permeability?
 
@@ -73,7 +73,7 @@ Here $\mu$ is absolute permeability, $\mu_r$ is relative permeability and $\mu_0
 
 ### Q04 — Paramagnetic and ferromagnetic substances
 
-**Odisha Government Physics Workbook · Chapter Five · Section B · 2 marks**
+**Odisha Government Physics Workbook · Chapter Five · Section B · source Q5 · 2 marks**
 
 Distinguish between paramagnetic and ferromagnetic substances.
 
