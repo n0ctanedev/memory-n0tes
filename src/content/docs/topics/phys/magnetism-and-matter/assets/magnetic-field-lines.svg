@@ -1,33 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
 <title id="title">Magnetic field lines of a bar magnet</title>
-<desc id="desc">A horizontal bar magnet with north pole on the right and south pole on the left. Curved field lines travel outside from north to south and return through the magnet from south to north.</desc>
+<desc id="desc">A horizontal bar magnet with south pole on the left and north pole on the right. Closed field lines travel outside from north to south and return inside the magnet from south to north.</desc>
 <defs>
-  <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#1d4ed8"/></marker>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#1d4ed8"/></marker>
 </defs>
-<rect width="900" height="500" fill="#ffffff"/>
-<g fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrowBlue)">
-  <path d="M450 210 C450 55 235 35 190 210"/>
-  <path d="M450 290 C450 445 235 465 190 290"/>
-  <path d="M450 210 C450 95 330 80 295 210"/>
-  <path d="M450 290 C450 405 330 420 295 290"/>
-  <path d="M450 210 C450 15 100 10 90 210"/>
-  <path d="M450 290 C450 485 100 490 90 290"/>
-  <path d="M450 210 C450 55 665 35 710 210"/>
-  <path d="M450 290 C450 445 665 465 710 290"/>
-  <path d="M450 210 C450 95 570 80 605 210"/>
-  <path d="M450 290 C450 405 570 420 605 290"/>
-  <path d="M450 210 C450 15 800 10 810 210"/>
-  <path d="M450 290 C450 485 800 490 810 290"/>
+<rect width="900" height="500" fill="#FFFFFF"/>
+<g fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrow)">
+  <path d="M580 210 C610 85 290 85 320 210"/>
+  <path d="M580 290 C610 415 290 415 320 290"/>
+  <path d="M580 210 C700 25 200 25 320 210"/>
+  <path d="M580 290 C700 475 200 475 320 290"/>
+  <path d="M580 210 C590 145 340 145 320 210"/>
+  <path d="M580 290 C590 355 340 355 320 290"/>
 </g>
-<rect x="190" y="210" width="520" height="80" rx="2" fill="#f8fafc" stroke="#111827" stroke-width="3"/>
-<rect x="190" y="210" width="260" height="80" fill="#dbeafe"/>
-<rect x="450" y="210" width="260" height="80" fill="#fee2e2"/>
+<rect x="190" y="210" width="520" height="80" rx="2" fill="#FFFFFF" stroke="#111827" stroke-width="3"/>
+<rect x="190" y="210" width="260" height="80" fill="#DBEAFE"/>
+<rect x="450" y="210" width="260" height="80" fill="#FEE2E2"/>
 <path d="M450 210 V290" stroke="#111827" stroke-width="3"/>
+<path d="M320 250 H580" stroke="#1d4ed8" stroke-width="4" marker-end="url(#arrow)"/>
 <g font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#111827">
   <text x="320" y="262">S</text><text x="580" y="262">N</text>
 </g>
-<g font-family="Arial, sans-serif" font-size="20" fill="#111827">
-  <text x="450" y="35" text-anchor="middle">Outside: N → S</text>
-  <text x="450" y="330" text-anchor="middle">Inside magnet: S → N</text>
+<g font-family="Arial, sans-serif" font-size="21" fill="#111827">
+  <text x="450" y="38" text-anchor="middle">Outside the magnet: N → S</text>
+  <text x="450" y="330" text-anchor="middle">Inside the magnet: S → N</text>
 </g>
 </svg>
