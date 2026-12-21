@@ -333,7 +333,7 @@ Deflection is proportional to current, giving a uniform scale.
 
 ### Q30 — 5 marks · practice adaptation of CHSE 2024 Set-A Q9
 
-**Historical PYQ:** The original CHSE 2024 question carried 7 marks. The answer below is a shortened 5-mark practice response; the original mark value is not changed in the source record.
+**Third-party paper record · not official-paper-verified · CHSE 2024 Set-A Q9:** The secondary paper record assigns 7 marks. The answer below is a shortened 5-mark practice response; the original mark value is not changed in the source record.
 
 State Biot–Savart law. Use it to derive an expression for the magnetic field due to an infinitely long straight current-carrying conductor at a distance r from it.
 
