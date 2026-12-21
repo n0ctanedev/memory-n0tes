@@ -112,22 +112,29 @@ Its unit is volt ($\mathrm{J\,C^{-1}}$). It is called a force historically, but 
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, short-answer material on cell emf and internal resistance, printed pp.23–24; NCERT Class XII Physics, Chapter 3.
 
-### Q07 — Kirchhoff's junction rule
+### Q07 — Relaxation time, Ohm's law and temperature
 
-**Practice · 2-mark style**
+**Practice · 3-mark style**
 
-State Kirchhoff's junction rule and name the conservation principle on which it is based.
+The relaxation time $\tau$ is nearly independent of the applied electric field but changes with temperature. Explain why the first property is responsible for Ohm's law and the second causes resistivity to vary with temperature.
 
-**Answer:** At a junction, the sum of currents entering equals the sum leaving:
+**Answer:** In the Drude model,
 
 $
-\sum I_{\mathrm{in}}=\sum I_{\mathrm{out}}
+v_d=\frac{eE\tau}{m}
 $
 
-It follows from conservation of electric charge; in steady state charge does not accumulate at an ideal junction.
+If $\tau$ is nearly independent of $E$ at fixed temperature, then $v_d\propto E$. Since $J=nev_d$, current density is proportional to electric field, which gives the linear microscopic form of Ohm's law.
 
-**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in material on Kirchhoff's laws, printed p.24; NCERT Exemplar, Class XII Physics, Chapter 3, MCQ 3.7.
+The resistivity is
 
+$
+\rho=\frac{m}{ne^2\tau}
+$
+
+Temperature changes the relaxation time (and in some materials the carrier density), so resistivity changes with temperature.
+
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.13. The physical explanation is expanded from the source.
 ### Q08 — Kirchhoff's loop rule
 
 **Practice · 2-mark style**
@@ -308,27 +315,21 @@ This is the operating resistance inferred from the stated rating.
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 2, printed p.29.
 
-### Q16 — Joule's law of heating
+### Q16 — Power lost in transmission wires
 
 **Practice · 3-mark style**
 
-State Joule's law of heating and calculate the heat produced when $2\,\mathrm A$ flows through a $10\,\Omega$ resistor for 5 minutes.
+A device receives power $P$ through transmission cables of resistance $R_c$. If the current in the cables is $I$, obtain the power wasted in the cables and state how the loss can be reduced for a fixed power delivered to the device.
 
-**Answer:** For a resistor carrying constant current,
-
-$
-H=I^2Rt
-$
-
-Given $I=2\,\mathrm A$, $R=10\,\Omega$ and $t=5\times60=300\,\mathrm s$:
+**Answer:** Joule heating in the cables per unit time is
 
 $
-H=2^2(10)(300)
-=\boxed{12000\,\mathrm J}
+P_{\mathrm{loss}}=I^2R_c
 $
 
-**Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 16, printed p.30.
+For a fixed power delivered to the device, $P=VI$. Increasing the transmission voltage $V$ reduces the current $I=P/V$. Since the cable loss varies as $I^2$, transmitting at high voltage and low current reduces the power wasted in the wires.
 
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.18. The physical task is retained and the algebra is written explicitly.
 ### Q17 — Current through a series cell combination
 
 **Practice · 3-mark style**
@@ -353,30 +354,21 @@ $
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 7, printed pp.29–30. The source values are retained.
 
-### Q18 — Terminal voltage of a cell
+### Q18 — Terminal potential difference while charging
 
-**Practice · 3-mark style**
+**Practice · 2-mark style**
 
-A cell of emf $1.5\,\mathrm V$ and internal resistance $1\,\Omega$ is connected to an external resistance of $4\,\Omega$. Find its terminal voltage while discharging.
+A cell of emf $\mathcal E$ and internal resistance $r$ is being charged by an external source. Write the relation between its terminal potential difference $V$, emf and charging current $I$. Explain the sign of the internal-resistance term.
 
-**Answer:** Circuit current:
-
-$
-I=\frac{\mathcal E}{R+r}
-=\frac{1.5}{4+1}
-=0.3\,\mathrm A
-$
-
-The terminal voltage is
+**Answer:** During charging, current enters the positive terminal of the cell. The external source must overcome the emf and the internal drop, so
 
 $
-V=IR=0.3(4)=\boxed{1.2\,\mathrm V}
+\boxed{V=\mathcal E+Ir}
 $
 
-It also follows from $V=\mathcal E-Ir=1.5-0.3(1)=1.2\,\mathrm V$.
+Therefore, the terminal potential difference is greater than the emf while the cell is being charged.
 
-**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in 2 and answer key, printed pp.24 and 31.
-
+**Source basis:** NCERT Class XII Physics, Chapter 3, cells and internal resistance; complementary charging-sign convention to the CHSE P3 cell topic.
 ### Q19 — Triangle of equal resistors
 
 **Practice · 3-mark style**
@@ -393,21 +385,39 @@ $
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 1, printed p.29.
 
-### Q20 — Wire doubled on itself
+### Q20 — Bounds on series and parallel equivalent resistance
 
 **Practice · 3-mark style**
 
-A wire of resistance $10\,\Omega$ is folded exactly at its midpoint so that the two equal halves form parallel paths. Find the equivalent resistance between the joined ends.
+Let $R_1,R_2,\ldots,R_n$ be positive resistances. Let $R_{\min}$ and $R_{\max}$ be the smallest and largest individual resistances. Prove that the parallel equivalent resistance is less than $R_{\min}$ and the series equivalent resistance is greater than $R_{\max}$.
 
-**Answer:** Each half has half the original length and therefore resistance $5\,\Omega$. The halves are connected in parallel:
+**Answer:** For a parallel combination,
 
 $
-R_{\mathrm{eq}}=\frac{5\times5}{5+5}
-=\boxed{2.5\,\Omega}
+\frac1{R_p}=\sum_{i=1}^{n}\frac1{R_i}
 $
 
-**Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 9, printed p.30.
+Every $R_i\geq R_{\min}$, so every reciprocal is positive and at least one term is $1/R_{\min}$. Therefore $1/R_p>1/R_{\min}$, giving
 
+$
+\boxed{R_p<R_{\min}}
+$
+
+For a series combination,
+
+$
+R_s=\sum_{i=1}^{n}R_i
+$
+
+All resistances are positive and the sum contains $R_{\max}$ plus at least one more positive term. Hence
+
+$
+\boxed{R_s>R_{\max}}
+$
+
+Physically, parallel branches increase total conductance, while series elements add resistance.
+
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.23. The required inequalities and proof task are retained.
 ### Q21 — Slope of an I–V graph
 
 **Practice · 3-mark style**
