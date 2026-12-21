@@ -65,7 +65,7 @@ Flux is the dot product of the magnetic field and the area vector. The area vect
 
 ### Q05 — Explain two ways in which the magnetic flux linked with a stationary coil can be changed.
 
-**3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 4 (rate of flux change) used as source anchor; written expansion is original**
+**3 marks** · **Original practice — not a PYQ**
 
 **Answer**
 
@@ -353,13 +353,19 @@ Self-induction occurs when a changing current in a coil induces emf in the same 
 
 Although the field varies from point to point, the coil is stationary and the field is steady. The magnetic flux through the coil therefore remains constant in time. Hence Faraday's law gives zero induced emf.
 
-### Q29 — Explain why changing the number of turns changes the induced emf but not the flux through one turn.
+### Q29 — Does the induced emf in a coil depend on its number of turns and its resistance? Justify both answers.
 
 **3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q6**
 
 **Answer**
 
-For identical turns experiencing the same flux, flux linkage is $N\Phi_B$. Faraday's law gives $|\mathcal E|=N|d\Phi_B/dt|$. Increasing $N$ increases the total flux linkage and therefore the induced emf for the same flux change per turn. It does not itself change the flux through one turn.
+Yes, the induced emf is directly proportional to the number of turns for the same flux-change rate per turn:
+
+$
+|\mathcal E|=N\left|\frac{d\Phi_B}{dt}\right|
+$
+
+No, the induced emf does not depend on the coil's resistance. Resistance changes the induced current according to $I=|\mathcal E|/R$, not the Faraday emf itself.
 
 ### Q30 — A 50-turn coil has flux per turn $\Phi_B=2.0\times10^{-3}t$ Wb, where $t$ is in seconds. The coil resistance is $5.0\,\Omega$. Find the induced emf magnitude and current magnitude.
 
