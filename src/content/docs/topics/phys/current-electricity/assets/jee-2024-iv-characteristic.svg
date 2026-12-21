@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+<title id="title">Current-versus-voltage graph and resistance measurement circuit</title>
+<desc id="desc">A milliammeter measures current through a parallel combination of a 10 kilo-ohm resistor and an unknown wire R. A voltmeter measures potential difference across the parallel network. The I versus V graph passes through 4 volts and 2 milliamperes, 6 volts and 3 milliamperes, and 8 volts and 4 milliamperes.</desc>
+<defs><marker id="jee-iv-arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker></defs>
+<rect width="1120" height="470" fill="#ffffff"/>
+<text x="270" y="42" text-anchor="middle" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">Measurement circuit</text>
+<text x="820" y="42" text-anchor="middle" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">I–V graph</text>
+<!-- Measurement circuit -->
+<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 120H145M215 120H280V160M280 340V380H70V250M70 190V120"/>
+<path d="M280 160H400V220M280 340H400V280"/>
+<path d="M400 220H510V160H620M510 280V340H620"/>
+<path d="M620 160V340"/>
+</g>
+<g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
+<rect x="145" y="102" width="70" height="36" rx="4"/>
+<rect x="345" y="143" width="110" height="36" rx="4"/>
+<rect x="345" y="303" width="110" height="36" rx="4"/>
+</g>
+<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle">
+<text x="180" y="127">mA</text><text x="400" y="167">10 kΩ</text><text x="400" y="327">R</text>
+<text x="70" y="175" text-anchor="end">E</text><text x="70" y="215" text-anchor="end">DC source</text>
+</g>
+<circle cx="510" cy="250" r="28" fill="#ffffff" stroke="var(--n0ct-accent, #0f766e)" stroke-width="3"/>
+<text x="510" y="257" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">V</text>
+<path d="M110 82H240" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#jee-iv-arr)"/>
+<text x="175" y="68" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="18">I</text>
+<!-- Graph -->
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="3" fill="none">
+<path d="M690 370H1030M720 395V85"/>
+</g>
+<path d="M720 370L960 130" fill="none" stroke="var(--n0ct-primary, #2463a6)" stroke-width="4"/>
+<g fill="var(--n0ct-secondary, #d97706)" stroke="#ffffff" stroke-width="2">
+<circle cx="840" cy="250" r="7"/><circle cx="900" cy="190" r="7"/><circle cx="960" cy="130" r="7"/>
+</g>
+<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18">
+<text x="1037" y="377">V (volt)</text><text x="700" y="82">I (mA)</text>
+<text x="830" y="278">(4, 2)</text><text x="910" y="178">(6, 3)</text><text x="970" y="118">(8, 4)</text>
+</g>
+<g stroke="var(--n0ct-border, #64748b)" stroke-width="1.5">
+<path d="M840 370V250M900 370V190M960 370V130" stroke-dasharray="5 5"/>
+</g>
+<text x="820" y="435" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="17">Graph slope I/V = 0.5 mA/V; equivalent resistance = 2 kΩ</text>
+</svg>
