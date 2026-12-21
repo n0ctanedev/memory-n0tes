@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d">
+<title id="t">Mutual induction between two coaxial solenoids</title><desc id="d">Two coaxial solenoids share part of their magnetic field. A changing current in the primary produces changing flux through the secondary and an induced emf.</desc>
+<rect width="820" height="410" fill="#fff"/>
+<g stroke="#1b2939" stroke-width="3" fill="none">
+<path d="M110 150 H710 M110 240 H710" stroke="#68778c" stroke-width="4"/>
+<g stroke="#226f9b" stroke-width="5">
+<path d="M170 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+<path d="M205 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+<path d="M240 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+<path d="M275 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+</g>
+<g stroke="#a65d2d" stroke-width="5">
+<path d="M440 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+<path d="M475 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+<path d="M510 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+<path d="M545 145 q-35 15 0 30 q35 15 0 30 q-35 15 0 30"/>
+</g>
+<path d="M120 195 C200 65 590 65 690 195 C590 325 200 325 120 195" stroke="#2d8667" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M390 88 h60 m-10 -10 l10 10 -10 10" stroke="#2d8667" stroke-width="3"/>
+</g>
+<g fill="#111827" font-family="Arial,sans-serif" font-size="22">
+<text x="220" y="115" fill="#226f9b">Primary: N₁ turns, I₁(t)</text>
+<text x="485" y="115" fill="#a65d2d">Secondary: N₂ turns</text>
+<text x="410" y="370" text-anchor="middle">Changing primary current → changing shared flux → induced emf in secondary.</text>
+<text x="410" y="54" text-anchor="middle" fill="#2d8667">Shared magnetic field</text>
+</g></svg>
