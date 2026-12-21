@@ -1,0 +1,307 @@
+---
+title: "Magnetism and Matter"
+description: "Bar magnets, magnetic dipoles, magnetic field lines and magnetic materials for CHSE Odisha, JEE Main and NEET."
+sidebar:
+  label: Overview
+  order: 1
+topic: phys
+tags:
+  - "Magnetism and Matter"
+  - "Magnetic dipole"
+  - "Bar magnet"
+  - "Equivalent solenoid"
+  - "Magnetic moment"
+  - "Magnetic field lines"
+  - "Axial magnetic field"
+  - "Equatorial magnetic field"
+  - "Magnetic torque"
+  - "Magnetic potential energy"
+  - "Magnetisation"
+  - "Magnetic susceptibility"
+  - "Magnetic permeability"
+  - "Diamagnetism"
+  - "Paramagnetism"
+  - "Ferromagnetism"
+  - "Curie temperature"
+  - "Magnetic materials"
+---
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import fieldLinesSvg from './assets/magnetic-field-lines.svg?raw';
+import dipoleFieldSvg from './assets/dipole-axial-equatorial.svg?raw';
+
+# Magnetism and Matter
+
+Class XII · Physics · CHSE Odisha P5 · JEE Main 2027 Unit 13 · NEET UG 2026 Unit 13
+
+A bar magnet is a magnetic dipole. Its field and alignment in an external magnetic field connect the geometry of magnets to the magnetic response of matter.
+
+## Revision video
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="magnetism-and-matter-revision">
+    <TabItem label="Quick revision">
+      **PW Hindi Medium · Pure Hindi One Shot**
+
+      <div class="video-frame">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/cRGKKWEO9T8"
+          title="चुम्बकत्व और पदार्थ (Magnetism and Matter) in 1 Shot | Pure Hindi | Class 12th"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <Callout tone="note" title="Stay inside the current syllabus">
+        This revision video also mentions Earth's magnetism and other textbook extensions. The CHSE P5, JEE Main 2027 Unit 13 and NEET UG 2026 Unit 13 notes below deliberately exclude Earth's magnetic elements.
+      </Callout>
+    </TabItem>
+  </Tabs>
+</div>
+
+## Chapter map
+
+| Part | Learn | Recall |
+|---|---|---|
+| **Bar magnet** | Dipole model, magnetic moment, equivalent solenoid | Moment points from S to N |
+| **Magnetic field** | Field lines and dipole-field directions | Closed loops; never intersect |
+| **Dipole in a field** | Torque and potential energy | Stable at parallel alignment |
+| **Magnetic materials** | Magnetisation, susceptibility, permeability, temperature | Sign and relative size of susceptibility |
+
+## 1. Bar magnet as a magnetic dipole
+
+A bar magnet has two poles: north (N) and south (S). Isolated magnetic poles have not been observed; dividing a magnet produces smaller magnets, each with both poles.
+
+- **Magnetic length** $=2l$: distance between the effective north and south poles. It is slightly smaller than the physical length.
+- **Pole strength** $p_m$: magnitude of either pole in the pole model.
+- **Magnetic dipole moment** is the product of pole strength and magnetic length. Its vector points from S to N.
+
+$
+\boxed{m=p_m(2l)}
+$
+
+SI unit: $\mathrm{A\,m^2}$ (equivalently $\mathrm{J\,T^{-1}}$).
+
+A bar magnet behaves qualitatively like a current-carrying solenoid: both produce dipole-like magnetic fields. For a coil of $N$ turns, area $A$ and current $I$, the magnetic moment is $m=NIA$; its direction follows the right-hand rule. This is the basis of the equivalent-solenoid model.
+
+<Callout tone="note" title="Do not mix the two models">
+  In the pole model, use $m=p_m(2l)$. For a current loop or solenoid, use $m=NIA$. Both have unit $\mathrm{A\,m^2}$ and the same dipole-vector direction convention.
+</Callout>
+
+## 2. Magnetic field lines
+
+<ThemeSvg svg={fieldLinesSvg} />
+
+Magnetic field lines are a visual representation of the magnetic field.
+
+1. Outside a bar magnet, they emerge from N and enter S; inside the magnet, they continue from S to N. They form continuous closed loops.
+2. The tangent at any point gives the direction of $\vec B$ at that point.
+3. Closer spacing represents a stronger field; parallel, equally spaced lines represent a uniform field.
+4. Two magnetic field lines never intersect. An intersection would assign two different directions to the field at one point.
+5. The pattern is denser near the poles, where the field is stronger.
+
+**Magnetic poles are not field-line sources or sinks.** The apparent N-to-S direction outside the magnet is completed by the S-to-N path through its interior.
+
+## 3. Field of a bar magnet
+
+### Qualitative CHSE treatment
+
+CHSE P5 specifies the field along the axis and perpendicular to the axis **qualitatively**. A bar magnet produces a stronger field near its poles, and the direction at an equatorial point is opposite to the magnetic-moment vector.
+
+<ThemeSvg svg={dipoleFieldSvg} />
+
+- **Axial point:** lies on the magnet's longitudinal axis. In the far-field dipole picture, the field is along $\vec m$.
+- **Equatorial point:** lies on the perpendicular bisector through the centre. The field is opposite to $\vec m$.
+- At equal large distances, the axial field magnitude is twice the equatorial field magnitude.
+
+### Dipole-field formulas — entrance-exam quantitative extension
+
+<Callout tone="warning" title="Outside CHSE qualitative-only treatment">
+  The following quantitative field expressions and distance-dependent dipole approximation are for JEE Main / NEET numerical practice. CHSE P5 prescribes the axial/perpendicular bar-magnet field qualitatively; do not expand this into a Board derivation.
+</Callout>
+
+For a bar magnet of pole separation $2l$, magnetic moment $m$, and a point at distance $r$ from its centre:
+
+**Exact axial field** ($r>l$):
+
+$
+\boxed{B_{\mathrm{ax}}=\frac{\mu_0}{4\pi}\frac{2mr}{(r^2-l^2)^2}}
+$
+
+**Exact equatorial field**:
+
+$
+\boxed{B_{\mathrm{eq}}=\frac{\mu_0}{4\pi}\frac{m}{(r^2+l^2)^{3/2}}}
+$
+
+For a short magnet / distant point, $r\gg l$:
+
+$
+\boxed{B_{\mathrm{ax}}\approx\frac{\mu_0}{4\pi}\frac{2m}{r^3}}
+$
+
+$
+\boxed{B_{\mathrm{eq}}\approx\frac{\mu_0}{4\pi}\frac{m}{r^3}}
+$
+
+The equatorial-field vector points opposite to $\vec m$. The ratio of magnitudes at the same large distance is $B_{\mathrm{ax}}:B_{\mathrm{eq}}=2:1$.
+
+**Use the correct approximation:** the $r^{-3}$ expressions require a short magnet / far-field point. Do not use them close to the poles.
+
+## 4. Torque on a magnetic dipole
+
+A magnetic dipole in a **uniform** magnetic field experiences a torque that tends to align its moment with the field. The net force on an ideal dipole in a uniform field is zero.
+
+$
+\boxed{\vec\tau=\vec m\times\vec B}
+$
+
+$
+\boxed{\tau=mB\sin\theta}
+$
+
+Here $\theta$ is the angle between $\vec m$ and $\vec B$.
+
+| Orientation | Torque | Tendency |
+|---|---:|---|
+| Parallel, $\theta=0^\circ$ | $0$ | Stable equilibrium |
+| Perpendicular, $\theta=90^\circ$ | Maximum, $mB$ | Maximum turning tendency |
+| Antiparallel, $\theta=180^\circ$ | $0$ | Unstable equilibrium |
+
+## 5. Potential energy of a magnetic dipole
+
+Taking zero potential energy at $\theta=90^\circ$, the dipole's potential energy is
+
+$
+\boxed{U=-\vec m\cdot\vec B=-mB\cos\theta}
+$
+
+- Parallel ($0^\circ$): $U=-mB$, minimum; stable equilibrium.
+- Perpendicular ($90^\circ$): $U=0$.
+- Antiparallel ($180^\circ$): $U=+mB$, maximum; unstable equilibrium.
+
+For a slow rotation from $\theta_1$ to $\theta_2$, the external work is
+
+$
+\boxed{W_{\mathrm{ext}}=mB(\cos\theta_1-\cos\theta_2)}
+$
+
+Positive work is required when the rotation increases the potential energy. In a uniform field, the torque magnitude at the final angle is still $mB\sin\theta_2$.
+
+## 6. Magnetisation and magnetic response
+
+### Magnetisation
+
+Magnetisation (magnetic intensity of magnetisation) is the net magnetic dipole moment per unit volume of a material.
+
+$
+\boxed{M=\frac{\text{net magnetic dipole moment}}{V}}
+$
+
+SI unit: $\mathrm{A\,m^{-1}}$.
+
+For a linear, isotropic material in the stated field range, magnetisation is proportional to the magnetising field $H$.
+
+$
+\boxed{M=\chi_m H}
+$
+
+### Magnetic susceptibility
+
+Magnetic susceptibility measures how strongly a material becomes magnetised in an applied field.
+
+$
+\boxed{\chi_m=\frac{M}{H}}
+$
+
+It is dimensionless in SI. Its sign distinguishes the basic magnetic response:
+
+- $\chi_m<0$: diamagnetic.
+- $\chi_m>0$: paramagnetic or ferromagnetic.
+- For a weakly magnetic material, $|\chi_m|$ is small; ferromagnets have a much larger positive response and are generally nonlinear.
+
+### Permeability
+
+For a linear material in SI,
+
+$
+\boxed{\mu_r=1+\chi_m}
+$
+
+$
+\boxed{\mu=\mu_0\mu_r}
+$
+
+$
+\boxed{B=\mu_0(H+M)=\mu H}
+$
+
+$\mu_0$ is the permeability of free space; $\mu$ is absolute permeability; $\mu_r$ is relative permeability. Do not confuse $B$ (magnetic flux density, tesla) with $H$ (magnetic field strength, ampere per metre).
+
+<Callout tone="note" title="Unit-system check">
+  The SI relation is $\mu_r=1+\chi_m$. Older CGS texts may use a $4\pi$ factor in the susceptibility–permeability relation. Do not mix CGS and SI equations in one calculation.
+</Callout>
+
+## 7. Dia-, para- and ferromagnetic materials
+
+| Property | Diamagnetic | Paramagnetic | Ferromagnetic |
+|---|---|---|---|
+| Response to applied field | Weakly repelled | Weakly attracted | Strongly attracted |
+| Magnetisation direction | Opposite to applied field | Along applied field | Strongly along applied field |
+| Susceptibility | Small negative | Small positive | Large positive |
+| Relative permeability (linear low-field description) | Slightly below 1 | Slightly above 1 | Much greater than 1 |
+| Temperature effect | Nearly independent of temperature | Susceptibility generally decreases as temperature rises | Above Curie temperature, ferromagnetism is lost |
+| Examples | Bismuth, copper, water | Aluminium, platinum, oxygen | Iron, cobalt, nickel |
+
+### Diamagnetic substances
+
+- Applied field induces a magnetic moment opposite to the field.
+- They are weakly repelled and move from stronger to weaker field regions in a non-uniform field.
+- Susceptibility is small and negative; $\mu_r<1$.
+- Their magnetic response is nearly independent of temperature.
+
+### Paramagnetic substances
+
+- Atomic/molecular magnetic moments tend to align with the applied field.
+- They are weakly attracted and move towards stronger-field regions.
+- Susceptibility is small and positive; $\mu_r>1$ by a small amount.
+- For ideal/ordinary paramagnets in the Curie-law range, susceptibility varies inversely with absolute temperature.
+
+$
+\boxed{\chi_m\propto\frac{1}{T}}
+$
+
+Raising the temperature increases thermal disorder, reducing net alignment.
+
+### Ferromagnetic substances
+
+- Magnetic domains are regions in which many microscopic moments are aligned.
+- Without an applied field, domains may be oriented in different directions; an applied field increases the net alignment.
+- They show strong attraction and a large positive susceptibility.
+- Above the Curie temperature, thermal disorder destroys ferromagnetic order; the material behaves as a paramagnet.
+
+**Exam distinction:** paramagnets and ferromagnets both have positive susceptibility, but the ferromagnetic response is much stronger. A ferromagnet does not remain ferromagnetic above its Curie temperature.
+
+## 8. High-yield comparisons and checks
+
+- Diamagnetic: $\chi_m$ negative; $\mu_r$ slightly less than 1; repelled.
+- Paramagnetic: $\chi_m$ small positive; $\mu_r$ slightly greater than 1; attracted weakly.
+- Ferromagnetic: $\chi_m$ large positive; strongly attracted; becomes paramagnetic above Curie temperature.
+- Magnetic moment always points S-to-N for a bar magnet.
+- Outside a magnet, field lines run N-to-S; their closed return path runs S-to-N inside.
+- Axial and equatorial fields are not interchangeable: in the dipole approximation, axial magnitude is double, and equatorial direction is opposite to $\vec m$.
+- Torque is maximum at $90^\circ$; potential energy is minimum at $0^\circ$.
+
+## Syllabus boundary
+
+**CHSE P5 core:** bar magnet/equivalent solenoid (qualitative); axial and perpendicular fields (qualitative); dipole torque in a uniform field (qualitative); magnetic field lines; dia-, para- and ferromagnetic substances, magnetisation and temperature effects.
+
+**JEE Main 2027 / NEET UG 2026:** include the quantitative axial/equatorial dipole fields, torque/energy relations, susceptibility/permeability relations and temperature behaviour listed above.
+
+<Callout tone="warning" title="Not part of the current P5 scope">
+  Earth's magnetic elements, angle of dip/declination, hysteresis-loop calculations, coercivity/retentivity numericals and magnetic shielding are not included in this chapter's current CHSE P5, JEE Main 2027 Unit 13 or NEET UG 2026 Unit 13 mapping. Do not study older questions on those topics as current-syllabus practice.
+</Callout>

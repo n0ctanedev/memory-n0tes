@@ -17,7 +17,7 @@ sidebar:
 | [Electrostatic Potential and Capacitance](/topics/phys/electrostatic-potential-and-capacitance/) | Included; same 16-mark combined group | Included — Unit 11 | Included — Unit 11 |
 | Current Electricity | Included; same 16-mark combined group | Included — Unit 12, Current Electricity | Included — Unit 12 |
 | [Moving Charges and Magnetism](/topics/phys/moving-charges-and-magnetism/) | Included; combined group III+IV = 17 marks shared with Chapters 5–7 | Included — Unit 13 | Included — Unit 13 |
-| Magnetism and Matter | Included; same 17-mark combined group | Included — Unit 13 | Included — Unit 13 |
+| [Magnetism and Matter](/topics/phys/magnetism-and-matter/) | Included; same 17-mark combined group | Included — Unit 13 | Included — Unit 13 |
 | Electromagnetic Induction | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Alternating Current | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Electromagnetic Waves | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
@@ -115,7 +115,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - Unit 13 lists the same detailed entrance scope: Biot–Savart/Ampere applications; parallel-current force; current-loop torque/dipole moment; galvanometer sensitivity/conversion; axial/perpendicular bar-magnet field; magnetic-dipole torque; dia-, para- and ferromagnetism and temperature effects.
 - The parallel-current force, loop torque/dipole moment and galvanometer sensitivity/conversion details are also expressly in the CHSE 2023 syllabus. Preserve the qualitative limits in CHSE Board Notes.
 
-### P5. Magnetism and Matter
+### P5. [Magnetism and Matter](/topics/phys/magnetism-and-matter/)
 
 **CHSE Odisha**
 - Bar magnet as an equivalent solenoid: qualitative treatment.
@@ -130,7 +130,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 **NEET UG 2026**
 - Unit 13: bar magnet, equivalent solenoid, axial/equatorial field, torque, magnetic field lines, magnetic materials and temperature effects.
-- Included.
+- Included. The chapter does not currently receive a JEE Advanced page: the latest published JEE Advanced 2026 syllabus does not list the permanent-bar-magnet/material-properties material; the 2027 syllabus remains unpublished at this audit.
 
 ### P6. Electromagnetic Induction
 
