@@ -59,7 +59,7 @@ sidebar:
 - [Official JEE Advanced 2023 Paper 2](https://jeeadv.ac.in/past_qps/2023_2_English.pdf) — the moving rectangular-loop problem is an induction/motional-emf application, not part of this P4 bank.
 - [Official JEE Advanced 2023 Paper 1](https://jeeadv.ac.in/past_qps/2023_1_English.pdf) — the rod-on-rails problem is electromagnetic induction, not part of this P4 bank.
 - [Aktira JEE Advanced chapterwise archive](https://jee.aktira.app/advanced/) — third-party locators and answer cross-checks for older papers.
-- The bank contains **21 distinct questions** in 23 quiz blocks. The linked JEE Advanced 2017 Paper 1 Q13–Q15 subparts share one data stem and count once. Four records are checked directly against official IIT question papers (answers independently derived; official final keys not cross-checked); the remaining 17 distinct stems are explicitly identified as third-party paper records.
+- The bank contains **20 distinct questions** in 22 quiz blocks. The linked JEE Advanced 2017 Paper 1 Q13–Q15 subparts share one data stem and count once. Four records are checked directly against official IIT question papers (answers independently derived; official final keys not cross-checked); the remaining 16 distinct stems are explicitly identified as third-party paper records.
 - Multi-correct questions use checkbox response formats; integer/numerical questions remain numeric.
 
 ## NEET sources
@@ -80,7 +80,7 @@ sidebar:
 | Bank | Official-paper-verified PYQs | Third-party paper records | Adapted PYQs | Published sample / publisher practice | Original practice |
 |---|---:|---:|---:|---:|---:|
 | JEE Main | 0 | 20 | 0 | 0 | 0 |
-| JEE Advanced | 4 | 17 distinct stems (19 blocks) | 0 | 0 | 0 |
+| JEE Advanced | 4 | 16 distinct stems (18 blocks) | 0 | 0 | 0 |
 | NEET | 0 | 20 | 0 | 0 | 0 |
 
 The two NEET 2023 Code F3 records remain in the third-party tier because their question text was taken from an Aakash scan of the original booklet; their answers alone were cross-checked against the official NTA final key. The four JEE Advanced official-paper records have their paper identity checked, but the final answer keys were not independently cross-checked in this pass.
