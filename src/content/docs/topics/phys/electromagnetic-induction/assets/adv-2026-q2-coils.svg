@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="t d">
+<title id="t">JEE Advanced 2026 Paper 1 Question 2 nested solenoids and capacitor</title><desc id="d">A large solenoid with length d and an inner shorter solenoid of length d over two with doubled turn density and half cross-sectional area. The inner coil is short-circuited; outer coil is in a capacitor circuit.</desc>
+<rect width="760" height="400" fill="#fff"/>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<g stroke="#236f95"><ellipse cx="290" cy="185" rx="85" ry="155"/><ellipse cx="310" cy="185" rx="85" ry="155"/><ellipse cx="330" cy="185" rx="85" ry="155"/><ellipse cx="350" cy="185" rx="85" ry="155"/></g>
+<g stroke="#bd6a34"><ellipse cx="320" cy="160" rx="45" ry="65"/><ellipse cx="338" cy="160" rx="45" ry="65"/><ellipse cx="356" cy="160" rx="45" ry="65"/><ellipse cx="374" cy="160" rx="45" ry="65"/></g>
+<path d="M190 135 V240 H115 V135 H190" stroke="#bd6a34"/>
+<path d="M435 45 H610 V135" stroke="#1d2a3a"/>
+<path d="M590 135 H630 M590 155 H630 M610 155 V260 H435" stroke="#1d2a3a"/>
+<path d="M610 260 V305" stroke="#1d2a3a"/><circle cx="610" cy="333" r="25" stroke="#1d2a3a"/>
+<path d="M595 333 q15 -24 30 0 q-15 24 -30 0" stroke="#1d2a3a"/>
+<path d="M155 125 V255 M145 125 H165 M145 255 H165" stroke="#bd6a34"/>
+<path d="M455 30 V340 M445 30 H465 M445 340 H465" stroke="#236f95"/>
+</g>
+<g fill="#111827" font-family="Arial,sans-serif" font-size="21">
+<text x="120" y="110" fill="#bd6a34">Inner coil: d/2</text><text x="470" y="30" fill="#236f95">Outer coil: d</text><text x="635" y="145">C</text><text x="640" y="340">AC</text>
+<text x="350" y="375" text-anchor="middle">Inner coil is short-circuited; outer coil has self-inductance L.</text>
+</g></svg>
