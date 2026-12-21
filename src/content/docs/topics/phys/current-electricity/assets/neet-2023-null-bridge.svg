@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">NEET 2023 Q3 null-deflection circuit</title>
+<desc id="desc">Two cells of 10 volts and 2 volts have their negative terminals joined by a common lower wire. The 10 volt cell's positive terminal connects through a 400 ohm resistor to a junction. A resistance R connects that junction to the common lower wire. The 2 volt cell's positive terminal connects to the junction through a galvanometer. At null deflection, the junction is at 2 volts and the current through 400 ohms is 20 milliamperes, so R is 100 ohms.</desc>
+<rect width="900" height="430" fill="#ffffff"/>
+<defs>
+  <marker id="neet23-null-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker>
+</defs>
+<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M160 130H250M350 130H460M550 130H620M720 130V260M720 320V350H160V300M160 240V130"/>
+  <path d="M460 130V205M460 275V350"/>
+  <path d="M620 130H680"/>
+</g>
+<g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
+  <rect x="250" y="112" width="100" height="36" rx="4"/>
+  <rect x="500" y="112" width="90" height="36" rx="4"/>
+  <rect x="442" y="205" width="36" height="70" rx="4"/>
+</g>
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
+  <path d="M135 240H185M145 300H175"/>
+  <path d="M695 260H745M705 320H735"/>
+</g>
+<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
+  <text x="300" y="137">400 Ω</text>
+  <text x="545" y="137">G</text>
+  <text x="460" y="244">R</text>
+  <text x="105" y="271" text-anchor="end">10 V</text>
+  <text x="780" y="292" text-anchor="start">2 V</text>
+  <text x="160" y="225">+</text>
+  <text x="720" y="245">+</text>
+  <text x="460" y="390">Common lower return wire</text>
+</g>
+<path d="M700 370H225" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#neet23-null-current)"/>
+<text x="460" y="410" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="17">At null: I<tspan baseline-shift="sub" font-size="12">G</tspan> = 0; V<tspan baseline-shift="sub" font-size="12">junction</tspan> = 2 V; R = 100 Ω</text>
+</svg>
