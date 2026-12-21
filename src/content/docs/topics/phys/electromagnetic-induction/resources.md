@@ -92,8 +92,8 @@ The repository's entrance-question minimum is 20 native Quiz blocks per bank. So
 ## Diagram and graph audit
 
 - The chapter notes include original SVG figures for the magnetic-flux angle convention, Lenz's-law magnet/coil response, motional emf and mutual induction. Each has a title, useful description, legible labels and a white background.
-- The JEE Advanced bank includes source-geometry SVG redraws for the 2007 levitating ring, 2011 cylindrical tube/loop, 2017 twisted figure-eight loop, 2019 translating parabolic wire and 2026 nested solenoids. The 2025 loop-entry problem links to its official paper diagram.
-- Graph-plot and matching/graph-response formats that cannot be represented faithfully by the native quiz component are not converted into unsupported MCQs; they remain documented exclusions with the original paper linked.
+- The JEE Advanced bank includes source-geometry SVG redraws for the 2007 levitating ring, 2011 cylindrical tube/loop, 2017 twisted figure-eight loop, 2019 translating parabolic wire and 2026 nested solenoids. The 2025 loop-entry item and its graph-plot exclusion both retain their original source geometry as accessible, palette-aware SVGs on the Advanced page.
+- Graph-plot and matching/graph-response formats that cannot be represented faithfully by the native quiz component are not converted into unsupported MCQs. The 2025 Paper 1 Q3 graph visual is preserved as a documented, unscored exclusion and is not counted in the 20-question bank.
 - The NEET page includes source-geometry redraws for the Re-NEET 2026 coupled coils, NEET 2025 inductor/cell/resistor circuit and NEET 2024 magnet/two-solenoid setup.
 
 ## Revision videos
