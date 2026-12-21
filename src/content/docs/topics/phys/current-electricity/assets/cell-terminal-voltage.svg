@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:#555;--n0ct-border:#888;--n0ct-primary:#2463a6;--n0ct-secondary:#d97706;--n0ct-accent:#0f766e;--n0ct-highlight:#e8f1fb;--n0ct-danger:#b91c1c;--n0ct-success:#15803d;--n0ct-warning:#b45309">
+<title id="title">Cell emf and internal resistance in a loaded circuit</title>
+<desc id="desc">A cell with emf E and internal resistance r is connected to an external load R. The current leaves the positive terminal and the terminal voltage is E minus Ir.</desc>
+<rect width="760" height="330" fill="white"/>
+<g stroke="#2463a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M115 90H270M390 90H645V245H115V90"/></g>
+<g stroke="#0f766e" stroke-width="4" fill="#e8f1fb"><rect x="270" y="72" width="120" height="36" rx="4"/><rect x="645" y="135" width="0" height="0"/></g>
+<g stroke="#111" stroke-width="4"><path d="M205 65V115M225 48V132"/></g>
+<g stroke="#0f766e" stroke-width="4" fill="#e8f1fb"><rect x="500" y="227" width="110" height="36" rx="5"/></g>
+<g fill="#111" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle"><text x="330" y="96">r</text><text x="555" y="252">R</text><text x="198" y="42">−</text><text x="225" y="34">+</text><text x="210" y="160">Cell (E, r)</text><text x="555" y="205">External load</text></g>
+<path d="M450 62H570" stroke="#d97706" stroke-width="4" fill="none"/><path d="M570 62l-12 -8v16Z" fill="#d97706"/><text x="510" y="42" text-anchor="middle" fill="#8a4b00" font-family="system-ui,sans-serif" font-size="18">I</text>
+<text x="380" y="305" fill="#111" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">V<tspan baseline-shift="sub" font-size="15">terminal</tspan> = E − Ir (cell discharging)</text>
+</svg>
