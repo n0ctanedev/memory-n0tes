@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="title desc">
+<title id="title">JEE Main 2023 semicircular arc and straight conductor</title>
+<desc id="desc">A horizontal straight conductor is joined to a semicircular arc above it. Current flows from left to right along the straight wire; the arc carries current from left to right along its upper semicircle. O is the centre of the arc.</desc>
+<rect width="560" height="300" fill="#ffffff"/>
+<path d="M45 220H515M165 220A115 115 0 0 1 395 220" stroke="#1f2937" stroke-width="3" fill="none"/>
+<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M70 220h55m-9-7 9 7-9 7"/><path d="M255 111A80 80 0 0 1 320 111"/></g>
+<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="75" y="195">I →</text><text x="275" y="178">O</text><text x="293" y="199">R</text><text x="425" y="195">I →</text></g>
+<circle cx="280" cy="220" r="4" fill="#1f2937"/>
+</svg>
