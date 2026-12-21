@@ -1,0 +1,177 @@
+---
+title: "Formula Sheet"
+description: "Magnetic flux, induced emf, motional emf, self-inductance and mutual inductance formulas with conditions."
+topic: phys
+tags:
+  - Physics
+  - Electromagnetic Induction
+  - Magnetic Flux
+  - Faraday's Law
+  - Lenz's Law
+  - Motional EMF
+  - Self-Inductance
+  - Mutual Inductance
+  - Solenoid
+  - Eddy Currents
+  - CHSE Odisha
+  - JEE Main
+  - JEE Advanced
+  - NEET
+---
+
+# Electromagnetic Induction — Formula Sheet
+
+Use SI units. The minus sign in Faraday's law and the inductance equations represents Lenz's law. These are reference results; check the conditions beside each one before substitution.
+
+## CHSE core
+
+### Magnetic flux and flux linkage
+
+For a flat surface in a uniform field; $\theta$ is the angle between $\vec B$ and the surface normal:
+
+<!-- formula-result -->
+$
+\boxed{\Phi_B=BA\cos\theta}
+$
+
+For a non-uniform field / curved surface:
+
+<!-- formula-result -->
+$
+\boxed{\Phi_B=\int_S\vec B\cdot d\vec A}
+$
+
+For $N$ identical turns, each linked by the same flux:
+
+<!-- formula-result -->
+$
+\boxed{\lambda=N\Phi_B}
+$
+
+SI unit: $\Phi_B$ in weber (Wb), $1\,\mathrm{Wb}=1\,\mathrm{T\,m^2}$.
+
+### Faraday's law and induced current
+
+For an $N$-turn coil:
+
+<!-- formula-result -->
+$
+\boxed{\mathcal E=-N\frac{d\Phi_B}{dt}}
+$
+
+Average emf over a finite interval:
+
+<!-- formula-result -->
+$
+\boxed{\mathcal E_{avg}=-N\frac{\Delta\Phi_B}{\Delta t}}
+$
+
+For a closed circuit of total resistance $R$:
+
+<!-- formula-result -->
+$
+\boxed{I_{ind}=\frac{\mathcal E}{R}}
+$
+
+The current formula requires a closed conducting path. A changing flux can produce an emf in an open circuit with no sustained current.
+
+### Motional emf
+
+For a straight rod of length $l$ moving with speed $v$, with rod, velocity and uniform field mutually perpendicular:
+
+<!-- formula-result -->
+$
+\boxed{|\mathcal E|=Blv}
+$
+
+For general rigid-conductor geometry:
+
+<!-- formula-result -->
+$
+\boxed{\mathcal E=\int(\vec v\times\vec B)\cdot d\vec l}
+$
+
+### Self-induction
+
+Linear coil, fixed geometry and magnetic environment:
+
+<!-- formula-result -->
+$
+\boxed{\lambda=N\Phi_B=LI}
+$
+
+Back emf:
+
+<!-- formula-result -->
+$
+\boxed{\mathcal E_L=-L\frac{dI}{dt}}
+$
+
+Long, tightly wound solenoid; length $\ell$ much greater than radius, uniform linear permeability $\mu$, negligible end/leakage effects:
+
+<!-- formula-result -->
+$
+\boxed{L=\frac{\mu N^2A}{\ell}}
+$
+
+### Mutual induction
+
+For two fixed, linear, reciprocal coils:
+
+<!-- formula-result -->
+$
+\boxed{N_2\Phi_{21}=MI_1}
+$
+
+Emf induced in coil 2 by a changing current in coil 1:
+
+<!-- formula-result -->
+$
+\boxed{\mathcal E_2=-M\frac{dI_1}{dt}}
+$
+
+For long coaxial solenoids with a common uniform-field area $A_c$ and length $\ell$:
+
+<!-- formula-result -->
+$
+\boxed{M=\frac{\mu N_1N_2A_c}{\ell}}
+$
+
+## Conditions, units and checks
+
+| Quantity | SI unit | Dimensional / practical check |
+|---|---|---|
+| Magnetic flux $\Phi_B$ | Wb | $\mathrm{T\,m^2}$ |
+| Induced emf $\mathcal E$ | V | $\mathrm{Wb\,s^{-1}}$ |
+| Self-inductance $L$ | H | $\mathrm{V\,s\,A^{-1}}=\mathrm{Wb\,A^{-1}}$ |
+| Mutual inductance $M$ | H | Same unit as $L$ |
+| Induced current $I$ | A | Requires closed path and total circuit resistance |
+
+## Entrance extension — outside CHSE Board scope
+
+<Callout tone="warning" title="JEE Main 2027 / NEET UG 2026 extension">
+  Eddy currents are in the listed entrance syllabi, but not in the CHSE chapter description. The formula below is the induced current relation applied to a closed conducting path; eddy-current patterns in bulk metal require solving the actual geometry and resistance distribution.
+</Callout>
+
+For an ideal inductor, magnetic energy stored (further-study result; not separately named in the CHSE EMI list):
+
+<!-- formula-result -->
+$
+\boxed{U=\frac12LI^2}
+$
+
+For a linear medium:
+
+<!-- formula-result -->
+$
+\boxed{u_B=\frac{B^2}{2\mu}}
+$
+
+The concentric-loop approximation is useful for entrance questions: small loop radius $a$ centred and coplanar with a much larger loop of radius $b$ ($b\gg a$); calculate the large loop's field at the small loop as approximately uniform:
+
+<!-- formula-result -->
+$
+\boxed{M\approx\frac{\mu_0\pi a^2}{2b}}
+$
+
+This is not a general mutual-inductance formula. For other coil geometries, calculate flux linkage from the actual magnetic field.
