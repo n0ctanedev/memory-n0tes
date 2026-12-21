@@ -12,6 +12,11 @@ This file acknowledges organisations, educators and publishers referenced or con
 - **Odisha State Bureau of Text Book Preparation and Production** — Elements of Mathematics and state textbook references: https://textbookbureau.odisha.gov.in/
 - **Itzzakb / Books-pdf** — maintainer-supplied mirror containing the +2 Science 2nd Year textbook PDFs: [Mathematics Part 1](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf) and [Mathematics Part 2](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf).
 - **National Council of Educational Research and Training (NCERT)** — official textbooks: https://ncert.nic.in/textbook.php
+- **NCERT Exemplar Problems — Physics, Class XII, Chapter 3 (Current Electricity)** — source for written-response problems and selected MCQ adaptations in the Current Electricity chapter; see the [official NCERT Exemplar portal](https://www.ncert.nic.in/exemplar-problems.php?ln=en) and the [Class XII Physics Exemplar PDF](https://avanti.in/wp-content/uploads/2018/02/Exemplar-Problems-Physics-Class-12.pdf) (PDF mirror).
+- **CHSE Odisha — Physics Question Bank** — Current Electricity section used for Board-style question locators and source-grounded practice: https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf.
+- **SCSTRTI, Government of Odisha — Class XII Physics Workbook-cum-Question Bank (2022)** — Chapter 3 “Current Electricity”, used for source-located MCQs and numerical practice: https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf.
+- **NTA — JEE Main 2027 Physics syllabus** — Current Electricity, Unit 12: https://jeemain.nta.nic.in/document/syllabus-2027/.
+- **NMC/NTA — NEET UG 2026 Physics syllabus** — Current Electricity, Unit 12: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf.
 - **NCERT Class XI Chemistry Part II — Organic Chemistry: Some Basic Principles and Techniques** — academic baseline for the Class XI Organic Basics foundation module. See the [official NCERT textbook portal](https://ncert.nic.in/textbook.php) and the [National Digital Library of India catalogue record](https://ndl.iitkgp.ac.in/se_document/ncert/ncert/27c2c4aaf70e8f77f8344dd2b48087db).
 - **NTA — JEE Main 2027 Paper 1 Chemistry syllabus** — Units 13–15, including Purification and Characterisation, Some Basic Principles of Organic Chemistry and Hydrocarbons: https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
 - **NMC/NTA — NEET UG 2026 syllabus** — Chemistry Units 13–15 and Unit 20 Practical Chemistry: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf.
@@ -37,6 +42,7 @@ These archives are used to discover question identities, locate paper scans and 
 - **Lumineet / LumiPrep** — chapter-wise JEE Main question locators with paper/session/shift identifiers and NTA final-key references: https://www.lumineet.com/past-papers/jee-main/ and https://www.lumiprep.com/past-papers/jee-main/
 - **FIITJEE** — archived JEE Main paper/solution PDFs used as discovery and working references: https://cms.fiitjee.com/Resources/DownloadCentre/
 - **PrepWiser** — JEE Main session-wise question-paper PDFs and question numbering cross-checks: https://prepwiser.in/pyq-pdfs/jee-main/
+- **Accelerate Physics** — Current Electricity JEE Main question records and paper/answer-key cross-check locators; treated as a third-party archive, not the official paper host: https://acceleratephysics.in/current-electricity-jee-main-physics-pyq/.
 - **Jarvis OS** — JEE Main session-wise question locators and question-number cross-checks: https://www.jarvisos.net/jee-main/
 - **Aakash Institute** — archived JEE Main question papers and solution PDFs: https://www.aakash.ac.in/
 - **Dronacharya** — JEE Advanced topic-wise PYQ locators and solution cross-checks: https://dronacharya.ai/exams/jee-advanced/
@@ -44,6 +50,7 @@ These archives are used to discover question identities, locate paper scans and 
 
 - **ExamArc / JEE Arc** — chapter-wise JEE Main question and paper records with worked-solution locators; used as third-party discovery/cross-check material, not as a substitute for inspecting original NTA papers and final keys: https://examarc.in/jee-main/topics/integral-calculus
 - **Turron** — secondary chapter-wise NEET/AIPMT question archive used as Evolution paper-record locators. Its Evolution page states that questions are from published copies rather than NTA's own booklets; authenticate paper identity and keys independently before labelling an item official-paper-verified: https://www.turron.in/neet/pyq/biology/evolution
+- **Turron — Current Electricity question archive** — secondary NEET/AIPMT paper-copy records and stated final-answer-key availability; Current Electricity chapter use is labelled third-party paper records unless independently matched to an official NTA paper: https://www.turron.in/neet/pyq/physics/current-electricity.
 - **NEET Coaching** — secondary chapter-wise NEET/AIPMT Evolution archive consulted for cross-checking topic coverage and question-family discovery: https://neetcoaching.com/neet/pyq/biology/evolution/
 
 ## Educators and revision-video references
@@ -51,6 +58,7 @@ These archives are used to discover question identities, locate paper scans and 
 Hindi revision videos may be selected from established educators/channels after checking the actual video's language, teacher, chapter coverage and relevance.
 
 - **Physics Wallah (PW)** — https://www.pw.live/
+- **PW Hindi Medium — Current Electricity Focused Revision** — Bitu Kumar Sir, public video listing explicitly described as “Pure Hindi”: https://www.youtube.com/watch?v=XdTp0_KrNYc.
 - **NextToppers (NT)** — https://www.nexttoppers.com/
 - **Science and Fun (SNF)** — https://www.youtube.com/@ScienceAndFun
 - **All About Mathematics (Nitin Goyal)** — Hindi Class XII Maths revision material: https://www.youtube.com/watch?v=Ru_MxfyVyzQ
