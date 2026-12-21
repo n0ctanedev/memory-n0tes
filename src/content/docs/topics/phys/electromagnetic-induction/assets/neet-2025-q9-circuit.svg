@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="t">NEET 2025 Q9: series inductor, battery and resistor</title><desc id="d">Between terminals A and B, a 1 henry inductor, a 5 volt cell with positive plate to the left, and a 2 ohm resistor are connected in series. Current i is directed rightward and increasing at one ampere per second.</desc>
-<rect width="880" height="260" fill="#fff"/>
-<g fill="none" stroke="#17243a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect width="880" height="260" fill="var(--n0ct-base)"/>
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M80 160 H180 M380 160 H430 M520 160 H575 M735 160 H800"/>
 <path d="M180 160 c0 -50 45 -50 45 0 c0 -50 45 -50 45 0 c0 -50 45 -50 45 0 c0 -50 45 -50 45 0" />
 <path d="M450 105 V215 M480 130 V190" stroke-width="4"/>
 <path d="M575 160 l20 -25 l25 50 l25 -50 l25 50 l25 -50 l25 25"/>
-<path d="M135 75 H310 M310 75 l-18 -10 M310 75 l-18 10" stroke="#b35a2a"/>
+<path d="M135 75 H310 M310 75 l-18 -10 M310 75 l-18 10" stroke="var(--n0ct-secondary)"/>
 </g>
-<g fill="#111827" font-family="Arial,sans-serif" font-size="22">
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
 <text x="55" y="175" font-weight="bold">A</text><text x="805" y="175" font-weight="bold">B</text>
 <text x="255" y="115">L = 1 H</text><text x="441" y="90">+ 5 V −</text><text x="630" y="115">R = 2 Ω</text>
-<text x="170" y="57" fill="#b35a2a">i = 2 A, increasing at 1 A s⁻¹</text>
+<text x="170" y="57" fill="var(--n0ct-secondary)">i = 2 A, increasing at 1 A s⁻¹</text>
 </g></svg>
