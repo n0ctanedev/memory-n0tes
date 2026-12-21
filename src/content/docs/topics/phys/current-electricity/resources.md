@@ -37,7 +37,7 @@ The 30 written-response items in boards-questions.md are CHSE-aligned practice b
 - [PrepWiser — JEE Main Current Electricity PYQs](https://prepwiser.in/pyq-pdfs/jee-main/current-electricity/). Used for shift-indexed 2020–2026 question records and supporting archive locators. It is a third-party paper archive; question wording and shift locators are attributed to the archive, not claimed as direct quotations from NTA's PDF.
 - [NTA — JEE Main official documents](https://jeemain.nta.nic.in/documents/). Primary source location for official question papers and final answer keys where the exam/session document is published.
 
-The JEE Main bank uses 21 questions from named year/shift records. Solutions are independently recalculated. A secondary archive's answer-key reference is described as such; the chapter does not claim to host or reproduce official NTA paper files.
+The JEE Main bank contains **21 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 21 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Solutions are independently recalculated. Accelerate Physics says that April 2026 and published 2025 papers use NTA wording/final-key answers, while January 2026 and 2024 questions are public-record reconstructions; those remain third-party records here because the original official PDFs were not independently inspected for every item. The chapter does not claim any item is official-paper-verified.
 
 ## NEET paper-question archive
 
@@ -46,7 +46,7 @@ The JEE Main bank uses 21 questions from named year/shift records. Solutions are
 
 **2026 paper handling:** this bank uses the NEET 2026 re-examination held on 21 June. The separate NEET 2026 paper dated 3 May was cancelled; questions unique to that cancelled paper are deliberately excluded. Potentiometer questions in older papers are excluded because potentiometer is not part of the checked current theory scope for this chapter.
 
-The NEET bank contains 20 selected questions. NTA-final-key provenance is claimed only for the years/papers the archive explicitly identifies above. For NEET 2024, 2020, 2019 and 2018 entries, the archive says an official final key is not available to it; answers in the notes are independently recalculated and are not presented as NTA-confirmed.
+The NEET bank contains **20 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 20 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Fourteen selected records belong to papers for which Turron says it displays the NTA final key; six selected records (NEET 2024 × 3, NEET 2019 Odisha × 1, NEET 2020 × 1 and NEET 2018 × 1) are independently solved because the archive says it does not have the official key. These key-status statements are attributed to Turron and do not make a third-party transcript an independently verified official-paper record.
 
 ## Revision-video sourcing
 
