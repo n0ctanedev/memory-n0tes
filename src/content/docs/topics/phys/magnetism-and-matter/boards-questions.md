@@ -35,7 +35,7 @@ $
 M=\chi_m H
 $
 
-where $\chi_m$ is the magnetic susceptibility. SI unit of $M$ and $H$ is $mathrm{A\,m^{-1}}$.
+where $\chi_m$ is the magnetic susceptibility. SI unit of $M$ and $H$ is $\mathrm{A\,m^{-1}}$.
 
 ### Q02 — Properties of magnetic field lines
 
