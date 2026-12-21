@@ -176,7 +176,7 @@ $
 \boxed{|\mathcal E|=Blv}.
 $
 
-The direction is given by Lenz's law: the induced current creates a magnetic field opposing the change in flux caused by the sliding bar. Equivalently, use the right-hand rule for $\\vec v\\times\\vec B$ to identify the higher-potential end of the bar. The precise clockwise/anticlockwise sense depends on the specified field direction and motion direction; reversing either reverses the induced current.
+The direction is given by Lenz's law: the induced current creates a magnetic field opposing the change in flux caused by the sliding bar. Equivalently, use the right-hand rule for $\vec v\times\vec B$ to identify the higher-potential end of the bar. The precise clockwise/anticlockwise sense depends on the specified field direction and motion direction; reversing either reverses the induced current.
 
 ### Q14 — A rod of length $0.25\,\mathrm m$ moves at $4.0\,\mathrm{m\,s^{-1}}$ perpendicular to a uniform field of $0.60\,\mathrm T$. Find the induced emf.
 
