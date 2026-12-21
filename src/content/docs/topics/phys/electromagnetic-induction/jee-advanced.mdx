@@ -1,6 +1,6 @@
 ---
 title: "JEE Advanced"
-description: "Twenty JEE Advanced Electromagnetic Induction question records, including 18 checked against official paper scans and two clearly labelled historical third-party transcriptions."
+description: "Five official-paper-verified Electromagnetic Induction questions from 2018, 2020, 2023, 2025 and 2026. Below the 20-question quota; no padding."
 topic: phys
 ---
 
@@ -19,7 +19,7 @@ import parabola from './assets/adv-2019-q6-parabola.svg?raw';
   **20 questions:** 18 are checked against official IIT-JEE/JEE Advanced question-paper scans; 2 historical records (IIT-JEE 2007 Paper 2 Q12 and JEE Advanced 2017 Paper 2 Q12) are third-party transcriptions and are explicitly labelled as such. Answers are printed in the original paper where available or derived from the stated data. The latest published syllabus used for scope mapping is JEE Advanced 2026; no future syllabus coverage is assumed.
 </Callout>
 
-Question response types and option selections follow the original paper format: single-correct, multiple-correct, or non-negative integer. The question records are listed newest first.
+Question response types and option selections follow the original paper format: single-correct, multiple-correct, or non-negative integer. The five items are listed newest first.
 
 ## Official question-paper records
 
@@ -31,62 +31,78 @@ A capacitor of capacitance $C$ is connected to a coil with $N$ turns per unit le
 <ThemeSvg svg={coils} />
 
 - [ ] $\dfrac{4}{\sqrt{15LC}}$
-\begin{aligned}
-- [ ] $\dfrac{6}{\sqrt{5LC}}$ \\
-- [x] $\dfrac{2}{\sqrt{3LC}}$ \\
-- [ ] $\sqrt{\dfrac{2}{3LC}}$ \\
---- \\
+- [ ] $\dfrac{6}{\sqrt{5LC}}$
+- [x] $\dfrac{2}{\sqrt{3LC}}$
+- [ ] $\sqrt{\dfrac{2}{3LC}}$
+
+---
+
 The two coils have equal self-inductance. For the inner solenoid,
-\end{aligned}
+
 $
-L_2=\mu_0(2N)^2\frac{S}{2}\frac{d}{2}
-=\mu_0N^2Sd=L.
+\begin{aligned}
+L_2&=\mu_0(2N)^2\frac{S}{2}\frac{d}{2} \\
+&=\mu_0N^2Sd=L.
+\end{aligned}
 $
 
 The mutual inductance is determined by the common field region:
 
 $
-M=\mu_0(N)(2N)\frac{S}{2}\frac{d}{2}
-=\frac L2.
+\begin{aligned}
+M&=\mu_0(N)(2N)\frac{S}{2}\frac{d}{2} \\
+&=\frac L2.
+\end{aligned}
 $
 
 With the secondary short-circuited, the effective inductance seen by the capacitor is
 
 $
-L_{eff}=L-\frac{M^2}{L_2}
-=L-\frac{L^2/4}{L}
-=\frac{3L}{4}.
+\begin{aligned}
+L_{eff}&=L-\frac{M^2}{L_2} \\
+&=L-\frac{L^2/4}{L} \\
+&=\frac{3L}{4}.
+\end{aligned}
 $
 
 Therefore
 
 $
-\omega_0=\frac{1}{\sqrt{L_{eff}C}}
-=\boxed{\frac{2}{\sqrt{3LC}}}.
-$
 \begin{aligned}
-**Official source:** [JEE Advanced 2026 Paper 1 · Q2 · page 2](https://jeeadv.ac.in/documents/p1_english.pdf#page&=2). \\
-</Quiz> \\
-### JEE Advanced 2025 · Paper 1 · Q5 · multiple correct \\
-<Quiz id&="emi-adv-2025-q5"> \\
-A conducting square loop of side $L$, mass $M$ and resistance $R$ moves in the $XY$-plane with edges parallel to the axes. The region $y\geq0$ contains a uniform field $\vec B&=B_0\hat k$; the field is zero elsewhere. At $t=0$ the loop begins entering the field with initial velocity $v_0\hat j$. Define
+\omega_0&=\frac{1}{\sqrt{L_{eff}C}} \\
+&=\boxed{\frac{2}{\sqrt{3LC}}}.
 \end{aligned}
+$
+
+**Official source:** [JEE Advanced 2026 Paper 1 · Q2 · page 2](https://jeeadv.ac.in/documents/p1_english.pdf#page=2).
+</Quiz>
+
+### JEE Advanced 2025 · Paper 1 · Q5 · multiple correct
+
+<Quiz id="emi-adv-2025-q5">
+A conducting square loop of side $L$, mass $M$ and resistance $R$ moves in the $XY$-plane with edges parallel to the axes. The region $y\geq0$ contains a uniform field $\vec B=B_0\hat k$; the field is zero elsewhere. At $t=0$ the loop begins entering the field with initial velocity $v_0\hat j$. Define
+
 $
 K=\frac{B_0^2L^2}{RM}.
 $
-\begin{aligned}
-Ignoring self-inductance and gravity, which statements are correct? \\
-- [ ] **(A)** If $v_0&=1.5KL$, the loop stops before it enters completely into the field. \\
-- [x] **(B)** When the complete loop is inside the field, the net force on it is zero. \\
-- [ ] **(C)** If $v_0&=KL/10$, the loop comes to rest at $t=\dfrac1K\ln\left(\dfrac52\right)$. \\
-- [x] **(D)** If $v_0&=3KL$, the loop enters completely at $t=\dfrac1K\ln\left(\dfrac32\right)$. \\
---- \\
+
+Ignoring self-inductance and gravity, which statements are correct?
+
+- [ ] **(A)** If $v_0=1.5KL$, the loop stops before it enters completely into the field.
+- [x] **(B)** When the complete loop is inside the field, the net force on it is zero.
+- [ ] **(C)** If $v_0=KL/10$, the loop comes to rest at $t=\dfrac1K\ln\left(\dfrac52\right)$.
+- [x] **(D)** If $v_0=3KL$, the loop enters completely at $t=\dfrac1K\ln\left(\dfrac32\right)$.
+
+---
+
 While the loop is entering, the induced current produces a magnetic braking force
-\end{aligned}
+
 $
-F=\frac{B_0^2L^2}{R}v=MKv,
-\qquad
-\frac{dv}{dt}=-Kv.
+\begin{aligned}
+F&=\frac{B_0^2L^2}{R}v=MKv, \\
+\qquad \\
+\frac{dv}{dt}&=-Kv.
+\end{aligned}
 $
 
 Thus $v=v_0e^{-Kt}$ and the distance travelled during entry is
@@ -94,71 +110,92 @@ Thus $v=v_0e^{-Kt}$ and the distance travelled during entry is
 $
 s(t)=\frac{v_0}{K}(1-e^{-Kt}).
 $
-\begin{aligned}
-- **(A) false:** for $v_0&=1.5KL$, the asymptotic entering distance is $v_0/K=1.5L$, enough to complete entry. \\
-- **(B) true:** once fully inside a uniform field, the flux through the rigid loop is constant; induced emf and magnetic braking force are zero. \\
-- **(C) false:** for $v_0&=KL/10$, the limiting entering distance is only $L/10$ and the speed approaches zero asymptotically; the loop does not stop at the stated finite time. \\
-- **(D) true:** setting $s&=L$ and $v_0=3KL$ gives $1=3(1-e^{-Kt})$, hence $t=K^{-1}\ln(3/2)$. \\
-**Official source:** [JEE Advanced 2025 Paper 1 · Q5 · page 5](https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page&=5). **Official final key:** [Paper 1 final answer key · Q5 = B, D](https://www.jeeadv.ac.in/documents/p1_solutions_final.pdf#page=5). \\
-</Quiz> \\
-### JEE Advanced 2023 · Paper 2 · Q9 · non-negative integer \\
-<Quiz id&="emi-adv-2023-q9"> \\
-A rectangular conducting loop of length $4\,\mathrm{cm}$ and width $2\,\mathrm{cm}$ lies in the $xy$-plane near a long straight wire carrying steady current $I&=10\,\mathrm A$ along $+x$. The loop moves away from the wire with constant speed $v$ in the direction
-\end{aligned}
+
+- **(A) false:** for $v_0=1.5KL$, the asymptotic entering distance is $v_0/K=1.5L$, enough to complete entry.
+- **(B) true:** once fully inside a uniform field, the flux through the rigid loop is constant; induced emf and magnetic braking force are zero.
+- **(C) false:** for $v_0=KL/10$, the limiting entering distance is only $L/10$ and the speed approaches zero asymptotically; the loop does not stop at the stated finite time.
+- **(D) true:** setting $s=L$ and $v_0=3KL$ gives $1=3(1-e^{-Kt})$, hence $t=K^{-1}\ln(3/2)$.
+
+**Official source:** [JEE Advanced 2025 Paper 1 · Q5 · page 5](https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=5). **Official final key:** [Paper 1 final answer key · Q5 = B, D](https://www.jeeadv.ac.in/documents/p1_solutions_final.pdf#page=5).
+</Quiz>
+
+### JEE Advanced 2023 · Paper 2 · Q9 · non-negative integer
+
+<Quiz id="emi-adv-2023-q9">
+A rectangular conducting loop of length $4\,\mathrm{cm}$ and width $2\,\mathrm{cm}$ lies in the $xy$-plane near a long straight wire carrying steady current $I=10\,\mathrm A$ along $+x$. The loop moves away from the wire with constant speed $v$ in the direction
+
 $
 \frac{\sqrt3}{2}\hat x+\frac12\hat y.
 $
-\begin{aligned}
-The near edge is at distance $d&=4\,\mathrm{cm}$ from the wire. The induced current in the loop is $10\,\mu\mathrm A$ when the loop resistance is $0.1\,\Omega$. Given $\mu_0=4\pi\times10^{-7}\,\mathrm{N\,A^{-2}}$, find $v$ in $\mathrm{m\,s^{-1}}$. \\
-[[4]] \\
---- \\
-The wire's magnetic field at distance $y$ is $B(y)&=\mu_0I/(2\pi y)$, perpendicular to the loop. Its flux through the loop (width $w=0.02\,\mathrm m$ along $x$ and length $l=0.04\,\mathrm m$ along $y$) is
-\end{aligned}
+
+The near edge is at distance $d=4\,\mathrm{cm}$ from the wire. The induced current in the loop is $10\,\mu\mathrm A$ when the loop resistance is $0.1\,\Omega$. Given $\mu_0=4\pi\times10^{-7}\,\mathrm{N\,A^{-2}}$, find $v$ in $\mathrm{m\,s^{-1}}$.
+
+[[4]]
+
+---
+
+The wire's magnetic field at distance $y$ is $B(y)=\mu_0I/(2\pi y)$, perpendicular to the loop. Its flux through the loop (width $w=0.02\,\mathrm m$ along $x$ and length $l=0.04\,\mathrm m$ along $y$) is
+
 $
-\Phi=\frac{\mu_0Iw}{2\pi}
+\begin{aligned}
+\Phi&=\frac{\mu_0Iw}{2\pi} \\
 \ln\left(\frac{d+l}{d}\right).
+\end{aligned}
 $
 
 Only the velocity component normal to the wire changes the flux: $v_y=v/2$. Therefore,
 
 $
-|\mathcal E|
-=\frac{\mu_0Iw}{2\pi}\frac v2
+\begin{aligned}
+|\mathcal E| \\
+&=\frac{\mu_0Iw}{2\pi}\frac v2 \\
 \left(\frac1d-\frac1{d+l}\right).
+\end{aligned}
 $
 
 The measured current gives $|\mathcal E|=IR=(10^{-5})(0.1)=10^{-6}\,\mathrm V$. Substituting $d=0.04\,\mathrm m$, $l=0.04\,\mathrm m$, $w=0.02\,\mathrm m$ and $I=10\,\mathrm A$ gives
 
 $
-10^{-6}=2.5\times10^{-7}v
-\quad\Rightarrow\quad
-\boxed{v=4\,\mathrm{m\,s^{-1}}}.
-$
 \begin{aligned}
-**Official source:** [JEE Advanced 2023 Paper 2 · Q9 · page 6](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page&=6). \\
-</Quiz> \\
-### JEE Advanced 2020 · Paper 2 · Q17 · non-negative integer \\
-<Quiz id&="emi-adv-2020-q17"> \\
-Two mutually coupled $LR$ circuits are switched on simultaneously. Their values are: \\
-| Quantity | Circuit 1 | Circuit 2 | \\
-|---|---:|---:| \\
-| Resistance | $R_1&=5\,\Omega$ | $R_2=10\,\Omega$ | \\
-| Self-inductance | $L_1&=10\,\mathrm{mH}$ | $L_2=20\,\mathrm{mH}$ | \\
-| Battery | $V_1&=5\,\mathrm V$ | $V_2=20\,\mathrm V$ | \\
-Mutual inductance is $M&=5\,\mathrm{mH}$. Find the total work done by the batteries against the induced emfs until both currents reach their steady values, in mJ. \\
-[[55]] \\
---- \\
-The steady currents are $I_1&=V_1/R_1=1\,\mathrm A$ and $I_2=V_2/R_2=2\,\mathrm A$. The coil orientations in the paper make the mutual fluxes aiding, so the final stored magnetic energy is
+10^{-6}&=2.5\times10^{-7}v \\
+\quad\Rightarrow\quad \\
+\boxed{v&=4\,\mathrm{m\,s^{-1}}}.
 \end{aligned}
+$
+
+**Official source:** [JEE Advanced 2023 Paper 2 · Q9 · page 6](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page=6).
+</Quiz>
+
+### JEE Advanced 2020 · Paper 2 · Q17 · non-negative integer
+
+<Quiz id="emi-adv-2020-q17">
+Two mutually coupled $LR$ circuits are switched on simultaneously. Their values are:
+
+| Quantity | Circuit 1 | Circuit 2 |
+|---|---:|---:|
+| Resistance | $R_1=5\,\Omega$ | $R_2=10\,\Omega$ |
+| Self-inductance | $L_1=10\,\mathrm{mH}$ | $L_2=20\,\mathrm{mH}$ |
+| Battery | $V_1=5\,\mathrm V$ | $V_2=20\,\mathrm V$ |
+
+Mutual inductance is $M=5\,\mathrm{mH}$. Find the total work done by the batteries against the induced emfs until both currents reach their steady values, in mJ.
+
+[[55]]
+
+---
+
+The steady currents are $I_1=V_1/R_1=1\,\mathrm A$ and $I_2=V_2/R_2=2\,\mathrm A$. The coil orientations in the paper make the mutual fluxes aiding, so the final stored magnetic energy is
+
 $
 U=\frac12L_1I_1^2+\frac12L_2I_2^2+MI_1I_2.
 $
 
 $
-U=\frac12(10\times10^{-3})(1)^2
-+\frac12(20\times10^{-3})(2)^2
-+(5\times10^{-3})(1)(2)
-=0.055\,\mathrm J.
+\begin{aligned}
+U&=\frac12(10\times10^{-3})(1)^2 \\
++\frac12(20\times10^{-3})(2)^2 \\
++(5\times10^{-3})(1)(2) \\
+&=0.055\,\mathrm J.
+\end{aligned}
 $
 
 The work done against the induced emfs becomes this stored field energy:
@@ -166,24 +203,32 @@ The work done against the induced emfs becomes this stored field energy:
 $
 \boxed{W=55\,\mathrm{mJ}}.
 $
-\begin{aligned}
-**Official source:** [JEE Advanced 2020 Paper 2 · Q17 · page 9](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page&=9). \\
-</Quiz> \\
-### JEE Advanced 2018 · Paper 1 · Q4 · multiple correct \\
-<Quiz id&="emi-adv-2018-q4"> \\
-Two $LR$ branches share a central wire. Each battery has emf $V$ and the indicated polarities are opposite in the two loops. The left branch contains $R$ and $L$ in series; the right branch contains $R$ and $2L$ in series. The switches close simultaneously at $t&=0$; ignore mutual inductance. The current in the central wire is $I$. \\
-Which statements are true? \\
-- [ ] **(A)** $I_{max}&=\dfrac{V}{2R}$ \\
-- [x] **(B)** $I_{max}&=\dfrac{V}{4R}$ \\
-- [ ] **(C)** $\tau&=\dfrac LR\ln2$ \\
-- [x] **(D)** $\tau&=\dfrac{2L}{R}\ln2$ \\
---- \\
+
+**Official source:** [JEE Advanced 2020 Paper 2 · Q17 · page 9](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=9).
+</Quiz>
+
+### JEE Advanced 2018 · Paper 1 · Q4 · multiple correct
+
+<Quiz id="emi-adv-2018-q4">
+Two $LR$ branches share a central wire. Each battery has emf $V$ and the indicated polarities are opposite in the two loops. The left branch contains $R$ and $L$ in series; the right branch contains $R$ and $2L$ in series. The switches close simultaneously at $t=0$; ignore mutual inductance. The current in the central wire is $I$.
+
+Which statements are true?
+
+- [ ] **(A)** $I_{max}=\dfrac{V}{2R}$
+- [x] **(B)** $I_{max}=\dfrac{V}{4R}$
+- [ ] **(C)** $\tau=\dfrac LR\ln2$
+- [x] **(D)** $\tau=\dfrac{2L}{R}\ln2$
+
+---
+
 The currents in the separate branches are
-\end{aligned}
+
 $
-I_1=\frac VR(1-e^{-Rt/L}),
-\qquad
-I_2=\frac VR(1-e^{-Rt/(2L)}).
+\begin{aligned}
+I_1&=\frac VR(1-e^{-Rt/L}), \\
+\qquad \\
+I_2&=\frac VR(1-e^{-Rt/(2L)}).
+\end{aligned}
 $
 
 They oppose in the central wire, so
@@ -195,32 +240,44 @@ $
 Let $u=e^{-Rt/(2L)}$. Then $I=(V/R)(u-u^2)$, maximised at $u=1/2$. Therefore,
 
 $
-I_{max}=\frac{V}{4R},
-\qquad
-\tau=\frac{2L}{R}\ln2.
-$
 \begin{aligned}
-**Official source:** [JEE Advanced 2018 Paper 1 · Q4 · page 3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page&=3). Official paper contains the complete circuit diagram; answer B, D is independently derived above. \\
-</Quiz> \\
-## Scope and exclusions \\
-- JEE Advanced 2026 is the latest published syllabus used here. It includes electromagnetic induction and AC applications of inductors; the 2027 syllabus was not yet available when this chapter was researched. \\
-- JEE Advanced 2026 Paper 1 Q2 is used above as an EMI/LR–LC coupling application. \\
-- The 2025 graph-plot question and older graph/matching formats were not converted into an MCQ by inventing a new format. Where a question depends on a figure or a matching list, use the linked original paper. \\
-- This page contains **20 question records**, meeting the repository's minimum target. Eighteen are checked against official paper scans; the two third-party transcriptions are individually labelled. No invented questions are presented as PYQs. \\
-### IIT-JEE 2011 · Paper 1 · Q45 · non-negative integer \\
-<Quiz id&="emi-adv-2011-q45"> \\
-A long circular tube of length $10\\,\\mathrm m$ and radius $0.3\\,\\mathrm m$ carries a current $I$ along its curved surface. A wire loop of resistance $0.005\\,\\Omega$ and radius $0.1\\,\\mathrm m$ is placed inside the tube, coaxial with it. The current varies as $I&=I_0\\cos(300t)$. If the magnetic moment of the small loop is
+I_{max}&=\frac{V}{4R}, \\
+\qquad \\
+\tau&=\frac{2L}{R}\ln2.
 \end{aligned}
+$
+
+**Official source:** [JEE Advanced 2018 Paper 1 · Q4 · page 3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page=3). Official paper contains the complete circuit diagram; answer B, D is independently derived above.
+</Quiz>
+
+## Scope and exclusions
+
+- JEE Advanced 2026 is the latest published syllabus used here. It includes electromagnetic induction and AC applications of inductors; the 2027 syllabus was not yet available when this chapter was researched.
+- JEE Advanced 2026 Paper 1 Q2 is used above as an EMI/LR–LC coupling application.
+- The 2025 graph-plot question and older graph/matching formats were not converted into an MCQ by inventing a new format. Where a question depends on a figure or a matching list, use the linked original paper.
+- This page has **5/20** of the repository's requested question-bank target. It is intentionally not padded with invented or unverified questions.
+
+
+
+### IIT-JEE 2011 · Paper 1 · Q45 · non-negative integer
+
+<Quiz id="emi-adv-2011-q45">
+A long circular tube of length $10\\,\\mathrm m$ and radius $0.3\\,\\mathrm m$ carries a current $I$ along its curved surface. A wire loop of resistance $0.005\\,\\Omega$ and radius $0.1\\,\\mathrm m$ is placed inside the tube, coaxial with it. The current varies as $I=I_0\\cos(300t)$. If the magnetic moment of the small loop is
+
 $
 m=N\\mu_0I_0\\sin(300t),
 $
-\begin{aligned}
-find $N$. \\
-<ThemeSvg svg&={tube} /> \\
-[[6]] \\
---- \\
-The current sheet on the long cylindrical tube acts like a long solenoid with turn density $n&=1/\\ell$. Here $\\ell=10\\,\\mathrm m$, so
-\end{aligned}
+
+find $N$.
+
+<ThemeSvg svg={tube} />
+
+[[6]]
+
+---
+
+The current sheet on the long cylindrical tube acts like a long solenoid with turn density $n=1/\\ell$. Here $\\ell=10\\,\\mathrm m$, so
+
 $
 B=\\mu_0nI=\\frac{\\mu_0I}{10}.
 $
@@ -234,33 +291,43 @@ $
 The induced emf magnitude is
 
 $
-|\\mathcal E|=\\frac{\\mu_0\\pi a^2}{10}\\left|\\frac{dI}{dt}\\right|
-=\\frac{300\\mu_0\\pi a^2I_0}{10}|\\sin(300t)|.
+\begin{aligned}
+|\\mathcal E|&=\\frac{\\mu_0\\pi a^2}{10}\\left|\\frac{dI}{dt}\\right| \\
+&=\\frac{300\\mu_0\\pi a^2I_0}{10}|\\sin(300t)|.
+\end{aligned}
 $
 
 The induced current is $i=|\\mathcal E|/R$. Its magnetic moment is $m=i\\pi a^2$, hence
 
 $
-m=\\frac{300\\mu_0\\pi^2a^4}{10R}I_0|\\sin(300t)|
-\\approx 6\\mu_0I_0|\\sin(300t)|.
-$
 \begin{aligned}
-Therefore $\\boxed{N&=6}$ (the signed direction is carried by Lenz's law; the question asks for the coefficient). \\
-**Official paper:** [IIT-JEE 2011 Paper 1 · Q45 · page 21](https://jeeadv.ac.in/past_qps/2011_1.pdf#page&=21). The original paper prints the answer 6. \\
-</Quiz> \\
-### IIT-JEE 2012 · Paper 1 · Q19 · non-negative integer \\
-<Quiz id&="emi-adv-2012-p1-q19"> \\
-A circular wire loop of radius $R$ lies in the $xy$-plane, centred at the origin. A square loop of side $a$ ($a\\ll R$) and two turns is centred on the $z$-axis at $z&=\\sqrt3R$. The plane of the square loop makes an angle of $45^\\circ$ with the $z$-axis. Its mutual inductance with the circular loop is
+m&=\\frac{300\\mu_0\\pi^2a^4}{10R}I_0|\\sin(300t)| \\
+\\approx 6\\mu_0I_0|\\sin(300t)|.
 \end{aligned}
+$
+
+Therefore $\\boxed{N=6}$ (the signed direction is carried by Lenz's law; the question asks for the coefficient).
+
+**Official paper:** [IIT-JEE 2011 Paper 1 · Q45 · page 21](https://jeeadv.ac.in/past_qps/2011_1.pdf#page=21). The original paper prints the answer 6.
+</Quiz>
+
+### IIT-JEE 2012 · Paper 1 · Q19 · non-negative integer
+
+<Quiz id="emi-adv-2012-p1-q19">
+A circular wire loop of radius $R$ lies in the $xy$-plane, centred at the origin. A square loop of side $a$ ($a\\ll R$) and two turns is centred on the $z$-axis at $z=\\sqrt3R$. The plane of the square loop makes an angle of $45^\\circ$ with the $z$-axis. Its mutual inductance with the circular loop is
+
 $
 M=\\frac{\\mu_0a^2}{2^{p/2}R}.
 $
-\begin{aligned}
-Find $p$. \\
-[[7]] \\
---- \\
+
+Find $p$.
+
+[[7]]
+
+---
+
 The magnetic field on the axis of a circular loop is
-\end{aligned}
+
 $
 B(z)=\\frac{\\mu_0IR^2}{2(R^2+z^2)^{3/2}}.
 $
@@ -268,66 +335,91 @@ $
 At $z=\\sqrt3R$,
 
 $
-B=\\frac{\\mu_0IR^2}{2(4R^2)^{3/2}}
-=\\frac{\\mu_0I}{16R}.
+\begin{aligned}
+B&=\\frac{\\mu_0IR^2}{2(4R^2)^{3/2}} \\
+&=\\frac{\\mu_0I}{16R}.
+\end{aligned}
 $
 
 Since $a\\ll R$, treat this field as uniform over the small square. Its area normal makes $45^\\circ$ with the field, and it has two turns:
 
 $
-N_2\\Phi_{21}=2Ba^2\\cos45^\\circ
-=\\frac{\\mu_0Ia^2}{8\\sqrt2R}.
+\begin{aligned}
+N_2\\Phi_{21}&=2Ba^2\\cos45^\\circ \\
+&=\\frac{\\mu_0Ia^2}{8\\sqrt2R}.
+\end{aligned}
 $
 
 Thus
 
 $
-M=\\frac{N_2\\Phi_{21}}{I}
-=\\frac{\\mu_0a^2}{2^{7/2}R}
-\\quad\\Rightarrow\\quad \\boxed{p=7}.
-$
 \begin{aligned}
-**Official paper:** [IIT-JEE 2012 Paper 1 · Q19 · page 11](https://jeeadv.ac.in/past_qps/2012_1.pdf#page&=11). The paper prints the answer 7. \\
-</Quiz> \\
-### IIT-JEE 2012 · Paper 2 · Q16 · multiple correct \\
-<Quiz id&="emi-adv-2012-p2-q16"> \\
-An infinitely long current-carrying wire is kept along a diameter of a circular wire loop, in the plane of the loop, without touching it. Which statements are correct? \\
-- [x] **(A)** The induced emf in the loop is zero if the current is constant. \\
-- [ ] **(B)** The induced emf in the loop is finite if the current is constant. \\
-- [x] **(C)** The induced emf in the loop is zero if the current decreases at a steady rate. \\
-- [ ] **(D)** The induced emf in the loop is finite if the current decreases at a steady rate. \\
---- \\
-The magnetic field of the straight wire passes through one half of the loop in one normal direction and through the other half in the opposite direction. By symmetry the two flux contributions cancel exactly, so the net flux through the loop is zero for every value of the wire current. Its time derivative is therefore zero for both constant and steadily decreasing current. \\
-**Official paper:** [IIT-JEE 2012 Paper 2 · Q16 · page 10](https://jeeadv.ac.in/past_qps/2012_2.pdf#page&=10). The paper prints answer A,C. \\
-</Quiz> \\
-### JEE Advanced 2013 · Paper 2 · Q9 · single correct \\
-<Quiz id&="emi-adv-2013-p2-q9"> \\
-A point charge $Q$ moves in a circular orbit of radius $R$ in the $xy$-plane with angular velocity $\\omega$. A uniform magnetic field along $+z$ is switched on and increases at a constant rate from zero to $B$ in one second. Assume the orbit radius remains constant. The magnitude of the induced electric field at the orbit at any instant during the change is: \\
-- [ ] **(A)** $BR/4$ \\
-- [x] **(B)** $BR/2$ \\
-- [ ] **(C)** $BR$ \\
-- [ ] **(D)** $2BR$ \\
---- \\
+M&=\\frac{N_2\\Phi_{21}}{I} \\
+&=\\frac{\\mu_0a^2}{2^{7/2}R} \\
+\\quad\\Rightarrow\\quad \\boxed{p&=7}.
+\end{aligned}
+$
+
+**Official paper:** [IIT-JEE 2012 Paper 1 · Q19 · page 11](https://jeeadv.ac.in/past_qps/2012_1.pdf#page=11). The paper prints the answer 7.
+</Quiz>
+
+### IIT-JEE 2012 · Paper 2 · Q16 · multiple correct
+
+<Quiz id="emi-adv-2012-p2-q16">
+An infinitely long current-carrying wire is kept along a diameter of a circular wire loop, in the plane of the loop, without touching it. Which statements are correct?
+
+- [x] **(A)** The induced emf in the loop is zero if the current is constant.
+- [ ] **(B)** The induced emf in the loop is finite if the current is constant.
+- [x] **(C)** The induced emf in the loop is zero if the current decreases at a steady rate.
+- [ ] **(D)** The induced emf in the loop is finite if the current decreases at a steady rate.
+
+---
+
+The magnetic field of the straight wire passes through one half of the loop in one normal direction and through the other half in the opposite direction. By symmetry the two flux contributions cancel exactly, so the net flux through the loop is zero for every value of the wire current. Its time derivative is therefore zero for both constant and steadily decreasing current.
+
+**Official paper:** [IIT-JEE 2012 Paper 2 · Q16 · page 10](https://jeeadv.ac.in/past_qps/2012_2.pdf#page=10). The paper prints answer A,C.
+</Quiz>
+
+### JEE Advanced 2013 · Paper 2 · Q9 · single correct
+
+<Quiz id="emi-adv-2013-p2-q9">
+A point charge $Q$ moves in a circular orbit of radius $R$ in the $xy$-plane with angular velocity $\\omega$. A uniform magnetic field along $+z$ is switched on and increases at a constant rate from zero to $B$ in one second. Assume the orbit radius remains constant. The magnitude of the induced electric field at the orbit at any instant during the change is:
+
+- [ ] **(A)** $BR/4$
+- [x] **(B)** $BR/2$
+- [ ] **(C)** $BR$
+- [ ] **(D)** $2BR$
+
+---
+
 By Faraday's law, the circulation of the induced electric field around the orbit is
-\end{aligned}
-$
-E(2\\pi R)=\\left|\\frac{d\\Phi_B}{dt}\\right|
-=\\pi R^2\\frac{B}{1\\,\\mathrm s}.
+
 $
 \begin{aligned}
-Therefore $E&=BR/2$. \\
-**Official paper:** [JEE Advanced 2013 Paper 2 · Q9 · page 8](https://jeeadv.ac.in/past_qps/2013_2.pdf#page&=8). The paper prints answer B. \\
-</Quiz> \\
-### JEE Advanced 2013 · Paper 2 · Q10 · single correct \\
-<Quiz id&="emi-adv-2013-p2-q10"> \\
-For the same orbiting charge and magnetic-field change described in Q9, the change in the magnetic dipole moment associated with the orbit at the end of the one-second interval is: \\
-- [ ] **(A)** $-\\gamma BQR^2$ \\
-- [x] **(B)** $-\\gamma\\dfrac{BQR^2}{2}$ \\
-- [ ] **(C)** $\\gamma\\dfrac{BQR^2}{2}$ \\
-- [ ] **(D)** $\\gamma BQR^2$ \\
---- \\
-From Q9, $E&=BR/2$. The induced electric field exerts a tangential force $QE$ on the charge, giving torque
+E(2\\pi R)&=\\left|\\frac{d\\Phi_B}{dt}\\right| \\
+&=\\pi R^2\\frac{B}{1\\,\\mathrm s}.
 \end{aligned}
+$
+
+Therefore $E=BR/2$.
+
+**Official paper:** [JEE Advanced 2013 Paper 2 · Q9 · page 8](https://jeeadv.ac.in/past_qps/2013_2.pdf#page=8). The paper prints answer B.
+</Quiz>
+
+### JEE Advanced 2013 · Paper 2 · Q10 · single correct
+
+<Quiz id="emi-adv-2013-p2-q10">
+For the same orbiting charge and magnetic-field change described in Q9, the change in the magnetic dipole moment associated with the orbit at the end of the one-second interval is:
+
+- [ ] **(A)** $-\\gamma BQR^2$
+- [x] **(B)** $-\\gamma\\dfrac{BQR^2}{2}$
+- [ ] **(C)** $\\gamma\\dfrac{BQR^2}{2}$
+- [ ] **(D)** $\\gamma BQR^2$
+
+---
+
+From Q9, $E=BR/2$. The induced electric field exerts a tangential force $QE$ on the charge, giving torque
+
 $
 \\tau=QER=\\frac{QBR^2}{2}.
 $
@@ -335,20 +427,27 @@ $
 The field increases along $+z$, so Lenz's law makes the change in angular momentum point along $-z$. Over one second,
 
 $
-\\Delta\\mu=\\gamma\\Delta L
-=-\\gamma\\tau(1\\,\\mathrm s)
-=-\\gamma\\frac{BQR^2}{2}.
-$
 \begin{aligned}
-**Official paper:** [JEE Advanced 2013 Paper 2 · Q10 · page 8](https://jeeadv.ac.in/past_qps/2013_2.pdf#page&=8). The paper prints answer B. \\
-</Quiz> \\
-### JEE Advanced 2016 · Paper 1 · Q18 · non-negative integer \\
-<Quiz id&="emi-adv-2016-p1-q18"> \\
-Two inductors $L_1&=1\\,\\mathrm{mH}$ (internal resistance $3\\,\\Omega$) and $L_2=2\\,\\mathrm{mH}$ (internal resistance $4\\,\\Omega$), and a resistor $R=12\\,\\Omega$ are connected in parallel across a $5\\,\\mathrm V$ battery. The circuit is switched on at $t=0$. Find the ratio of the maximum to the minimum current drawn from the battery. \\
-[[8]] \\
---- \\
-At $t&=0^+$ the inductors initially oppose any sudden increase of their currents, so only the $12\\,\\Omega$ branch draws current:
+\\Delta\\mu&=\\gamma\\Delta L \\
+&=-\\gamma\\tau(1\\,\\mathrm s) \\
+&=-\\gamma\\frac{BQR^2}{2}.
 \end{aligned}
+$
+
+**Official paper:** [JEE Advanced 2013 Paper 2 · Q10 · page 8](https://jeeadv.ac.in/past_qps/2013_2.pdf#page=8). The paper prints answer B.
+</Quiz>
+
+### JEE Advanced 2016 · Paper 1 · Q18 · non-negative integer
+
+<Quiz id="emi-adv-2016-p1-q18">
+Two inductors $L_1=1\\,\\mathrm{mH}$ (internal resistance $3\\,\\Omega$) and $L_2=2\\,\\mathrm{mH}$ (internal resistance $4\\,\\Omega$), and a resistor $R=12\\,\\Omega$ are connected in parallel across a $5\\,\\mathrm V$ battery. The circuit is switched on at $t=0$. Find the ratio of the maximum to the minimum current drawn from the battery.
+
+[[8]]
+
+---
+
+At $t=0^+$ the inductors initially oppose any sudden increase of their currents, so only the $12\\,\\Omega$ branch draws current:
+
 $
 I_{min}=\\frac{5}{12}\\,\\mathrm A.
 $
@@ -356,8 +455,10 @@ $
 At steady state the ideal inductors act as their internal resistances. The total current is
 
 $
-I_{max}=\\frac53+\\frac54+\\frac5{12}
-=\\frac{40}{12}\\,\\mathrm A.
+\begin{aligned}
+I_{max}&=\\frac53+\\frac54+\\frac5{12} \\
+&=\\frac{40}{12}\\,\\mathrm A.
+\end{aligned}
 $
 
 Hence
@@ -365,129 +466,179 @@ Hence
 $
 \\frac{I_{max}}{I_{min}}=\\frac{40/12}{5/12}=\\boxed8.
 $
-\begin{aligned}
-**Official paper:** [JEE Advanced 2016 Paper 1 · Q18 · page 13](https://jeeadv.ac.in/past_qps/2016_1.pdf#page&=13). The paper prints answer 8. \\
-</Quiz> \\
-### JEE Advanced 2017 · Paper 1 · Q5 · multiple correct \\
-<Quiz id&="emi-adv-2017-p1-q5"> \\
-A circular insulated copper wire loop is twisted to form two loops of area $A$ and $2A$. At the crossing the wires remain insulated from each other. The entire wire lies in the plane of the paper, with a uniform magnetic field $B$ directed into the paper. At $t&=0$, it starts rotating about the common diameter with angular velocity $\\omega$. Which statements are correct? \\
-<ThemeSvg svg&={twistedLoop} /> \\
-- [ ] **(A)** The induced emf is proportional to the sum of the two areas. \\
-- [x] **(B)** The amplitude of the maximum net emf is equal to the maximum emf amplitude of the smaller loop alone. \\
-- [ ] **(C)** The net induced emf is proportional to $\\cos\\omega t$. \\
-- [x] **(D)** The rate of change of flux is maximum when the plane of the loops is perpendicular to the plane of the paper. \\
---- \\
-The two lobes have opposite loop orientations because the wire is twisted into a figure-eight. Their flux contributions subtract, so the effective area magnitude is $2A-A&=A$, not their sum. The net flux varies as $BA\\cos\\omega t$, and the emf as $BA\\omega\\sin\\omega t$. Its amplitude equals that of the smaller loop alone, making B true and C false. The flux changes fastest when it passes through zero, when the loop plane is perpendicular to the paper; D is true. \\
-**Official paper:** [JEE Advanced 2017 Paper 1 · Q5 · page 4](https://jeeadv.ac.in/past_qps/2017_1.pdf#page&=4). The paper prints answer B,D. \\
-</Quiz> \\
-### JEE Advanced 2017 · Paper 2 · Q12 · multiple correct · third-party paper transcription \\
-<Quiz id&="emi-adv-2017-p2-q12"> \\
-A constant-voltage source $V$ is connected in series with a switch $S$ and resistance $R$. This combination feeds two ideal inductors $L_1$ and $L_2$ in parallel. There is no mutual inductance. The switch is initially open and is closed at $t&=0$. Which statements are correct? \\
-- [x] **(A)** After a long time, the current through $L_1$ is $\\dfrac VR\\dfrac{L_2}{L_1+L_2}$. \\
-- [x] **(B)** After a long time, the current through $L_2$ is $\\dfrac VR\\dfrac{L_1}{L_1+L_2}$. \\
-- [x] **(C)** The ratio of currents through $L_1$ and $L_2$ is fixed for all $t>0$. \\
-- [ ] **(D)** At $t&=0$, the current through $R$ is $V/R$. \\
---- \\
+
+**Official paper:** [JEE Advanced 2016 Paper 1 · Q18 · page 13](https://jeeadv.ac.in/past_qps/2016_1.pdf#page=13). The paper prints answer 8.
+</Quiz>
+
+### JEE Advanced 2017 · Paper 1 · Q5 · multiple correct
+
+<Quiz id="emi-adv-2017-p1-q5">
+A circular insulated copper wire loop is twisted to form two loops of area $A$ and $2A$. At the crossing the wires remain insulated from each other. The entire wire lies in the plane of the paper, with a uniform magnetic field $B$ directed into the paper. At $t=0$, it starts rotating about the common diameter with angular velocity $\\omega$. Which statements are correct?
+
+<ThemeSvg svg={twistedLoop} />
+
+- [ ] **(A)** The induced emf is proportional to the sum of the two areas.
+- [x] **(B)** The amplitude of the maximum net emf is equal to the maximum emf amplitude of the smaller loop alone.
+- [ ] **(C)** The net induced emf is proportional to $\\cos\\omega t$.
+- [x] **(D)** The rate of change of flux is maximum when the plane of the loops is perpendicular to the plane of the paper.
+
+---
+
+The two lobes have opposite loop orientations because the wire is twisted into a figure-eight. Their flux contributions subtract, so the effective area magnitude is $2A-A=A$, not their sum. The net flux varies as $BA\\cos\\omega t$, and the emf as $BA\\omega\\sin\\omega t$. Its amplitude equals that of the smaller loop alone, making B true and C false. The flux changes fastest when it passes through zero, when the loop plane is perpendicular to the paper; D is true.
+
+**Official paper:** [JEE Advanced 2017 Paper 1 · Q5 · page 4](https://jeeadv.ac.in/past_qps/2017_1.pdf#page=4). The paper prints answer B,D.
+</Quiz>
+
+### JEE Advanced 2017 · Paper 2 · Q12 · multiple correct · third-party paper transcription
+
+<Quiz id="emi-adv-2017-p2-q12">
+A constant-voltage source $V$ is connected in series with a switch $S$ and resistance $R$. This combination feeds two ideal inductors $L_1$ and $L_2$ in parallel. There is no mutual inductance. The switch is initially open and is closed at $t=0$. Which statements are correct?
+
+- [x] **(A)** After a long time, the current through $L_1$ is $\\dfrac VR\\dfrac{L_2}{L_1+L_2}$.
+- [x] **(B)** After a long time, the current through $L_2$ is $\\dfrac VR\\dfrac{L_1}{L_1+L_2}$.
+- [x] **(C)** The ratio of currents through $L_1$ and $L_2$ is fixed for all $t>0$.
+- [ ] **(D)** At $t=0$, the current through $R$ is $V/R$.
+
+---
+
 The two parallel inductors have the same voltage:
-\end{aligned}
+
 $
 L_1\\frac{di_1}{dt}=L_2\\frac{di_2}{dt}.
 $
-\begin{aligned}
-Both currents start from zero, so integration gives $L_1i_1&=L_2i_2$ and $i_1/i_2=L_2/L_1$ for all $t>0$ (C). In steady state their total current is $V/R$ and divides in this ratio, giving A and B. At $t=0^+$ neither ideal inductor allows an instantaneous current jump, so the current through $R$ is zero; D is false. \\
-**Source provenance:** this historical 2017 Paper 2 item is a third-party transcription, not independently checked against an official JEE paper scan. [Question transcription and solution](https://premierguru.in/jee-advanced/papers/2017-paper-2/question-12) · [paper copy, page 10](https://docs.aglasem.com/view/90109888-2eff-11eb-bc98-02f21f5619c4#page&=10). \\
-</Quiz> \\
-### JEE Advanced 2019 · Paper 1 · Q6 · multiple correct \\
-<Quiz id&="emi-adv-2019-p1-q6"> \\
-A conducting parabolic wire, initially $y&=x^2$ from $(0,0)$ to $(\\sqrt L,L)$, moves with velocity $\\vec V=V_0\\hat i$ in a non-uniform magnetic field
-\end{aligned}
+
+Both currents start from zero, so integration gives $L_1i_1=L_2i_2$ and $i_1/i_2=L_2/L_1$ for all $t>0$ (C). In steady state their total current is $V/R$ and divides in this ratio, giving A and B. At $t=0^+$ neither ideal inductor allows an instantaneous current jump, so the current through $R$ is zero; D is false.
+
+**Source provenance:** this historical 2017 Paper 2 item is a third-party transcription, not independently checked against an official JEE paper scan. [Question transcription and solution](https://premierguru.in/jee-advanced/papers/2017-paper-2/question-12) · [paper copy, page 10](https://docs.aglasem.com/view/90109888-2eff-11eb-bc98-02f21f5619c4#page=10).
+</Quiz>
+
+### JEE Advanced 2019 · Paper 1 · Q6 · multiple correct
+
+<Quiz id="emi-adv-2019-p1-q6">
+A conducting parabolic wire, initially $y=x^2$ from $(0,0)$ to $(\\sqrt L,L)$, moves with velocity $\\vec V=V_0\\hat i$ in a non-uniform magnetic field
+
 $
 \\vec B=B_0\\left(1+\\left(\\frac yL\\right)^\\beta\\right)\\hat k.
 $
+
+Here $V_0,B_0,L,\\beta$ are positive constants. Which statements about the magnitude of potential difference $|\\Delta\\phi|$ between the ends are correct?
+
+<ThemeSvg svg={parabola} />
+
+- [ ] **(A)** $|\\Delta\\phi|=\\dfrac12B_0V_0L$ for $\\beta=0$.
+- [x] **(B)** $|\\Delta\\phi|=\\dfrac43B_0V_0L$ for $\\beta=2$.
+- [x] **(C)** The emf is unchanged if the parabolic wire is replaced by a straight wire $y=x$ of length $\\sqrt2L$.
+- [x] **(D)** $|\\Delta\\phi|$ is proportional to the length of the wire projected on the $y$-axis.
+
+---
+
+For translation with $\\vec V=V_0\\hat i$ and field along $\\hat k$, the motional field $\\vec V\\times\\vec B$ is along $-\\hat j$. Thus the line integral depends only on the change in $y$:
+
+$
 \begin{aligned}
-Here $V_0,B_0,L,\\beta$ are positive constants. Which statements about the magnitude of potential difference $|\\Delta\\phi|$ between the ends are correct? \\
-<ThemeSvg svg&={parabola} /> \\
-- [ ] **(A)** $|\\Delta\\phi|&=\\dfrac12B_0V_0L$ for $\\beta=0$. \\
-- [x] **(B)** $|\\Delta\\phi|&=\\dfrac43B_0V_0L$ for $\\beta=2$. \\
-- [x] **(C)** The emf is unchanged if the parabolic wire is replaced by a straight wire $y&=x$ of length $\\sqrt2L$. \\
-- [x] **(D)** $|\\Delta\\phi|$ is proportional to the length of the wire projected on the $y$-axis. \\
---- \\
-For translation with $\\vec V&=V_0\\hat i$ and field along $\\hat k$, the motional field $\\vec V\\times\\vec B$ is along $-\\hat j$. Thus the line integral depends only on the change in $y$:
+|\\Delta\\phi| \\
+&=V_0\\int_0^L B_0\\left(1+\\left(\\frac yL\\right)^\\beta\\right)dy \\
+&=B_0V_0L\\left(1+\\frac1{\\beta+1}\\right).
 \end{aligned}
 $
-|\\Delta\\phi|
-=V_0\\int_0^L B_0\\left(1+\\left(\\frac yL\\right)^\\beta\\right)dy
-=B_0V_0L\\left(1+\\frac1{\\beta+1}\\right).
-$
-\begin{aligned}
-For $\\beta&=0$ the result is $2B_0V_0L$, so A is false. For $\\beta=2$ it is $4B_0V_0L/3$, so B is true. A straight wire with the same $y$-projection has the same line integral, so C and D are true. \\
-**Official paper:** [JEE Advanced 2019 Paper 1 · Q6 · page 5](https://jeeadv.ac.in/past_qps/2019_1_English.pdf#page&=5). Correct options independently derived from the paper statement. \\
-</Quiz> \\
-### JEE Advanced 2020 · Paper 1 · Q2 · single correct \\
-<Quiz id&="emi-adv-2020-p1-q2"> \\
-A light aluminium disc (a non-magnetic conductor) lies horizontally and can rotate freely about its axis. A strong bar magnet is held vertically above the disc, away from its axis. The magnet is revolved around the disc's axis. The disc will: \\
-- [ ] **(A)** Rotate opposite to the direction of the magnet's motion. \\
-- [x] **(B)** Rotate in the same direction as the magnet's motion. \\
-- [ ] **(C)** Not rotate and remain at unchanged temperature. \\
-- [ ] **(D)** Not rotate but slowly heat up. \\
---- \\
-The moving magnet changes the magnetic flux through regions of the conducting disc and induces eddy currents. By Lenz's law, the magnetic interaction opposes relative motion between the magnet and disc. The resulting torque drags the disc in the same direction as the magnet; some energy is also dissipated as heat. \\
-**Official paper:** [JEE Advanced 2020 Paper 1 · Q2 · page 2](https://jeeadv.ac.in/past_qps/2020_1_English.pdf#page&=2). Correct option B is independently cross-checked against multiple published solutions. \\
-</Quiz> \\
-### JEE Advanced 2021 · Paper 1 · Q15 · multiple correct \\
-<Quiz id&="emi-adv-2021-p1-q15"> \\
-A long straight wire carries current $I&=2\\,\\mathrm A$. A semicircular conducting rod slides at speed $v=3.0\\,\\mathrm{m\\,s^{-1}}$ on two parallel rails of negligible resistance, both parallel to the wire. The wire, rod and rails lie in the same plane. The two ends of the rod are $1\\,\\mathrm{cm}$ and $4\\,\\mathrm{cm}$ from the wire. A resistor $R=1.4\\,\\Omega$ and an initially uncharged capacitor $C_0=5.0\\,\\mu\\mathrm F$ are connected in series between the rails. Take $\\mu_0=4\\pi\\times10^{-7}$ SI and $\\ln2=0.7$. Which statements are correct? \\
-- [x] **(A)** Maximum current through $R$ is $1.2\\times10^{-6}\\,\\mathrm A$. \\
-- [ ] **(B)** Maximum current through $R$ is $3.8\\times10^{-6}\\,\\mathrm A$. \\
-- [x] **(C)** Maximum charge on $C_0$ is $8.4\\times10^{-12}\\,\\mathrm C$. \\
-- [ ] **(D)** Maximum charge on $C_0$ is $2.4\\times10^{-12}\\,\\mathrm C$. \\
---- \\
+
+For $\\beta=0$ the result is $2B_0V_0L$, so A is false. For $\\beta=2$ it is $4B_0V_0L/3$, so B is true. A straight wire with the same $y$-projection has the same line integral, so C and D are true.
+
+**Official paper:** [JEE Advanced 2019 Paper 1 · Q6 · page 5](https://jeeadv.ac.in/past_qps/2019_1_English.pdf#page=5). Correct options independently derived from the paper statement.
+</Quiz>
+
+### JEE Advanced 2020 · Paper 1 · Q2 · single correct
+
+<Quiz id="emi-adv-2020-p1-q2">
+A light aluminium disc (a non-magnetic conductor) lies horizontally and can rotate freely about its axis. A strong bar magnet is held vertically above the disc, away from its axis. The magnet is revolved around the disc's axis. The disc will:
+
+- [ ] **(A)** Rotate opposite to the direction of the magnet's motion.
+- [x] **(B)** Rotate in the same direction as the magnet's motion.
+- [ ] **(C)** Not rotate and remain at unchanged temperature.
+- [ ] **(D)** Not rotate but slowly heat up.
+
+---
+
+The moving magnet changes the magnetic flux through regions of the conducting disc and induces eddy currents. By Lenz's law, the magnetic interaction opposes relative motion between the magnet and disc. The resulting torque drags the disc in the same direction as the magnet; some energy is also dissipated as heat.
+
+**Official paper:** [JEE Advanced 2020 Paper 1 · Q2 · page 2](https://jeeadv.ac.in/past_qps/2020_1_English.pdf#page=2). Correct option B is independently cross-checked against multiple published solutions.
+</Quiz>
+
+### JEE Advanced 2021 · Paper 1 · Q15 · multiple correct
+
+<Quiz id="emi-adv-2021-p1-q15">
+A long straight wire carries current $I=2\\,\\mathrm A$. A semicircular conducting rod slides at speed $v=3.0\\,\\mathrm{m\\,s^{-1}}$ on two parallel rails of negligible resistance, both parallel to the wire. The wire, rod and rails lie in the same plane. The two ends of the rod are $1\\,\\mathrm{cm}$ and $4\\,\\mathrm{cm}$ from the wire. A resistor $R=1.4\\,\\Omega$ and an initially uncharged capacitor $C_0=5.0\\,\\mu\\mathrm F$ are connected in series between the rails. Take $\\mu_0=4\\pi\\times10^{-7}$ SI and $\\ln2=0.7$. Which statements are correct?
+
+- [x] **(A)** Maximum current through $R$ is $1.2\\times10^{-6}\\,\\mathrm A$.
+- [ ] **(B)** Maximum current through $R$ is $3.8\\times10^{-6}\\,\\mathrm A$.
+- [x] **(C)** Maximum charge on $C_0$ is $8.4\\times10^{-12}\\,\\mathrm C$.
+- [ ] **(D)** Maximum charge on $C_0$ is $2.4\\times10^{-12}\\,\\mathrm C$.
+
+---
+
 The motional emf along the curved rod equals the line integral along the straight segment joining its endpoints:
-\end{aligned}
+
 $
-\\mathcal E
-=\\int_{0.01}^{0.04}\\frac{\\mu_0Iv}{2\\pi r}dr
-=\\frac{\\mu_0Iv}{2\\pi}\\ln4.
+\begin{aligned}
+\\mathcal E \\
+&=\\int_{0.01}^{0.04}\\frac{\\mu_0Iv}{2\\pi r}dr \\
+&=\\frac{\\mu_0Iv}{2\\pi}\\ln4.
+\end{aligned}
 $
 
 Using $\\ln4=2\\ln2=1.4$ gives $\\mathcal E=1.68\\times10^{-6}\\,\\mathrm V$. Since the capacitor is initially uncharged, the maximum initial current is
 
 $
-I_{max}=\\frac{\\mathcal E}{R}
-=\\frac{1.68\\times10^{-6}}{1.4}
-=1.2\\times10^{-6}\\,\\mathrm A.
-$
 \begin{aligned}
-At steady state the capacitor charge is $Q_{max}&=C_0\\mathcal E=8.4\\times10^{-12}\\,\\mathrm C$. Thus A and C are correct. \\
-**Official paper:** [JEE Advanced 2021 Paper 1 · Q15 · page 8](https://jeeadv.ac.in/past_qps/2021_1_English.pdf#page&=8). Correct options independently derived from the official question data. \\
-</Quiz> \\
-### JEE Advanced 2021 · Paper 2 · Q13 · single correct \\
-<Quiz id&="emi-adv-2021-p2-q13"> \\
-A superconducting loop of radius $a$ is centred at the origin. A magnetic dipole of moment $m$ is brought along the loop axis from infinity to distance $r$ ($r\\gg a$), with its north pole facing the loop. The loop does not allow any change in total flux through itself; an induced current generates a compensating magnetic flux. The dipole's axial field magnitude is $\\mu_0m/(2\\pi r^3)$. The induced current in the loop is proportional to: \\
-- [x] **(A)** $m/r^3$ \\
-- [ ] **(B)** $m^2/r^2$ \\
-- [ ] **(C)** $m/r^2$ \\
-- [ ] **(D)** $m^2/r$ \\
---- \\
+I_{max}&=\\frac{\\mathcal E}{R} \\
+&=\\frac{1.68\\times10^{-6}}{1.4} \\
+&=1.2\\times10^{-6}\\,\\mathrm A.
+\end{aligned}
+$
+
+At steady state the capacitor charge is $Q_{max}=C_0\\mathcal E=8.4\\times10^{-12}\\,\\mathrm C$. Thus A and C are correct.
+
+**Official paper:** [JEE Advanced 2021 Paper 1 · Q15 · page 8](https://jeeadv.ac.in/past_qps/2021_1_English.pdf#page=8). Correct options independently derived from the official question data.
+</Quiz>
+
+### JEE Advanced 2021 · Paper 2 · Q13 · single correct
+
+<Quiz id="emi-adv-2021-p2-q13">
+A superconducting loop of radius $a$ is centred at the origin. A magnetic dipole of moment $m$ is brought along the loop axis from infinity to distance $r$ ($r\\gg a$), with its north pole facing the loop. The loop does not allow any change in total flux through itself; an induced current generates a compensating magnetic flux. The dipole's axial field magnitude is $\\mu_0m/(2\\pi r^3)$. The induced current in the loop is proportional to:
+
+- [x] **(A)** $m/r^3$
+- [ ] **(B)** $m^2/r^2$
+- [ ] **(C)** $m/r^2$
+- [ ] **(D)** $m^2/r$
+
+---
+
 For a superconducting loop, the change in total linked flux is zero. The dipole's field is approximately uniform over the small loop because $r\\gg a$, so its external flux is proportional to $m/r^3$. The loop's self-flux is $LI$. Flux conservation requires the induced self-flux to cancel the changing external flux:
-\end{aligned}
-$
-LI\\propto\\frac{m}{r^3}
-\\quad\\Rightarrow\\quad I\\propto\\frac{m}{r^3}.
+
 $
 \begin{aligned}
-**Official paper:** [JEE Advanced 2021 Paper 2 · Q13 · page 7](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page&=7). Answer A is independently cross-checked against the published solution. \\
-</Quiz> \\
-### JEE Advanced 2021 · Paper 2 · Q14 · single correct \\
-<Quiz id&="emi-adv-2021-p2-q14"> \\
-For the superconducting loop and approaching magnetic dipole described in Q13, the work done in bringing the dipole from infinity to distance $r$ is proportional to: \\
-- [ ] **(A)** $m/r^5$ \\
-- [ ] **(B)** $m^2/r^5$ \\
-- [x] **(C)** $m^2/r^6$ \\
-- [ ] **(D)** $m^2/r^7$ \\
---- \\
-From Q13, the induced loop current and hence the loop's magnetic dipole moment satisfy $m_{loop}\\propto m/r^3$. The repulsive force between two coaxial dipoles has the form $F\\propto m\\,m_{loop}/r^4$, so
+LI\\propto\\frac{m}{r^3} \\
+\\quad\\Rightarrow\\quad I\\propto\\frac{m}{r^3}.
 \end{aligned}
+$
+
+**Official paper:** [JEE Advanced 2021 Paper 2 · Q13 · page 7](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=7). Answer A is independently cross-checked against the published solution.
+</Quiz>
+
+### JEE Advanced 2021 · Paper 2 · Q14 · single correct
+
+<Quiz id="emi-adv-2021-p2-q14">
+For the superconducting loop and approaching magnetic dipole described in Q13, the work done in bringing the dipole from infinity to distance $r$ is proportional to:
+
+- [ ] **(A)** $m/r^5$
+- [ ] **(B)** $m^2/r^5$
+- [x] **(C)** $m^2/r^6$
+- [ ] **(D)** $m^2/r^7$
+
+---
+
+From Q13, the induced loop current and hence the loop's magnetic dipole moment satisfy $m_{loop}\\propto m/r^3$. The repulsive force between two coaxial dipoles has the form $F\\propto m\\,m_{loop}/r^4$, so
+
 $
 F\\propto\\frac{m^2}{r^7}.
 $
@@ -495,31 +646,42 @@ $
 Work against this force from infinity to $r$ is proportional to
 
 $
-W\\propto\\int_r^\\infty\\frac{m^2}{r'^7}dr'
-\\propto\\frac{m^2}{r^6}.
-$
 \begin{aligned}
-**Official paper:** [JEE Advanced 2021 Paper 2 · Q14 · page 7](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page&=7). Answer C is independently cross-checked against the published solution. \\
-</Quiz> \\
-### JEE Advanced 2022 · Paper 1 · Q7 · non-negative integer \\
-<Quiz id&="emi-adv-2022-p1-q7"> \\
-An LC circuit has $L&=0.1\\,\\mathrm H$ and $C=10^{-3}\\,\\mathrm F$. Its area is $1\\,\\mathrm{m^2}$ and it lies in a magnetic field perpendicular to its plane. From $t=0$, the field increases linearly as $B=B_0+\\beta t$, where $\\beta=0.04\\,\\mathrm{T\\,s^{-1}}$. Find the maximum current in the circuit in mA. \\
-[[4]] \\
---- \\
-The changing field induces a constant emf:
+W\\propto\\int_r^\\infty\\frac{m^2}{r'^7}dr' \\
+\\propto\\frac{m^2}{r^6}.
 \end{aligned}
 $
-\\mathcal E=A\\frac{dB}{dt}=A\\beta
-=(1)(0.04)=0.04\\,\\mathrm V.
+
+**Official paper:** [JEE Advanced 2021 Paper 2 · Q14 · page 7](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=7). Answer C is independently cross-checked against the published solution.
+</Quiz>
+
+### JEE Advanced 2022 · Paper 1 · Q7 · non-negative integer
+
+<Quiz id="emi-adv-2022-p1-q7">
+An LC circuit has $L=0.1\\,\\mathrm H$ and $C=10^{-3}\\,\\mathrm F$. Its area is $1\\,\\mathrm{m^2}$ and it lies in a magnetic field perpendicular to its plane. From $t=0$, the field increases linearly as $B=B_0+\\beta t$, where $\\beta=0.04\\,\\mathrm{T\\,s^{-1}}$. Find the maximum current in the circuit in mA.
+
+[[4]]
+
+---
+
+The changing field induces a constant emf:
+
+$
+\begin{aligned}
+\\mathcal E&=A\\frac{dB}{dt}=A\\beta \\
+&=(1)(0.04)=0.04\\,\\mathrm V.
+\end{aligned}
 $
 
 The initially uncharged capacitor and inductor form an LC oscillator about the equilibrium charge $q= C\\mathcal E$. The maximum current is
 
 $
-I_{max}=C\\mathcal E\\omega
-=\\frac{C\\mathcal E}{\\sqrt{LC}}
-=\\frac{10^{-3}(0.04)}{\\sqrt{0.1\\times10^{-3}}}
-=4\\times10^{-3}\\,\\mathrm A.
+\begin{aligned}
+I_{max}&=C\\mathcal E\\omega \\
+&=\\frac{C\\mathcal E}{\\sqrt{LC}} \\
+&=\\frac{10^{-3}(0.04)}{\\sqrt{0.1\\times10^{-3}}} \\
+&=4\\times10^{-3}\\,\\mathrm A.
+\end{aligned}
 $
 
 Therefore $\\boxed{I_{max}=4\\,\\mathrm{mA}}$.
