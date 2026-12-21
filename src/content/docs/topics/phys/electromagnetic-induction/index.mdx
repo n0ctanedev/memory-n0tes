@@ -1,0 +1,343 @@
+---
+title: "Electromagnetic Induction"
+description: "Magnetic flux, Faraday's laws, Lenz's law, motional emf, self-induction and mutual induction — CHSE Class XII."
+topic: phys
+tags:
+  - Physics
+  - Electromagnetic Induction
+  - Magnetic Flux
+  - Faraday's Law
+  - Lenz's Law
+  - Induced EMF
+  - Motional EMF
+  - Fleming's Right-Hand Rule
+  - Self-Induction
+  - Self-Inductance
+  - Mutual Induction
+  - Mutual Inductance
+  - Solenoid Inductance
+  - Eddy Currents
+  - CHSE Odisha
+  - JEE Main
+  - JEE Advanced
+  - NEET
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import fluxAngle from './assets/flux-angle.svg?raw';
+import lenzMagnet from './assets/lenz-magnet.svg?raw';
+import motionalEmf from './assets/motional-emf.svg?raw';
+import mutualInductance from './assets/mutual-inductance.svg?raw';
+
+# Electromagnetic Induction
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="phys-electromagnetic-induction">
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/EgqT-aTM-eQ" title="Electromagnetic Induction Class 12 One Shot — PW UP Board, Kishan Sir" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      PW UP Board 11th & 12th · Kishan Sir · Published: 25 August 2026
+    </TabItem>
+  </Tabs>
+</div>
+
+<Callout tone="note" title="Syllabus checkpoint">
+  **CHSE Odisha · Class XII Physics · Chapter 6: Electromagnetic Induction.** The prescribed core names Faraday's laws, induced emf and current, Lenz's law, self-induction and mutual induction. The chapter belongs to the combined CHSE group III–IV allocation of 17 marks shared with Moving Charges and Magnetism, Magnetism and Matter, and Alternating Current. CHSE does not publish a guaranteed individual chapter-wise mark split.
+</Callout>
+
+**Use this chapter with:** [Moving Charges and Magnetism](/topics/phys/moving-charges-and-magnetism/) for magnetic fields and forces, and [Alternating Current](/topics/phys/alternating-current/) for AC applications of inductors.
+
+## 1. What electromagnetic induction means
+
+**Electromagnetic induction** is the production of an emf in a circuit when the magnetic flux linked with it changes. If the circuit is closed, the induced emf drives an induced current. If it is open, an emf can still exist, but there is no sustained circuit current.
+
+The change can be produced by changing the magnetic field, changing the area of the loop, changing the angle between the field and the area vector, or moving/rotating the conductor relative to the field.
+
+## 2. Magnetic flux
+
+Magnetic flux through a surface measures how much magnetic field passes through it.
+
+For a flat surface of area $A$ in a uniform field $B$,
+
+$
+\Phi_B=\vec B\cdot\vec A=BA\cos\theta
+$
+
+Here $\vec A=A\hat n$ is the area vector normal to the surface. The angle $\theta$ is between $\vec B$ and the **normal**, not between the field and the plane.
+
+<ThemeSvg svg={fluxAngle} />
+
+- Maximum positive flux: $\theta=0^\circ$, so $\Phi_B=BA$.
+- Zero flux: $\theta=90^\circ$; the field is parallel to the plane.
+- Maximum negative flux: $\theta=180^\circ$, so $\Phi_B=-BA$.
+
+For a non-uniform field or a curved surface, use the surface integral:
+
+$
+\Phi_B=\int_S\vec B\cdot d\vec A
+$
+
+For an $N$-turn coil with the same flux through every turn, the **flux linkage** is $N\Phi_B$. SI unit of magnetic flux: weber (Wb), where $1\,\mathrm{Wb}=1\,\mathrm{T\,m^2}$.
+
+## 3. Faraday's laws of electromagnetic induction
+
+**First law:** an emf is induced in a circuit whenever the magnetic flux linked with it changes. The emf is present only while the flux is changing.
+
+**Second law:** the magnitude of induced emf equals the rate of change of flux linkage.
+
+$
+\boxed{\mathcal E=-N\frac{d\Phi_B}{dt}}
+$
+
+For a finite interval, the average induced emf is
+
+$
+\mathcal E_{avg}=-N\frac{\Delta\Phi_B}{\Delta t}
+$
+
+The minus sign represents Lenz's law. If the induced circuit has total resistance $R$ and is closed,
+
+$
+I_{ind}=\frac{\mathcal E}{R}
+$
+
+**Important distinction:** flux is not emf. A large but constant flux produces no induced emf. A smaller flux changing rapidly can produce a large emf.
+
+### Common ways to change flux
+
+| What changes? | Example | Why flux changes |
+|---|---|---|
+| $B$ | Field through a stationary coil increases | Field magnitude changes |
+| $A$ | Loop expands in a uniform field | Area exposed to the field changes |
+| $\theta$ | Coil rotates in a field | Component normal to the surface changes |
+| Position | Loop enters or leaves a field region | Area of the loop inside the field changes |
+
+A spatially non-uniform but **steady** field does not by itself induce emf in a stationary loop. What matters is change of the flux linked with the circuit.
+
+## 4. Lenz's law — direction of induced current
+
+**Lenz's law:** the induced current flows in such a direction that the magnetic field produced by it opposes the **change in magnetic flux** that produces it.
+
+<ThemeSvg svg={lenzMagnet} />
+
+Use this sequence:
+
+1. Decide the direction of the external magnetic field through the loop.
+2. Decide whether that flux is increasing or decreasing.
+3. The induced field opposes that change: it points opposite to an increasing flux, but along the original field when that field is decreasing.
+4. Use the right-hand grip rule to infer the induced current direction.
+
+**Do not say that induced field always opposes the external field.** It opposes the change. When the external flux decreases, the induced field tries to maintain it and can point in the same direction as the external field.
+
+**Energy check:** if the induced current aided the change that created it, the system would reinforce itself without external work. Lenz's law is consistent with conservation of energy: an external agent must do work against the magnetic opposition when changing the flux.
+
+### Magnet and coil
+
+- North pole approaching a coil: the near coil face becomes north to repel the approaching pole.
+- North pole moving away: the near coil face becomes south to attract the receding pole.
+- Reverse the pole and reverse these directions.
+
+Fleming's right-hand rule is a useful generator-direction mnemonic for a moving conductor. Lenz's law is the fundamental test for the induced-current direction in a closed circuit.
+
+## 5. Motional emf
+
+A conductor moving through a magnetic field can develop a potential difference because magnetic force separates charges inside it. For a straight rod of length $l$ moving with speed $v$ in a uniform field $B$,
+
+$
+\mathcal E=Blv
+$
+
+This form applies when the rod, its velocity and the magnetic field are mutually perpendicular. More generally, resolve the geometry or use the flux-change method; do not apply $Blv$ blindly.
+
+<ThemeSvg svg={motionalEmf} />
+
+In the figure, $\vec B$ is into the page and the rod moves right. For positive charges, $q(\vec v\times\vec B)$ acts upward, so the upper end becomes positive. The induced current in the complete loop is counter-clockwise and produces a field out of the page, opposing the increasing into-page flux.
+
+For the general rigid conductor moving in a magnetic field, the motional emf along the conductor is obtained from
+
+$
+\mathcal E=\int(\vec v\times\vec B)\cdot d\vec l
+$
+
+### Rod on rails: current and force
+
+For a rod of resistance negligible compared with the total circuit resistance $R$,
+
+$
+I=\frac{Blv}{R}
+$
+
+The magnetic force on the rod has magnitude $F=BIl$ and opposes the motion that produces the emf. Therefore an external agent must supply mechanical power:
+
+$
+P_{mech}=Fv=\mathcal E I=I^2R
+$
+
+This equality is an energy-conservation check for the idealised circuit. It also explains why the rod slows if it is not pulled by an external force.
+
+## 6. Self-induction and self-inductance
+
+**Self-induction** is the phenomenon in which a change of current in a coil changes its own magnetic flux and induces an emf in that same coil. The induced emf is a **back emf**: it opposes the change in current.
+
+For a linear magnetic medium and fixed geometry, flux linkage is proportional to current:
+
+$
+N\Phi_B=LI
+$
+
+$L$ is the **self-inductance** of the coil. Hence,
+
+$
+\boxed{\mathcal E_L=-L\frac{dI}{dt}}
+$
+
+- If current increases, the induced emf opposes the increase.
+- If current decreases, the induced emf acts to maintain the current.
+- A constant current produces no self-induced emf after the transient has ended.
+
+**SI unit:** henry (H). A coil has self-inductance $1\,\mathrm H$ when a current changing at $1\,\mathrm{A\,s^{-1}}$ induces an emf of magnitude $1\,\mathrm V$.
+
+### Self-inductance of a long solenoid
+
+For a long solenoid of length $\ell$, cross-sectional area $A$, total turns $N$, and a linear core permeability $\mu$,
+
+$
+\boxed{L=\frac{\mu N^2A}{\ell}}
+$
+
+The result assumes a long, tightly wound solenoid, approximately uniform internal field, negligible end effects and negligible leakage flux. In air/vacuum, $\mu=\mu_0$.
+
+**Dependence:** $L$ increases with permeability, the square of turns and cross-sectional area; it decreases with solenoid length. It is a property of the coil and its magnetic environment, not of the instantaneous current in the linear regime.
+
+## 7. Mutual induction and mutual inductance
+
+**Mutual induction** occurs when a changing current in one circuit changes the magnetic flux linked with a nearby second circuit, inducing an emf in the second circuit.
+
+If current $I_1$ in coil 1 creates flux $\Phi_{21}$ through each turn of coil 2,
+
+$
+N_2\Phi_{21}=MI_1
+$
+
+Therefore,
+
+$
+\boxed{\mathcal E_2=-M\frac{dI_1}{dt}}
+$
+
+$M$ is the **mutual inductance**. For two fixed, linear, reciprocal coils, $M_{12}=M_{21}$. Its SI unit is henry.
+
+<ThemeSvg svg={mutualInductance} />
+
+For two long coaxial solenoids with a common field region of cross-sectional area $A_c$ and length $\ell$,
+
+$
+\boxed{M=\frac{\mu N_1N_2A_c}{\ell}}
+$
+
+This is an idealised expression: the coils are sufficiently long, coaxial, and the shared field is nearly uniform; leakage and end effects are neglected.
+
+### Concentric circular loops — useful geometry
+
+For a small circular loop of radius $a$ concentric and coplanar with a much larger loop of radius $b$ ($b\gg a$), the field produced by current $I$ in the large loop is approximately uniform over the small loop:
+
+$
+B\approx\frac{\mu_0 I}{2b}
+$
+
+Thus,
+
+$
+M=\frac{\mu_0\pi a^2}{2b}
+$
+
+This approximation depends on the large-loop field being nearly uniform over the small loop. It is not a universal formula for two arbitrary coils.
+
+## 8. Self-induction vs mutual induction
+
+| Self-induction | Mutual induction |
+|---|---|
+| Changing current in a coil changes its own linked flux | Changing current in one coil changes flux linked with another |
+| Induced emf is in the same coil | Induced emf is in the second coil |
+| $\mathcal E=-L\,dI/dt$ | $\mathcal E_2=-M\,dI_1/dt$ |
+| Depends on one coil's geometry and medium | Depends on geometry, separation, orientation and shared magnetic path of both coils |
+
+## 9. Worked examples
+
+### Example 1 — Average induced emf
+
+A 200-turn coil has flux per turn fall uniformly from $5.0\times10^{-4}\,\mathrm{Wb}$ to $1.0\times10^{-4}\,\mathrm{Wb}$ in $0.020\,\mathrm s$. Find the magnitude of average induced emf.
+
+$
+|\mathcal E|=N\frac{|\Delta\Phi|}{\Delta t}
+=200\frac{4.0\times10^{-4}}{0.020}=4.0\,\mathrm V
+$
+
+**Answer:** $4.0\,\mathrm V$. The sign requires a specified positive normal; the magnitude does not.
+
+### Example 2 — Lenz's law
+
+A north pole approaches a conducting loop along its axis. What pole is induced on the loop's near face?
+
+The north pole's approach increases flux through the loop. The loop creates a field opposing that increase; its near face becomes north and repels the approaching magnet.
+
+### Example 3 — Motional emf
+
+A rod of length $0.40\,\mathrm m$ moves at $3.0\,\mathrm{m\,s^{-1}}$ perpendicular to a uniform $0.50\,\mathrm T$ field. Find the induced emf.
+
+$
+\mathcal E=Blv=0.50(0.40)(3.0)=0.60\,\mathrm V
+$
+
+**Answer:** $0.60\,\mathrm V$.
+
+### Example 4 — Inductance from back emf
+
+The current in a coil decreases uniformly from $4.0\,\mathrm A$ to zero in $0.020\,\mathrm s$. The induced emf magnitude is $6.0\,\mathrm V$. Find $L$.
+
+$
+L=\frac{|\mathcal E|}{|dI/dt|}
+=\frac{6.0}{4.0/0.020}=0.030\,\mathrm H
+$
+
+**Answer:** $30\,\mathrm{mH}$.
+
+### Example 5 — Mutual induction
+
+A coil has mutual inductance $0.25\,\mathrm H$ with a second coil. Current in the first coil changes uniformly at $8.0\,\mathrm{A\,s^{-1}}$. Find the magnitude of emf induced in the second.
+
+$
+|\mathcal E_2|=M\left|\frac{dI_1}{dt}\right|=0.25(8.0)=2.0\,\mathrm V
+$
+
+**Answer:** $2.0\,\mathrm V$.
+
+## 10. Common errors to avoid
+
+- Measuring $\theta$ from the plane instead of the surface normal in $BA\cos\theta$.
+- Forgetting $N$ for an $N$-turn coil, or multiplying by $N$ twice after already using flux linkage.
+- Treating the negative sign in Faraday's law as a negative magnitude; it encodes direction.
+- Saying Lenz's law opposes the external field rather than the change in flux.
+- Claiming induced current exists in an open circuit. The emf may exist; current needs a closed path.
+- Using $Blv$ without checking the perpendicular geometry.
+- Confusing $L$ with $M$: self-inductance links current and flux in the same coil; mutual inductance links two coils.
+- Treating inductance as dependent on current for a linear coil with fixed geometry.
+
+## 11. Quick revision
+
+- Flux: $\Phi_B=BA\cos\theta$; $\theta$ is from the normal.
+- Faraday: $\mathcal E=-N\,d\Phi_B/dt$.
+- Lenz: induced field opposes the change in linked flux.
+- Closed circuit: $I=\mathcal E/R$.
+- Straight moving rod, perpendicular geometry: $\mathcal E=Blv$.
+- Self-induction: $\mathcal E_L=-L\,dI/dt$; long-solenoid $L=\mu N^2A/\ell$.
+- Mutual induction: $\mathcal E_2=-M\,dI_1/dt$.
+
+<Callout tone="warning" title="Outside CHSE Odisha Board scope — entrance extension">
+  **Eddy currents** are circulating currents induced in bulk conductors by changing magnetic flux. They can cause heating and magnetic braking; they are reduced in transformer cores by laminating the core. This topic is named in JEE Main 2027 and NEET UG 2026, but is not included in the CHSE chapter description reviewed here.
+
+  The energy stored in a linear inductor, $U=\frac12LI^2$, and magnetic energy density, $u=\frac{B^2}{2\mu}$, are useful further-study relations. They are not separately listed as CHSE Chapter 6 outcomes. Detailed RL/LC/LCR circuit behaviour belongs with the separate Alternating Current chapter; the JEE Advanced 2026 syllabus includes some of these circuit applications.
+</Callout>
