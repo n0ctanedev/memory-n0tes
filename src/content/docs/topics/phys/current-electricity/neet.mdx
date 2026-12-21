@@ -11,6 +11,7 @@ import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import neet2026CircuitsSvg from './assets/neet-2026-temperature-circuits.svg?raw';
 import neet2023TwoCellSvg from './assets/neet-2023-two-cell-loop.svg?raw';
 import neet2023BridgeSvg from './assets/neet-2023-wheatstone-ratio-arms.svg?raw';
+import neet2023NullBridgeSvg from './assets/neet-2023-null-bridge.svg?raw';
 
 # Current Electricity — NEET
 
@@ -114,10 +115,11 @@ A single closed loop contains a $2\,\Omega$ resistor, a $10\,\mathrm V$ cell, a 
 
 **Working:** The cells oppose. Net emf is $10-5=5\,\mathrm V$. Total loop resistance is $2+1+7=10\,\Omega$. Thus $I=5/10=0.5\,\mathrm A$, flowing in the direction of the stronger cell's emf, A to B through the upper branch.
 
-**Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q2. Turron records the NTA final-key answer (option 1); the diagram is described in words above. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q2. Turron records the NTA final-key answer (option 1); the circuit is faithfully redrawn above from the source figure description. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2023-q03" title="NEET 2023 · Q3">
+<ThemeSvg svg={neet2023NullBridgeSvg} />
 In a null-deflection bridge circuit, the left branch has a $10\,\mathrm V$ cell, the right branch has a $2\,\mathrm V$ cell, and a $400\,\Omega$ resistor is in the upper connecting arm. The unknown resistance $R$ is in the other arm. Both cell positive terminals are at the upper side. Find $R$ when the galvanometer shows no deflection.
 
 - [ ] $50\,\Omega$
@@ -125,7 +127,7 @@ In a null-deflection bridge circuit, the left branch has a $10\,\mathrm V$ cell,
 - [ ] $400\,\Omega$
 - [ ] $200\,\Omega$
 
-**Working:** At null, the galvanometer terminals have equal potential. The voltage difference between the source nodes is $10-2=8\,\mathrm V$, so the current through the $400\,\Omega$ arm is $8/400=0.02\,\mathrm A$. The $2\,\mathrm V$ source sets the potential across the unknown arm; hence $R=2/0.02=100\,\Omega$.
+**Working:** At null, the galvanometer terminals have equal potential. The voltage difference between the source nodes is $10-2=8\,\mathrm V$, so the current through the $400\,\Omega$ arm is $8/400=0.02\,\mathrm A$. The galvanometer has zero current, so the junction after the $400\,\Omega$ resistor is at the positive-terminal potential of the $2\,\mathrm V$ cell. The $400\,\Omega$ resistor therefore carries $(10-2)/400=0.02\,\mathrm A$. The unknown resistor has $2\,\mathrm V$ across it, giving $R=2/0.02=100\,\Omega$.
 
 **Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q3. Turron records the NTA final-key answer (option 2); the source figure topology and values are described above. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
