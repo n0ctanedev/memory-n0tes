@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340" role="img" aria-labelledby="title desc">
-<title id="title">JEE Advanced 2024 Paper 2 Question 7 charged particle in a magnetic field</title>
-<desc id="desc">A singly ionized positive particle enters a uniform magnetic-field region and follows a circular arc before reaching a detector. The region width and horizontal detector displacement are labelled.</desc>
-<rect width="620" height="340" fill="#ffffff"/>
-<rect x="155" y="42" width="300" height="245" fill="#f4f8fb" stroke="#1f2937" stroke-width="2"/>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="250" y="28">Uniform B₀ = 0.1 k</text><text x="85" y="65">Entry</text><text x="475" y="65">Detector</text><text x="300" y="316">Field-region width w</text><text x="464" y="185">x = 2r</text><text x="120" y="170">+q</text><text x="120" y="194">v</text></g>
-<g stroke="#1f2937" stroke-width="1.5"><path d="M150 177h55m-9-7 9 7-9 7"/></g>
-<g stroke="#0f766e" stroke-width="3" fill="none"><path d="M205 177 A125 125 0 0 1 455 177"/></g>
-<g stroke="#1f2937" stroke-width="1.5" fill="none"><path d="M330 177V52M324 64l6-12 6 12"/><path d="M330 177H455M445 171l10 6-10 6"/></g>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="15"><text x="337" y="104">r</text><text x="463" y="178">x</text><text x="315" y="300">schematic, not to scale</text></g>
-<g stroke="#1f2937" stroke-width="1.4"><g transform="translate(225 95)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(285 95)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(345 95)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(405 95)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(225 245)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(285 245)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(345 245)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g><g transform="translate(405 245)"><path d="M-7 -7L7 7M7 -7L-7 7"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2024 Paper 2 Question 7: ion in a magnetic-field region</title>
+<desc id="desc">A positive ion enters a rectangular magnetic-field region horizontally from the left. The field points out of the page, so the path bends down, returns to the left boundary and reaches a vertical detector plate to the left of the region. The field region has width w; x is the downward displacement.</desc>
+<rect width="620" height="360" fill="#ffffff"/>
+<rect x="280" y="48" width="250" height="255" fill="#f4f8fb" stroke="#1f2937" stroke-width="2"/>
+<rect x="215" y="95" width="12" height="210" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<path d="M280 95A110 110 0 0 1 280 315" fill="none" stroke="#0f766e" stroke-width="3"/>
+<g stroke="#1f2937" stroke-width="2" fill="none"><path d="M135 95H275m-9-7 9 7-9 7"/><path d="M280 38H530m-9-7 9 7-9 7"/><path d="M230 95V315"/></g>
+<g fill="#1f2937" font-family="Arial,sans-serif" font-size="17"><text x="115" y="78">Ion, +q</text><text x="115" y="120">v</text><text x="325" y="30">width w</text><text x="330" y="68">B₀ = 0.1 k (out of page)</text><text x="180" y="200" transform="rotate(-90 180 200)">Detector</text><text x="238" y="85">x₀</text><text x="238" y="208">x</text><text x="238" y="300">x₁</text><text x="292" y="210">r</text><text x="420" y="335">schematic, not to scale</text></g>
+<g stroke="#1f2937" stroke-width="1.5" fill="none"><path d="M400 95V205m-6-10 6 10 6-10"/></g>
+<g stroke="#1f2937" stroke-width="1.5" fill="none"><g transform="translate(335 130)"><circle r="10" fill="none"/><circle r="2.7" fill="#1f2937"/></g><g transform="translate(400 130)"><circle r="10" fill="none"/><circle r="2.7" fill="#1f2937"/></g><g transform="translate(465 130)"><circle r="10" fill="none"/><circle r="2.7" fill="#1f2937"/></g><g transform="translate(335 245)"><circle r="10" fill="none"/><circle r="2.7" fill="#1f2937"/></g><g transform="translate(400 245)"><circle r="10" fill="none"/><circle r="2.7" fill="#1f2937"/></g><g transform="translate(465 245)"><circle r="10" fill="none"/><circle r="2.7" fill="#1f2937"/></g></g>
 </svg>
