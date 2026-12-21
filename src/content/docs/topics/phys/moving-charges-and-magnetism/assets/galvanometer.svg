@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+<title id="title">Moving-coil galvanometer schematic</title><desc id="desc">A rectangular coil between concave pole pieces around a soft iron core is suspended by a spring and connected to a pointer scale.</desc>
+<rect width="720" height="360" fill="#FFFFFF"/>
+<g stroke="#172033" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90 95Q65 175 90 255h70V95z" fill="#DCE8F5"/><path d="M410 95Q435 175 410 255h-70V95z" fill="#F5DADA"/>
+<rect x="210" y="130" width="150" height="95" rx="6" fill="#F5E5B8" stroke="#A67C22" stroke-width="5"/>
+<rect x="270" y="90" width="30" height="175" rx="12" fill="#B8B8B8" stroke="#555"/>
+<path d="M285 90V45m-10 0h20m-10 0v-15" stroke="#1265A8" stroke-width="4"/>
+<path d="M285 265v35l-14 15 14 15 14-15-14-15" stroke="#1265A8"/>
+<path d="M285 45L510 45" stroke="#172033"/>
+<path d="M510 45l80 25m-80-25l80-25" stroke="#172033"/>
+<path d="M590 45v-35m-10 0h20" stroke="#172033"/>
+<path d="M210 130L160 95m150 130l50 35" stroke="#C43D3D"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#172033" font-size="18">
+<text x="22" y="75">N pole</text><text x="410" y="75">S pole</text><text x="220" y="185">Moving coil</text><text x="305" y="112">Soft-iron core</text><text x="395" y="295">Restoring spring</text><text x="520" y="95">Pointer</text><text x="525" y="130">Scale</text><text x="22" y="340" font-size="14">Simplified schematic; radial field keeps magnetic torque proportional to current.</text>
+</g></svg>
