@@ -45,8 +45,8 @@ topic: phys
 
 ### General MCQ — 18 / 25 target
 
-- Eighteen progressive concept questions in native Starlight Quiz blocks, based on the official CHSE question-bank P5 concepts, the Odisha Government workbook chapter questions and NCERT cross-checking.
-- These are chapter-concept practice questions, not dated annual examination PYQs. The answer and explanation are included after every quiz item.
+- Eighteen progressive concept questions in native Starlight Quiz blocks. Direct workbook MCQ source locators represented include Chapter Five A-I Q9 (magnetic-moment unit), Q10 (moment dimensions), Q12 (bar-magnet moment), Q13 (Curie point), Q14 (permeability unit), Q16 (diamagnet motion), Q17 (semicircular bending), Q21 (coil moment) and Q22 (field-line properties). The official CHSE question-bank P5 set supplies the diamagnetic repulsion/susceptibility, paramagnetic permeability, demagnetisation and temperature-response concepts. NCERT Chapter 5 is used for cross-checking.
+- The items are concept-preserving practice rephrasings, not dated annual examination PYQs. No item is represented as an authenticated past-paper stem. The answer and explanation are included after every quiz item.
 - **Shortfall: 7.** No easy count-fillers have been added.
 
 ### JEE Main — 12 / 20 target
