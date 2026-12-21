@@ -1,0 +1,68 @@
+---
+title: "Current Electricity — Resources"
+description: "Official syllabus, textbook, question-bank, past-paper provenance and revision-video sources for Current Electricity."
+sidebar:
+  label: "Resources"
+  order: 10
+---
+
+# Current Electricity — Resources
+
+**Research audit date:** 21 December 2026. Sources below are separated by authority and use. An official syllabus defines scope; a question bank or third-party paper archive is not automatically an authenticated annual examination paper.
+
+## Syllabus and examination scope
+
+| Source | Use in this chapter |
+|---|---|
+| [CHSE Odisha — Physics syllabus (2023)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf) | Primary authority for the CHSE P3 topic list and group weightage. Current Electricity is included in the combined 16-mark group with P1 and P2; CHSE does not publish a separate chapter mark allocation. |
+| [NTA — JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) | Current entrance boundary for JEE Main Unit 12. Includes metre bridge. |
+| [NMC — NEET UG 2026 syllabus (official PDF)](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) | Latest published NEET syllabus used at the audit date, Unit 12. NEET UG 2027 syllabus was not yet available in the official syllabus register at this audit. |
+| [JEE Advanced — official information / syllabus page](https://jeeadv.ac.in/information_brochure.html) | The page marked the 2027 brochure/syllabus “Coming soon” on 21 December 2026. Therefore this chapter does not claim a JEE Advanced 2027 mapping or publish a current Advanced bank. [2026 syllabus PDF (historical reference only)](https://jeeadv.ac.in/documents/p2_english.pdf) |
+
+## Prescribed textbook and concept references
+
+- [NCERT Class XII Physics, Chapter 3 — Current Electricity (official PDF)](https://www.ncert.nic.in/textbook/pdf/leph103.pdf). Primary concept reference for definitions, drift model, Ohm's law, resistivity, power, cells, Kirchhoff rules and Wheatstone bridge.
+- [NCERT Exemplar Problems — official portal](https://www.ncert.nic.in/exemplar-problems.php?ln=en). Physics Unit 3 includes Current Electricity; used for concept-level objective practice. [Class XII Physics Exemplar PDF mirror](https://avanti.in/wp-content/uploads/2018/02/Exemplar-Problems-Physics-Class-12.pdf). The PDF is hosted by Avanti rather than the NCERT domain; NCERT's portal remains the bibliographic authority.
+
+## CHSE Odisha written practice sources
+
+- [CHSE Odisha — Physics Question Bank (official PDF)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf), Current Electricity section, printed pp.29–30. Used for the chapter's source-located definition prompts and numerical practice. This is an official question bank, **not** a set of authenticated annual board-paper PYQs.
+- [SCSTRTI, Government of Odisha — Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf), Chapter 3 “Current Electricity”, printed pp.20–36. Used for the source-located MCQs, fill-ins, short responses, resistor/cell questions and worked bridge exercises. It is a Government workbook/question bank, **not** an authenticated annual CHSE examination paper.
+
+The 30 written-response items in boards-questions.md are CHSE-aligned practice based on these books and NCERT. Their 2-, 3- and 5-mark formats guide answer depth; they are not represented as historical Board questions, and the suggested practice marks do not imply an official question-wise marking scheme.
+
+## JEE Main paper-question archives
+
+- [Accelerate Physics — Current Electricity JEE Main PYQs](https://acceleratephysics.in/current-electricity-jee-main-physics-pyq/). Used for shift-indexed 2026 questions and several answer-key records. The archive distinguishes April 2026 transcriptions linked to NTA final-key answers from January 2026 public reconstructions. It is a third-party transcript/archive, not the NTA question-paper host.
+- [PrepWiser — JEE Main Current Electricity PYQs](https://prepwiser.in/pyq-pdfs/jee-main/current-electricity/). Used for shift-indexed 2020–2026 question records and supporting archive locators. It is a third-party paper archive; question wording and shift locators are attributed to the archive, not claimed as direct quotations from NTA's PDF.
+- [NTA — JEE Main official documents](https://jeemain.nta.nic.in/documents/). Primary source location for official question papers and final answer keys where the exam/session document is published.
+
+The JEE Main bank uses 21 questions from named year/shift records. Solutions are independently recalculated. A secondary archive's answer-key reference is described as such; the chapter does not claim to host or reproduce official NTA paper files.
+
+## NEET paper-question archive
+
+- [Turron — NEET Current Electricity PYQs, 2014–2026](https://www.turron.in/neet/pyq/physics/current-electricity). The archive lists 55 questions from 18 NEET/AIPMT papers and explicitly states that its transcripts come from published copies of papers, not NTA's own booklets; wording can vary slightly. It identifies NTA final-key answers as available for NEET 2021, 2022, 2023, NEET 2023 Manipur, NEET 2025 and the NEET 2026 re-examination (21 June). It withholds its own answer claims for papers where it does not have the NTA key; this chapter labels those answers as independently calculated.
+- [NTA — NEET official documents](https://neet.nta.nic.in/documents/). Primary source location for official papers and final answer keys.
+
+**2026 paper handling:** this bank uses the NEET 2026 re-examination held on 21 June. The separate NEET 2026 paper dated 3 May was cancelled; questions unique to that cancelled paper are deliberately excluded. Potentiometer questions in older papers are excluded because potentiometer is not part of the checked current theory scope for this chapter.
+
+The NEET bank contains 20 selected questions. NTA-final-key provenance is claimed only for the years/papers the archive explicitly identifies above. For NEET 2024, 2020, 2019 and 2018 entries, the archive says an official final key is not available to it; answers in the notes are independently recalculated and are not presented as NTA-confirmed.
+
+## Revision-video sourcing
+
+### Included
+
+- [PW Hindi Medium — “विद्युत धारा (Current Electricity) in 1 Shot | Pure Hindi | 12th”](https://www.youtube.com/watch?v=XdTp0_KrNYc). Public listing on the PW Hindi Medium channel; description identifies Bitu Kumar Sir and explicitly labels the session “Pure Hindi”. Published 17 March 2022. Included as the Chapter One-Shot. Runtime was not listed in the source record, so no runtime is shown in the tab.
+
+### Quick Revision slot: intentionally unfilled
+
+The required source order was followed: official PW channels/subchannels were searched first for a Current Electricity quick-revision candidate; the official Next Toppers - 12th Science channel was checked only after no PW candidate with publicly evidenced Hindi narration was found. A Next Toppers “Current Electricity Class 12 RAPID REVISION” listing (20 January 2026) is available, and NCERT Wallah has a “Quick Revision and MCQs” listing (3 November 2021), but the public metadata reviewed did not establish the spoken language for those particular videos. They were not embedded because the channel/title alone is not accepted as proof of Hindi narration. No other channel is permitted by the project video rules.
+
+## Scope decisions and exclusions
+
+- **Metre bridge:** included only in the final JEE Main / NEET extension and in the entrance-specific bank. It is not presented as CHSE P3 core theory.
+- **Potentiometer:** excluded from this chapter's current CHSE and mapped JEE Main/NEET banks; it is not listed in the checked current theory scope.
+- **Colour code of resistors:** excluded from notes and practice because it is not a named topic in the checked CHSE P3 / current entrance Unit 12 scope.
+- **JEE Advanced 2027:** no current Advanced bank or syllabus claim is published while the official 2027 syllabus is marked “Coming soon”. Re-check after the official release.
+- **NEET UG 2027:** no 2027 mapping is claimed while the latest official syllabus available for this audit is NEET UG 2026.
+- **CHSE marks:** only the official combined P1–P3 allocation of 16 marks is reported. No chapter-wise Current Electricity weightage is invented.
