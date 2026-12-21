@@ -170,7 +170,7 @@ State Ampere's circuital law.
 
 State Biot–Savart law and identify its variables.
 
-**Answer:** $dB=(\mu_0/4\pi)(I,d\ell\sin\theta/r^2)$. Here $I$ is current, $d\ell$ is current-element length, $r$ is distance from the element to the field point, and $\theta$ is the angle between $d\vec\ell$ and $\vec r$.
+**Answer:** $dB=(\mu_0/4\pi)(I\,d\ell\sin\theta/r^2)$. Here $I$ is current, $d\ell$ is current-element length, $r$ is distance from the element to the field point, and $\theta$ is the angle between $d\vec\ell$ and $\vec r$.
 
 ### Q21 — 2 marks
 
@@ -198,9 +198,26 @@ Explain how a galvanometer is converted into an ammeter.
 
 
 
+### Q26 — 2 marks
+
+**Government workbook · Section B**
+
+Find the relation between weber and maxwell.
+
+**Answer:** The SI unit of magnetic flux is weber and the CGS unit is maxwell. The conversion is $\boxed{1\ \mathrm{Wb}=10^8\ \mathrm{Mx}}$.
+
+### Q27 — 2 marks
+
+**Government workbook · Section B**
+
+Give two merits and two demerits of a moving-coil galvanometer.
+
+**Answer:** **Merits:** (1) High sensitivity, so small currents can be detected. (2) A uniform/radial-field scale gives deflection proportional to current. **Demerits:** (1) A conventional PMMC galvanometer responds to direct current; alternating current produces reversing torque with zero mean deflection. (2) The delicate moving system can be damaged by excessive current and requires careful handling.
+
+
 ## Long-answer practice
 
-### Q24 — 5 marks
+### Q26 — 5 marks
 
 **Government workbook · Section B / Section C**
 
@@ -208,7 +225,7 @@ State and explain Biot–Savart law. Derive the magnetic field at the centre of 
 
 **Answer:** Biot–Savart law: $d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}$. For a circular loop of radius $R$, the centre is at distance $R$ from every element and $d\ell\perp\hat r$, so $dB=\frac{\mu_0I}{4\pi R^2}d\ell$. By symmetry, transverse components cancel and axial components add: $B=\frac{\mu_0I}{4\pi R^2}\oint d\ell=\frac{\mu_0I}{4\pi R^2}(2\pi R)=\boxed{\frac{\mu_0I}{2R}}$. For $N$ turns, $B=\mu_0NI/(2R)$. Direction follows the right-hand rule.
 
-### Q25 — 5 marks
+### Q27 — 5 marks
 
 **Government workbook · Section B / Section C**
 
@@ -216,7 +233,7 @@ State Biot–Savart law and derive the magnetic field on the axis of a circular 
 
 **Answer:** For a loop of radius $R$ and current $I$, at an axial point distance $x$ from its centre, each element is at $r=\sqrt{R^2+x^2}$. The transverse components cancel. The axial component is $dB_x=\frac{\mu_0I}{4\pi}\frac{d\ell}{r^2}\frac{R}{r}$. Integrating around the loop gives $B_x=\frac{\mu_0IR}{4\pi(R^2+x^2)^{3/2}}(2\pi R)=\boxed{\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$. For $N$ turns, multiply by $N$; at $x=0$, recover $\mu_0NI/(2R)$.
 
-### Q26 — 5 marks
+### Q28 — 5 marks
 
 **Government workbook · Section B / Section C**
 
@@ -224,7 +241,7 @@ Obtain an expression for torque on a rectangular current-carrying coil in a unif
 
 **Answer:** For a rectangular coil of length $l$, breadth $b$, area $A=lb$, N turns and current $I$, the two sides parallel to $\vec B$ experience zero force. The other two sides experience equal and opposite forces $F=NIbB$, separated by perpendicular distance $l\sin\theta$, where $\theta$ is between coil normal and field. Thus $\tau=F l\sin\theta=NI(lb)B\sin\theta=\boxed{NIAB\sin\theta}$. The magnetic moment is $m=NIA$ and $\vec\tau=\vec m\times\vec B$.
 
-### Q27 — 5 marks
+### Q29 — 5 marks
 
 **Government workbook · Section B / Section C**
 
@@ -232,7 +249,7 @@ Describe the principle, construction and working of a moving-coil galvanometer.
 
 **Answer:** **Principle:** a current-carrying coil in a magnetic field experiences torque. **Construction:** a light N-turn coil is suspended between concave pole-pieces of a strong permanent magnet; a soft-iron core produces a radial field; a spring provides restoring torque and electrical connection. **Working:** current $I$ produces torque $NIAB$; the suspension provides restoring torque $C\theta$. At equilibrium, $NIAB=C\theta$, so $I=C\theta/(NAB)$. Deflection is proportional to current. A pointer or mirror indicates the deflection.
 
-### Q28 — 5 marks
+### Q30 — 5 marks
 
 **Government workbook · Section B / Section C**
 
