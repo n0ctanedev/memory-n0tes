@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="title desc">
-<title id="title">JEE Main 2023 semicircular arc and straight conductor</title>
-<desc id="desc">A horizontal straight conductor is joined to a semicircular arc above it. Current flows from left to right along the straight wire; the arc carries current from left to right along its upper semicircle. O is the centre of the arc.</desc>
-<rect width="560" height="300" fill="#ffffff"/>
-<path d="M45 220H515M165 220A115 115 0 0 1 395 220" stroke="#1f2937" stroke-width="3" fill="none"/>
-<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M70 220h55m-9-7 9 7-9 7"/><path d="M255 111A80 80 0 0 1 320 111"/></g>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="75" y="195">I →</text><text x="275" y="178">O</text><text x="293" y="199">R</text><text x="425" y="195">I →</text></g>
-<circle cx="280" cy="220" r="4" fill="#1f2937"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
+<title id="title">JEE Main 2023 semicircular conductor with two straight leads</title>
+<desc id="desc">A semicircular arc on the left joins an upper horizontal semi-infinite wire extending right and a lower vertical semi-infinite wire extending downward. Current flows left along the upper lead, down the arc, and downward along the lower lead. O is the centre.</desc>
+<rect width="560" height="320" fill="#ffffff"/>
+<path d="M280 55H520 M280 55A95 95 0 0 0 280 245 V305" fill="none" stroke="#1f2937" stroke-width="3"/>
+<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M470 55h-60m9-7-9 7 9 7"/><path d="M280 270v25m-7-9 7 9 7-9"/><path d="M185 150v35m-7-9 7 9 7-9"/></g>
+<circle cx="280" cy="150" r="4" fill="#1f2937"/>
+<path d="M280 150H185" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/>
+<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="294" y="143">O</text><text x="220" y="140">r</text><text x="425" y="40">I ←</text><text x="296" y="298">I ↓</text></g>
 </svg>
