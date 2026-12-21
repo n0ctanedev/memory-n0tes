@@ -86,4 +86,4 @@ Distinguish between paramagnetic and ferromagnetic substances.
 | Relative permeability is slightly greater than 1. | Relative permeability is much greater than 1 in the strongly magnetised range. |
 | Susceptibility generally decreases as temperature rises. | Above the Curie temperature, ferromagnetic order is lost and the substance behaves as a paramagnet. |
 
-**Source-backed shortfall:** 4 suitable written-response questions are available in the inspected Odisha Government workbook section. The official CHSE question bank section located for P5 is objective; it is not converted into written-response questions. The 30-question target is therefore left unmet rather than padded with invented Board questions. See [Resources](./resources/).
+**Source-backed shortfall:** 4 suitable written-response questions are available in the inspected Odisha Government workbook section. The official CHSE question bank section located for P5 is objective; it is not converted into written-response questions. The 30-question target is therefore left unmet rather than padded with invented Board questions. See [Resources](/topics/phys/magnetism-and-matter/resources/).
