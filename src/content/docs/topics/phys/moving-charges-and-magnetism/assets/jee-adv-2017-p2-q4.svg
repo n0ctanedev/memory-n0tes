@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" role="img" aria-labelledby="title desc">
-<title id="title">JEE Advanced 2017 Paper 2 Question 4 star-shaped current loop</title>
-<desc id="desc">Two overlapping equilateral triangular wire loops form a six-pointed star. Current flows around both triangles. The centre is marked O and the distance between opposite outer vertices is 4a.</desc>
-<rect width="440" height="360" fill="#ffffff"/>
-<g stroke="#1f2937" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M220 34L65 300L375 300Z"/><path d="M220 326L65 60L375 60Z"/></g>
-<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M144 166l-22 38M296 166l22 38M220 270l0 25"/></g>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="232" y="185">O</text><text x="220" y="22" text-anchor="middle">A</text><text x="52" y="316">B</text><text x="387" y="316">C</text><text x="220" y="350" text-anchor="middle">Opposite vertices: 4a</text><text x="18" y="180">I</text></g>
-<g stroke="#1f2937" stroke-width="1.8" fill="none"><path d="M220 44v28m-6-8 6 8 6-8"/><path d="M76 285l18-31m-8 3 8-3-1 9"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2017 Paper 2 Question 4: six-pointed star loop</title>
+<desc id="desc">A continuous twelve-segment six-pointed star-shaped wire loop. Current I flows left along the upper-left horizontal segment. A vertical dimension arrow marks the distance between opposite outer vertices as 4a.</desc>
+<rect width="480" height="390" fill="#ffffff"/>
+<path d="M220 30L280 105H370L340 180L370 255H280L220 330L160 255H70L100 180L70 105H160Z" fill="none" stroke="#1f2937" stroke-width="3" stroke-linejoin="round"/>
+<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M145 105H92m9-7-9 7 9 7"/></g>
+<g stroke="#1f2937" stroke-width="1.5" fill="none"><path d="M405 30V330m-7-10 7 10 7-10m-14-280 7-10 7 10M370 30H410M370 330H410"/></g>
+<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="55" y="95">I</text><text x="222" y="19" text-anchor="middle">A</text><text x="220" y="365" text-anchor="middle">Opposite vertices: 4a</text><text x="230" y="190">O</text></g>
+<circle cx="220" cy="180" r="4" fill="#1f2937"/>
 </svg>
