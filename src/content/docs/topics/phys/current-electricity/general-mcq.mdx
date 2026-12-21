@@ -14,6 +14,7 @@ import exemplarVariableSvg from './assets/exemplar-variable-resistor.svg?raw';
 import exemplarOpposingParallelCellsSvg from './assets/exemplar-opposing-parallel-cells.svg?raw';
 import exemplarMeterbridgeSvg from './assets/exemplar-meterbridge-neutral.svg?raw';
 import exemplarElectronEnergySvg from './assets/exemplar-electron-energy-circuit.svg?raw';
+import workbookEquivalentLadderSvg from './assets/workbook-equivalent-resistance-ladder.svg?raw';
 import driftCurrentSvg from './assets/drift-current.svg?raw';
 
 # Current Electricity — General MCQ
@@ -376,17 +377,35 @@ Two bulbs are rated $60\,\mathrm W,220\,\mathrm V$ and $100\,\mathrm W,220\,\mat
 **Source:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 18, printed p.30.
 </Quiz>
 
-<Quiz id="ce-gen-24" title="Kirchhoff's junction rule">
-Kirchhoff's junction rule is a direct consequence of conservation of:
+<Quiz id="ce-gen-workbook-06" title="Odisha Government Workbook · Chapter 3 · MCQ 6">
+<ThemeSvg svg={workbookEquivalentLadderSvg} />
 
-- [x] Electric charge
-- [ ] Energy
-- [ ] Linear momentum
-- [ ] Angular momentum
+Find the equivalent resistance between terminals A and B in the network shown.
 
-**Explanation:** In steady state, charge does not accumulate at an ideal junction, so total current entering equals total current leaving.
+- [ ] $\dfrac{9R}{5}$
+- [ ] $\dfrac{14R}{5}$
+- [ ] $\dfrac{16R}{5}$
+- [x] $\dfrac{18R}{5}$
 
-**Source:** NCERT Physics Exemplar, Class XII, Chapter 3, Multiple Choice Question 3.7.
+**Working:** The two central junctions are at equal potential because the ratios on the two paths from A to B are balanced:
+
+$
+\frac{3R}{6R}=\frac{2R}{4R}=\frac12.
+$
+
+Therefore no current flows through the central resistor $R$. The network reduces to two parallel combinations in series:
+
+$
+R_{\mathrm{eq}}=(3R\parallel2R)+(6R\parallel4R)
+$
+
+$
+=\frac{3R\cdot2R}{3R+2R}+\frac{6R\cdot4R}{6R+4R}
+=\frac{6R}{5}+\frac{12R}{5}
+=\boxed{\frac{18R}{5}}.
+$
+
+**Source:** SCSTRTI, Government of Odisha, Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 6, printed p.20. The resistor topology and answer options are retained; the solution is independently derived.
 </Quiz>
 
 <Quiz id="ce-gen-25" title="Cell terminal voltage">
