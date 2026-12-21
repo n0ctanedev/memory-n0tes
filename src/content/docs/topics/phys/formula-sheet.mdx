@@ -15,6 +15,13 @@ tags:
   - "Ampere circuital law"
   - "Magnetic force"
   - "Galvanometer"
+  - "Magnetic flux"
+  - "Faraday law"
+  - "Lenz law"
+  - "Induced emf"
+  - "Motional emf"
+  - "Self-inductance"
+  - "Mutual inductance"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
@@ -65,6 +72,17 @@ import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 <Callout tone="warning" title="Entrance-only extension">
   The quantitative ideal-solenoid field is kept in the chapter's entrance-only section. CHSE prescribes the straight solenoid qualitatively; cyclotron, velocity-selector and toroid formulas are not included without an explicit syllabus basis.
 </Callout>
+
+## Electromagnetic Induction
+
+- **Magnetic flux:** $\boxed{\Phi_B=BA\cos\theta}$ (uniform field; $\theta$ from area normal); general form $\boxed{\Phi_B=\int_S\vec B\cdot d\vec A}$; linkage $\boxed{\lambda=N\Phi_B}$.
+- **Faraday's law:** $\boxed{\mathcal E=-N\frac{d\Phi_B}{dt}}$; average $\boxed{\mathcal E_{avg}=-N\frac{\Delta\Phi_B}{\Delta t}}$; closed-circuit current $\boxed{I=\mathcal E/R}$.
+- **Motional emf:** $\boxed{|\mathcal E|=Blv}$ for a straight rod with rod, velocity and uniform field mutually perpendicular.
+- **Self-induction:** $\boxed{\mathcal E_L=-L\frac{dI}{dt}}$; long solenoid $\boxed{L=\frac{\mu N^2A}{\ell}}$ (long-coil approximation).
+- **Mutual induction:** $\boxed{\mathcal E_2=-M\frac{dI_1}{dt}}$; long coaxial solenoids $\boxed{M=\frac{\mu N_1N_2A_c}{\ell}}$ (shared uniform-field region).
+
+[Full Electromagnetic Induction formula sheet](/topics/phys/electromagnetic-induction/formula-sheet/)
+
 
 ## Supplementary electrostatics formulas
 
