@@ -28,333 +28,251 @@ The source archive states that its answers follow official final keys (NTA from 
 A long solenoid has length $l$, radius $r$ and $n$ turns per unit length. Its inductance is:
 
 - [ ] $2\mu_0\pi n^2r^2l$
-- [x] $\mu_0\pi n^2r^2l$
-- [ ] $\mu_0n^2r^2l$
-- [ ] $\frac{\mu_0}{2\pi}n^2r^2l$
-
----
-
-For a long solenoid, $L=\mu_0N^2A/l$. With $N=nl$ and $A=\pi r^2$,
-
+\begin{aligned}
+- [x] $\mu_0\pi n^2r^2l$ \\
+- [ ] $\mu_0n^2r^2l$ \\
+- [ ] $\frac{\mu_0}{2\pi}n^2r^2l$ \\
+--- \\
+For a long solenoid, $L&=\mu_0N^2A/l$. With $N=nl$ and $A=\pi r^2$,
+\end{aligned}
 $
 L=\mu_0\frac{(nl)^2\pi r^2}{l}
 =\mu_0\pi n^2r^2l.
 $
-
-**Source record:** [PrepWiser NEET archive · Re-NEET 2026 Q4](https://prepwiser.in/neet/questions/re-neet-2026-q004).
-</Quiz>
-
-<Quiz id="emi-neet-02">
-**Re-NEET 2026 · Q12 · single correct.**
-
-Two identical inductors have inductance $L$. In configuration P they are in series and the voltage $E_P$ is measured across the upper inductor. In configuration Q they are in parallel and the voltage $E_Q$ is measured between the common terminals. The same time-varying total current $I(t)$ enters each configuration. Neglect mutual inductance. Find $E_P/E_Q$.
-
-<ThemeSvg svg={coils} />
-
-- [x] $2$
-- [ ] $1/4$
-- [ ] $1/2$
-- [ ] $1$
-
----
-
-In P, the same current $I$ flows through each series inductor, so $E_P=L\,dI/dt$. In Q, the current divides equally between identical parallel inductors; each carries $I/2$, so $E_Q=L\,d(I/2)/dt=(L/2)dI/dt$. Therefore,
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · Re-NEET 2026 Q4](https://prepwiser.in/neet/questions/re-neet-2026-q004). \\
+</Quiz> \\
+<Quiz id&="emi-neet-02"> \\
+**Re-NEET 2026 · Q12 · single correct.** \\
+Two identical inductors have inductance $L$. In configuration P they are in series and the voltage $E_P$ is measured across the upper inductor. In configuration Q they are in parallel and the voltage $E_Q$ is measured between the common terminals. The same time-varying total current $I(t)$ enters each configuration. Neglect mutual inductance. Find $E_P/E_Q$. \\
+<ThemeSvg svg&={coils} /> \\
+- [x] $2$ \\
+- [ ] $1/4$ \\
+- [ ] $1/2$ \\
+- [ ] $1$ \\
+--- \\
+In P, the same current $I$ flows through each series inductor, so $E_P&=L\,dI/dt$. In Q, the current divides equally between identical parallel inductors; each carries $I/2$, so $E_Q=L\,d(I/2)/dt=(L/2)dI/dt$. Therefore,
+\end{aligned}
 $
 \frac{E_P}{E_Q}=2.
 $
-
-**Source record:** [PrepWiser NEET archive · Re-NEET 2026 Q12](https://prepwiser.in/neet/questions/re-neet-2026-q012). The circuit arrangement is redrawn from the archive figure.
-</Quiz>
-
-### NEET 2025
-
-<Quiz id="emi-neet-03">
-**NEET 2025 · Q9 · single correct.**
-
-Between terminals A and B, a $1\,\mathrm H$ inductor, a $5\,\mathrm V$ cell (positive plate on the left) and a $2\,\Omega$ resistor are in series. Current $i=2\,\mathrm A$ flows from A to B and is increasing at $1\,\mathrm{A\,s^{-1}}$. Find $V_A-V_B$.
-
-<ThemeSvg svg={circuit} />
-
-- [ ] $9\,\mathrm V$
-- [x] $10\,\mathrm V$
-- [ ] $5\,\mathrm V$
-- [ ] $6\,\mathrm V$
-
----
-
-Moving from A to B, the voltage drops are: inductor $L\,di/dt=1\,\mathrm V$, cell $5\,\mathrm V$ (positive terminal on the A side), and resistor $iR=4\,\mathrm V$. Thus
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · Re-NEET 2026 Q12](https://prepwiser.in/neet/questions/re-neet-2026-q012). The circuit arrangement is redrawn from the archive figure. \\
+</Quiz> \\
+### NEET 2025 \\
+<Quiz id&="emi-neet-03"> \\
+**NEET 2025 · Q9 · single correct.** \\
+Between terminals A and B, a $1\,\mathrm H$ inductor, a $5\,\mathrm V$ cell (positive plate on the left) and a $2\,\Omega$ resistor are in series. Current $i&=2\,\mathrm A$ flows from A to B and is increasing at $1\,\mathrm{A\,s^{-1}}$. Find $V_A-V_B$. \\
+<ThemeSvg svg&={circuit} /> \\
+- [ ] $9\,\mathrm V$ \\
+- [x] $10\,\mathrm V$ \\
+- [ ] $5\,\mathrm V$ \\
+- [ ] $6\,\mathrm V$ \\
+--- \\
+Moving from A to B, the voltage drops are: inductor $L\,di/dt&=1\,\mathrm V$, cell $5\,\mathrm V$ (positive terminal on the A side), and resistor $iR=4\,\mathrm V$. Thus
+\end{aligned}
 $
 V_A-V_B=1+5+4=10\,\mathrm V.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2025 Q9](https://prepwiser.in/neet/questions/neet-2025-q009). Circuit redrawn from the archive figure.
-</Quiz>
-
-### NEET 2024
-
-<Quiz id="emi-neet-04">
-**NEET 2024 Re-test · Q28 · single correct.**
-
-Two long solenoids A and B are made of the same magnetic material and have equal cross-sectional area. Solenoid A is twice as long as B, while its number of turns per unit length is half that of B. Find $L_A:L_B$.
-
-- [x] $1:2$
-- [ ] $2:1$
-- [ ] $8:1$
-- [ ] $1:8$
-
----
-
-For a long solenoid, $L=\mu n^2A\ell$. Hence
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2025 Q9](https://prepwiser.in/neet/questions/neet-2025-q009). Circuit redrawn from the archive figure. \\
+</Quiz> \\
+### NEET 2024 \\
+<Quiz id&="emi-neet-04"> \\
+**NEET 2024 Re-test · Q28 · single correct.** \\
+Two long solenoids A and B are made of the same magnetic material and have equal cross-sectional area. Solenoid A is twice as long as B, while its number of turns per unit length is half that of B. Find $L_A:L_B$. \\
+- [x] $1:2$ \\
+- [ ] $2:1$ \\
+- [ ] $8:1$ \\
+- [ ] $1:8$ \\
+--- \\
+For a long solenoid, $L&=\mu n^2A\ell$. Hence
+\end{aligned}
 $
 \frac{L_A}{L_B}
 =\left(\frac{n_B/2}{n_B}\right)^2
 \frac{A(2\ell_B)}{A\ell_B}
 =\frac14\times2=\frac12.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2024 Re-test Q28](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=3).
-</Quiz>
-
-<Quiz id="emi-neet-05">
-**NEET 2024 · Q24 · single correct.**
-
-A bar magnet with its N pole on the left and S pole on the right moves to the right from solenoid 1 towards solenoid 2. The terminals of solenoid 1 are A (left) and B (right); those of solenoid 2 are C (left) and D (right). The induced current directions in solenoids 1 and 2 are, respectively:
-
-<ThemeSvg svg={magnet} />
-
-- [x] AB and DC
-- [ ] BA and CD
-- [ ] AB and CD
-- [ ] BA and DC
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2024 Re-test Q28](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=3). \\
+</Quiz> \\
+<Quiz id&="emi-neet-05"> \\
+**NEET 2024 · Q24 · single correct.** \\
+A bar magnet with its N pole on the left and S pole on the right moves to the right from solenoid 1 towards solenoid 2. The terminals of solenoid 1 are A (left) and B (right); those of solenoid 2 are C (left) and D (right). The induced current directions in solenoids 1 and 2 are, respectively: \\
+<ThemeSvg svg&={magnet} /> \\
+- [x] AB and DC \\
+- [ ] BA and CD \\
+- [ ] AB and CD \\
+- [ ] BA and DC \\
+--- \\
+The N pole moves away from solenoid 1, so that coil's near face must become S to attract it. The S pole approaches solenoid 2, so that coil's near face must also become S to repel it. Applying the right-hand rule to the windings and terminal orientation in the paper figure gives current directions AB and DC. \\
+**Source record:** [PrepWiser NEET archive · NEET 2024 Q24](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=3). The coils, pole orientation and terminals are redrawn from the archive figure. \\
+</Quiz> \\
+<Quiz id&="emi-neet-06"> \\
+**NEET 2024 · Q45 · single correct.** \\
+A sheet is placed on a horizontal surface in front of a strong magnetic pole. A force is needed to: \\
+(A) hold the sheet there if it is magnetic; \\
+(B) hold it there if it is non-magnetic; \\
+(C) move it away from the pole with uniform velocity if it is conducting; \\
+(D) move it away with uniform velocity if it is non-conducting and non-polar. \\
+Choose the correct statements. \\
+- [ ] B and D only \\
+- [x] A and C only \\
+- [ ] A, C and D only \\
+- [ ] C only \\
+--- \\
+A magnetic sheet is attracted by the pole, so a force is needed to hold it. A conducting sheet moving relative to the magnetic pole experiences eddy-current braking, so an external force is needed to maintain uniform velocity. A stationary non-magnetic sheet and a non-conducting, non-polar sheet have no such effect. \\
+**Source record:** [PrepWiser NEET archive · NEET 2024 Q45](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=3). \\
+</Quiz> \\
+### NEET 2022 \\
+<Quiz id&="emi-neet-07"> \\
+**NEET 2022 Re-exam · Q46 · single correct.** \\
+The magnetic flux linked with a coil is $\phi&=2t^3+4t^2+2t+5\,\mathrm{Wb}$. Find the magnitude of induced emf at $t=5\,\mathrm s$. \\
+- [x] $192\,\mathrm V$ \\
+- [ ] $108\,\mathrm V$ \\
+- [ ] $197\,\mathrm V$ \\
+- [ ] $150\,\mathrm V$ \\
 ---
-
-The N pole moves away from solenoid 1, so that coil's near face must become S to attract it. The S pole approaches solenoid 2, so that coil's near face must also become S to repel it. Applying the right-hand rule to the windings and terminal orientation in the paper figure gives current directions AB and DC.
-
-**Source record:** [PrepWiser NEET archive · NEET 2024 Q24](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=3). The coils, pole orientation and terminals are redrawn from the archive figure.
-</Quiz>
-
-<Quiz id="emi-neet-06">
-**NEET 2024 · Q45 · single correct.**
-
-A sheet is placed on a horizontal surface in front of a strong magnetic pole. A force is needed to:  
-(A) hold the sheet there if it is magnetic;  
-(B) hold it there if it is non-magnetic;  
-(C) move it away from the pole with uniform velocity if it is conducting;  
-(D) move it away with uniform velocity if it is non-conducting and non-polar.
-
-Choose the correct statements.
-
-- [ ] B and D only
-- [x] A and C only
-- [ ] A, C and D only
-- [ ] C only
-
----
-
-A magnetic sheet is attracted by the pole, so a force is needed to hold it. A conducting sheet moving relative to the magnetic pole experiences eddy-current braking, so an external force is needed to maintain uniform velocity. A stationary non-magnetic sheet and a non-conducting, non-polar sheet have no such effect.
-
-**Source record:** [PrepWiser NEET archive · NEET 2024 Q45](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=3).
-</Quiz>
-
-### NEET 2022
-
-<Quiz id="emi-neet-07">
-**NEET 2022 Re-exam · Q46 · single correct.**
-
-The magnetic flux linked with a coil is $\phi=2t^3+4t^2+2t+5\,\mathrm{Wb}$. Find the magnitude of induced emf at $t=5\,\mathrm s$.
-
-- [x] $192\,\mathrm V$
-- [ ] $108\,\mathrm V$
-- [ ] $197\,\mathrm V$
-- [ ] $150\,\mathrm V$
-
----
-
+\end{aligned}
 $
 |\mathcal E|=\left|\frac{d\phi}{dt}\right|
 =|6t^2+8t+2|_{t=5}
 =150+40+2=192\,\mathrm V.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2022 Re-exam Q46](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=3).
-</Quiz>
-
-<Quiz id="emi-neet-08">
-**NEET 2022 · Q25 · single correct.**
-
-A square loop of side $1\,\mathrm m$ is placed in a uniform $0.5\,\mathrm T$ magnetic field. Its plane is perpendicular to the field. Find the magnetic flux through the loop.
-
-- [ ] $2\,\mathrm{Wb}$
-- [x] $0.5\,\mathrm{Wb}$
-- [ ] $1\,\mathrm{Wb}$
-- [ ] Zero
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2022 Re-exam Q46](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=3). \\
+</Quiz> \\
+<Quiz id&="emi-neet-08"> \\
+**NEET 2022 · Q25 · single correct.** \\
+A square loop of side $1\,\mathrm m$ is placed in a uniform $0.5\,\mathrm T$ magnetic field. Its plane is perpendicular to the field. Find the magnetic flux through the loop. \\
+- [ ] $2\,\mathrm{Wb}$ \\
+- [x] $0.5\,\mathrm{Wb}$ \\
+- [ ] $1\,\mathrm{Wb}$ \\
+- [ ] Zero \\
+--- \\
+The area vector is parallel to the field, so $\Phi&=BA=(0.5)(1^2)=0.5\,\mathrm{Wb}$. \\
+**Source record:** [PrepWiser NEET archive · NEET 2022 Q25](https://prepwiser.in/neet/questions/neet-2022-q025). \\
+</Quiz> \\
+<Quiz id&="emi-neet-09"> \\
+**NEET 2022 · Q45 · single correct.** \\
+A circular coil of 1000 turns and average radius $10\,\mathrm m$ rotates about its horizontal diameter at $2\,\mathrm{rad\,s^{-1}}$. The vertical component of Earth's magnetic field is $2\times10^{-5}\,\mathrm T$ and the coil resistance is $12.56\,\Omega$. Find the maximum induced current. \\
+- [ ] $0.25\,\mathrm A$ \\
+- [ ] $1.5\,\mathrm A$ \\
+- [x] $1\,\mathrm A$ \\
+- [ ] $2\,\mathrm A$ \\
 ---
-
-The area vector is parallel to the field, so $\Phi=BA=(0.5)(1^2)=0.5\,\mathrm{Wb}$.
-
-**Source record:** [PrepWiser NEET archive · NEET 2022 Q25](https://prepwiser.in/neet/questions/neet-2022-q025).
-</Quiz>
-
-<Quiz id="emi-neet-09">
-**NEET 2022 · Q45 · single correct.**
-
-A circular coil of 1000 turns and average radius $10\,\mathrm m$ rotates about its horizontal diameter at $2\,\mathrm{rad\,s^{-1}}$. The vertical component of Earth's magnetic field is $2\times10^{-5}\,\mathrm T$ and the coil resistance is $12.56\,\Omega$. Find the maximum induced current.
-
-- [ ] $0.25\,\mathrm A$
-- [ ] $1.5\,\mathrm A$
-- [x] $1\,\mathrm A$
-- [ ] $2\,\mathrm A$
-
----
-
+\end{aligned}
 $
 I_{max}=\frac{NAB\omega}{R}
 =\frac{1000\,\pi(10)^2(2\times10^{-5})(2)}{12.56}
 \approx1\,\mathrm A.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2022 Q45](https://prepwiser.in/neet/questions/neet-2022-q045).
-</Quiz>
-
-### NEET 2021
-
-<Quiz id="emi-neet-10">
-**NEET 2021 · Q36 · single correct.**
-
-Two conducting circular loops of radii $R_1$ and $R_2$ are coplanar and concentric, with $R_1\gg R_2$. The mutual inductance $M$ is directly proportional to:
-
-- [ ] $R_1/R_2$
-- [ ] $R_2/R_1$
-- [ ] $R_1^2/R_2$
-- [x] $R_2^2/R_1$
-
----
-
-The field at the centre of the large loop is approximately uniform over the small loop: $B=\mu_0I/(2R_1)$. Flux through the small loop is $B\pi R_2^2$, so
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2022 Q45](https://prepwiser.in/neet/questions/neet-2022-q045). \\
+</Quiz> \\
+### NEET 2021 \\
+<Quiz id&="emi-neet-10"> \\
+**NEET 2021 · Q36 · single correct.** \\
+Two conducting circular loops of radii $R_1$ and $R_2$ are coplanar and concentric, with $R_1\gg R_2$. The mutual inductance $M$ is directly proportional to: \\
+- [ ] $R_1/R_2$ \\
+- [ ] $R_2/R_1$ \\
+- [ ] $R_1^2/R_2$ \\
+- [x] $R_2^2/R_1$ \\
+--- \\
+The field at the centre of the large loop is approximately uniform over the small loop: $B&=\mu_0I/(2R_1)$. Flux through the small loop is $B\pi R_2^2$, so
+\end{aligned}
 $
 M=\frac{\Phi}{I}
 =\frac{\mu_0\pi R_2^2}{2R_1}
 \propto\frac{R_2^2}{R_1}.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2021 Q36](https://prepwiser.in/neet/questions/neet-2021-q036).
-</Quiz>
-
-### NEET 2020 Re-exam
-
-<Quiz id="emi-neet-11">
-**NEET 2020 Re-exam · Q7 · single correct.**
-
-A wheel has 20 metallic spokes, each $1\,\mathrm m$ long, and rotates at $120\,\mathrm{rpm}$ in a plane perpendicular to a magnetic field of $0.4\,\mathrm G$ ($1\,\mathrm G=10^{-4}\,\mathrm T$). Find the induced emf between the axle and rim.
-
-- [ ] $2.51\,\mathrm V$
-- [x] $2.51\times10^{-4}\,\mathrm V$
-- [ ] $2.51\times10^{-5}\,\mathrm V$
-- [ ] $4.0\times10^{-5}\,\mathrm V$
-
----
-
-Each radial spoke has the same motional emf between axle and rim; parallel spokes do not multiply the end-to-end voltage. With $B=4\times10^{-5}\,\mathrm T$ and $\omega=4\pi\,\mathrm{rad\,s^{-1}}$,
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2021 Q36](https://prepwiser.in/neet/questions/neet-2021-q036). \\
+</Quiz> \\
+### NEET 2020 Re-exam \\
+<Quiz id&="emi-neet-11"> \\
+**NEET 2020 Re-exam · Q7 · single correct.** \\
+A wheel has 20 metallic spokes, each $1\,\mathrm m$ long, and rotates at $120\,\mathrm{rpm}$ in a plane perpendicular to a magnetic field of $0.4\,\mathrm G$ ($1\,\mathrm G&=10^{-4}\,\mathrm T$). Find the induced emf between the axle and rim. \\
+- [ ] $2.51\,\mathrm V$ \\
+- [x] $2.51\times10^{-4}\,\mathrm V$ \\
+- [ ] $2.51\times10^{-5}\,\mathrm V$ \\
+- [ ] $4.0\times10^{-5}\,\mathrm V$ \\
+--- \\
+Each radial spoke has the same motional emf between axle and rim; parallel spokes do not multiply the end-to-end voltage. With $B&=4\times10^{-5}\,\mathrm T$ and $\omega=4\pi\,\mathrm{rad\,s^{-1}}$,
+\end{aligned}
 $
 \mathcal E=\frac12B\omega l^2
 =\frac12(4\times10^{-5})(4\pi)(1)^2
 \approx2.51\times10^{-4}\,\mathrm V.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2020 Re-exam Q7](https://prepwiser.in/neet/questions/neet-2020-oct-q007).
-</Quiz>
-
-<Quiz id="emi-neet-12">
-**NEET 2020 Re-exam · Q15 · single correct.**
-
-The magnetic flux linked with a coil is $\phi=5t^2+3t+16\,\mathrm{Wb}$. Find the magnitude of induced emf at $t=4\,\mathrm s$.
-
-- [ ] $10\,\mathrm V$
-- [ ] $33\,\mathrm V$
-- [x] $43\,\mathrm V$
-- [ ] $108\,\mathrm V$
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2020 Re-exam Q7](https://prepwiser.in/neet/questions/neet-2020-oct-q007). \\
+</Quiz> \\
+<Quiz id&="emi-neet-12"> \\
+**NEET 2020 Re-exam · Q15 · single correct.** \\
+The magnetic flux linked with a coil is $\phi&=5t^2+3t+16\,\mathrm{Wb}$. Find the magnitude of induced emf at $t=4\,\mathrm s$. \\
+- [ ] $10\,\mathrm V$ \\
+- [ ] $33\,\mathrm V$ \\
+- [x] $43\,\mathrm V$ \\
+- [ ] $108\,\mathrm V$ \\
 ---
-
+\end{aligned}
 $
 |\mathcal E|=\left|\frac{d\phi}{dt}\right|
 =|10t+3|_{t=4}=43\,\mathrm V.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2020 Re-exam Q15](https://prepwiser.in/neet/questions/neet-2020-oct-q015).
-</Quiz>
-
-### NEET 2019
-
-<Quiz id="emi-neet-13">
-**NEET 2019 Odisha · Q168 · single correct.**
-
-A cycle wheel of radius $0.5\,\mathrm m$ rotates at constant angular velocity $10\,\mathrm{rad\,s^{-1}}$ in a uniform magnetic field of $0.1\,\mathrm T$ perpendicular to its plane. Find the emf generated between its centre and rim.
-
-- [ ] Zero
-- [ ] $0.25\,\mathrm V$
-- [x] $0.125\,\mathrm V$
-- [ ] $0.5\,\mathrm V$
-
----
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2020 Re-exam Q15](https://prepwiser.in/neet/questions/neet-2020-oct-q015). \\
+</Quiz> \\
+### NEET 2019 \\
+<Quiz id&="emi-neet-13"> \\
+**NEET 2019 Odisha · Q168 · single correct.** \\
+A cycle wheel of radius $0.5\,\mathrm m$ rotates at constant angular velocity $10\,\mathrm{rad\,s^{-1}}$ in a uniform magnetic field of $0.1\,\mathrm T$ perpendicular to its plane. Find the emf generated between its centre and rim. \\
+- [ ] Zero \\
+- [ ] $0.25\,\mathrm V$ \\
+- [x] $0.125\,\mathrm V$ \\
+- [ ] $0.5\,\mathrm V$ \\
+--- \\
 A radial spoke sweeps through the field. The motional emf from centre to rim is
-
+\end{aligned}
 $
 \mathcal E=\frac12B\omega r^2
 =\frac12(0.1)(10)(0.5)^2
 =0.125\,\mathrm V.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2019 Odisha Q168](https://prepwiser.in/neet/questions/neet-2019-odisha-q168).
-</Quiz>
-
-<Quiz id="emi-neet-14">
-**NEET 2019 · Q12 · single correct.**
-
-An 800-turn coil of effective area $0.05\,\mathrm{m^2}$ is initially kept perpendicular to a magnetic field of $5\times10^{-5}\,\mathrm T$. Its plane is rotated through $90^\circ$ in $0.1\,\mathrm s$. Find the magnitude of average induced emf.
-
-- [ ] $2\,\mathrm V$
-- [ ] $0.2\,\mathrm V$
-- [ ] $2\times10^{-3}\,\mathrm V$
-- [x] $0.02\,\mathrm V$
-
----
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2019 Odisha Q168](https://prepwiser.in/neet/questions/neet-2019-odisha-q168). \\
+</Quiz> \\
+<Quiz id&="emi-neet-14"> \\
+**NEET 2019 · Q12 · single correct.** \\
+An 800-turn coil of effective area $0.05\,\mathrm{m^2}$ is initially kept perpendicular to a magnetic field of $5\times10^{-5}\,\mathrm T$. Its plane is rotated through $90^\circ$ in $0.1\,\mathrm s$. Find the magnitude of average induced emf. \\
+- [ ] $2\,\mathrm V$ \\
+- [ ] $0.2\,\mathrm V$ \\
+- [ ] $2\times10^{-3}\,\mathrm V$ \\
+- [x] $0.02\,\mathrm V$ \\
+--- \\
 Initially the area vector is parallel to $B$, so the flux per turn is $BA$. After a $90^\circ$ rotation, the flux is zero. Thus
-
+\end{aligned}
 $
 |\mathcal E_{avg}|=\frac{N\,BA}{\Delta t}
 =\frac{800(0.05)(5\times10^{-5})}{0.1}
 =0.02\,\mathrm V.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2019 Q12](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=4).
-</Quiz>
-
-### NEET 2017 and 2016
-
-<Quiz id="emi-neet-15">
-**NEET 2017 · Q38 · single correct.**
-
-A long solenoid of diameter $0.1\,\mathrm m$ has $2\times10^4$ turns per metre. A 100-turn coil of radius $0.01\,\mathrm m$ is placed at its centre with its axis coinciding with the solenoid axis. The solenoid current decreases uniformly from $4\,\mathrm A$ to zero in $0.05\,\mathrm s$. The coil resistance is $10\pi^2\,\Omega$. Find the total charge through the coil.
-
-- [ ] $32\pi\,\mu\mathrm C$
-- [ ] $16\,\mu\mathrm C$
-- [x] $32\,\mu\mathrm C$
-- [ ] $16\pi\,\mu\mathrm C$
-
----
-
-The total charge is the time-integral of current: $Q=|\Delta(N\Phi)|/R$. The changing solenoid field gives
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2019 Q12](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=4). \\
+</Quiz> \\
+### NEET 2017 and 2016 \\
+<Quiz id&="emi-neet-15"> \\
+**NEET 2017 · Q38 · single correct.** \\
+A long solenoid of diameter $0.1\,\mathrm m$ has $2\times10^4$ turns per metre. A 100-turn coil of radius $0.01\,\mathrm m$ is placed at its centre with its axis coinciding with the solenoid axis. The solenoid current decreases uniformly from $4\,\mathrm A$ to zero in $0.05\,\mathrm s$. The coil resistance is $10\pi^2\,\Omega$. Find the total charge through the coil. \\
+- [ ] $32\pi\,\mu\mathrm C$ \\
+- [ ] $16\,\mu\mathrm C$ \\
+- [x] $32\,\mu\mathrm C$ \\
+- [ ] $16\pi\,\mu\mathrm C$ \\
+--- \\
+The total charge is the time-integral of current: $Q&=|\Delta(N\Phi)|/R$. The changing solenoid field gives
+\end{aligned}
 $
 |\Delta B|=\mu_0 n|\Delta I|
 =(4\pi\times10^{-7})(2\times10^4)(4)
@@ -369,49 +287,38 @@ Q=\frac{N\pi r^2|\Delta B|}{R}
 =32\times10^{-6}\,\mathrm C
 =32\,\mu\mathrm C.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2017 Q38](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=5).
-</Quiz>
-
-<Quiz id="emi-neet-16">
-**NEET 2016 Phase 1 · Q42 · single correct.**
-
-A long solenoid has 1000 turns. When a current of $4\,\mathrm A$ flows through it, the flux linked with each turn is $4\times10^{-3}\,\mathrm{Wb}$. Find the self-inductance.
-
-- [ ] $4\,\mathrm H$
-- [ ] $3\,\mathrm H$
-- [ ] $2\,\mathrm H$
-- [x] $1\,\mathrm H$
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2017 Q38](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=5). \\
+</Quiz> \\
+<Quiz id&="emi-neet-16"> \\
+**NEET 2016 Phase 1 · Q42 · single correct.** \\
+A long solenoid has 1000 turns. When a current of $4\,\mathrm A$ flows through it, the flux linked with each turn is $4\times10^{-3}\,\mathrm{Wb}$. Find the self-inductance. \\
+- [ ] $4\,\mathrm H$ \\
+- [ ] $3\,\mathrm H$ \\
+- [ ] $2\,\mathrm H$ \\
+- [x] $1\,\mathrm H$ \\
 ---
-
+\end{aligned}
 $
 L=\frac{N\Phi}{I}
 =\frac{1000(4\times10^{-3})}{4}
 =1\,\mathrm H.
 $
-
-**Source record:** [PrepWiser NEET archive · NEET 2016 Phase 1 Q42](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page=5).
-</Quiz>
-
-## Published textbook practice — NCERT Exemplar, not NEET PYQs
-
-These four questions are from *NCERT Exemplar Problems, Class XII Physics, Chapter 6: Electromagnetic Induction*. They are included as a separate published-practice tier and are not included in the 16 paper-record count.
-
-<Quiz id="emi-neet-ex-01">
-**NCERT Exemplar · Chapter 6 · Q6.1 · single correct.**
-
-A square of side $L$ lies in the $xy$-plane, where $\vec B=B_0(2\hat i+3\hat j+4\hat k)\,\mathrm T$ and $B_0$ is constant. The magnitude of magnetic flux through the square is:
-
-- [ ] $2B_0L^2\,\mathrm{Wb}$
-- [ ] $3B_0L^2\,\mathrm{Wb}$
-- [x] $4B_0L^2\,\mathrm{Wb}$
-- [ ] $\sqrt{29}B_0L^2\,\mathrm{Wb}$
-
----
-
-The area vector of the square is along $\hat k$. Only the normal component $B_z=4B_0$ contributes:
-
+\begin{aligned}
+**Source record:** [PrepWiser NEET archive · NEET 2016 Phase 1 Q42](https://prepwiser.in/neet/pyq-pdfs/physics/PrepWiser_Electromagnetic-Induction_NEET-PYQs.pdf#page&=5). \\
+</Quiz> \\
+## Published textbook practice — NCERT Exemplar, not NEET PYQs \\
+These four questions are from *NCERT Exemplar Problems, Class XII Physics, Chapter 6: Electromagnetic Induction*. They are included as a separate published-practice tier and are not included in the 16 paper-record count. \\
+<Quiz id&="emi-neet-ex-01"> \\
+**NCERT Exemplar · Chapter 6 · Q6.1 · single correct.** \\
+A square of side $L$ lies in the $xy$-plane, where $\vec B&=B_0(2\hat i+3\hat j+4\hat k)\,\mathrm T$ and $B_0$ is constant. The magnitude of magnetic flux through the square is: \\
+- [ ] $2B_0L^2\,\mathrm{Wb}$ \\
+- [ ] $3B_0L^2\,\mathrm{Wb}$ \\
+- [x] $4B_0L^2\,\mathrm{Wb}$ \\
+- [ ] $\sqrt{29}B_0L^2\,\mathrm{Wb}$ \\
+--- \\
+The area vector of the square is along $\hat k$. Only the normal component $B_z&=4B_0$ contributes:
+\end{aligned}
 $
 |\Phi|=|\vec B\cdot\vec A|=4B_0L^2.
 $
