@@ -17,8 +17,10 @@ Consider a circular loop of radius $R$ carrying current $I$. A small element $d\
 From Biot–Savart law,
 
 $
-dB=\frac{\mu_0}{4\pi}\frac{I\,d\ell\sin90^\circ}{R^2}
-=\frac{\mu_0 I}{4\pi R^2}\,d\ell.
+\begin{aligned}
+dB&=\frac{\mu_0}{4\pi}\frac{I\,d\ell\sin90^\circ}{R^2}\\
+&=\frac{\mu_0 I}{4\pi R^2}\,d\ell.
+\end{aligned}
 $
 
 Every element produces a field along the same axis at the centre, so the contributions add:
@@ -49,9 +51,11 @@ $
 The transverse components cancel by symmetry. If $\alpha$ is the angle between the line from the element to $P$ and the axis, then $\cos\alpha=R/r$. The axial component is
 
 $
-dB_x=dB\cos\alpha
-=\frac{\mu_0}{4\pi}\frac{I\,d\ell}{r^2}\frac{R}{r}
-=\frac{\mu_0IR\,d\ell}{4\pi(R^2+x^2)^{3/2}}.
+\begin{aligned}
+dB_x&=dB\cos\alpha\\
+&=\frac{\mu_0}{4\pi}\frac{I\,d\ell}{r^2}\frac{R}{r}\\
+&=\frac{\mu_0IR\,d\ell}{4\pi(R^2+x^2)^{3/2}}.
+\end{aligned}
 $
 
 Integrating around the loop,
