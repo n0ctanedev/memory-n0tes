@@ -141,13 +141,13 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
-          id: 'science-release-2026-12-20-physics-chemistry-biology-roundup',
-          content: 'Science update: new Physics chapters, both Unit IX Biotechnology chapters, Chemistry C6 and Organic reference sheets, plus NCERT-aligned Biology revisions.',
+          id: 'science-update-2026-12-20-december-roundup',
+          content: 'Memory N0tes has added more Physics, Chemistry and Biology chapters, expanded Organic Chemistry references, and improved question sourcing and Biology diagram checks.',
           variant: 'tip',
           dismissible: true,
           link: {
-            text: 'Read the science update',
-            href: '/blog/science-roundup-physics-chemistry-biology-december-2026/',
+            text: 'Read the project update',
+            href: '/blog/more-science-chapters-and-stronger-revision-tools/',
           },
           endDate: '2026-12-27',
         },
