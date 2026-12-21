@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">IIT-JEE 2011 Paper 1 Q45: coaxial loop inside a current-carrying cylindrical tube</title>
+<desc id="desc">A long cylindrical tube carries a time-varying circumferential surface current. A smaller circular conducting loop sits inside the tube, coaxial with the tube. The changing solenoidal field induces current in the small loop.</desc>
+<rect width="760" height="400" fill="var(--n0ct-base)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M230 65 C160 75 160 320 230 335 M520 65 C590 75 590 320 520 335" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
+  <path d="M230 65 H520 M230 335 H520" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+  <path d="M230 65 C160 75 160 320 230 335" stroke="var(--n0ct-primary)" stroke-width="6"/>
+  <path d="M520 65 C590 75 590 320 520 335" stroke="var(--n0ct-primary)" stroke-width="6"/>
+  <ellipse cx="375" cy="185" rx="92" ry="27" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M375 38 V355" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M575 180 H640" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M640 180 l-17 -10 v20 z" fill="var(--n0ct-secondary)"/>
+  <path d="M180 105 q35 -20 70 -4 M250 101 l-15 -12 M250 101 l-15 8" stroke="var(--n0ct-primary)" stroke-width="3"/>
+  <path d="M180 290 q35 20 70 4 M250 294 l-15 -8 M250 294 l-15 12" stroke="var(--n0ct-primary)" stroke-width="3"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
+  <text x="375" y="28" text-anchor="middle">Tube axis</text>
+  <text x="375" y="235" text-anchor="middle" fill="var(--n0ct-secondary)">Coaxial loop</text>
+  <text x="646" y="172" fill="var(--n0ct-primary)">Surface current I(t)</text>
+  <text x="375" y="380" text-anchor="middle">Changing tube current → changing axial field → induced loop current.</text>
+</g>
+</svg>

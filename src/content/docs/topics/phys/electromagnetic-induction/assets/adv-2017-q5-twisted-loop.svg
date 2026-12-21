@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">JEE Advanced 2017 Paper 1 Q5: twisted two-area loop</title>
+<desc id="desc">An insulated copper wire forms two connected lobes with areas A and 2A. The crossing is insulated, so the lobes have opposite effective loop orientations. The loop rotates about their common diameter in a magnetic field into the page.</desc>
+<rect width="760" height="390" fill="var(--n0ct-base)"/>
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5">
+  <path d="M380 170 C320 55 150 65 145 190 C140 300 300 340 380 210 C460 80 635 70 630 190 C625 300 460 335 380 210"/>
+  <path d="M145 190 C210 190 300 190 380 190 C460 190 560 190 630 190" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M380 45 V345" stroke="var(--n0ct-secondary)" stroke-width="3" stroke-dasharray="10 8"/>
+  <path d="M380 70 l-12 18 h24 z" fill="var(--n0ct-secondary)"/>
+  <path d="M380 320 l-12 -18 h24 z" fill="var(--n0ct-secondary)"/>
+  <path d="M220 185 C220 135 270 105 310 125" stroke="var(--n0ct-primary)" stroke-width="3"/>
+  <path d="M310 125 l-20 -2 10 17" stroke="var(--n0ct-primary)" stroke-width="3"/>
+  <path d="M530 195 C530 245 480 275 440 255" stroke="var(--n0ct-secondary)" stroke-width="3"/>
+  <path d="M440 255 l20 2 -10 -17" stroke="var(--n0ct-secondary)" stroke-width="3"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
+  <text x="250" y="170" fill="var(--n0ct-primary)">Area A</text>
+  <text x="475" y="170" fill="var(--n0ct-secondary)">Area 2A</text>
+  <text x="398" y="55" fill="var(--n0ct-secondary)">Common diameter / rotation axis</text>
+  <text x="380" y="370" text-anchor="middle">Opposite loop orientations: net linked area has magnitude 2A − A = A.</text>
+</g>
+</svg>

@@ -1,0 +1,348 @@
+---
+title: "General MCQ"
+description: "25 source-led concept and calculation questions for the CHSE Class XII Electromagnetic Induction core."
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# General MCQ
+
+25 questions · CHSE core · concepts, directions and calculations
+
+## Flux and Faraday's law
+
+<Quiz id="emi-gen-01">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 1.** Magnetic flux through a plane surface in a uniform field is:
+
+- [ ] $\vec B\times\vec A$
+- [x] $\vec B\cdot\vec A$
+- [ ] $B/A$
+- [ ] $\vec A/\vec B$
+
+---
+
+Magnetic flux is the dot product of the magnetic field and the area vector: $\Phi_B=BA\cos\theta$.
+</Quiz>
+
+<Quiz id="emi-gen-02">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 2.** For $N$ identical turns with the same flux $\Phi_B$ through each turn, flux linkage is proportional to:
+
+- [x] $N$
+- [ ] $1/N$
+- [ ] $N^2$
+- [ ] $1/N^2$
+
+---
+
+Flux linkage is $N\Phi_B$, so it is directly proportional to turn count.
+</Quiz>
+
+<Quiz id="emi-gen-03">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 4.** The magnitude of induced emf depends on the:
+
+- [ ] Total amount of flux alone
+- [ ] Change in electric flux per unit time
+- [x] Rate of change of magnetic flux linkage
+- [ ] Resistance of the coil alone
+
+---
+
+Faraday's law gives $|\mathcal E|=|d(N\Phi_B)/dt|$. Resistance determines current, not the induced emf.
+</Quiz>
+
+<Quiz id="emi-gen-04">
+A single-turn loop of area $0.020\,\mathrm{m^2}$ is placed normal to a uniform $0.50\,\mathrm T$ field. The flux magnitude is:
+
+- [ ] $0.010\,\mathrm{Wb}$
+- [x] $0.010\,\mathrm{Wb}$
+- [ ] $0.025\,\mathrm{Wb}$
+- [ ] $0.040\,\mathrm{Wb}$
+
+---
+
+The normal is parallel to the field, so $\Phi_B=BA=(0.50)(0.020)=0.010\,\mathrm{Wb}$.
+</Quiz>
+
+<Quiz id="emi-gen-05">
+A stationary coil is in a spatially non-uniform but time-independent magnetic field. Its area and orientation remain fixed. The induced emf is:
+
+- [ ] Always large because the field is non-uniform
+- [ ] Non-zero because the field is strong
+- [x] Zero because the flux is constant in time
+- [ ] Infinite at the centre of the coil
+
+---
+
+Induced emf requires change of flux with time. Spatial variation alone does not cause induction in a stationary, fixed coil.
+</Quiz>
+
+<Quiz id="emi-gen-06">
+The flux per turn through a 100-turn coil changes from $2\,\mathrm{mWb}$ to $6\,\mathrm{mWb}$ in $0.20\,\mathrm s$. The average induced emf magnitude is:
+
+- [ ] $0.2\,\mathrm V$
+- [ ] $1.0\,\mathrm V$
+- [x] $2.0\,\mathrm V$
+- [ ] $20\,\mathrm V$
+
+---
+
+$|\mathcal E|=N|\Delta\Phi|/\Delta t=100(4\times10^{-3})/0.20=2.0\,\mathrm V$.
+</Quiz>
+
+## Lenz's law and direction
+
+<Quiz id="emi-gen-07">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 3.** The direction of induced current is governed by:
+
+- [ ] Faraday's first law alone
+- [ ] Ohm's law
+- [x] Lenz's law
+- [ ] Joule's law
+
+---
+
+Faraday's law gives the magnitude/rate relation; Lenz's law determines the direction of the induced current.
+</Quiz>
+
+<Quiz id="emi-gen-08">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 5.** Lenz's law is a consequence of conservation of:
+
+- [ ] Charge
+- [ ] Momentum
+- [x] Energy
+- [ ] Mass
+
+---
+
+The induced effect opposes the change, preventing a self-reinforcing production of energy without external work.
+</Quiz>
+
+<Quiz id="emi-gen-09">
+A north pole approaches a conducting loop along its axis. The near face of the loop becomes:
+
+- [x] North
+- [ ] South
+- [ ] Electrically positive
+- [ ] Electrically negative
+
+---
+
+The approaching north pole increases flux. The coil opposes the increase by presenting a north pole and repelling the magnet.
+</Quiz>
+
+<Quiz id="emi-gen-10">
+A north pole moves away from a coil along its axis. The near face of the coil becomes:
+
+- [ ] North
+- [x] South
+- [ ] A magnetic monopole
+- [ ] Non-magnetic
+
+---
+
+The north pole's retreat decreases flux. The coil tries to maintain the flux by attracting the magnet; its near face becomes south.
+</Quiz>
+
+<Quiz id="emi-gen-11">
+Which statement about Lenz's law is correct?
+
+- [ ] Induced field always opposes the external magnetic field
+- [x] Induced field opposes the change in linked magnetic flux
+- [ ] Induced field always points opposite to the loop normal
+- [ ] Induced current always decreases the resistance
+
+---
+
+When the external flux is decreasing, the induced field may point in the same direction as the external field. It opposes the change, not necessarily the field.
+</Quiz>
+
+## Motional emf
+
+<Quiz id="emi-gen-12">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 6.** For a straight rod moving perpendicular to a uniform field, the motional emf magnitude is:
+
+- [x] $Blv$
+- [ ] $Bl/v$
+- [ ] $Bv/l$
+- [ ] $B/(lv)$
+
+---
+
+For mutually perpendicular rod, velocity and field, $|\mathcal E|=Blv$.
+</Quiz>
+
+<Quiz id="emi-gen-13">
+A rod of length $0.30\,\mathrm m$ moves at $5.0\,\mathrm{m\,s^{-1}}$ perpendicular to a $0.40\,\mathrm T$ field. The induced emf is:
+
+- [ ] $0.06\,\mathrm V$
+- [ ] $0.30\,\mathrm V$
+- [x] $0.60\,\mathrm V$
+- [ ] $6.0\,\mathrm V$
+
+---
+
+$\mathcal E=Blv=(0.40)(0.30)(5.0)=0.60\,\mathrm V$.
+</Quiz>
+
+<Quiz id="emi-gen-14">
+A straight rod moves parallel to a uniform magnetic field. The motional emf between its ends is:
+
+- [ ] $Blv$
+- [ ] $B/lv$
+- [x] Zero
+- [ ] Dependent only on its resistance
+
+---
+
+Here $\vec v\times\vec B=0$, so magnetic force does not separate charges along the rod.
+</Quiz>
+
+<Quiz id="emi-gen-15">
+A moving rod, the velocity and the magnetic field are mutually perpendicular. Which end becomes positive?
+
+- [ ] Always the left end
+- [ ] Always the upper end
+- [x] The end toward which $\vec v\times\vec B$ points for positive charges
+- [ ] The end connected to earth
+
+---
+
+The magnetic force on positive charges is $q(\vec v\times\vec B)$. The actual polarity depends on the specified geometry.
+</Quiz>
+
+## Self-induction
+
+<Quiz id="emi-gen-16">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 7.** Henry is the SI unit of:
+
+- [ ] Induced emf only
+- [ ] Magnetic flux only
+- [x] Both self-inductance and mutual inductance
+- [ ] Resistance
+
+---
+
+Both $L$ and $M$ measure flux linkage per current and have unit henry.
+</Quiz>
+
+<Quiz id="emi-gen-17">
+**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 8.** For a long solenoid, self-inductance varies with number of turns as:
+
+- [ ] $N$
+- [x] $N^2$
+- [ ] $1/N$
+- [ ] $1/N^2$
+
+---
+
+$L=\mu N^2A/\ell$ for an ideal long solenoid.
+</Quiz>
+
+<Quiz id="emi-gen-18">
+The current through a coil is constant. Its self-induced emf is:
+
+- [ ] Maximum
+- [ ] Equal to $LI$
+- [x] Zero
+- [ ] Equal to the resistance
+
+---
+
+$\mathcal E_L=-L\,dI/dt$. For constant current, $dI/dt=0$.
+</Quiz>
+
+<Quiz id="emi-gen-19">
+A coil has $L=0.50\,\mathrm H$. Current rises at $4.0\,\mathrm{A\,s^{-1}}$. The magnitude of back emf is:
+
+- [ ] $0.125\,\mathrm V$
+- [ ] $0.50\,\mathrm V$
+- [x] $2.0\,\mathrm V$
+- [ ] $4.5\,\mathrm V$
+
+---
+
+$|\mathcal E_L|=L|dI/dt|=(0.50)(4.0)=2.0\,\mathrm V$.
+</Quiz>
+
+<Quiz id="emi-gen-20">
+For a long solenoid, if the number of turns is doubled while length, area and core remain unchanged, its inductance becomes:
+
+- [ ] Half
+- [ ] Double
+- [x] Four times
+- [ ] Eight times
+
+---
+
+Because $L\propto N^2$, doubling $N$ multiplies $L$ by $2^2=4$.
+</Quiz>
+
+<Quiz id="emi-gen-21">
+A coil has 500 turns, and flux per turn is $4.0\times10^{-4}\,\mathrm{Wb}$ at current $2.0\,\mathrm A$. Its self-inductance is:
+
+- [ ] $0.010\,\mathrm H$
+- [x] $0.10\,\mathrm H$
+- [ ] $0.20\,\mathrm H$
+- [ ] $1.0\,\mathrm H$
+
+---
+
+$L=N\Phi/I=500(4.0\times10^{-4})/2.0=0.10\,\mathrm H$.
+</Quiz>
+
+## Mutual induction
+
+<Quiz id="emi-gen-22">
+Mutual induction occurs when:
+
+- [ ] A constant current flows in one isolated coil
+- [x] Changing current in one coil changes flux linked with another coil
+- [ ] Resistance of both coils is equal
+- [ ] A coil is heated uniformly
+
+---
+
+The changing magnetic field due to one coil links the second coil and induces emf there.
+</Quiz>
+
+<Quiz id="emi-gen-23">
+For two fixed, linear, reciprocal coils, the mutual inductances satisfy:
+
+- [ ] $M_{12}=2M_{21}$
+- [ ] $M_{12}=1/M_{21}$
+- [x] $M_{12}=M_{21}$
+- [ ] $M_{12}=0$ always
+
+---
+
+Reciprocity gives equal mutual inductance in the two directions for the same linear magnetic system.
+</Quiz>
+
+<Quiz id="emi-gen-24">
+Two coils have mutual inductance $0.20\,\mathrm H$. Current in coil 1 changes at $5.0\,\mathrm{A\,s^{-1}}$. The magnitude of emf induced in coil 2 is:
+
+- [ ] $0.04\,\mathrm V$
+- [ ] $0.20\,\mathrm V$
+- [x] $1.0\,\mathrm V$
+- [ ] $5.0\,\mathrm V$
+
+---
+
+$|\mathcal E_2|=M|dI_1/dt|=(0.20)(5.0)=1.0\,\mathrm V$.
+</Quiz>
+
+<Quiz id="emi-gen-25">
+A coil's resistance is doubled while the rate of change of flux linkage is unchanged. The induced emf magnitude:
+
+- [x] Remains unchanged
+- [ ] Doubles
+- [ ] Halves
+- [ ] Becomes zero
+
+---
+
+Faraday's law determines emf from the rate of change of flux linkage. Resistance changes the current ($I=\mathcal E/R$), not the induced emf itself.
+</Quiz>
+
+<QuizResults />

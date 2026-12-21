@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="t">Motional emf in a sliding rod</title><desc id="d">A conducting rod slides right on rails through a magnetic field directed into the page. Positive charges are driven upward in the rod; conventional current around the closed loop is counterclockwise.</desc>
+<rect width="820" height="410" fill="var(--n0ct-base)"/>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4" fill="none">
+<path d="M165 100 V315 H650 V100" stroke="var(--n0ct-text-muted)" stroke-width="8"/>
+<path d="M510 100 V315" stroke="var(--n0ct-secondary)" stroke-width="12"/>
+<path d="M250 70 H735 M250 70 l-18 -10 m18 10 l-18 10" stroke="var(--n0ct-secondary)"/>
+<path d="M450 202 V125" stroke="var(--n0ct-primary)" stroke-width="4"/>
+<path d="M450 125 l-10 18 m10 -18 l10 18" stroke="var(--n0ct-primary)"/>
+<path d="M510 150 V92" stroke="var(--n0ct-accent)" stroke-width="4"/>
+<path d="M510 92 l-10 18 m10 -18 l10 18" stroke="var(--n0ct-accent)"/>
+<g stroke="var(--n0ct-text-muted)" stroke-width="2">
+<path d="M280 155 l14 14 m-14 0 l14 -14 M350 155 l14 14 m-14 0 l14 -14 M420 155 l14 14 m-14 0 l14 -14 M580 155 l14 14 m-14 0 l14 -14"/>
+<path d="M280 240 l14 14 m-14 0 l14 -14 M350 240 l14 14 m-14 0 l14 -14 M420 240 l14 14 m-14 0 l14 -14 M580 240 l14 14 m-14 0 l14 -14"/>
+</g>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
+<text x="380" y="48" fill="var(--n0ct-secondary)">v</text><text x="466" y="116" fill="var(--n0ct-primary)">B into page (×)</text><text x="530" y="95" fill="var(--n0ct-accent)">F on + charges</text>
+<text x="530" y="215" fill="var(--n0ct-secondary)">Sliding rod</text><text x="410" y="355" text-anchor="middle">For B into page and rod moving right: top end is at higher potential.</text>
+</g></svg>

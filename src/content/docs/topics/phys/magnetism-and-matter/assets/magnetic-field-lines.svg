@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="title">Magnetic field lines of a bar magnet</title>
+<desc id="desc">A horizontal bar magnet with south pole on the left and north pole on the right. Closed field lines travel outside from north to south and return inside the magnet from south to north.</desc>
+<defs>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="var(--n0ct-primary)"/></marker>
+  <style>
+    .field{fill:none;stroke:var(--n0ct-primary);stroke-width:3;marker-end:url(#arrow)}
+    .label{font:700 30px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle}
+    .note{font:21px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle}
+  </style>
+</defs>
+<rect width="900" height="500" fill="var(--n0ct-base)"/>
+<g class="field">
+  <path d="M580 210 C610 85 290 85 320 210"/>
+  <path d="M580 290 C610 415 290 415 320 290"/>
+  <path d="M580 210 C700 25 200 25 320 210"/>
+  <path d="M580 290 C700 475 200 475 320 290"/>
+  <path d="M580 210 C590 145 340 145 320 210"/>
+  <path d="M580 290 C590 355 340 355 320 290"/>
+</g>
+<rect x="190" y="210" width="520" height="80" rx="2" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<rect x="190" y="210" width="260" height="80" fill="var(--n0ct-highlight)"/>
+<rect x="450" y="210" width="260" height="80" fill="var(--n0ct-danger)" opacity=".18"/>
+<path d="M450 210 V290" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<path d="M320 250 H580" stroke="var(--n0ct-primary)" stroke-width="4" marker-end="url(#arrow)"/>
+<g class="label">
+  <text x="320" y="262">S</text><text x="580" y="262">N</text>
+</g>
+<g class="note">
+  <text x="450" y="38">Outside the magnet: N → S</text>
+  <text x="450" y="330">Inside the magnet: S → N</text>
+</g>
+</svg>
