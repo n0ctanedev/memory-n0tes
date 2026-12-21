@@ -1,27 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
-<title id="title">Two cells connected in parallel with opposing emf directions</title>
-<desc id="desc">Two parallel cell branches share left and right rails. The upper branch contains a 2 volt cell and 5 ohm internal resistance, with its positive terminal toward the right. The lower branch contains a 10 volt cell and 10 ohm internal resistance, with its positive terminal toward the left. A load resistance R bridges the outer rails.</desc>
+<title id="title">Parallel combination of two opposing cells with an external resistance</title>
+<desc id="desc">Three branches connect common left and right rails. The top branch contains the load resistor R. The middle branch contains a 2 volt cell with its positive terminal to the right and a 5 ohm internal resistor. The bottom branch contains a 10 volt cell with its positive terminal to the left and a 10 ohm internal resistor. The two cell emfs oppose.</desc>
 <rect width="900" height="440" fill="#ffffff"/>
 <g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M155 85V345M745 85V345M155 105H260M360 105H450M550 105H745M155 235H260M360 235H450M550 235H745M155 345H745"/>
+  <path d="M150 95V345M750 95V345"/>
+  <path d="M150 115H315M415 115H500M600 115H750"/>
+  <path d="M150 225H275M375 225H470M570 225H750"/>
+  <path d="M150 345H275M375 345H470M570 345H750"/>
 </g>
 <g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
-<rect x="260" y="87" width="100" height="36" rx="4"/>
-<rect x="450" y="87" width="100" height="36" rx="4"/>
-<rect x="260" y="217" width="100" height="36" rx="4"/>
-<rect x="450" y="217" width="100" height="36" rx="4"/>
-<rect x="385" y="67" width="100" height="36" rx="4" opacity="0"/>
+  <rect x="315" y="97" width="100" height="36" rx="4"/>
+  <rect x="500" y="97" width="100" height="36" rx="4"/>
+  <rect x="470" y="207" width="100" height="36" rx="4"/>
+  <rect x="470" y="327" width="100" height="36" rx="4"/>
 </g>
 <g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
-<path d="M372 85V125M392 93V117"/>
-<path d="M372 215V255M392 223V247"/>
+  <!-- 2 V cell: short plate first, long plate second (positive right). -->
+  <path d="M292 205V245M312 195V255"/>
+  <!-- 10 V cell: long plate first, short plate second (positive left). -->
+  <path d="M292 315V375M312 325V365"/>
 </g>
 <g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
-<text x="310" y="111">5 Ω</text><text x="500" y="111">R</text>
-<text x="310" y="241">10 V</text><text x="500" y="241">10 Ω</text>
-<text x="190" y="75">Left rail</text><text x="710" y="75">Right rail</text>
-<text x="410" y="405">The two emfs oppose in the parallel branches.</text>
+  <text x="365" y="121">R</text><text x="550" y="121">—</text>
+  <text x="340" y="205">2 V</text><text x="520" y="231">5 Ω</text>
+  <text x="340" y="315">10 V</text><text x="520" y="351">10 Ω</text>
+  <text x="125" y="85">A</text><text x="775" y="85">B</text>
 </g>
-<text x="382" y="61" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18">2 V</text>
-<text x="382" y="195" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18">+</text>
+<g fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
+  <text x="450" y="405">Opposing cell emfs · common terminals at the left and right rails</text>
+</g>
 </svg>
