@@ -7,14 +7,21 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import neet2026CircuitsSvg from './assets/neet-2026-temperature-circuits.svg?raw';
+import neet2023TwoCellSvg from './assets/neet-2023-two-cell-loop.svg?raw';
+import neet2023BridgeSvg from './assets/neet-2023-wheatstone-ratio-arms.svg?raw';
 
 # Current Electricity — NEET
 
-**Syllabus boundary:** The latest published NEET UG syllabus at this audit is the 2026 Physics Unit 12. The bank contains 20 questions from identified NEET papers, transcribed in the named chapter-wise archive from published paper copies. The archive explicitly distinguishes years for which it displays NTA final-key answers from years for which no official key is available there. All numerical reasoning below has been independently checked. No 3 May 2026 cancelled-paper question and no potentiometer question is included.
+**Syllabus boundary:** The latest published NEET UG syllabus at this audit is the 2026 Physics Unit 12. The bank contains 20 **third-party paper records — not independently verified against the original official NTA papers**. Turron transcribes published paper copies and separately identifies the years for which it displays NTA final-key answers. The archive's answer-key claim is attributed as such; it is not a claim that this chapter independently inspected the original paper/key. Of these 20 records, 14 are from papers for which Turron says it has the NTA final key, and 6 are independently solved records for which it says that key is not available. No official-paper-verified, sample/publisher-practice or original-practice items are included. No 3 May 2026 cancelled-paper question and no potentiometer question is included.
+
+## Third-party paper records (not official-paper-verified)
 
 ## Temperature dependence and current
 
 <Quiz id="ce-neet-2026-reexam-q06" title="NEET 2026 Re-examination · 21 June · Q6">
+<ThemeSvg svg={neet2026CircuitsSvg} />
 Two circuits contain two resistors, initially each $R_0$. In circuit A they are in series: one has temperature coefficient $+\alpha$ and the other $-\alpha$. In circuit B they are in parallel with the same coefficients. As temperature rises by $\Delta T$, which statement correctly describes the currents $I_A$ and $I_B$?
 
 - [ ] Both currents remain constant.
@@ -24,7 +31,7 @@ Two circuits contain two resistors, initially each $R_0$. In circuit A they are 
 
 **Working:** In series, the resistances become $R_0(1+\alpha\Delta T)$ and $R_0(1-\alpha\Delta T)$, whose sum is $2R_0$. The series current therefore remains unchanged. In parallel, the reciprocal-resistance sum increases as the product factor $1-(\alpha\Delta T)^2$ decreases the equivalent resistance; at fixed voltage, $I_B$ rises.
 
-**Source/provenance:** NEET UG 2026 Re-examination, 21 June, Q6. Turron's transcript identifies this as a published paper-copy question and gives the NTA final-key answer (option 2). The original figure's topology is described in the question here. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET UG 2026 Re-examination, 21 June, Q6. Turron's transcript identifies this as a published paper-copy question and gives the NTA final-key answer (option 2). The original figure's topology is described in the question here. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 ## Resistor combinations
@@ -39,7 +46,7 @@ A wire of resistance $R$ is cut into eight equal pieces. Four pieces are connect
 
 **Working:** Each piece has resistance $R/8$. Four equal pieces in parallel have resistance $(R/8)/4=R/32$. The two groups are in series, so $R_{\rm eq}=R/32+R/32=R/16$.
 
-**Source/provenance:** NEET 2025, Q34. Turron records the question and NTA final answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2025, Q34. Turron records the question and NTA final answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2024-q27" title="NEET 2024 · Q27">
@@ -52,7 +59,7 @@ A wire of resistance $100\,\Omega$ is divided into ten equal parts. Five pieces 
 
 **Working:** Each piece is $10\,\Omega$. The series group is $5(10)=50\,\Omega$; the parallel group is $10/5=2\,\Omega$. Their series equivalent is $52\,\Omega$.
 
-**Source/provenance:** NEET 2024, Q27. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2024, Q27. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2024-q28" title="NEET 2024 · Q28">
@@ -65,7 +72,7 @@ A battery has emf $10\,\mathrm V$ and internal resistance $1\,\Omega$. It is con
 
 **Working:** Circuit current is $I=\mathcal E/(R+r)=10/(4+1)=2\,\mathrm A$. Hence terminal voltage is $V=\mathcal E-Ir=10-2(1)=8\,\mathrm V$.
 
-**Source/provenance:** NEET 2024, Q28. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2024, Q28. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2024-q40" title="NEET 2024 · Q40">
@@ -78,7 +85,7 @@ Two heaters have ratings $1\,\mathrm{kW}$ and $2\,\mathrm{kW}$ at the same suppl
 
 **Working:** At rated voltage $V$, their resistances are $R_A=V^2/1000$ and $R_B=V^2/2000=R_A/2$. In series, $P_s=V^2/(R_A+R_B)=(2/3)\,\mathrm{kW}$. In parallel, $P_p=1000+2000=3000\,\mathrm W=3\,\mathrm{kW}$. Thus $P_s:P_p=(2/3):3=2:9$.
 
-**Source/provenance:** NEET 2024, Q40. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2024, Q40. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2023-manipur-q06" title="NEET 2023 · Manipur · Q6">
@@ -91,12 +98,13 @@ Wire B has the same material and length as wire A, but its diameter is three tim
 
 **Working:** For the same material and length, $R\propto1/A\propto1/d^2$. Tripling diameter increases area by nine, so $R_B=81/9=9\,\Omega$.
 
-**Source/provenance:** NEET 2023 (Manipur), Q6. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2023 (Manipur), Q6. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 ## Kirchhoff's rules and bridge circuits
 
 <Quiz id="ce-neet-2023-q02" title="NEET 2023 · Q2">
+<ThemeSvg svg={neet2023TwoCellSvg} />
 A single closed loop contains a $2\,\Omega$ resistor, a $10\,\mathrm V$ cell, a $5\,\mathrm V$ cell and a $1\,\Omega$ resistor in the upper branch, with both cell positive terminals facing the junction between the cells. The lower branch contains a $7\,\Omega$ resistor. Determine the current magnitude and direction in the upper branch.
 
 - [x] $0.5\,\mathrm A$ from A to B through the inter-cell junction
@@ -106,7 +114,7 @@ A single closed loop contains a $2\,\Omega$ resistor, a $10\,\mathrm V$ cell, a 
 
 **Working:** The cells oppose. Net emf is $10-5=5\,\mathrm V$. Total loop resistance is $2+1+7=10\,\Omega$. Thus $I=5/10=0.5\,\mathrm A$, flowing in the direction of the stronger cell's emf, A to B through the upper branch.
 
-**Source/provenance:** NEET 2023, Q2. Turron records the NTA final-key answer (option 1); the diagram is described in words above. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q2. Turron records the NTA final-key answer (option 1); the diagram is described in words above. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2023-q03" title="NEET 2023 · Q3">
@@ -119,20 +127,21 @@ In a null-deflection bridge circuit, the left branch has a $10\,\mathrm V$ cell,
 
 **Working:** At null, the galvanometer terminals have equal potential. The voltage difference between the source nodes is $10-2=8\,\mathrm V$, so the current through the $400\,\Omega$ arm is $8/400=0.02\,\mathrm A$. The $2\,\mathrm V$ source sets the potential across the unknown arm; hence $R=2/0.02=100\,\Omega$.
 
-**Source/provenance:** NEET 2023, Q3. Turron records the NTA final-key answer (option 2); the source figure topology and values are described above. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q3. Turron records the NTA final-key answer (option 2); the source figure topology and values are described above. [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2022-q39" title="NEET 2022 · Q39">
-A Wheatstone bridge is used to determine an unknown resistance $X$ by adjusting another arm. For the most precise measurement, how should the ratio-arm resistances $P$ and $Q$ be chosen?
+<ThemeSvg svg={neet2023BridgeSvg} />
+A Wheatstone bridge is used to determine an unknown resistance $X$ by adjusting the variable resistance $Y$. For the most precise measurement of $X$, the ratio-arm resistances $P$ and $Q$:
 
-- [ ] Very large and unequal
-- [ ] They do not affect precision
-- [ ] Approximately equal to $2X$
-- [x] Approximately equal to each other
+- [ ] should be very large and unequal
+- [ ] do not play any significant role
+- [ ] should be approximately equal to $2X$
+- [x] should be approximately equal and are small
 
-**Explanation:** A bridge is most sensitive when the ratio arms are comparable, so the balance point is near the middle and small changes in the unknown cause a detectable null shift. The source's printed option also describes the arms as small; the essential ratio condition is $P\approx Q$.
+**Explanation:** Choosing nearly equal, suitably small ratio arms gives a sensitive balance near the middle of the bridge wire. It makes small changes in the unknown resistance easier to detect.
 
-**Source/provenance:** NEET 2022, Q39. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2022, Q39. Turron records the NTA final-key answer (option 4) and provides the original bridge topology. [Question and source record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2019-odisha-q07" title="NEET 2019 · Odisha · Q7">
@@ -145,7 +154,7 @@ Two branches are connected in parallel across a $2\,\mathrm V$ cell. The upper b
 
 **Working:** Each branch has total $50\,\Omega$, so branch current is $2/50=0.04\,\mathrm A$. The upper midpoint is $2-0.04(20)=1.2\,\mathrm V$ above the lower terminal; the lower midpoint is $2-0.04(30)=0.8\,\mathrm V$. Their difference is $0.4\,\mathrm V$.
 
-**Source/provenance:** NEET 2019 (Odisha), Q7. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2019 (Odisha), Q7. Turron provides the paper-copy transcript but states it does not have the official final key for this paper; this result is independently calculated. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 ## Drift velocity, mobility and microscopic conduction
@@ -160,7 +169,7 @@ Ten identical resistors, each of resistance $R$, are connected first in series a
 
 **Working:** In series, $R_s=10R$, so $I_s=E/(10R)$. In parallel, $R_p=R/10$, so $I_p=E/(R/10)=10E/R$. Hence $I_p/I_s=100$.
 
-**Source/provenance:** NEET 2023, Q47. Turron records the NTA final-key answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q47. Turron records the NTA final-key answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2023-q45" title="NEET 2023 · Q45">
@@ -173,7 +182,7 @@ The resistance of a platinum wire is $2\,\Omega$ at $0^\circ\mathrm C$ and $6.8\
 
 **Working:** $R_t=R_0(1+\alpha_0t)$. Hence $\alpha_0=(6.8-2)/(2\times80)=4.8/160=0.03\,^\circ\mathrm C^{-1}$.
 
-**Source/provenance:** NEET 2023, Q45. Turron records the NTA final-key answer (option 2). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2023, Q45. Turron records the NTA final-key answer (option 2). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2022-q08" title="NEET 2022 · Q8">
@@ -186,7 +195,7 @@ A copper wire has length $10\,\mathrm m$, radius $10^{-2}/\sqrt{\pi}\,\mathrm m$
 
 **Working:** The area is $A=\pi(10^{-2}/\sqrt\pi)^2=10^{-4}\,\mathrm{m^2}$. The potential drop is $V=EL=100\,\mathrm V$, so current $I=V/R=10\,\mathrm A$. Therefore $J=I/A=10^5\,\mathrm{A\,m^{-2}}$.
 
-**Source/provenance:** NEET 2022, Q8. Turron records the NTA final-key answer (option 2). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2022, Q8. Turron records the NTA final-key answer (option 2). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2021-q29" title="NEET 2021 · Q29">
@@ -209,7 +218,7 @@ Match the following quantities with their relations:
 
 **Explanation:** The Drude relations are $v_d=eE\tau/m$, $\rho=E/J$, $\tau=m/(ne^2\rho)$ and $J=nev_d$. Thus A–R, B–S, C–P and D–Q.
 
-**Source/provenance:** NEET 2021, Q29. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2021, Q29. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2020-q104" title="NEET 2020 · Q104">
@@ -222,7 +231,7 @@ A charged particle has drift velocity $7.5\times10^{-4}\,\mathrm{m\,s^{-1}}$ in 
 
 **Working:** $\mu=v_d/E=(7.5\times10^{-4})/(3\times10^{-10})=2.5\times10^6\,\mathrm{m^2\,V^{-1}\,s^{-1}}$.
 
-**Source/provenance:** NEET 2020, Q104. Turron provides the paper-copy transcript but explicitly says the NTA final key is unavailable; the answer is independently calculated, not claimed as an official keyed answer. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2020, Q104. Turron provides the paper-copy transcript but explicitly says the NTA final key is unavailable; the answer is independently calculated, not claimed as an official keyed answer. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 ## Power and series/parallel networks
@@ -237,7 +246,7 @@ Resistors of $100\,\Omega$ and $200\,\Omega$ are connected in parallel. Find the
 
 **Working:** Both resistors have the same potential difference. Since $H=V^2t/R$, the heat ratio is $H_{100}/H_{200}=200/100=2:1$.
 
-**Source/provenance:** NEET 2022, Q1. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2022, Q1. Turron records the NTA final-key answer (option 4). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2022-q23" title="NEET 2022 · Q23">
@@ -250,7 +259,7 @@ As temperature increases, how does electrical resistance generally change for or
 
 **Explanation:** Metals generally have a positive temperature coefficient over the usual range, while semiconductor carrier density increases strongly with temperature, generally reducing resistance.
 
-**Source/provenance:** NEET 2022, Q23. Turron records the NTA final-key answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2022, Q23. Turron records the NTA final-key answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2021-q32" title="NEET 2021 · Q32">
@@ -263,7 +272,7 @@ Four identical wires have equal length, area and material. Their equivalent resi
 
 **Working:** If each wire has resistance $R$, four in parallel give $R/4=0.25\,\Omega$, so $R=1\,\Omega$. Four in series give $4R=4\,\Omega$.
 
-**Source/provenance:** NEET 2021, Q32. Turron records the NTA final-key answer (option 3). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2021, Q32. Turron records the NTA final-key answer (option 3). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <Quiz id="ce-neet-2021-q45" title="NEET 2021 · Q45">
@@ -276,7 +285,7 @@ A current $i_1$ enters a junction and divides into two parallel branches contain
 
 **Working:** By current division, $i_3=i_1[r_2/(r_2+r_3)]$. Therefore $i_3/i_1=r_2/(r_2+r_3)$.
 
-**Source/provenance:** NEET 2021, Q45. Turron records the NTA final-key answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2021, Q45. Turron records the NTA final-key answer (option 1). [Question and official-key record](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 ## Cell combinations
@@ -291,7 +300,7 @@ $n$ identical resistors, each of resistance $R$, are connected in series to a ba
 
 **Working:** With series resistors, $I=E/[(n+1)R]$. With parallel resistors, external resistance is $R/n$, so $I_p=E/[R+R/n]=nE/[(n+1)R]=nI$. Given $I_p=10I$, $n=10$.
 
-**Source/provenance:** NEET 2018, Q14. Turron provides the paper-copy transcript but explicitly says the NTA final key is unavailable; the answer is independently derived. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
+**Third-party paper record — not official-paper-verified. Source:** NEET 2018, Q14. Turron provides the paper-copy transcript but explicitly says the NTA final key is unavailable; the answer is independently derived. [Question transcript](https://www.turron.in/neet/pyq/physics/current-electricity).
 </Quiz>
 
 <QuizResults />
