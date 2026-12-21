@@ -1,33 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
 <title id="title">Current-versus-voltage graph and resistance-measurement circuit</title>
-<desc id="desc">A source and milliammeter feed a parallel network with a 10 kilo-ohm resistor and an unknown resistance R. A voltmeter is connected across the network. The I-versus-V graph passes through 4 volts and 2 milliamperes, 6 volts and 3 milliamperes, and 8 volts and 4 milliamperes.</desc>
+<desc id="desc">A source and milliammeter feed two resistors, 10 kilo-ohms and unknown R, in parallel. A voltmeter is connected across the network. The I-versus-V graph passes through 4 volts and 2 milliamperes, 6 volts and 3 milliamperes, and 8 volts and 4 milliamperes.</desc>
 <defs><marker id="jee-iv-arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker></defs>
 <rect width="1120" height="470" fill="#ffffff"/>
 <text x="280" y="42" text-anchor="middle" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">Measurement circuit</text>
 <text x="830" y="42" text-anchor="middle" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">I–V graph</text>
-<!-- Circuit: source and milliammeter in series with the parallel 10 kΩ/R network; voltmeter across the network. -->
+<!-- Source and milliammeter feed a parallel resistor network; voltmeter is across it. -->
 <g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M95 150H170M240 150H350V120H560V330H350V260M350 330H240M170 330H95V230M95 190V150"/>
-  <path d="M350 120V175M350 245V330M560 120V175M560 245V330"/>
-  <path d="M350 120H455M455 120H560"/>
-  <path d="M350 330H455M455 330H560"/>
-  <path d="M610 150H650V330H610"/>
+  <path d="M105 130H175M245 130H370V130H590V130M370 130V185M370 250V330H105V230M105 190V130"/>
+  <path d="M370 130H470V185M470 250V330"/>
+  <path d="M590 130V185M590 250V330"/>
+  <path d="M370 330H590"/>
+  <path d="M640 130V185M640 250V330"/>
+  <path d="M590 130H640M590 330H640"/>
 </g>
 <g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
-  <rect x="170" y="132" width="70" height="36" rx="4"/>
-  <rect x="400" y="175" width="110" height="36" rx="4"/>
-  <rect x="400" y="245" width="110" height="36" rx="4"/>
+  <rect x="175" y="112" width="70" height="36" rx="4"/>
+  <rect x="452" y="185" width="36" height="65" rx="4"/>
+  <rect x="572" y="185" width="36" height="65" rx="4"/>
 </g>
-<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle">
-  <text x="205" y="157">mA</text><text x="455" y="199">10 kΩ</text><text x="455" y="269">R</text>
-  <text x="75" y="176" text-anchor="end">E</text><text x="75" y="208" text-anchor="end">DC source</text>
+<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
+  <text x="210" y="137">mA</text>
+  <text x="470" y="177">10 kΩ</text>
+  <text x="590" y="177">R</text>
+  <text x="80" y="180" text-anchor="end">E</text>
+  <text x="80" y="210" text-anchor="end" font-size="15">DC source</text>
 </g>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M78 190H112M84 215H106"/></g>
-<circle cx="630" cy="240" r="27" fill="#ffffff" stroke="var(--n0ct-accent, #0f766e)" stroke-width="3"/>
-<text x="630" y="247" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">V</text>
-<path d="M270 90H330" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#jee-iv-arr)"/>
-<text x="300" y="73" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="18">I</text>
-<!-- Graph -->
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M88 190H122M94 216H116"/></g>
+<circle cx="640" cy="220" r="28" fill="#ffffff" stroke="var(--n0ct-accent, #0f766e)" stroke-width="3"/>
+<text x="640" y="227" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">V</text>
+<path d="M275 82H340" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#jee-iv-arr)"/>
+<text x="308" y="65" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="18">I</text>
+<!-- I versus V graph -->
 <g stroke="var(--n0ct-text-primary, #111827)" stroke-width="3" fill="none">
   <path d="M700 370H1040M730 395V85"/>
 </g>
