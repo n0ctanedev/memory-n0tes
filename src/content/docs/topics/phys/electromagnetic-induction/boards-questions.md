@@ -137,31 +137,42 @@ When a magnet is moved toward a conducting coil, the induced current produces a 
 
 Motional emf is the emf induced across a conductor because it moves through a magnetic field and charges in it experience magnetic force. For a straight rod, $\mathcal E=Blv$ when the rod, its velocity and the uniform magnetic field are mutually perpendicular.
 
-### Q13 — Derive the motional emf across a rod moving perpendicular to a uniform magnetic field.
+### Q13 — Two parallel conductors $ab$ and $cd$ are joined at one end by a conductor $ac$ to form a U-shaped circuit. A conducting bar $ef$ rests across the rails and moves at constant speed $v$ parallel to them in a uniform magnetic field $B$ perpendicular to the plane of the circuit. Derive the magnitude and sense of the induced emf in the bar.
 
-**5 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section C, long question on a moving rod**
+**5 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section C, Q2**
 
 **Answer**
 
-Let a rod of length $l$ move with speed $v$ perpendicular to a uniform field $B$. A charge $q$ in the rod experiences magnetic force $F_B=qvB$. Charge separation creates an electric field $E$ within the rod. At equilibrium, electric and magnetic forces balance:
+Let the distance between the parallel rails (the length of the sliding bar) be $l$, and let the bar move through distance $x$ in time $t$.
+
+The area enclosed by the U-shaped conductor and the moving bar is
 
 $
-qE=qvB\quad\Rightarrow\quad E=vB
+A=lx.
 $
 
-The potential difference between the ends is
+The magnetic flux through the circuit is
 
 $
-\mathcal E=El=vBl
+\Phi_B=BA=Blx
 $
 
-Therefore, the magnitude of motional emf is
+for the field perpendicular to the plane. Since $B$ and $l$ are constant,
 
 $
-\boxed{|\mathcal E|=Blv}
+\left|\mathcal E\right|
+=\left|\frac{d\Phi_B}{dt}\right|
+=Bl\left|\frac{dx}{dt}\right|
+=Blv.
 $
 
-The higher-potential end is determined by the direction of $\vec v\times\vec B$ for positive charges.
+Therefore,
+
+$
+\boxed{|\mathcal E|=Blv}.
+$
+
+The direction is given by Lenz's law: the induced current creates a magnetic field opposing the change in flux caused by the sliding bar. Equivalently, use the right-hand rule for $\\vec v\\times\\vec B$ to identify the higher-potential end of the bar. The precise clockwise/anticlockwise sense depends on the specified field direction and motion direction; reversing either reverses the induced current.
 
 ### Q14 — A rod of length $0.25\,\mathrm m$ moves at $4.0\,\mathrm{m\,s^{-1}}$ perpendicular to a uniform field of $0.60\,\mathrm T$. Find the induced emf.
 
