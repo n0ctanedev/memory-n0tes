@@ -2,12 +2,12 @@
 <title id="title">JEE Advanced 2024 Paper 2 Question 4: current loop supported at PQ</title>
 <desc id="desc">A circular current loop hangs from a horizontal support axis PQ in a uniform vertical magnetic field. The loop is rotated about PQ by angle theta. Its radius and current direction are marked.</desc>
 <rect width="560" height="360" fill="#ffffff"/>
-<path d="M95 62H465" stroke="#1f2937" stroke-width="4"/>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="78" y="55">P</text><text x="474" y="55">Q</text><text x="282" y="28">Axis PQ</text><text x="430" y="120">B₀</text><text x="300" y="185">r</text><text x="185" y="315">θ</text><text x="275" y="342">schematic, not to scale</text></g>
-<g stroke="#1f2937" stroke-width="1.6" fill="none"><path d="M435 135v110m-7-10 7 10 7-10M435 255v40m-7-10 7 10 7-10"/></g>
-<g stroke="#0f766e" stroke-width="3" fill="none"><ellipse cx="280" cy="205" rx="115" ry="72" transform="rotate(-24 280 205)"/></g>
-<g stroke="#1f2937" stroke-width="2" fill="none"><path d="M280 205L390 155" stroke-dasharray="5 4"/><path d="M280 205L280 290" stroke-dasharray="5 4"/><path d="M190 150A120 80 0 0 1 225 132"/></g>
-<g fill="#1f2937"><circle cx="280" cy="205" r="4"/></g>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="16"><text x="290" y="198">O</text><text x="395" y="150">r</text><text x="230" y="150">I</text></g>
-<g stroke="#1f2937" stroke-width="1.6" fill="none"><path d="M190 285A48 48 0 0 1 235 260"/></g>
+<path d="M95 62H465" stroke="var(--sl-color-black, #1f2937)" stroke-width="4"/>
+<g fill="var(--sl-color-black, #1f2937)" font-family="Arial,sans-serif" font-size="18"><text x="78" y="55">P</text><text x="474" y="55">Q</text><text x="282" y="28">Axis PQ</text><text x="430" y="120">B₀</text><text x="300" y="185">r</text><text x="185" y="315">θ</text><text x="275" y="342">schematic, not to scale</text></g>
+<g stroke="var(--sl-color-black, #1f2937)" stroke-width="1.6" fill="none"><path d="M435 135v110m-7-10 7 10 7-10M435 255v40m-7-10 7 10 7-10"/></g>
+<g stroke="var(--sl-color-accent, #0f766e)" stroke-width="3" fill="none"><ellipse cx="280" cy="205" rx="115" ry="72" transform="rotate(-24 280 205)"/></g>
+<g stroke="var(--sl-color-black, #1f2937)" stroke-width="2" fill="none"><path d="M280 205L390 155" stroke-dasharray="5 4"/><path d="M280 205L280 290" stroke-dasharray="5 4"/><path d="M190 150A120 80 0 0 1 225 132"/></g>
+<g fill="var(--sl-color-black, #1f2937)"><circle cx="280" cy="205" r="4"/></g>
+<g fill="var(--sl-color-black, #1f2937)" font-family="Arial,sans-serif" font-size="16"><text x="290" y="198">O</text><text x="395" y="150">r</text><text x="230" y="150">I</text></g>
+<g stroke="var(--sl-color-black, #1f2937)" stroke-width="1.6" fill="none"><path d="M190 285A48 48 0 0 1 235 260"/></g>
 </svg>
