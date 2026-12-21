@@ -1,57 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
 <title id="title">Axial and equatorial fields of a bar magnet</title>
 <desc id="desc">Two panels show a bar magnet with magnetic moment from south to north. At an axial point to the right of the north pole, the far-field magnetic field is parallel to the magnetic moment. At an equatorial point above the centre, the field is opposite to the magnetic moment.</desc>
 <defs>
-  <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#1D4ED8"/></marker>
-  <marker id="darkArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#111827"/></marker>
+  <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="var(--n0ct-primary)"/></marker>
+  <marker id="darkArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="var(--n0ct-text-primary)"/></marker>
+  <style>
+    .axis{stroke:var(--n0ct-border);stroke-width:2;fill:none;stroke-dasharray:7 7}
+    .magnet{fill:var(--n0ct-surface);stroke:var(--n0ct-text-primary);stroke-width:2}
+    .north{fill:var(--n0ct-danger);opacity:.18}
+    .south{fill:var(--n0ct-highlight)}
+    .pole{font:700 25px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle}
+    .heading{font:700 26px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle}
+    .label{font:21px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle}
+    .emphasis{font:700 21px system-ui,sans-serif;fill:var(--n0ct-primary)}
+  </style>
 </defs>
-<rect width="900" height="520" fill="#FFFFFF"/>
-<path d="M450 55 V470" stroke="#CBD5E1" stroke-width="2"/>
-<g font-family="Arial, sans-serif" fill="#111827" text-anchor="middle">
-  <text x="225" y="42" font-size="26" font-weight="700">Axial point</text>
-  <text x="675" y="42" font-size="26" font-weight="700">Equatorial point</text>
+<rect width="900" height="520" fill="var(--n0ct-base)"/>
+<path d="M450 55 V470" stroke="var(--n0ct-border)" stroke-width="2"/>
+<g class="heading">
+  <text x="225" y="42">Axial point</text>
+  <text x="675" y="42">Equatorial point</text>
 </g>
-<g stroke="#94A3B8" stroke-width="2" fill="none" stroke-dasharray="7 7">
+<g class="axis">
   <path d="M65 260 H380"/>
   <path d="M520 260 H835"/>
   <path d="M675 95 V430"/>
 </g>
 <g>
-  <rect x="100" y="225" width="190" height="70" fill="#FFFFFF" stroke="#111827" stroke-width="2"/>
-  <rect x="100" y="225" width="95" height="70" fill="#DBEAFE"/>
-  <rect x="195" y="225" width="95" height="70" fill="#FEE2E2"/>
-  <path d="M195 225 V295" stroke="#111827" stroke-width="2"/>
-  <rect x="570" y="225" width="190" height="70" fill="#FFFFFF" stroke="#111827" stroke-width="2"/>
-  <rect x="570" y="225" width="95" height="70" fill="#DBEAFE"/>
-  <rect x="665" y="225" width="95" height="70" fill="#FEE2E2"/>
-  <path d="M665 225 V295" stroke="#111827" stroke-width="2"/>
+  <rect x="100" y="225" width="190" height="70" class="magnet"/>
+  <rect x="100" y="225" width="95" height="70" class="south"/>
+  <rect x="195" y="225" width="95" height="70" class="north"/>
+  <path d="M195 225 V295" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
+  <rect x="570" y="225" width="190" height="70" class="magnet"/>
+  <rect x="570" y="225" width="95" height="70" class="south"/>
+  <rect x="665" y="225" width="95" height="70" class="north"/>
+  <path d="M665 225 V295" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
 </g>
-<g font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111827" text-anchor="middle">
+<g class="pole">
   <text x="147" y="268">S</text><text x="242" y="268">N</text>
   <text x="617" y="268">S</text><text x="712" y="268">N</text>
 </g>
-<g stroke="#111827" stroke-width="4" fill="none" marker-end="url(#darkArrow)">
+<g stroke="var(--n0ct-text-primary)" stroke-width="4" fill="none" marker-end="url(#darkArrow)">
   <path d="M145 355 H265"/>
   <path d="M620 355 H740"/>
 </g>
-<g font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">
+<g class="label">
   <text x="205" y="390">Magnetic moment m</text>
   <text x="680" y="390">Magnetic moment m</text>
 </g>
-<g stroke="#1D4ED8" stroke-width="4" fill="none" marker-end="url(#blueArrow)">
+<g stroke="var(--n0ct-primary)" stroke-width="4" fill="none" marker-end="url(#blueArrow)">
   <path d="M290 260 H365"/>
   <path d="M675 120 H555"/>
 </g>
-<g fill="#1D4ED8" font-family="Arial, sans-serif" font-size="21" font-weight="700">
+<g class="emphasis">
   <text x="328" y="235" text-anchor="middle">B</text>
   <text x="615" y="102" text-anchor="middle">B</text>
 </g>
-<g fill="#111827" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+<g class="label">
   <text x="225" y="455">B is along m on the axial line</text>
   <text x="675" y="455">B is opposite to m on the equatorial line</text>
 </g>
-<circle cx="365" cy="260" r="5" fill="#1D4ED8"/>
-<circle cx="675" cy="120" r="5" fill="#1D4ED8"/>
-<text x="365" y="288" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">P</text>
-<text x="700" y="142" font-family="Arial, sans-serif" font-size="18" fill="#111827">P</text>
+<circle cx="365" cy="260" r="5" fill="var(--n0ct-primary)"/>
+<circle cx="675" cy="120" r="5" fill="var(--n0ct-primary)"/>
+<text x="365" y="288" font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)" text-anchor="middle">P</text>
+<text x="700" y="142" font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">P</text>
 </svg>
