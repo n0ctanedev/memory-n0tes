@@ -3,7 +3,7 @@ title: "Moving Charges and Magnetism — Boards Questions"
 description: "30 solved CHSE-style questions in 2-, 3- and 5-mark answer formats, sourced from official CHSE material and the Odisha Physics workbook."
 sidebar:
   label: "Boards Questions"
-  order: 3
+  order: 5
 ---
 
 # Moving Charges and Magnetism — Boards Questions
