@@ -14,7 +14,7 @@ sidebar:
 - [NCERT Class XII Physics Part I — Moving Charges and Magnetism (NDLI catalogue)](https://www.ndl.iitkgp.ac.in/se_document/ncert/ncert/84813670311b88ddf50ce16847f2dadd) — prescribed-text reference and chapter metadata.
 - [Memory-N0tes Physics syllabus map](/topics/phys/syllabus/) — chapter-level mapping to CHSE, JEE Main 2027, JEE Advanced (latest published 2026 reference) and NEET UG 2026.
 - **Do not substitute** the separate [BFC PCMB Rationalised 2024 PDF](https://chseodisha.nic.in/wp-content/uploads/2024/08/BFC-PCMB-Rationalised-2024.pdf): it is a vocational-stream document, not the regular +2 Science subject syllabus.
-- [Central syllabus and session register](/SYLLABUS/) — official source register, session boundaries and weightage rules.
+- [Central syllabus and session register](https://github.com/n0ctanedev/Memory-N0tes/blob/chapter/physics-moving-charges-and-magnetism/SYLLABUS.md) — official source register, session boundaries and weightage rules.
 - CHSE assigns **17 marks to the combined Unit III + IV group** (Magnetic Effects of Current and Magnetism + EMI and Alternating Current). This is not a chapter-wise allocation. CHSE does not publish fixed chapter-wise marks.
 
 **Scope boundary:** CHSE prescribes straight-solenoid treatment qualitatively. Quantitative ideal-solenoid treatment is kept separate from the CHSE Board core. Cyclotron, velocity-selector and toroid material is excluded because it is not explicitly present in the current exam-syllabus mapping. Do not treat them as CHSE Board requirements.
