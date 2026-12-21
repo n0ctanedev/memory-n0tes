@@ -50,6 +50,8 @@ The JEE Main bank contains **20 third-party paper records**. Tier counts: **0 of
 
 - [Turron — NEET Current Electricity PYQs, 2014–2026](https://www.turron.in/neet/pyq/physics/current-electricity). The archive lists 55 questions from 18 NEET/AIPMT papers and explicitly states that its transcripts come from published copies of papers, not NTA's own booklets; wording can vary slightly. It identifies NTA final-key answers as available for NEET 2021, 2022, 2023, NEET 2023 Manipur, NEET 2025 and the NEET 2026 re-examination (21 June). It withholds its own answer claims for papers where it does not have the NTA key; this chapter labels those answers as independently calculated.
 - [NTA — NEET official documents](https://neet.nta.nic.in/documents/). Primary source location for official papers and final answer keys.
+- [NTA — 12 May 2026 press release cancelling the 3 May 2026 NEET UG examination](https://cdnbbsr.s3waas.gov.in/s3kv0240d61c3426357e69acd5bf320061/uploads/2026/05/202605122066418251.pdf). This is the primary source for excluding questions unique to the cancelled sitting.
+- [NTA — 15 May 2026 public notice for the 21 June 2026 re-examination](https://nta.ac.in/Download/Notice/Notice_20260516152513.pdf). This is the primary source for the re-examination date used in the NEET bank.
 
 **2026 paper handling:** this bank uses the NEET 2026 re-examination held on 21 June. The separate NEET 2026 paper dated 3 May was cancelled; questions unique to that cancelled paper are deliberately excluded. Potentiometer questions in older papers are excluded because potentiometer is not part of the checked current theory scope for this chapter.
 
