@@ -1,9 +1,19 @@
 ---
 title: "Moving Charges and Magnetism — Formula Sheet"
-description: "Compact formula reference for magnetic fields, magnetic force, current loops and moving-coil galvanometers."
+description: "Compact reference for magnetic fields, magnetic forces, current loops and moving-coil galvanometers."
 sidebar:
   label: "Formula Sheet"
-  order: 4
+  order: 3
+tags:
+  - "Biot–Savart law"
+  - "Circular current loop"
+  - "Ampere circuital law"
+  - "Magnetic force"
+  - "Parallel conductors"
+  - "Magnetic dipole moment"
+  - "Moving-coil galvanometer"
+  - "Ammeter conversion"
+  - "Voltmeter conversion"
 ---
 
 # Moving Charges and Magnetism — Formula Sheet
@@ -12,79 +22,102 @@ sidebar:
 
 **Biot–Savart law**
 
-$
-dec B=rac{mu_0}{4pi}rac{I(decell	imeshat r)}{r^2}
-$
+Conditions: current element $I\,d\vec\ell$; field point at displacement $r\hat r$; $\theta$ is the angle between $d\vec\ell$ and $\hat r$.
 
 <!-- formula-result -->
 $
-oxed{dB=rac{mu_0}{4pi}rac{I,dellsin	heta}{r^2}}
+\boxed{d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}}
 $
 
-**Centre of a circular coil**
+Magnitude:
+
+<!-- formula-result -->
+$
+\boxed{dB=\frac{\mu_0}{4\pi}\frac{I\,d\ell\sin\theta}{r^2}}
+$
+
+**Circular coil — centre**
 
 Conditions: $N$ turns, radius $R$, current $I$.
 
 <!-- formula-result -->
 $
-oxed{B=rac{mu_0NI}{2R}}
+\boxed{B=\frac{\mu_0NI}{2R}}
 $
 
-**Axis of a circular coil**
+**Circular coil — axial point**
 
-Conditions: axial distance $x$ from centre.
+Conditions: distance $x$ from the centre along the coil axis.
 
 <!-- formula-result -->
 $
-oxed{B(x)=rac{mu_0NIR^2}{2(R^2+x^2)^{3/2}}}
+\boxed{B(x)=\frac{\mu_0NIR^2}{2(R^2+x^2)^{3/2}}}
 $
 
-**Infinite straight wire**
+**Infinitely long straight wire**
+
+Conditions: perpendicular distance $r$ from a straight wire carrying current $I$.
 
 <!-- formula-result -->
 $
-oxed{B=rac{mu_0I}{2pi r}}
+\boxed{B=\frac{\mu_0I}{2\pi r}}
 $
 
 **Ampere's circuital law**
 
 <!-- formula-result -->
 $
-oxed{ointec Bcdot decell=mu_0I_{mathrm{enc}}}
+\boxed{\oint\vec B\cdot d\vec\ell=\mu_0I_{\mathrm{enc}}}
 $
 
 ## Magnetic force
 
-**Moving charge**
+**Magnetic force on a moving charge**
+
+Conditions: charge $q$ moves with velocity $\vec v$ in magnetic field $\vec B$; $\theta$ is between $\vec v$ and $\vec B$.
 
 <!-- formula-result -->
 $
-oxed{ec F_B=q(ec v	imesec B)}
+\boxed{\vec F_B=q(\vec v\times\vec B)}
 $
 
-Magnitude: $F_B=|q|vBsin	heta$.
+Magnitude:
+
+<!-- formula-result -->
+$
+\boxed{F_B=|q|vB\sin\theta}
+$
 
 **Lorentz force**
 
 <!-- formula-result -->
 $
-oxed{ec F=q(ec E+ec v	imesec B)}
+\boxed{\vec F=q(\vec E+\vec v\times\vec B)}
 $
 
-**Current-carrying conductor**
+**Force on a straight current-carrying conductor**
+
+Conditions: vector length $\vec\ell$, current $I$, uniform field $\vec B$.
 
 <!-- formula-result -->
 $
-oxed{ec F=I(ecell	imesec B)}
+\boxed{\vec F=I(\vec\ell\times\vec B)}
 $
 
-Magnitude: $F=BIellsin	heta$.
-
-**Parallel long conductors**
+Magnitude:
 
 <!-- formula-result -->
 $
-oxed{rac{F}{L}=rac{mu_0I_1I_2}{2pi d}}
+\boxed{F=BI\ell\sin\theta}
+$
+
+**Force per unit length between long parallel conductors**
+
+Conditions: currents $I_1,I_2$, separation $d$.
+
+<!-- formula-result -->
+$
+\boxed{\frac FL=\frac{\mu_0I_1I_2}{2\pi d}}
 $
 
 Same-direction currents attract; opposite-direction currents repel.
@@ -93,99 +126,103 @@ Same-direction currents attract; opposite-direction currents repel.
 
 **Magnetic dipole moment**
 
-<!-- formula-result -->
-$
-oxed{m=NIA}
-$
-
-**Torque**
+Conditions: $N$ turns, current $I$, area $A$; direction is along the coil normal by the right-hand rule.
 
 <!-- formula-result -->
 $
-oxed{ec	au=ec m	imesec B}
+\boxed{\vec m=NIA\,\hat n}
 $
 
-Magnitude: $	au=NIABsin	heta$, where $	heta$ is between the coil normal and field.
+**Torque on a current loop**
+
+Conditions: $\theta$ is the angle between the coil normal and $\vec B$.
+
+<!-- formula-result -->
+$
+\boxed{\tau=NIAB\sin\theta=mB\sin\theta}
+$
+
+Vector form:
+
+<!-- formula-result -->
+$
+\boxed{\vec\tau=\vec m\times\vec B}
+$
 
 **Potential energy**
 
 <!-- formula-result -->
 $
-oxed{U=-ec mcdotec B=-mBcos	heta}
+\boxed{U=-\vec m\cdot\vec B=-mB\cos\theta}
 $
 
 ## Moving-coil galvanometer
 
 **Current sensitivity**
 
+Conditions: $N$ turns, coil area $A$, radial field $B$, torsional constant $C$.
+
 <!-- formula-result -->
 $
-oxed{S_I=rac{	heta}{I}=rac{NAB}{C}}
+\boxed{S_I=\frac{\theta}{I}=\frac{NAB}{C}}
 $
 
 **Voltage sensitivity**
 
-<!-- formula-result -->
-$
-oxed{S_V=rac{	heta}{V}=rac{NAB}{CG}}
-$
-
-**Ammeter shunt**
+Conditions: galvanometer resistance $G$.
 
 <!-- formula-result -->
 $
-oxed{S=rac{I_gG}{I-I_g}}
+\boxed{S_V=\frac{\theta}{V}=\frac{NAB}{CG}}
 $
 
-**Voltmeter series resistance**
+**Ammeter conversion — shunt**
+
+Conditions: galvanometer resistance $G$, full-scale current $I_g$, desired ammeter range $I$.
 
 <!-- formula-result -->
 $
-oxed{R=rac{V}{I_g}-G}
+\boxed{S=\frac{I_gG}{I-I_g}}
 $
 
-Symbols: $N$ = turns; $A$ = coil area; $B$ = magnetic flux density; $C$ = torsional constant; $G$ = galvanometer resistance; $I_g$ = full-scale galvanometer current; $I$ = required ammeter range; $V$ = required voltmeter range.
+**Voltmeter conversion — series resistance**
+
+Conditions: galvanometer resistance $G$, full-scale current $I_g$, desired voltmeter range $V$.
+
+<!-- formula-result -->
+$
+\boxed{R=\frac{V}{I_g}-G}
+$
 
 ## Entrance-only extension
 
-<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
-  Quantitative ideal-solenoid, cyclotron, velocity-selector and toroid formulae are included for entrance preparation only. CHSE's straight-solenoid treatment is qualitative.
-</Callout>
+:::caution[Outside CHSE Odisha Board syllabus]
+CHSE prescribes the straight solenoid qualitatively. Use the quantitative solenoid result and charged-particle radius only for the applicable entrance syllabus; do not extend this sheet with cyclotron, velocity-selector or toroid formulas unless a later official syllabus explicitly adds them.
+:::
 
 **Ideal long solenoid**
 
-<!-- formula-result -->
-$
-oxed{B=mu_0nI}
-$
-
-**Circular motion of a charged particle** (non-relativistic, $ec vperpec B$)
+Conditions: long solenoid, $n$ turns per unit length, current $I$.
 
 <!-- formula-result -->
 $
-oxed{r=rac{mv}{|q|B}}
+\boxed{B=\mu_0nI}
 $
+
+**Charged particle moving perpendicular to a uniform magnetic field**
+
+Conditions: speed $v$, mass $m$, charge magnitude $|q|$.
 
 <!-- formula-result -->
 $
-oxed{T=rac{2pi m}{|q|B}}
+\boxed{r=\frac{mv}{|q|B}}
 $
 
-<!-- formula-result -->
-$
-oxed{f=rac{|q|B}{2pi m}}
-$
+## Symbols and conventions
 
-**Velocity selector**
+- $\mu_0$: permeability of free space; $I$: conventional current; $q$: signed charge; $|q|$: charge magnitude.
+- $N$: number of turns; $R$: loop radius; $A$: loop area; $d$: wire separation; $L$: interacting wire length.
+- $G$: galvanometer resistance; $I_g$: galvanometer full-scale current; $C$: torsional constant; $\theta$: angle explicitly defined beside each formula.
+- Use the angle between the **coil normal** and $\vec B$ for $\tau=NIAB\sin\theta$; if the angle is given between the coil plane and field, convert it before substitution.
 
-<!-- formula-result -->
-$
-oxed{v=rac{E}{B}}
-$
-
-**Ideal toroid**
-
-<!-- formula-result -->
-$
-oxed{B=rac{mu_0NI}{2pi r}}
-$
+[Chapter notes](/topics/phys/moving-charges-and-magnetism/) · [Physics subject formula sheet](/topics/phys/formula-sheet/)
