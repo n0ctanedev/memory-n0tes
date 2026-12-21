@@ -10,6 +10,13 @@ sidebar:
 
 > **Source and mark policy:** The question prompts are taken from the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), the CHSE Odisha Physics Question Bank (2023), the CHSE 2024 Set-A paper, and the prescribed Class XII Physics text. The 2- and 3-mark labels below are practice-answer guidance unless an original mark value is explicitly stated. No question has been invented. The 2024 CHSE long question is explicitly identified as a 7-mark original and is presented as a shortened 5-mark practice answer; it is not mislabelled as a 5-mark historical paper question.
 
+## Quick navigation
+
+- [2-mark questions](#2-mark-questions)
+- [3-mark questions](#3-mark-questions)
+- [5-mark questions](#5-mark-questions)
+- [Source audit](#source-audit)
+
 ## 2-mark questions
 
 ### Q01 — 2 marks
