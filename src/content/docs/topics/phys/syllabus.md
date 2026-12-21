@@ -115,7 +115,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - Unit 13 lists the same detailed entrance scope: Biot–Savart/Ampere applications; parallel-current force; current-loop torque/dipole moment; galvanometer sensitivity/conversion; axial/perpendicular bar-magnet field; magnetic-dipole torque; dia-, para- and ferromagnetism and temperature effects.
 - The parallel-current force, loop torque/dipole moment and galvanometer sensitivity/conversion details are also expressly in the CHSE 2023 syllabus. Preserve the qualitative limits in CHSE Board Notes.
 
-### P5. Magnetism and Matter
+### P5. [Magnetism and Matter](/topics/phys/magnetism-and-matter/)
 
 **CHSE Odisha**
 - Bar magnet as an equivalent solenoid: qualitative treatment.
@@ -130,7 +130,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 **NEET UG 2026**
 - Unit 13: bar magnet, equivalent solenoid, axial/equatorial field, torque, magnetic field lines, magnetic materials and temperature effects.
-- Included.
+- Included. The chapter does not currently receive a JEE Advanced page: the latest published JEE Advanced 2026 syllabus does not list the permanent-bar-magnet/material-properties material; the 2027 syllabus remains unpublished at this audit.
 
 ### P6. Electromagnetic Induction
 
