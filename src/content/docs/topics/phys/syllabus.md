@@ -15,7 +15,7 @@ sidebar:
 |---|---|---|---|
 | [Electric Charges and Fields](/topics/phys/electric-charges-and-fields/) | Included; combined group I+II = 16 marks shared with Chapters 2–3 | Included — Unit 11, Electrostatics | Included — Unit 11, Electrostatics |
 | [Electrostatic Potential and Capacitance](/topics/phys/electrostatic-potential-and-capacitance/) | Included; same 16-mark combined group | Included — Unit 11 | Included — Unit 11 |
-| Current Electricity | Included; same 16-mark combined group | Included — Unit 12, Current Electricity | Included — Unit 12 |
+| [Current Electricity](/topics/phys/current-electricity/) | Included; same 16-mark combined group | Included — Unit 12, Current Electricity | Included — Unit 12 |
 | Moving Charges and Magnetism | Included; combined group III+IV = 17 marks shared with Chapters 5–7 | Included — Unit 13 | Included — Unit 13 |
 | Magnetism and Matter | Included; same 17-mark combined group | Included — Unit 13 | Included — Unit 13 |
 | Electromagnetic Induction | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
