@@ -7,6 +7,10 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import adv2017q8Svg from './assets/jee-adv-2017-p2-q8.svg?raw';
+import adv2017starSvg from './assets/jee-adv-2017-p2-q4.svg?raw';
+import adv2024q7Svg from './assets/jee-adv-2024-p2-q7.svg?raw';
 
 # Moving Charges and Magnetism — JEE Advanced
 
@@ -50,6 +54,8 @@ The loop's magnetic moment is $m_B=I\pi r^2$. Magnetic torque about PQ is $I\pi 
 
 <Quiz id="mcm-adv-03" title="JEE Advanced 2024 · Paper 2 · Q7">
 **Official JEE Advanced 2024 Paper 2 Q7 · One or more correct**
+
+<ThemeSvg svg={adv2024q7Svg} label="Positive ion entering a rectangular magnetic-field region and returning to a detector" />
 
 A positive, singly ionized atom of mass number $A_M$ is accelerated from rest by 192 V. It enters a rectangular region of width $w$ with $\vec B_0=0.1\hat k$ T and hits a detector at displacement $x$. Given $m=A_M(5/3)\times10^{-27}$ kg and $e=1.6\times10^{-19}$ C, which statements are correct?
 
@@ -172,6 +178,8 @@ For case III, the proton starts from rest, $\vec E=-E_0\hat y$ and $\vec B=B_0\h
 <Quiz id="mcm-adv-10" title="JEE Advanced 2017 · Paper 2 · Q8">
 **Third-party paper record · JEE Advanced 2017 Paper 2 Q8 · One or more correct**
 
+<ThemeSvg svg={adv2017q8Svg} label="Magnetic-field strip with entry point P1 and point P2 on the x-axis" />
+
 A uniform magnetic field $B$ fills the strip $0<x<3R/2$, directed into the page. A particle of charge $+Q$ and momentum $p$ enters from region 1 at $P_1=(0,-R)$ moving along +x. Select all correct statements.
 
 - [x] (A) If $B>\frac{2p}{3QR}$, the particle re-enters region 1.
@@ -220,7 +228,7 @@ The orbit radius is $r=mV/(|q|B)$. Reaching the far boundary requires $r>\ell$, 
 <Quiz id="mcm-adv-13" title="JEE Advanced 2018 · Paper 1 · Q5">
 **Third-party paper record · JEE Advanced 2018 Paper 1 Q5 · One or more correct**
 
-Two infinitely long wires lie along $x=+R$ and $x=-R$ in the xy-plane, carrying currents $I_1$ and $I_2$ along ±y. A circular loop of radius $R$ is centred at $(0,0,\sqrt3R)$ in a plane parallel to xy, carrying clockwise current $I$ as seen from above. Which statements are true?
+Two infinitely long wires lie along $x=+R$ and $x=-R$ in the xy-plane, carrying currents $I_1$ and $I_2$ along ±y. A positive current is defined along +y. A circular loop of radius $R$ is centred at $(0,0,\sqrt3R)$ in a plane parallel to xy, carrying clockwise current $I$ as seen from above. Which statements are true?
 
 - [x] (A) If $I_1=I_2$, the total field cannot be zero at the origin.
 - [x] (B) If $I_1>0$ and $I_2<0$, the total field can be zero at the origin.
@@ -254,7 +262,9 @@ The magnetic field is along +y. The transverse velocity component produces circu
 <Quiz id="mcm-adv-15" title="JEE Advanced 2017 · Paper 2 · Q4">
 **Third-party paper record · JEE Advanced 2017 Paper 2 Q4**
 
-A symmetric six-pointed star-shaped conducting loop (two overlapping equilateral triangles) carries current I. The distance between opposite outer vertices is $4a$. Find the magnetic-field magnitude at the centre.
+<ThemeSvg svg={adv2017starSvg} label="Symmetric star-shaped conducting loop with diametrically opposite vertices separated by 4a" />
+
+A symmetric star-shaped conducting wire loop carries current $I$ as shown. The distance between diametrically opposite vertices is $4a$. Find the magnetic-field magnitude at the centre.
 
 - [x] $\frac{\mu_0I}{4\pi a}6(\sqrt3-1)$
 - [ ] $\frac{\mu_0I}{4\pi a}6(\sqrt3+1)$
