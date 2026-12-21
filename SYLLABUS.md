@@ -276,7 +276,7 @@ The CHSE Biology subject-specific table allocates marks to the Botany/Zoology un
 
 # 7. Overview-link maintenance
 
-The chapter-wise tables in each subject's `syllabus.md` are the single source of truth for its overview links. They link only the ten overview files present in the audited repository tree at this commit; chapters without an overview remain plain text. Do not maintain a separate chapter-link inventory. Whenever a chapter overview is added, update its corresponding table cell in the same change set and verify that the repository path resolves.
+The chapter-wise tables in each subject's `syllabus.md` are the single source of truth for its overview links. They link only the eleven overview files present in the audited repository tree at this commit; chapters without an overview remain plain text. Do not maintain a separate chapter-link inventory. Whenever a chapter overview is added, update its corresponding table cell in the same change set and verify that the repository path resolves.
 
 ---
 

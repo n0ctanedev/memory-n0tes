@@ -16,6 +16,17 @@ tags:
   - "Magnetic susceptibility"
   - "Magnetic permeability"
   - "Magnetic torque"
+  - "Biot–Savart law"
+  - "Ampere circuital law"
+  - "Magnetic force"
+  - "Galvanometer"
+  - "Magnetic flux"
+  - "Faraday law"
+  - "Lenz law"
+  - "Induced emf"
+  - "Motional emf"
+  - "Self-inductance"
+  - "Mutual inductance"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
@@ -53,6 +64,37 @@ import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 - **SI permeability:** $\boxed{\mu_r=1+\chi_m}$; $\boxed{\mu=\mu_0\mu_r}$; $\boxed{B=\mu_0(H+M)}$.
 
 [Full Magnetism and Matter formula sheet](/topics/phys/magnetism-and-matter/formula-sheet/)
+## Moving Charges and Magnetism
+
+- **Biot–Savart law:** $\boxed{d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}}$.
+- **Circular loop:** centre $\boxed{B=\frac{\mu_0NI}{2R}}$; axial point $\boxed{B(x)=\frac{\mu_0NIR^2}{2(R^2+x^2)^{3/2}}}$.
+- **Ampere's law:** $\boxed{\oint\vec B\cdot d\vec\ell=\mu_0I_{\rm enc}}$; long straight wire $\boxed{B=\frac{\mu_0I}{2\pi r}}$.
+- **Ideal long solenoid (entrance extension):** $\boxed{B=\mu_0nI}$; CHSE Board treatment is qualitative only.
+- **Charge moving perpendicular to a uniform magnetic field (entrance application):** $\boxed{r=\frac{mv}{|q|B}}$.
+- **Lorentz force:** $\boxed{\vec F=q(\vec E+\vec v\times\vec B)}$; magnetic magnitude $\boxed{F_B=|q|vB\sin\theta}$.
+- **Force on a current-carrying wire:** $\boxed{\vec F=I(\vec\ell\times\vec B)}$; magnitude $\boxed{F=BI\ell\sin\theta}$.
+- **Parallel conductors:** $\boxed{\frac FL=\frac{\mu_0I_1I_2}{2\pi d}}$; same-direction currents attract, opposite-direction currents repel.
+- **Current loop:** magnetic moment $\boxed{m=NIA}$; torque $\boxed{\tau=NIAB\sin\theta=mB\sin\theta}$; potential energy $\boxed{U=-mB\cos\theta}$.
+- **Moving-coil galvanometer:** current sensitivity $\boxed{S_I=\frac{NAB}{C}}$; voltage sensitivity $\boxed{S_V=\frac{NAB}{CG}}$.
+- **Ammeter conversion:** shunt $\boxed{S=\frac{I_gG}{I-I_g}}$.
+- **Voltmeter conversion:** series resistance $\boxed{R=\frac{V}{I_g}-G}$.
+
+[Full Moving Charges and Magnetism chapter notes](/topics/phys/moving-charges-and-magnetism/) · [Chapter Formula Sheet — Moving Charges and Magnetism](/topics/phys/moving-charges-and-magnetism/formula-sheet/) · [Board questions](/topics/phys/moving-charges-and-magnetism/boards-questions/) · [JEE Main PYQs](/topics/phys/moving-charges-and-magnetism/jee-mains/) · [JEE Advanced PYQs](/topics/phys/moving-charges-and-magnetism/jee-advanced/) · [NEET PYQs](/topics/phys/moving-charges-and-magnetism/neet/)
+
+<Callout tone="warning" title="Entrance-only extension">
+  The quantitative ideal-solenoid field is kept in the chapter's entrance-only section. CHSE prescribes the straight solenoid qualitatively; cyclotron, velocity-selector and toroid formulas are not included without an explicit syllabus basis.
+</Callout>
+
+## Electromagnetic Induction
+
+- **Magnetic flux:** $\boxed{\Phi_B=BA\cos\theta}$ (uniform field; $\theta$ from area normal); general form $\boxed{\Phi_B=\int_S\vec B\cdot d\vec A}$; linkage $\boxed{\lambda=N\Phi_B}$.
+- **Faraday's law:** $\boxed{\mathcal E=-N\frac{d\Phi_B}{dt}}$; average $\boxed{\mathcal E_{avg}=-N\frac{\Delta\Phi_B}{\Delta t}}$; closed-circuit current $\boxed{I=\mathcal E/R}$.
+- **Motional emf:** $\boxed{|\mathcal E|=Blv}$ for a straight rod with rod, velocity and uniform field mutually perpendicular.
+- **Self-induction:** $\boxed{\mathcal E_L=-L\frac{dI}{dt}}$; long solenoid $\boxed{L=\frac{\mu N^2A}{\ell}}$ (long-coil approximation).
+- **Mutual induction:** $\boxed{\mathcal E_2=-M\frac{dI_1}{dt}}$; long coaxial solenoids $\boxed{M=\frac{\mu N_1N_2A_c}{\ell}}$ (shared uniform-field region).
+
+[Full Electromagnetic Induction formula sheet](/topics/phys/electromagnetic-induction/formula-sheet/)
+
 
 ## Supplementary electrostatics formulas
 

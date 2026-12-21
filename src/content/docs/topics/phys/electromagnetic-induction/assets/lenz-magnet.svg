@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<title id="t">Lenz law: north pole approaching a coil</title><desc id="d">A bar magnet's north pole approaches a conducting coil. The near face of the coil becomes north and repels the approaching magnet; the induced field points toward the magnet.</desc>
+<rect width="820" height="390" fill="var(--n0ct-base)"/>
+<g stroke="var(--n0ct-text-primary)" stroke-width="3">
+<rect x="72" y="132" width="220" height="92" rx="5" fill="var(--n0ct-highlight)"/>
+<rect x="72" y="132" width="110" height="92" fill="var(--n0ct-danger)"/>
+<rect x="182" y="132" width="110" height="92" fill="var(--n0ct-primary)"/>
+<g fill="none" stroke="var(--n0ct-accent)" stroke-width="8">
+<ellipse cx="460" cy="178" rx="32" ry="112"/><ellipse cx="495" cy="178" rx="32" ry="112"/><ellipse cx="530" cy="178" rx="32" ry="112"/><ellipse cx="565" cy="178" rx="32" ry="112"/>
+</g>
+<path d="M300 178 L390 178" stroke="var(--n0ct-secondary)" stroke-width="4" fill="none"/>
+<path d="M390 178 l-18 -10 m18 10 l-18 10" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+<path d="M440 56 L355 56" stroke="var(--n0ct-accent)" stroke-width="4" fill="none"/>
+<path d="M355 56 l18 -10 m-18 10 l18 10" stroke="var(--n0ct-accent)" stroke-width="4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
+<text x="125" y="190" fill="var(--n0ct-base)" font-weight="bold">N</text><text x="236" y="190" fill="var(--n0ct-base)" font-weight="bold">S</text>
+<text x="182" y="270">Approaching bar magnet</text><text x="520" y="330" text-anchor="middle">Conducting coil</text>
+<text x="357" y="147" fill="var(--n0ct-secondary)">Motion</text><text x="400" y="35" fill="var(--n0ct-accent)">Induced field / repulsion</text>
+<text x="520" y="365" text-anchor="middle">Near face becomes N to oppose the increasing flux.</text>
+</g></svg>

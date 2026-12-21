@@ -96,7 +96,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 /** @type {Array<[string, string]>} */
 const maths = [["relations-and-functions","Relations and Functions"],["continuity-and-differentiability","Continuity and Differentiability"],["applications-of-derivatives","Applications of Derivatives"],["integrals","Integrals"],["applications-of-integrals","Applications of the Integrals"],["vector-algebra","Vector Algebra"],["probability","Probability"]];
 /** @type {Array<[string, string]>} */
-const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["magnetism-and-matter","Magnetism and Matter"],["atoms-and-nuclei","Atoms and Nuclei"], ["semiconductor-electronics","Semiconductor Electronics"]];
+const physics = [["electric-charges-and-fields","Electric Charges and Fields"],["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],["magnetism-and-matter","Magnetism and Matter"],["moving-charges-and-magnetism","Moving Charges and Magnetism"],["atoms-and-nuclei","Atoms and Nuclei"], ["semiconductor-electronics","Semiconductor Electronics"]];
 /** @type {Array<[string, string]>} */
 const chemistry = [["organic-basics","Organic Foundations"],["solutions","Solutions"],["chemical-kinetics","Chemical Kinetics"],["electrochemistry","Electrochemistry"],["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"]];
 /** @type {Array<[string, string]>} */
