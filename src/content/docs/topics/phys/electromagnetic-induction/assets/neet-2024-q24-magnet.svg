@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" role="img" aria-labelledby="t d">
+<title id="t">NEET 2024 Q24: magnet moves from first solenoid to second</title><desc id="d">A bar magnet with north pole on the left and south pole on the right moves rightward from solenoid 1 to solenoid 2. Coil terminals A and B appear at the left coil; C and D appear at the right coil.</desc>
+<rect width="920" height="300" fill="#fff"/>
+<g stroke="#17243a" stroke-width="3" fill="none">
+<path d="M70 120 H270 M70 190 H270"/>
+<g stroke="#257b81" stroke-width="5"><path d="M95 112 q-20 18 0 36 q20 18 0 36 M130 112 q-20 18 0 36 q20 18 0 36 M165 112 q-20 18 0 36 q20 18 0 36 M200 112 q-20 18 0 36 q20 18 0 36 M235 112 q-20 18 0 36 q20 18 0 36"/></g>
+<path d="M290 155 H590" stroke="#b45b32" stroke-width="4"/>
+<path d="M590 155 l-18 -10 v20 z" fill="#b45b32"/>
+<path d="M650 120 H850 M650 190 H850"/>
+<g stroke="#257b81" stroke-width="5"><path d="M675 112 q-20 18 0 36 q20 18 0 36 M710 112 q-20 18 0 36 q20 18 0 36 M745 112 q-20 18 0 36 q20 18 0 36 M780 112 q-20 18 0 36 q20 18 0 36 M815 112 q-20 18 0 36 q20 18 0 36"/></g>
+<rect x="345" y="112" width="190" height="80" fill="#e9eef5"/>
+<rect x="345" y="112" width="95" height="80" fill="#cf4848"/>
+<rect x="440" y="112" width="95" height="80" fill="#376db5"/>
+<path d="M70 190 v45 M270 190 v45 M650 190 v45 M850 190 v45" />
+</g>
+<g fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="bold"><text x="380" y="160">N</text><text x="480" y="160">S</text></g>
+<g fill="#111827" font-family="Arial,sans-serif" font-size="21">
+<text x="150" y="85">Solenoid 1</text><text x="730" y="85">Solenoid 2</text><text x="160" y="265">A (left), B (right)</text><text x="720" y="265">C (left), D (right)</text>
+<text x="420" y="62" fill="#b45b32">v →</text>
+</g></svg>
