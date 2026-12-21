@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:#555;--n0ct-border:#888;--n0ct-primary:#2463a6;--n0ct-secondary:#d97706;--n0ct-accent:#0f766e;--n0ct-highlight:#e8f1fb;--n0ct-danger:#b91c1c;--n0ct-success:#15803d;--n0ct-warning:#b45309">
+<title id="title">Wheatstone bridge circuit</title>
+<desc id="desc">A diamond bridge with arms P, Q, R and S, a galvanometer between the top and bottom junctions and a battery across the left and right junctions. At balance the galvanometer current is zero and P over Q equals R over S.</desc>
+<rect width="760" height="400" fill="white"/>
+<g stroke="#2463a6" stroke-width="4" fill="none" stroke-linecap="round"><path d="M380 65L185 190L380 315L575 190Z"/><path d="M380 65V135M380 245V315M185 190H110V245M575 190H650V245"/><path d="M110 245V275M650 245V275"/></g>
+<g stroke="#0f766e" stroke-width="4" fill="#e8f1fb"><rect x="260" y="113" width="86" height="34" rx="5" transform="rotate(-32 303 130)"/><rect x="415" y="113" width="86" height="34" rx="5" transform="rotate(32 458 130)"/><rect x="260" y="242" width="86" height="34" rx="5" transform="rotate(32 303 259)"/><rect x="415" y="242" width="86" height="34" rx="5" transform="rotate(-32 458 259)"/></g>
+<g fill="#111" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle"><text x="285" y="115">P</text><text x="475" y="115">Q</text><text x="285" y="290">R</text><text x="475" y="290">S</text><text x="380" y="52">A</text><text x="380" y="345">C</text><text x="162" y="185">B</text><text x="598" y="185">D</text><text x="405" y="190">G</text><text x="85" y="305">Battery</text></g>
+<circle cx="380" cy="190" r="26" fill="white" stroke="#d97706" stroke-width="3"/><text x="380" y="197" fill="#111" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">G</text>
+<path d="M100 265V285M650 265V285" stroke="#d97706" stroke-width="3"/>
+<text x="380" y="390" fill="#111" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">Balance: I<tspan baseline-shift="sub" font-size="15">G</tspan> = 0; P/Q = R/S</text>
+</svg>
