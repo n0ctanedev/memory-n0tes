@@ -295,23 +295,27 @@ $
 M=\frac{N_2\Phi_{21}}{I_1}
 $
 
-### Q24 — Two adjacent coils have mutual inductance $1.5\,\mathrm H$. Current in the first coil rises from zero to $20\,\mathrm A$ in $0.50\,\mathrm s$. Find the magnitude of average emf induced in the second coil.
+### Q24 — Two coils have mutual inductance $1.5\,\mathrm H$. If the current in the primary coil changes from $0$ to $20\,\mathrm A$, find the change in flux linkage of the secondary coil.
 
-**3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q17**
+**2 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q17**
 
 **Answer**
 
-$
-\left|\frac{\Delta I_1}{\Delta t}\right|
-=\frac{20-0}{0.50}=40\,\mathrm{A\,s^{-1}}
-$
+By definition of mutual inductance,
 
 $
-|\mathcal E_2|=M\left|\frac{\Delta I_1}{\Delta t}\right|
-=1.5(40)=60\,\mathrm V
+M=\frac{\Delta(N_2\Phi_{21})}{\Delta I_1}.
 $
 
-**Result:** $60\,\mathrm V$.
+Therefore,
+
+$
+\Delta(N_2\Phi_{21})=M\Delta I_1
+=1.5(20-0)
+=30\,\mathrm{Wb\,turn}.
+$
+
+**Result:** $30\,\mathrm{Wb\,turn}$.
 
 ### Q25 — A changing current of $3.0\,\mathrm{A\,s^{-1}}$ in one coil induces an emf of $30\,\mathrm{mV}$ in a nearby coil. Find their mutual inductance.
 
