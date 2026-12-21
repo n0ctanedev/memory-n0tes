@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">Six-volt circuit with a six-ohm conductor</title>
+<desc id="desc">A single rectangular circuit contains a 6 volt cell and a 6 ohm resistor. The circuit current is 1 ampere. The conductor under study has length 10 centimetres, cross-sectional area 1 square millimetre and free-electron density 10 to the power 29 per cubic metre.</desc>
+<defs><marker id="ex-electron-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker></defs>
+<rect width="900" height="360" fill="#ffffff"/>
+<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M150 110H330M450 110H760V260H150V190M150 155V110"/>
+</g>
+<rect x="330" y="92" width="120" height="36" rx="4" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M125 155H175M135 190H165"/></g>
+<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">
+  <text x="390" y="117">6 Ω</text>
+  <text x="105" y="175" text-anchor="end">6 V</text>
+  <text x="520" y="85">Conductor under study</text>
+</g>
+<path d="M210 70H610" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#ex-electron-arrow)"/>
+<text x="410" y="50" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="19">I = 1 A (conventional current)</text>
+<text x="450" y="315" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18">L = 10 cm · A = 1 mm² · n = 10²⁹ m⁻³</text>
+</svg>
