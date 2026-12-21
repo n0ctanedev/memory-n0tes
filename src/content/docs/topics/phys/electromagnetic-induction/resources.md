@@ -62,14 +62,25 @@ The repository's entrance-question minimum is 20 native Quiz blocks per bank. So
 
 ### JEE Advanced
 
-- **5 official-paper-verified EMI questions; 1 official final-key cross-check (JEE Advanced 2025 Paper 1 Q5).**
-- **2018 Paper 1 Q4** — shared-wire LR branches; multiple-correct. [Official question paper, page 3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page=3). Answer independently derived as B, D.
-- **2020 Paper 2 Q17** — mutually coupled LR circuits and magnetic-field energy; numerical. [Official question paper, page 9](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=9). Answer independently derived as 55 mJ.
-- **2023 Paper 2 Q9** — a conducting rectangular loop moving near a long straight wire; numerical. [Official question paper, page 6](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page=6). Answer derived as 4 m s⁻¹.
-- **2025 Paper 1 Q5** — square loop entering a magnetic-field region; multiple-correct. [Official question paper, page 5](https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=5); [official final answer key, Q5 = B, D](https://www.jeeadv.ac.in/documents/p1_solutions_final.pdf#page=5).
-- **2026 Paper 1 Q2** — nested coaxial solenoids, shorted secondary and LC resonance; single-correct. [Official question paper, page 2](https://jeeadv.ac.in/documents/p1_english.pdf#page=2). The result is derived from the paper's coil geometry.
-- **Status:** 5/20, so this bank is intentionally incomplete. No third-party-only or self-written filler has been added to pretend the quota is met. Graph/matching response formats are not converted into invented MCQs; see the original papers and the status note on the JEE Advanced page.
-
+- **20 question records:** 18 checked against official IIT-JEE/JEE Advanced question-paper scans; 2 historical items are third-party transcriptions and are labelled as such in the question bank.
+- **Official-paper records (18):**
+  - IIT-JEE 2011 Paper 1 Q45 — [official paper, page 21](https://jeeadv.ac.in/past_qps/2011_1.pdf#page=21).
+  - IIT-JEE 2012 Paper 1 Q19 — [official paper, page 11](https://jeeadv.ac.in/past_qps/2012_1.pdf#page=11); Paper 2 Q16 — [official paper, page 10](https://jeeadv.ac.in/past_qps/2012_2.pdf#page=10).
+  - JEE Advanced 2013 Paper 2 Q9 and Q10 — [official paper, page 8](https://jeeadv.ac.in/past_qps/2013_2.pdf#page=8).
+  - JEE Advanced 2016 Paper 1 Q18 — [official paper, page 13](https://jeeadv.ac.in/past_qps/2016_1.pdf#page=13).
+  - JEE Advanced 2017 Paper 1 Q5 — [official paper, page 4](https://jeeadv.ac.in/past_qps/2017_1.pdf#page=4).
+  - JEE Advanced 2018 Paper 1 Q4 — [official paper, page 3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page=3).
+  - JEE Advanced 2019 Paper 1 Q6 — [official paper, page 5](https://jeeadv.ac.in/past_qps/2019_1_English.pdf#page=5).
+  - JEE Advanced 2020 Paper 1 Q2 — [official paper, page 2](https://jeeadv.ac.in/past_qps/2020_1_English.pdf#page=2); Paper 2 Q17 — [official paper, page 9](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=9).
+  - JEE Advanced 2021 Paper 1 Q15 — [official paper, page 8](https://jeeadv.ac.in/past_qps/2021_1_English.pdf#page=8); Paper 2 Q13 and Q14 — [official paper, page 7](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=7).
+  - JEE Advanced 2022 Paper 1 Q7 — [official paper, page 11](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=11).
+  - JEE Advanced 2023 Paper 2 Q9 — [official paper, page 6](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page=6).
+  - JEE Advanced 2025 Paper 1 Q5 — [official paper, page 5](https://jeeadv.ac.in/past_qps/2025_1.pdf#page=5); [official final answer key, Q5 = B, D](https://www.jeeadv.ac.in/documents/p1_solutions_final.pdf#page=5). This is the bank's explicit official final-key cross-check.
+  - JEE Advanced 2026 Paper 1 Q2 — [official paper, page 2](https://jeeadv.ac.in/documents/p1_english.pdf#page=2).
+- **Third-party transcriptions (2; not described as official-paper-verified):**
+  - IIT-JEE 2007 Paper 2 Q12 — [question record and published-key-checked solution](https://jee.aktira.app/advanced/q/iit-jee-2007-paper-2-physics-q12).
+  - JEE Advanced 2017 Paper 2 Q12 — [question transcription and solution](https://premierguru.in/jee-advanced/papers/2017-paper-2/question-12); [paper copy, page 10](https://docs.aglasem.com/view/90109888-2eff-11eb-bc98-02f21f5619c4#page=10).
+- The bank preserves original response formats (single-correct, multiple-correct and non-negative integer). Questions requiring unsupported graph/matching response layouts are not converted into invented MCQs. Only the 2025 Paper 1 Q5 final key is explicitly recorded as independently checked against an official final key; other answers are transcribed where printed in the paper or derived from the official question data.
 ### NEET
 
 - **16 third-party archive paper records; 0 independently official-paper-verified in this update; 0 independently official-final-key-verified.**
@@ -81,8 +92,8 @@ The repository's entrance-question minimum is 20 native Quiz blocks per bank. So
 ## Diagram and graph audit
 
 - The chapter notes include original SVG figures for the magnetic-flux angle convention, Lenz's-law magnet/coil response, motional emf and mutual induction. Each has a title, useful description, legible labels and a white background.
-- The JEE Advanced bank includes a diagram redrawn for 2026 Paper 1 Q2's nested-solenoid geometry. The 2025 loop-entry problem is self-contained from its vector/region description and links to its official paper diagram.
-- The JEE Advanced 2025 graph-plot item and other matching/graph-response questions were not converted to unsupported Quiz formats. They remain documented exclusions with the original paper linked.
+- The JEE Advanced bank includes source-geometry SVG redraws for the 2007 levitating ring, 2011 cylindrical tube/loop, 2017 twisted figure-eight loop, 2019 translating parabolic wire and 2026 nested solenoids. The 2025 loop-entry problem links to its official paper diagram.
+- Graph-plot and matching/graph-response formats that cannot be represented faithfully by the native quiz component are not converted into unsupported MCQs; they remain documented exclusions with the original paper linked.
 - The NEET page includes source-geometry redraws for the Re-NEET 2026 coupled coils, NEET 2025 inductor/cell/resistor circuit and NEET 2024 magnet/two-solenoid setup.
 
 ## Revision videos
@@ -101,5 +112,5 @@ The repository's entrance-question minimum is 20 native Quiz blocks per bank. So
 ## Completion and publication status
 
 - Notes, formula sheet, derivations, 30 Board questions, 25 General MCQs, 20 JEE Main archive records and 20 NEET practice entries are present.
-- The JEE Advanced bank is **5/20**. The chapter is therefore not complete against the question-bank requirements. It has intentionally **not** been registered in the Physics sidebar, Physics overview cards or Physics syllabus navigation.
+- The JEE Advanced bank contains **20 question records** (18 official-paper-scan-checked and 2 third-party transcriptions clearly labelled). The chapter meets the entrance-bank quota and is registered in the Physics sidebar and Physics overview. The official CHSE syllabus mapping remains in the Physics syllabus page.
 - No blog post, chapter announcement or PWA Chapter Update has been created.
