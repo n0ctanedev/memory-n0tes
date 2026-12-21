@@ -1,0 +1,150 @@
+---
+title: "Magnetism and Matter — Formula Sheet"
+description: "Magnetic moment, magnetisation, susceptibility, permeability, magnetic dipole fields, torque and energy."
+sidebar:
+  label: Formula Sheet
+  order: 3
+topic: phys
+tags:
+  - "Magnetic moment"
+  - "Magnetisation"
+  - "Magnetic susceptibility"
+  - "Magnetic permeability"
+  - "Magnetic dipole field"
+  - "Axial field"
+  - "Equatorial field"
+  - "Magnetic torque"
+  - "Magnetic potential energy"
+  - "Curie law"
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Magnetism and Matter — Formula Sheet
+
+## CHSE Odisha core
+
+**Bar magnet — magnetic moment**
+
+$
+\boxed{m=p_m(2l)}
+$
+
+**Magnetisation — magnetic moment per unit volume**
+
+$
+\boxed{M=\frac{m_{\mathrm{net}}}{V}}
+$
+
+**Linear susceptibility**
+
+$
+\boxed{M=\chi_m H}
+$
+
+$
+\boxed{\chi_m=\frac{M}{H}}
+$
+
+**SI permeability relations**
+
+$
+\boxed{\mu_r=1+\chi_m}
+$
+
+$
+\boxed{\mu=\mu_0\mu_r}
+$
+
+$
+\boxed{B=\mu_0(H+M)}
+$
+
+[Full Magnetism and Matter Notes](/topics/phys/magnetism-and-matter/)
+
+## JEE Main 2027 / NEET UG 2026 quantitative extension
+
+<Callout tone="warning" title="Outside CHSE qualitative-only treatment">
+  The field and dipole mechanics formulas below support entrance-exam numericals. CHSE describes the bar-magnet field and dipole torque qualitatively.
+</Callout>
+
+**Current loop / equivalent solenoid**
+
+$
+\boxed{m=NIA}
+$
+
+**Exact axial field** (magnetic length $2l$, $r>l$)
+
+$
+\boxed{B_{\mathrm{ax}}=\frac{\mu_0}{4\pi}\frac{2mr}{(r^2-l^2)^2}}
+$
+
+**Exact equatorial field**
+
+$
+\boxed{B_{\mathrm{eq}}=\frac{\mu_0}{4\pi}\frac{m}{(r^2+l^2)^{3/2}}}
+$
+
+**Short dipole / far field** ($r\gg l$)
+
+$
+\boxed{B_{\mathrm{ax}}\approx\frac{\mu_0}{4\pi}\frac{2m}{r^3}}
+$
+
+$
+\boxed{B_{\mathrm{eq}}\approx\frac{\mu_0}{4\pi}\frac{m}{r^3}}
+$
+
+**Torque**
+
+$
+\boxed{\vec\tau=\vec m\times\vec B}
+$
+
+$
+\boxed{\tau=mB\sin\theta}
+$
+
+**Potential energy**
+
+$
+\boxed{U=-\vec m\cdot\vec B=-mB\cos\theta}
+$
+
+**Slow external rotation**
+
+$
+\boxed{W_{\mathrm{ext}}=mB(\cos\theta_1-\cos\theta_2)}
+$
+
+**Curie law for an ordinary paramagnet**
+
+$
+\boxed{\chi_m=\frac{C}{T}\quad\Rightarrow\quad\chi_m\propto\frac1T}
+$
+
+## Units and constants
+
+| Quantity | SI unit |
+|---|---|
+| Magnetic dipole moment $m$ | $mathrm{A\,m^2}$ or $mathrm{J\,T^{-1}}$ |
+| Magnetisation $M$ | $mathrm{A\,m^{-1}}$ |
+| Magnetising field $H$ | $mathrm{A\,m^{-1}}$ |
+| Susceptibility $\chi_m$ | Dimensionless |
+| Permeability $\mu$ | $mathrm{H\,m^{-1}}$ or $mathrm{N\,A^{-2}}$ |
+| Magnetic flux density $B$ | $mathrm{T}$ |
+| Curie constant $C$ | Unit depends on the temperature convention and susceptibility definition |
+
+$
+\boxed{\mu_0=4\pi\times10^{-7}\ \mathrm{H\,m^{-1}}}
+$
+
+## Quick checks
+
+- For a diamagnet, $\chi_m<0$ and $\mu_r<1$.
+- For a paramagnet, $\chi_m>0$ and $\mu_r>1$ (slightly).
+- Above the Curie temperature, a ferromagnet behaves as a paramagnet.
+- Axial/equatorial far-field ratio at the same distance is $2:1$.
+- The equatorial field vector is opposite to $\vec m$.
+- Keep the exact finite-magnet expressions separate from their $r\gg l$ dipole approximations.
