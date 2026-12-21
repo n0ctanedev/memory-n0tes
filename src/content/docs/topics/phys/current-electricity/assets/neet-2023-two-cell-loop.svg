@@ -10,11 +10,11 @@
 <rect x="200" y="102" width="90" height="36" rx="4"/>
 <rect x="360" y="102" width="80" height="36" rx="4"/>
 <rect x="525" y="102" width="80" height="36" rx="4"/>
-<rect x="625" y="102" width="90" height="36" rx="4"/>
+<rect x="625" y="102" width="80" height="36" rx="4"/>
 <rect x="340" y="282" width="90" height="36" rx="4"/>
 </g>
 <g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
-<text x="245" y="127">2 Ω</text><text x="400" y="127">10 V</text><text x="565" y="127">5 V</text><text x="670" y="127">1 Ω</text><text x="385" y="307">7 Ω</text>
+<text x="245" y="127">2 Ω</text><text x="400" y="127">10 V</text><text x="565" y="127">5 V</text><text x="665" y="127">1 Ω</text><text x="385" y="307">7 Ω</text>
 <text x="120" y="110">A</text><text x="730" y="110">B</text><text x="480" y="88">E</text>
 <text x="380" y="365" fill="var(--n0ct-text-muted, #475569)">Both cell positive terminals face junction E.</text>
 </g>
