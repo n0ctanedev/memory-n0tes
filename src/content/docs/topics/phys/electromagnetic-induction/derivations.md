@@ -9,11 +9,13 @@ topic: phys
 The sign convention for induced emf is chosen by the direction of the positive loop normal. The magnitude is non-negative; the algebraic sign carries the direction from Lenz's law.
 
 ## 1. Motional emf in a straight rod: $\mathcal E=Blv$
-\begin{aligned}
-**Assumptions:** a straight conducting rod of length $l$ moves with uniform speed $v$ in a uniform magnetic field $B$. The rod, velocity and field are mutually perpendicular. The rod is part of a closed circuit only when calculating its current. \\
-**Derivation** \\
+
+**Assumptions:** a straight conducting rod of length $l$ moves with uniform speed $v$ in a uniform magnetic field $B$. The rod, velocity and field are mutually perpendicular. The rod is part of a closed circuit only when calculating its current.
+
+**Derivation**
+
 A free charge $q$ in the moving rod experiences magnetic force:
-\end{aligned}
+
 $
 F_B=qvB
 $
@@ -35,13 +37,17 @@ Therefore,
 $
 \boxed{|\mathcal E|=Blv}
 $
-\begin{aligned}
-The polarity is determined by $\vec v\times\vec B$ for positive charges. If the rod/velocity/field are not mutually perpendicular, resolve the relevant vector components or use $\mathcal E&=\int(\vec v\times\vec B)\cdot d\vec l$. \\
-## 2. Self-inductance of a long solenoid \\
-**Assumptions:** a long solenoid has $N$ turns, length $\ell$, cross-sectional area $A$, and a linear material of permeability $\mu$. End effects and flux leakage are negligible. \\
-**Derivation** \\
+
+The polarity is determined by $\vec v\times\vec B$ for positive charges. If the rod/velocity/field are not mutually perpendicular, resolve the relevant vector components or use $\mathcal E=\int(\vec v\times\vec B)\cdot d\vec l$.
+
+## 2. Self-inductance of a long solenoid
+
+**Assumptions:** a long solenoid has $N$ turns, length $\ell$, cross-sectional area $A$, and a linear material of permeability $\mu$. End effects and flux leakage are negligible.
+
+**Derivation**
+
 Turns per unit length:
-\end{aligned}
+
 $
 n=\frac{N}{\ell}
 $
@@ -69,11 +75,13 @@ By the definition $N\Phi_B=LI$,
 $
 \boxed{L=\frac{\mu N^2A}{\ell}}
 $
-\begin{aligned}
-Hence, for this ideal solenoid, $L\propto\mu$, $L\propto N^2$, $L\propto A$ and $L\propto1/\ell$. \\
-## 3. Back emf due to self-induction \\
+
+Hence, for this ideal solenoid, $L\propto\mu$, $L\propto N^2$, $L\propto A$ and $L\propto1/\ell$.
+
+## 3. Back emf due to self-induction
+
 For a fixed linear coil, flux linkage is proportional to current:
-\end{aligned}
+
 $
 N\Phi_B=LI
 $
@@ -89,12 +97,15 @@ Since $L$ is constant for fixed geometry and a linear medium,
 $
 \boxed{\mathcal E_L=-L\frac{dI}{dt}}
 $
-\begin{aligned}
-The negative sign means the induced emf opposes the current change. If the current is constant, $dI/dt&=0$ and the self-induced emf is zero. \\
-## 4. Mutual inductance of two long coaxial solenoids \\
-**Assumptions:** two long coaxial solenoids share a nearly uniform magnetic-field region of area $A_c$ and length $\ell$. Coil 1 has $N_1$ turns and coil 2 has $N_2$ turns. End effects, leakage flux and nonlinear permeability are neglected. \\
+
+The negative sign means the induced emf opposes the current change. If the current is constant, $dI/dt=0$ and the self-induced emf is zero.
+
+## 4. Mutual inductance of two long coaxial solenoids
+
+**Assumptions:** two long coaxial solenoids share a nearly uniform magnetic-field region of area $A_c$ and length $\ell$. Coil 1 has $N_1$ turns and coil 2 has $N_2$ turns. End effects, leakage flux and nonlinear permeability are neglected.
+
 Current $I_1$ in coil 1 produces a field in the shared region:
-\end{aligned}
+
 $
 B_1=\mu\frac{N_1}{\ell}I_1
 $
@@ -102,15 +113,19 @@ $
 Flux through one turn of coil 2:
 
 $
-\Phi_{21}=B_1A_c
-=\mu\frac{N_1A_c}{\ell}I_1
+\begin{aligned}
+\Phi_{21}&=B_1A_c \\
+&=\mu\frac{N_1A_c}{\ell}I_1
+\end{aligned}
 $
 
 Flux linkage of coil 2:
 
 $
-N_2\Phi_{21}
-=\mu\frac{N_1N_2A_c}{\ell}I_1
+\begin{aligned}
+N_2\Phi_{21} \\
+&=\mu\frac{N_1N_2A_c}{\ell}I_1
+\end{aligned}
 $
 
 Using $N_2\Phi_{21}=MI_1$,
@@ -118,12 +133,15 @@ Using $N_2\Phi_{21}=MI_1$,
 $
 \boxed{M=\frac{\mu N_1N_2A_c}{\ell}}
 $
-\begin{aligned}
-For the fixed, linear, reciprocal system the mutual inductance is the same when coil labels are interchanged: $M_{12}&=M_{21}$. \\
-## 5. Mutual inductance of concentric circular loops when $b\gg a$ \\
-**Assumptions:** a large circular loop of radius $b$ carries current $I$; a small loop of radius $a$ is concentric and coplanar with it, with $b\gg a$. The magnetic field from the large loop is approximately uniform across the small loop. \\
+
+For the fixed, linear, reciprocal system the mutual inductance is the same when coil labels are interchanged: $M_{12}=M_{21}$.
+
+## 5. Mutual inductance of concentric circular loops when $b\gg a$
+
+**Assumptions:** a large circular loop of radius $b$ carries current $I$; a small loop of radius $a$ is concentric and coplanar with it, with $b\gg a$. The magnetic field from the large loop is approximately uniform across the small loop.
+
 The magnetic field at the centre of the large loop is:
-\end{aligned}
+
 $
 B\approx\frac{\mu_0I}{2b}
 $
@@ -131,8 +149,10 @@ $
 Flux through the small loop:
 
 $
-\Phi_{21}\approx B(\pi a^2)
-=\frac{\mu_0I\pi a^2}{2b}
+\begin{aligned}
+\Phi_{21}\approx B(\pi a^2) \\
+&=\frac{\mu_0I\pi a^2}{2b}
+\end{aligned}
 $
 
 For one-turn loops, $M=\Phi_{21}/I$:
