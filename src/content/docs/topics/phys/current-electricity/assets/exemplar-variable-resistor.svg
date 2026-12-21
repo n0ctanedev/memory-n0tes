@@ -1,28 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
-<title id="title">A variable resistor in parallel with a fixed resistor across a battery with internal resistance</title>
-<desc id="desc">A battery of emf V and internal resistance r supplies two parallel branches between nodes A and B: a fixed resistor R and a variable resistor R prime. The variable resistance ranges from R zero to infinity, with r much less than R and R much less than R zero.</desc>
-<defs><marker id="ex-var-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker></defs>
+<title id="title">Variable resistance in parallel with a fixed resistor across a real cell</title>
+<desc id="desc">A real battery of emf V and internal resistance r supplies a parallel combination between nodes A and B. The upper branch contains a variable resistance R prime, the lower branch contains a fixed resistor R, and the battery's internal resistance is in series with the source along the bottom branch. R prime varies from R zero to infinity, with r much smaller than R and R much smaller than R zero.</desc>
+<defs><marker id="ex-var-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker><marker id="ex-var-pointer" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary, #d97706)"/></marker></defs>
 <rect width="900" height="440" fill="#ffffff"/>
 <g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M120 150H235M335 150H405V150H650V310H120V260M120 205V150"/>
-<path d="M405 150V190M405 270V310M650 150V190M650 270V310"/>
-<path d="M405 150H650M405 310H650"/>
+  <path d="M140 125V170M140 245V350H260M355 350H445M545 350H745V125H140"/>
+  <path d="M140 125H280M380 125H745"/>
+  <path d="M140 210H280M380 210H745"/>
 </g>
 <g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
-<rect x="235" y="132" width="100" height="36" rx="4"/>
-<rect x="480" y="190" width="100" height="36" rx="4"/>
-<rect x="480" y="270" width="100" height="36" rx="4"/>
+  <rect x="280" y="107" width="100" height="36" rx="4"/>
+  <rect x="280" y="192" width="100" height="36" rx="4"/>
+  <rect x="445" y="332" width="100" height="36" rx="4"/>
 </g>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M96 205H144M106 260H134"/></g>
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
+  <path d="M112 170H168M122 245H158"/>
+</g>
 <g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
-<text x="285" y="157">r</text><text x="530" y="213">R′</text><text x="530" y="293">R</text>
-<text x="120" y="185">A</text><text x="650" y="185">B</text>
-<text x="75" y="236" text-anchor="end">V</text>
+  <text x="330" y="132">R′</text><text x="330" y="217">R</text><text x="495" y="357">r</text>
+  <text x="105" y="155" text-anchor="end">A</text><text x="105" y="266" text-anchor="end">V</text><text x="762" y="112">B</text>
 </g>
-<path d="M160 92H330" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#ex-var-arrow)"/>
-<text x="245" y="73" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="18">I</text>
-<path d="M510 172L555 135" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
-<path d="M555 135L548 155L568 148Z" fill="var(--n0ct-secondary, #d97706)"/>
-<text x="590" y="125" fill="var(--n0ct-secondary, #d97706)" font-family="system-ui,sans-serif" font-size="18">Variable</text>
-<text x="450" y="375" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18">R′ varies from R₀ to ∞;  r ≪ R ≪ R₀</text>
+<path d="M330 105L366 75" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="none" marker-end="url(#ex-var-pointer)"/>
+<path d="M180 55H380" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#ex-var-current)"/>
+<text x="280" y="38" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="19">Total current I</text>
+<text x="450" y="410" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18">R′ varies from R₀ to ∞;  r ≪ R ≪ R₀</text>
 </svg>
