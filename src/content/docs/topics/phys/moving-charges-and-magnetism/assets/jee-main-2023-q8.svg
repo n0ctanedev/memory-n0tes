@@ -1,0 +1,10 @@
+<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
+<title id="title">JEE Main 2023 semicircular arc above a straight conductor</title>
+<desc id="desc">A horizontal straight conductor passes through the endpoints of a semicircular arc above it. Current flows to the right along the straight wire and along the upper semicircular arc from left to right. O is the centre of the arc.</desc>
+<rect width="560" height="320" fill="var(--n0ct-base)"/>
+<path d="M45 230H515 M165 230A115 115 0 0 1 395 230" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<g stroke="var(--n0ct-accent)" stroke-width="2.5" fill="none"><path d="M70 230h60m-9-7 9 7-9 7"/><path d="M280 115A70 70 0 0 1 350 155"/></g>
+<circle cx="280" cy="230" r="4" fill="var(--n0ct-text-primary)"/>
+<path d="M280 230V115" stroke="var(--n0ct-text-primary)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="18"><text x="290" y="225">O</text><text x="290" y="170">R</text><text x="70" y="205">I →</text><text x="425" y="205">I →</text><text x="250" y="92">Arc current</text></g>
+</svg>

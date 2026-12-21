@@ -1,0 +1,402 @@
+---
+title: "Moving Charges and Magnetism — JEE Advanced"
+description: "20 distinct JEE Advanced/IIT-JEE PYQs, with linked subparts counted once and independently checked solutions."
+sidebar:
+  label: "JEE Advanced"
+  order: 7
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import adv2017q8Svg from './assets/jee-adv-2017-p2-q8.svg?raw';
+import adv2024q7Svg from './assets/jee-adv-2024-p2-q7.svg?raw';
+import adv2024q4Svg from './assets/jee-adv-2024-p2-q4.svg?raw';
+
+# Moving Charges and Magnetism — JEE Advanced
+
+> **Syllabus boundary:** The current JEE Advanced Physics syllabus includes Biot–Savart and Ampere laws, fields near a straight wire/on the axis of a circular coil/inside a long solenoid, force on a moving charge and current-carrying wire in a uniform field, current-loop magnetic moment and torque, and moving-coil galvanometer conversions. Questions are retained only where their core tested concept falls within this scope. This is a 20-distinct-question historical PYQ set (22 Quiz blocks because the shared 2017 Q13–Q15 stem is retained as linked subparts); older papers are labelled IIT-JEE.
+
+## Official-paper-verified PYQs
+
+<Quiz id="mcm-adv-01" title="JEE Advanced 2024 · Paper 1 · Q2">
+**Verified PYQ · official paper checked · JEE Advanced 2024 Paper 1 Physics Q2 · answer independently derived**
+
+An infinitely long wire on the z-axis carries current $I$ along $+z$. Find the magnitude of $\int\vec B\cdot d\vec l$ along the straight line from $(-\sqrt3a,a,0)$ to $(a,a,0)$.
+
+- [x] $7\mu_0I/24$
+- [ ] $7\mu_0I/12$
+- [ ] $\mu_0I/8$
+- [ ] $\mu_0I/6$
+
+---
+
+For a long wire, $\vec B=(\mu_0I/2\pi r)\hat\phi$ and $\vec B\cdot d\vec l=(\mu_0I/2\pi)d\phi$. The endpoint polar angles are $150^\circ$ and $45^\circ$, so $|\Delta\phi|=105^\circ=7\pi/12$. The integral magnitude is $\frac{\mu_0I}{2\pi}\frac{7\pi}{12}=\boxed{7\mu_0I/24}$, option A.
+
+[Question locator]( https://jeeadv.ac.in/past_qps/2024_1_English.pdf )
+</Quiz>
+
+<Quiz id="mcm-adv-02" title="JEE Advanced 2024 · Paper 2 · Q4">
+**Verified PYQ · official paper checked · JEE Advanced 2024 Paper 2 Physics Q4 · answer independently derived**
+
+<ThemeSvg svg={adv2024q4Svg} />
+
+A stiff insulated wire forms a circular loop of radius $r$ and mass $m$, with two tangential ends supported at P and Q. It hangs vertically in a uniform vertical field $B_0$. When current $I$ is passed, the loop rotates about PQ by angle $\theta$. Which relation is correct?
+
+- [x] $\tan\theta=\pi rIB_0/(mg)$
+- [ ] $\tan\theta=2\pi rIB_0/(mg)$
+- [ ] $\tan\theta=\pi rIB_0/(2mg)$
+- [ ] $\tan\theta=mg/(\pi rIB_0)$
+
+---
+
+The loop's magnetic moment is $m_B=I\pi r^2$. Magnetic torque about PQ is $I\pi r^2B_0\cos\theta$; gravitational torque is $mgr\sin\theta$. Equating gives $\tan\theta=\pi rIB_0/(mg)$, option A.
+
+[Question locator]( https://jeeadv.ac.in/past_qps/2024_2_English.pdf )
+</Quiz>
+
+<Quiz id="mcm-adv-03" title="JEE Advanced 2024 · Paper 2 · Q7">
+**Verified PYQ · official paper checked · JEE Advanced 2024 Paper 2 Physics Q7 · one or more correct; answer independently derived**
+
+<ThemeSvg svg={adv2024q7Svg} />
+
+A positive, singly ionized atom of mass number $A_M$ is accelerated from rest by 192 V. It enters a rectangular region of width $w$ with $\vec B_0=0.1\hat k$ T and hits a detector at displacement $x$. Given $m=A_M(5/3)\times10^{-27}$ kg and $e=1.6\times10^{-19}$ C, which statements are correct?
+
+- [x] (A) For $H^+$, $x=4$ cm.
+- [x] (B) For $A_M=144$, $x=48$ cm.
+- [ ] (C) For $1\leq A_M\leq196$, minimum detector height is 55 cm.
+- [x] (D) For $A_M=196$, minimum magnetic-region width is 56 cm.
+
+---
+
+Energy gain gives $qV=mv^2/2$, so $r=\sqrt{2mV/q}/B_0=2\sqrt{A_M}$ cm. The detector displacement is $x=2r=4\sqrt{A_M}$ cm. Thus A and B are true. The detector height range is $56-4=52$ cm, not 55 cm. The ion follows a semicircle inside the magnetic region. Its maximum penetration into the field is the diameter $w_{\min}=2r$. For $A_M=196$, $r=2\sqrt{196}=28$ cm, so $w_{\min}=56$ cm and D is true. Correct selection: A, B and D.
+
+[Official question-paper locator](https://jeeadv.ac.in/past_qps/2024_2_English.pdf)
+</Quiz>
+
+<Quiz id="mcm-adv-04" title="JEE Advanced 2013 · Paper 1 · Q13">
+**Verified PYQ · official paper checked · JEE Advanced 2013 Paper 1 Physics Q13 · one or more correct; answer independently derived**
+
+A particle of mass $M$ and positive charge $Q$ moves initially with constant velocity $\vec u_1=4\hat i$ m s$^{-1}$ into a region of uniform magnetic field perpendicular to the xy-plane. The field region extends from $x=0$ to $x=L$ for all y. It emerges after 10 ms with velocity $\vec u_2=2(\sqrt3\hat i+\hat j)$ m s$^{-1}$. Select all correct statements.
+
+- [x] (A) The magnetic field is along the $-z$ direction.
+- [ ] (B) The magnetic field is along the $+z$ direction.
+- [x] (C) $B=\frac{50\pi M}{3Q}$ in SI units.
+- [ ] (D) $B=\frac{100\pi M}{3Q}$ in SI units.
+
+---
+
+The speed is unchanged: $|\vec u_2|=4$ m s$^{-1}$. The velocity turns from +x towards +y by $30^\circ=\pi/6$. At entry, the magnetic force must point +y; for a positive charge, $\hat i\times(-\hat k)=+\hat j$, so the field is along -z (A). The angular speed is $\omega=QB/M$, and $\omega t=\pi/6$. With $t=10^{-2}$ s,
+$B=\frac{M\pi}{6Q(10^{-2})}=\boxed{\frac{50\pi M}{3Q}}$, so C is true.
+
+[Official question-paper locator](https://jeeadv.ac.in/past_qps/2013_1.pdf#page=9) · [Published solution locator](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2013/Papers/Question-Paper-1-Code-1.pdf#page=11)
+</Quiz>
+
+
+## Third-party paper records · not official-paper-verified · official-paper match not independently repeated in this bank
+
+<Quiz id="mcm-adv-05" title="JEE Advanced 2021 · Paper 1 · Q17">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2021 Paper 1 Q17**
+
+An alpha particle (mass 4 amu, charge $+2e$) and a singly charged sulfur ion (mass 32 amu, charge $+e$) start from rest, are accelerated through the same potential V, and enter a uniform magnetic field perpendicular to their velocities. Find $r_S/r_\alpha$.
+
+[[4]]
+
+---
+
+For acceleration through the same potential, $v=\sqrt{2qV/m}$ and $r=mv/(qB)=\sqrt{2mV/q}/B$. Hence $r_S/r_\alpha=\sqrt{(32/e)/(4/(2e))}=\sqrt{16}=\boxed4$.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2021-paper-1-physics-q17 )
+</Quiz>
+
+<Quiz id="mcm-adv-06" title="JEE Advanced 2018 · Paper 1 · Q12">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2018 Paper 1 Q12 · Numerical value**
+
+In the xy-plane, $y>0$ has uniform field $B_1\hat k$ and $y<0$ has $B_2\hat k$. A positive particle is projected from the origin along +y with speed $v_0=\pi$ m s$^{-1}$. It crosses the x-axis from below for the first time at $t=T$. If $B_2=4B_1$, find the average speed along the x-axis over time $T$.
+
+[[2.00]]
+
+---
+
+The radii are $r_1=mv_0/(qB_1)$ and $r_2=r_1/4$. The total x-distance along the two semicircular portions is $\Delta x=2(r_1+r_2)$. Their total time is $T=\pi(r_1+r_2)/v_0$. Hence the average speed along x is $\Delta x/T=2v_0/\pi=\boxed{2.00\ \mathrm{m\,s^{-1}}}$, the published answer. The wording has also been interpreted as net x-displacement in some secondary solutions; the published solution uses total x-distance and gives 2.00.
+
+[Question locator](https://jee.aktira.app/advanced/q/jee-advanced-2018-paper-1-physics-q12)
+</Quiz>
+
+## Shared-stem set · JEE Advanced 2017 Paper 1 Q13–Q15
+
+The following three linked single-correct subparts use one common three-column data table and count as **one distinct source stem**.
+
+<Quiz id="mcm-adv-07" title="JEE Advanced 2017 · Paper 1 · Q13">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2017 Paper 1 Q13**
+
+Use the shared data table below. A charged particle (electron or proton) starts at the origin. The four possible velocity/particle cases are: I electron, $\vec v=2(E_0/B_0)\hat x$; II electron, $\vec v=(E_0/B_0)\hat y$; III proton, $\vec v=0$; IV proton, $\vec v=2(E_0/B_0)\hat x$. Electric-field choices: (i) $E_0\hat z$; (ii) $-E_0\hat y$; (iii) $-E_0\hat x$; (iv) $E_0\hat x$. Magnetic-field choices: (P) $-B_0\hat x$; (Q) $B_0\hat x$; (R) $B_0\hat y$; (S) $B_0\hat z$. In which combination does the particle move in a straight line with constant velocity?
+
+- [ ] (III), (ii), (R)
+- [ ] (IV), (i), (S)
+- [ ] (III), (iii), (P)
+- [x] (II), (iii), (S)
+
+---
+
+For case II, the electron has $\vec v=(E_0/B_0)\hat y$, $\vec E=-E_0\hat x$ and $\vec B=B_0\hat z$. Then $\vec v\times\vec B=E_0\hat x$, and for an electron the magnetic force is opposite, $-eE_0\hat x$, cancelling the electric force $+eE_0\hat x$. Option D.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2017-paper-1-physics-q13 )
+</Quiz>
+
+<Quiz id="mcm-adv-08" title="JEE Advanced 2017 · Paper 1 · Q14">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2017 Paper 1 Q14**
+
+Using the shared three-column data in Q13, in which case will the particle describe a helical path with axis along the positive z-direction?
+
+- [x] (IV), (i), (S)
+- [ ] (II), (ii), (R)
+- [ ] (III), (iii), (P)
+- [ ] (IV), (ii), (R)
+
+---
+
+Choose IV (proton, $\vec v=2(E_0/B_0)\hat x$), electric field (i) $E_0\hat z$, and magnetic field (S) $B_0\hat z$. The magnetic field bends the transverse x-velocity into circular motion in the xy-plane; the electric field accelerates the particle along +z. The trajectory is helical about +z with increasing pitch. Option A.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2017-paper-1-physics-q14 )
+</Quiz>
+
+<Quiz id="mcm-adv-09" title="JEE Advanced 2017 · Paper 1 · Q15">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2017 Paper 1 Q15**
+
+Using the shared three-column data in Q13, in which case does the particle move in a straight line along the negative y-axis?
+
+- [ ] (II), (iii), (Q)
+- [x] (III), (ii), (R)
+- [ ] (IV), (ii), (S)
+- [ ] (III), (ii), (P)
+
+---
+
+For case III, the proton starts from rest, $\vec E=-E_0\hat y$ and $\vec B=B_0\hat y$. The electric force accelerates it along $-y$; its velocity remains parallel to the magnetic field, so the magnetic force is zero throughout. Option B.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2017-paper-1-physics-q15 )
+</Quiz>
+
+<Quiz id="mcm-adv-10" title="JEE Advanced 2017 · Paper 2 · Q8">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2017 Paper 2 Q8 · One or more correct**
+
+<ThemeSvg svg={adv2017q8Svg} />
+
+A uniform magnetic field $B$ fills the strip $0<x<3R/2$, directed into the page. A particle of charge $+Q$ and momentum $p$ enters from region 1 at $P_1=(0,-R)$ moving along +x. Select all correct statements.
+
+- [x] (A) If $B>\frac{2p}{3QR}$, the particle re-enters region 1.
+- [x] (B) If $B=\frac{8p}{13QR}$, it enters region 3 through $P_2$ on the x-axis.
+- [ ] (C) For the longest path that still returns to region 1, the momentum change from $P_1$ to the farthest point is $p/\sqrt2$.
+- [ ] (D) For fixed $B,Q,v$, the re-entry distance is inversely proportional to mass.
+
+---
+
+The orbit radius is $r=p/(QB)$. It returns to region 1 when $r<3R/2$, giving A. The circle passes through $P_2$ when $r=13R/8$, giving B. At the farthest point the momentum is perpendicular to its initial direction, so $|\Delta\vec p|=\sqrt2p$, not $p/\sqrt2$; C is false. Re-entry distance is $2r=2mv/(QB)$, proportional to mass, not inversely; D is false. Correct: A and B.
+
+[Question locator](https://jee.aktira.app/advanced/q/jee-advanced-2017-paper-2-physics-q8)
+</Quiz>
+
+<Quiz id="mcm-adv-11" title="JEE Advanced 2014 · Paper 1 · Q14">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2014 Paper 1 Q14**
+
+Two parallel wires are separated by $X_0$. A charge moves between them at distance $X_1$ from one wire. The wires carry equal currents in the same direction, giving path radius $R_1$; with opposite currents the radius is $R_2$. If $X_0/X_1=3$, find $R_1/R_2$.
+
+[[3]]
+
+---
+
+At the point, for same-direction currents the fields oppose: $B_s\propto1/X_1-1/(X_0-X_1)$. For opposite directions they add: $B_o\propto1/X_1+1/(X_0-X_1)$. With $X_0=3X_1$, $B_o/B_s=(1+1/2)/(1-1/2)=3$. Since $R\propto1/B$, $R_1/R_2=B_o/B_s=\boxed3$.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2014-paper-1-physics-q14 )
+</Quiz>
+
+<Quiz id="mcm-adv-12" title="IIT-JEE 2008 · Paper 1 · Q9">
+**Third-party paper record · not official-paper-verified · IIT-JEE 2008 Paper 1 Q9 · One or more correct**
+
+A particle of mass $m$ and charge $q$ enters Region II normally to its boundary. Region II has uniform magnetic field $B$ perpendicular to the page and width $\ell$. Select all correct statements.
+
+- [x] (A) It enters Region III only if $V>q\ell B/m$.
+- [ ] (B) It enters Region III only if $V<q\ell B/m$.
+- [x] (C) Path length in Region II is maximum when $V=q\ell B/m$.
+- [x] (D) Time spent in Region II is the same for any $V$ if it returns to Region I.
+
+---
+
+The orbit radius is $r=mV/(|q|B)$. Reaching the far boundary requires $r>\ell$, giving A. The path length in the field region is greatest at the limiting tangent case $r=\ell$, giving C. If the particle returns to Region I, it traverses a semicircle; the time is $\pi m/(|q|B)$, independent of speed, giving D. B is false. Correct: A, C and D.
+
+[Question locator](https://jee.aktira.app/advanced/q/iit-jee-2008-paper-1-physics-q9)
+</Quiz>
+
+<Quiz id="mcm-adv-13" title="JEE Advanced 2018 · Paper 1 · Q5">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2018 Paper 1 Q5 · One or more correct**
+
+Two infinitely long wires lie along $x=+R$ and $x=-R$ in the xy-plane, carrying currents $I_1$ and $I_2$ along ±y. A positive current is defined along +y. A circular loop of radius $R$ is centred at $(0,0,\sqrt3R)$ in a plane parallel to xy, carrying clockwise current $I$ as seen from above. Which statements are true?
+
+- [x] (A) If $I_1=I_2$, the total field cannot be zero at the origin.
+- [x] (B) If $I_1>0$ and $I_2<0$, the total field can be zero at the origin.
+- [ ] (C) If $I_1<0$ and $I_2>0$, the total field can be zero at the origin.
+- [x] (D) If $I_1=I_2$, the z-component of the field at the loop centre is $-\mu_0I/(2R)$.
+
+---
+
+At the origin, equal wire currents produce cancelling z-components, but the loop's axial field remains non-zero, so A is true. With $I_1>0$ and $I_2<0$, the two wire fields add in +z and can cancel the loop's -z field for a suitable current ratio, so B is true. If $I_1<0$ and $I_2>0$, both wire fields and the loop field point -z, so C is false. At the loop centre, equal wire currents give cancelling z-components; only the loop contributes $-\mu_0I/(2R)$, so D is true. Correct: A, B and D.
+
+[Question locator](https://jee.aktira.app/advanced/q/jee-advanced-2018-paper-1-physics-q5)
+</Quiz>
+
+<Quiz id="mcm-adv-14" title="IIT-JEE 2012 · Paper 1 · Q14">
+**Third-party paper record · not official-paper-verified · IIT-JEE 2012 Paper 1 Q14 · One or more correct**
+
+A positive charge moves in simultaneous uniform fields $\vec E=E_0\hat j$ and $\vec B=B_0\hat j$. At $t=0$, its velocity lies in the xy-plane and makes angle $\theta$ with +x. Which statements are correct for $t>0$?
+
+- [ ] (A) If $\theta=0^\circ$, it moves in a circular path in the xz-plane.
+- [ ] (B) If $\theta=0^\circ$, it undergoes a constant-pitch helix along y.
+- [x] (C) If $\theta=10^\circ$, it undergoes helical motion with pitch increasing with time along +y.
+- [x] (D) If $\theta=90^\circ$, it undergoes linear accelerated motion along +y.
+
+---
+
+The magnetic field is along +y. The transverse velocity component produces circular motion; the parallel component is accelerated by the electric field. At $\theta=0^\circ$, there is no initial y component, so the pitch is not constant. At $10^\circ$, the y component increases under the electric field, so pitch increases (C). At $90^\circ$, velocity is parallel to both fields, the magnetic force is zero and the electric force accelerates the charge linearly along +y (D). Correct: C and D.
+
+[Question locator](https://jee.aktira.app/advanced/q/iit-jee-2012-paper-1-physics-q14)
+</Quiz>
+
+
+
+<Quiz id="mcm-adv-16" title="JEE Advanced 2019 · Paper 1 · Q12">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2019 Paper 1 Q12**
+
+Two identical galvanometers have resistance 10 $\Omega$ and full-scale current 2 $\mu$A. One is converted to a 100 mV voltmeter and the other to a 1 mA ammeter. Used with a 1000 $\Omega$ resistor in an Ohm's-law setup, which statements are correct? (A) Voltmeter resistance 100 k$\Omega$. (B) Ammeter resistance 0.02 $\Omega$. (C) Measured resistance lies between 978 and 982 $\Omega$. (D) With a 5 $\Omega$ cell internal resistance, measured R exceeds 1000 $\Omega$.
+
+- [ ] A and B
+- [x] B and C
+- [ ] A and D
+- [ ] C and D
+
+---
+
+Voltmeter series resistance is $R=0.1/(2\times10^{-6})-10=49,990\ \Omega$, so A is false. Ammeter shunt is $S=I_gG/(I-I_g)\approx0.020\ \Omega$, so B is true. With the voltmeter across the resistor and ammeter measuring total current, the measured value is $1000\parallel49,990\approx980.4\ \Omega$, so C is true. Cell internal resistance changes circuit voltage, not this parallel-resistance ratio; D is false. Answer B and C.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2019-paper-1-physics-q12 )
+</Quiz>
+
+<Quiz id="mcm-adv-17" title="JEE Advanced 2018 · Paper 2 · Q10">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2018 Paper 2 Q10**
+
+A moving-coil galvanometer has 50 turns, area $2\times10^{-4}$ m$^2$ per turn, field 0.02 T, torsional constant $10^{-4}$ N m rad$^{-1}$, full-scale deflection 0.2 rad and coil resistance 50 $\Omega$. Find the shunt needed to convert it to a 0–1.0 A ammeter.
+
+[[5.56]]
+
+---
+
+At full scale, $NI_gAB=C\theta$, so $I_g=10^{-4}(0.2)/(50\times2\times10^{-4}\times0.02)=0.1$ A. Shunt $S=I_gG/(I-I_g)=0.1(50)/(1.0-0.1)=\boxed{5.56\ \Omega}$.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2018-paper-2-physics-q10 )
+</Quiz>
+
+<Quiz id="mcm-adv-18" title="JEE Advanced 2014 · Paper 1 · Q16">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2014 Paper 1 Q16**
+
+A galvanometer gives full-scale deflection at 0.006 A. A 4990 $\Omega$ series resistor converts it to a 0–30 V voltmeter. If connected to a shunt of $(2n/249)\ \Omega$, it becomes a 0–1.5 A ammeter. Find n.
+
+[[5]]
+
+---
+
+From the voltmeter conversion, $30=0.006(G+4990)$, giving $G=10\ \Omega$. The required ammeter shunt is $S=I_gG/(I-I_g)=0.006(10)/(1.5-0.006)=0.04016\ \Omega$. Set $2n/249=0.04016$, giving $n\approx\boxed5$.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2014-paper-1-physics-q16 )
+</Quiz>
+
+<Quiz id="mcm-adv-19" title="JEE Advanced 2021 · Paper 2 · Q6">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2021 Paper 2 Q6**
+
+Two concentric circular loops of radii R and 2R lie in the xy-plane. The smaller loop carries current $I_1$ anticlockwise and the larger carries $I_2$ clockwise, with $I_2>2I_1$. Which statements are correct? (A) The field is perpendicular to the xy-plane everywhere in that plane. (B) Its magnitude depends on x and y only through $r=\sqrt{x^2+y^2}$. (C) The field magnitude is non-zero at every point with $r<R$. (D) The field points normally outward from the plane at every point between the loops.
+
+- [x] A and B
+- [ ] A and C
+- [ ] B and D
+- [ ] A, B and D
+
+---
+
+Every current element lies in the xy-plane, so its field at a point in that plane is normal to it: A. Rotational symmetry makes the magnitude a function of r only: B. Inside the smaller loop, the two opposite contributions can cancel at an intermediate radius, so C is false. Between the loops, the field contributions are both into the plane, so D is false. Correct: A and B.
+
+[Question locator]( https://jee.aktira.app/advanced/q/jee-advanced-2021-paper-2-physics-q6 )
+</Quiz>
+
+<Quiz id="mcm-adv-20" title="IIT-JEE 2011 · Paper 2 · Q3">
+**Third-party paper record · not official-paper-verified · IIT-JEE 2011 Paper 2 Q3**
+
+An insulated wire is closely wound into a spiral of N turns with inner radius a and outer radius b, lying in the xy-plane. Current I flows through it. What is the z-component of the magnetic field at the centre?
+
+- [x] $\frac{\mu_0NI}{2(b-a)}\ln\frac ba$
+- [ ] $\frac{\mu_0NI}{2(b-a)}\ln\frac{b+a}{b-a}$
+- [ ] $\frac{\mu_0NI}{2b}\ln\frac ba$
+- [ ] $\frac{\mu_0NI}{2b}\ln\frac{b+a}{b-a}$
+
+---
+
+For tightly packed turns, the number of turns in radial interval $dr$ is $Ndr/(b-a)$. Each circular turn contributes $dB=\mu_0I/(2r)$. Thus $B=\frac{\mu_0NI}{2(b-a)}\int_a^b dr/r=\boxed{\frac{\mu_0NI}{2(b-a)}\ln(b/a)}$, option A.
+
+[Question locator]( https://jee.aktira.app/advanced/q/iit-jee-2011-paper-2-physics-q3 )
+</Quiz>
+
+<Quiz id="mcm-adv-23" title="IIT-JEE 2009 · Paper 2 · Q16">
+**Third-party paper record · not official-paper-verified · IIT-JEE 2009 Paper 2 Q16**
+
+A steady current I flows through a right-triangular wire loop PQR with PQ=3x, PR=4x and QR=5x. The magnetic field at P has magnitude $k(\mu_0I/(48\pi x))$. Find k.
+
+[[7]]
+
+---
+
+The two sides through P are radial, so they produce zero field at P. Only the hypotenuse QR contributes. The perpendicular distance from P to QR is $d=12x/5$. The endpoint angles satisfy $\sin\theta_1=4/5$ and $\sin\theta_2=3/5$. Thus $B=\frac{\mu_0I}{4\pi d}(7/5)=\frac{7\mu_0I}{48\pi x}$, so $\boxed{k=7}$.
+
+[Question locator]( https://jee.aktira.app/advanced/q/iit-jee-2009-paper-2-physics-q16 )
+</Quiz>
+
+<Quiz id="mcm-adv-21" title="JEE Advanced 2020 · Paper 1 · Q4">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2020 Paper 1 Q4 · Single correct**
+
+A circular coil of radius $R$ and $N$ turns has negligible resistance. Its two ends are connected to a capacitor carrying charge $Q$ through a switch. The coil hangs by its leads with its plane vertical in a horizontal uniform magnetic field $B_0$ parallel to the plane. The capacitor discharges in a very short time, during which the coil hardly rotates. What is the magnitude of angular momentum gained by the coil?
+
+- [ ] (A) $\frac{\pi}{2}NQB_0R^2$
+- [x] (B) $\pi NQB_0R^2$
+- [ ] (C) $2\pi NQB_0R^2$
+- [ ] (D) $4\pi NQB_0R^2$
+
+---
+
+The magnetic torque is $\tau=NIAB_0$ with $A=\pi R^2$. Angular impulse is $\int\tau\,dt=NA B_0\int I\,dt$. The total charge passed is $\int I\,dt=Q$, so $L=\boxed{\pi NQB_0R^2}$, option B.
+
+[Question locator](https://jee.aktira.app/advanced/q/jee-advanced-2020-paper-1-physics-q4)
+</Quiz>
+
+<Quiz id="mcm-adv-22" title="JEE Advanced 2016 · Paper 2 · Q10">
+**Third-party paper record · not official-paper-verified · JEE Advanced 2016 Paper 2 Q10 · One or more correct**
+
+Two identical galvanometers of internal resistance $R_C$ and two identical resistors of resistance $R$ are available, with $R_C<R/2$. Which statements about the maximum ranges of one galvanometer are true?
+
+- [ ] (A) Maximum voltage range occurs when all four components are connected in series.
+- [x] (B) Maximum voltage range occurs when the two resistors and one galvanometer are in series, with the second galvanometer in parallel with the first.
+- [x] (C) Maximum current range occurs when all four components are connected in parallel.
+- [ ] (D) Maximum current range occurs when the two galvanometers are in series and that combination is in parallel with both resistors.
+
+---
+
+For maximum voltage range, compare the two networks. With all components in series, $V_A=I_g(2R_C+2R)$. In configuration B, the two galvanometers are parallel and each can carry $I_g$, so $V_B=I_gR_C+4I_gR$. Since $R_C<R/2$, $V_B>V_A$, so B is true. For maximum current range, all-parallel gives $I_C=2I_g+2I_gR_C/R$. The series-galvanometer branch in D gives $I_D=I_g+4I_gR_C/R$. The condition $R_C<R/2$ makes $I_C>I_D$, so C is true.
+
+[Question locator](https://jee.aktira.app/advanced/q/jee-advanced-2016-paper-2-physics-q10)
+</Quiz>
+
+<QuizResults />
+
+## Source ledger
+
+- **Official-paper-verified PYQs (official paper checked; answers independently derived, final keys not cross-checked):** 4 (JEE Advanced 2024 Paper 1 Physics Q2; 2024 Paper 2 Physics Q4 and Q7; 2013 Paper 1 Physics Q13).
+- **Third-party paper records (not official-paper-verified):** 18 Quiz blocks representing 16 distinct stems (JEE Advanced/IIT-JEE 2021–2008, plus the 2020 and 2016 records). The linked 2017 Paper 1 Q13–Q15 are one shared-stem set and count once. These records are identified with year, paper and question number; their stems and answer records were checked against chapterwise paper databases and available published solutions, but the original official PDFs were not re-inspected item-by-item in this pass.
+- **Publisher/sample practice:** 0.
+- **Original practice:** 0.
+
+The 20-question quota is met with 20 distinct historical paper questions; no synthetic gap-fillers are included.

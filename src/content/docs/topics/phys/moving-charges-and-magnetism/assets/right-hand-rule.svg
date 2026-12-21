@@ -1,0 +1,14 @@
+<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">Right-hand thumb rule around a straight conductor</title><desc id="desc">A vertical current-carrying wire points upward. Circular magnetic field arrows wrap around the wire. A right hand shows thumb along current and curled fingers along magnetic field.</desc>
+<rect width="720" height="300" fill="var(--n0ct-base)"/>
+<g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 248V48" stroke="var(--n0ct-danger)" stroke-width="10"/><path d="M180 48l-12 18m12-18 12 18" stroke="var(--n0ct-danger)"/>
+<ellipse cx="180" cy="150" rx="105" ry="44" stroke="var(--n0ct-primary)" stroke-width="4"/><path d="M275 150l-18-12m18 12-20 8" stroke="var(--n0ct-primary)"/>
+<path d="M420 230V95q0-14 13-14t13 14v42-62q0-14 13-14t13 14v62-48q0-14 13-14t13 14v53-34q0-14 13-14t13 14v64q0 52-47 73h-27q-39-12-39-49z" fill="var(--n0ct-highlight)"/>
+<path d="M466 80V25m-9 12 9-12 9 12" stroke="var(--n0ct-danger)" stroke-width="4"/>
+</g>
+<g font-family="Arial,sans-serif" fill="var(--n0ct-text-primary)" font-size="20">
+<text x="205" y="40" font-weight="bold">I (conventional current)</text><text x="290" y="206" fill="var(--n0ct-primary)">B circles wire</text>
+<text x="510" y="35" fill="var(--n0ct-danger)">Thumb: current</text><text x="510" y="65" fill="var(--n0ct-primary)">Curled fingers: B</text>
+<text x="48" y="282" font-size="15">Schematic only — use the right-hand grip rule for the field direction.</text>
+</g></svg>
