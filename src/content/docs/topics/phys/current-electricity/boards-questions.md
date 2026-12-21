@@ -135,22 +135,17 @@ $
 Temperature changes the relaxation time (and in some materials the carrier density), so resistivity changes with temperature.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.13. The physical explanation is expanded from the source.
-### Q08 — Kirchhoff's loop rule
+### Q08 — Advantages of the null-point method
 
-**Practice · 2-mark style**
+**Practice · 3-mark style**
 
-State Kirchhoff's loop rule and name the conservation principle on which it is based.
+State the advantages of the null-point method in a Wheatstone bridge. What additional measurements would be required to calculate the unknown resistance by a non-null method?
 
-**Answer:** The algebraic sum of all potential changes around a closed circuit loop is zero:
+**Answer:** At balance, no current flows through the galvanometer. Therefore, the balance condition is independent of the galvanometer's resistance, and there is no need to measure the galvanometer current or its resistance to determine the unknown resistance.
 
-$
-\sum\Delta V=0
-$
+A non-null method would require accurate measurements of the currents in the bridge arms and galvanometer, along with the galvanometer's internal resistance, so that the circuit equations could be solved.
 
-It follows from conservation of energy: a charge returning to its starting point has no net change in potential energy.
-
-**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in material on Kirchhoff's laws, printed p.24; NCERT Class XII Physics, Chapter 3.
-
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.14. The question and answer requirements are retained.
 ### Q09 — Wheatstone bridge balance
 
 **Practice · 2-mark style**
@@ -291,45 +286,24 @@ $
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 4, printed p.20.
 
-### Q15 — Resistance of a rated bulb
+### Q15 — Alloys in standard resistance coils
 
-**Practice · 3-mark style**
+**Practice · 2-mark style**
 
-A bulb is rated $100\,\mathrm W$ at $220\,\mathrm V$. Estimate its resistance at the rated operating condition.
+Why are alloys commonly used to make standard resistance coils? Give two relevant material properties.
 
-**Answer:** At its rated operating point,
+**Answer:** Alloys such as manganin/constantan are preferred because they have a small temperature coefficient of resistance, so the coil resistance changes very little with temperature. They also have relatively high resistivity, allowing a required resistance to be obtained with a shorter wire. Their resistance is comparatively stable under ordinary environmental changes.
 
-$
-P=\frac{V^2}{R}
-$
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.17. The question and material-property requirements are retained.
+### Q16 — Choosing copper or aluminium for household wiring
 
-Therefore,
+**Practice · 2-mark style**
 
-$
-R=\frac{V^2}{P}
-=\frac{220^2}{100}
-=\boxed{484\,\Omega}
-$
+Copper and aluminium are both used for household electrical wiring. State the main considerations involved in choosing between them.
 
-This is the operating resistance inferred from the stated rating.
+**Answer:** The main considerations are electrical conductivity (or resistivity), cost and availability. Copper has higher conductivity but is generally more expensive; aluminium is lighter and usually less costly, but has higher resistivity for the same dimensions. The selection balances current-carrying requirement, wire size, installation and cost.
 
-**Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 2, printed p.29.
-
-### Q16 — Power lost in transmission wires
-
-**Practice · 3-mark style**
-
-A device receives power $P$ through transmission cables of resistance $R_c$. If the current in the cables is $I$, obtain the power wasted in the cables and state how the loss can be reduced for a fixed power delivered to the device.
-
-**Answer:** Joule heating in the cables per unit time is
-
-$
-P_{\mathrm{loss}}=I^2R_c
-$
-
-For a fixed power delivered to the device, $P=VI$. Increasing the transmission voltage $V$ reduces the current $I=P/V$. Since the cable loss varies as $I^2$, transmitting at high voltage and low current reduces the power wasted in the wires.
-
-**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.18. The physical task is retained and the algebra is written explicitly.
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.16. The material comparison and decision factors are retained.
 ### Q17 — Effect of scaling all circuit voltages and resistances
 
 **Practice · 3-mark style**
@@ -428,34 +402,33 @@ Do not use the slope as resistance: that would apply to a $V$-versus-$I$ graph.
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 4, printed p.29.
 
-### Q22 — Equivalent resistance in parallel
+### Q22 — Series-to-parallel resistor transformation
 
 **Practice · 3-mark style**
 
-Three resistors of $10\,\Omega$, $5\,\Omega$ and $2\,\Omega$ are connected in parallel. Calculate their equivalent resistance and verify that it is below the smallest branch resistance.
+A set of $n$ identical resistors, each of resistance $R$, is connected in series to a battery of emf $E$ and internal resistance $R$. The current is $I$. The same resistors are then connected in parallel to the same battery, and the current becomes $10I$. Find $n$.
 
-**Answer:** For a parallel combination,
-
-$
-\frac1{R_{\mathrm{eq}}}
-=\frac1{10}+\frac15+\frac12
-=\frac1{10}+\frac2{10}+\frac5{10}
-=\frac8{10}
-$
-
-Thus,
+**Answer:** With the resistors in series, the external resistance is $nR$ and the total circuit resistance is $(n+1)R$. Hence,
 
 $
-R_{\mathrm{eq}}=\frac{10}{8}
-=\boxed{1.25\,\Omega}
+I=\frac{E}{(n+1)R}
 $
 
-Since $1.25\,\Omega<2\,\Omega$, the result is consistent with the rule that a parallel equivalent is less than the smallest individual resistance.
+With the resistors in parallel, their equivalent resistance is $R/n$. The total resistance is $R+R/n=R(n+1)/n$, so
 
-**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 3, printed p.20.
+$
+I_{\mathrm p}=\frac{E}{R(n+1)/n}
+=\frac{nE}{(n+1)R}
+=nI
+$
 
-## Long answers and derivations
+Given $I_{\mathrm p}=10I$, we obtain
 
+$
+\boxed{n=10}
+$
+
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.22. The source circuit conditions and factor of ten are retained.
 ### Q23 — Ohmic and non-ohmic conductors
 
 **Practice · 5-mark style**
@@ -555,34 +528,33 @@ Series raises the available emf; parallel reduces equivalent internal resistance
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, short-answer/exercise and fill-in sections, printed pp.22–24; NCERT Class XII Physics, Chapter 3.
 
-### Q26 — Internal resistance and terminal potential difference
+### Q26 — Terminal voltage as a function of load resistance
 
 **Practice · 5-mark style**
 
-Derive the relation between the emf, terminal potential difference and internal resistance of a cell while it is discharging. Explain the open-circuit case.
+A cell of emf $\mathcal E$ and internal resistance $r$ is connected to an external resistance $R$. Obtain the expression for the potential difference across $R$, and describe the graph of this potential difference against $R$.
 
-**Answer:** Let the cell have emf $\mathcal E$, internal resistance $r$ and deliver current $I$ to an external resistance $R$. Applying the loop rule,
-
-$
-\mathcal E-IR-Ir=0
-$
-
-The terminal potential difference is the potential drop across the external circuit, $V=IR$. Therefore,
+**Answer:** The circuit current is
 
 $
-\mathcal E=V+Ir
+I=\frac{\mathcal E}{R+r}
 $
 
-or
+The potential difference across the external resistance is
 
 $
-\boxed{V=\mathcal E-Ir}
+V_R=IR
 $
 
-While discharging, the terminal voltage is below the emf by the internal drop $Ir$. In an open circuit, $I=0$, so $V=\mathcal E$.
+Therefore,
 
-**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, short-answer material on cells and internal resistance, printed pp.22–24; NCERT Class XII Physics, Chapter 3.
+$
+\boxed{V_R=\frac{\mathcal E R}{R+r}}
+$
 
+As $R\to0$, $V_R\to0$. As $R\to\infty$, $V_R\to\mathcal E$. The graph starts at the origin, increases monotonically and approaches the horizontal asymptote $V_R=\mathcal E$ with a diminishing slope. At $R=r$, the load voltage is $\mathcal E/2$.
+
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.21. The required plot relationship and limiting behaviour are retained.
 ### Q27 — Kirchhoff's rules and their physical basis
 
 **Practice · 5-mark style**
