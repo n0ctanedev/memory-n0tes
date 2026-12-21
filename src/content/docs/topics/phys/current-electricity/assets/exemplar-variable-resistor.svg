@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
 <title id="title">Variable resistance in parallel with a fixed resistor across a real cell</title>
-<desc id="desc">A real battery of emf V and internal resistance r supplies a parallel combination between nodes A and B. The upper branch contains a variable resistance R prime, the lower branch contains a fixed resistor R, and the battery's internal resistance is in series with the source along the bottom branch. R prime varies from R zero to infinity, with r much smaller than R and R much smaller than R zero.</desc>
+<desc id="desc">A battery of emf V and internal resistance r supplies a parallel combination between nodes A and B. The upper branch contains a variable resistance R prime, the lower branch contains a fixed resistor R, and the cell's internal resistance r is in series with the source along the bottom branch. R prime varies from R zero to infinity, with r much less than R and R much less than R zero.</desc>
 <defs><marker id="ex-var-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker><marker id="ex-var-pointer" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary, #d97706)"/></marker></defs>
 <rect width="900" height="440" fill="#ffffff"/>
 <g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
