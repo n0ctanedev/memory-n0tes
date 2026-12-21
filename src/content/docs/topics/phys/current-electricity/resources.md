@@ -26,9 +26,10 @@ sidebar:
 
 ## NCERT Exemplar problem sourcing
 
-The General MCQ bank uses explicitly identified problems from NCERT Exemplar Class XII Physics, Chapter 3. Source locators are printed in each Quiz block. The current selection includes MCQ I Q3.1, Q3.2, Q3.5, Q3.6; MCQ II Q3.7–Q3.11; and selected written-response/numerical questions Q3.25, Q3.26, Q3.27, Q3.28, Q3.29 and Q3.31. These are textbook Exemplar exercises, not PYQs. Their correct option sets or numerical results were independently checked; where the original item is open-response, the Quiz uses an exact-match answer only when the response is deterministic and the required format is stated.
+The General MCQ bank uses identified questions from NCERT Exemplar Class XII Physics, Chapter 3. Source locators are printed in each Quiz block. The General MCQ selection includes MCQ I Q3.1, Q3.2, Q3.3, Q3.5 and Q3.6; MCQ II Q3.7–Q3.11; and selected written-response/numerical exercises Q3.25, Q3.26, Q3.28, Q3.29 and Q3.31. They are textbook Exemplar exercises, not PYQs. Correct option sets and numerical results have been checked independently. Where an original open-response item is represented through the Quiz integration, the expected exact response and formatting are stated explicitly.
 
-The revised Boards Questions page also uses NCERT Exemplar written-response items Q3.13, Q3.18, Q3.23 and Q3.27 in place of repeated workbook stems. They remain written-response practice, not official Board PYQs.
+The Boards Questions page uses separate Exemplar written-response exercises Q3.13, Q3.14, Q3.16, Q3.17, Q3.21, Q3.22 and Q3.27. They remain written-response practice, not official Board PYQs. The Board question stems and source locators appear beside the worked answers.
+
 
 ## CHSE Odisha written practice sources
 
