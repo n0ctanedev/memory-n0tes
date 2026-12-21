@@ -24,6 +24,12 @@ sidebar:
 - [NCERT Class XII Physics, Chapter 3 — Current Electricity (official PDF)](https://www.ncert.nic.in/textbook/pdf/leph103.pdf). Primary concept reference for definitions, drift model, Ohm's law, resistivity, power, cells, Kirchhoff rules and Wheatstone bridge.
 - [NCERT Exemplar Problems — official portal](https://www.ncert.nic.in/exemplar-problems.php?ln=en). Physics Unit 3 includes Current Electricity; used for concept-level objective practice. [Class XII Physics Exemplar PDF mirror](https://avanti.in/wp-content/uploads/2018/02/Exemplar-Problems-Physics-Class-12.pdf). The PDF is hosted by Avanti rather than the NCERT domain; NCERT's portal remains the bibliographic authority.
 
+## NCERT Exemplar problem sourcing
+
+The General MCQ bank uses explicitly identified problems from NCERT Exemplar Class XII Physics, Chapter 3. Source locators are printed in each Quiz block. The current selection includes MCQ I Q3.1, Q3.2, Q3.5, Q3.6; MCQ II Q3.7–Q3.11; and selected written-response/numerical questions Q3.25, Q3.26, Q3.27, Q3.28, Q3.29 and Q3.31. These are textbook Exemplar exercises, not PYQs. Their correct option sets or numerical results were independently checked; where the original item is open-response, the Quiz uses an exact-match answer only when the response is deterministic and the required format is stated.
+
+The revised Boards Questions page also uses NCERT Exemplar written-response items Q3.13, Q3.18, Q3.23 and Q3.27 in place of repeated workbook stems. They remain written-response practice, not official Board PYQs.
+
 ## CHSE Odisha written practice sources
 
 - [CHSE Odisha — Physics Question Bank (official PDF)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf), Current Electricity section, printed pp.29–30. Used for the chapter's source-located definition prompts and numerical practice. This is an official question bank, **not** a set of authenticated annual board-paper PYQs.
@@ -37,7 +43,7 @@ The 30 written-response items in boards-questions.md are CHSE-aligned practice b
 - [PrepWiser — JEE Main Current Electricity PYQs](https://prepwiser.in/pyq-pdfs/jee-main/current-electricity/). Used for shift-indexed 2020–2026 question records and supporting archive locators. It is a third-party paper archive; question wording and shift locators are attributed to the archive, not claimed as direct quotations from NTA's PDF.
 - [NTA — JEE Main official documents](https://jeemain.nta.nic.in/documents/). Primary source location for official question papers and final answer keys where the exam/session document is published.
 
-The JEE Main bank contains **21 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 21 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Solutions are independently recalculated. Accelerate Physics says that April 2026 and published 2025 papers use NTA wording/final-key answers, while January 2026 and 2024 questions are public-record reconstructions; those remain third-party records here because the original official PDFs were not independently inspected for every item. The chapter does not claim any item is official-paper-verified.
+The JEE Main bank contains **20 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 20 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Solutions are independently recalculated. Accelerate Physics says that April 2026 and published 2025 papers use NTA wording/final-key answers, while January 2026 and 2024 questions are public-record reconstructions; those remain third-party records here because the original official PDFs were not independently inspected for every item. The chapter does not claim any item is official-paper-verified.
 
 ## NEET paper-question archive
 
