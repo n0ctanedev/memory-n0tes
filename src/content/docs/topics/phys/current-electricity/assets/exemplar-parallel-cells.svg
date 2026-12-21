@@ -1,24 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-labelledby="title desc">
 <title id="title">Two cells connected in parallel with like polarity</title>
-<desc id="desc">Two branches are connected between common left and right terminals A and B. Each branch has a cell of emf epsilon one or epsilon two and its internal resistance r one or r two in series. Both positive terminals face the same common node.</desc>
+<desc id="desc">Two branches connect common left and right nodes A and B. Each branch contains a cell in series with its internal resistance. The positive terminals of both cells are joined to the same left node. The upper branch is epsilon one and r one; the lower is epsilon two and r two.</desc>
 <rect width="820" height="380" fill="#ffffff"/>
 <g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M115 95H230M330 95H430M530 95H705V285H530M430 285H330M230 285H115V95"/>
+  <path d="M110 95H230M310 95H410M490 95H710V285H490M410 285H310M230 285H110V95"/>
+  <path d="M230 95V285"/>
+  <path d="M310 95H410M490 95H710M310 285H410M490 285H710"/>
 </g>
 <g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
-<rect x="230" y="77" width="100" height="36" rx="4"/>
-<rect x="430" y="77" width="100" height="36" rx="4"/>
-<rect x="230" y="267" width="100" height="36" rx="4"/>
-<rect x="430" y="267" width="100" height="36" rx="4"/>
+  <rect x="410" y="77" width="80" height="36" rx="4"/>
+  <rect x="410" y="267" width="80" height="36" rx="4"/>
 </g>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M355 70V120M375 80V110M355 260V310M375 270V300"/></g>
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
+  <path d="M260 65V125M280 75V115"/>
+  <path d="M260 255V315M280 265V305"/>
+</g>
 <g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
-<text x="280" y="101">r₁</text><text x="480" y="101">r₁ label? </text>
-<text x="280" y="291">ε₂</text><text x="480" y="291">r₂</text>
-<text x="90" y="90">A</text><text x="725" y="90">B</text>
+  <text x="450" y="101">r₁</text><text x="450" y="291">r₂</text>
+  <text x="270" y="54">ε₁</text><text x="270" y="244">ε₂</text>
+  <text x="88" y="83">A</text><text x="732" y="83">B</text>
+  <text x="160" y="185">+</text><text x="330" y="185">−</text>
 </g>
 <g fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
-<text x="410" y="35">Cell branches with common polarity</text>
-<text x="410" y="345">Equivalent emf is a conductance-weighted average of ε₁ and ε₂.</text>
+  <text x="410" y="345">Like-polarity parallel cells</text>
 </g>
 </svg>
