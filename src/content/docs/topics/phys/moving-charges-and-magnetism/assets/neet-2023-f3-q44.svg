@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="title desc">
-<title id="title">NEET 2023 Code F3 Question 44 semicircular wire</title>
-<desc id="desc">A long wire has two horizontal semi-infinite leads joined by a semicircular arc of radius R. Current flows right along the upper lead, around the arc, and left along the lower lead. P is the centre.</desc>
-<rect width="560" height="300" fill="#ffffff"/>
-<g stroke="#1f2937" stroke-width="3" fill="none"><path d="M35 115H180M380 205H525M180 115A100 100 0 0 0 380 205"/></g>
-<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M115 115h45m-9-7 9 7-9 7M330 205h-45m9-7-9 7 9 7M280 185A80 80 0 0 1 260 194"/></g>
-<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="50" y="92">I →</text><text x="455" y="235">← I</text><text x="270" y="145">P</text><text x="284" y="165">R</text><text x="170" y="100">A</text><text x="384" y="222">B</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
+<title id="title">NEET 2023 Code F3 Question 44: semicircular conductor</title>
+<desc id="desc">A semicircular arc joins two horizontal semi-infinite leads that both extend left. Current flows right along the upper lead, down around the right-hand semicircle, and left along the lower lead. P is the centre and R the radius.</desc>
+<rect width="560" height="320" fill="#ffffff"/>
+<path d="M35 60H280 A100 100 0 0 1 280 260 H35" fill="none" stroke="#1f2937" stroke-width="3"/>
+<g stroke="#0f766e" stroke-width="2.5" fill="none"><path d="M105 60h65m-9-7 9 7-9 7"/><path d="M420 155v55m-7-9 7 9 7-9"/><path d="M200 260h-65m9-7-9 7 9 7"/></g>
 <circle cx="280" cy="160" r="4" fill="#1f2937"/>
+<path d="M280 160H380" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/>
+<g fill="#1f2937" font-family="Arial,sans-serif" font-size="18"><text x="290" y="150">P</text><text x="330" y="148">R</text><text x="260" y="45">A</text><text x="260" y="288">B</text><text x="50" y="42">I →</text><text x="50" y="294">← I</text></g>
 </svg>
