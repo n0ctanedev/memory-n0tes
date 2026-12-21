@@ -94,10 +94,11 @@ The two NEET 2023 Code F3 records remain in the third-party tier because their q
 
 No original practice question or publisher/sample item was added to any bank.
 
-## Video provenance and search gap
+## Revision-video sources
 
-- **Chapter One-Shot:** [Moving Charges and Magnetism — PW Hindi Medium](https://www.youtube.com/watch?v=VHbAeExSPJo), public video listing dated 19 January 2022. The channel is PW Hindi Medium; the public listing does not name the educator. The overview labels it as a long-form one-shot rather than a quick recap.
-- **Quick Revision:** no short, publicly accessible Hindi-medium candidate could be verified from the permitted PW channel families or NextToppers during this audit. The slot is intentionally left unfilled; no private video or language-unverified candidate is embedded.
+- **Quick Revision:** [Moving Charges and Magnetism Class 12 Rapid Revision — Ravi Sir](https://www.youtube.com/watch?v=zE5_w0xi9xE), published 26 January 2026 by the verified **Next Toppers – 12th Science** channel. Public title and description identify it as a rapid-revision session for the full chapter.
+- **Chapter One-Shot:** [Moving Charges and Magnetism Class 12 One Shot — Ravi Sir](https://www.youtube.com/watch?v=Ohjx41EPLiM), published 9 August 2025 by the verified **Next Toppers – 12th Science** channel. The public description and chapter timestamps cover the full P4 topic sequence, including Biot–Savart, Ampere's law, solenoid, Lorentz force, parallel wires, torque and galvanometer.
+- Both are public YouTube listings and are embedded using privacy-enhanced YouTube players. They are sourced from the preferred PCM channel family; no private video is used.
 
 ## Search record, exclusions and remaining gaps
 
@@ -106,7 +107,7 @@ No original practice question or publisher/sample item was added to any bank.
 - **JEE Advanced:** inspected official 2024 Paper 1, 2024 Paper 2 and 2013 Paper 1 question pages for the four verified records. Older candidates were discovered through chapterwise archives and published solutions; 16 distinct stems remain third-party. A 2022 Paper 2 wire-segment candidate was removed when its original geometry could not be reconstructed confidently; it was replaced by the fully specified 2013 Paper 1 Q13 official-paper question. The 2017 Paper 1 Q13–Q15 shared-data set is counted once.
 - **NEET:** searched the official NTA documents and final-key archive, the Aakash Code F3 2023 paper scan, the Aakash Code R3 2024 scan, and chapterwise NEET archives. The two 2023 Code F3 answers are checked against the NTA final key, but the questions remain third-party because the NTA-hosted paper itself was not directly inspected.
 - **Visual audit:** inspected source figures for the JEE Advanced star loop, magnetic-field strip and ion-detector setups, the JEE Main semicircular-wire setups, and the NEET 2023 semicircular wire. Accessible white-background SVG schematics are stored beside the question banks; original-paper locators remain available for exact source-figure inspection.
-- **Remaining authentication gap:** the 20 JEE Main records, 17 distinct JEE Advanced third-party stems and 20 NEET records are not all cross-matched against their original official question papers. Their labels deliberately remain conservative. The Quick Revision video slot also remains unfilled because no short, publicly accessible Hindi-medium candidate passed the source check.
+- **Remaining authentication gap:** the 20 JEE Main records, 17 distinct JEE Advanced third-party stems and 20 NEET records are not all cross-matched against their original official question papers. Their labels deliberately remain conservative. The Quick Revision and Chapter One-Shot slots are filled with public Next Toppers – 12th Science videos.
 
 ## Diagram and asset audit
 
