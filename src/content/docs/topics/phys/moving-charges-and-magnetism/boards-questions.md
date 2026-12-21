@@ -1,6 +1,6 @@
 ---
 title: "Moving Charges and Magnetism — Boards Questions"
-description: "Solved CHSE-style questions sourced from the Odisha Government Class XII Physics workbook and CHSE question bank."
+description: "30 solved CHSE-style questions in 2-, 3- and 5-mark answer formats, sourced from official CHSE material and the Odisha Physics workbook."
 sidebar:
   label: "Boards Questions"
   order: 3
@@ -8,259 +8,353 @@ sidebar:
 
 # Moving Charges and Magnetism — Boards Questions
 
-> **Provenance:** These are sourced from the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), Chapter Four, A-IV, Section B and Section C. They are official government workbook questions, not claimed as questions from a particular CHSE annual examination. The five long-answer topics also appear in the official CHSE Physics Question Bank uploaded in 2023. Wording has been normalised; answers are independently corrected and worked.
+> **Source and mark policy:** The question prompts are taken from the Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), the CHSE Odisha Physics Question Bank (2023), the CHSE 2024 Set-A paper, and the prescribed Class XII Physics text. The 2- and 3-mark labels below are practice-answer guidance unless an original mark value is explicitly stated. No question has been invented. The 2024 CHSE long question is explicitly identified as a 7-mark original and is presented as a shortened 5-mark practice answer; it is not mislabelled as a 5-mark historical paper question.
 
-## Short-answer practice
+## 2-mark questions
 
-### Q1 — 2 marks
+### Q01 — 2 marks
 
-**Government workbook · A-IV one-sentence question**
-
-Write Biot–Savart law in vector form.
-
-**Answer:** For a current element $I,d\vec\ell$ and field point at displacement $\vec r$, $d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}$. Equivalently, $d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\vec r)}{r^3}$. Its direction is given by the cross product.
-
-### Q2 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Write the expression for magnetic field at the centre of a circular coil carrying current.
-
-**Answer:** For a coil of $N$ turns, radius $R$ and current $I$, $\boxed{B=\frac{\mu_0NI}{2R}}$. Direction is along the coil axis by the right-hand rule.
-
-### Q3 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-What is Lorentz force?
-
-**Answer:** The total electromagnetic force on a charge $q$ moving with velocity $\vec v$ in electric and magnetic fields is $\boxed{\vec F=q(\vec E+\vec v\times\vec B)}$. The magnetic component alone is $q(\vec v\times\vec B)$.
-
-### Q4 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-State Fleming's left-hand rule.
-
-**Answer:** Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular. The forefinger indicates magnetic field, the middle finger conventional current, and the thumb force or motion of the conductor.
-
-### Q5 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Define current sensitivity of a moving-coil galvanometer.
-
-**Answer:** Current sensitivity is deflection per unit current: $S_I=\theta/I$. For a radial-field galvanometer, equilibrium gives $NIAB=C\theta$, so $\boxed{S_I=NAB/C}$.
-
-### Q6 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-What is voltage sensitivity of a moving-coil galvanometer?
-
-**Answer:** Voltage sensitivity is deflection per unit potential difference: $S_V=\theta/V$. If galvanometer resistance is $G$, then $V=IG$ and $\boxed{S_V=NAB/(CG)=S_I/G}$.
-
-### Q7 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-How is a galvanometer converted into an ammeter?
-
-**Answer:** Connect a small resistance called a shunt in parallel with the galvanometer. For galvanometer resistance $G$, full-scale current $I_g$ and ammeter range $I$, $\boxed{S=I_gG/(I-I_g)}$.
-
-### Q8 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-How is a galvanometer converted into a voltmeter?
-
-**Answer:** Connect a high resistance $R$ in series with the galvanometer. For required voltage range $V$, $\boxed{R=V/I_g-G}$, where $G$ is galvanometer resistance and $I_g$ its full-scale current.
-
-### Q9 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-How is an ammeter connected in an electric circuit?
-
-**Answer:** An ammeter is connected in series with the branch whose current is to be measured. Its resistance is designed to be very low so that it produces negligible voltage drop.
-
-### Q10 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-How is a voltmeter connected in an electric circuit?
-
-**Answer:** A voltmeter is connected in parallel across the component. Its resistance is designed to be very high so that it draws negligible current.
-
-### Q11 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Define magnetic flux.
-
-**Answer:** Magnetic flux through a surface is $\Phi_B=\int\vec B\cdot d\vec A$. For uniform $\vec B$ and a plane surface, $\boxed{\Phi_B=BA\cos\theta}$, where $\theta$ is between field and area normal. SI unit: weber.
-
-### Q12 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Why are concave pole-pieces used in a moving-coil galvanometer?
-
-**Answer:** Concave pole-pieces with a soft-iron core produce a strong radial magnetic field. The coil's normal remains perpendicular to the field during deflection, making magnetic torque proportional to current and giving a linear scale.
-
-### Q13 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-What is the force on a current-carrying conductor placed in a magnetic field?
-
-**Answer:** For a straight conductor of vector length $\vec\ell$ carrying current $I$, $\boxed{\vec F=I(\vec\ell\times\vec B)}$. Magnitude is $F=BI\ell\sin\theta$.
-
-### Q14 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Write the expression for force on a charge q moving at angle θ to magnetic induction B.
-
-**Answer:** $\boxed{\vec F=q(\vec v\times\vec B)}$ and $\boxed{F=|q|vB\sin\theta}$. The force is zero for parallel/antiparallel motion and maximum for perpendicular motion.
-
-### Q15 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Write the magnetic induction at distance r from a long straight current-carrying conductor.
-
-**Answer:** For an infinitely long straight wire, $\boxed{B=\mu_0I/(2\pi r)}$. The field lines are concentric circles around the wire.
-
-### Q16 — 2 marks
-
-**Government workbook · A-IV one-sentence question**
-
-Write the torque on a rectangular N-turn current-carrying coil in a uniform magnetic field.
-
-**Answer:** If $\theta$ is the angle between the coil's normal and $\vec B$, $\boxed{\tau=NIAB\sin\theta}$. In vector form, $\vec\tau=\vec m\times\vec B$, with $m=NIA$.
-
-### Q17 — 2 marks
-
-**Government workbook · Section B / Section C**
+**Government workbook · Section B**
 
 Distinguish between an ammeter and a voltmeter.
 
-**Answer:** An ammeter measures current, is connected in series and has very low resistance; it is made by placing a shunt in parallel with a galvanometer. A voltmeter measures potential difference, is connected in parallel and has very high resistance; it is made by adding a high resistance in series.
+**Answer:** An **ammeter** measures current, is connected in series and has very low resistance. A **voltmeter** measures potential difference, is connected in parallel and has very high resistance.
 
-### Q18 — 2 marks
+### Q02 — 2 marks
 
-**Government workbook · Section B / Section C**
+**Government workbook · Section B**
 
-Why does a moving-coil galvanometer use a radial magnetic field?
+Why are concave pole-pieces used in a moving-coil galvanometer?
 
-**Answer:** A radial field keeps the plane of the coil parallel to the field for all deflections, so the angle between the coil's normal and field is $90^\circ$. The magnetic torque is then $NIAB$, independent of deflection angle, and $I\propto\theta$.
+**Answer:** Concave pole-pieces and a soft-iron core produce a strong radial magnetic field. The coil's normal remains perpendicular to the field throughout its motion, so magnetic torque is independent of deflection angle and the scale is linear.
 
-### Q19 — 2 marks
-
-**Government workbook · Section B / Section C**
-
-State Ampere's circuital law.
-
-**Answer:** The line integral of magnetic field around any closed path equals permeability of free space times the net current enclosed: $\boxed{\oint\vec B\cdot d\vec\ell=\mu_0I_{\rm enc}}$.
-
-### Q20 — 2 marks
-
-**Government workbook · Section B / Section C**
-
-State Biot–Savart law and identify its variables.
-
-**Answer:** $dB=(\mu_0/4\pi)(I\,d\ell\sin\theta/r^2)$. Here $I$ is current, $d\ell$ is current-element length, $r$ is distance from the element to the field point, and $\theta$ is the angle between $d\vec\ell$ and $\vec r$.
-
-### Q21 — 2 marks
-
-**Government workbook · Section B / Section C**
-
-What is current sensitivity and derive its expression?
-
-**Answer:** Magnetic torque on an N-turn coil in a radial field is $NIAB$. Restoring torque is $C\theta$. At equilibrium, $NIAB=C\theta$, hence $\boxed{\theta/I=NAB/C}$.
-
-### Q22 — 2 marks
-
-**Government workbook · Section B / Section C**
-
-What is voltage sensitivity of a galvanometer? Obtain its expression.
-
-**Answer:** Voltage sensitivity is $\theta/V$. Since $V=IG$, $\theta/V=(\theta/I)/G$. With $\theta/I=NAB/C$, $\boxed{S_V=NAB/(CG)}$.
-
-### Q23 — 2 marks
-
-**Government workbook · Section B / Section C**
-
-Explain how a galvanometer is converted into an ammeter.
-
-**Answer:** A low shunt $S$ is connected in parallel with the galvanometer of resistance $G$. At full scale, galvanometer current is $I_g$ and total current is $I$. Equal voltage across parallel branches gives $I_gG=(I-I_g)S$, so $\boxed{S=I_gG/(I-I_g)}$. The ammeter is connected in series.
-
-
-
-### Q26 — 2 marks
+### Q03 — 2 marks
 
 **Government workbook · Section B**
 
 Find the relation between weber and maxwell.
 
-**Answer:** The SI unit of magnetic flux is weber and the CGS unit is maxwell. The conversion is $\boxed{1\ \mathrm{Wb}=10^8\ \mathrm{Mx}}$.
+**Answer:** Weber is the SI unit of magnetic flux and maxwell is the CGS unit. $\boxed{1\ \mathrm{Wb}=10^8\ \mathrm{Mx}}$.
 
-### Q27 — 2 marks
+### Q04 — 2 marks
 
 **Government workbook · Section B**
 
-Give two merits and two demerits of a moving-coil galvanometer.
+State Fleming's left-hand rule.
 
-**Answer:** **Merits:** (1) High sensitivity, so small currents can be detected. (2) A uniform/radial-field scale gives deflection proportional to current. **Demerits:** (1) A conventional PMMC galvanometer responds to direct current; alternating current produces reversing torque with zero mean deflection. (2) The delicate moving system can be damaged by excessive current and requires careful handling.
+**Answer:** Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular. The forefinger points along magnetic field, the middle finger along conventional current, and the thumb gives the force or motion of the conductor.
 
+### Q05 — 2 marks
 
-## Long-answer practice
+**Government workbook · Section B**
+
+State Ampere's circuital law.
+
+**Answer:** The line integral of magnetic field around a closed path equals $\mu_0$ times the net current enclosed:
+$\boxed{\oint\vec B\cdot d\vec\ell=\mu_0 I_{\rm enc}}$.
+
+### Q06 — 2 marks
+
+**Government workbook · Section B**
+
+State Biot–Savart's law.
+
+**Answer:** The magnetic field contribution due to a current element is
+$\boxed{d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}}$,
+where $r$ is the distance to the field point and $\hat r$ is its direction.
+
+### Q07 — 2 marks
+
+**Government workbook · Section B**
+
+What is Lorentz force?
+
+**Answer:** The total electromagnetic force on a charge $q$ moving with velocity $\vec v$ in electric and magnetic fields is
+$\boxed{\vec F=q(\vec E+\vec v\times\vec B)}$.
+
+### Q08 — 2 marks
+
+**Government workbook · A-IV**
+
+Define magnetic flux.
+
+**Answer:** Magnetic flux through a surface is $\Phi_B=\int\vec B\cdot d\vec A$. For a uniform field through a plane surface, $\boxed{\Phi_B=BA\cos\theta}$, where $\theta$ is the angle between $\vec B$ and the area normal. SI unit: weber.
+
+### Q09 — 2 marks
+
+**Government workbook · A-IV**
+
+How is an ammeter connected in an electric circuit?
+
+**Answer:** It is connected in series with the branch whose current is measured. Its resistance is made very small to minimise the voltage drop and disturbance to circuit current.
+
+### Q10 — 2 marks
+
+**Government workbook · A-IV**
+
+How is a voltmeter connected in an electric circuit?
+
+**Answer:** It is connected in parallel across the component. Its resistance is made very high so that it draws negligible current.
+
+### Q11 — 2 marks
+
+**Government workbook · Section B**
+
+What is current sensitivity of a galvanometer?
+
+**Answer:** Current sensitivity is deflection per unit current:
+$\boxed{S_I=\theta/I}$. For a radial-field moving-coil galvanometer, $S_I=NAB/C$.
+
+### Q12 — 2 marks
+
+**Government workbook · Section B**
+
+What is voltage sensitivity of a moving-coil galvanometer?
+
+**Answer:** Voltage sensitivity is deflection per unit potential difference:
+$\boxed{S_V=\theta/V}$. If galvanometer resistance is $G$, then $S_V=S_I/G$.
+
+### Q13 — 2 marks
+
+**Government workbook · A-IV**
+
+What is the force on a current-carrying conductor placed in a magnetic field?
+
+**Answer:** For a straight conductor, $\boxed{\vec F=I(\vec\ell\times\vec B)}$. Its magnitude is $F=BI\ell\sin\theta$.
+
+### Q14 — 2 marks
+
+**Government workbook · A-IV**
+
+Write the expression for magnetic induction at distance r from a long straight current-carrying conductor.
+
+**Answer:** $\boxed{B=\frac{\mu_0I}{2\pi r}}$. The field lines are concentric circles around the wire.
+
+### Q15 — 2 marks
+
+**Government workbook · A-IV**
+
+Write the expression for torque on a rectangular N-turn current-carrying coil in a uniform magnetic field.
+
+**Answer:** If $\theta$ is the angle between the coil's normal and $\vec B$,
+$\boxed{\tau=NIAB\sin\theta}$, where $A$ is the coil area.
+
+## 3-mark questions
+
+*These are expanded-answer practice versions of prompts present in the official workbook, CHSE question bank or prescribed text. The 3-mark label is a study-format guide, not a claim about the original source's mark allocation.*
+
+### Q16 — 3 marks
+
+**Government workbook · Section B · expanded answer**
+
+Obtain the expression for current sensitivity of a moving-coil galvanometer.
+
+**Answer:** For an N-turn coil of area $A$ in a radial field $B$, magnetic torque is $\tau_m=NIAB$. The suspension produces restoring torque $\tau_r=C\theta$. At equilibrium,
+$NIAB=C\theta$.
+Therefore,
+$\boxed{S_I=\frac{\theta}{I}=\frac{NAB}{C}}$.
+Here $C$ is the torsional constant.
+
+### Q17 — 3 marks
+
+**Government workbook · Section B · expanded answer**
+
+Obtain the expression for voltage sensitivity of a moving-coil galvanometer.
+
+**Answer:** Voltage sensitivity is $S_V=\theta/V$. Since $V=IG$,
+$S_V=\frac{\theta}{IG}=\frac{1}{G}\frac{\theta}{I}$.
+Using $S_I=NAB/C$,
+$\boxed{S_V=\frac{NAB}{CG}=\frac{S_I}{G}}$.
+
+### Q18 — 3 marks
+
+**Government workbook · Section B · expanded answer**
+
+Explain how a galvanometer is converted into an ammeter and obtain the shunt formula.
+
+**Answer:** A small resistance $S$ is connected in parallel with a galvanometer of resistance $G$. At full scale, galvanometer current is $I_g$ and required ammeter range is $I$. Equal potential differences across the parallel branches give
+$I_gG=(I-I_g)S$.
+Hence,
+$\boxed{S=\frac{I_gG}{I-I_g}}$.
+The ammeter is connected in series with the circuit branch.
+
+### Q19 — 3 marks
+
+**Government workbook · Section B · expanded answer**
+
+Explain how a galvanometer is converted into a voltmeter and obtain the series-resistance formula.
+
+**Answer:** A high resistance $R$ is connected in series with the galvanometer. For full-scale galvanometer current $I_g$ and desired voltmeter range $V$, the total potential difference is
+$V=I_g(G+R)$.
+Therefore,
+$\boxed{R=\frac{V}{I_g}-G}$.
+The voltmeter is connected in parallel across the component.
+
+### Q20 — 3 marks
+
+**Government workbook · A-IV · expanded answer**
+
+Find the magnitude of magnetic force on a charge q moving with speed v at angle θ to a uniform magnetic field B. State when it is zero and maximum.
+
+**Answer:** The magnetic part of Lorentz force is $\vec F=q(\vec v\times\vec B)$. Its magnitude is
+$\boxed{F=|q|vB\sin\theta}$.
+It is zero for $\theta=0^\circ$ or $180^\circ$ (velocity parallel to the field), and maximum for $\theta=90^\circ$.
+
+### Q21 — 3 marks
+
+**Government workbook · A-IV · expanded answer**
+
+Obtain the expression for force on a straight current-carrying conductor in a uniform magnetic field.
+
+**Answer:** A conductor of vector length $\vec\ell$ carrying current $I$ experiences
+$\boxed{\vec F=I(\vec\ell\times\vec B)}$.
+Thus $F=BI\ell\sin\theta$. The force is zero when the conductor is parallel to the field and maximum when it is perpendicular.
+
+### Q22 — 3 marks
+
+**Government workbook · A-IV · expanded answer**
+
+Write the expression for magnetic field at the centre of a circular coil and explain its direction.
+
+**Answer:** For a circular coil of radius $R$, current $I$ and $N$ turns, every current element is at distance $R$ and contributes an axial field at the centre. Integrating around the loop gives
+$\boxed{B=\frac{\mu_0NI}{2R}}$.
+The direction is along the coil axis, given by the right-hand grip rule.
+
+### Q23 — 3 marks
+
+**CHSE Question Bank 2023 · Long-question prompt · adapted answer length**
+
+State Ampere's circuital law and use it to find the magnetic field near a long straight current-carrying conductor.
+
+**Answer:** Ampere's law is $\oint\vec B\cdot d\vec\ell=\mu_0I_{\rm enc}$. Choose a circular Amperian path of radius $r$ centred on the wire. By symmetry, $B$ is tangential and constant on the path, so
+$B(2\pi r)=\mu_0I$.
+Hence,
+$\boxed{B=\frac{\mu_0I}{2\pi r}}$.
+
+### Q24 — 3 marks
+
+**Prescribed Class XII Physics text · practice expansion**
+
+Describe Oersted's experiment and state the right-hand thumb rule.
+
+**Answer:** A compass placed near a straight wire deflects when current flows through the wire, showing that electric current produces a magnetic field. Reversing current reverses the compass deflection. By the right-hand thumb rule, point the right thumb along conventional current; curled fingers give the direction of the magnetic field lines around the wire.
+
+### Q25 — 3 marks
+
+**CHSE syllabus / prescribed Class XII Physics text · practice expansion**
+
+Obtain the force per unit length between two long parallel current-carrying conductors and state the nature of the force.
+
+**Answer:** The field due to wire 1 at wire 2, separated by distance $d$, is $B_1=\mu_0I_1/(2\pi d)$. The force on length $L$ of wire 2 is $F=I_2LB_1$. Therefore,
+$\boxed{\frac FL=\frac{\mu_0I_1I_2}{2\pi d}}$.
+Currents in the same direction attract; currents in opposite directions repel. The ampere definition follows from this force law.
+
+## 5-mark questions
 
 ### Q26 — 5 marks
 
-**Government workbook · Section B / Section C**
+**Government workbook · Section C · Long Question 1**
 
-State and explain Biot–Savart law. Derive the magnetic field at the centre of a circular current-carrying coil.
+State and explain Biot–Savart law. Using it, obtain the magnetic field intensity at the centre of a circular coil carrying current.
 
-**Answer:** Biot–Savart law: $d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}$. For a circular loop of radius $R$, the centre is at distance $R$ from every element and $d\ell\perp\hat r$, so $dB=\frac{\mu_0I}{4\pi R^2}d\ell$. By symmetry, transverse components cancel and axial components add: $B=\frac{\mu_0I}{4\pi R^2}\oint d\ell=\frac{\mu_0I}{4\pi R^2}(2\pi R)=\boxed{\frac{\mu_0I}{2R}}$. For $N$ turns, $B=\mu_0NI/(2R)$. Direction follows the right-hand rule.
+**Answer:**
+
+Biot–Savart law gives the field due to a current element:
+$\displaystyle d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}$.
+
+For a circular loop of radius $R$, the centre is at distance $R$ from every current element and $d\vec\ell\perp\hat r$. Hence
+$\displaystyle dB=\frac{\mu_0I}{4\pi R^2}d\ell$.
+By symmetry, transverse components cancel and axial components add:
+$\displaystyle B=\frac{\mu_0I}{4\pi R^2}\oint d\ell
+=\frac{\mu_0I}{4\pi R^2}(2\pi R)$.
+Thus, for one turn,
+$\boxed{B=\frac{\mu_0I}{2R}}$.
+For N turns,
+$\boxed{B=\frac{\mu_0NI}{2R}}$.
+Direction follows the right-hand grip rule.
 
 ### Q27 — 5 marks
 
-**Government workbook · Section B / Section C**
+**CHSE Question Bank 2023 · Long Question 4 / Government workbook · Long Question 2**
 
-State Biot–Savart law and derive the magnetic field on the axis of a circular current-carrying coil.
+State Biot–Savart law and derive the magnetic field at an axial point of a circular current-carrying coil.
 
-**Answer:** For a loop of radius $R$ and current $I$, at an axial point distance $x$ from its centre, each element is at $r=\sqrt{R^2+x^2}$. The transverse components cancel. The axial component is $dB_x=\frac{\mu_0I}{4\pi}\frac{d\ell}{r^2}\frac{R}{r}$. Integrating around the loop gives $B_x=\frac{\mu_0IR}{4\pi(R^2+x^2)^{3/2}}(2\pi R)=\boxed{\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$. For $N$ turns, multiply by $N$; at $x=0$, recover $\mu_0NI/(2R)$.
+**Answer:**
+
+For a loop of radius $R$, current $I$ and an axial point at distance $x$ from its centre, each element is at
+$r=\sqrt{R^2+x^2}$.
+The transverse components cancel by symmetry. The axial component is
+$\displaystyle dB_x=\frac{\mu_0I}{4\pi}\frac{d\ell}{r^2}\frac{R}{r}$.
+Integrating around the loop,
+$\displaystyle B_x=\frac{\mu_0IR}{4\pi(R^2+x^2)^{3/2}}\oint d\ell$.
+Since $\oint d\ell=2\pi R$,
+$\boxed{B_x=\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$.
+For N turns, multiply by N. At $x=0$, this reduces to $B=\mu_0NI/(2R)$.
 
 ### Q28 — 5 marks
 
-**Government workbook · Section B / Section C**
+**Government workbook · Section C · Long Question 3**
 
-Obtain an expression for torque on a rectangular current-carrying coil in a uniform magnetic field.
+Obtain an expression for the torque acting on a rectangular coil carrying current in a uniform magnetic field.
 
-**Answer:** For a rectangular coil of length $l$, breadth $b$, area $A=lb$, N turns and current $I$, the two sides parallel to $\vec B$ experience zero force. The other two sides experience equal and opposite forces $F=NIbB$, separated by perpendicular distance $l\sin\theta$, where $\theta$ is between coil normal and field. Thus $\tau=F l\sin\theta=NI(lb)B\sin\theta=\boxed{NIAB\sin\theta}$. The magnetic moment is $m=NIA$ and $\vec\tau=\vec m\times\vec B$.
+**Answer:**
+
+Consider a rectangular N-turn coil of length $l$, breadth $b$, area $A=lb$, carrying current $I$. Let $\theta$ be the angle between its normal and the uniform field $\vec B$. The two sides parallel to the field experience zero force. The other two sides experience equal and opposite forces of magnitude $F=NIbB$. These forces form a couple with perpendicular separation $l\sin\theta$.
+Therefore,
+$\tau=Fl\sin\theta=NI(lb)B\sin\theta$.
+Hence,
+$\boxed{\tau=NIAB\sin\theta}$.
+The magnetic dipole moment is $\vec m=NIA\hat n$, so $\vec\tau=\vec m\times\vec B$.
 
 ### Q29 — 5 marks
 
-**Government workbook · Section B / Section C**
+**Government workbook · Section C · Long Question 4**
 
 Describe the principle, construction and working of a moving-coil galvanometer.
 
-**Answer:** **Principle:** a current-carrying coil in a magnetic field experiences torque. **Construction:** a light N-turn coil is suspended between concave pole-pieces of a strong permanent magnet; a soft-iron core produces a radial field; a spring provides restoring torque and electrical connection. **Working:** current $I$ produces torque $NIAB$; the suspension provides restoring torque $C\theta$. At equilibrium, $NIAB=C\theta$, so $I=C\theta/(NAB)$. Deflection is proportional to current. A pointer or mirror indicates the deflection.
+**Answer:**
 
-### Q30 — 5 marks
+**Principle:** A current-carrying coil placed in a magnetic field experiences a torque.
 
-**Government workbook · Section B / Section C**
+**Construction:** A light N-turn coil is suspended between the concave pole-pieces of a strong permanent magnet. A soft-iron cylindrical core produces a radial magnetic field. A spring provides restoring torque and also carries current to the coil. A pointer or mirror indicates deflection.
 
-State Ampere's circuital law and use it to derive the field near a long straight conductor.
+**Working:** When current $I$ flows, magnetic torque is $NIAB$. The suspension produces restoring torque $C\theta$. At equilibrium,
+$NIAB=C\theta$.
+Thus,
+$\boxed{I=\frac{C}{NAB}\theta}$.
+Deflection is proportional to current, giving a uniform scale.
 
-**Answer:** Ampere's law is $\oint\vec B\cdot d\vec\ell=\mu_0I_{\rm enc}$. Choose a circular Amperian path of radius $r$ concentric with the infinitely long wire. By cylindrical symmetry, $B$ is tangential and constant on the path. Therefore $B(2\pi r)=\mu_0I$, giving $\boxed{B=\mu_0I/(2\pi r)}$. The field lines are concentric circles, with direction given by the right-hand thumb rule.
+### Q30 — 5-mark practice adaptation · CHSE 2024 Set-A Q9
 
+**Historical PYQ:** The original CHSE 2024 question carried 7 marks. The answer below is a shortened 5-mark practice response; the original mark value is not changed in the source record.
 
-## Source files
+State Biot–Savart law. Use it to derive an expression for the magnetic field due to an infinitely long straight current-carrying conductor at a distance r from it.
 
-- [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf), Chapter Four, printed pages 42–48.
-- [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf), long-answer section, printed page 34.
+**Answer:**
 
-**Scope reminder:** Detailed cyclotron/toroid/velocity-selector calculations and quantitative solenoid treatment are not included in this Board question set. CHSE's straight-solenoid treatment is qualitative.
+For a current element $I\,d\vec\ell$,
+$\displaystyle dB=\frac{\mu_0I}{4\pi}\frac{d\ell\sin\theta}{R^2}$.
+For a straight wire, take the wire along the x-axis and the field point at perpendicular distance $r$. For an element at coordinate $x$, $R=\sqrt{r^2+x^2}$ and $\sin\theta=r/R$. Thus
+$\displaystyle dB=\frac{\mu_0I}{4\pi}\frac{r\,dx}{(r^2+x^2)^{3/2}}$.
+Integrating over an infinite wire,
+$\displaystyle B=\frac{\mu_0I}{4\pi}\int_{-\infty}^{\infty}\frac{r\,dx}{(r^2+x^2)^{3/2}}
+=\frac{\mu_0I}{2\pi r}$.
+Therefore,
+$\boxed{B=\frac{\mu_0I}{2\pi r}}$.
+The field lines are concentric circles around the conductor, with direction given by the right-hand thumb rule.
+
+## Source audit
+
+- **CHSE 2024 Set A:** Question 9 asks for Biot–Savart law and the field due to an infinitely long straight current-carrying conductor. Original allocation: 7 marks. It is clearly labelled above as a shortened 5-mark practice response.
+- **CHSE Question Bank (2023):** Long Questions 4, 7 and 8 cover the axial field of a circular loop and Ampere's law for a long straight conductor.
+- **Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022):** Chapter Four, A-IV, Section B and Section C provide the short-answer and five long-answer prompts used above.
+- **CHSE 2023 paper:** Chapter Four appears in one-mark MCQ/very-short items (Biot–Savart law and magnetic-flux unit); those are not reproduced here because this page is restricted to 2-, 3- and 5-mark solved-answer formats.
+- **CHSE 2025 paper:** The circular-coil field question is a one-mark MCQ; it is recorded in the source audit but not converted into a board long-answer question.
+
+## References
+
+- [CHSE Odisha Physics Question Bank (2023), page 34](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf#page=34)
+- [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), Chapter Four, printed pages 36–50](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf)
+- [CHSE Odisha 2024 Physics Set-A paper with solutions](https://djstudyforum.com/pages/chse/class_12/physics/previous-year-question-with-solution-2024-physics-class-12-board-exam-chse-odisha.php)
+- [CHSE Odisha 2023 Physics Set-A paper scan](https://image-static.collegedunia.com/public/image/CHSE_Odisha_Class_12_Physics_Question_Paper_2023_Set_A__377e31fd9d4142296b635919b02951e8.pdf)
+- [CHSE Odisha 2025 Physics question paper](https://docs.aglasem.com/view/de41bb84-2429-11f1-be8b-0a5e36bc6706)
