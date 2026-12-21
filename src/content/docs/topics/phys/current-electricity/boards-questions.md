@@ -330,30 +330,17 @@ $
 For a fixed power delivered to the device, $P=VI$. Increasing the transmission voltage $V$ reduces the current $I=P/V$. Since the cable loss varies as $I^2$, transmitting at high voltage and low current reduces the power wasted in the wires.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.18. The physical task is retained and the algebra is written explicitly.
-### Q17 — Current through a series cell combination
+### Q17 — Effect of scaling all circuit voltages and resistances
 
 **Practice · 3-mark style**
 
-Five identical cells, each of emf $2\,\mathrm V$ and internal resistance $0.3\,\Omega$, are connected in series to an external resistance of $3.5\,\Omega$. Calculate the current.
+A circuit consists only of ideal batteries and resistors. Suppose every battery emf and every resistance in the circuit is multiplied by the same factor of two. Show that the current in every branch remains unchanged.
 
-**Answer:** For cells connected in series aiding,
+**Answer:** The current solution of a resistive network is obtained from Kirchhoff's equations. Every loop equation contains source-emf terms and resistance-times-current terms. Doubling every emf and every resistance multiplies each term by two, so the original set of branch currents still satisfies the equations. Therefore the branch currents are unchanged.
 
-$
-\mathcal E_{\mathrm{eq}}=5(2)=10\,\mathrm V
-$
+For a single equivalent loop, the same result follows directly from $I=\mathcal E/R$: replacing both by $2\mathcal E$ and $2R$ leaves $I$ unchanged.
 
-$
-r_{\mathrm{eq}}=5(0.3)=1.5\,\Omega
-$
-
-Total resistance is $3.5+1.5=5\,\Omega$. Hence,
-
-$
-I=\frac{10}{5}=\boxed{2\,\mathrm A}
-$
-
-**Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 7, printed pp.29–30. The source values are retained.
-
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.27. The scaling transformation and required proof are retained.
 ### Q18 — Terminal potential difference while charging
 
 **Practice · 2-mark style**
