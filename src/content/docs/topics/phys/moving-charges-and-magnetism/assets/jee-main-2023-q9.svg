@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
+<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
 <title id="title">JEE Main 2023 semicircular conductor with two straight leads</title>
 <desc id="desc">A semicircular arc on the left joins an upper horizontal semi-infinite wire extending right and a lower vertical semi-infinite wire extending downward. Current flows left along the upper lead, down the arc, and downward along the lower lead. O is the centre.</desc>
-<rect width="560" height="320" fill="#ffffff"/>
-<path d="M280 55H520 M280 55A95 95 0 0 0 280 245 V305" fill="none" stroke="var(--sl-color-black, #1f2937)" stroke-width="3"/>
-<g stroke="var(--sl-color-accent, #0f766e)" stroke-width="2.5" fill="none"><path d="M470 55h-60m9-7-9 7 9 7"/><path d="M280 270v25m-7-9 7 9 7-9"/><path d="M185 150v35m-7-9 7 9 7-9"/></g>
-<circle cx="280" cy="150" r="4" fill="var(--sl-color-black, #1f2937)"/>
-<path d="M280 150H185" stroke="var(--sl-color-black, #1f2937)" stroke-width="1.5" stroke-dasharray="5 4"/>
-<g fill="var(--sl-color-black, #1f2937)" font-family="Arial,sans-serif" font-size="18"><text x="294" y="143">O</text><text x="220" y="140">r</text><text x="425" y="40">I ←</text><text x="296" y="298">I ↓</text></g>
+<rect width="560" height="320" fill="var(--n0ct-base)"/>
+<path d="M280 55H520 M280 55A95 95 0 0 0 280 245 V305" fill="none" stroke="var(--sl-color-black, var(--n0ct-text-primary))" stroke-width="3"/>
+<g stroke="var(--sl-color-accent, var(--n0ct-accent))" stroke-width="2.5" fill="none"><path d="M470 55h-60m9-7-9 7 9 7"/><path d="M280 270v25m-7-9 7 9 7-9"/><path d="M185 150v35m-7-9 7 9 7-9"/></g>
+<circle cx="280" cy="150" r="4" fill="var(--sl-color-black, var(--n0ct-text-primary))"/>
+<path d="M280 150H185" stroke="var(--sl-color-black, var(--n0ct-text-primary))" stroke-width="1.5" stroke-dasharray="5 4"/>
+<g fill="var(--sl-color-black, var(--n0ct-text-primary))" font-family="Arial,sans-serif" font-size="18"><text x="294" y="143">O</text><text x="220" y="140">r</text><text x="425" y="40">I ←</text><text x="296" y="298">I ↓</text></g>
 </svg>
