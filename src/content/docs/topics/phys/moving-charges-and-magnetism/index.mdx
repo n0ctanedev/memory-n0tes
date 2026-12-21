@@ -1,0 +1,487 @@
+---
+title: "Moving Charges and Magnetism"
+description: "Class XII Physics: magnetic fields, Biot–Savart and Ampere laws, Lorentz force, current loops and moving-coil galvanometer."
+topic: phys
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Magnetic field"
+  - "Oersted experiment"
+  - "Biot–Savart law"
+  - "Circular current loop"
+  - "Ampere circuital law"
+  - "Straight current-carrying wire"
+  - "Solenoid"
+  - "Lorentz force"
+  - "Motion in magnetic field"
+  - "Force on current-carrying conductor"
+  - "Parallel current-carrying wires"
+  - "Definition of ampere"
+  - "Torque on current loop"
+  - "Magnetic dipole moment"
+  - "Moving-coil galvanometer"
+  - "Current sensitivity"
+  - "Ammeter conversion"
+  - "Voltmeter conversion"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import rightHandRuleSvg from './assets/right-hand-rule.svg?raw';
+import circularLoopSvg from './assets/circular-loop.svg?raw';
+import galvanometerSvg from './assets/galvanometer.svg?raw';
+
+# Moving Charges and Magnetism
+
+## Revision videos
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="moving-charges-and-magnetism-revision">
+    <TabItem label="Quick Revision · 76 min">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/v2HMyxWE-AQ" title="Moving Charges and Magnetism in 76 Minutes — NCERT Wallah" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>NCERT Wallah (PW) · Hindi instruction · Published 25 September 2023 · Runtime 76 min</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot · 3 h 41 min">
+      <div class="not-content">
+        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/Ek8UaALb9Jc" title="Moving Charges and Magnetism — NCERT Solutions, Class 12 Boards" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>NCERT Wallah (PW) · Hindi instruction · Published 3 February 2024 · Runtime approximately 3 h 41 min</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+## Chapter map
+
+- [CHSE Odisha scope](#chse-odisha-scope)
+- [Magnetic field and Oersted's experiment](#magnetic-field-and-oersteds-experiment)
+- [Biot–Savart law](#biotsavart-law)
+- [Magnetic field of a circular current loop](#magnetic-field-of-a-circular-current-loop)
+- [Ampere's circuital law](#amperes-circuital-law)
+- [Force on a moving charge](#force-on-a-moving-charge)
+- [Force on a current-carrying conductor](#force-on-a-current-carrying-conductor)
+- [Force between parallel conductors](#force-between-parallel-conductors)
+- [Torque on a current loop and magnetic moment](#torque-on-a-current-loop-and-magnetic-moment)
+- [Moving-coil galvanometer](#moving-coil-galvanometer)
+- [Rapid revision](#rapid-revision)
+- [Entrance-only extensions](#entrance-only-extensions)
+
+## CHSE Odisha scope
+
+<Callout tone="note" title="P4 scope">
+  The CHSE Odisha Class XII Physics syllabus (2023–24) prescribes Oersted's experiment; Biot–Savart law and the field near a circular loop; Ampere's law and the field near an infinitely long straight wire; a straight solenoid qualitatively; magnetic/electric force on a moving charge; force on a current-carrying conductor and between parallel conductors; torque and magnetic moment of a current loop; and moving-coil galvanometer sensitivity and its conversion into an ammeter and voltmeter.
+</Callout>
+
+The syllabus places this chapter in Unit III, *Magnetic Effects of Current and Magnetism*, a combined group with Magnetism and Matter, Electromagnetic Induction and Alternating Current. CHSE assigns **17 marks to the combined group**, not to this chapter alone. Do not quote 17 as a chapter-wise weightage.
+
+### Scope limits to preserve
+
+- The straight solenoid is **qualitative only** in the CHSE Board syllabus.
+- The field of a bar magnet and magnetic materials belong to the next chapter, *Magnetism and Matter*.
+- Cyclotron, velocity selector, helical-path calculations, force on a current loop in a non-uniform field, and detailed solenoid/toroid calculations are treated only in the final entrance extension where included by the relevant exam syllabus.
+- Do not confuse the traditional textbook force-per-unit-length description of the ampere with the current SI definition. The former is retained here because it is the CHSE learning outcome.
+
+## Magnetic field and Oersted's experiment
+
+A **magnetic field** is the region in which a magnetic pole, moving charge or current-carrying conductor experiences a magnetic force. The magnetic field is a vector quantity, represented by $ec B$.
+
+- SI unit: tesla (T).
+- Dimensions: $[M,T^{-2},A^{-1}]$.
+- The direction of $ec B$ at a point is the direction in which the north-seeking pole of a small compass points.
+- Magnetic field lines form closed curves; they do not begin or end at an isolated magnetic pole.
+
+### Oersted's experiment
+
+A straight wire is placed parallel to a magnetic compass needle. When current flows, the compass needle deflects. Reversing the current reverses the deflection.
+
+**Conclusion:** electric current produces a magnetic field around the conductor. The field direction depends on the direction of current.
+
+<ThemeSvg svg={rightHandRuleSvg} />
+
+**Right-hand thumb rule:** hold the straight conductor in the right hand with the thumb pointing along conventional current. The curled fingers show the direction of the circular magnetic field lines.
+
+## Biot–Savart law
+
+The Biot–Savart law gives the magnetic-field contribution due to a small current element.
+
+For a current element $I,decell$, at a point whose displacement vector from the element is $ec r$,
+
+$
+oxed{dec B=rac{mu_0}{4pi}rac{I(decell	imeshat r)}{r^2}}
+$
+
+Magnitude:
+
+$
+oxed{dB=rac{mu_0}{4pi}rac{I,dellsin	heta}{r^2}}
+$
+
+Here $	heta$ is the angle between $decell$ and $ec r$, and $mu_0=4pi	imes10^{-7} mathrm{T,m,A^{-1}}$ in the SI convention used in school-level calculations.
+
+**Dependences:** $dB$ is directly proportional to current and element length, directly proportional to $sin	heta$, and inversely proportional to the square of distance.
+
+The direction is given by the cross product $decell	imeshat r$ (right-hand rule). For a complete conductor, integrate the contributions vectorially.
+
+### When to use it
+
+- Use Biot–Savart for finite wires, arcs and circular loops where the geometry is manageable.
+- Use Ampere's circuital law for highly symmetric current distributions, especially an infinitely long straight wire.
+- Do not add scalar magnitudes when contributions point in different directions.
+
+## Magnetic field of a circular current loop
+
+<ThemeSvg svg={circularLoopSvg} />
+
+For a circular loop of radius $R$ carrying current $I$, all current elements contribute magnetic field along the loop axis at its centre. The transverse components cancel by symmetry.
+
+At the centre of a single-turn loop:
+
+$
+oxed{B=rac{mu_0 I}{2R}}
+$
+
+For a closely wound coil of $N$ turns carrying the same current:
+
+$
+oxed{B=rac{mu_0 NI}{2R}}
+$
+
+The field direction is along the axis, given by the right-hand rule: curl the fingers in the current direction; the thumb gives the field direction through the loop.
+
+### Field on the axis (NCERT result)
+
+At an axial point a distance $x$ from the centre, the perpendicular distance from each current element is $sqrt{R^2+x^2}$. Symmetry cancels the transverse components and the axial components add:
+
+$
+oxed{B(x)=rac{mu_0 NIR^2}{2(R^2+x^2)^{3/2}}}
+$
+
+At $x=0$, this reduces to $B=mu_0 NI/(2R)$. The axial expression is a useful textbook result; follow the CHSE question's stated scope and do not assume every derivation is separately required.
+
+## Ampere's circuital law
+
+Ampere's circuital law states that the line integral of magnetic field around a closed path equals $mu_0$ times the net current enclosed by that path:
+
+$
+oxed{ointec Bcdot decell=mu_0 I_{mathrm{enc}}}
+$
+
+The sign of enclosed current is fixed by the right-hand rule relative to the chosen direction of integration.
+
+### Infinitely long straight current-carrying wire
+
+Choose a circular Amperian loop of radius $r$ concentric with the wire. By cylindrical symmetry, $B$ is tangential and constant on the loop:
+
+$
+egin{aligned}
+ointec Bcdot decell&=B(2pi r)\
+B(2pi r)&=mu_0 I
+end{aligned}
+$
+
+Therefore,
+
+$
+oxed{B=rac{mu_0 I}{2pi r}}
+$
+
+The field lines are concentric circles around the wire. Doubling the current doubles $B$; doubling the distance halves $B$.
+
+### Long straight solenoid — CHSE qualitative treatment
+
+A solenoid is a long cylindrical coil of many closely wound turns. When current flows:
+
+- The field inside is strong and approximately uniform, with field lines nearly parallel to the axis.
+- The field outside is weak compared with the inside field for a sufficiently long solenoid.
+- Reversing the current reverses the north and south ends.
+- Increasing turns per unit length or current increases the field.
+
+<Callout tone="note" title="Board-syllabus limit">
+  CHSE prescribes the straight solenoid qualitatively. The quantitative ideal-solenoid expression and detailed Ampere-law derivation are kept in the entrance-only extension below.
+</Callout>
+
+## Force on a moving charge
+
+A charge $q$ moving with velocity $ec v$ in a magnetic field $ec B$ experiences magnetic force
+
+$
+oxed{ec F_B=q(ec v	imesec B)}
+$
+
+Magnitude:
+
+$
+oxed{F_B=|q|vBsin	heta}
+$
+
+where $	heta$ is the angle between $ec v$ and $ec B$.
+
+- If $ec vparallelec B$ or $ec v$ is antiparallel to $ec B$, then $F_B=0$.
+- If $ec vperpec B$, then $F_B=|q|vB$, the maximum value.
+- The force is perpendicular to both $ec v$ and $ec B$.
+- For a negative charge, reverse the direction obtained from $ec v	imesec B$.
+- A magnetic force does no work because it is always perpendicular to the instantaneous velocity. It can change direction, not speed, when the magnetic field is the only force doing work.
+
+### Electric and magnetic fields together
+
+The total electromagnetic force is the **Lorentz force**:
+
+$
+oxed{ec F=q(ec E+ec v	imesec B)}
+$
+
+The electric part can do work; the magnetic part cannot. In CHSE answers, state clearly which field is responsible for each force.
+
+### Direction of magnetic force
+
+Use the right-hand rule for a positive charge: point fingers along $ec v$, curl towards $ec B$; the thumb gives $ec v	imesec B$. Reverse the result for a negative charge.
+
+## Force on a current-carrying conductor
+
+A straight conductor of vector length $ecell$ carrying current $I$ in a uniform magnetic field experiences
+
+$
+oxed{ec F=I(ecell	imesec B)}
+$
+
+Magnitude:
+
+$
+oxed{F=BIellsin	heta}
+$
+
+- Maximum force occurs when the conductor is perpendicular to the field.
+- Force is zero when it is parallel to the field.
+- Direction is given by Fleming's left-hand rule or the vector cross product.
+
+For a conductor at an angle, use the angle between the **current direction** and $ec B$, not the angle between the wire and an unrelated axis.
+
+## Force between parallel conductors
+
+Two long, straight, parallel conductors separated by distance $d$ carry currents $I_1$ and $I_2$. The field produced by conductor 1 at conductor 2 is
+
+$
+B_1=rac{mu_0 I_1}{2pi d}.
+$
+
+The force on length $L$ of conductor 2 is
+
+$
+F_{21}=I_2LB_1.
+$
+
+Hence,
+
+$
+oxed{rac{F}{L}=rac{mu_0 I_1I_2}{2pi d}}
+$
+
+- Currents in the **same direction attract**.
+- Currents in **opposite directions repel**.
+- The forces on the two wires have equal magnitude and opposite direction.
+
+### Traditional textbook definition of ampere
+
+The traditional force-based definition states that one ampere is the constant current which, if maintained in two straight, parallel, infinitely long conductors of negligible circular cross-section placed one metre apart in vacuum, produces a force of $2	imes10^{-7} mathrm{N}$ per metre between them.
+
+<Callout tone="note" title="SI context">
+  This is the conventional textbook definition expected in this syllabus topic. Since the 2019 SI revision, the ampere is formally defined by fixing the elementary charge; the force-per-unit-length statement is no longer the defining SI definition.
+</Callout>
+
+## Torque on a current loop and magnetic moment
+
+A rectangular coil of $N$ turns, area $A$, carrying current $I$ in a uniform magnetic field experiences a torque. The forces on opposite sides are equal and opposite, forming a couple.
+
+If $	heta$ is the angle between the coil's normal and $ec B$:
+
+$
+oxed{	au=NIABsin	heta}
+$
+
+The magnetic dipole moment of the current loop is
+
+$
+oxed{ec m=NI A,hat n}
+$
+
+where $hat n$ is given by the right-hand rule. Therefore,
+
+$
+oxed{ec	au=ec m	imesec B}
+$
+
+and
+
+$
+oxed{U=-ec mcdotec B=-mBcos	heta}
+$
+
+**Angle warning:** if a question gives the angle $alpha$ between the *plane* of the coil and $ec B$, then $	heta=90^circ-alpha$ and $	au=NIABcosalpha$.
+
+For a single-turn circular loop, $A=pi R^2$ and $m=Ipi R^2$. For $N$ turns, multiply by $N$.
+
+## Moving-coil galvanometer
+
+<ThemeSvg svg={galvanometerSvg} />
+
+A moving-coil galvanometer detects and measures small electric currents. It works on the torque experienced by a current-carrying coil in a magnetic field.
+
+### Principle and construction
+
+A light rectangular coil of $N$ turns and area $A$ is placed in the radial magnetic field of a strong permanent magnet. A soft-iron cylindrical core makes the field radial and strong. The coil is suspended by a spring or phosphor-bronze strip, which also provides restoring torque. A pointer or mirror indicates deflection.
+
+In a radial field, the magnetic torque is $NIAB$ (the plane of the coil remains parallel to the field lines in the ideal radial-field arrangement). At equilibrium, it balances restoring torque $C	heta$:
+
+$
+NIAB=C	heta
+$
+
+Thus,
+
+$
+oxed{I=rac{C}{NAB}	heta}
+$
+
+Deflection is directly proportional to current.
+
+### Current sensitivity
+
+Current sensitivity is deflection per unit current:
+
+$
+oxed{S_I=rac{	heta}{I}=rac{NAB}{C}}
+$
+
+It increases with number of turns, coil area and magnetic field, and decreases with torsional constant.
+
+### Voltage sensitivity
+
+Voltage sensitivity is deflection per unit potential difference across the galvanometer:
+
+$
+oxed{S_V=rac{	heta}{V}=rac{NAB}{CG}}
+$
+
+where $G$ is the galvanometer coil resistance. Since $S_V=S_I/G$, increasing current sensitivity does not automatically increase voltage sensitivity if coil resistance also changes.
+
+### Conversion into an ammeter
+
+An ammeter measures current through a branch and is connected **in series**. A galvanometer is converted into an ammeter by connecting a small resistance (shunt) $S$ in parallel with it.
+
+For galvanometer resistance $G$, full-scale current $I_g$, and desired ammeter range $I$:
+
+$
+oxed{S=rac{I_gG}{I-I_g}}
+$
+
+The shunt carries almost all the current when $Igg I_g$. The effective resistance of the ammeter is low.
+
+### Conversion into a voltmeter
+
+A voltmeter measures potential difference and is connected **in parallel** across the component. A galvanometer is converted into a voltmeter by connecting a large resistance $R$ in series with it.
+
+For desired range $V$:
+
+$
+oxed{R=rac{V}{I_g}-G}
+$
+
+The effective resistance of a voltmeter is high, so it draws very little current.
+
+### Ammeter vs voltmeter
+
+| Feature | Ammeter | Voltmeter |
+|---|---|---|
+| Connection | Series | Parallel |
+| Ideal resistance | Zero | Infinite |
+| Galvanometer modification | Low shunt in parallel | High resistance in series |
+| Measures | Current | Potential difference |
+
+## Rapid revision
+
+| Topic | Result / fact |
+|---|---|
+| Biot–Savart law | $dB=(mu_0/4pi)(I,dellsin	heta/r^2)$ |
+| Centre of $N$-turn circular coil | $B=mu_0 NI/(2R)$ |
+| Long straight wire | $B=mu_0 I/(2pi r)$ |
+| Magnetic force on charge | $ec F=q(ec v	imesec B)$ |
+| Lorentz force | $ec F=q(ec E+ec v	imesec B)$ |
+| Force on wire | $ec F=I(ecell	imesec B)$ |
+| Parallel-wire force per length | $F/L=mu_0I_1I_2/(2pi d)$ |
+| Current-loop magnetic moment | $m=NIA$ |
+| Current-loop torque | $	au=NIABsin	heta$ |
+| Galvanometer current sensitivity | $S_I=NAB/C$ |
+| Ammeter shunt | $S=I_gG/(I-I_g)$ |
+| Voltmeter series resistance | $R=V/I_g-G$ |
+
+## Entrance-only extensions
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  The following material is included for JEE/NEET preparation. Do not treat these detailed applications as CHSE Board requirements. The CHSE syllabus limits straight-solenoid treatment to qualitative ideas.
+</Callout>
+
+### Uniform magnetic field inside an ideal long solenoid
+
+For an ideal long solenoid with $n$ turns per unit length and current $I$, Ampere's law gives
+
+$
+oxed{B=mu_0 nI}
+$
+
+The field is approximately uniform inside and negligible outside for an ideal infinitely long solenoid. This quantitative relation is entrance-level extension relative to the CHSE qualitative limit.
+
+### Motion of a charged particle in a uniform magnetic field
+
+For velocity perpendicular to $ec B$, the magnetic force provides centripetal force:
+
+$
+|q|vB=rac{mv^2}{r}
+$
+
+$
+oxed{r=rac{mv}{|q|B}}
+$
+
+Using $K=	frac12mv^2$:
+
+$
+oxed{r=rac{sqrt{2mK}}{|q|B}}
+$
+
+The time period and cyclotron frequency (non-relativistic) are
+
+$
+oxed{T=rac{2pi m}{|q|B}},qquad
+oxed{f=rac{|q|B}{2pi m}}.
+$
+
+The frequency is independent of speed and orbit radius in the non-relativistic model.
+
+If the velocity has parallel and perpendicular components, the parallel component remains unchanged while the perpendicular component produces circular motion. The resulting path is a helix with its axis parallel to $ec B$.
+
+### Velocity selector
+
+For mutually perpendicular uniform electric and magnetic fields, a charged particle passes undeflected when electric and magnetic forces cancel:
+
+$
+|q|E=|q|vB
+$
+
+$
+oxed{v=rac{E}{B}}
+$
+
+The selected velocity is independent of the sign and magnitude of the particle charge.
+
+### Toroid
+
+For an ideal toroid with $N$ turns, current $I$, and circular Amperian path of radius $r$ inside the winding:
+
+$
+oxed{B=rac{mu_0NI}{2pi r}}
+$
+
+Outside an ideal toroid, the field is approximately zero. This topic is not separately prescribed in the CHSE P4 chapter description; use it only where required by the applicable entrance syllabus.
