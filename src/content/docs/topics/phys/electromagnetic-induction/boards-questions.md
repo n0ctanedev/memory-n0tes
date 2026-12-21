@@ -80,9 +80,11 @@ The flux can be changed by varying the magnetic-field strength through the stati
 Given $N=150$, $\Delta\Phi_B=2.0\times10^{-4}-6.0\times10^{-4}=-4.0\times10^{-4}\,\mathrm{Wb}$ and $\Delta t=0.020\,\mathrm{s}$.
 
 $
-|\mathcal E_{avg}|=N\frac{|\Delta\Phi_B|}{\Delta t}
-=150\times\frac{4.0\times10^{-4}}{0.020}
-=3.0\,\mathrm V
+\begin{aligned}
+|\mathcal E_{avg}|&=N\frac{|\Delta\Phi_B|}{\Delta t} \\
+&=150\times\frac{4.0\times10^{-4}}{0.020} \\
+&=3.0\,\mathrm V
+\end{aligned}
 $
 
 **Result:** $3.0\,\mathrm V$.
@@ -160,10 +162,12 @@ $
 for the field perpendicular to the plane. Since $B$ and $l$ are constant,
 
 $
-\left|\mathcal E\right|
-=\left|\frac{d\Phi_B}{dt}\right|
-=Bl\left|\frac{dx}{dt}\right|
-=Blv.
+\begin{aligned}
+\left|\mathcal E\right| \\
+&=\left|\frac{d\Phi_B}{dt}\right| \\
+&=Bl\left|\frac{dx}{dt}\right| \\
+&=Blv.
+\end{aligned}
 $
 
 Therefore,
@@ -181,9 +185,11 @@ The direction is given by Lenz's law: the induced current creates a magnetic fie
 **Answer**
 
 $
-\mathcal E=Blv
-=(0.60)(0.25)(4.0)
-=0.60\,\mathrm V
+\begin{aligned}
+\mathcal E&=Blv \\
+&=(0.60)(0.25)(4.0) \\
+&=0.60\,\mathrm V
+\end{aligned}
 $
 
 **Result:** $0.60\,\mathrm V$.
@@ -227,9 +233,11 @@ The SI unit is henry (H). A coil has inductance $1\,\mathrm H$ if a current chan
 Given $|\Delta I|=5.0\,\mathrm A$, $\Delta t=0.10\,\mathrm s$ and $|\mathcal E|=200\,\mathrm V$.
 
 $
-L=\frac{|\mathcal E|}{|\Delta I/\Delta t|}
-=\frac{200}{5.0/0.10}
-=4.0\,\mathrm H
+\begin{aligned}
+L&=\frac{|\mathcal E|}{|\Delta I/\Delta t|} \\
+&=\frac{200}{5.0/0.10} \\
+&=4.0\,\mathrm H
+\end{aligned}
 $
 
 **Result:** $4.0\,\mathrm H$.
@@ -241,9 +249,11 @@ $
 **Answer**
 
 $
-L=\frac{|\mathcal E|}{|dI/dt|}
-=\frac{30\times10^{-3}}{3.0}
-=10\times10^{-3}\,\mathrm H
+\begin{aligned}
+L&=\frac{|\mathcal E|}{|dI/dt|} \\
+&=\frac{30\times10^{-3}}{3.0} \\
+&=10\times10^{-3}\,\mathrm H
+\end{aligned}
 $
 
 **Result:** $10\,\mathrm{mH}$.
@@ -263,9 +273,11 @@ $
 Therefore,
 
 $
-L=\frac{N\Phi_B}{I}
-=\frac{5.0\times10^{-4}}{2.5}
-=2.0\times10^{-4}\,\mathrm H
+\begin{aligned}
+L&=\frac{N\Phi_B}{I} \\
+&=\frac{5.0\times10^{-4}}{2.5} \\
+&=2.0\times10^{-4}\,\mathrm H
+\end{aligned}
 $
 
 **Result:** $0.20\,\mathrm{mH}$.
@@ -321,9 +333,11 @@ $
 Therefore,
 
 $
-\Delta(N_2\Phi_{21})=M\Delta I_1
-=1.5(20-0)
-=30\,\mathrm{Wb\,turn}.
+\begin{aligned}
+\Delta(N_2\Phi_{21})&=M\Delta I_1 \\
+&=1.5(20-0) \\
+&=30\,\mathrm{Wb\,turn}.
+\end{aligned}
 $
 
 **Result:** $30\,\mathrm{Wb\,turn}$.
@@ -335,9 +349,11 @@ $
 **Answer**
 
 $
-M=\frac{|\mathcal E_2|}{|dI_1/dt|}
-=\frac{30\times10^{-3}}{3.0}
-=0.010\,\mathrm H
+\begin{aligned}
+M&=\frac{|\mathcal E_2|}{|dI_1/dt|} \\
+&=\frac{30\times10^{-3}}{3.0} \\
+&=0.010\,\mathrm H
+\end{aligned}
 $
 
 **Result:** $10\,\mathrm{mH}$.
@@ -397,15 +413,19 @@ $
 Magnitude of induced emf:
 
 $
-|\mathcal E|=N\frac{d\Phi_B}{dt}
-=50(2.0\times10^{-3})=0.10\,\mathrm V
+\begin{aligned}
+|\mathcal E|&=N\frac{d\Phi_B}{dt} \\
+&=50(2.0\times10^{-3})=0.10\,\mathrm V
+\end{aligned}
 $
 
 Since the coil is closed and its resistance is $5.0\,\Omega$,
 
 $
-I=\frac{|\mathcal E|}{R}
-=\frac{0.10}{5.0}=0.020\,\mathrm A
+\begin{aligned}
+I&=\frac{|\mathcal E|}{R} \\
+&=\frac{0.10}{5.0}=0.020\,\mathrm A
+\end{aligned}
 $
 
 **Result:** $|\mathcal E|=0.10\,\mathrm V$ and $I=20\,\mathrm{mA}$.
