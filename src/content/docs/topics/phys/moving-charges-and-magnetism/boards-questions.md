@@ -331,7 +331,7 @@ Thus,
 $\boxed{I=\frac{C}{NAB}\theta}$.
 Deflection is proportional to current, giving a uniform scale.
 
-### Q30 — 5-mark practice adaptation · CHSE 2024 Set-A Q9
+### Q30 — 5 marks · practice adaptation of CHSE 2024 Set-A Q9
 
 **Historical PYQ:** The original CHSE 2024 question carried 7 marks. The answer below is a shortened 5-mark practice response; the original mark value is not changed in the source record.
 
