@@ -17,8 +17,8 @@
 <text x="120" y="110">A</text><text x="730" y="110">B</text><text x="480" y="88">E</text>
 <text x="380" y="365" fill="var(--n0ct-text-muted, #475569)">Both cell positive terminals face junction E.</text>
 </g>
-<!-- cell plates: positive plate long -->
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M385 90V150M405 98V142M550 90V150M570 98V142"/></g>
+<!-- Long plate is positive: the 10 V cell faces right; the 5 V cell faces left. -->
+<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M385 98V142M405 90V150M550 90V150M570 98V142"/></g>
 <path d="M165 65H660" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#neet-loop-current)"/>
 <text x="410" y="52" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="19">I = 0.5 A · A to B through E</text>
 </svg>
