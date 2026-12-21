@@ -13,23 +13,43 @@ import exemplarParallelCellsSvg from './assets/exemplar-parallel-cells.svg?raw';
 import exemplarVariableSvg from './assets/exemplar-variable-resistor.svg?raw';
 import exemplarOpposingParallelCellsSvg from './assets/exemplar-opposing-parallel-cells.svg?raw';
 import exemplarMeterbridgeSvg from './assets/exemplar-meterbridge-neutral.svg?raw';
+import exemplarElectronEnergySvg from './assets/exemplar-electron-energy-circuit.svg?raw';
 import driftCurrentSvg from './assets/drift-current.svg?raw';
 
 # Current Electricity — General MCQ
 
 These are selected/adapted from the Government of Odisha Class XII Physics Workbook-cum-Question Bank, the CHSE Odisha Physics Question Bank and NCERT Exemplar. They are not represented as past-year examination questions. Each block retains its source locator; numerical answers are independently checked.
 
-<Quiz id="ce-gen-01" title="Wire length and conductance">
-A uniform wire's length is reduced to half while its material, area and temperature remain unchanged. What happens to its conductance?
+<Quiz id="ce-gen-ex-331" title="NCERT Exemplar 3.31 · Energy associated with electron drift">
+<ThemeSvg svg={exemplarElectronEnergySvg} />
 
-- [ ] It becomes half.
-- [ ] It remains unchanged.
-- [x] It doubles.
-- [ ] It becomes four times.
+A circuit has a $6\,\mathrm V$ source and a $6\,\Omega$ resistor. The conductor contains $n=10^{29}\,\mathrm{m^{-3}}$ free electrons, has length $10\,\mathrm{cm}$ and cross-sectional area $1\,\mathrm{mm^2}$. Use $e=1.6\times10^{-19}\,\mathrm C$ and $m_e=9.11\times10^{-31}\,\mathrm{kg}$. Calculate (i) the total kinetic energy of the drifting electrons in the conductor and (ii) the time scale associated with this energy being dissipated at the rate $I^2R$. Enter the energy in joules and time in seconds, both to 2 significant figures, separated by a comma.
 
-**Explanation:** $G=1/R=A/(\rho L)$. Halving $L$ halves resistance and doubles conductance.
+Enter energy, time: [[1.8e-17 J, 3.0e-18 s]]
 
-**Source:** SCSTRTI, Government of Odisha, Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 1, printed p.20.
+---
+
+**Working:** $I=V/R=1\,\mathrm A$. The drift speed is
+$
+v_d=\frac{I}{neA}
+=\frac{1}{(10^{29})(1.6\times10^{-19})(10^{-6})}
+=6.25\times10^{-5}\,\mathrm{m\,s^{-1}}.
+$
+The number of electrons in the $LA$ volume is
+$
+N=nAL=10^{29}\times10^{-6}\times0.1=10^{22}.
+$
+Therefore
+$
+K=N\frac12m_ev_d^2
+\approx1.8\times10^{-17}\,\mathrm J.
+$
+The resistor dissipates $P=I^2R=6\,\mathrm W$, so the energy time scale is
+$
+t=K/P\approx3.0\times10^{-18}\,\mathrm s.
+$
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Long Answer, Q3.31. Given circuit and conductor data retained; arithmetic recomputed using the stated electron constants.
 </Quiz>
 
 <Quiz id="ce-gen-ex-032" title="NCERT Exemplar 3.2 · Equivalent emf of parallel cells">
