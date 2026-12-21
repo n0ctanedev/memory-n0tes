@@ -1,25 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-labelledby="title desc">
 <title id="title">Two cells connected in parallel with like polarity</title>
-<desc id="desc">Two branches connect common left and right nodes A and B. Each branch contains a cell in series with its internal resistance. The positive terminals of both cells are joined to the same left node. The upper branch is epsilon one and r one; the lower is epsilon two and r two.</desc>
+<desc id="desc">Two parallel branches connect common terminals A and B. Each branch contains a cell in series with its internal resistance. Both cells have their positive terminals facing terminal A. The upper branch is epsilon one and r one; the lower is epsilon two and r two.</desc>
 <rect width="820" height="380" fill="#ffffff"/>
 <g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M110 95H230M310 95H410M490 95H710V285H490M410 285H310M230 285H110V95"/>
-  <path d="M230 95V285"/>
-  <path d="M310 95H410M490 95H710M310 285H410M490 285H710"/>
+  <path d="M110 95H240M300 95H410M490 95H710V285H490M410 285H300M240 285H110V95"/>
 </g>
 <g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
   <rect x="410" y="77" width="80" height="36" rx="4"/>
   <rect x="410" y="267" width="80" height="36" rx="4"/>
 </g>
 <g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
-  <path d="M260 65V125M280 75V115"/>
-  <path d="M260 255V315M280 265V305"/>
+  <path d="M250 65V125M270 75V115"/>
+  <path d="M250 255V315M270 265V305"/>
 </g>
 <g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
   <text x="450" y="101">r₁</text><text x="450" y="291">r₂</text>
-  <text x="270" y="54">ε₁</text><text x="270" y="244">ε₂</text>
+  <text x="260" y="54">ε₁</text><text x="260" y="244">ε₂</text>
   <text x="88" y="83">A</text><text x="732" y="83">B</text>
-  <text x="160" y="185">+</text><text x="330" y="185">−</text>
+  <text x="230" y="185">+</text><text x="290" y="185">−</text>
 </g>
 <g fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
   <text x="410" y="345">Like-polarity parallel cells</text>
