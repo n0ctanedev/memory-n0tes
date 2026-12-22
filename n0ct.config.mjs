@@ -107,6 +107,7 @@ const maths = [
 const physics = [
   ["electric-charges-and-fields","Electric Charges and Fields"],
   ["electrostatic-potential-and-capacitance","Electrostatic Potential and Capacitance"],
+  ["current-electricity","Current Electricity"],
   ["moving-charges-and-magnetism","Moving Charges and Magnetism"],
   ["magnetism-and-matter","Magnetism and Matter"],
   ["electromagnetic-induction","Electromagnetic Induction"],

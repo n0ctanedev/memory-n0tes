@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">NEET 2026 question circuit arrangements with positive and negative temperature coefficient resistors</title>
+<desc id="desc">Circuit A has a cell driving current through two series resistors, one with negative and one with positive temperature coefficient. Circuit B has a cell across two parallel branches containing the same two resistor types. Both initial resistances are R zero.</desc>
+<defs><marker id="neet26-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
+<rect width="1100" height="430" fill="var(--n0ct-surface)"/>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700"><text x="270" y="45" text-anchor="middle">Circuit (A) · Series</text><text x="825" y="45" text-anchor="middle">Circuit (B) · Parallel</text></g>
+<!-- Circuit A -->
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M95 125H450V300H95V215M95 175V125"/>
+<path d="M660 125H1020V300H660V215M660 175V125"/>
+</g>
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
+<rect x="195" y="282" width="115" height="36" rx="4"/>
+<rect x="330" y="282" width="115" height="36" rx="4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
+<text x="252" y="306">R₀(1 − αΔT)</text><text x="387" y="306">R₀(1 + αΔT)</text>
+<text x="75" y="196" text-anchor="end">V</text><text x="75" y="155" text-anchor="end" font-size="24">+</text><text x="75" y="235" text-anchor="end" font-size="24">−</text>
+</g>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4"><path d="M95 174V216M113 165V225"/></g>
+<path d="M185 88H360" stroke="var(--n0ct-primary-500)" stroke-width="3" fill="none" marker-end="url(#neet26-arrow)"/>
+<text x="270" y="75" fill="var(--n0ct-primary-500)" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19">I<tspan baseline-shift="sub" font-size="13">A</tspan></text>
+<!-- Circuit B -->
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
+<rect x="760" y="170" width="115" height="36" rx="4"/>
+<rect x="760" y="255" width="115" height="36" rx="4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
+<text x="818" y="194">R₀(1 − αΔT)</text><text x="818" y="279">R₀(1 + αΔT)</text>
+<text x="640" y="196" text-anchor="end">V</text><text x="640" y="155" text-anchor="end" font-size="24">+</text><text x="640" y="235" text-anchor="end" font-size="24">−</text>
+</g>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4"><path d="M660 174V216M678 165V225"/></g>
+<path d="M750 88H925" stroke="var(--n0ct-primary-500)" stroke-width="3" fill="none" marker-end="url(#neet26-arrow)"/>
+<text x="835" y="75" fill="var(--n0ct-primary-500)" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19">I<tspan baseline-shift="sub" font-size="13">B</tspan></text>
+<path d="M730 125V170M895 125V170M730 206V255M895 206V255M730 291V300M895 291V300" stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none"/>
+<text x="550" y="375" fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">Both resistors have initial resistance R₀. Their coefficients are −α and +α.</text>
+</svg>

@@ -1,0 +1,397 @@
+---
+title: "Current Electricity"
+description: "Class XII Physics notes for drift current, resistance, cells, Kirchhoff laws and Wheatstone bridge, with metre bridge as an entrance extension."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Current Electricity"
+  - "Electric current"
+  - "Current density"
+  - "Drift velocity"
+  - "Mobility"
+  - "Ohm's law"
+  - "Resistance"
+  - "Resistivity"
+  - "Conductivity"
+  - "Temperature coefficient"
+  - "Electrical power"
+  - "Joule heating"
+  - "EMF"
+  - "Internal resistance"
+  - "Cells in series"
+  - "Cells in parallel"
+  - "Kirchhoff's rules"
+  - "Wheatstone bridge"
+  - "Metre bridge"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import driftCurrentSvg from './assets/drift-current.svg?raw';
+import resistorNetworksSvg from './assets/resistor-networks.svg?raw';
+import cellTerminalVoltageSvg from './assets/cell-terminal-voltage.svg?raw';
+import wheatstoneBridgeSvg from './assets/wheatstone-bridge.svg?raw';
+
+# Current Electricity
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="current-electricity-revision">
+    <TabItem label="Focused Revision">
+      <div class="not-content">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/XdTp0_KrNYc"
+          title="Current Electricity — Focused Revision in Pure Hindi — Bitu Kumar Sir, PW Hindi Medium"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>PW Hindi Medium · Bitu Kumar Sir · Published: 17 March 2022</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+**Scope:** CHSE Odisha Class XII P3; JEE Main 2027 Physics Unit 12; latest published NEET UG 2026 Physics Unit 12. JEE Advanced 2027 is not claimed because its official syllabus had not yet been released.
+
+## Chapter map
+
+- [CHSE scope and boundaries](#chse-odisha-scope-and-boundaries)
+- [Current and current density](#electric-current-and-current-density)
+- [Drift velocity and mobility](#drift-velocity-and-mobility)
+- [Ohm's law and V–I graphs](#ohms-law-and-v-i-characteristics)
+- [Resistance, resistivity and conductivity](#resistance-resistivity-and-conductivity)
+- [Temperature dependence](#temperature-dependence-of-resistance)
+- [Electrical energy, power and heating](#electrical-energy-power-and-joule-heating)
+- [Cells and internal resistance](#cells-emf-and-internal-resistance)
+- [Cell combinations](#cells-in-series-and-parallel)
+- [Kirchhoff's rules](#kirchhoffs-rules)
+- [Wheatstone bridge](#wheatstone-bridge)
+- [Rapid revision](#rapid-revision)
+
+## CHSE Odisha scope and boundaries
+
+The regular CHSE Odisha Class XII Physics syllabus prescribes electric current in metallic conductors; drift velocity and mobility and their relation to current; Ohm's law and linear/non-linear V–I characteristics; electrical energy and power; resistivity, conductivity and temperature dependence; emf, terminal potential difference and internal resistance; cells in series and parallel; Kirchhoff's rules; and Wheatstone bridge.
+
+**No chapter-wise mark prediction:** CHSE groups Current Electricity with Chapters 1 and 2 (Electrostatics) in a combined 16-mark group. The official scheme does not distribute these marks among the three chapters.
+
+<Callout tone="note" title="Notation and sign convention">
+  Conventional current is the direction of positive-charge flow. In a metal, electrons drift oppositely. Use SI units and assign a positive cell emf when traversing the source from its negative to positive terminal.
+</Callout>
+
+## Electric current and current density
+
+Electric current is the rate of flow of net charge through a cross-section:
+
+$
+\boxed{I=\frac{dQ}{dt}}
+$
+
+For steady current:
+
+$
+\boxed{I=\frac Qt}
+$
+
+The SI unit is ampere (A), where $1\,\mathrm A=1\,\mathrm{C\,s^{-1}}$. Current is scalar; its assigned direction is conventional positive-charge flow.
+
+Current density is current per unit area normal to the flow. For uniform current distribution:
+
+$
+\boxed{J=\frac IA}
+$
+
+More generally, $I=\int\vec J\cdot d\vec A$. For uniform $\vec J$ normal to the cross-section, $I=JA$. The SI unit is $\mathrm{A\,m^{-2}}$.
+
+## Drift velocity and mobility
+
+Free electrons have random thermal velocities even with no current. Their vector average is zero. An applied electric field adds a small average drift.
+
+For carrier number density $n$, charge magnitude $e$, wire area $A$ and drift-speed magnitude $v_d$:
+
+$
+\boxed{I=neAv_d}
+$
+
+$
+\boxed{J=nev_d}
+$
+
+For electrons the drift vector is opposite to conventional current density; these equations use magnitudes.
+
+Mobility is the drift-speed magnitude per unit field:
+
+$
+\boxed{\mu=\frac{v_d}{E}}
+$
+
+Its SI unit is $\mathrm{m^2\,V^{-1}\,s^{-1}}$. In the relaxation-time model:
+
+$
+v_d=\frac{eE\tau}{m},\qquad \mu=\frac{e\tau}{m}
+$
+
+Here $\tau$ is mean relaxation time and $m$ is electron mass. Random thermal velocity is not drift velocity; only the small average drift contributes to net current.
+
+<ThemeSvg svg={driftCurrentSvg} />
+
+## Ohm's law and V-I characteristics
+
+For a conductor at fixed physical conditions (especially temperature), current is proportional to potential difference:
+
+$
+\boxed{V=IR}
+$
+
+An ohmic device has a linear V–I relation through the origin over the specified range.
+
+**Slope depends on axes:** with $V$ vertically and $I$ horizontally, slope is $R$; with $I$ vertically and $V$ horizontally, slope is conductance $1/R$.
+
+- Ohmic resistor: straight line through the origin.
+- Filament lamp: curved characteristic because its temperature and resistance change as current increases.
+- Semiconductor diode: non-linear and asymmetric V–I characteristic.
+
+<Callout tone="warning" title="Ohm's law is conditional">
+  It is not a universal law for every device. Material, temperature and other physical conditions must remain fixed. A curved V–I graph does not have one constant resistance across the full curve.
+</Callout>
+
+## Resistance, resistivity and conductivity
+
+For an ohmic component:
+
+$
+\boxed{R=\frac VI}
+$
+
+For a uniform wire of length $L$, area $A$ and resistivity $\rho$:
+
+$
+\boxed{R=\rho\frac LA}
+$
+
+Thus $R$ increases with length and decreases with cross-sectional area at fixed material and temperature.
+
+Resistivity is a material property; its SI unit is $\Omega\,\mathrm m$. Conductivity is its reciprocal:
+
+$
+\boxed{\sigma=\frac1\rho}
+$
+
+Its SI unit is $\mathrm{S\,m^{-1}}$. The microscopic Ohm's law is $\vec J=\sigma\vec E$.
+
+**Geometry changes**
+
+- Same material and temperature: $R\propto L/A$.
+- Wire stretched without volume change: if length becomes $kL$, area becomes $A/k$, so $R'=k^2R$.
+- Wire cut into $k$ equal lengths: each piece has resistance $R/k$.
+- Those pieces in series give $R$; in parallel give $R/k^2$.
+
+<ThemeSvg svg={resistorNetworksSvg} />
+
+## Temperature dependence of resistance
+
+For a metal over a moderate temperature interval:
+
+$
+\boxed{R_T=R_0[1+\alpha(T-T_0)]}
+$
+
+$R_0$ is the resistance at reference temperature $T_0$ and $\alpha$ is the temperature coefficient at that reference. For ordinary metals it is generally positive; for many semiconductors and insulators resistance decreases with heating (negative coefficient). The linear relation is an approximation and should not be extrapolated over a huge range without justification.
+
+If the coefficient is defined at $0^\circ\mathrm C$:
+
+$
+R_t=R_0(1+\alpha_0t)
+$
+
+Identify the reference temperature before substituting.
+
+## Electrical energy, power and Joule heating
+
+Work done in moving charge $Q$ through potential difference $V$:
+
+$
+\boxed{W=VQ}
+$
+
+For steady current over time $t$:
+
+$
+\boxed{W=VIt}
+$
+
+Electrical power:
+
+$
+\boxed{P=VI=I^2R=\frac{V^2}{R}}
+$
+
+Choose the expression matching the known quantities. The $I^2R$ and $V^2/R$ forms assume an ohmic resistance at the operating condition.
+
+Joule heating for constant $I$ and $R$:
+
+$
+\boxed{H=I^2Rt}
+$
+
+For a time-varying current, use $Q=\int I(t)\,dt$ and $H=\int I(t)^2R\,dt$.
+
+Commercial electrical energy unit:
+
+$
+\boxed{1\,\mathrm{kWh}=3.6\times10^6\,\mathrm J}
+$
+
+A rating such as $100\,\mathrm W,\ 220\,\mathrm V$ is specified at the rated operating voltage. Its operating resistance estimated from the rating is $R=V^2/P$.
+
+## Cells, emf and internal resistance
+
+Emf $\mathcal E$ is energy supplied by the source per unit charge around the complete circuit; it is measured in volts and is not a mechanical force. A real cell has internal resistance $r$.
+
+For a cell discharging through external resistance $R$:
+
+$
+\mathcal E=I(R+r)
+$
+
+Terminal potential difference while discharging:
+
+$
+\boxed{V=\mathcal E-Ir}
+$
+
+While charging:
+
+$
+\boxed{V=\mathcal E+Ir}
+$
+
+For an open circuit, $I=0$ and terminal voltage equals emf. An ideal cell has $r=0$.
+
+<ThemeSvg svg={cellTerminalVoltageSvg} />
+
+Internal resistance depends on electrolyte nature/concentration, temperature, electrode separation and immersed area. In the standard model, increasing electrode separation increases ionic path resistance; increasing effective immersed area reduces it.
+
+## Cells in series and parallel
+
+For $n$ identical cells of emf $\mathcal E$ and internal resistance $r$:
+
+**Series aiding**
+
+$
+\mathcal E_{\rm eq}=n\mathcal E,\quad r_{\rm eq}=nr,\quad I=\frac{n\mathcal E}{R+nr}
+$
+
+Series is useful when a larger emf is required.
+
+**Parallel, like polarity**
+
+$
+\mathcal E_{\rm eq}=\mathcal E,\quad r_{\rm eq}=\frac rn,\quad I=\frac{\mathcal E}{R+r/n}
+$
+
+Parallel reduces equivalent internal resistance without increasing emf.
+
+For two non-identical cells in parallel with like polarity, with the same reference direction:
+
+$
+\begin{aligned}
+\mathcal E_{\rm eq}&=\frac{\mathcal E_1/r_1+\mathcal E_2/r_2}{1/r_1+1/r_2},\\
+r_{\rm eq}&=\frac{r_1r_2}{r_1+r_2}
+\end{aligned}
+$
+
+For opposing cells, use signed emfs. The polarity may reverse; include the external resistance when solving the load current.
+
+## Kirchhoff's rules
+
+Kirchhoff's rules apply to lumped circuits in the steady-current approximation.
+
+**Junction rule:** algebraic current sum at any junction is zero:
+
+$
+\boxed{\sum I=0}
+$
+
+Total current entering equals total current leaving. It expresses conservation of charge.
+
+**Loop rule:** algebraic potential changes around a closed loop sum to zero:
+
+$
+\boxed{\sum\Delta V=0}
+$
+
+It expresses conservation of energy per unit charge.
+
+**Sign procedure**
+
+1. Choose assumed branch-current directions and a loop traversal direction.
+2. Across a resistor, moving with current gives $-IR$; against current gives $+IR$.
+3. Across a cell, negative-to-positive gives $+\mathcal E$; positive-to-negative gives $-\mathcal E$.
+4. Write independent loop equations and solve simultaneously.
+5. Negative solved current means the real direction is opposite to the assumed arrow.
+
+<Callout tone="tip" title="Circuit-solving order">
+  Mark branch currents first, write one junction equation, then independent loop equations. Keep one sign convention throughout.
+</Callout>
+
+## Wheatstone bridge
+
+A Wheatstone bridge has four arms $P,Q,R,S$, a galvanometer across one diagonal and a source across the other.
+
+<ThemeSvg svg={wheatstoneBridgeSvg} />
+
+At balance, galvanometer current is zero and its two terminals are at the same potential:
+
+$
+\boxed{\frac PQ=\frac RS}
+$
+
+Equivalent form:
+
+$
+\boxed{PS=QR}
+$
+
+The ideal balance condition is independent of source emf and galvanometer resistance. Ratio arms of comparable magnitude improve sensitivity.
+
+## Rapid revision
+
+| Topic | Recall |
+|---|---|
+| Current | $I=dQ/dt$ |
+| Current density | $J=I/A$ |
+| Drift current | $I=neAv_d$ |
+| Mobility | $\mu=v_d/E$ |
+| Ohm's law | $V=IR$ at fixed conditions |
+| Wire resistance | $R=\rho L/A$ |
+| Conductivity | $\sigma=1/\rho$ |
+| Temperature | $R_T=R_0[1+\alpha(T-T_0)]$ |
+| Power | $P=VI=I^2R=V^2/R$ |
+| Heating | $H=I^2Rt$ |
+| Discharging cell | $V=\mathcal E-Ir$ |
+| Series identical cells | $\mathcal E_{\rm eq}=n\mathcal E,\ r_{\rm eq}=nr$ |
+| Parallel identical cells | $\mathcal E_{\rm eq}=\mathcal E,\ r_{\rm eq}=r/n$ |
+| Junction | $\sum I=0$ |
+| Loop | $\sum\Delta V=0$ |
+| Wheatstone | $P/Q=R/S$ |
+
+**Common traps:** current is scalar, but current density and drift velocity are vectors. Check graph axes before using slope. Emf is not terminal voltage under load. Keep polarity signs for opposing cells. CHSE's 16 marks are shared by three chapters; do not turn them into chapter-specific weightage.
+
+## Outside CHSE Odisha Board syllabus
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  Metre bridge is included here as JEE Main / NEET preparation. It is not prescribed as a theory topic in the checked CHSE P3 list. Practical laboratory requirements are separate.
+</Callout>
+
+A metre bridge is a practical Wheatstone bridge. If unknown resistance $X$ is in the left gap, known $R$ in the right gap and the null point is $l$ cm from the left end:
+
+$
+\boxed{\frac XR=\frac{l}{100-l}}
+$
+
+This assumes a uniform bridge wire and a valid null point. Reverse the ratio when the resistors are exchanged between gaps; always check the diagram's left/right convention.

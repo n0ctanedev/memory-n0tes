@@ -1,0 +1,302 @@
+---
+title: "Current Electricity — Formula Sheet"
+description: "Class XII Physics formula reference for current, drift, resistance, power, cells and circuit laws."
+sidebar:
+  label: "Formula Sheet"
+  order: 3
+tags:
+  - "Current"
+  - "Current density"
+  - "Drift velocity"
+  - "Mobility"
+  - "Ohm's law"
+  - "Resistance"
+  - "Resistivity"
+  - "Conductivity"
+  - "Temperature coefficient"
+  - "Joule heating"
+  - "Power"
+  - "EMF"
+  - "Internal resistance"
+  - "Cells in series"
+  - "Cells in parallel"
+  - "Kirchhoff's rules"
+  - "Wheatstone bridge"
+  - "Metre bridge"
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Current Electricity — Formula Sheet
+
+Use SI units. $e$ is the magnitude of electronic charge. Distinguish vector direction from scalar magnitude.
+
+## Current and charge carriers
+
+{/* formula-result */}
+$
+\boxed{I=\frac{dQ}{dt}}
+$
+
+For steady current:
+
+{/* formula-result */}
+$
+\boxed{I=\frac Qt}
+$
+
+Uniform current density normal to area $A$:
+
+{/* formula-result */}
+$
+\boxed{J=\frac IA}
+$
+
+For carrier density $n$ and drift-speed magnitude $v_d$:
+
+{/* formula-result */}
+$
+\boxed{I=neAv_d}
+$
+
+{/* formula-result */}
+$
+\boxed{J=nev_d}
+$
+
+Mobility:
+
+{/* formula-result */}
+$
+\boxed{\mu=\frac{v_d}{E}}
+$
+
+Relaxation-time model:
+
+{/* formula-result */}
+$
+\boxed{v_d=\frac{eE\tau}{m}}
+$
+
+{/* formula-result */}
+$
+\boxed{\mu=\frac{e\tau}{m}}
+$
+
+## Ohmic conduction and wires
+
+{/* formula-result */}
+$
+\boxed{V=IR}
+$
+
+{/* formula-result */}
+$
+\boxed{R=\rho\frac LA}
+$
+
+{/* formula-result */}
+$
+\boxed{\rho=\frac{RA}{L}}
+$
+
+{/* formula-result */}
+$
+\boxed{\sigma=\frac1\rho}
+$
+
+Microscopic Ohm's law:
+
+{/* formula-result */}
+$
+\boxed{\vec J=\sigma\vec E}
+$
+
+Drude model:
+
+{/* formula-result */}
+$
+\boxed{\rho=\frac{m}{ne^2\tau}}
+$
+
+For a stretched wire at constant volume, if $L'=kL$:
+
+$
+A'=\frac Ak
+$
+
+{/* formula-result */}
+$
+\boxed{R'=k^2R}
+$
+
+## Temperature
+
+For moderate temperature changes from reference $(R_0,T_0)$:
+
+{/* formula-result */}
+$
+\boxed{R_T=R_0[1+\alpha(T-T_0)]}
+$
+
+When the reference is $0^\circ\mathrm C$:
+
+{/* formula-result */}
+$
+\boxed{R_t=R_0(1+\alpha_0t)}
+$
+
+## Electrical energy, power and heating
+
+{/* formula-result */}
+$
+\boxed{W=VQ=VIt}
+$
+
+{/* formula-result */}
+$
+\boxed{P=VI}
+$
+
+{/* formula-result */}
+$
+\boxed{P=I^2R}
+$
+
+{/* formula-result */}
+$
+\boxed{P=\frac{V^2}{R}}
+$
+
+For constant current and resistance:
+
+{/* formula-result */}
+$
+\boxed{H=I^2Rt}
+$
+
+For variable current, calculate $H=\int I(t)^2R\,dt$.
+
+{/* formula-result */}
+$
+\boxed{1\,\mathrm{kWh}=3.6\times10^6\,\mathrm J}
+$
+
+## Resistor combinations
+
+{/* formula-result */}
+$
+\boxed{R_{\rm s}=\sum_i R_i}
+$
+
+{/* formula-result */}
+$
+\boxed{\frac1{R_{\rm p}}=\sum_i\frac1{R_i}}
+$
+
+{/* formula-result */}
+$
+\boxed{R_{\rm p}=\frac{R_1R_2}{R_1+R_2}}
+$
+
+For $n$ equal resistors, each $R$:
+
+{/* formula-result */}
+$
+\boxed{R_{\rm s}=nR}
+$
+
+{/* formula-result */}
+$
+\boxed{R_{\rm p}=\frac Rn}
+$
+
+## Cells and internal resistance
+
+Discharging cell:
+
+{/* formula-result */}
+$
+\boxed{I=\frac{\mathcal E}{R+r}}
+$
+
+{/* formula-result */}
+$
+\boxed{V=\mathcal E-Ir}
+$
+
+Charging cell:
+
+{/* formula-result */}
+$
+\boxed{V=\mathcal E+Ir}
+$
+
+For $n$ identical cells in series aiding:
+
+{/* formula-result */}
+$
+\boxed{\mathcal E_{\rm eq}=n\mathcal E,\quad r_{\rm eq}=nr}
+$
+
+For $n$ identical cells in parallel:
+
+{/* formula-result */}
+$
+\boxed{\mathcal E_{\rm eq}=\mathcal E,\quad r_{\rm eq}=\frac rn}
+$
+
+Two non-identical cells in parallel with like polarity:
+
+{/* formula-result */}
+$
+\boxed{\mathcal E_{\rm eq}=\frac{\mathcal E_1/r_1+\mathcal E_2/r_2}{1/r_1+1/r_2}}
+$
+
+{/* formula-result */}
+$
+\boxed{r_{\rm eq}=\frac{r_1r_2}{r_1+r_2}}
+$
+
+## Kirchhoff and Wheatstone bridge
+
+Junction rule:
+
+{/* formula-result */}
+$
+\boxed{\sum I=0}
+$
+
+Loop rule:
+
+{/* formula-result */}
+$
+\boxed{\sum\Delta V=0}
+$
+
+Wheatstone bridge at balance:
+
+{/* formula-result */}
+$
+\boxed{\frac PQ=\frac RS}
+$
+
+{/* formula-result */}
+$
+\boxed{PS=QR}
+$
+
+## Entrance-only formula: metre bridge
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  Metre bridge is included for JEE Main / NEET preparation; it is not prescribed as a theory topic in the checked CHSE Current Electricity syllabus.
+</Callout>
+
+If unknown resistance $X$ is in the left gap, known $R$ in the right gap and balance length is $l$ cm from the left:
+
+{/* formula-result */}
+$
+\boxed{\frac XR=\frac{l}{100-l}}
+$
+
+**Symbols:** $I$ current (A); $Q$ charge (C); $J$ current density (A m$^{-2}$); $n$ carrier number density (m$^{-3}$); $A$ area (m$^2$); $v_d$ drift-speed magnitude (m s$^{-1}$); $\mu$ mobility (m$^2$ V$^{-1}$ s$^{-1}$); $E$ field magnitude (V m$^{-1}$); $\rho$ resistivity ($\Omega$ m); $\sigma$ conductivity (S m$^{-1}$); $\tau$ relaxation time (s); $r$ internal resistance ($\Omega$); $\mathcal E$ emf (V).

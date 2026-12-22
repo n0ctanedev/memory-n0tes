@@ -1,0 +1,438 @@
+---
+title: "Current Electricity — General MCQ"
+description: "Source-led objective revision for CHSE Current Electricity, with worked explanations and provenance."
+sidebar:
+  label: "General MCQ"
+  order: 5
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import exemplarParallelCellsSvg from './assets/exemplar-parallel-cells.svg?raw';
+import exemplarVariableSvg from './assets/exemplar-variable-resistor.svg?raw';
+import exemplarOpposingParallelCellsSvg from './assets/exemplar-opposing-parallel-cells.svg?raw';
+import exemplarMeterbridgeSvg from './assets/exemplar-meterbridge-neutral.svg?raw';
+import exemplarElectronEnergySvg from './assets/exemplar-electron-energy-circuit.svg?raw';
+import workbookEquivalentLadderSvg from './assets/workbook-equivalent-resistance-ladder.svg?raw';
+
+# Current Electricity — General MCQ
+
+These are selected/adapted from the Government of Odisha Class XII Physics Workbook-cum-Question Bank, the CHSE Odisha Physics Question Bank and NCERT Exemplar. They are not represented as past-year examination questions. Each block retains its source locator; numerical answers are independently checked.
+
+## Current and charge carriers
+
+<Quiz id="ce-gen-ex-331" title="NCERT Exemplar 3.31 · Energy associated with electron drift">
+<ThemeSvg svg={exemplarElectronEnergySvg} />
+
+A circuit has a $6\,\mathrm V$ source and a $6\,\Omega$ resistor. The conductor contains $n=10^{29}\,\mathrm{m^{-3}}$ free electrons, has length $10\,\mathrm{cm}$ and cross-sectional area $1\,\mathrm{mm^2}$. Use $e=1.6\times10^{-19}\,\mathrm C$ and $m_e=9.11\times10^{-31}\,\mathrm{kg}$. Calculate (i) the total kinetic energy of the drifting electrons in the conductor and (ii) the time scale associated with this energy being dissipated at the rate $I^2R$. Enter the energy in joules and time in seconds, both to 2 significant figures, separated by a comma.
+
+Enter energy, time: [[1.8e-17 J, 3.0e-18 s]]
+
+---
+
+**Working:** $I=V/R=1\,\mathrm A$. The drift speed is
+$
+\begin{aligned}
+v_d&=\frac{I}{neA}\\
+&=\frac{1}{(10^{29})(1.6\times10^{-19})(10^{-6})}\\
+&=6.25\times10^{-5}\,\mathrm{m\,s^{-1}}
+\end{aligned}
+$
+The number of electrons in the $LA$ volume is
+$
+N=nAL=10^{29}\times10^{-6}\times0.1=10^{22}.
+$
+Therefore
+$
+K=N\frac12m_ev_d^2\approx1.8\times10^{-17}\,\mathrm J
+$
+The resistor dissipates $P=I^2R=6\,\mathrm W$, so the energy time scale is
+$
+t=K/P\approx3.0\times10^{-18}\,\mathrm s.
+$
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Long Answer, Q3.31. Given circuit and conductor data retained; arithmetic recomputed using the stated electron constants.
+</Quiz>
+
+<Quiz id="ce-gen-ex-036" title="NCERT Exemplar 3.6 · Drift velocity and current">
+Which characteristic of electrons determines the electric current in a conductor?
+
+- [x] Drift velocity alone
+- [ ] Thermal velocity alone
+- [ ] Both drift velocity and thermal velocity
+- [ ] Neither drift nor thermal velocity
+
+**Explanation:** Random thermal velocities average to zero over the carrier population. The net current is determined by the small non-zero average drift velocity acquired under the applied electric field.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ I, Q3.6. Stem and response options retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-031" title="NCERT Exemplar 3.1 · Current density in a curved wire">
+A wire is bent into a circle and carries a steady current. As the current progresses around the wire, the direction of current density $\vec J$ changes continuously, while the scalar current $I$ remains unchanged. What essentially produces the electric field that turns the current along the curved wire?
+
+- [ ] The source of emf alone
+- [x] The electric field produced by charges accumulated on the wire surface
+- [ ] Repulsion by charges just behind each segment
+- [ ] Attraction by charges ahead of each segment
+
+**Explanation:** The surface-charge distribution establishes the local electric field inside the wire. That field follows the curved conductor, changing the direction of $\vec J$ while the same steady current crosses every section.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ I, Q3.1. Stem and choices retained.
+</Quiz>
+
+<Quiz id="ce-gen-05" title="Current associated with orbital motion">
+An electron moves around a nucleus in a circular orbit of radius $r$ with speed $v$. The magnitude of the equivalent current is:
+
+- [ ] Zero
+- [ ] $Zev/(2\pi r)$
+- [x] $ev/(2\pi r)$
+- [ ] $e(2\pi r)/v$
+
+**Explanation:** One charge magnitude $e$ completes one revolution in period $T=2\pi r/v$. Thus $I=e/T=ev/(2\pi r)$. The nucleus charge does not multiply the electron's charge.
+
+**Source:** SCSTRTI, Government of Odisha, Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 5, printed p.20.
+</Quiz>
+
+<Quiz id="ce-gen-06" title="Drift speed and field">
+For an ohmic metallic conductor, the magnitude of drift velocity is proportional to:
+
+- [ ] $\sqrt E$
+- [x] $E$
+- [ ] $E^{3/2}$
+- [ ] $E^2$
+
+**Explanation:** In the relaxation-time model, $v_d=eE\tau/m$, so $v_d\propto E$ when $\tau$ is constant.
+
+**Source:** SCSTRTI, Government of Odisha, Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 8, printed p.21.
+</Quiz>
+
+<Quiz id="ce-gen-11" title="Current density unit">
+Which quantity has SI unit $\mathrm{A\,m^{-2}}$?
+
+- [ ] Electric field
+- [x] Current density
+- [ ] Resistivity
+- [ ] Mobility
+
+**Explanation:** Current density is current per unit area, $J=I/A$.
+
+**Source:** CHSE Odisha Physics Question Bank, Current Electricity, one-word prompt 8, printed p.29.
+</Quiz>
+
+## Resistance and resistivity
+
+<Quiz id="ce-gen-ex-035" title="NCERT Exemplar 3.5 · Resistance of a metal rod">
+A metal rod has length $10\,\mathrm{cm}$ and a rectangular cross-section of $1\,\mathrm{cm}\times\frac12\,\mathrm{cm}$. A battery is connected across a pair of opposite faces. Across which pair of faces is the resistance maximum?
+
+- [x] The $1\,\mathrm{cm}\times\frac12\,\mathrm{cm}$ end faces
+- [ ] The $10\,\mathrm{cm}\times1\,\mathrm{cm}$ faces
+- [ ] The $10\,\mathrm{cm}\times\frac12\,\mathrm{cm}$ faces
+- [ ] It is the same for all three choices
+
+**Explanation:** $R=\rho L/A$. Across the end faces, current travels the full $10\,\mathrm{cm}$ length through the smallest cross-sectional area $0.5\,\mathrm{cm^2}$. Either side-face orientation has a shorter current path and a larger perpendicular area, so the end-face connection gives the maximum resistance.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ I, Q3.5. Wording and geometric data retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-326" title="NCERT Exemplar 3.26 · Solid and hollow conductors">
+Two conductors have the same material and length. Conductor A is a solid wire of diameter $1\,\mathrm{mm}$. Conductor B is a hollow tube of outer diameter $2\,\mathrm{mm}$ and inner diameter $1\,\mathrm{mm}$. Find $R_A/R_B$.
+
+Enter the resistance ratio exactly in the form $a:b$: [[3:1]]
+
+---
+
+**Working:** For a solid wire,
+$
+A_A=\pi(0.5)^2=\frac{\pi}{4}\,\mathrm{mm^2}.
+$
+For the hollow tube,
+$
+A_B=\pi(1^2-0.5^2)=\frac{3\pi}{4}\,\mathrm{mm^2}.
+$
+Since the material and length are the same, $R\propto1/A$. Thus $R_A/R_B=A_B/A_A=3:1$.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.26. The given dimensions are retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-039" title="NCERT Exemplar 3.9 · Temperature dependence of resistivity">
+Which factors significantly contribute to the temperature dependence of resistivity $\rho(T)$ in semiconductors, insulators and metals? Select all correct statements.
+
+- [x] The number of charge carriers can change with temperature.
+- [x] The time interval between successive collisions can depend on temperature.
+- [ ] The length of the material must be a function of temperature.
+- [ ] The mass of the carriers is a function of temperature.
+
+**Explanation:** In the microscopic model, $\rho=m/(ne^2\tau)$. Temperature can change carrier density $n$ and relaxation time $\tau$. The carrier mass is not taken as a temperature-dependent parameter in this model, and geometrical expansion is not the stated microscopic cause of the material's resistivity variation.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ II, Q3.9. Multiple-correct format and statements retained.
+</Quiz>
+
+<Quiz id="ce-gen-21" title="Wire doubled on itself">
+A wire of resistance $10\,\Omega$ is doubled on itself so that its two equal halves lie together and make parallel paths. Find the equivalent resistance between the ends.
+
+Enter the resistance in ohms: [[2.5]]
+
+---
+
+**Explanation:** Each half has resistance $5\,\Omega$. The two equal halves in parallel give $R_{\rm eq}=5/2=2.5\,\Omega$.
+
+**Source:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 9, printed p.30. The source values and task are retained.
+</Quiz>
+
+## Cells, emf and internal resistance
+
+<Quiz id="ce-gen-ex-032" title="NCERT Exemplar 3.2 · Equivalent emf of parallel cells">
+<ThemeSvg svg={exemplarParallelCellsSvg} />
+
+Two cells of emfs $\varepsilon_1$ and $\varepsilon_2$ and internal resistances $r_1$ and $r_2$ are connected in parallel with like polarity, as shown. Given $\varepsilon_1<\varepsilon_2$, which statement is correct?
+
+- [x] The equivalent emf is between the two emfs: $\varepsilon_1<\varepsilon_{\rm eq}<\varepsilon_2$.
+- [ ] The equivalent emf is smaller than $\varepsilon_1$.
+- [ ] The equivalent emf is always $\varepsilon_1+\varepsilon_2$.
+- [ ] The equivalent emf is independent of $r_1$ and $r_2$.
+
+**Explanation:** For like-polarity cells,
+$
+\begin{aligned}
+\varepsilon_{\rm eq}&=\frac{\varepsilon_1/r_1+\varepsilon_2/r_2}{1/r_1+1/r_2}
+\end{aligned}
+$
+This is a positive weighted average of the two emfs, so it lies strictly between them for finite positive internal resistances. Its value depends on both internal resistances.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ I, Q3.2. Adapted only for notation and explicit polarity wording; choices and task retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-328" title="NCERT Exemplar 3.28 · Equivalent of opposing parallel cells">
+<ThemeSvg svg={exemplarOpposingParallelCellsSvg} />
+
+Two cells of emfs $10\,\mathrm V$ and $2\,\mathrm V$ and internal resistances $10\,\Omega$ and $5\,\Omega$, respectively, are connected in parallel with opposing polarities as shown. Find the equivalent emf and equivalent internal resistance. Enter them in this order, separated by a comma, with the emf in volts and the resistance in ohms rounded to 2 decimal places.
+
+Enter $\varepsilon_{\rm eq}, r_{\rm eq}$: [[2, 3.33]]
+
+---
+
+**Working:** Taking the $10\,\mathrm V$ cell as positive,
+$
+\begin{aligned}
+\varepsilon_{\rm eq}&=\frac{10/10-2/5}{1/10+1/5}\\
+&=\frac{1-0.4}{0.3}\\
+&=2\,\mathrm V
+\end{aligned}
+$
+The equivalent internal resistance is the parallel combination:
+$
+\begin{aligned}
+r_{\rm eq}&=\frac{10\times5}{10+5}\\
+&=\frac{10}{3}\,\Omega\\
+&\approx3.33\,\Omega
+\end{aligned}
+$
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Long Answer, Q3.28. The two cell values, internal resistances and opposing polarity are retained; answer independently recomputed.
+</Quiz>
+
+<Quiz id="ce-gen-ex-325" title="NCERT Exemplar 3.25 · Terminal potential of a cell in series">
+Two cells have the same emf $\mathcal E$ but internal resistances $r_1$ and $r_2$. They are connected in series with an external resistance $R$ in an aiding arrangement. Assuming $r_1>r_2$, what positive value of $R$ makes the terminal potential difference of the first cell zero? Enter the symbolic expression exactly as $r_1-r_2$.
+
+Enter the expression: [[r1-r2]]
+
+---
+
+**Working:** The series current is $I=2\mathcal E/(R+r_1+r_2)$. For the first cell's terminal potential to be zero under the stated polarity convention, $I=\mathcal E/r_1$. Equating and cancelling $\mathcal E$ gives $R+r_1+r_2=2r_1$, so $R=r_1-r_2$. The stated condition $r_1>r_2$ ensures that this external resistance is positive.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.25. The source condition and symbolic result are retained; the answer is written in the specified exact-match form.
+</Quiz>
+
+<Quiz id="ce-gen-20" title="Series cells and external load">
+Five identical cells, each of emf $2\,\mathrm V$ and internal resistance $0.3\,\Omega$, are connected in series to an external resistance of $3.5\,\Omega$. Find the circuit current.
+
+Enter the current in amperes: [[2]]
+
+---
+
+**Explanation:** The total emf is $5(2)=10\,\mathrm V$ and total internal resistance is $5(0.3)=1.5\,\Omega$. The total circuit resistance is $3.5+1.5=5\,\Omega$. Thus $I=10/5=2\,\mathrm A$.
+
+**Source:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 7, printed pp.29–30. The source values are retained.
+</Quiz>
+
+<Quiz id="ce-gen-25" title="Cell terminal voltage">
+A cell has emf $1.5\,\mathrm V$ and internal resistance $1\,\Omega$. It is connected to an external resistance of $4\,\Omega$. Find its terminal voltage while discharging.
+
+Enter the voltage in volts: [[1.2]]
+
+---
+
+**Explanation:** $I=1.5/(4+1)=0.3\,\mathrm A$. Terminal voltage $V=IR=0.3(4)=1.2\,\mathrm V$ (also $\mathcal E-Ir$).
+
+**Source:** SCSTRTI, Government of Odisha, Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in 2, printed p.24; answer key p.31.
+</Quiz>
+
+## Circuit networks, Kirchhoff and bridges
+
+<Quiz id="ce-gen-ex-037" title="NCERT Exemplar 3.7 · Meaning of Kirchhoff's junction rule">
+Kirchhoff's junction rule is a reflection of which principles? Select all correct statements.
+
+- [ ] Conservation of current-density vector
+- [x] Conservation of electric charge
+- [ ] Conservation of the momentum of a charge as it crosses the junction
+- [x] No accumulation of charge at an ideal steady-current junction
+
+**Explanation:** The algebraic sum of currents at a junction is zero because charge is conserved and, in steady state, charge does not continuously accumulate at the junction. Both statements (b) and (d) express the basis of the rule.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ II, Q3.7. Both correct statements retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-310" title="NCERT Exemplar 3.10 · Accuracy of a Wheatstone bridge">
+Two students measure the same unknown resistance $R$ with a Wheatstone bridge. Student 1 chooses $R_2=10\,\Omega$ and $R_1=5\,\Omega$; student 2 chooses $R_2=1000\,\Omega$ and $R_1=500\,\Omega$. Both use $R_3=5\,\Omega$ in the standard arm and obtain $R=10\,\Omega$. Which statements about measurement error are correct? Select all that apply.
+
+- [ ] The two students must have identical measurement errors.
+- [x] Measurement error depends on how accurately $R_1$ and $R_2$ can be measured.
+- [x] Very large ratio-arm resistances make the arm currents weak and the null point harder to locate accurately.
+- [ ] A Wheatstone bridge has no measurement errors.
+
+**Explanation:** The balance equation may give the same nominal unknown resistance, but the quality of the result also depends on resistor tolerances and the ability to locate a sharp null. Excessively large ratio arms reduce circuit currents and make null detection less reliable.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ II, Q3.10. Data and correct statements retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-033" title="NCERT Exemplar 3.3 · Improving a metre-bridge balance">
+A resistance $R$ is measured with a metre bridge using a standard resistance $S=100\,\Omega$. The first null point is at $l=2.9\,\mathrm{cm}$ from one end. Which change is useful for improving the accuracy?
+
+- [ ] Measure the $2.9\,\mathrm{cm}$ length more accurately without changing the setup.
+- [ ] Increase $S$ to $1000\,\Omega$ and repeat the experiment.
+- [x] Reduce $S$ to $3\,\Omega$ and repeat the experiment.
+- [ ] Give up because a metre bridge cannot give a more accurate measurement.
+
+**Explanation:** A null point close to the end gives a poor sensitivity and larger fractional error in the wire-length ratio. Choosing $S$ nearer the unknown resistance moves the balance point toward the middle, improving accuracy.
+
+<Callout tone="warning" title="Entrance-exam extension">
+  Metre bridge is included here for JEE Main / NEET practice. It is not prescribed as a theory topic in the checked CHSE Current Electricity syllabus.
+</Callout>
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ I, Q3.3. Data and options retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-038" title="NCERT Exemplar 3.8 · A variable parallel load">
+<ThemeSvg svg={exemplarVariableSvg} />
+
+A real cell of emf $V$ and internal resistance $r$ supplies the fixed resistor $R$ in parallel with a variable resistor $R'$. The variable resistance changes from $R_0$ to infinity, with $r\ll R\ll R_0$. Which statements are correct? Select all that apply.
+
+- [x] The potential drop across $AB$ is nearly constant as $R'$ is varied.
+- [ ] The current through $R'$ is nearly constant as $R'$ is varied.
+- [ ] The total current $I$ depends sensitively on $R'$.
+- [x] $I\geq \dfrac{V}{r+R}$ for every allowed value of $R'$.
+
+**Explanation:** Since $R'\geq R_0\gg R$, the parallel equivalent $R\parallel R'$ remains close to $R$. Therefore the terminal voltage across $AB$ is nearly constant. The load equivalent is never greater than $R$, so the total current $I=V/[r+(R\parallel R')]$ is at least $V/(r+R)$. The branch current through $R'$ itself changes with $R'$.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ II, Q3.8. Circuit, condition and correct statements (a) and (d) retained.
+</Quiz>
+
+<Quiz id="ce-gen-ex-311" title="NCERT Exemplar 3.11 · Current direction around a metre-bridge null point">
+<ThemeSvg svg={exemplarMeterbridgeSvg} />
+
+In a metre-bridge setup, $D$ is the neutral point on the bridge wire. Which statements are correct? Select all that apply.
+
+- [x] For the stated circuit, there is no other neutral point for the same set of resistances.
+- [ ] If the jockey is to the left of $D$, current flows from the galvanometer junction $B$ to the wire.
+- [x] If the jockey is to the right of $D$, current flows from $B$ to the bridge wire through the galvanometer.
+- [ ] Increasing $R$ shifts the neutral point to the left.
+
+**Explanation:** At the unique null point the galvanometer current is zero. Moving the jockey to either side reverses the potential ordering; for a point to the right of the balance point, current flows from the higher-potential galvanometer junction to the bridge wire as stated.
+
+<Callout tone="warning" title="Entrance-exam extension">
+  This metre-bridge question is additional JEE Main / NEET practice, not CHSE Current Electricity theory.
+</Callout>
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, MCQ II, Q3.11. The neutral-point current-direction statements and circuit arrangement are redrawn from the source diagram.
+</Quiz>
+
+<Quiz id="ce-gen-workbook-06" title="Odisha Government Workbook · Chapter 3 · MCQ 6">
+<ThemeSvg svg={workbookEquivalentLadderSvg} />
+
+Find the equivalent resistance between terminals A and B in the network shown.
+
+- [ ] $\dfrac{9R}{5}$
+- [ ] $\dfrac{14R}{5}$
+- [ ] $\dfrac{16R}{5}$
+- [x] $\dfrac{18R}{5}$
+
+**Working:** The two central junctions are at equal potential because the ratios on the two paths from A to B are balanced:
+
+$
+\frac{3R}{6R}=\frac{2R}{4R}=\frac12.
+$
+
+Therefore no current flows through the central resistor $R$. The network reduces to two parallel combinations in series:
+
+$
+R_{\mathrm{eq}}=(3R\parallel2R)+(6R\parallel4R)
+$
+
+$
+\begin{aligned}
+R_{\mathrm{eq}}&=\frac{3R\cdot2R}{3R+2R}+\frac{6R\cdot4R}{6R+4R}\\
+&=\frac{6R}{5}+\frac{12R}{5}\\
+&=\boxed{\frac{18R}{5}}
+\end{aligned}
+$
+
+**Source:** SCSTRTI, Government of Odisha, Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 6, printed p.20. The resistor topology and answer options are retained; the solution is independently derived.
+</Quiz>
+
+## Power and heating
+
+<Quiz id="ce-gen-ex-329" title="NCERT Exemplar 3.29 · Power lost in transmission wires">
+A room uses an air conditioner for $5$ hours per day at $220\,\mathrm V$. Its copper wiring has radius $1\,\mathrm{mm}$ and length $10\,\mathrm m$. The room consumes $10\,\mathrm{kWh}$ of electrical energy per day. Estimate the percentage of the total power lost as Joule heat in the wires for (i) copper and (ii) aluminium wiring of the same dimensions. Use $\rho_{\rm Cu}=1.7\times10^{-8}\,\Omega\mathrm m$ and $\rho_{\rm Al}=2.7\times10^{-8}\,\Omega\mathrm m$. Enter the two percentages to 2 decimal places, in the order Cu, Al.
+
+Enter the two percentages: [[0.22%, 0.36%]]
+
+---
+
+**Working:** Average power delivered is $P=10\,\mathrm{kWh}/5\,\mathrm h=2\,\mathrm{kW}$. The current is $I=P/V=2000/220\approx9.09\,\mathrm A$. For wire length $L=10\,\mathrm m$ and radius $a=10^{-3}\,\mathrm m$,
+$
+R=\frac{\rho L}{\pi a^2}.
+$
+This gives $R_{\rm Cu}\approx0.0541\,\Omega$ and $R_{\rm Al}\approx0.0860\,\Omega$. The losses $I^2R$ are about $4.47\,\mathrm W$ and $7.11\,\mathrm W$. As percentages of $2000\,\mathrm W$, they are about $0.22\%$ and $0.36\%$.
+
+**Source:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Long Answer, Q3.29. The operating data are retained; the standard resistivity values are stated explicitly and the calculations are recomputed.
+</Quiz>
+
+<Quiz id="ce-gen-18" title="Power at half rated voltage">
+A $100\,\mathrm W, 220\,\mathrm V$ bulb is operated at $110\,\mathrm V$. Assuming its resistance remains equal to the rated-resistance estimate, calculate the power.
+
+Enter the power in watts: [[25]]
+
+---
+
+**Explanation:** $P'=V'^2/R=100(110/220)^2=25\,\mathrm W$. The stated constant-resistance assumption is the standard rating approximation.
+
+**Source:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 3, printed p.29.
+</Quiz>
+
+<Quiz id="ce-gen-22" title="Joule heating">
+A current of $2\,\mathrm A$ flows through a $10\,\Omega$ resistor for $5$ minutes. Find the heat produced.
+
+Enter the heat in joules: [[12000]]
+
+---
+
+**Explanation:** $t=300\,\mathrm s$. $H=I^2Rt=2^2(10)(300)=12000\,\mathrm J$.
+
+**Source:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 16, printed p.30.
+</Quiz>
+
+<Quiz id="ce-gen-23" title="Bulb brightness in series and parallel">
+Two bulbs are rated $60\,\mathrm W,220\,\mathrm V$ and $100\,\mathrm W,220\,\mathrm V$. Which bulb is brighter when the two are (i) connected in series and (ii) connected in parallel to a $220\,\mathrm V$ supply?
+
+- [x] 60 W bulb in series; 100 W bulb in parallel.
+- [ ] 100 W bulb in series; 60 W bulb in parallel.
+- [ ] 60 W bulb in both connections.
+- [ ] 100 W bulb in both connections.
+
+**Explanation:** At rated voltage, the $60\,\mathrm W$ bulb has greater resistance. In series the same current flows, so it dissipates more power. In parallel each has 220 V across it and the 100 W bulb dissipates more power.
+
+**Source:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 18, printed p.30.
+</Quiz>
+
+<QuizResults />

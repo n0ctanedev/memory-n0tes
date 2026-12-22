@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+<title id="title">Wheatstone bridge circuit and balance relation</title>
+<desc id="desc">Four resistors P, Q, R and S form a diamond. A galvanometer connects the top and bottom junctions. A cell is connected across the left and right junctions. At balance no current passes through the galvanometer and P divided by Q equals R divided by S.</desc>
+<rect width="760" height="470" fill="var(--n0ct-surface)"/>
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M380 65L265 125M495 125L380 65M140 190L265 125M495 125L620 190M140 190L265 285M495 285L620 190M265 285L380 355M495 285L380 355"/>
+  <path d="M380 65V168M380 252V355"/>
+  <path d="M140 190H75V405H320M440 405H685V190H620"/>
+</g>
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
+  <rect x="210" y="87" width="92" height="34" rx="4" transform="rotate(-28 256 104)"/>
+  <rect x="458" y="87" width="92" height="34" rx="4" transform="rotate(28 504 104)"/>
+  <rect x="210" y="269" width="92" height="34" rx="4" transform="rotate(28 256 286)"/>
+  <rect x="458" y="269" width="92" height="34" rx="4" transform="rotate(-28 504 286)"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle">
+  <text x="250" y="82">P</text><text x="510" y="82">Q</text><text x="250" y="326">R</text><text x="510" y="326">S</text>
+  <text x="380" y="47">A</text><text x="380" y="385">C</text><text x="120" y="182">B</text><text x="642" y="182">D</text>
+</g>
+<circle cx="380" cy="210" r="27" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
+<text x="380" y="217" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="19" font-weight="600">G</text>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4">
+  <path d="M350 389V421M410 377V433"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17"><text x="336" y="379" text-anchor="end">−</text><text x="422" y="379">+</text><text x="380" y="450" text-anchor="middle">Cell</text></g>
+<text x="380" y="460" text-anchor="middle" fill="var(--n0ct-accent-500)" font-family="system-ui,sans-serif" font-size="18" font-weight="600">Balance: I<tspan baseline-shift="sub" font-size="12">G</tspan> = 0 · P/Q = R/S</text>
+</svg>

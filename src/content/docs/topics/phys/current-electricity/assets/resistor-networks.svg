@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
+<title id="title">Series and parallel resistor combinations</title>
+<desc id="desc">Three resistors in a single series path carry the same current. Three resistors on separate parallel branches share the same potential difference.</desc>
+<rect width="960" height="350" fill="var(--n0ct-surface)"/>
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M55 150H105M195 150H245M335 150H385M475 150H500V215H55V150"/>
+  <path d="M600 80V260M870 80V260M600 110H665M755 110H870M600 170H665M755 170H870M600 230H665M755 230H870"/>
+</g>
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
+  <rect x="105" y="132" width="90" height="36" rx="4"/><rect x="245" y="132" width="90" height="36" rx="4"/><rect x="385" y="132" width="90" height="36" rx="4"/>
+  <rect x="665" y="92" width="90" height="36" rx="4"/><rect x="665" y="152" width="90" height="36" rx="4"/><rect x="665" y="212" width="90" height="36" rx="4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
+  <text x="150" y="157">R₁</text><text x="290" y="157">R₂</text><text x="430" y="157">R₃</text>
+  <text x="710" y="117">R₁</text><text x="710" y="177">R₂</text><text x="710" y="237">R₃</text>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="275" y="55">Series</text><text x="735" y="55">Parallel</text></g>
+<g fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
+  <text x="275" y="275">Same current through each resistor</text><text x="735" y="275">Same voltage across each branch</text>
+  <text x="275" y="315">R<tspan baseline-shift="sub" font-size="13">eq</tspan> = R₁ + R₂ + R₃</text>
+  <text x="735" y="315">1/R<tspan baseline-shift="sub" font-size="13">eq</tspan> = 1/R₁ + 1/R₂ + 1/R₃</text>
+</g>
+</svg>

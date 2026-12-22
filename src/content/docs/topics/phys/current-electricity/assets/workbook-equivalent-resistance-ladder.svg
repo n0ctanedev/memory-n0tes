@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-labelledby="title desc">
+<title id="title">Five-resistor network for equivalent resistance between A and B</title>
+<desc id="desc">A main path from A to B contains resistors 3R, R and 4R in series. An upper branch 2R connects A to the junction between R and 4R. A lower branch 6R connects the junction between 3R and R to B. The two central junctions are at equal potential, so there is no current through the central resistor R.</desc>
+<rect width="980" height="400" fill="var(--n0ct-surface)"/>
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 210H215M325 210H430M540 210H655M765 210H870"/>
+  <path d="M100 210V90H540V210"/>
+  <path d="M325 210V330H870V210"/>
+</g>
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
+  <rect x="215" y="192" width="110" height="36" rx="4"/>
+  <rect x="430" y="192" width="110" height="36" rx="4"/>
+  <rect x="655" y="192" width="110" height="36" rx="4"/>
+  <rect x="300" y="72" width="110" height="36" rx="4"/>
+  <rect x="530" y="312" width="110" height="36" rx="4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" font-weight="600" text-anchor="middle">
+  <text x="270" y="217">3R</text>
+  <text x="485" y="217">R</text>
+  <text x="710" y="217">4R</text>
+  <text x="355" y="97">2R</text>
+  <text x="585" y="337">6R</text>
+  <text x="100" y="185">A</text>
+  <text x="870" y="185">B</text>
+</g>
+<g fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="17">
+  <text x="485" y="42" text-anchor="middle">Upper branch: 2R</text>
+  <text x="585" y="380" text-anchor="middle">Lower branch: 6R</text>
+</g>
+<circle cx="325" cy="210" r="5" fill="var(--n0ct-text-primary)"/>
+<circle cx="540" cy="210" r="5" fill="var(--n0ct-text-primary)"/>
+</svg>
