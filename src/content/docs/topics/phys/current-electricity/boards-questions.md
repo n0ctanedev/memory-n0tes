@@ -247,8 +247,10 @@ $
 Since $R=\rho L/A$,
 
 $
-\frac{R'}R=\frac{L'/L}{A'/A}
-=\frac{4}{1/4}=16
+\begin{aligned}
+\frac{R'}R&=\frac{L'/L}{A'/A}\\
+&=\frac{4}{1/4}=16
+\end{aligned}
 $
 
 Thus,
@@ -274,8 +276,10 @@ $
 The resistance ratio is
 
 $
+\begin{aligned}
 \frac{5^2}{1}:\frac{3^2}{3}:\frac{1^2}{5}
-=25:3:\frac15
+&=25:3:\frac15
+\end{aligned}
 $
 
 Multiplying by 5 gives
@@ -339,9 +343,11 @@ Three resistors, each of $5\,\Omega$, form the three sides of a triangle. Find t
 **Answer:** Between the chosen vertices, one path contains a single $5\,\Omega$ resistor. The other path contains two resistors in series, giving $10\,\Omega$. These paths are in parallel:
 
 $
-R_{\mathrm{eq}}=\frac{5\times10}{5+10}
-=\frac{50}{15}
-=\boxed{\frac{10}{3}\,\Omega}
+\begin{aligned}
+R_{\mathrm{eq}}&=\frac{5\times10}{5+10}\\
+&=\frac{50}{15}\\
+&=\boxed{\frac{10}{3}\,\Omega}
+\end{aligned}
 $
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 1, printed p.29.
@@ -388,8 +394,10 @@ The slope of an $I$-versus-$V$ graph for a conductor is $1\,\mathrm{mA\,V^{-1}}$
 **Answer:** For an $I$–$V$ graph, slope is conductance:
 
 $
-G=\frac IV=1\,\mathrm{mA\,V^{-1}}
-=10^{-3}\,\mathrm S
+\begin{aligned}
+G&=\frac IV=1\,\mathrm{mA\,V^{-1}}\\
+&=10^{-3}\,\mathrm S
+\end{aligned}
 $
 
 Therefore,
@@ -417,9 +425,11 @@ $
 With the resistors in parallel, their equivalent resistance is $R/n$. The total resistance is $R+R/n=R(n+1)/n$, so
 
 $
-I_{\mathrm p}=\frac{E}{R(n+1)/n}
-=\frac{nE}{(n+1)R}
-=nI
+\begin{aligned}
+I_{\mathrm p}&=\frac{E}{R(n+1)/n}\\
+&=\frac{nE}{(n+1)R}\\
+&=nI
+\end{aligned}
 $
 
 Given $I_{\mathrm p}=10I$, we obtain
@@ -515,9 +525,10 @@ $
 **(ii) Parallel:** The common emf remains $\mathcal E$. The $n$ equal internal resistances are in parallel:
 
 $
-\frac1{r_{\mathrm{eq}}}=\frac nr
-\quad\Rightarrow\quad
-r_{\mathrm{eq}}=\frac rn
+\begin{aligned}
+\frac1{r_{\mathrm{eq}}}&=\frac nr\\
+r_{\mathrm{eq}}&=\frac rn
+\end{aligned}
 $
 
 The load current is
@@ -650,8 +661,10 @@ $
 Electrical energy consumed in time $t$ is $W=Pt$. The commercial unit is kilowatt-hour:
 
 $
-1\,\mathrm{kWh}=1000\,\mathrm W\times3600\,\mathrm s
-=\boxed{3.6\times10^6\,\mathrm J}
+\begin{aligned}
+1\,\mathrm{kWh}&=1000\,\mathrm W\times3600\,\mathrm s\\
+&=\boxed{3.6\times10^6\,\mathrm J}
+\end{aligned}
 $
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, rated-bulb and numerical section, printed pp.29–30; NCERT Class XII Physics, Chapter 3.
@@ -691,8 +704,9 @@ $
 Using $I_i=V/R_i$ and $I=V/R_{\mathrm p}$,
 
 $
-\frac V{R_{\mathrm p}}
-=V\left(\frac1{R_1}+\frac1{R_2}+\cdots+\frac1{R_n}\right)
+\begin{aligned}
+\frac V{R_{\mathrm p}}&=V\left(\frac1{R_1}+\frac1{R_2}+\cdots+\frac1{R_n}\right)
+\end{aligned}
 $
 
 Hence,
