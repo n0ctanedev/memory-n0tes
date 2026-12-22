@@ -2,6 +2,9 @@
 title: "Electromagnetic Induction — Resources"
 description: "Official syllabus, textbook, CHSE workbook, question provenance, entrance-paper audits and revision-video records for Electromagnetic Induction."
 topic: phys
+sidebar:
+  label: "Resources"
+  order: 9
 ---
 
 # Electromagnetic Induction — Resources
