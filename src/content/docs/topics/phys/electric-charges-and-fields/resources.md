@@ -132,27 +132,11 @@ Syllabus and duplicate exclusions:
 
 The selected diagram-dependent records were reviewed at source: the 2008 conducting-ring arc, 2007 hollow-cylinder Gaussian surface and 2007 three-charge dipole geometry. Their essential geometry is described in the Quiz stems: complementary ring arcs, two plane cylinder ends plus the curved surface, and the three Cartesian charge coordinates. The AIPMT 2013 pith-ball setup retains the common suspension point and rigid clamp at half height. No original paper diagram is reproduced or represented as an official image.
 
-## Revision-video audit — 14 December 2026
+## Revision video record
 
-**Required — Quick Revision (under 30 min)**
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Electric Charges and Fields Class 12 in 25 Mins](https://www.youtube.com/watch?v=nDUpKE0pWJE) | Next Toppers - 12th Science · Ravi Sir | Hindi · 15 January 2026 · 25 min 37 sec |
+| Chapter One-Shot | [Electric Charges and Fields Class 12 One Shot](https://www.youtube.com/watch?v=PKE3NhcOays) | Next Toppers - 12th Science · Ravi Sir | Hindi · 6 June 2025 |
 
-- [Electric Charges and Fields Class 12 in 25 Mins](https://www.youtube.com/watch?v=nDUpKE0pWJE) — Ravi Sir, verified official Next Toppers 12th Science channel; 25 min 37 sec (tab label rounded to 26 min). Published 15 January 2026. Used as the overview's Quick Revision.
-
-**Required — Chapter One-Shot (60–90 min)**
-
-- [Electric Charges and Field — Class 12th Physics Chapter 1 | SWAHA Series](https://www.youtube.com/watch?v=BbI4MhU-BYc) — Ravi Sir, verified official Next Toppers 12th Science channel; 1 h 9 min 16 sec (tab label rounded to 69 min). Published 19 July 2026. Full chapter session; used as the overview's Chapter One-Shot.
-
-**Optional — Focused Revision (15–20 min)**
-
-- No separate, verified 15–20-minute subtopic recap was identified in this pass.
-
-**Optional — Extended Chapter One-Shot (120–150 min)**
-
-- No video from the approved source/teacher whitelist was verified in the 120–150-minute range. The previous 142-minute Rakshak Sir Science candidate was removed because that channel is outside the project's approved source list; it is not counted as an eligible revision resource.
-
-The Next Toppers videos are CBSE/NCERT-labelled resources; their concept overlap does not change the CHSE syllabus boundary stated in the overview. The CHSE syllabus remains the authority for Board content.
-
-
-### PW supplementary search result
-
-- [ELECTRIC CHARGES AND FIELDS in 30 Minutes | Full Chapter Revision](https://www.youtube.com/watch?v=fLH7G4S-zZ8) — Competition Wallah, verified PW branch channel, published 20 November 2023. The complete timestamp record reaches 30:12, so it exceeds the strict under-30-minute quick-revision maximum by 12 seconds; it is recorded as a supplementary near-limit option and is not used to fill the required slot. Educator is not listed in the video metadata.
+The earlier SWAHA-series link has been replaced with the verified Next Toppers full-chapter session. The selected narration is Hindi, with English scientific terms.
