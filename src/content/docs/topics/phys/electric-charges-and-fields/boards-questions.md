@@ -3,7 +3,8 @@ title: "Electric Charges and Fields — Boards Questions"
 description: "41 regular CHSE P1 questions: one verified 2025(A) PYQ and 40 fully worked Practice questions."
 sidebar:
   label: "Boards Questions"
-  order: 4
+  order: 5
+topic: phys
 ---
 
 # Electric Charges and Fields — Boards Questions
