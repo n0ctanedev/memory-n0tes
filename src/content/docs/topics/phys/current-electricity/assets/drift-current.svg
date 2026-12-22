@@ -6,7 +6,7 @@
   <marker id="ce-electron-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary-500)"/></marker>
 </defs>
 <rect width="960" height="340" fill="var(--n0ct-surface)"/>
-<rect x="85" y="100" width="790" height="135" rx="12" fill="#f8fafc" stroke="var(--n0ct-border)" stroke-width="3"/>
+<rect x="85" y="100" width="790" height="135" rx="12" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="3"/>
 <g fill="var(--n0ct-secondary-500)" stroke="var(--n0ct-text-muted)" stroke-width="1.2">
   <circle cx="145" cy="145" r="8"/><circle cx="225" cy="190" r="8"/><circle cx="305" cy="145" r="8"/><circle cx="385" cy="190" r="8"/><circle cx="465" cy="145" r="8"/><circle cx="545" cy="190" r="8"/><circle cx="625" cy="145" r="8"/><circle cx="705" cy="190" r="8"/><circle cx="785" cy="145" r="8"/>
 </g>
