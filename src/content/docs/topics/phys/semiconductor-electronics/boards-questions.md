@@ -1,19 +1,13 @@
 ---
-title: "Boards Questions"
+title: "Semiconductor Electronics — Boards Questions"
 description: "30 written-response CHSE-pattern practice questions with worked answers for Semiconductor Electronics."
 topic: phys
-tags:
-  - Physics
-  - Semiconductor Electronics
-  - Boards Questions
-  - CHSE Odisha
-  - Written Practice
-  - Energy Bands
-  - P-N Junction
-  - Rectifier
+sidebar:
+  label: "Boards Questions"
+  order: 5
 ---
 
-# Boards Questions
+# Semiconductor Electronics — Boards Questions
 
 These are written-response questions, not MCQs. The bank mixes 2-, 3- and 5-mark response lengths and stays inside the CHSE Odisha Chapter 14 scope. Suggested marks indicate answer depth, not an official chapter-wise mark allocation.
 
