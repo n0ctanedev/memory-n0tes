@@ -4,6 +4,7 @@ description: "Official syllabus references, textbook sources, question-source le
 sidebar:
   label: "Resources"
   order: 9
+topic: phys
 ---
 
 # Atoms and Nuclei — Resources
