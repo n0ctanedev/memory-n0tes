@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
 <title id="title">Cell with internal resistance supplying an external load</title>
 <desc id="desc">A cell of emf E has internal resistance r and supplies conventional current I through an external load R. The cell's positive terminal is at the top. During discharge the terminal voltage across the load is E minus I times r.</desc>
-<defs><marker id="ce-cell-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker></defs>
-<rect width="760" height="360" fill="#ffffff"/>
-<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="ce-cell-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
+<rect width="760" height="360" fill="var(--n0ct-surface)"/>
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M175 100H300M400 100H600V140M600 240V270H175V180M175 145V100"/>
 </g>
-<rect x="300" y="82" width="100" height="36" rx="4" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
-<rect x="582" y="140" width="36" height="100" rx="4" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
+<rect x="300" y="82" width="100" height="36" rx="4" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
+<rect x="582" y="140" width="36" height="100" rx="4" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4">
   <path d="M150 145H200M160 180H190"/>
 </g>
-<path d="M220 70H500" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#ce-cell-arrow)"/>
-<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
+<path d="M220 70H500" stroke="var(--n0ct-primary-500)" stroke-width="3" fill="none" marker-end="url(#ce-cell-arrow)"/>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">
   <text x="350" y="106">r</text>
   <text x="635" y="196">R</text>
   <text x="210" y="144">+</text>
@@ -20,5 +20,5 @@
   <text x="85" y="167">Cell</text>
   <text x="360" y="50">Conventional current I</text>
 </g>
-<text x="380" y="320" text-anchor="middle" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="22">V<tspan baseline-shift="sub" font-size="15">terminal</tspan> = E − Ir  (discharging)</text>
+<text x="380" y="320" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22">V<tspan baseline-shift="sub" font-size="15">terminal</tspan> = E − Ir  (discharging)</text>
 </svg>
