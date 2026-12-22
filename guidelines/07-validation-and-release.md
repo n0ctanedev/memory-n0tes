@@ -38,7 +38,7 @@ Before a PR, confirm:
 - Ordinary chapter work has not added or modified chapter announcements or PWA Chapter Updates entries.
 - All four subject roots have their own `syllabus.md`; root `SYLLABUS.md` remains the shared source/session/weightage index.
 - Maths/Physics/Chemistry root Formula Sheets contain actual compacted formulas from every currently available chapter sheet plus links to detailed references; they are not link-only indexes.
-- All revision videos follow a strict source order: PW first, then Next Toppers - 12th Science only as fallback. Spoken content must be Hindi. No other channel family is permitted.
+- Physics/PCM Quick Revision prefers Next Toppers; a suitable Chapter One-Shot may come from Next Toppers, PW or Science and Fun. PW Hindi Medium and PW UP Board branches are excluded. Spoken instruction must be Hindi. See [guidelines/05-revision-videos.md](05-revision-videos.md).
 - Subject/chapter indexes, overview/notes pages and formula/rule sheets each have a focused, unique `tags` array of no more than 20 entries.
 - Search tags identify individual heading concepts, named laws, formulas, reactions, definitions and methods; separate items are not combined into broad multi-topic tags.
 - `integrations.tags.show` is false so internal search tags are not displayed as page chips.
