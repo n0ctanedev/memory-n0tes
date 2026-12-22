@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
 <title id="title">Wheatstone bridge with ratio arms P and Q and adjustable resistance Y</title>
 <desc id="desc">A Wheatstone bridge diamond has P in the upper-left arm, unknown X in the upper-right, Q in the lower-left and adjustable resistance Y in the lower-right. A galvanometer connects the top and bottom junctions, and a cell connects the left and right junctions.</desc>
-<rect width="760" height="470" fill="#ffffff"/>
-<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="470" fill="var(--n0ct-surface)"/>
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M380 75L250 155M510 155L380 75M130 235L250 155M510 155L630 235M130 235L250 315M510 315L630 235M250 315L380 395M510 315L380 395"/>
 <path d="M380 75V178M380 292V395M130 235H80V425H310M450 425H680V235H630"/>
 </g>
-<g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
 <rect x="195" y="124" width="100" height="36" rx="4" transform="rotate(-32 245 142)"/>
 <rect x="465" y="124" width="100" height="36" rx="4" transform="rotate(32 515 142)"/>
 <rect x="195" y="296" width="100" height="36" rx="4" transform="rotate(32 245 314)"/>
 <rect x="465" y="296" width="100" height="36" rx="4" transform="rotate(-32 515 314)"/>
 </g>
-<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="22" font-weight="600" text-anchor="middle">
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" font-weight="600" text-anchor="middle">
 <text x="245" y="110">P</text><text x="515" y="110">X</text><text x="245" y="355">Q</text><text x="515" y="355">Y</text>
 </g>
-<circle cx="380" cy="235" r="28" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
-<text x="380" y="243" text-anchor="middle" fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="20" font-weight="600">G</text>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M350 410V440M410 400V450"/></g>
-<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="17"><text x="338" y="403" text-anchor="end">−</text><text x="422" y="403">+</text><text x="380" y="466" text-anchor="middle">Cell</text></g>
+<circle cx="380" cy="235" r="28" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
+<text x="380" y="243" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="20" font-weight="600">G</text>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4"><path d="M350 410V440M410 400V450"/></g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17"><text x="338" y="403" text-anchor="end">−</text><text x="422" y="403">+</text><text x="380" y="466" text-anchor="middle">Cell</text></g>
 </svg>
