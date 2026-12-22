@@ -2,7 +2,7 @@
 title: "Magnetism and Matter — Derivations"
 description: "Entrance-scope derivations for bar-magnet dipole fields, torque and magnetic potential energy."
 sidebar:
-  label: Derivations
+  label: "Derivations"
   order: 4
 topic: phys
 ---
