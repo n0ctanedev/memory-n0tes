@@ -4,6 +4,7 @@ description: "Official syllabus references, CHSE question banks, entrance PYQ so
 sidebar:
   label: "Resources"
   order: 9
+topic: phys
 ---
 
 # Moving Charges and Magnetism — Resources
