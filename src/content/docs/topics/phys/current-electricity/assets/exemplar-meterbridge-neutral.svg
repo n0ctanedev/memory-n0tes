@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-labelledby="title desc">
 <title id="title">Metre bridge with neutral point D and galvanometer G</title>
 <desc id="desc">A metre bridge has resistors R and S in the two upper ratio arms meeting at junction B. A galvanometer connects B to the jockey at D on the horizontal bridge wire AC. A cell is connected across the ends A and C. D is the neutral point where the galvanometer current is zero.</desc>
-<rect width="900" height="450" fill="#ffffff"/>
-<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect width="900" height="450" fill="var(--n0ct-surface)"/>
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M130 220H770"/>
   <path d="M130 220V115H260M390 115H450M580 115H770V220"/>
   <path d="M450 115V185M450 245V220"/>
   <path d="M130 220V360H360M460 360H770V220"/>
 </g>
-<g stroke="var(--n0ct-secondary, #d97706)" stroke-width="3" fill="#ffffff">
+<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
   <rect x="260" y="97" width="130" height="36" rx="4"/>
   <rect x="450" y="97" width="130" height="36" rx="4"/>
   <rect x="430" y="185" width="40" height="60" rx="4"/>
 </g>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4"><path d="M360 340V380M390 350V370"/></g>
-<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
+<g stroke="var(--n0ct-text-primary)" stroke-width="4"><path d="M360 340V380M390 350V370"/></g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
   <text x="325" y="122">R</text><text x="515" y="122">S</text><text x="450" y="218">G</text>
   <text x="110" y="210">A</text><text x="790" y="210">C</text><text x="450" y="85">B</text><text x="450" y="270">D</text>
   <text x="370" y="335">Cell</text>
 </g>
-<circle cx="450" cy="220" r="6" fill="var(--n0ct-secondary, #d97706)"/>
-<path d="M450 220V245" stroke="var(--n0ct-primary, #2463a6)" stroke-width="4"/>
-<g stroke="var(--n0ct-text-muted, #64748b)" stroke-width="2" fill="none"><path d="M130 290H450M450 290H770" stroke-dasharray="5 5"/></g>
-<text x="450" y="420" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18">At the neutral point D, I<tspan baseline-shift="sub" font-size="12">G</tspan> = 0</text>
+<circle cx="450" cy="220" r="6" fill="var(--n0ct-secondary-500)"/>
+<path d="M450 220V245" stroke="var(--n0ct-primary-500)" stroke-width="4"/>
+<g stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none"><path d="M130 290H450M450 290H770" stroke-dasharray="5 5"/></g>
+<text x="450" y="420" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="18">At the neutral point D, I<tspan baseline-shift="sub" font-size="12">G</tspan> = 0</text>
 </svg>
