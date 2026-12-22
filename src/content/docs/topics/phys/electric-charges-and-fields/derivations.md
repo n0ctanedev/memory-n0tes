@@ -3,7 +3,8 @@ title: "Electric Charges and Fields — Derivations"
 description: "Reproducible derivations for electric-dipole fields, dipole torque and Gauss-law applications."
 sidebar:
   label: "Derivations"
-  order: 3
+  order: 4
+topic: phys
 ---
 
 # Electric Charges and Fields — Derivations
