@@ -490,6 +490,8 @@ Assumptions: uniform material and cross-section, uniform field/potential gradien
 
 **Source basis:** NCERT Class XII Physics, Chapter 3, microscopic form of Ohm's law and resistance of a conductor; Odisha Government Class XII Physics Workbook-cum-Question Bank, Chapter 3.
 
+## Cells and circuit laws
+
 ### Q25 — Cells in series and parallel
 
 **Practice · 5-mark style**
@@ -527,6 +529,8 @@ $
 Series raises the available emf; parallel reduces equivalent internal resistance. The two arrangements are not interchangeable for every load.
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, short-answer/exercise and fill-in sections, printed pp.22–24; NCERT Class XII Physics, Chapter 3.
+
+## Long answers and derivations
 
 ### Q26 — Terminal voltage as a function of load resistance
 
