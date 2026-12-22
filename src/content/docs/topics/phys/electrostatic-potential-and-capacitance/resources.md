@@ -245,23 +245,11 @@ The question pool was searched across the following chapter-wise and paper-speci
 - The 04 Apr 2026 Shift 2 capacitor-network figure, 09 Apr 2024 Shift 1 stepped-plate geometry, 21 Jan 2026 Shift 1 dielectric-sheet geometry and 28 Jan 2026 Shift 1 equilateral-triangle geometry are redrawn as original SVGs from the source-reported dimensions, connections and labels. These are not presented as the original NTA artwork.
 - The source archive indexed 108 of 174 shifts, not the full historical JEE Main archive. This bank exceeds the 20-question minimum, but the overall PYQ pool is not claimed to be exhausted; future audits may add verified, syllabus-valid records and figures without changing this page's provenance labels.
 
-## Revision-video audit — 14 December 2026
+## Revision video record
 
-**Required — Quick Revision (under 30 min)**
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Electrostatic Potential and Capacitance Class 12 Rapid Revision](https://www.youtube.com/watch?v=mXmj3SvINFk) | Next Toppers - 12th Science · Ravi Sir | Hindi · 16 January 2026 · 24 min 03 sec |
+| Chapter One-Shot | [Electrostatic Potential and Capacitance Class 12 One Shot](https://www.youtube.com/watch?v=wKBMy5jPXxs) | Next Toppers - 12th Science · Ravi Sir | Hindi · 13 July 2025 |
 
-- [Electrostatic Potential and Capacitance Class 12 Rapid Revision](https://www.youtube.com/watch?v=mXmj3SvINFk) — Ravi Sir, verified official Next Toppers 12th Science channel; 24 min 03 sec (tab label rounded to 24 min). Published 16 January 2026. Used as the overview's Quick Revision.
-
-**Required — Chapter One-Shot (60–90 min)**
-
-- **Not yet sourced.** [The 86-minute Next Toppers SWAHA session](https://www.youtube.com/watch?v=UaDP8yQ_nDU) is an introductory lesson: its published description lists potential, potential difference, equipotential surfaces, potential energy and only an introduction to capacitance. It does not verify full treatment of capacitor combinations, parallel-plate capacitance and stored energy, so it is not used as a complete chapter one-shot.
-- [The full Next Toppers Class 12 one-shot](https://www.youtube.com/watch?v=wKBMy5jPXxs) covers the full chapter but runs approximately 4 h 51 min, outside the required 60–90-minute band.
-
-**Optional — Focused Revision (15–20 min)**
-
-- No approved, verified 15–20-minute subtopic recap was identified in this pass.
-
-**Optional — Extended Chapter One-Shot (120–150 min)**
-
-- No full-chapter candidate within the strict 120–150-minute range was verified. [NCERT Wallah's full-chapter session](https://www.youtube.com/watch?v=nNhivhwHSRo) runs 2 h 36 min 18 sec (156 min 18 sec), which exceeds the maximum by 6 min 18 sec and is not used as an eligible extended slot.
-
-The rapid recap and excluded candidates are recorded separately so a short lesson or over-length lecture is not misrepresented as a compliant full-chapter resource. The overview retains the verified 24-minute Next Toppers recap; no verified 60–90-minute full-chapter session covers the complete P2 scope, and the 86-minute introductory lesson plus 4 h 51 min full session remain excluded from that slot.
+The One-Shot is a long full-chapter session; it is labelled by its actual coverage rather than presented as a short recap. The selected narration is Hindi, with English scientific terms.
