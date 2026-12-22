@@ -6,7 +6,7 @@ sidebar:
   order: 9
 ---
 
-# Resources and source audit
+# Moving Charges and Magnetism — Resources
 
 ## Syllabus and scope references
 
@@ -94,11 +94,14 @@ The two NEET 2023 Code F3 records remain in the third-party tier because their q
 
 No original practice question or publisher/sample item was added to any bank.
 
-## Revision-video sources
+## Revision video record
 
-- **Quick Revision:** [Moving Charges and Magnetism Class 12 Rapid Revision — Ravi Sir](https://www.youtube.com/watch?v=zE5_w0xi9xE), published 26 January 2026 by the verified **Next Toppers – 12th Science** channel. Public title and description identify it as a rapid-revision session for the full chapter.
-- **Chapter One-Shot:** [Moving Charges and Magnetism Class 12 One Shot — Ravi Sir](https://www.youtube.com/watch?v=Ohjx41EPLiM), published 9 August 2025 by the verified **Next Toppers – 12th Science** channel. The public description and chapter timestamps cover the full P4 topic sequence, including Biot–Savart, Ampere's law, solenoid, Lorentz force, parallel wires, torque and galvanometer.
-- Both are public YouTube listings and are embedded using privacy-enhanced YouTube players. They are sourced from the preferred PCM channel family; no private video is used.
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Moving Charges and Magnetism Class 12 Rapid Revision](https://www.youtube.com/watch?v=zE5_w0xi9xE) | Next Toppers - 12th Science · Ravi Sir | Hindi · 26 January 2026 |
+| Chapter One-Shot | [Moving Charges and Magnetism Class 12 One Shot — Chapter 4](https://www.youtube.com/watch?v=Ohjx41EPLiM) | Next Toppers - 12th Science · Ravi Sir | Hindi · 9 August 2025 |
+
+Both videos come from the official Next Toppers - 12th Science channel. The public One-Shot description and chapter timestamps cover the full P4 topic sequence, including Biot–Savart, Ampere's law, solenoid, Lorentz force, parallel wires, torque and galvanometer. The selected narration is Hindi, with English scientific terms.
 
 ## Search record, exclusions and remaining gaps
 
