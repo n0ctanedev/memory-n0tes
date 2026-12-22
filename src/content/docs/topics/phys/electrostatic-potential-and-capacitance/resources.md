@@ -3,7 +3,8 @@ title: "Electrostatic Potential and Capacitance — Resources"
 description: "Curriculum, verified question-source and revision-resource record for Electrostatic Potential and Capacitance."
 sidebar:
   label: "Resources"
-  order: 8
+  order: 9
+topic: phys
 ---
 
 # Electrostatic Potential and Capacitance — Resources
