@@ -1,63 +1,64 @@
 # 5. Revision videos
 
-## Mandatory source and language policy
+## Slot priorities and eligible sources
 
-Use this source order for every subject and every revision-video slot:
+Use **spoken Hindi** for every embedded revision video. Hindi narration may naturally retain English scientific terminology, formula names and question text. Do not infer the spoken language from a channel name or video title alone; use the public video description, official channel context or a reliable public listing.
 
-1. **Physics Wallah (PW) first.** Search official PW channels and official PW-owned subchannels/verified branches. Relevant examples include Physics Wallah, PW Hindi Medium, PW Vidyapeeth Hindi Medium, NEET Wallah हिन्दी माध्यम, NCERT Wallah and Competition Wallah.
-2. **Next Toppers second.** Use the official **Next Toppers - 12th Science** channel only when no suitable Hindi PW candidate is available for that specific slot.
+### Quick Revision
 
-These are the only permitted channel families. **Do not embed content from any other channel**, including independent educators, teacher-owned channels, other coaching institutes or otherwise reputable public educational channels. A maintainer-supplied link from another channel does not override this rule unless the maintainer explicitly asks for that specific exception.
+1. **Prefer the official Next Toppers - 12th Science channel.** Select a short, genuinely rapid-revision video that recaps the chapter's core ideas and results.
+2. If no suitable public Hindi Next Toppers recap exists, use an official **Physics Wallah (PW)** channel or **Science and Fun (SnF)** candidate that genuinely serves the same quick-revision purpose.
 
-**Hindi is mandatory.** The spoken teaching/narration must be in Hindi, with ordinary English scientific terms and formula names allowed. English titles, metadata or technical vocabulary do not make a Hindi lecture ineligible; an English-medium lecture or a lecture whose main instruction is English is not allowed. Do not infer language solely from the channel name or an English/Hindi title. Check a reliable public description, channel context, Hindi-medium label or other public evidence. When the spoken language cannot be established, choose another candidate rather than embedding it.
+### Chapter One-Shot
 
-Search PW first for each slot, not merely once per chapter. Use Next Toppers only after the PW search for that slot yields no suitable Hindi candidate. Do not keep a non-approved/non-Hindi video simply because it was already embedded. If neither permitted source has a suitable Hindi candidate, leave the slot unfilled and record that exact search gap in resources.md; never fill it with a third-party channel.
+Use the best syllabus-relevant, public Hindi full-chapter lesson from:
+- **Next Toppers - 12th Science**;
+- **Physics Wallah (PW)**; or
+- **Science and Fun (SnF)**.
 
-## Required and optional video slots
+Next Toppers is the preferred starting point, but a suitable PW or SnF lesson is valid when it gives better full-chapter coverage.
 
-Every chapter overview should aim to provide these distinct resources:
+**Do not use PW Hindi-medium branch channels** such as PW Hindi Medium, PW UP Board / UP Board Wallah, or region/language-specific PW subchannels. A Hindi lecture is not the same as a PW Hindi branch channel. Use the main PW teaching channel or an eligible PW-owned educational channel that is not one of those Hindi-medium branches.
+
+These source rules apply to Physics, Chemistry and Mathematics. Biology retains its separate PW-first preference as stated by the root guidelines.
+
+## Required and optional slots
+
+Every applicable chapter overview should aim to include:
 
 | Slot | Purpose | Runtime guidance |
 |---|---|---|
-| Quick Revision | A short recap of the chapter's main ideas and essential results | Prefer under 30 minutes when a suitable candidate exists |
-| Chapter One-Shot | A coherent chapter-level teaching or revision session | Prefer a duration appropriate to chapter scope |
-| Focused Revision | Optional recap of a named subtopic | Usually 15–20 minutes |
-| Extended Chapter One-Shot | Optional slower session with worked questions | Usually 120–150 minutes |
+| Quick Revision | Concise recap of the full chapter or a clearly labelled part of a compound chapter | Prefer under 30 minutes |
+| Chapter One-Shot | Full-chapter explanation/revision with the main syllabus concepts | Select the best complete lesson; no hard runtime gate |
+| Focused Revision | Optional recap of one named subtopic | Usually 15–20 minutes |
+| Extended Chapter One-Shot | Optional longer lesson with worked questions | Usually 120–150 minutes |
 
-Runtime bands are selection guidance, not validation gates. Add the best relevant eligible candidate even when it falls outside a preferred duration, but label the resource by what it actually covers. Do not pretend a long class is a short recap or that a subtopic lesson covers the whole chapter. Never use the same video twice in one chapter.
+Runtime ranges are preferences, not hard validation gates. Label each item by what it actually covers. Never relabel a lengthy full lesson as a quick recap or a short segment as a complete one-shot. Do not reuse the same video in two slots.
 
-The Class XI Organic Foundations module is an explicit exception: it is a shallow prerequisite note and must not receive revision-video tabs or video resources.
+For a chapter containing two distinct textbook parts (for example, Atoms and Nuclei), one Quick Revision tab may contain one clearly labelled public recap per part. The tab still represents one chapter quick-revision resource; do not merge unrelated videos or obscure what each clip covers.
 
-## Best-effort inclusion and truthful metadata
+The Class XI Organic Foundations page remains an explicit exception and receives no revision-video tabs.
 
-- Add an eligible candidate as soon as a public listing or official channel post is found. Do not wait for every metadata field to become available.
-- The permitted channel family and Hindi-language requirement are hard gates; missing runtime, date or educator metadata are not. Do not embed a video while its channel or spoken language is unresolved.
-- A YouTube page that a research tool cannot fetch is not, by itself, evidence that the video is private or English-language.
-- Keep only metadata that is actually available. For unknown fields, use "not listed" or omit the field; never guess a teacher, publication date, duration, channel affiliation or coverage details.
-- Show an actual runtime in the tab label only when a reliable duration is available. Otherwise omit the duration.
-- Keep a short source note in resources.md when a candidate's exact scope or metadata is incomplete. Do not put verification disclaimers, methodology notes or syllabus caveats underneath the embedded player.
+## Metadata and public access
 
-## Public-access requirement — private videos are prohibited
-
-- **Never embed a video that is explicitly marked Private, members-only, deleted, removed or unavailable to the public.**
-- Prefer candidates with a public YouTube watch page or public listing on the official channel. If an available source explicitly reports that the video is private or unavailable, discard it and choose another candidate.
-- Do not infer that a video is private from a tool/network fetch error, an unavailable preview, an embed restriction or a temporary playback problem.
-- Do not claim that a video's public status was verified unless a public page or official public channel listing was actually observed.
-- Recheck existing embedded IDs when refactoring. Remove or replace videos that violate the channel whitelist, Hindi-language rule or public-access requirement.
+- Add eligible public candidates without waiting for every metadata field. The channel family, Hindi narration and relevance are hard requirements; unknown runtime, presenter or publication date is not.
+- Keep only facts present in a public listing or official channel post. Use "not listed" or omit unknown details; never guess.
+- Show runtime only when reliably known.
+- Never embed a video explicitly marked private, members-only, deleted, removed or unavailable.
+- A fetch/preview error, blocked embed or temporary playback failure does not by itself prove that a video is private or unavailable.
+- Recheck every existing video ID during a chapter refactor. Remove candidates that violate channel, language, public-access or chapter-coverage rules.
 
 ## Tabs and presentation
 
-- Place the video selector at the top of a chapter's index.mdx, before the notes. Keep the Organic Foundations exception described above.
-- Use Starlight Tabs and TabItem imported from @astrojs/starlight/components, with a chapter-specific syncKey.
-- Use these semantic labels: Quick Revision, Chapter One-Shot, Focused Revision and Extended Chapter One-Shot. Add a runtime only when known.
-- Embed with https://www.youtube-nocookie.com/embed/<video-id>. Use a descriptive iframe title and responsive player dimensions.
-- Under each player, show exactly one concise credit line: <Channel> · <Educator> · Published: <date>. Use "not listed" for unknown metadata. Do not invent a value.
-- Do not add summaries, syllabus caveats, scope notes, verification claims or other editorial text underneath a player or after the tab group.
-- Keep only candidates that are relevant to the chapter and meet the channel, language and public-access rules. It is acceptable to leave an optional slot unfilled.
+- Put the selector near the top of `index.mdx`, immediately after the H1 and before the chapter notes.
+- Use Starlight `Tabs` and `TabItem` from `@astrojs/starlight/components`, with a unique chapter-specific `syncKey`.
+- Use the exact required labels `Quick Revision` and `Chapter One-Shot`; optional slots use `Focused Revision` and `Extended Chapter One-Shot`.
+- Embed with `https://www.youtube-nocookie.com/embed/<video-id>`, a descriptive iframe title, responsive width and lazy loading.
+- Put one concise credit line below each player: `Channel · Educator · Published: date`. Use "not listed" when a field is unavailable. Do not place syllabus warnings, methodology notes, summaries or verification disclaimers under the player or after the tab group.
+- If a required slot has no eligible public Hindi candidate, leave it empty and record the actual search gap in `resources.md`. Do not fill it with an ineligible channel.
 
-## Search and source recording
+## Source record
 
-- Search PW official channels first, then the official Next Toppers - 12th Science channel for each required slot. Never broaden the search to unrelated channels.
-- Record direct watch URL, video ID, title, official channel name, language evidence, and any known runtime/date/presenter. Distinguish confirmed metadata from unknown details.
-- Record why a Next Toppers candidate was needed when a suitable PW candidate was not found for that slot.
-- A video's presence in the overview is a revision aid, not proof that its entire content matches the CHSE syllabus. Keep the CHSE syllabus as the authority for exam scope.
+In each chapter's `resources.md`, keep one compact **Revision video record** table with the slot, direct watch link/title, official channel, presenter/date/runtime where known, and the language evidence. State that the spoken instruction is Hindi only when that is actually supported by the public source. Record a short reason when an optional slot remains empty.
+
+A video helps students revise; it does not override the subject syllabus. Keep CHSE scope and entrance-only additions clearly separated in the chapter notes.
