@@ -1,10 +1,10 @@
 ---
-title: "Resources"
+title: "Electromagnetic Induction — Resources"
 description: "Official syllabus, textbook, CHSE workbook, question provenance, entrance-paper audits and revision-video records for Electromagnetic Induction."
 topic: phys
 ---
 
-# Sources and revision resources
+# Electromagnetic Induction — Resources
 
 ## Syllabus authority
 
@@ -96,18 +96,14 @@ The repository's entrance-question minimum is 20 native Quiz blocks per bank. So
 - Graph-plot and matching/graph-response formats that cannot be represented faithfully by the native quiz component are not converted into unsupported MCQs. The 2025 Paper 1 Q3 graph visual is preserved as a documented, unscored exclusion and is not counted in the 20-question bank.
 - The NEET page includes source-geometry redraws for the Re-NEET 2026 coupled coils, NEET 2025 inductor/cell/resistor circuit and NEET 2024 magnet/two-solenoid setup.
 
-## Revision videos
+## Revision video record
 
-### Chapter One-Shot
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Electromagnetic Induction Class 12 Rapid Revision — Chapter 6](https://www.youtube.com/watch?v=hLJxDX4CrJc) | Next Toppers - 12th Science · Ravi Sir | Hindi · 28 January 2026 |
+| Chapter One-Shot | [Electromagnetic Induction Class 12 One Shot — Chapter 6](https://www.youtube.com/watch?v=jUlybN1-Bys) | Next Toppers - 12th Science · Ravi Sir | Hindi · 13 September 2025 |
 
-- **Embedded candidate:** [Electromagnetic Induction One Shot — Class 12 Physics, UP Board 2027](https://www.youtube.com/watch?v=EgqT-aTM-eQ).
-- Channel: **PW UP Board 11th & 12th / UP Board Wallah**. Educator: **Kishan Sir**. Published: **25 August 2026**. The official channel's Telegram post describes it as a Hindi Class 12 Physics chapter-one-shot and links the same YouTube live/video. [PW UP Board Wallah announcement](https://t.me/s/UP_BoardWallah?before=3425).
-- The chapter page embeds the video in the top revision tab. The available source metadata did not expose a reliable runtime; no duration is claimed here.
-
-### Quick Revision
-
-- **No dedicated quick-revision video embedded.** Searches were made on the permitted PW channels first, then the official Next Toppers - 12th Science channel. The PW result that contained the chapter was a whole-subject formula overview, with only a short EMI segment, not a standalone EMI quick revision. The Next Toppers results available were full-chapter lessons / one-shots rather than a clearly identified short revision clip. An unsuitable whole-subject or long one-shot was not relabelled as a quick revision.
-- The Next Toppers candidate [Electromagnetic Induction Class 12 One Shot](https://www.youtube.com/watch?v=jUlybN1-Bys) by Ravi Sir is a full lesson (published 13 September 2025; about 2 h 2 min according to its timestamps), not a quick-revision slot. It was not embedded because a suitable PW one-shot was found and the project requires PW first.
+Both selected sessions are published by the official Next Toppers - 12th Science channel. The previous PW UP Board branch lecture was removed. The selected narration is Hindi, with English scientific terms.
 
 ## Completion and publication status
 
