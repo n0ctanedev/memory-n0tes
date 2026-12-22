@@ -3,7 +3,8 @@ title: "Current Electricity — Resources"
 description: "Official syllabus, textbook, question-bank, past-paper provenance and revision-video sources for Current Electricity."
 sidebar:
   label: "Resources"
-  order: 10
+  order: 9
+topic: phys
 ---
 
 # Current Electricity — Resources
