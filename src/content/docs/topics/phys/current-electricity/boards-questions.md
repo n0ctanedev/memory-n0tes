@@ -3,7 +3,8 @@ title: "Current Electricity — Boards Questions"
 description: "CHSE-aligned written-response practice drawn from the Odisha Physics Question Bank and Government Class XII Physics workbook, with worked answers."
 sidebar:
   label: "Boards Questions"
-  order: 6
+  order: 5
+topic: phys
 ---
 
 # Current Electricity — Boards Questions
