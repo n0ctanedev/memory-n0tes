@@ -4,6 +4,7 @@ description: "Step-by-step derivations of electric potential, parallel-plate cap
 sidebar:
   label: "Derivations"
   order: 4
+topic: phys
 ---
 
 # Electrostatic Potential and Capacitance — Derivations
