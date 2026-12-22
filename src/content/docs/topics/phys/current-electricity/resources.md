@@ -57,15 +57,14 @@ The JEE Main bank contains **20 third-party paper records**. Tier counts: **0 of
 
 The NEET bank contains **20 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 20 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Fourteen selected records belong to papers for which Turron says it displays the NTA final key; six selected records (NEET 2024 × 3, NEET 2019 Odisha × 1, NEET 2020 × 1 and NEET 2018 × 1) are independently solved because the archive says it does not have the official key. These key-status statements are attributed to Turron and do not make a third-party transcript an independently verified official-paper record.
 
-## Revision-video sourcing
+## Revision video record
 
-### Included
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Current Electricity Class 12 Rapid Revision — Chapter 3](https://www.youtube.com/watch?v=Xg9dXAUTd7A) | Next Toppers - 12th Science · Ravi Sir | Hindi · 20 January 2026 |
+| Chapter One-Shot | [Current Electricity Class 12 One Shot — Chapter 3](https://www.youtube.com/watch?v=Swg0bDvRvQo) | Next Toppers - 12th Science · Ravi Sir | Hindi · not listed |
 
-- [PW Hindi Medium — “विद्युत धारा (Current Electricity) in 1 Shot | Pure Hindi | 12th”](https://www.youtube.com/watch?v=XdTp0_KrNYc). Public listing on the PW Hindi Medium channel; description identifies Bitu Kumar Sir and explicitly labels the session “Pure Hindi”. Published 17 March 2022. Included as Focused Revision; the public description covers current, resistance, combination circuits, Ohm's law, V–I graphs, resistivity and conductivity, not the complete cells/Kirchhoff/Wheatstone scope. Runtime was not listed in the source record, so no runtime is shown in the tab.
-
-### Quick Revision and full Chapter One-Shot slots: intentionally unfilled
-
-The required source order was followed: official PW channels/subchannels were searched first for a Current Electricity quick-revision candidate; the official Next Toppers - 12th Science channel was checked only after no PW candidate with publicly evidenced Hindi narration was found. A Next Toppers “Current Electricity Class 12 RAPID REVISION” listing (20 January 2026) is available, and NCERT Wallah has a “Quick Revision and MCQs” listing (3 November 2021), but the public metadata reviewed did not establish the spoken language for those particular videos. They were not embedded because the channel/title alone is not accepted as proof of Hindi narration. No other channel is permitted by the project video rules. The same candidate is not promoted to a full Chapter One-Shot because its public description does not establish coverage of cells, Kirchhoff's rules and Wheatstone bridge. No distinct public PW candidate with verified Hindi narration was found for the full-chapter slot.
+Both selected videos are from the official Next Toppers - 12th Science channel. The previous PW Hindi Medium clip was removed because that branch is not an approved source for Physics videos. The selected narration is Hindi, with English scientific terms.
 
 ## Scope decisions and exclusions
 
