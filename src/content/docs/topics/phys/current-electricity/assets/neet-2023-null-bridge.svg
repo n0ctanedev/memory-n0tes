@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="title desc">
 <title id="title">NEET 2023 null-deflection circuit with a 10 V source, 400 ohm resistor, unknown resistance and 2 V cell</title>
 <desc id="desc">The primary loop has a 10 volt cell, a 400 ohm resistor in the upper arm, and unknown resistance R from the junction down to the common return wire. A separate branch from that junction contains a galvanometer G in series with a 2 volt cell connected to the common return. At null deflection, no current flows in the secondary branch and the potential across R equals 2 volts.</desc>
-<rect width="920" height="430" fill="#ffffff"/>
+<rect width="920" height="430" fill="var(--n0ct-surface)"/>
 <defs>
-  <marker id="neet23-primary-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary, #2463a6)"/></marker>
+  <marker id="neet23-primary-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker>
 </defs>
 <!-- Primary loop: 10 V source, 400 ohm resistor and R in series. -->
-<g stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M145 125H260M370 125H515V185M515 265V325H145V175"/>
   <path d="M515 125H665V175M665 235V325"/>
 </g>
 <!-- 400 ohm and unknown resistor R -->
-<rect x="260" y="107" width="110" height="36" rx="4" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
-<rect x="497" y="185" width="36" height="80" rx="4" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
+<rect x="260" y="107" width="110" height="36" rx="4" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
+<rect x="497" y="185" width="36" height="80" rx="4" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
 <!-- Secondary null branch: galvanometer in series with 2 V cell from P to the common return. -->
-<circle cx="665" cy="205" r="28" fill="#ffffff" stroke="var(--n0ct-secondary, #d97706)" stroke-width="3"/>
-<path d="M637 205H665M665 233V255" stroke="var(--n0ct-primary, #2463a6)" stroke-width="4" fill="none"/>
-<g stroke="var(--n0ct-text-primary, #111827)" stroke-width="4">
+<circle cx="665" cy="205" r="28" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="3"/>
+<path d="M637 205H665M665 233V255" stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none"/>
+<g stroke="var(--n0ct-text-primary)" stroke-width="4">
   <!-- 10 V cell, positive plate above negative plate -->
   <path d="M120 125H170M130 175H160"/>
   <!-- 2 V cell, positive plate above negative plate -->
   <path d="M640 255H690M650 295H680"/>
 </g>
-<g fill="var(--n0ct-text-primary, #111827)" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
   <text x="315" y="132">400 Ω</text>
   <text x="555" y="232">R</text>
   <text x="665" y="212">G</text>
@@ -31,7 +31,7 @@
   <text x="515" y="103">P</text>
   <text x="145" y="349">Common return</text>
 </g>
-<path d="M185 80H450" stroke="var(--n0ct-primary, #2463a6)" stroke-width="3" fill="none" marker-end="url(#neet23-primary-current)"/>
-<text x="318" y="62" text-anchor="middle" fill="var(--n0ct-primary, #2463a6)" font-family="system-ui,sans-serif" font-size="18">Primary-loop current</text>
-<text x="460" y="400" text-anchor="middle" fill="var(--n0ct-text-muted, #475569)" font-family="system-ui,sans-serif" font-size="18">At null: I<tspan baseline-shift="sub" font-size="12">G</tspan> = 0 and V<tspan baseline-shift="sub" font-size="12">R</tspan> = 2 V, so R = 100 Ω</text>
+<path d="M185 80H450" stroke="var(--n0ct-primary-500)" stroke-width="3" fill="none" marker-end="url(#neet23-primary-current)"/>
+<text x="318" y="62" text-anchor="middle" fill="var(--n0ct-primary-500)" font-family="system-ui,sans-serif" font-size="18">Primary-loop current</text>
+<text x="460" y="400" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="18">At null: I<tspan baseline-shift="sub" font-size="12">G</tspan> = 0 and V<tspan baseline-shift="sub" font-size="12">R</tspan> = 2 V, so R = 100 Ω</text>
 </svg>
