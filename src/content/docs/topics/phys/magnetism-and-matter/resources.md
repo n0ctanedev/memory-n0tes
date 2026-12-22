@@ -2,7 +2,7 @@
 title: "Magnetism and Matter — Resources"
 description: "Official syllabus, textbook and question sources, exam scope audit and resource provenance."
 sidebar:
-  label: Resources
+  label: "Resources"
   order: 9
 topic: phys
 ---
