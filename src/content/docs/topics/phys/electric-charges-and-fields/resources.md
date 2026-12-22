@@ -3,7 +3,8 @@ title: "Electric Charges and Fields — Resources"
 description: "Verified curriculum, source-material and revision-resource record for Electric Charges and Fields."
 sidebar:
   label: "Resources"
-  order: 8
+  order: 9
+topic: phys
 ---
 
 # Electric Charges and Fields — Resources
