@@ -30,9 +30,14 @@ topic: phys
 6. **JEE Main 2027 official exam portal.** [NTA JEE Main portal](https://examination.nta.gov.in/exams/jee/) and the published Physics syllabus referenced from the official examination materials.
 7. **JEE Advanced 2026 Information Brochure.** [Official syllabus, Physics](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=81). Permanent bar magnets and magnetic-material classes are not listed in this chapter's relevant syllabus scope. [JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) was checked for the 2027 update.
 
-## Revision video
+## Revision video record
 
-- **PW Hindi Medium — “चुम्बकत्व और पदार्थ (Magnetism and Matter) in 1 Shot | Pure Hindi | Class 12th”.** [YouTube video](https://www.youtube.com/watch?v=cRGKKWEO9T8). Public Hindi-language lecture. The video also covers Earth's magnetism; the current notes explicitly identify that material as outside the chapter's mapped syllabus.
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Magnetism and Matter Class 12 Rapid Revision — Chapter 5](https://www.youtube.com/watch?v=9VhcRTAH5_s) | Next Toppers - 12th Science · Ravi Sir | Hindi · 27 January 2026 |
+| Chapter One-Shot | [Magnetism and Matter Class 12 One Shot — Chapter 5](https://www.youtube.com/watch?v=YNgcF0mMKSg) | Next Toppers - 12th Science · Ravi Sir | Hindi · 16 August 2025 |
+
+Both videos are from the official Next Toppers - 12th Science channel. The previous PW Hindi Medium video has been replaced. The selected narration is Hindi, with English scientific terms.
 
 ## Question-bank source ledger
 
