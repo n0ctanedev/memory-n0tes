@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Two cells connected in parallel with like polarity</title>
 <desc id="desc">Two parallel branches connect common terminals A and B. Each branch contains a cell in series with its internal resistance. Both cells have their positive terminals facing terminal A. The upper branch is epsilon one and r one; the lower is epsilon two and r two.</desc>
-<rect width="820" height="380" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M110 95H240M300 95H410M490 95H710V285H490M410 285H300M240 285H110V95"/>
 </g>
