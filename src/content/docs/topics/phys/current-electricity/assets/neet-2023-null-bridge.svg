@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">NEET 2023 null-deflection circuit with a 10 V source, 400 ohm resistor, unknown resistance and 2 V cell</title>
 <desc id="desc">The primary loop has a 10 volt cell, a 400 ohm resistor in the upper arm, and unknown resistance R from the junction down to the common return wire. A separate branch from that junction contains a galvanometer G in series with a 2 volt cell connected to the common return. At null deflection, no current flows in the secondary branch and the potential across R equals 2 volts.</desc>
-<rect width="920" height="430" fill="var(--n0ct-surface)"/>
+
 <defs>
   <marker id="neet23-primary-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker>
 </defs>
