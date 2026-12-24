@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Conventional diode current-voltage characteristic</title>
 <desc id="desc">Voltage is on the horizontal axis and current on the vertical axis. Forward bias is in the first quadrant: after the knee voltage, positive current rises steeply. Reverse bias is in the third quadrant: a small negative reverse-saturation current stays nearly constant until reverse breakdown, where current becomes sharply more negative. The curve is schematic and not to scale.</desc>
-<rect width="960" height="600" fill="var(--n0ct-base)"/>
+
 <defs>
  <style>
  .axis{stroke:var(--n0ct-text-primary);stroke-width:3.2;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
