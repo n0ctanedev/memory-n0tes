@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Half-wave and full-wave rectifier output waveforms</title>
 <desc id="desc">Three stacked graphs show sinusoidal AC input, half-wave rectified output with alternate half cycles missing, and full-wave rectified output with every half cycle positive.</desc>
-<rect width="960" height="560" fill="var(--n0ct-base)"/>
+
 <defs><style>.ax{stroke:var(--n0ct-text-primary);stroke-width:2.5;fill:none}.in{stroke:var(--n0ct-secondary);stroke-width:4;fill:none}.out{stroke:var(--n0ct-primary);stroke-width:4;fill:none}.title{font:600 21px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.sub{font:500 16px system-ui,sans-serif;fill:var(--n0ct-text-muted)}</style></defs>
 <text x="42" y="42" class="title">AC input</text><text x="42" y="218" class="title">Half-wave</text><text x="42" y="398" class="title">Full-wave</text>
 <path class="ax" d="M180 115H900M180 65V165M180 290H900M180 245V335M180 470H900M180 425V515"/>
