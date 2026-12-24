@@ -1,11 +1,11 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Drift of conduction electrons in a metallic wire</title>
 <desc id="desc">A metallic wire between positive and negative terminals. The electric field and conventional current point from positive to negative; electron drift points in the opposite direction. The electron drift arrow represents the small average drift superimposed on random thermal motion.</desc>
 <defs>
   <marker id="ce-field-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker>
   <marker id="ce-electron-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary-500)"/></marker>
 </defs>
-<rect width="960" height="340" fill="var(--n0ct-surface)"/>
+
 <rect x="85" y="100" width="790" height="135" rx="12" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="3"/>
 <g fill="var(--n0ct-secondary-500)" stroke="var(--n0ct-text-muted)" stroke-width="1.2">
   <circle cx="145" cy="145" r="8"/><circle cx="225" cy="190" r="8"/><circle cx="305" cy="145" r="8"/><circle cx="385" cy="190" r="8"/><circle cx="465" cy="145" r="8"/><circle cx="545" cy="190" r="8"/><circle cx="625" cy="145" r="8"/><circle cx="705" cy="190" r="8"/><circle cx="785" cy="145" r="8"/>
