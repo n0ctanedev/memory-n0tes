@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="t">Motional emf in a sliding rod</title><desc id="d">A conducting rod slides right on rails through a magnetic field directed into the page. Positive charges are driven upward in the rod; conventional current around the closed loop is counterclockwise.</desc>
-<rect width="820" height="410" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="4" fill="none">
 <path d="M165 100 V315 H650 V100" stroke="var(--n0ct-text-muted)" stroke-width="8"/>
 <path d="M510 100 V315" stroke="var(--n0ct-secondary)" stroke-width="12"/>
