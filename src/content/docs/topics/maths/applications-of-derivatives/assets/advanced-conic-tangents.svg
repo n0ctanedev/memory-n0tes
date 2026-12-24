@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Three conics and their tangent-defined points P, Q and R</title>
 <desc id="desc">The parabola y equals x squared contains P at (2,4). The circle x squared plus y squared equals two contains Q at (1,1). The ellipse x squared plus four y squared equals eight contains R at (2,1). The triangle PQR is drawn.</desc>
-<rect width="760" height="520" rx="18" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-border)" stroke-width="1">
 <path d="M90 60H680M90 120H680M90 180H680M90 240H680M90 300H680M90 360H680M90 420H680"/>
 <path d="M150 45V470M210 45V470M270 45V470M330 45V470M390 45V470M450 45V470M510 45V470M570 45V470M630 45V470"/>
