@@ -25,9 +25,10 @@ async function walk(directory) {
       const extension = extname(entry.name).toLowerCase();
       if (extension === ".svg") svgAssets.push(file);
       if ([".md", ".mdx"].includes(extension)) pages.push(file);
-      if ([".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".bmp", ".tif", ".tiff"].includes(extension)) {
-        errors.push(relative(topicsRoot, file) + ": chapter illustrations must be SVG, not raster images");
-      }
+      // Raster chapter assets are permitted for faithful, sourced complex figures
+      // (especially anatomy / source-specific plates). The representation and
+      // provenance rules live in GUIDELINES.md and guidelines/03-notes-and-reference-pages.md.
+      // Only authored theme-adaptive diagrams are required to be inline ThemeSvg.
     }
   }
 }
