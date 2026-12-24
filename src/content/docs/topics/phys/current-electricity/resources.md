@@ -63,7 +63,7 @@ The NEET bank contains **20 third-party paper records**. Tier counts: **0 offici
 | Slot | Public video | Channel / educator | Language and publication |
 |---|---|---|---|
 | Quick Revision | [Current Electricity Class 12 Rapid Revision — Chapter 3](https://www.youtube.com/watch?v=Xg9dXAUTd7A) | Next Toppers - 12th Science · Ravi Sir | Hindi · 20 January 2026 |
-| Chapter One-Shot | [Current Electricity Class 12 One Shot — Chapter 3](https://www.youtube.com/watch?v=Swg0bDvRvQo) | Next Toppers - 12th Science · Ravi Sir | Hindi · not listed |
+| Chapter One-Shot | [Current Electricity Class 12 One Shot — Chapter 3](https://www.youtube.com/watch?v=Swg0bDvRvQo) | Next Toppers - 12th Science · Ravi Sir | Hindi · 27 July 2025 |
 
 Both selected videos are from the official Next Toppers - 12th Science channel. The previous PW Hindi Medium clip was removed because that branch is not an approved source for Physics videos. The selected narration is Hindi, with English scientific terms.
 
