@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Binding energy per nucleon versus mass number</title>
 <desc id="desc">A curve rises sharply for light nuclei, reaches a broad maximum near iron and nickel around mass number 56, and decreases slowly for heavy nuclei. Arrows identify fusion on the light-nucleus side and fission on the heavy-nucleus side as routes towards greater binding energy per nucleon.</desc>
-<rect width="900" height="430" fill="var(--n0ct-base)"/>
+
 <defs>
   <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary)"/></marker>
   <style>
