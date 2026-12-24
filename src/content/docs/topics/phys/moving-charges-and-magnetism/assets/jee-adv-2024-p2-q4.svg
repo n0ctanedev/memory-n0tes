@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">JEE Advanced 2024 Paper 2 Question 4: suspended current loop in a vertical magnetic field</title>
 <desc id="desc">A circular wire loop hangs below its horizontal support axis PQ by two tangential ends. The magnetic field B zero points upward, gravity acts downward at the loop centre, radius r is marked, and the current direction and rotation angle theta are indicated.</desc>
-<rect width="560" height="380" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M95 126H465"/>
   <path d="M95 126V330M465 126V330" stroke="var(--n0ct-border)" stroke-width="4"/>
