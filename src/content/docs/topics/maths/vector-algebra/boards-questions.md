@@ -10,20 +10,19 @@ sidebar:
 
 <small>30 textbook-exercise questions · Elements of Mathematics, Part II, Chapter 12 · Exercises 12(a)–12(c)</small>
 
-## Sections
-
-- [Direction, position and components](#direction-position-and-components)
-- [Operations and section formula](#operations-and-section-formula)
-- [Scalar product and projections](#scalar-product-and-projections)
-- [Vector product and area](#vector-product-and-area)
-
 **Source rule:** every question below maps to a numbered exercise item in *Elements of Mathematics*, Part II, Chapter 12. The question statements are transcribed from the 2017 Elements of Mathematics Class XII text with their exercise locators and original mathematical data retained. Worked solutions are written for revision. The objective multiple-choice items from Exercise 12(a), Question 1 are deliberately excluded from this written-response bank. No independently invented “probable” questions are included.
 
 The textbook's Exercise 12(d) covers scalar/vector triple products. That material is kept in the Elements/JEE Advanced extension notes because it is not in the current CHSE Vector syllabus.
 
-## Direction, position and components
+## Quick navigation
 
-### Q01 — Subtracting a vector from itself
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
+
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
+
+## 2 Marks
+
+### 1 - Subtracting a vector from itself
 
 <small>Elements · Exercise 12(a), Question 2(i)</small>
 
@@ -35,7 +34,7 @@ A vector subtracted from itself gives the null vector, not the scalar zero:
 
 $\boxed{\vec a-\vec a=\vec 0}$.
 
-### Q02 — Direction of the zero vector
+### 2 - Direction of the zero vector
 
 <small>Elements · Exercise 12(a), Question 2(ii)</small>
 
@@ -49,7 +48,7 @@ $
 \boxed{|\vec0|=0,\qquad \text{direction of }\vec0\text{ is undefined}.}
 $
 
-### Q03 — Equality of unit vectors
+### 3 - Equality of unit vectors
 
 <small>Elements · Exercise 12(a), Question 2(iii)</small>
 
@@ -63,7 +62,7 @@ $
 \boxed{|\hat a|=1\text{ for every unit vector }\hat a.}
 $
 
-### Q04 — Equal magnitudes and equal vectors
+### 4 - Equal magnitudes and equal vectors
 
 <small>Elements · Exercise 12(a), Question 2(iv)</small>
 
@@ -79,7 +78,7 @@ $
 \boxed{\vec a=\vec b\ \Longrightarrow\ |\vec a|=|\vec b|.}
 $
 
-### Q05 — Commutativity of vector subtraction
+### 5 - Commutativity of vector subtraction
 
 <small>Elements · Exercise 12(a), Question 2(v)</small>
 
@@ -95,10 +94,7 @@ $
 
 because $\vec b-\vec a=-(\vec a-\vec b)$. Equality is possible only when both differences are the zero vector, i.e. $\vec a=\vec b$.
 
-
-## Operations and section formula
-
-### Q06 — Linear combination in two dimensions
+### 6 - Linear combination in two dimensions
 
 <small>Elements · Exercise 12(a), Question 3(i)</small>
 
@@ -114,7 +110,7 @@ $
 \end{aligned}
 $
 
-### Q07 — Linear combination in three dimensions
+### 7 - Linear combination in three dimensions
 
 <small>Elements · Exercise 12(a), Question 3(ii)</small>
 
@@ -129,7 +125,7 @@ $
 \end{aligned}
 $
 
-### Q08 — Sum of the directed sides of a square
+### 8 - Sum of the directed sides of a square
 
 <small>Elements · Exercise 12(a), Question 4</small>
 
@@ -153,36 +149,7 @@ $
 \boxed{\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}+\overrightarrow{DA}=\vec0}.
 $
 
-### Q09 — Vectors and lengths of triangle sides
-
-<small>Elements · Exercise 12(a), Question 5(i)</small>
-
-The given points A, B, C are the vertices of a triangle. Determine the vectors $\overrightarrow{AB}$, $\overrightarrow{BC}$ and $\overrightarrow{CA}$ and the lengths of these vectors in the following case:
-
-(i) $A(4,5,5)$, $B(3,3,3)$, $C(1,2,5)$.
-
-**Solution**
-
-$
-\begin{aligned}
-\overrightarrow{AB}&=B-A=(-1,-2,-2),&
-|\overrightarrow{AB}|&=\sqrt{1+4+4}=3,\\
-\overrightarrow{BC}&=C-B=(-2,-1,2),&
-|\overrightarrow{BC}|&=\sqrt{4+1+4}=3,\\
-\overrightarrow{CA}&=A-C=(3,3,0),&
-|\overrightarrow{CA}|&=\sqrt{9+9}=3\sqrt2.
-\end{aligned}
-$
-
-Hence,
-
-$
-\boxed{\overrightarrow{AB}=(-1,-2,-2),\quad \overrightarrow{BC}=(-2,-1,2),\quad \overrightarrow{CA}=(3,3,0)}
-$
-
-with lengths $3,3,3\sqrt2$, respectively.
-
-### Q10 — Position vector of a midpoint
+### 9 - Position vector of a midpoint
 
 <small>Elements · Exercise 12(a), Question 6</small>
 
@@ -200,7 +167,7 @@ $
 \boxed{\overrightarrow{OM}=6\hat i-\hat j}.
 $
 
-### Q11 — Position vectors of trisection points
+### 10 - Find the vectors from the origin to the
 
 <small>Elements · Exercise 12(a), Question 7</small>
 
@@ -236,7 +203,7 @@ $
 \boxed{-\hat i-2\hat j\quad\text{and}\quad2\hat i-7\hat j}.
 $
 
-### Q12 — Intersection of the medians
+### 11 - Find the vector from the origin to the
 
 <small>Elements · Exercise 12(a), Question 8</small>
 
@@ -259,97 +226,7 @@ $
 \boxed{\overrightarrow{OG}=2\hat i+2\hat j+2\hat k}.
 $
 
-### Q13 — Position vectors of a regular octagon
-
-<small>Elements · Exercise 12(a), Question 9</small>
-
-Prove that the sum of all the vectors drawn from the centre of a regular octagon to its vertices is the null vector.
-
-**Solution**
-
-Opposite vertices occur in four pairs. The position vectors in each opposite pair have equal magnitude and opposite directions:
-
-$
-\begin{aligned}
-\vec r_1+\vec r_5&=\vec0,&\vec r_2+\vec r_6&=\vec0,\\
-\vec r_3+\vec r_7&=\vec0,&\vec r_4+\vec r_8&=\vec0.
-\end{aligned}
-$
-
-Adding the four equations,
-
-$
-\boxed{\vec r_1+\vec r_2+\cdots+\vec r_8=\vec0}.
-$
-
-### Q14 — Sum of vectors along a closed polygon
-
-<small>Elements · Exercise 12(a), Question 10</small>
-
-Prove that the sum of the vectors represented by the sides of a closed polygon taken in order is a zero vector.
-
-**Solution**
-
-For a closed polygon $A_1A_2\ldots A_nA_1$,
-
-$
-\begin{aligned}
-&\overrightarrow{A_1A_2}+\overrightarrow{A_2A_3}
-+\cdots+\overrightarrow{A_nA_1}&=(\vec a_2-\vec a_1)+(\vec a_3-\vec a_2)+\cdots
-+(\vec a_1-\vec a_n).
-\end{aligned}
-$
-
-All intermediate position vectors cancel:
-
-$
-\boxed{\overrightarrow{A_1A_2}+\cdots+\overrightarrow{A_nA_1}=\vec0}.
-$
-
-### Q15 — Triangle inequality for vectors
-
-<small>Elements · Exercise 12(a), Question 11(a)(i)</small>
-
-Prove that $|\vec a+\vec b|\le|\vec a|+|\vec b|$. State when the equality will hold.
-
-**Solution**
-
-$
-\begin{aligned}
-|\vec a+\vec b|^2&=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b\\
-&\le|\vec a|^2+|\vec b|^2+2|\vec a||\vec b|\\
-&=(|\vec a|+|\vec b|)^2.
-\end{aligned}
-$
-
-Both sides are non-negative, so taking square roots gives
-
-$
-\boxed{|\vec a+\vec b|\le|\vec a|+|\vec b|}.
-$
-
-Equality holds when the vectors point in the same direction, including the case that either vector is zero.
-
-### Q16 — Reverse triangle inequality for vectors
-
-<small>Elements · Exercise 12(a), Question 11(a)(ii)</small>
-
-Prove that $|\vec a-\vec b|\ge|\vec a|-|\vec b|$.
-
-**Solution**
-
-By the triangle inequality,
-
-$\begin{aligned}
-|\vec a|&=|(\vec a-\vec b)+\vec b|\\
-&\le|\vec a-\vec b|+|\vec b|.
-\end{aligned}$
-
-Rearranging,
-
-$\boxed{|\vec a-\vec b|\ge|\vec a|-|\vec b|}$.
-
-### Q17 — Geometrical significance of equal magnitudes
+### 12 - Geometrical significance of equal magnitudes
 
 <small>Elements · Exercise 12(a), Question 11(b)</small>
 
@@ -372,7 +249,7 @@ $
 \boxed{\vec a\perp\vec b\quad\text{for non-zero }\vec a,\vec b}.
 $
 
-### Q18 — Magnitude and components of a joining vector
+### 13 - Magnitude and components of a joining vector
 
 <small>Elements · Exercise 12(a), Question 12(iii)</small>
 
@@ -392,7 +269,7 @@ $
 \boxed{|\overrightarrow{PQ}|=\sqrt{1+36+4}=\sqrt{41}}.
 $
 
-### Q19 — Vector, magnitude and direction cosines
+### 14 - Vector, magnitude and direction cosines
 
 <small>Elements · Exercise 12(a), Question 13(i)</small>
 
@@ -415,7 +292,7 @@ $
 \boxed{(l,m,n)=\left(-\frac3{\sqrt{22}},-\frac2{\sqrt{22}},\frac3{\sqrt{22}}\right)}.
 $
 
-### Q20 — Magnitude and direction of a vector combination
+### 15 - Magnitude and direction of a vector combination
 
 <small>Elements · Exercise 12(a), Question 14</small>
 
@@ -440,27 +317,7 @@ $
 \boxed{(l,m,n)=\left(-\frac2{\sqrt{30}},-\frac5{\sqrt{30}},-\frac1{\sqrt{30}}\right)}.
 $
 
-### Q21 — Unit vector in a specified direction
-
-<small>Elements · Exercise 12(a), Question 15(iii)</small>
-
-Determine the unit vector having the direction of the given vector in each of the following problems:
-
-(iii) $3\hat i+6\hat j-\hat k$.
-
-**Solution**
-
-$
-|3\hat i+6\hat j-\hat k|=\sqrt{9+36+1}=\sqrt{46}.
-$
-
-Hence,
-
-$
-\boxed{\hat u=\frac{3\hat i+6\hat j-\hat k}{\sqrt{46}}}.
-$
-
-### Q22 — Unit vector parallel to a sum
+### 16 - Unit vector parallel to a sum
 
 <small>Elements · Exercise 12(a), Question 17</small>
 
@@ -484,55 +341,7 @@ $
 \end{gathered}}
 $
 
-### Q23 — Difference of two unit vectors
-
-<small>Elements · Exercise 12(a), Question 18</small>
-
-If the sum of two unit vectors is a unit vector, show that the magnitude of their difference is $\sqrt3$.
-
-**Solution**
-
-Let $|\vec a|=|\vec b|=|\vec a+\vec b|=1$.
-
-$\begin{aligned}
-|\vec a+\vec b|^2&=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b,\\
-1&=1+1+2\vec a\cdot\vec b.
-\end{aligned}$
-
-Thus $\vec a\cdot\vec b=-\frac12$. Therefore,
-
-$\begin{aligned}
-|\vec a-\vec b|^2&=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b\\
-&=1+1+1=3.
-\end{aligned}$
-
-$\boxed{|\vec a-\vec b|=\sqrt3}$.
-
-### Q24 — Parallel line segments from position vectors
-
-<small>Elements · Exercise 12(a), Question 19</small>
-
-The position vectors of the points A, B, C and D are $4\hat i+3\hat j-\hat k$, $5\hat i+2\hat j+2\hat k$, $2\hat i-2\hat j-3\hat k$ and $4\hat i-4\hat j+3\hat k$ respectively. Show that AB and CD are parallel.
-
-**Solution**
-
-$
-\begin{aligned}
-\overrightarrow{AB}&=(5-4,2-3,2+1)=(1,-1,3),\\
-\overrightarrow{CD}&=(4-2,-4+2,3+3)=(2,-2,6).
-\end{aligned}
-$
-
-Since $\overrightarrow{CD}=2\overrightarrow{AB}$,
-
-$
-\boxed{AB\parallel CD}.
-$
-
-
-## Scalar product and projections
-
-### Q25 — Scalar product and angle between two vectors
+### 17 - Scalar product and angle between two vectors
 
 <small>Elements · Exercise 12(b), Question 2(i)</small>
 
@@ -563,7 +372,7 @@ $
 \end{gathered}
 $
 
-### Q26 — Angle formed by three points
+### 18 - Angle formed by three points
 
 <small>Elements · Exercise 12(b), Question 3</small>
 
@@ -595,7 +404,7 @@ $
 \boxed{\angle ABC=\cos^{-1}\left(\frac7{3\sqrt{33}}\right)}.
 $
 
-### Q27 — Perpendicularity and a parameter
+### 19 - Perpendicularity and a parameter
 
 <small>Elements · Exercise 12(b), Question 4(i)</small>
 
@@ -619,7 +428,7 @@ $
 \boxed{\lambda=\frac{15}{4}}.
 $
 
-### Q28 — Scalar and vector projections
+### 20 - Scalar and vector projections
 
 <small>Elements · Exercise 12(b), Question 5(ii)</small>
 
@@ -645,7 +454,58 @@ $
 \boxed{\operatorname{proj}_{\vec b}\vec a=\frac12(\hat j+\hat k)}.
 $
 
-### Q29 — Work done by a constant force
+## 3 Marks
+
+### 1 - Vectors and lengths of triangle sides
+
+<small>Elements · Exercise 12(a), Question 5(i)</small>
+
+The given points A, B, C are the vertices of a triangle. Determine the vectors $\overrightarrow{AB}$, $\overrightarrow{BC}$ and $\overrightarrow{CA}$ and the lengths of these vectors in the following case:
+
+(i) $A(4,5,5)$, $B(3,3,3)$, $C(1,2,5)$.
+
+**Solution**
+
+$
+\begin{aligned}
+\overrightarrow{AB}&=B-A=(-1,-2,-2),&
+|\overrightarrow{AB}|&=\sqrt{1+4+4}=3,\\
+\overrightarrow{BC}&=C-B=(-2,-1,2),&
+|\overrightarrow{BC}|&=\sqrt{4+1+4}=3,\\
+\overrightarrow{CA}&=A-C=(3,3,0),&
+|\overrightarrow{CA}|&=\sqrt{9+9}=3\sqrt2.
+\end{aligned}
+$
+
+Hence,
+
+$
+\boxed{\overrightarrow{AB}=(-1,-2,-2),\quad \overrightarrow{BC}=(-2,-1,2),\quad \overrightarrow{CA}=(3,3,0)}
+$
+
+with lengths $3,3,3\sqrt2$, respectively.
+
+### 2 - Unit vector in a specified direction
+
+<small>Elements · Exercise 12(a), Question 15(iii)</small>
+
+Determine the unit vector having the direction of the given vector in each of the following problems:
+
+(iii) $3\hat i+6\hat j-\hat k$.
+
+**Solution**
+
+$
+|3\hat i+6\hat j-\hat k|=\sqrt{9+36+1}=\sqrt{46}.
+$
+
+Hence,
+
+$
+\boxed{\hat u=\frac{3\hat i+6\hat j-\hat k}{\sqrt{46}}}.
+$
+
+### 3 - Work done by a constant force
 
 <small>Elements · Exercise 12(b), Question 6(i)</small>
 
@@ -675,10 +535,7 @@ $
 \boxed{W=7\text{ units of work}}.
 $
 
-
-## Vector product and area
-
-### Q30 — Area of a parallelogram
+### 4 - Area of a parallelogram
 
 <small>Elements · Exercise 12(c), Question 4(ii)</small>
 
@@ -709,3 +566,139 @@ $
 
 **Textbook exercise coverage:** Exercises 12(a), 12(b) and 12(c). Exercise 12(d) is linked in [Resources](/topics/maths/vector-algebra/resources/) as an Elements extension, not included in this CHSE-core board bank.
 
+## 5 Marks
+
+### 1 - Position vectors of a regular octagon
+
+<small>Elements · Exercise 12(a), Question 9</small>
+
+Prove that the sum of all the vectors drawn from the centre of a regular octagon to its vertices is the null vector.
+
+**Solution**
+
+Opposite vertices occur in four pairs. The position vectors in each opposite pair have equal magnitude and opposite directions:
+
+$
+\begin{aligned}
+\vec r_1+\vec r_5&=\vec0,&\vec r_2+\vec r_6&=\vec0,\\
+\vec r_3+\vec r_7&=\vec0,&\vec r_4+\vec r_8&=\vec0.
+\end{aligned}
+$
+
+Adding the four equations,
+
+$
+\boxed{\vec r_1+\vec r_2+\cdots+\vec r_8=\vec0}.
+$
+
+### 2 - Sum of vectors along a closed polygon
+
+<small>Elements · Exercise 12(a), Question 10</small>
+
+Prove that the sum of the vectors represented by the sides of a closed polygon taken in order is a zero vector.
+
+**Solution**
+
+For a closed polygon $A_1A_2\ldots A_nA_1$,
+
+$
+\begin{aligned}
+&\overrightarrow{A_1A_2}+\overrightarrow{A_2A_3}
++\cdots+\overrightarrow{A_nA_1}&=(\vec a_2-\vec a_1)+(\vec a_3-\vec a_2)+\cdots
++(\vec a_1-\vec a_n).
+\end{aligned}
+$
+
+All intermediate position vectors cancel:
+
+$
+\boxed{\overrightarrow{A_1A_2}+\cdots+\overrightarrow{A_nA_1}=\vec0}.
+$
+
+### 3 - Triangle inequality for vectors
+
+<small>Elements · Exercise 12(a), Question 11(a)(i)</small>
+
+Prove that $|\vec a+\vec b|\le|\vec a|+|\vec b|$. State when the equality will hold.
+
+**Solution**
+
+$
+\begin{aligned}
+|\vec a+\vec b|^2&=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b\\
+&\le|\vec a|^2+|\vec b|^2+2|\vec a||\vec b|\\
+&=(|\vec a|+|\vec b|)^2.
+\end{aligned}
+$
+
+Both sides are non-negative, so taking square roots gives
+
+$
+\boxed{|\vec a+\vec b|\le|\vec a|+|\vec b|}.
+$
+
+Equality holds when the vectors point in the same direction, including the case that either vector is zero.
+
+### 4 - Reverse triangle inequality for vectors
+
+<small>Elements · Exercise 12(a), Question 11(a)(ii)</small>
+
+Prove that $|\vec a-\vec b|\ge|\vec a|-|\vec b|$.
+
+**Solution**
+
+By the triangle inequality,
+
+$\begin{aligned}
+|\vec a|&=|(\vec a-\vec b)+\vec b|\\
+&\le|\vec a-\vec b|+|\vec b|.
+\end{aligned}$
+
+Rearranging,
+
+$\boxed{|\vec a-\vec b|\ge|\vec a|-|\vec b|}$.
+
+### 5 - Difference of two unit vectors
+
+<small>Elements · Exercise 12(a), Question 18</small>
+
+If the sum of two unit vectors is a unit vector, show that the magnitude of their difference is $\sqrt3$.
+
+**Solution**
+
+Let $|\vec a|=|\vec b|=|\vec a+\vec b|=1$.
+
+$\begin{aligned}
+|\vec a+\vec b|^2&=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b,\\
+1&=1+1+2\vec a\cdot\vec b.
+\end{aligned}$
+
+Thus $\vec a\cdot\vec b=-\frac12$. Therefore,
+
+$\begin{aligned}
+|\vec a-\vec b|^2&=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b\\
+&=1+1+1=3.
+\end{aligned}$
+
+$\boxed{|\vec a-\vec b|=\sqrt3}$.
+
+### 6 - Parallel line segments from position vectors
+
+<small>Elements · Exercise 12(a), Question 19</small>
+
+The position vectors of the points A, B, C and D are $4\hat i+3\hat j-\hat k$, $5\hat i+2\hat j+2\hat k$, $2\hat i-2\hat j-3\hat k$ and $4\hat i-4\hat j+3\hat k$ respectively. Show that AB and CD are parallel.
+
+**Solution**
+
+$
+\begin{aligned}
+\overrightarrow{AB}&=(5-4,2-3,2+1)=(1,-1,3),\\
+\overrightarrow{CD}&=(4-2,-4+2,3+3)=(2,-2,6).
+\end{aligned}
+$
+
+Since $\overrightarrow{CD}=2\overrightarrow{AB}$,
+
+$
+\boxed{AB\parallel CD}.
+$
