@@ -1,6 +1,6 @@
 # Refactor Plan — Theme SVGs, Revision Video Embeds and Physics JEE Advanced
 
-**Status:** Implementation complete. The latest full CI run passed on code head `c9cfd853c604b87c1eccd6025a3a289875a15a157607277400d9d82783859b75` (Actions run `51627715519`); this checklist sync is documentation-only and will receive a final CI run.  
+**Status:** Implementation complete. A final source-fidelity pass has added the original 2020 and 2021 simple circuit schematics after the last green CI run; the exact current head is being revalidated.  
 **Base branch:** main  
 **Scope rule:** Refactor existing video tabs/embeds and SVG assets only, plus the guidelines and source/syllabus records required to make those changes consistent. Do not rewrite notes or unrelated chapter content.
 
@@ -124,17 +124,17 @@ Preserve every scientific fact: dimensions, node/terminal signs, current and fie
 
 ### Final review
 - [x] Inspect the complete changed-file list and diff for scope creep; changes are limited to requested guidelines, topic overview embeds, SVG assets, Current Electricity/Magnetism and Matter source records, and their validation scripts.
-- [x] Run `npm run check` — passed in Actions run `51627715519`.
-- [x] Run `npm run build` — passed in Actions run `51627715519`.
-- [x] Confirm CI checks are green — Actions run `51627715519` passed (build job success).
+- [ ] Run `npm run check` on the current PR head after the three official question schematics were added.
+- [ ] Run `npm run build` on the current PR head after the three official question schematics were added.
+- [ ] Confirm CI checks for the current PR head are green.
 - [x] Leave the PR open and unmerged for maintainer review.
 
 ## Audit decisions and implementation notes
 
-- The pre-refactor inventory contains 99 chapter SVG assets across Maths, Chemistry and Physics; there were no chapter SVG anatomy assets in Biology. All 99 existing assets were audited and refactored without changing their geometry/content: full-canvas backgrounds and file-local root palette overrides were removed, and text/tspan labels now declare theme-aware fills. The branch now contains 100 SVG assets because it also adds the official 2022 JEE Advanced circuit schematic.
+- The pre-refactor inventory contains 99 chapter SVG assets across Maths, Chemistry and Physics; there were no chapter SVG anatomy assets in Biology. All 99 existing assets were audited and refactored without changing their geometry/content: full-canvas backgrounds and file-local root palette overrides were removed, and text/tspan labels now declare theme-aware fills. The branch now contains 102 SVG assets: the 99 existing diagrams plus new official-paper schematics for JEE Advanced 2020 Paper 2 Q14, 2021 Paper 2 Q17 and 2022 Paper 1 Q10.
 - Complex anatomy, complex biological illustrations and any figure that cannot be faithfully reconstructed remain source-image territory under the new cross-subject policy. No replacement image was needed for the existing 99-asset inventory; the 2022 JEE circuit schematic was drawn from the official question image. The SVG checker was updated to permit faithful sourced raster assets, resolving its previous blanket rejection and aligning CI with the guideline.
 - The all-subject audit covered 29 topic overview files and 50 YouTube iframes. Every iframe has `revision-video-embed`, `width="100%"` and no fixed height attribute. Shared CSS declares `width: 100%`, `height: auto !important` and `aspect-ratio: 16 / 9`. `scripts/check-revision-video-embeds.mjs` now enforces this contract in `npm run check`.
-- The Current Electricity Advanced bank contains four official-paper-verified stems (2020 P2 Q14, 2021 P2 Q17, 2022 P1 Q10, 2026 P2 Q1). The 2022 circuit diagram was redrawn against the original official-paper screenshot, including the eight resistor positions and both battery polarities. The 2021 meter-bridge derivation was rechecked against independent solutions and the official answer (3 Ω). The 2026 answer C is checked against the official final key; other solutions are independently derived. No quota padding.
+- The Current Electricity Advanced bank contains four official-paper-verified stems (2020 P2 Q14, 2021 P2 Q17, 2022 P1 Q10, 2026 P2 Q1). The 2020 Wheatstone bridge, 2021 meter bridge and 2022 eight-resistor circuit diagrams were redrawn as simple ThemeSvg figures against the original official-paper screenshots, preserving arm/branch placement, resistor labels and battery polarities. The 2021 meter-bridge derivation was rechecked against independent solutions and the official answer (3 Ω). The 2026 answer C is checked against the official final key; other solutions are independently derived. No quota padding.
 - The 2026 galvanometer half-deflection question was removed from the Current Electricity resource ledger's chapter attribution: the official JEA syllabus places the moving-coil galvanometer under current-loop/current-magnetism topics, not the bar-magnet/materials chapter.
 - Magnetism and Matter has a documented exclusion rather than a bank: the latest published JEA 2026 syllabus does not list permanent bar magnets or magnetic materials. Reassess after the official 2027 syllabus is published.
 
