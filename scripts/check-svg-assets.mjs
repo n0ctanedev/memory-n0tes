@@ -112,7 +112,7 @@ for (const asset of svgAssets) {
 
   const malformedPaletteValues = [
     ...svg.matchAll(/(?:fill|stroke|stop-color|color)\s*[:=]\s*["']?([^;"'}]+)/g),
-  ].map((match) => match[1].trim()).filter((value) =>
+  ].map((match) => match[1].trim().replace(/\s*!important$/i, "")).filter((value) =>
     value.includes("var(--n0ct-") && !/^var\(--n0ct-[a-z0-9-]+\)$/.test(value)
   );
   if (malformedPaletteValues.length) {
