@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Wheatstone bridge with ratio arms P and Q and adjustable resistance Y</title>
 <desc id="desc">A Wheatstone bridge diamond has P in the upper-left arm, unknown X in the upper-right, Q in the lower-left and adjustable resistance Y in the lower-right. A galvanometer connects the top and bottom junctions, and a cell connects the left and right junctions.</desc>
-<rect width="760" height="470" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M380 75L250 155M510 155L380 75M130 235L250 155M510 155L630 235M130 235L250 315M510 315L630 235M250 315L380 395M510 315L380 395"/>
 <path d="M380 75V178M380 292V395M130 235H80V425H310M450 425H680V235H630"/>
