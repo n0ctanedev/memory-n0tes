@@ -70,9 +70,9 @@ Use descriptive filenames and meaningful alt text. Keep each asset beside the ch
 
 ### Scientific image background
 
-- Every static scientific image MUST be displayed on a solid white (#FFFFFF) background, regardless of whether the file is PNG, JPEG, WebP, GIF, SVG or another image format, or whether it is hosted remotely.
-- Prefer source images that already have a white background. For transparent images, add an explicit white canvas in the image itself or a white wrapper around the image; never let the site's dark theme show through a scientific figure.
-- For authored SVGs, make the canvas explicitly white and use dark, high-contrast labels, axes, outlines and annotations. A transparent SVG or a theme-dependent/dark canvas is not acceptable for a science figure.
+- **Themed custom SVGs:** create a custom `ThemeSvg` for simple graphs, plots, circuits/schematics, geometric sketches and flow diagrams only when the complete scientific content can be reproduced and verified accurately. Its canvas MUST be transparent: no white/background rectangle and no fixed root background style. Use active `--n0ct-*` palette tokens for lines, axes, arrows, fills and labels; use theme-aware text tokens (for example `var(--n0ct-text-primary)` and `var(--n0ct-text-muted)`) so text is dark on light themes and light on dark themes. Check both themes, contrast, labels and symbols.
+- **Complex/source-specific figures:** for anatomy, biological structures/processes, dense plates, intricate apparatus and exam figures whose geometry cannot be reproduced confidently, use a trustworthy existing NCERT, official, scientific or traceable educational image. Do not hand-draw anatomy or publish a misleading approximation. Preserve source fidelity, meaningful alt text and visible attribution/provenance. White backgrounds remain appropriate when they belong to the chosen source image; do not wrap every source image in a theme-dependent canvas.
+- **All figures:** keep aspect ratio, make the whole image screen-fit within content width and normally below `min(70vh, 760px)`. If labels become unreadable, choose a better source or split the figure; do not force horizontal scrolling.
 - Preserve the source figure's information and attribution. Do not crop, recolour or redraw in a way that changes scientific meaning. Keep the image responsive and screen-fit.
 
 
