@@ -1,8 +1,8 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
 <title id="title">Current-versus-voltage graph and resistance-measurement circuit</title>
 <desc id="desc">A source and milliammeter feed two resistors, 10 kilo-ohms and unknown R, in parallel. A voltmeter is connected across the network. The I-versus-V graph passes through 4 volts and 2 milliamperes, 6 volts and 3 milliamperes, and 8 volts and 4 milliamperes.</desc>
 <defs><marker id="jee-iv-arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
-<rect width="1120" height="470" fill="var(--n0ct-surface)"/>
+
 <text x="280" y="42" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">Measurement circuit</text>
 <text x="830" y="42" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">I–V graph</text>
 <!-- Source and milliammeter feed a parallel resistor network; voltmeter is across it. -->
@@ -20,17 +20,17 @@
   <rect x="572" y="185" width="36" height="65" rx="4"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
-  <text x="210" y="137">mA</text>
-  <text x="470" y="177">10 kΩ</text>
-  <text x="590" y="177">R</text>
-  <text x="80" y="180" text-anchor="end">E</text>
-  <text x="80" y="210" text-anchor="end" font-size="15">DC source</text>
+  <text x="210" y="137" fill="var(--n0ct-text-primary)">mA</text>
+  <text x="470" y="177" fill="var(--n0ct-text-primary)">10 kΩ</text>
+  <text x="590" y="177" fill="var(--n0ct-text-primary)">R</text>
+  <text x="80" y="180" text-anchor="end" fill="var(--n0ct-text-primary)">E</text>
+  <text x="80" y="210" text-anchor="end" font-size="15" fill="var(--n0ct-text-primary)">DC source</text>
 </g>
 <g stroke="var(--n0ct-text-primary)" stroke-width="4"><path d="M88 190H122M94 216H116"/></g>
 <circle cx="640" cy="220" r="28" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent-500)" stroke-width="3"/>
 <text x="640" y="227" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">V</text>
 <path d="M275 82H340" stroke="var(--n0ct-primary-500)" stroke-width="3" fill="none" marker-end="url(#jee-iv-arr)"/>
-<text x="308" y="65" text-anchor="middle" fill="var(--n0ct-primary-500)" font-family="system-ui,sans-serif" font-size="18">I</text>
+<text x="308" y="65" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">I</text>
 <!-- I versus V graph -->
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none">
   <path d="M700 370H1040M730 395V85"/>
@@ -40,9 +40,9 @@
   <circle cx="850" cy="250" r="7"/><circle cx="910" cy="190" r="7"/><circle cx="970" cy="130" r="7"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
-  <text x="1045" y="377">V (volt)</text><text x="710" y="82">I (mA)</text>
-  <text x="840" y="278">(4, 2)</text><text x="920" y="178">(6, 3)</text><text x="980" y="118">(8, 4)</text>
+  <text x="1045" y="377" fill="var(--n0ct-text-primary)">V (volt)</text><text x="710" y="82" fill="var(--n0ct-text-primary)">I (mA)</text>
+  <text x="840" y="278" fill="var(--n0ct-text-primary)">(4, 2)</text><text x="920" y="178" fill="var(--n0ct-text-primary)">(6, 3)</text><text x="980" y="118" fill="var(--n0ct-text-primary)">(8, 4)</text>
 </g>
 <g stroke="var(--n0ct-border)" stroke-width="1.5"><path d="M850 370V250M910 370V190M970 370V130" stroke-dasharray="5 5"/></g>
-<text x="835" y="435" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="17">Slope I/V = 0.5 mA/V · R<tspan baseline-shift="sub" font-size="12">eq</tspan> = V/I = 2 kΩ</text>
+<text x="835" y="435" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">Slope I/V = 0.5 mA/V · R<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">eq</tspan> = V/I = 2 kΩ</text>
 </svg>
