@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
 <title id="title">Alpha-particle scattering experiment</title>
 <desc id="desc">A collimated alpha-particle beam approaches a thin gold foil. Most particles continue straight, some deflect slightly, and a few scatter backwards. A circular fluorescent screen surrounds the foil.</desc>
-<rect x="0" y="0" width="960" height="420" fill="var(--n0ct-base)"/>
+
 <defs>
   <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary)"/></marker>
   <style>
@@ -25,13 +25,13 @@
 <path d="M438 210Q505 240 650 245" class="small"/>
 <path d="M438 90V330" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="5 6"/>
 <path d="M140 155L185 195" stroke="var(--n0ct-text-muted)" stroke-width="2"/>
-<text x="75" y="135" class="label">Alpha-particle beam</text>
-<text x="455" y="75" class="label">Thin gold foil</text>
+<text x="75" y="135" class="label" fill="var(--n0ct-text-primary)">Alpha-particle beam</text>
+<text x="455" y="75" class="label" fill="var(--n0ct-text-primary)">Thin gold foil</text>
 <path d="M460 82L438 113" stroke="var(--n0ct-text-muted)" stroke-width="2"/>
-<text x="720" y="75" class="label">Mostly straight</text>
-<text x="720" y="96" class="note">little or no deflection</text>
-<text x="590" y="135" class="note">small-angle scattering</text>
-<text x="75" y="72" class="note">Rare large-angle / backward scattering</text>
-<text x="480" y="390" class="note" text-anchor="middle">Schematic only — trajectories are illustrative, not to scale.</text>
+<text x="720" y="75" class="label" fill="var(--n0ct-text-primary)">Mostly straight</text>
+<text x="720" y="96" class="note" fill="var(--n0ct-text-muted)">little or no deflection</text>
+<text x="590" y="135" class="note" fill="var(--n0ct-text-muted)">small-angle scattering</text>
+<text x="75" y="72" class="note" fill="var(--n0ct-text-muted)">Rare large-angle / backward scattering</text>
+<text x="480" y="390" class="note" text-anchor="middle" fill="var(--n0ct-text-muted)">Schematic only — trajectories are illustrative, not to scale.</text>
 <path d="M431 210m-190 0a190 190 0 1 0 380 0a190 190 0 1 0 -380 0" fill="none" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="7 7" opacity=".55"/>
 </svg>
