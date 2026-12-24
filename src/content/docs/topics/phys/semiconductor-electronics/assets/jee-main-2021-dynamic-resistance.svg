@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">JEE Main 2021 forward diode graph for dynamic resistance</title>
 <desc id="desc">Forward diode current versus voltage graph. At 0.65 volts the current is about 1 milliampere; at 0.70 volts it is about 3 milliamperes; at 0.75 volts it is about 5 milliamperes. The slope around 3 milliamperes gives dynamic resistance approximately 25 ohms.</desc>
-<rect width="760" height="480" fill="var(--n0ct-base)"/>
+
 <defs><style>.axis{stroke:var(--n0ct-text-primary);stroke-width:3;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:4;fill:none}.guide{stroke:var(--n0ct-border);stroke-width:2;stroke-dasharray:6 6;fill:none}.t{font:18px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 21px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.pt{fill:var(--n0ct-primary);stroke:var(--n0ct-base);stroke-width:2}</style><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker></defs>
 <text class="b" x="60" y="42">Forward-biased diode characteristic</text>
 <path class="axis" d="M90 390H680M90 390V70" marker-end="url(#a)"/>
