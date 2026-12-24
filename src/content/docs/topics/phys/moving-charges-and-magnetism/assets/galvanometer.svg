@@ -1,6 +1,6 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Moving-coil galvanometer schematic</title><desc id="desc">A rectangular coil between concave pole pieces around a soft iron core is suspended by a spring and connected to a pointer scale.</desc>
-<rect width="720" height="360" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M90 95Q65 175 90 255h70V95z" fill="var(--n0ct-highlight)"/><path d="M410 95Q435 175 410 255h-70V95z" fill="var(--n0ct-highlight)"/>
 <rect x="210" y="130" width="150" height="95" rx="6" fill="var(--n0ct-warning)" stroke="var(--n0ct-warning)" stroke-width="5"/>
