@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">IIT-JEE 2007 Paper 2 Q12: conducting ring above an AC coil on an iron rod</title>
 <desc id="desc">A vertical iron core passes through a conducting ring. An alternating-current coil is wound around the bottom end of the core. The induced current in the ring interacts with the fringing magnetic field and can provide an upward average force.</desc>
-<rect width="760" height="420" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M380 45 V350" stroke="var(--n0ct-border)" stroke-width="15"/>
   <path d="M380 45 V350" stroke="var(--n0ct-highlight)" stroke-width="7"/>
