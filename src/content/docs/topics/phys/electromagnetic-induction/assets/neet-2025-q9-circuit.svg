@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="t d"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="t">NEET 2025 Q9: series inductor, battery and resistor</title><desc id="d">Between terminals A and B, a 1 henry inductor, a 5 volt cell with positive plate to the left, and a 2 ohm resistor are connected in series. Current i is directed rightward and increasing at one ampere per second.</desc>
-<rect width="880" height="260" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M80 160 H180 M380 160 H430 M520 160 H575 M735 160 H800"/>
 <path d="M180 160 c0 -50 45 -50 45 0 c0 -50 45 -50 45 0 c0 -50 45 -50 45 0 c0 -50 45 -50 45 0" />
