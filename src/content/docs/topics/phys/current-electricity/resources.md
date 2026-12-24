@@ -18,7 +18,7 @@ topic: phys
 | [CHSE Odisha — Physics syllabus (2023)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf) | Primary authority for the CHSE P3 topic list and group weightage. Current Electricity is included in the combined 16-mark group with P1 and P2; CHSE does not publish a separate chapter mark allocation. |
 | [NTA — JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) | Current entrance boundary for JEE Main Unit 12. Includes metre bridge. |
 | [NMC — NEET UG 2026 syllabus (official PDF)](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) | Latest published NEET syllabus used at the audit date, Unit 12. NEET UG 2027 syllabus was not yet available in the official syllabus register at this audit. |
-| [JEE Advanced — official information / syllabus page](https://jeeadv.ac.in/information_brochure.html) | The page marked the 2027 brochure/syllabus “Coming soon” on 21 December 2026. Therefore this chapter does not claim a JEE Advanced 2027 mapping or publish a current Advanced bank. [2026 syllabus PDF (historical reference only)](https://jeeadv.ac.in/documents/p2_english.pdf) |
+| [JEE Advanced 2026 official Information Brochure, Annexure-I: Physics](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=82) | The latest published syllabus reference includes electric current, Ohm's law, series/parallel arrangements of resistances and cells, Kirchhoff's laws and simple applications, and heating effect. The [official 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still marked the new syllabus “Coming soon” on 21 December 2026; no 2027 scope is claimed. |
 
 ## Prescribed textbook and concept references
 
@@ -58,6 +58,15 @@ The JEE Main bank contains **20 third-party paper records**. Tier counts: **0 of
 
 The NEET bank contains **20 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 20 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Fourteen selected records belong to papers for which Turron says it displays the NTA final key; six selected records (NEET 2024 × 3, NEET 2019 Odisha × 1, NEET 2020 × 1 and NEET 2018 × 1) are independently solved because the archive says it does not have the official key. These key-status statements are attributed to Turron and do not make a third-party transcript an independently verified official-paper record.
 
+## JEE Advanced 2026 paper audit
+
+The chapter is within the latest published JEE Advanced 2026 syllabus, but the current project bank remains **unpublished**. This focused audit verified two directly relevant questions in the official JEE Advanced 2026 Paper 2:
+
+- **Paper 2, Q1 — drift velocity:** a conductor's length, cross-sectional area, emf, internal resistance, density, atomic mass and conductivity are supplied; the required response is the electron drift speed. [Official question paper, Paper 2, printed p.1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10).
+- **Paper 2, Q13 — galvanometer half-deflection:** a circuit with a galvanometer, shunt resistance and key is supplied; the required response is the series-resistor current. [Official question paper, Paper 2, printed p.7](https://jeeadv.ac.in/documents/p2_english.pdf#page=16). [Official final answer key, Paper 2 Q13](https://jeeadv.ac.in/documents/p2_solutions_final.pdf#page=17) gives the accepted range 694–695 mA.
+
+Other third-party and publisher records were located, including historical current-electricity questions and Career Point's Level-4 transcription set. They have **not** all been checked against original official papers and their complete solutions; they are not being promoted into an Advanced bank or used to pad the 20-question target. The Advanced page remains a documented source-research gap until the question stems, response formats, diagrams and answer keys can be cross-checked to the chapter standard.
+
 ## Revision video record
 
 | Slot | Public video | Channel / educator | Language and publication |
@@ -72,6 +81,6 @@ Both selected videos are from the official Next Toppers - 12th Science channel. 
 - **Metre bridge:** included only in the final JEE Main / NEET extension and in the entrance-specific bank. It is not presented as CHSE P3 core theory.
 - **Potentiometer:** excluded from this chapter's current CHSE and mapped JEE Main/NEET banks; it is not listed in the checked current theory scope.
 - **Colour code of resistors:** excluded from notes and practice because it is not a named topic in the checked CHSE P3 / current entrance Unit 12 scope.
-- **JEE Advanced 2027:** no current Advanced bank or syllabus claim is published while the official 2027 syllabus is marked “Coming soon”. Re-check after the official release.
+- **JEE Advanced:** included in the latest published 2026 syllabus reference; no 2027 scope is claimed. Two official Paper 2 questions are recorded above, but the chapter's Advanced bank is not yet published because a full question/answer-source audit has not been completed.
 - **NEET UG 2027:** no 2027 mapping is claimed while the latest official syllabus available for this audit is NEET UG 2026.
 - **CHSE marks:** only the official combined P1–P3 allocation of 16 marks is reported. No chapter-wise Current Electricity weightage is invented.
