@@ -1,22 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
-<title id="title">JEE Advanced 2017 Paper 1 Q5: twisted two-area loop</title>
-<desc id="desc">An insulated copper wire forms two connected lobes with areas A and 2A. The crossing is insulated, so the lobes have opposite effective loop orientations. The loop rotates about their common diameter in a magnetic field into the page.</desc>
-
-<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5">
-  <path d="M380 170 C320 55 150 65 145 190 C140 300 300 340 380 210 C460 80 635 70 630 190 C625 300 460 335 380 210"/>
-  <path d="M145 190 C210 190 300 190 380 190 C460 190 560 190 630 190" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="8 8"/>
-  <path d="M380 45 V345" stroke="var(--n0ct-secondary)" stroke-width="3" stroke-dasharray="10 8"/>
-  <path d="M380 70 l-12 18 h24 z" fill="var(--n0ct-secondary)"/>
-  <path d="M380 320 l-12 -18 h24 z" fill="var(--n0ct-secondary)"/>
-  <path d="M220 185 C220 135 270 105 310 125" stroke="var(--n0ct-primary)" stroke-width="3"/>
-  <path d="M310 125 l-20 -2 10 17" stroke="var(--n0ct-primary)" stroke-width="3"/>
-  <path d="M530 195 C530 245 480 275 440 255" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-  <path d="M440 255 l20 2 -10 -17" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-</g>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
-  <text x="250" y="170" fill="var(--n0ct-text-primary)">Area A</text>
-  <text x="475" y="170" fill="var(--n0ct-text-primary)">Area 2A</text>
-  <text x="398" y="55" fill="var(--n0ct-text-primary)">Common diameter / rotation axis</text>
-  <text x="380" y="370" text-anchor="middle" fill="var(--n0ct-text-primary)">Opposite loop orientations: net linked area has magnitude 2A − A = A.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 620" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2017 Paper 1 Question 5 — twisted two-area circular loop</title>
+<desc id="desc">An insulated copper wire is twisted to form two vertically stacked circular lobes of areas A and 2A. The circles touch at a single insulated crossover point on their common vertical diameter, which is the rotation axis. The current travels around the upper lobe in one sense and around the lower lobe in the opposite sense, so the signed area vectors oppose. The uniform magnetic field points into the page.</desc>
+<defs><pattern id="field-cross-17" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M18 18L30 30M30 18L18 30" stroke="var(--n0ct-text-muted)" stroke-width="2"/></pattern></defs>
+<rect x="70" y="58" width="540" height="480" fill="url(#field-cross-17)" opacity="0.8"/>
+<!-- Two tangent loops, matching the official stacked geometry. -->
+<circle cx="340" cy="205" r="105" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5"/>
+<circle cx="340" cy="415" r="145" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5"/>
+<!-- Shared rotation axis. -->
+<path d="M340 38V575" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 7"/>
+<!-- Opposite circulation arrows, shown on unobstructed arcs. -->
+<path d="M240 178A105 105 0 0 1 342 100" fill="none" stroke="var(--n0ct-accent)" stroke-width="4"/>
+<path d="M342 100L324 111L347 122Z" fill="var(--n0ct-accent)"/>
+<path d="M202 438A145 145 0 0 0 341 560" fill="none" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+<path d="M341 560L322 548L344 537Z" fill="var(--n0ct-secondary)"/>
+<!-- Insulation marker at the common touch/crossover. -->
+<circle cx="340" cy="310" r="10" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<path d="M352 310H480" stroke="var(--n0ct-accent)" stroke-width="2.5"/>
+<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="20">
+  <text x="340" y="205" text-anchor="middle">Area A</text>
+  <text x="340" y="415" text-anchor="middle">Area 2A</text>
+  <text x="495" y="304">Insulated crossover</text>
+  <text x="360" y="48">Common diameter / rotation axis</text>
+  <text x="420" y="125">Upper lobe current</text>
+  <text x="420" y="512">Lower lobe current (opposite sense)</text>
+  <text x="520" y="78">B into page (×)</text>
+  <text x="340" y="598" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">The common crossover is insulated: the two wire segments do not make electrical contact there.</text>
 </g>
 </svg>
