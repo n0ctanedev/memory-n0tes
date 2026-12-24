@@ -1,8 +1,8 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">NEET 2026 question circuit arrangements with positive and negative temperature coefficient resistors</title>
 <desc id="desc">Circuit A has a cell driving current through two series resistors, one with negative and one with positive temperature coefficient. Circuit B has a cell across two parallel branches containing the same two resistor types. Both initial resistances are R zero.</desc>
 <defs><marker id="neet26-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
-<rect width="1100" height="430" fill="var(--n0ct-surface)"/>
+
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700"><text x="270" y="45" text-anchor="middle">Circuit (A) · Series</text><text x="825" y="45" text-anchor="middle">Circuit (B) · Parallel</text></g>
 <!-- Circuit A -->
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
