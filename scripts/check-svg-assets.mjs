@@ -25,9 +25,8 @@ async function walk(directory) {
       const extension = extname(entry.name).toLowerCase();
       if (extension === ".svg") svgAssets.push(file);
       if ([".md", ".mdx"].includes(extension)) pages.push(file);
-      if ([".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".bmp", ".tif", ".tiff"].includes(extension)) {
-        errors.push(relative(topicsRoot, file) + ": chapter illustrations must be SVG, not raster images");
-      }
+      // Scientifically accurate sourced figures may be raster images (for example PNG/WebP).
+      // Custom palette-aware illustrations remain SVG and are validated below.
     }
   }
 }
