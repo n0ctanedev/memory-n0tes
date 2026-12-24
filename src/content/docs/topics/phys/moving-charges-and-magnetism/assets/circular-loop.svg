@@ -1,6 +1,6 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Magnetic field at the centre of a circular current loop</title><desc id="desc">A circular loop is shown in perspective with current flowing around it and magnetic field along the axis through its centre.</desc>
-<rect width="720" height="340" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
 <ellipse cx="270" cy="170" rx="150" ry="65" stroke="var(--n0ct-text-primary)" stroke-width="7"/>
 <path d="M120 170a150 65 0 0 1 300 0" stroke="var(--n0ct-danger)" stroke-width="7"/>
