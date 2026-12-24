@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">JEE Advanced 2019 Paper 1 Q6: translating parabolic wire</title>
 <desc id="desc">A parabolic conducting wire y equals x squared runs from the origin to coordinates square root L, L and translates right with velocity V0. A nonuniform magnetic field B0 times one plus (y over L) to beta points out of the plane.</desc>
-<rect width="760" height="410" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3">
   <path d="M100 325 H665 M100 325 V45"/>
   <path d="M100 325 Q210 320 310 290 Q415 240 535 75" stroke="var(--n0ct-secondary)" stroke-width="6"/>
