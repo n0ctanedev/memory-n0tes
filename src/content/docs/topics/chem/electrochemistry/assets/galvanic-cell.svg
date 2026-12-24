@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Daniell galvanic cell schematic</title>
 <desc id="desc">A zinc anode in zinc sulfate solution is connected through a wire and voltmeter to a copper cathode in copper sulfate solution. A salt bridge links the two beakers. Electrons move from zinc to copper.</desc>
-  <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
-<rect width="1000" height="620" fill="var(--n0ct-base)"/>
+  
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="4" fill="none">
  <path d="M120 250 V490 Q120 520 150 520 H420 Q450 520 450 490 V250"/>
  <path d="M550 250 V490 Q550 520 580 520 H850 Q880 520 880 490 V250"/>
