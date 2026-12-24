@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" role="img" aria-labelledby="t d"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="t">Magnetic flux through a tilted surface</title><desc id="d">A rectangular loop with a surface normal, a magnetic field vector making angle theta with the normal, and the loop area vector.</desc>
-<rect width="820" height="390" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linejoin="round">
 <path d="M180 245 L500 245 L650 130 L330 130 Z" fill="var(--n0ct-highlight)"/>
 <path d="M180 245 L330 130 L330 48 L180 163 Z" stroke="var(--n0ct-border)" stroke-dasharray="8 7"/>
