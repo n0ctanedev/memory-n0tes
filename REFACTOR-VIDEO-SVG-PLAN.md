@@ -1,6 +1,6 @@
 # Refactor Plan — Theme SVGs, Revision Video Embeds and Physics JEE Advanced
 
-**Status:** Implementation complete. A final source-fidelity pass has added the original 2020 and 2021 simple circuit schematics after the last green CI run; the exact current head is being revalidated.  
+**Status:** Implementation complete. Current code head `8104f7c2854316b543be8c5345948b29ec2ebab246452c1102954fe9b205b3b6` passed the full GitHub Actions build (run `51629103462`): Biology Mermaid validation, `npm run check`, and `npm run build` all succeeded.  
 **Base branch:** main  
 **Scope rule:** Refactor existing video tabs/embeds and SVG assets only, plus the guidelines and source/syllabus records required to make those changes consistent. Do not rewrite notes or unrelated chapter content.
 
@@ -124,9 +124,9 @@ Preserve every scientific fact: dimensions, node/terminal signs, current and fie
 
 ### Final review
 - [x] Inspect the complete changed-file list and diff for scope creep; changes are limited to requested guidelines, topic overview embeds, SVG assets, Current Electricity/Magnetism and Matter source records, and their validation scripts.
-- [ ] Run `npm run check` on the current PR head after the three official question schematics were added.
-- [ ] Run `npm run build` on the current PR head after the three official question schematics were added.
-- [ ] Confirm CI checks for the current PR head are green.
+- [x] Run `npm run check` — passed on PR head `8104f7c2` in Actions run `51629103462`.
+- [x] Run `npm run build` — passed on PR head `8104f7c2` in Actions run `51629103462`.
+- [x] Confirm current-head CI is green — Biology Mermaid, type/content checks and production build passed in Actions run `51629103462`.
 - [x] Leave the PR open and unmerged for maintainer review.
 
 ## Audit decisions and implementation notes
