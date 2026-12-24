@@ -10,12 +10,11 @@
     <path d="M175 123 V161" stroke-width="4"/>
     <path d="M205 130 V154" stroke-width="2.5"/>
     <!-- Junction J and branch down to the E/2 cell, r and galvanometer. -->
-    <path d="M350 142 V220 H375 M405 220 H440 M520 220 H555 V300"/>
-    <path d="M375 202 V238" stroke-width="4"/>
-    <path d="M405 208 V232" stroke-width="2.5"/>
+    <path d="M350 142 V220 H370 M390 220 H430 M500 220 H512 M548 220 H555 V300"/>
+    <path d="M370 202 V238" stroke-width="4"/>
+    <path d="M390 208 V232" stroke-width="2.5"/>
     <!-- Galvanometer. -->
-    <circle cx="480" cy="220" r="21"/>
-    <path d="M466 220 H494 M480 206 V234" stroke-width="1.5"/>
+    <circle cx="530" cy="220" r="18"/>
     <!-- Dimension from left end A to the jockey at 72 cm. -->
     <path d="M100 337 V357 M555 337 V357 M100 347 H555"/>
     <path d="M100 347 L113 340 M100 347 L113 354 M555 347 L542 340 M555 347 L542 354" stroke-width="2"/>
@@ -27,16 +26,16 @@
     <!-- R0/2 in the upper branch. -->
     <path d="M405 142 L415 129 L425 155 L435 129 L445 155 L455 129 L465 155 L475 129 L485 155 L495 129 L505 155 L515 129 L525 155 L535 129 L545 155 L555 142"/>
     <!-- Internal resistance r in the galvanometer branch. -->
-    <path d="M440 220 L450 207 L460 233 L470 207 L480 233 L490 207 L500 233 L510 220"/>
+    <path d="M430 220 L440 207 L450 233 L460 207 L470 233 L480 207 L490 233 L500 220"/>
   </g>
 
   <g fill="var(--n0ct-text-primary)" font-family="system-ui, sans-serif" font-size="17" font-weight="600">
     <text fill="var(--n0ct-text-primary)" x="185" y="112" text-anchor="middle">E</text>
     <text fill="var(--n0ct-text-primary)" x="300" y="112" text-anchor="middle">r₁</text>
     <text fill="var(--n0ct-text-primary)" x="480" y="112" text-anchor="middle">R₀/2</text>
-    <text fill="var(--n0ct-text-primary)" x="389" y="190" text-anchor="middle">E/2</text>
-    <text fill="var(--n0ct-text-primary)" x="479" y="184" text-anchor="middle">G</text>
-    <text fill="var(--n0ct-text-primary)" x="495" y="248" font-size="15">r</text>
+    <text fill="var(--n0ct-text-primary)" x="380" y="190" text-anchor="middle">E/2</text>
+    <text fill="var(--n0ct-text-primary)" x="530" y="226" text-anchor="middle">G</text>
+    <text fill="var(--n0ct-text-primary)" x="464" y="250" font-size="15">r</text>
     <text fill="var(--n0ct-text-primary)" x="92" y="322" text-anchor="end">A</text>
     <text fill="var(--n0ct-text-primary)" x="628" y="322">B</text>
     <text fill="var(--n0ct-text-primary)" x="350" y="126" text-anchor="middle" font-size="15">J</text>
