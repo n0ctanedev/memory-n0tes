@@ -35,26 +35,22 @@ A Wheatstone bridge is initially balanced. Its four arms are $R_1=60\,\Omega$, $
 
 The heated resistance is
 
-$$
-R_3'=R_3(1+\alpha\Delta T)
-=300(1+0.0004\times100)=312\,\Omega.
-$$
+$
+\begin{aligned}
+R_3'&=R_3(1+\alpha\Delta T) \\
+&=300(1+0.0004\times100)=312\,\Omega.
+\end{aligned}
+$
 
 The two supply branches are independent voltage dividers. Taking $V_Q=0$ and $V_P=50\,\mathrm V$,
 
-$$
-V_S=50\frac{312}{60+312}=41.9355\,\mathrm V,
-$$
+$V_S=50\frac{312}{60+312}=41.9355\,\mathrm V,$
 
-$$
-V_T=50\frac{500}{100+500}=41.6667\,\mathrm V.
-$$
+$V_T=50\frac{500}{100+500}=41.6667\,\mathrm V.$
 
 Therefore,
 
-$$
-V_S-V_T=0.2688\,\mathrm V\approx\boxed{0.27\,\mathrm V}.
-$$
+$V_S-V_T=0.2688\,\mathrm V\approx\boxed{0.27\,\mathrm V}.$
 
 The sign is positive for the polarity shown in the official diagram; the question asks for the voltage developed between $S$ and $T$.
 </Quiz>
@@ -76,29 +72,29 @@ At null deflection, no current flows through the branch containing the second ce
 
 The main-loop current is
 
-$$
-I=\frac{E}{r_1+R_0/2+R_0}
-=\frac{E}{r_1+75}.
-$$
+$
+\begin{aligned}
+I&=\frac{E}{r_1+R_0/2+R_0} \\
+&=\frac{E}{r_1+75}.
+\end{aligned}
+$
 
 The potential drop along the first $72\%$ of the uniform meter-bridge wire is
 
-$$
-I\left(0.72R_0\right)=36I.
-$$
+$I\left(0.72R_0\right)=36I.$
 
 Using the polarity of the two cells shown in the question diagram, the null condition is
 
-$$
-\frac E2=I(r_1+36).
-$$
+$\frac E2=I(r_1+36).$
 
 Substitute the main-loop current:
 
-$$
-\frac E2=\frac{E(r_1+36)}{r_1+75}
-\Rightarrow r_1+75=2r_1+72.
-$$
+$
+\begin{aligned}
+\frac E2&=\frac{E(r_1+36)}{r_1+75} \\
+&\Rightarrow r_1+75=2r_1+72.
+\end{aligned}
+$
 
 Thus $\boxed{r_1=3\,\Omega}$.
 </Quiz>
@@ -123,30 +119,24 @@ The figure shows a circuit containing eight resistors, each of resistance $1\,\O
 
 Take the central junction as $0\,\mathrm V$. Applying Kirchhoff's current law at the four outer vertices, with the source polarities as drawn, gives
 
-$$
-V_L=+1.2\,\mathrm V,\quad
-V_T=-1.2\,\mathrm V,\quad
-V_R=-4.8\,\mathrm V,\quad
-V_B=-1.2\,\mathrm V.
-$$
+$
+\begin{aligned}
+V_L&=+1.2\,\mathrm V,\quad \\
+V_T&=-1.2\,\mathrm V,\quad \\
+V_R&=-4.8\,\mathrm V,\quad \\
+V_B&=-1.2\,\mathrm V.
+\end{aligned}
+$
 
 The ideal-cell terminals adjacent to the $R_3$ and $R_1$ branches are at $V_L-6=-4.8\,\mathrm V$ and $-12\,\mathrm V$, respectively. Therefore,
 
-$$
-I_{R_1}=\frac{|-12-(-4.8)|}{1}=7.2\,\mathrm A,
-$$
+$I_{R_1}=\frac{|-12-(-4.8)|}{1}=7.2\,\mathrm A,$
 
-$$
-I_{R_2}=\frac{|-1.2-0|}{1}=1.2\,\mathrm A,
-$$
+$I_{R_2}=\frac{|-1.2-0|}{1}=1.2\,\mathrm A,$
 
-$$
-I_{R_3}=\frac{|-4.8-0|}{1}=4.8\,\mathrm A,
-$$
+$I_{R_3}=\frac{|-4.8-0|}{1}=4.8\,\mathrm A,$
 
-$$
-I_{R_5}=\frac{|1.2-(-1.2)|}{1}=2.4\,\mathrm A.
-$$
+$I_{R_5}=\frac{|1.2-(-1.2)|}{1}=2.4\,\mathrm A.$
 
 All four statements are correct.
 </Quiz>
@@ -169,29 +159,35 @@ A metal wire of cross-sectional area $0.5\,\mathrm{mm^2}$ and length $100\,\math
 
 The wire resistance is
 
-$$
-R=\frac{L}{\sigma A}
-=\frac{100}{(2\times10^8)(0.5\times10^{-6})}
-=1\,\Omega.
-$$
+$
+\begin{aligned}
+R&=\frac{L}{\sigma A} \\
+&=\frac{100}{(2\times10^8)(0.5\times10^{-6})} \\
+&=1\,\Omega.
+\end{aligned}
+$
 
 The total circuit resistance is $R+r=2\,\Omega$, so $I=2/2=1\,\mathrm A$.
 
 The number density of conduction electrons is
 
-$$
-n=\frac{\rho}{M}N_A
-=\frac{6.35\times10^3}{0.0635}
-(6\times10^{23})
-=6\times10^{28}\,\mathrm{m^{-3}}.
-$$
+$
+\begin{aligned}
+n&=\frac{\rho}{M}N_A \\
+&=\frac{6.35\times10^3}{0.0635} \\
+(6\times10^{23}) \\
+&=6\times10^{28}\,\mathrm{m^{-3}}.
+\end{aligned}
+$
 
 Using $I=neAv_d$,
 
-$$
-v_d=\frac{1}{(6\times10^{28})(1.6\times10^{-19})(0.5\times10^{-6})}
-=2.083\times10^{-4}\,\mathrm{m\,s^{-1}}.
-$$
+$
+\begin{aligned}
+v_d&=\frac{1}{(6\times10^{28})(1.6\times10^{-19})(0.5\times10^{-6})} \\
+&=2.083\times10^{-4}\,\mathrm{m\,s^{-1}}.
+\end{aligned}
+$
 
 Thus $v_d=0.2083\,\mathrm{mm\,s^{-1}}$, so option **(C)** is correct. The official final key also marks option C.
 </Quiz>
