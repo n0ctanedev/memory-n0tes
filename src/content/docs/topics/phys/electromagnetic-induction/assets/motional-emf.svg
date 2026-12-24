@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d">
-<title id="t">Motional emf in a sliding rod</title><desc id="d">A conducting rod slides right on rails through a magnetic field directed into the page. Positive charges are driven upward in the rod; conventional current around the closed loop is counterclockwise.</desc>
-
-<g stroke="var(--n0ct-text-primary)" stroke-width="4" fill="none">
-<path d="M165 100 V315 H650 V100" stroke="var(--n0ct-text-muted)" stroke-width="8"/>
-<path d="M510 100 V315" stroke="var(--n0ct-secondary)" stroke-width="12"/>
-<path d="M250 70 H735 M250 70 l-18 -10 m18 10 l-18 10" stroke="var(--n0ct-secondary)"/>
-<path d="M450 202 V125" stroke="var(--n0ct-primary)" stroke-width="4"/>
-<path d="M450 125 l-10 18 m10 -18 l10 18" stroke="var(--n0ct-primary)"/>
-<path d="M510 150 V92" stroke="var(--n0ct-accent)" stroke-width="4"/>
-<path d="M510 92 l-10 18 m10 -18 l10 18" stroke="var(--n0ct-accent)"/>
-<g stroke="var(--n0ct-text-muted)" stroke-width="2">
-<path d="M280 155 l14 14 m-14 0 l14 -14 M350 155 l14 14 m-14 0 l14 -14 M420 155 l14 14 m-14 0 l14 -14 M580 155 l14 14 m-14 0 l14 -14"/>
-<path d="M280 240 l14 14 m-14 0 l14 -14 M350 240 l14 14 m-14 0 l14 -14 M420 240 l14 14 m-14 0 l14 -14 M580 240 l14 14 m-14 0 l14 -14"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" role="img" aria-labelledby="title desc">
+<title id="title">Motional emf in a conducting rod sliding on rails</title>
+<desc id="desc">A vertical conducting rod bridges two horizontal conducting rails and slides right. A resistor at the left closes the circuit. A uniform magnetic field points into the page, shown by crosses. The magnetic force on positive charges in the rod is upward, so its top end is positive. Conventional induced current is counterclockwise around the closed circuit.</desc>
+<defs><marker id="mot-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-accent)"/></marker></defs>
+<!-- Rail rectangle and resistor closure at left. -->
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M180 125H620M180 335H620"/>
+  <path d="M180 125V190M180 270V335"/>
+  <path d="M180 190L166 202L194 214L166 226L194 238L166 250L180 270" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <!-- Sliding vertical rod on the right. -->
+  <path d="M520 125V335" stroke="var(--n0ct-secondary)" stroke-width="10"/>
 </g>
+<!-- B into page: crosses. -->
+<g stroke="var(--n0ct-text-muted)" stroke-width="2.5" stroke-linecap="round">
+  <path d="M270 180L286 196M286 180L270 196M360 180L376 196M376 180L360 196M450 180L466 196M466 180L450 196M560 180L576 196M576 180L560 196"/>
+  <path d="M270 260L286 276M286 260L270 276M360 260L376 276M376 260L360 276M450 260L466 276M466 260L450 276M560 260L576 276M576 260L560 276"/>
 </g>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
-<text x="380" y="48" fill="var(--n0ct-text-primary)">v</text><text x="466" y="116" fill="var(--n0ct-text-primary)">B into page (×)</text><text x="530" y="95" fill="var(--n0ct-text-primary)">F on + charges</text>
-<text x="530" y="215" fill="var(--n0ct-text-primary)">Sliding rod</text><text x="410" y="355" text-anchor="middle" fill="var(--n0ct-text-primary)">For B into page and rod moving right: top end is at higher potential.</text>
-</g></svg>
+<!-- Rod motion and charge separation. -->
+<path d="M420 82H585" fill="none" stroke="var(--n0ct-accent)" stroke-width="4" marker-end="url(#mot-arrow)"/>
+<path d="M520 290V165" fill="none" stroke="var(--n0ct-primary)" stroke-width="4" marker-end="url(#mot-arrow)"/>
+<!-- Conventional current counterclockwise: top rail left, left branch down, bottom rail right, rod up. -->
+<path d="M495 125H260" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.5" marker-end="url(#mot-arrow)"/>
+<path d="M180 300V285" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.5" marker-end="url(#mot-arrow)"/>
+<path d="M250 335H470" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.5" marker-end="url(#mot-arrow)"/>
+<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="19">
+  <text x="380" y="54" text-anchor="middle">Rod velocity v →</text>
+  <text x="320" y="160">B into page (×)</text>
+  <text x="540" y="150">+ (upper end)</text>
+  <text x="540" y="317">− (lower end)</text>
+  <text x="555" y="245">Sliding rod</text>
+  <text x="180" y="180" text-anchor="end">R</text>
+  <text x="380" y="395" text-anchor="middle">ε = Blv</text>
+  <text x="380" y="430" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">For v to the right and B into the page, the induced current is counterclockwise.</text>
+</g>
+</svg>
