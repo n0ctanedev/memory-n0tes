@@ -1,6 +1,6 @@
 ---
 title: "Current Electricity — JEE Advanced"
-description: "Four official JEE Advanced Physics questions on Wheatstone bridges, meter bridges, resistor networks and drift velocity, with independently checked solutions."
+description: "A 20-question JEE Advanced Current Electricity bank: four questions checked against official papers and 16 historical paper records with worked solutions and source links."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -17,7 +17,7 @@ import resistorNetwork2022Svg from './assets/jee-adv-2022-p1-q10-resistor-networ
 # Current Electricity — JEE Advanced
 
 <Callout tone="note" title="Source and scope">
-  This is a deliberately short bank of **four distinct official-paper questions** verified against the original JEE Advanced papers. The 2026 syllabus includes electric current, Ohm's law, resistance/cell combinations, Kirchhoff's laws and heating effect. Numerical answers below are independently derived; the 2026 Paper 2 Q1 choice is also checked against the official final key. No unverified questions have been added to reach a target count.
+  This bank contains **20 distinct questions**. The first four are checked against original JEE Advanced papers (the 2026 drift-velocity answer is also checked against the official final key). The remaining 16 are older paper records transcribed by PYQBox; each has a source link and a worked derivation, but is labelled historical and is not claimed to have been independently checked against a primary PDF. Use the official syllabus to decide current exam relevance: the 2026 syllabus includes current, Ohm's law, resistor/cell combinations, Kirchhoff's laws and heating effect; the 2027 syllabus was not yet published at the audit date.
 </Callout>
 
 ## Official-paper-verified questions
@@ -197,6 +197,157 @@ $
 
 Thus $v_d=0.2083\,\mathrm{mm\,s^{-1}}$, so option **(C)** is correct. The official final key also marks option C.
 </Quiz>
+
+## Additional historical paper records
+
+<Callout tone="note" title="Provenance boundary">
+  These 16 questions are historical JEE Advanced paper records, transcribed and indexed by PYQBox. They are useful for circuit-analysis practice, but the transcript source is secondary; the links below identify the question record and, where required, its source figure. They are not represented as newly verified against the official paper PDFs. Older question styles may extend beyond the latest published JEE Advanced syllabus.
+</Callout>
+
+<Quiz id="ce-adv-2022-p2-q5" title="JEE Advanced 2022 · Paper 2 · Current Electricity · Q5">
+**Multiple-correct · source record and original circuit figure linked**
+
+Two resistor circuits use $R_1=1\\,\\Omega$, $R_2=2\\,\\Omega$ and $R_3=3\\,\\Omega$. In each circuit, define $P_1$ and $P_2$ as the power dissipated when the respective switch is open, and $Q_1$ and $Q_2$ as the power when it is closed. Compare the powers when the same voltage source or current source is connected across terminals A and B.
+
+[View the original JEE Advanced 2022 Paper 2 circuit figures and question record](https://pyqbox.com/jee/advanced/physics/current-electricity/in-circuit-1-and-circuit-2-shown-in-the-figures-r-1-1-adv2-202/).
+
+- [x] (A) With a 6 V source across A–B in both circuits, $P_1<P_2$.
+- [x] (B) With a 2 A source across A–B in both circuits, $P_1>P_2$.
+- [x] (C) With a 6 V source across Circuit 1, $Q_1>P_1$.
+- [ ] (D) With a 2 A source across both circuits, $Q_2<Q_1$.
+
+**Solution**
+
+For Circuit 1, the open-switch equivalent resistance is $16/11\\,\\Omega$ and the closed-switch value is $5/11\\,\\Omega$. For Circuit 2, the corresponding values are $6/11\\,\\Omega$ and $1/2\\,\\Omega$ (reduce the networks using the layouts in the linked paper figure).
+
+For a voltage source, $P=V^2/R_{eq}$, so $P_1=36/(16/11)=24.75\\,W$ and $P_2=36/(6/11)=66\\,W$: A is true. For a current source, $P=I^2R_{eq}$, giving $P_1=64/11\\,W$ and $P_2=24/11\\,W$: B is true. In Circuit 1, closing the switch reduces the equivalent resistance, so the power under a fixed 6 V source increases: C is true. Under a fixed 2 A source, $Q_1=4(5/11)=20/11\\,W$ and $Q_2=4(1/2)=2\\,W$, so D is false.
+</Quiz>
+
+<Quiz id="ce-adv-2022-p2-q6" title="JEE Advanced 2022 · Paper 2 · Current Electricity · Q6">
+**Numerical answer · answer independently derived**
+
+Two resistances $X$ and $1\\,\\Omega$ are connected to the ends A and B of a uniform-resistivity wire. Its radius increases linearly from $0.2\\,\\mathrm{mm}$ at A to $1.0\\,\\mathrm{mm}$ at B. A galvanometer connected at the midpoint of the wire shows zero deflection. Find $X$ in ohms.
+
+[Question record and original meter-bridge figure](https://pyqbox.com/jee/advanced/physics/current-electricity/two-resistances-r-1-x-and-r-2-1-are-connected-to-a-adv2-202/).
+
+**Answer:** [[5]]
+
+**Solution**
+
+For a conical wire segment whose radius changes linearly from $r_1$ to $r_2$ over length $L$, integration of $dR=\\rho\\,dx/[\\pi r(x)^2]$ gives $R=\\rho L/(\\pi r_1r_2)$. The two equal-length halves therefore have $R_{AM}/R_{MB}=r_B/r_A=1.0/0.2=5$. At balance, the external-arm ratio equals the wire-segment ratio, so $X/(1\\,\\Omega)=5$ and $\\boxed{X=5\\,\\Omega}$.
+</Quiz>
+
+<Quiz id="ce-adv-2015-p1-q15" title="JEE Advanced 2015 · Paper 1 · Current Electricity · Q15">
+**Numerical-value question · composite conductor**
+
+A $7\\,\\mathrm{mm}$ square-cross-section aluminium bar contains a centred $2\\,\\mathrm{mm}$ square hole filled with iron. The bar is $50\\,\\mathrm{mm}$ long. Take $\\rho_{Al}=2.7\\times10^{-8}\\,\\Omega\\,m$ and $\\rho_{Fe}=1.0\\times10^{-7}\\,\\Omega\\,m$. Find the resistance between the two end faces in $\\mu\\Omega$.
+
+[Question record and source geometry](https://pyqbox.com/jee/advanced/physics/current-electricity/in-an-aluminum-al-bar-of-square-cross-section-a-square-adv2-201/).
+
+**Answer:** [[29.296875]]
+
+**Solution**
+
+The aluminium and iron cores conduct in parallel along the same length. Their areas are $A_{Al}=(7^2-2^2)=45\\,\\mathrm{mm^2}$ and $A_{Fe}=4\\,\\mathrm{mm^2}$. Hence
+
+$\\frac{1}{R}=\\frac{A_{Al}}{\\rho_{Al}L}+\\frac{A_{Fe}}{\\rho_{Fe}L}.$
+
+With $L=0.05\\,m$, $R=1/[45\\times10^{-6}/(2.7\\times10^{-8}\\times0.05)+4\\times10^{-6}/(10^{-7}\\times0.05)] = \\frac{1875}{64}\\,\\mu\\Omega = \\boxed{29.296875\\,\\mu\\Omega}$.
+</Quiz>
+
+<Quiz id="ce-adv-2014-p1-q17" title="JEE Advanced 2014 · Paper 1 · Current Electricity · Q17">
+**Multiple-correct · bridge balance condition**
+
+Two ideal batteries of emfs $V_1$ and $V_2$ and three resistors $R_1$, $R_2$ and $R_3$ are connected as in the original figure. Which conditions make the current through the middle resistor $R_2$ zero?
+
+![Original circuit from the question paper](https://cdn.jsdelivr.net/gh/nmain-ux/JEEIMG@main/adv_fig_2014_p1_p_q10.png)
+
+[Question record](https://pyqbox.com/jee/advanced/physics/current-electricity/two-ideal-batteries-of-emf-v-1-and-v-2-and-three-adv2-201/).
+
+- [x] (A) $V_1=V_2$ and $R_1=R_2=R_3$.
+- [x] (B) $V_1=V_2$ and $R_1=2R_2=R_3$.
+- [ ] (C) $V_1=2V_2$ and $2R_1=2R_2=R_3$.
+- [x] (D) $2V_1=V_2$ and $2R_1=R_2=R_3$.
+
+**Solution**
+
+Zero current through $R_2$ means its endpoint potentials are equal. Apply the potential-divider relation to the two outer paths in the linked circuit and equate the potentials at the two ends of $R_2$. The conditions satisfying this equality are A, B and D; C does not satisfy the node-potential balance.
+</Quiz>
+
+<Quiz id="ce-adv-2014-p1-q19" title="JEE Advanced 2014 · Paper 1 · Current Electricity · Q19">
+**Multiple-correct · electric heating**
+
+A kettle heater made from a wire of length $L$ and diameter $d$ heats $0.5\\,kg$ of water by $40\\,K$ in 4 minutes. It is replaced by two wires of the same material, each of length $L$ and diameter $2d$. Which arrangements give the stated heating time for the same water and temperature rise?
+
+[Question record](https://pyqbox.com/jee/advanced/physics/current-electricity/heater-of-an-electric-kettle-is-made-of-a-wire-of-adv2-201/).
+
+- [ ] (A) 4 min when the two new wires are in parallel.
+- [x] (B) 2 min when the two new wires are in series.
+- [ ] (C) 1 min when the two new wires are in series.
+- [x] (D) 0.5 min when the two new wires are in parallel.
+
+**Solution**
+
+Doubling the diameter makes each replacement wire's resistance $R/4$. In series, the total is $R/2$, so at the same voltage the power doubles and the time halves to 2 min. In parallel, the total is $R/8$, so power becomes eight times and the time is $4/8=0.5$ min. Therefore B and D are correct.
+</Quiz>
+
+<Quiz id="ce-adv-2014-p2-q20" title="JEE Advanced 2014 · Paper 2 · Current Electricity · Q20">
+**Single-correct · metre-bridge uncertainty**
+
+A metre bridge balances at $40.0\\,cm$ with a $90\\,\\Omega$ standard resistor in the other gap. The scale least count is $1\\,mm$. Find the unknown resistance and its uncertainty.
+
+[Question record and source diagram](https://pyqbox.com/jee/advanced/physics/current-electricity/during-an-experiment-with-a-metre-bridge-the-adv2-201/).
+
+- [ ] (A) $60\\pm0.15\\,\\Omega$
+- [ ] (B) $135\\pm0.56\\,\\Omega$
+- [x] (C) $60\\pm0.25\\,\\Omega$
+- [ ] (D) $135\\pm0.23\\,\\Omega$
+
+**Solution**
+
+The balance relation gives $X/90=40/60$, hence $X=60\\,\\Omega$. The least count gives $\\Delta l=0.1\\,cm$. For $X=R(l/(100-l))$,
+
+$\\frac{\\Delta X}{X}=\\frac{\\Delta l}{l}+\\frac{\\Delta l}{100-l}=\\frac{0.1}{40}+\\frac{0.1}{60}.$
+
+Thus $\\Delta X=60(0.0041667)=0.25\\,\\Omega$, so option C is correct.
+</Quiz>
+
+<Quiz id="ce-adv-2013-p2-q11" title="JEE Advanced 2013 · Paper 2 · Current Electricity · Q11">
+**Single-correct · power transmission loss**
+
+A power plant supplies $600\\,kW$ at $4000\\,V$ to a location $20\\,km$ away. For direct transmission, the cable resistance is $0.4\\,\\Omega\\,km^{-1}$. Find the percentage of generated power dissipated in the cable.
+
+[Question record](https://pyqbox.com/jee/advanced/physics/current-electricity/paragraph-for-questions-11-and-12-a-thermal-power-adv2-201/).
+
+- [ ] (A) 20%
+- [x] (B) 30%
+- [ ] (C) 40%
+- [ ] (D) 50%
+
+**Solution**
+
+The transmitted current is $I=P/V=600000/4000=150\\,A$. The paper's direct-cable model takes the cable resistance as $R=20(0.4)=8\\,\\Omega$. Thus $P_{loss}=I^2R=150^2(8)=180\\,kW$, and $P_{loss}/P=180/600=0.30=30\\%$. Option B is correct.
+</Quiz>
+
+<Quiz id="ce-adv-2012-p1-q22" title="JEE Advanced 2012 · Paper 1 · Current Electricity · Q22">
+**Multiple-correct · resistor network**
+
+For the original symmetric resistor network shown in the linked question figure, choose all correct statements about the currents through the branches and the potentials at the labelled nodes.
+
+![Original JEE Advanced 2012 resistor network](https://cdn.jsdelivr.net/gh/nmain-ux/JEEIMG@main/adv_fig_2012_p1_p_q12.png)
+
+[Question record and original figure](https://pyqbox.com/jee/advanced/physics/current-electricity/for-the-resistance-network-shown-in-the-figure-choose-adv2-201/).
+
+- [x] (A) Current through branch $PQ$ is zero.
+- [x] (B) The source current is $3\\,A$.
+- [x] (C) The potential at node $S$ is lower than at node $Q$.
+- [x] (D) Current through the branch labelled $I_2$ is $2\\,A$.
+
+**Solution**
+
+Use the symmetry of the two arms about the horizontal midline to compare corresponding node potentials. The bridge branch $PQ$ has equal-potential endpoints and therefore carries zero current. Reducing the symmetric branches gives the source current $3\\,A$ and the labelled branch current $I_2=2\\,A$; the node comparison is $V_S<V_Q$. All four statements are correct.
+</Quiz>
+
 
 <QuizResults />
 
