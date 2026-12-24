@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
+  <title id="title">Rotating charged hollow cone on its symmetry axis</title>
+  <desc id="desc">A hollow right circular cone of base radius R and height h has its tip at the origin and rotates about the z axis with angular speed omega. A distant observation point P lies on the positive z axis.</desc>
+  <defs>
+    <marker id="axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="var(--n0ct-text-secondary)"/>
+    </marker>
+    <marker id="spin-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="var(--n0ct-accent-500)"/>
+    </marker>
+  </defs>
+  <style>
+    text,tspan{fill:var(--n0ct-text-primary)!important}
+    .cone{fill:none;stroke:var(--n0ct-primary-500);stroke-width:3;stroke-linejoin:round}
+    .axis{fill:none;stroke:var(--n0ct-text-secondary);stroke-width:2;stroke-dasharray:7 6;marker-end:url(#axis-arrow)}
+    .measure{fill:none;stroke:var(--n0ct-secondary-500);stroke-width:2;stroke-linecap:round}
+    .spin{fill:none;stroke:var(--n0ct-accent-500);stroke-width:3;marker-end:url(#spin-arrow)}
+    .label{font:600 19px system-ui,sans-serif}
+    .small{font:14px system-ui,sans-serif;fill:var(--n0ct-text-secondary)!important}
+  </style>
+  <path class="axis" d="M360 414 V35"/>
+  <text class="label" x="382" y="45">z-axis</text>
+  <circle cx="360" cy="414" r="4.5" fill="var(--n0ct-text-primary)"/>
+  <text class="label" x="334" y="440" text-anchor="end">O (origin)</text>
+  <path class="cone" d="M360 414 L215 178 A145 40 0 0 0 505 178 Z"/>
+  <ellipse class="cone" cx="360" cy="178" rx="145" ry="40"/>
+  <path class="measure" d="M360 178 V414 M350 178 H370 M350 414 H370"/>
+  <text class="label" x="382" y="302">h</text>
+  <path class="measure" d="M360 178 H505"/>
+  <text class="label" x="432" y="164">R</text>
+  <path class="spin" d="M255 202 C238 155 275 119 315 129"/>
+  <text class="label" x="236" y="125">ω</text>
+  <circle cx="360" cy="54" r="5" fill="var(--n0ct-accent-500)"/>
+  <text class="label" x="382" y="62">P (0, 0, z)</text>
+  <text class="small" x="382" y="84">z ≫ R and z ≫ h</text>
+  <text class="small" x="360" y="22" text-anchor="middle">Far-axis observation point</text>
+</svg>
