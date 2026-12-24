@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">JEE Main 2022 p–n diode forward I–V graph for dynamic resistance</title>
 <desc id="desc">Current in milliamperes versus forward voltage in volts. Marked points are 5 milliamperes at 2 volts, 10 milliamperes at 2.1 volts, 200 milliamperes at 4 volts and 250 milliamperes at 4.2 volts. The local dynamic resistance ratio is 5 to 1.</desc>
-<rect width="900" height="560" fill="var(--n0ct-base)"/>
+
 <defs>
  <style>
  .axis{stroke:var(--n0ct-text-primary);stroke-width:3;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:4.5;fill:none;stroke-linecap:round}
