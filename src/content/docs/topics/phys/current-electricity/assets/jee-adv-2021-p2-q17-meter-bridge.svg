@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="title desc">
+  <title id="title">JEE Advanced 2021 Paper 2 Q17 — meter bridge circuit</title>
+  <desc id="desc">The main loop contains a cell of emf E with internal resistance r1, a resistor R0 over 2, and a uniform meter-bridge wire of total resistance R0 equal to 50 ohms. A branch from the junction between r1 and R0 over 2 contains a second cell of emf E over 2, internal resistance r, and galvanometer G, ending at a jockey on the wire. The null point is 72 centimetres from the left end. Both cell positive terminals are on the left side of their symbols as in the original paper.</desc>
+
+  <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main loop and meter-bridge wire. -->
+    <path d="M100 300 V142 H175 M205 142 H250 M350 142 H405 M555 142 H620 V300"/>
+    <path d="M100 300 H620"/>
+    <!-- Cell E: the longer plate on the left is positive. -->
+    <path d="M175 123 V161" stroke-width="4"/>
+    <path d="M205 130 V154" stroke-width="2.5"/>
+    <!-- Junction J and branch down to the E/2 cell, r and galvanometer. -->
+    <path d="M350 142 V220 H375 M405 220 H440 M520 220 H555 V300"/>
+    <path d="M375 202 V238" stroke-width="4"/>
+    <path d="M405 208 V232" stroke-width="2.5"/>
+    <!-- Galvanometer. -->
+    <circle cx="480" cy="220" r="21"/>
+    <path d="M466 220 H494 M480 206 V234" stroke-width="1.5"/>
+    <!-- Dimension from left end A to the jockey at 72 cm. -->
+    <path d="M100 337 V357 M555 337 V357 M100 347 H555"/>
+    <path d="M100 347 L113 340 M100 347 L113 354 M555 347 L542 340 M555 347 L542 354" stroke-width="2"/>
+  </g>
+
+  <g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- r1 in the upper branch. -->
+    <path d="M250 142 L260 129 L270 155 L280 129 L290 155 L300 129 L310 155 L320 129 L330 155 L340 142"/>
+    <!-- R0/2 in the upper branch. -->
+    <path d="M405 142 L415 129 L425 155 L435 129 L445 155 L455 129 L465 155 L475 129 L485 155 L495 129 L505 155 L515 129 L525 155 L535 129 L545 155 L555 142"/>
+    <!-- Internal resistance r in the galvanometer branch. -->
+    <path d="M440 220 L450 207 L460 233 L470 207 L480 233 L490 207 L500 233 L510 220"/>
+  </g>
+
+  <g fill="var(--n0ct-text-primary)" font-family="system-ui, sans-serif" font-size="17" font-weight="600">
+    <text fill="var(--n0ct-text-primary)" x="185" y="112" text-anchor="middle">E</text>
+    <text fill="var(--n0ct-text-primary)" x="300" y="112" text-anchor="middle">r₁</text>
+    <text fill="var(--n0ct-text-primary)" x="480" y="112" text-anchor="middle">R₀/2</text>
+    <text fill="var(--n0ct-text-primary)" x="389" y="190" text-anchor="middle">E/2</text>
+    <text fill="var(--n0ct-text-primary)" x="479" y="184" text-anchor="middle">G</text>
+    <text fill="var(--n0ct-text-primary)" x="495" y="248" font-size="15">r</text>
+    <text fill="var(--n0ct-text-primary)" x="92" y="322" text-anchor="end">A</text>
+    <text fill="var(--n0ct-text-primary)" x="628" y="322">B</text>
+    <text fill="var(--n0ct-text-primary)" x="350" y="126" text-anchor="middle" font-size="15">J</text>
+    <text fill="var(--n0ct-text-primary)" x="555" y="322" text-anchor="middle">P</text>
+    <text fill="var(--n0ct-text-primary)" x="328" y="380" text-anchor="middle">ℓ = 72 cm</text>
+    <text fill="var(--n0ct-text-muted)" x="360" y="403" text-anchor="middle" font-size="14">R₀ = 50 Ω</text>
+  </g>
+
+  <g fill="var(--n0ct-text-primary)">
+    <circle cx="100" cy="300" r="4"/>
+    <circle cx="620" cy="300" r="4"/>
+    <circle cx="350" cy="142" r="4"/>
+    <circle cx="555" cy="300" r="5"/>
+  </g>
+</svg>
