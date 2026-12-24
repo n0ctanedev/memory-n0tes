@@ -2,7 +2,7 @@
 <title id="title">JEE Advanced 2022 Paper 1 Question 10 — eight-resistor network</title>
 <desc id="desc">A diamond network with one-ohm resistors R6, R7, R8 and R5 on the four outer sides, R2 and R4 on the vertical central branch, and a horizontal branch containing a 6-volt ideal cell and R3 on the left and a 12-volt ideal cell and R1 on the right. The 6-volt cell has its positive terminal to the left; the 12-volt cell has its positive terminal toward the centre junction.</desc>
 <g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M70 260 L320 65 L570 260 L320 455 Z"/>
+
   <path d="M320 65 V110 M320 210 V260 M320 260 V300 M320 400 V455"/>
   <path d="M70 260 H145 M205 260 H320 M320 260 H370 M410 260 H570"/>
   <path d="M70 260 L122 219 M258 113 L320 65"/>
