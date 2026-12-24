@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">JEE Main 2024 potential divider with LED and Zener diode</title>
 <desc id="desc">A 20 volt source is connected across a uniform resistive wire PR of length 20 centimetres, with P at the positive end and R at the negative end. A slider Q is five centimetres below P. A forward-biased LED and a reverse-biased Zener diode are connected in series between P and the slider Q. Their threshold voltages add to 5 volts.</desc>
-<rect width="900" height="500" fill="var(--n0ct-base)"/>
+
 <defs><style>
 .w{stroke:var(--n0ct-text-primary);stroke-width:3.2;fill:none}
 .res{stroke:var(--n0ct-primary);stroke-width:3.6;fill:none}
