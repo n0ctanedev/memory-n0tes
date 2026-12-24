@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Five-resistor network for equivalent resistance between A and B</title>
 <desc id="desc">A main path from A to B contains resistors 3R, R and 4R in series. An upper branch 2R connects A to the junction between R and 4R. A lower branch 6R connects the junction between 3R and R to B. The two central junctions are at equal potential, so there is no current through the central resistor R.</desc>
-<rect width="980" height="400" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M100 210H215M325 210H430M540 210H655M765 210H870"/>
   <path d="M100 210V90H540V210"/>
