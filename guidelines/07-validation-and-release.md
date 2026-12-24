@@ -9,7 +9,7 @@ Before a PR, confirm:
 - Maintainer-specified textbook PDFs were downloaded as binary files and inspected from page images; edition/ISBN, contents, chapter boundary, exercise wording and both printed/PDF page numbers were checked. An empty text extraction or failed blob preview was not treated as proof of source inaccessibility.
 - Every mathematical expression uses valid single-dollar KaTeX delimiters; no raw TeX commands remain outside math.
 - Chemical species/reactions use mhchem inside KaTeX.
-- Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed. Each boxed display result is preceded by `<!-- formula-result -->`, and the validator checks each marked result rather than every mathematical expression.
+- Formula sheets box only final formulas/results; setup, conditions, conventions, case labels and intermediate steps remain unboxed. Each boxed display result is preceded by `{/* formula-result */}` in MDX or `<!-- formula-result -->` in Markdown; the validator checks marked results rather than every mathematical expression.
 - Distinct formula variants/cases are separated by blank lines and are not crammed into one dense display.
 - Derivations show reproducible steps and assumptions.
 - Diagrams are scientifically/academically accurate, labelled, legible, use meaningful alt text and have visible source attribution/provenance. Premade Biology diagrams are preferred; a clear PNG is allowed. Do not use hand-drawn anatomical approximations.
