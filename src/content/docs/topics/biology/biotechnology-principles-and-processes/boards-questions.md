@@ -15,49 +15,46 @@ These are practice questions grounded in the [CHSE Odisha Zoology Question Bank 
 
 ## Quick navigation
 
-- [A. Core terms and tools](#a-core-terms-and-tools)
-- [B. Vectors and host cells](#b-vectors-and-host-cells)
-- [C. DNA processing and amplification](#c-dna-processing-and-amplification)
-- [D. Complete process and scale-up](#d-complete-process-and-scale-up)
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-## A. Core terms and tools
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-### Q01 — Genetic engineering
+## 2 Marks
+
+### 1 - Genetic engineering
+
 **Practice · 2-mark style**
 
 **Question:** Define genetic engineering.
 
 **Answer:** Genetic engineering is the deliberate modification of an organism's genetic material by techniques such as isolation, cutting, joining and transfer of selected DNA. It can introduce a desired gene into a suitable host so that the gene is replicated or expressed.
 
-### Q02 — Recombinant DNA
+### 2 - Recombinant DNA
+
 **Practice · 2-mark style**
 
 **Question:** What is recombinant DNA? How is it formed?
 
 **Answer:** Recombinant DNA is a DNA molecule formed by joining DNA fragments from different sources. A desired DNA fragment and a vector are cut with compatible restriction enzymes and joined by DNA ligase.
 
-### Q03 — Plasmids
+### 3 - Plasmids
+
 **Practice · 2-mark style**
 
 **Question:** What are plasmids? Why are they useful in genetic engineering?
 
 **Answer:** Plasmids are usually small, circular, extrachromosomal DNA molecules found in bacteria that can replicate independently of the bacterial chromosome. They can be engineered to carry foreign DNA and act as cloning vectors.
 
-### Q04 — Gene cloning
+### 4 - Gene cloning
+
 **Practice · 2-mark style**
 
 **Question:** Define gene cloning.
 
 **Answer:** Gene cloning is the production of many identical copies of a selected DNA sequence. The gene is inserted into a replicating vector, introduced into a host cell and multiplied as the host grows.
 
-### Q05 — Restriction endonuclease
-**Practice · 3-mark style**
+### 5 - Exonuclease and endonuclease
 
-**Question:** What is a restriction endonuclease? Explain its role in recombinant DNA technology.
-
-**Answer:** A restriction endonuclease recognises a particular DNA sequence and cuts the DNA at or near that site. The source DNA containing the gene of interest and the vector are cut using the same suitable enzyme. The compatible ends can then pair, allowing DNA ligase to join the insert and vector.
-
-### Q06 — Exonuclease and endonuclease
 **Practice · 2-mark style**
 
 **Question:** Distinguish between exonuclease and endonuclease.
@@ -67,28 +64,90 @@ These are practice questions grounded in the [CHSE Odisha Zoology Question Bank 
 - **Endonuclease:** cleaves phosphodiester bonds at internal positions within a nucleic-acid strand.
 Restriction endonucleases recognise specific sequences and make defined internal cuts.
 
-### Q07 — Palindromic sequence
+### 6 - Palindromic sequence
+
 **Practice · 2-mark style**
 
 **Question:** What is a palindromic nucleotide sequence? Give one example.
 
 **Answer:** It is a DNA sequence in which the two complementary strands have the same sequence when each is read in the 5′→3′ direction. EcoRI recognises the sequence 5′-GAATTC-3′; its complementary strand is 3′-CTTAAG-5′.
 
-### Q08 — EcoRI and sticky ends
-**Practice · 3-mark style**
+### 7 - DNA ligase
 
-**Question:** Explain how EcoRI produces sticky ends.
-
-**Answer:** EcoRI recognises the palindromic sequence 5′-GAATTC-3′ and cuts between G and A on both strands at staggered positions. This leaves short single-stranded 5′ overhangs. Compatible overhangs on two DNA fragments can pair by complementary base pairing; ligase then seals the sugar-phosphate backbone.
-
-### Q09 — DNA ligase
 **Practice · 2-mark style**
 
 **Question:** State the function of DNA ligase in rDNA technology.
 
 **Answer:** DNA ligase joins the desired DNA insert to the vector after compatible ends have paired. It forms phosphodiester bonds and seals breaks in the sugar-phosphate backbone, producing a stable recombinant DNA molecule.
 
-### Q10 — DNA polymerase and DNA ligase
+### 8 - Origin of replication
+
+**Practice · 2-mark style**
+
+**Question:** What is ori? Why is it important in a cloning vector?
+
+**Answer:** Ori is the DNA sequence at which replication begins. It allows the vector and inserted DNA to replicate in the host. Its properties help determine the copy number of the linked DNA.
+
+### 9 - Competent host cell
+
+**Practice · 2-mark style**
+
+**Question:** What is a competent host cell? How can bacterial cells be made competent?
+
+**Answer:** A competent host cell can take up foreign DNA. Bacterial cells may be treated with divalent cations such as calcium ions to increase DNA uptake, followed by a brief heat shock that facilitates entry of the DNA.
+
+### 10 - Elution
+
+**Practice · 2-mark style**
+
+**Question:** What is elution in recombinant DNA technology?
+
+**Answer:** Elution is the recovery of a selected DNA fragment from an agarose gel. The required band is identified, excised from the gel and the DNA is extracted from the gel piece for later use in constructing recombinant DNA.
+
+### 11 - DNA staining
+
+**Practice · 2-mark style**
+
+**Question:** How are DNA fragments visualised after agarose gel electrophoresis?
+
+**Answer:** DNA in the gel is stained with ethidium bromide or another suitable nucleic-acid stain. Under the appropriate UV or blue-light illumination, stained DNA appears as visible bands. A desired band can be cut out and the DNA recovered by elution.
+
+### 12 - Bioreactor
+
+**Practice · 2-mark style**
+
+**Question:** What is a bioreactor?
+
+**Answer:** A bioreactor is a vessel in which cells or microorganisms are grown under controlled conditions to produce a useful biological product on a large scale. Temperature, pH, nutrient supply, oxygen transfer and mixing are monitored or controlled.
+
+### 13 - Downstream processing
+
+**Practice · 2-mark style**
+
+**Question:** Define downstream processing and state its purpose.
+
+**Answer:** Downstream processing includes the steps used after the biological product has been formed to separate it from cells or culture medium, recover it, purify it and formulate it. It produces a stable product of suitable purity and quality.
+
+## 3 Marks
+
+### 1 - Restriction endonuclease
+
+**Practice · 3-mark style**
+
+**Question:** What is a restriction endonuclease? Explain its role in recombinant DNA technology.
+
+**Answer:** A restriction endonuclease recognises a particular DNA sequence and cuts the DNA at or near that site. The source DNA containing the gene of interest and the vector are cut using the same suitable enzyme. The compatible ends can then pair, allowing DNA ligase to join the insert and vector.
+
+### 2 - EcoRI and sticky ends
+
+**Practice · 3-mark style**
+
+**Question:** Explain how EcoRI produces sticky ends.
+
+**Answer:** EcoRI recognises the palindromic sequence 5′-GAATTC-3′ and cuts between G and A on both strands at staggered positions. This leaves short single-stranded 5′ overhangs. Compatible overhangs on two DNA fragments can pair by complementary base pairing; ligase then seals the sugar-phosphate backbone.
+
+### 3 - DNA polymerase and DNA ligase
+
 **Practice · 3-mark style**
 
 **Question:** Differentiate between DNA polymerase and DNA ligase.
@@ -101,9 +160,8 @@ Restriction endonucleases recognise specific sequences and make defined internal
 | Requires a template and primer | Acts on compatible DNA ends/nicks |
 | Extends a DNA chain | Forms phosphodiester linkages between adjacent fragments |
 
-## B. Vectors and host cells
+### 4 - Essential features of a vector
 
-### Q11 — Essential features of a vector
 **Practice · 3-mark style**
 
 **Question:** List and explain the essential features of a cloning vector.
@@ -114,21 +172,16 @@ Restriction endonucleases recognise specific sequences and make defined internal
 3. **Cloning site:** a suitable unique restriction site allows insertion of foreign DNA.
 A suitable vector should also be manageable in size and compatible with the host.
 
-### Q12 — Origin of replication
-**Practice · 2-mark style**
+### 5 - Selectable marker
 
-**Question:** What is ori? Why is it important in a cloning vector?
-
-**Answer:** Ori is the DNA sequence at which replication begins. It allows the vector and inserted DNA to replicate in the host. Its properties help determine the copy number of the linked DNA.
-
-### Q13 — Selectable marker
 **Practice · 3-mark style**
 
 **Question:** What is a selectable marker? Give an example and state its use.
 
 **Answer:** A selectable marker is a gene that allows cells carrying a vector to be distinguished or selected from cells that did not receive it. Antibiotic-resistance genes such as ampicillin-resistance or tetracycline-resistance genes in pBR322 are examples. Growth on suitable selective medium helps identify transformants.
 
-### Q14 — pBR322
+### 6 - PBR322
+
 **Practice · 3-mark style**
 
 **Question:** Name the important components of pBR322 and state their functions.
@@ -140,14 +193,16 @@ A suitable vector should also be manageable in size and compatible with the host
 - **rop:** region involved in regulation of plasmid copy number.
 Its restriction sites allow insertion of foreign DNA.
 
-### Q15 — Insertional inactivation
+### 7 - Insertional inactivation
+
 **Practice · 3-mark style**
 
 **Question:** Explain insertional inactivation and its use in selecting recombinant cells.
 
 **Answer:** When foreign DNA is inserted into a functional marker gene, it can disrupt that gene and prevent its normal activity. The change in marker phenotype helps distinguish recombinant cells from non-recombinant cells. In pBR322, disruption of an antibiotic-resistance gene can be used to screen recombinants; in lacZ-based screening, disruption of β-galactosidase activity gives white colonies in a blue–white system.
 
-### Q16 — Plasmid and cosmid
+### 8 - Plasmid and cosmid
+
 **Practice · 3-mark style**
 
 **Question:** Differentiate between a plasmid and a cosmid.
@@ -157,14 +212,8 @@ Its restriction sites allow insertion of foreign DNA.
 - **Cosmid:** a hybrid cloning vector containing plasmid features and bacteriophage λ cos sites. The cos sites permit packaging into λ phage particles, allowing larger DNA fragments to be introduced than with many ordinary plasmids.
 Both can be used as cloning vectors.
 
-### Q17 — Competent host cell
-**Practice · 2-mark style**
+### 9 - Methods of gene transfer
 
-**Question:** What is a competent host cell? How can bacterial cells be made competent?
-
-**Answer:** A competent host cell can take up foreign DNA. Bacterial cells may be treated with divalent cations such as calcium ions to increase DNA uptake, followed by a brief heat shock that facilitates entry of the DNA.
-
-### Q18 — Methods of gene transfer
 **Practice · 3-mark style**
 
 **Question:** Describe three methods used to introduce foreign DNA into host cells.
@@ -175,23 +224,24 @@ Both can be used as cloning vectors.
 3. **Biolistics/gene gun:** DNA-coated gold or tungsten particles are accelerated into cells.
 Agrobacterium-mediated transfer using a modified Ti plasmid is also used for plant cells.
 
-## C. DNA processing and amplification
+### 10 - Isolation of DNA
 
-### Q19 — Isolation of DNA
 **Practice · 3-mark style**
 
 **Question:** Outline the main steps involved in isolating DNA from cells.
 
 **Answer:** Cells are disrupted to release their nucleic acids. Suitable enzymes remove cell walls, RNA and proteins according to the source organism. DNA is separated from other cell components, precipitated (commonly with chilled ethanol), collected and dissolved in buffer.
 
-### Q20 — PCR
+### 11 - PCR
+
 **Practice · 3-mark style**
 
 **Question:** Explain polymerase chain reaction (PCR).
 
 **Answer:** PCR is an in-vitro method for amplifying a selected DNA sequence. The reaction contains template DNA, two primers, nucleotides and a thermostable DNA polymerase such as Taq polymerase. Each cycle includes denaturation, primer annealing and extension; repeated cycles produce many copies of the target region.
 
-### Q21 — Three stages of PCR
+### 12 - Three stages of PCR
+
 **Practice · 3-mark style**
 
 **Question:** Describe the three stages of one PCR cycle in the correct order.
@@ -201,44 +251,34 @@ Agrobacterium-mediated transfer using a modified Ti plasmid is also used for pla
 2. **Annealing:** cooling allows primers to bind to complementary sequences on the templates.
 3. **Extension:** Taq polymerase extends the primers using supplied nucleotides to synthesise new DNA strands.
 
-### Q22 — Gel electrophoresis
+### 13 - Gel electrophoresis
+
 **Practice · 3-mark style**
 
 **Question:** Explain the principle of agarose gel electrophoresis used to separate DNA fragments.
 
 **Answer:** DNA carries a net negative charge because of its phosphate backbone. When an electric field is applied, DNA moves from wells near the cathode towards the positive anode. The agarose matrix retards larger fragments more strongly, so smaller fragments migrate farther in a given time.
 
-### Q23 — Elution
-**Practice · 2-mark style**
+### 14 - Order of rDNA technology
 
-**Question:** What is elution in recombinant DNA technology?
-
-**Answer:** Elution is the recovery of a selected DNA fragment from an agarose gel. The required band is identified, excised from the gel and the DNA is extracted from the gel piece for later use in constructing recombinant DNA.
-
-### Q24 — DNA staining
-**Practice · 2-mark style**
-
-**Question:** How are DNA fragments visualised after agarose gel electrophoresis?
-
-**Answer:** DNA in the gel is stained with ethidium bromide or another suitable nucleic-acid stain. Under the appropriate UV or blue-light illumination, stained DNA appears as visible bands. A desired band can be cut out and the DNA recovered by elution.
-
-## D. Complete process and scale-up
-
-### Q25 — Order of rDNA technology
 **Practice · 3-mark style**
 
 **Question:** Arrange the major steps of recombinant DNA technology in the correct sequence.
 
 **Answer:** Identify and isolate the gene of interest → isolate a suitable vector → cut insert and vector with a compatible restriction enzyme → separate and recover the desired fragment → ligate insert and vector → introduce recombinant DNA into a competent host → select and screen recombinants → multiply/express the inserted gene → recover and purify the product.
 
-### Q26 — Bioreactor
-**Practice · 2-mark style**
+### 15 - Role of using the same restriction enzyme
 
-**Question:** What is a bioreactor?
+**Practice · 3-mark style**
 
-**Answer:** A bioreactor is a vessel in which cells or microorganisms are grown under controlled conditions to produce a useful biological product on a large scale. Temperature, pH, nutrient supply, oxygen transfer and mixing are monitored or controlled.
+**Question:** Why are the insert DNA and vector commonly cut with the same restriction endonuclease?
 
-### Q27 — Stirred-tank bioreactor
+**Answer:** Cutting both with the same enzyme usually produces compatible ends with complementary overhangs. These ends can pair by base pairing, bringing the insert and vector together. DNA ligase then forms phosphodiester bonds to seal the backbone and create recombinant DNA.
+
+## 5 Marks
+
+### 1 - Stirred-tank bioreactor
+
 **Practice · 5-mark style**
 
 **Question:** Describe the main parts and functions of a stirred-tank bioreactor.
@@ -251,21 +291,8 @@ Agrobacterium-mediated transfer using a modified Ti plasmid is also used for pla
 - Sensors and control systems monitor variables such as pH, temperature and dissolved oxygen.
 Inlet and outlet ports permit controlled addition of medium and removal of culture or product.
 
-### Q28 — Downstream processing
-**Practice · 2-mark style**
+### 2 - Mechanism of recombinant DNA technology
 
-**Question:** Define downstream processing and state its purpose.
-
-**Answer:** Downstream processing includes the steps used after the biological product has been formed to separate it from cells or culture medium, recover it, purify it and formulate it. It produces a stable product of suitable purity and quality.
-
-### Q29 — Role of using the same restriction enzyme
-**Practice · 3-mark style**
-
-**Question:** Why are the insert DNA and vector commonly cut with the same restriction endonuclease?
-
-**Answer:** Cutting both with the same enzyme usually produces compatible ends with complementary overhangs. These ends can pair by base pairing, bringing the insert and vector together. DNA ligase then forms phosphodiester bonds to seal the backbone and create recombinant DNA.
-
-### Q30 — Mechanism of recombinant DNA technology
 **Practice · 5-mark style**
 
 **Question:** Describe the mechanism of recombinant DNA technology from isolation of DNA to recovery of the final product.
