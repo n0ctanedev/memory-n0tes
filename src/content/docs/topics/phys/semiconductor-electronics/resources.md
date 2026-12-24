@@ -1,7 +1,11 @@
 ---
 title: "Semiconductor Electronics — Resources"
 description: "Syllabus, textbook, question-bank, entrance-paper and revision-video records for Semiconductor Electronics."
-topic: phys---
+sidebar:
+  label: "Resources"
+  order: 9
+topic: phys
+---
 
 # Semiconductor Electronics — Resources
 
