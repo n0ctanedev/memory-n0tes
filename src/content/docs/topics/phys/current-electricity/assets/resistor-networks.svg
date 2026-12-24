@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Series and parallel resistor combinations</title>
 <desc id="desc">Three resistors in a single series path carry the same current. Three resistors on separate parallel branches share the same potential difference.</desc>
-<rect width="960" height="350" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M55 150H105M195 150H245M335 150H385M475 150H500V215H55V150"/>
   <path d="M600 80V260M870 80V260M600 110H665M755 110H870M600 170H665M755 170H870M600 230H665M755 230H870"/>
