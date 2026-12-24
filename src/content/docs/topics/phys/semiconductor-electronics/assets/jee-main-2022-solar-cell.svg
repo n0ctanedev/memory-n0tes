@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" role="img" aria-labelledby="title desc">
 <title id="title">Solar cell current-voltage characteristic</title>
 <desc id="desc">The solar cell output characteristic lies in the fourth quadrant using the passive sign convention: voltage is positive, current is negative. It joins the negative short-circuit current at zero voltage to zero current at the open-circuit voltage.</desc>
-<rect width="820" height="520" fill="var(--n0ct-base)"/>
+
 <defs><style>.axis{stroke:var(--n0ct-text-primary);stroke-width:3;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linecap:round}.guide{stroke:var(--n0ct-border);stroke-width:2;stroke-dasharray:7 6;fill:none}.t{font:18px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 21px system-ui,sans-serif;fill:var(--n0ct-text-primary)}</style><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker></defs>
-<text class="b" x="70" y="45">Solar-cell I–V characteristic</text>
+<text class="b" x="70" y="45" fill="var(--n0ct-text-primary)">Solar-cell I–V characteristic</text>
 <path class="axis" d="M80 245H760M365 70V450" marker-end="url(#a)"/>
-<text class="b" x="775" y="252">V</text><text class="b" x="379" y="70">I</text>
-<text class="t" x="385" y="268">0</text><text class="t" x="705" y="275">+V</text><text class="t" x="385" y="425">−I</text>
+<text class="b" x="775" y="252" fill="var(--n0ct-text-primary)">V</text><text class="b" x="379" y="70" fill="var(--n0ct-text-primary)">I</text>
+<text class="t" x="385" y="268" fill="var(--n0ct-text-primary)">0</text><text class="t" x="705" y="275" fill="var(--n0ct-text-primary)">+V</text><text class="t" x="385" y="425" fill="var(--n0ct-text-primary)">−I</text>
 <!-- Curve connects Isc (0,-Isc) to Voc (+Voc,0) in fourth quadrant. -->
 <path class="curve" d="M365 405C420 399 480 390 535 374C590 356 633 322 660 278C675 252 688 245 700 245"/>
 <circle cx="365" cy="405" r="6" fill="var(--n0ct-primary)"/><circle cx="700" cy="245" r="6" fill="var(--n0ct-primary)"/>
 <path class="guide" d="M365 405H80M700 245V245"/>
-<text class="t" x="92" y="390">Short-circuit current</text><text class="t" x="92" y="414">I = −I<tspan baseline-shift="sub" font-size="12">SC</tspan></text>
-<text class="t" x="630" y="215">Open-circuit</text><text class="t" x="630" y="237">voltage V<tspan baseline-shift="sub" font-size="12">OC</tspan></text>
-<text class="t" x="70" y="490">Source graph redrawn schematically from the cited JEE Main paper; not to scale.</text>
+<text class="t" x="92" y="390" fill="var(--n0ct-text-primary)">Short-circuit current</text><text class="t" x="92" y="414" fill="var(--n0ct-text-primary)">I = −I<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">SC</tspan></text>
+<text class="t" x="630" y="215" fill="var(--n0ct-text-primary)">Open-circuit</text><text class="t" x="630" y="237" fill="var(--n0ct-text-primary)">voltage V<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">OC</tspan></text>
+<text class="t" x="70" y="490" fill="var(--n0ct-text-primary)">Source graph redrawn schematically from the cited JEE Main paper; not to scale.</text>
 </svg>

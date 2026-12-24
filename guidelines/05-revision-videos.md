@@ -53,7 +53,7 @@ The Class XI Organic Foundations page remains an explicit exception and receives
 - Put the selector near the top of `index.mdx`, immediately after the H1 and before the chapter notes.
 - Use Starlight `Tabs` and `TabItem` from `@astrojs/starlight/components`, with a unique chapter-specific `syncKey`.
 - Use the exact required labels `Quick Revision` and `Chapter One-Shot`; optional slots use `Focused Revision` and `Extended Chapter One-Shot`.
-- Embed with `https://www.youtube-nocookie.com/embed/<video-id>`, a descriptive iframe title, responsive width and lazy loading.
+- Embed with `https://www.youtube-nocookie.com/embed/<video-id>`, a descriptive iframe title, responsive width and lazy loading. Every player MUST show the complete **16:9** frame at every content width: use `class="revision-video-embed"`, `width="100%"`, CSS `aspect-ratio: 16 / 9` and `height: auto`. Do not set a fixed `height="315"`, fixed pixel height, max-height or other rule that crops the thumbnail/player. Keep the iframe directly inside the tab's normal content flow; do not introduce a decorative frame that clips it.
 - Put one concise credit line below each player: `Channel · Educator · Published: date`. Use "not listed" when a field is unavailable. Do not place syllabus warnings, methodology notes, summaries or verification disclaimers under the player or after the tab group.
 - If a required slot has no eligible public Hindi candidate, leave it empty and record the actual search gap in `resources.md`. Do not fill it with an ineligible channel.
 

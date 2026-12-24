@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-labelledby="title desc">
 <title id="title">JEE Advanced 2024 Paper 2 Question 4: suspended current loop in a vertical magnetic field</title>
 <desc id="desc">A circular wire loop hangs below its horizontal support axis PQ by two tangential ends. The magnetic field B zero points upward, gravity acts downward at the loop centre, radius r is marked, and the current direction and rotation angle theta are indicated.</desc>
-<rect width="560" height="380" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M95 126H465"/>
   <path d="M95 126V330M465 126V330" stroke="var(--n0ct-border)" stroke-width="4"/>
@@ -11,15 +11,15 @@
   <path d="M181 126H280M280 126H379" stroke="var(--n0ct-accent)" stroke-width="4"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="19">
-  <text x="147" y="113">P</text><text x="400" y="113">Q</text>
-  <text x="293" y="113">Axis PQ</text>
-  <text x="304" y="219">O</text>
-  <text x="309" y="171">r</text>
-  <text x="336" y="294">m</text>
-  <text x="184" y="192">I</text>
-  <text x="80" y="172">B₀</text>
-  <text x="302" y="354">g</text>
-  <text x="210" y="300">θ</text>
+  <text x="147" y="113" fill="var(--n0ct-text-primary)">P</text><text x="400" y="113" fill="var(--n0ct-text-primary)">Q</text>
+  <text x="293" y="113" fill="var(--n0ct-text-primary)">Axis PQ</text>
+  <text x="304" y="219" fill="var(--n0ct-text-primary)">O</text>
+  <text x="309" y="171" fill="var(--n0ct-text-primary)">r</text>
+  <text x="336" y="294" fill="var(--n0ct-text-primary)">m</text>
+  <text x="184" y="192" fill="var(--n0ct-text-primary)">I</text>
+  <text x="80" y="172" fill="var(--n0ct-text-primary)">B₀</text>
+  <text x="302" y="354" fill="var(--n0ct-text-primary)">g</text>
+  <text x="210" y="300" fill="var(--n0ct-text-primary)">θ</text>
 </g>
 <g stroke="var(--n0ct-primary)" stroke-width="3" fill="none" stroke-linecap="round">
   <path d="M86 278V188m-9 12 9-12 9 12"/>
@@ -36,6 +36,6 @@
 </g>
 <circle cx="280" cy="225" r="4" fill="var(--n0ct-text-primary)"/>
 <g fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="14">
-  <text x="375" y="365">Schematic — not to scale</text>
+  <text x="375" y="365" fill="var(--n0ct-text-primary)">Schematic — not to scale</text>
 </g>
 </svg>

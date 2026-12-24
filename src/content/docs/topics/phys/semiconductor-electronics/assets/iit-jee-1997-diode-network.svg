@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" role="img" aria-labelledby="title desc">
 <title id="title">Historical IIT-JEE 1997 diode-resistor network</title>
 <desc id="desc">Three branches connect left and right rails. The upper branch has a diode directed left to right, with 50 ohm forward resistance, in series with 150 ohms. The middle branch has an oppositely directed diode with 50 ohm forward resistance in series with an external 50 ohm resistor. The lower branch contains a 6 volt battery, positive on the left, and a 100 ohm resistor. The asked current is through the 100 ohm resistor.</desc>
-<rect width="820" height="470" fill="var(--n0ct-base)"/>
+
 <defs><style>.w{stroke:var(--n0ct-text-primary);stroke-width:3.8;fill:none}.t{font:20px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.accent{font:600 20px system-ui,sans-serif;fill:var(--n0ct-primary)}</style></defs>
-<text class="b" x="55" y="44">Historical IIT-JEE 1997 · diode network</text>
+<text class="b" x="55" y="44" fill="var(--n0ct-text-primary)">Historical IIT-JEE 1997 · diode network</text>
 <path class="w" d="M100 95V350M720 95V350"/>
 <!-- D1 conducts left to right; diode forward resistance 50 ohms. -->
 <path class="w" d="M100 125H185"/>
 <path class="w" d="M185 100L185 150L220 125Z"/>
 <path class="w" d="M225 100V150M225 125H315"/>
 <path class="w" d="M315 125L335 105L355 145L375 105L395 145L415 125H720"/>
-<text class="t" x="142" y="87">D₁ →</text><text class="t" x="230" y="91">50 Ω (r<tspan baseline-shift="sub" font-size="12">f</tspan>)</text><text class="t" x="475" y="107">150 Ω</text>
+<text class="t" x="142" y="87" fill="var(--n0ct-text-primary)">D₁ →</text><text class="t" x="230" y="91" fill="var(--n0ct-text-primary)">50 Ω (r<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">f</tspan>)</text><text class="t" x="475" y="107" fill="var(--n0ct-text-primary)">150 Ω</text>
 <!-- D2 conducts right to left; diode forward resistance 50 ohms. -->
 <path class="w" d="M100 235H385"/>
 <path class="w" d="M385 210L385 260L350 235Z"/>
 <path class="w" d="M345 210V260M345 235H430"/>
 <path class="w" d="M430 235L450 215L470 255L490 215L510 255L530 235H720"/>
-<text class="t" x="142" y="199">← D₂</text><text class="t" x="245" y="199">50 Ω (r<tspan baseline-shift="sub" font-size="12">f</tspan>)</text><text class="t" x="570" y="215">50 Ω</text>
+<text class="t" x="142" y="199" fill="var(--n0ct-text-primary)">← D₂</text><text class="t" x="245" y="199" fill="var(--n0ct-text-primary)">50 Ω (r<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">f</tspan>)</text><text class="t" x="570" y="215" fill="var(--n0ct-text-primary)">50 Ω</text>
 <!-- Battery positive plate on left, in series with 100-ohm resistor. -->
 <path class="w" d="M100 345H205M205 315V375M225 327V363M225 345H390"/>
 <path class="w" d="M390 345L410 325L430 365L450 325L470 365L490 325L510 365L530 345H720"/>
-<text class="t" x="170" y="404">6 V</text><text class="t" x="555" y="327">100 Ω</text>
-<text class="accent" x="100" y="448">Find current through the 100 Ω resistor.</text>
+<text class="t" x="170" y="404" fill="var(--n0ct-text-primary)">6 V</text><text class="t" x="555" y="327" fill="var(--n0ct-text-primary)">100 Ω</text>
+<text class="accent" x="100" y="448" fill="var(--n0ct-text-primary)">Find current through the 100 Ω resistor.</text>
 </svg>

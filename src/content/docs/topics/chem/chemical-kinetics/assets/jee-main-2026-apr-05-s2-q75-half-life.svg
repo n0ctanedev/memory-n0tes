@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
   <title id="title">Half-life versus initial concentration for a zero-order reaction</title>
   <desc id="desc">A straight line through the origin plots half-life against initial concentration. It passes through 4.0 times ten to the minus three molar at 240 seconds and 1.5 times ten to the minus three molar at 90 seconds, consistent with the zero-order relation t half equals initial concentration divided by two k.</desc>
   <rect x="0" y="0" width="100%" height="100%" fill="var(--n0ct-base)"/>
-  <rect width="1000" height="620" fill="var(--n0ct-base)"/>
+  
   <text x="500" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="29" font-weight="700">Half-life against initial concentration</text>
-  <text x="500" y="82" text-anchor="middle" fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="18">Zero-order signature: t₁/₂ = [A]₀ / 2k</text>
+  <text x="500" y="82" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="18">Zero-order signature: t₁/₂ = [A]₀ / 2k</text>
   <g stroke="var(--n0ct-border)" stroke-width="1.5" stroke-dasharray="5 8">
     <path d="M145 500H845M145 410H845M145 320H845M145 230H845M145 140H845"/>
     <path d="M320 120V500M495 120V500M670 120V500M845 120V500"/>
@@ -12,16 +12,16 @@
   <path d="M145 120V500H855" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="3"/>
   <path d="M145 500L845 140" fill="none" stroke="var(--n0ct-primary)" stroke-width="6" stroke-linecap="round"/>
   <g fill="var(--n0ct-text-muted)" font-family="Arial,sans-serif" font-size="17">
-    <text x="125" y="506" text-anchor="end">0</text>
-    <text x="125" y="416" text-anchor="end">60</text>
-    <text x="125" y="326" text-anchor="end">120</text>
-    <text x="125" y="236" text-anchor="end">180</text>
-    <text x="125" y="146" text-anchor="end">240</text>
-    <text x="145" y="535" text-anchor="middle">0</text>
-    <text x="320" y="535" text-anchor="middle">1.0</text>
-    <text x="495" y="535" text-anchor="middle">2.0</text>
-    <text x="670" y="535" text-anchor="middle">3.0</text>
-    <text x="845" y="535" text-anchor="middle">4.0</text>
+    <text x="125" y="506" text-anchor="end" fill="var(--n0ct-text-primary)">0</text>
+    <text x="125" y="416" text-anchor="end" fill="var(--n0ct-text-primary)">60</text>
+    <text x="125" y="326" text-anchor="end" fill="var(--n0ct-text-primary)">120</text>
+    <text x="125" y="236" text-anchor="end" fill="var(--n0ct-text-primary)">180</text>
+    <text x="125" y="146" text-anchor="end" fill="var(--n0ct-text-primary)">240</text>
+    <text x="145" y="535" text-anchor="middle" fill="var(--n0ct-text-primary)">0</text>
+    <text x="320" y="535" text-anchor="middle" fill="var(--n0ct-text-primary)">1.0</text>
+    <text x="495" y="535" text-anchor="middle" fill="var(--n0ct-text-primary)">2.0</text>
+    <text x="670" y="535" text-anchor="middle" fill="var(--n0ct-text-primary)">3.0</text>
+    <text x="845" y="535" text-anchor="middle" fill="var(--n0ct-text-primary)">4.0</text>
   </g>
   <text x="500" y="585" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="20">Initial concentration, [A]₀ (10⁻³ mol L⁻¹)</text>
   <text x="45" y="310" text-anchor="middle" transform="rotate(-90 45 310)" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="20">Half-life, t₁/₂ (s)</text>
@@ -34,7 +34,7 @@
   <path d="M407.5 381.5L485 345" stroke="var(--n0ct-secondary)" stroke-width="2.5" fill="none"/>
   <rect x="480" y="305" width="235" height="55" rx="10" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="2"/>
   <text x="598" y="328" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="16" font-weight="700">[A]₀ = 1.5 × 10⁻³ M</text>
-  <text x="598" y="348" text-anchor="middle" fill="var(--n0ct-secondary)" font-family="Arial,sans-serif" font-size="17" font-weight="700">x = 90 s</text>
+  <text x="598" y="348" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="17" font-weight="700">x = 90 s</text>
 
   <circle cx="845" cy="140" r="9" fill="var(--n0ct-primary)" stroke="var(--n0ct-base)" stroke-width="3"/>
   <path d="M845 140L780 112" stroke="var(--n0ct-primary)" stroke-width="2.5" fill="none"/>

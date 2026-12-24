@@ -25,9 +25,10 @@ async function walk(directory) {
       const extension = extname(entry.name).toLowerCase();
       if (extension === ".svg") svgAssets.push(file);
       if ([".md", ".mdx"].includes(extension)) pages.push(file);
-      if ([".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".bmp", ".tif", ".tiff"].includes(extension)) {
-        errors.push(relative(topicsRoot, file) + ": chapter illustrations must be SVG, not raster images");
-      }
+      // Raster chapter assets are permitted for faithful, sourced complex figures
+      // (especially anatomy / source-specific plates). The representation and
+      // provenance rules live in GUIDELINES.md and guidelines/03-notes-and-reference-pages.md.
+      // Only authored theme-adaptive diagrams are required to be inline ThemeSvg.
     }
   }
 }
@@ -68,7 +69,7 @@ for (const page of pages) {
     const componentImport = /import\s+ThemeSvg\s+from\s+["'][^"']*ThemeSvg\.astro["']\s*;/.test(codeFree);
     if (!componentImport) report(page, "imports a chapter SVG without importing ThemeSvg.astro");
 
-    const rendered = new RegExp("<ThemeSvg\\s+svg=\\{" + escapeRegExp(alias) + "\\}\\s*\\/>").test(codeFree);
+    const rendered = new RegExp("<ThemeSvg\\b(?=[^>]*\\bsvg=\\{" + escapeRegExp(alias) + "\\})[^>]*/>").test(codeFree);
     if (!rendered) report(page, alias + " is not rendered through <ThemeSvg svg={...} />");
   }
 
@@ -125,6 +126,40 @@ for (const asset of svgAssets) {
   }
 
   if (!svg.includes("var(--n0ct-")) report(asset, "does not use N0ct theme palette variables");
+
+  const svgRoot = svg.match(/<svg\b[^>]*>/i)?.[0] ?? "";
+  const rootStyle = (svgRoot.match(/\bstyle\s*=\s*(["'])([\s\S]*?)\1/i) ?? [])[2] ?? "";
+  if (/--n0ct-[\w-]+\s*:/i.test(rootStyle)) {
+    report(asset, "root style overrides the active N0ct theme palette; use inherited theme tokens instead");
+  }
+
+  const viewBox = (svgRoot.match(/\bviewBox\s*=\s*["']([^"']+)["']/i) ?? [])[1];
+  if (viewBox) {
+    const [, , viewWidth, viewHeight] = viewBox.trim().split(/[ ,]+/).map(Number);
+    for (const rectMatch of svg.matchAll(/<rect\b[^>]*\/?>/gi)) {
+      const rect = rectMatch[0];
+      const attr = (name) => (rect.match(new RegExp("\\b" + name + "=[\"']([^\"']+)[\"']", "i")) ?? [])[1];
+      const x = Number(attr("x") ?? 0);
+      const y = Number(attr("y") ?? 0);
+      const width = Number(attr("width"));
+      const height = Number(attr("height"));
+      const fill = (attr("fill") ?? "").trim();
+      const coversCanvas = x === 0 && y === 0 && width === viewWidth && height === viewHeight;
+      const opaqueCanvas = /^(?:var\(--n0ct-(?:base|surface|background)\)|#(?:fff|ffffff)|white)$/i.test(fill);
+      if (coversCanvas && opaqueCanvas) {
+        report(asset, "contains a full-canvas background rectangle; themed SVGs must remain transparent");
+      }
+    }
+  }
+
+  for (const textMatch of svg.matchAll(/<(?:text|tspan)\b([^>]*)>/gi)) {
+    const attrs = textMatch[1];
+    const fill = (attrs.match(/\bfill\s*=\s*["']([^"']+)["']/i) ?? [])[1];
+    if (!["var(--n0ct-text-primary)", "var(--n0ct-text-muted)"].includes(fill)) {
+      report(asset, "text/tspan must use a theme-aware text token (text-primary or text-muted)");
+      break;
+    }
+  }
 
   if (!referencedSvgs.has(asset)) {
     report(asset, "orphaned SVG asset; no MD/MDX page imports it");

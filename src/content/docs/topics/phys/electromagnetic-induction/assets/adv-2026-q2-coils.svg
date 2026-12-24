@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-labelledby="title desc">
 <title id="title">JEE Advanced 2026 Paper 1 Q2: coupled coaxial solenoids</title>
 <desc id="desc">A long outer solenoid of length d and turn density N surrounds a shorter coaxial inner solenoid of length d over two, half the cross-sectional area and twice the turn density. The inner coil is short-circuited. The outer coil forms an LC circuit with capacitor C.</desc>
-<rect width="920" height="520" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- Outer solenoid: long cylinder, N turns per unit length. -->
   <path d="M150 90 C105 95 105 420 150 430 M565 90 C610 95 610 420 565 430" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
@@ -30,13 +30,13 @@
   <path d="M215 185 V335 M205 185 H225 M205 335 H225" stroke="var(--n0ct-secondary)" stroke-width="2"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="21">
-  <text x="45" y="75" fill="var(--n0ct-primary)">d</text>
-  <text x="185" y="265" fill="var(--n0ct-secondary)">d/2</text>
-  <text x="295" y="70" fill="var(--n0ct-primary)">Outer: N turns per unit length, area S</text>
-  <text x="295" y="165" fill="var(--n0ct-secondary)">Inner: 2N turns per unit length, area S/2</text>
-  <text x="685" y="155">C</text>
-  <text x="760" y="420">AC source</text>
-  <text x="320" y="475" text-anchor="middle">Inner coil is short-circuited by its own insulated wire.</text>
-  <text x="320" y="500" text-anchor="middle">Outer coil is connected in series with capacitor C.</text>
+  <text x="45" y="75" fill="var(--n0ct-text-primary)">d</text>
+  <text x="185" y="265" fill="var(--n0ct-text-primary)">d/2</text>
+  <text x="295" y="70" fill="var(--n0ct-text-primary)">Outer: N turns per unit length, area S</text>
+  <text x="295" y="165" fill="var(--n0ct-text-primary)">Inner: 2N turns per unit length, area S/2</text>
+  <text x="685" y="155" fill="var(--n0ct-text-primary)">C</text>
+  <text x="760" y="420" fill="var(--n0ct-text-primary)">AC source</text>
+  <text x="320" y="475" text-anchor="middle" fill="var(--n0ct-text-primary)">Inner coil is short-circuited by its own insulated wire.</text>
+  <text x="320" y="500" text-anchor="middle" fill="var(--n0ct-text-primary)">Outer coil is connected in series with capacitor C.</text>
 </g>
 </svg>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
 <title id="title">Binding energy per nucleon versus mass number</title>
 <desc id="desc">A curve rises sharply for light nuclei, reaches a broad maximum near iron and nickel around mass number 56, and decreases slowly for heavy nuclei. Arrows identify fusion on the light-nucleus side and fission on the heavy-nucleus side as routes towards greater binding energy per nucleon.</desc>
-<rect width="900" height="430" fill="var(--n0ct-base)"/>
+
 <defs>
   <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary)"/></marker>
   <style>
@@ -18,17 +18,17 @@
 <path d="M110 335C160 295 194 220 250 166S350 85 430 78S520 75 585 84S715 107 835 138" class="curve"/>
 <path d="M430 78V335" class="grid"/>
 <circle cx="430" cy="78" r="7" fill="var(--n0ct-secondary)"/>
-<text x="455" y="62" class="label">Fe / Ni region</text>
-<text x="455" y="91" class="note">broad maximum</text>
-<text x="85" y="65" class="label" transform="rotate(-90 85 65)">Binding energy per nucleon</text>
-<text x="470" y="395" class="label" text-anchor="middle">Mass number A</text>
-<text x="115" y="365" class="note">Light nuclei</text>
-<text x="770" y="365" class="note">Heavy nuclei</text>
+<text x="455" y="62" class="label" fill="var(--n0ct-text-primary)">Fe / Ni region</text>
+<text x="455" y="91" class="note" fill="var(--n0ct-text-muted)">broad maximum</text>
+<text x="85" y="65" class="label" transform="rotate(-90 85 65)" fill="var(--n0ct-text-primary)">Binding energy per nucleon</text>
+<text x="470" y="395" class="label" text-anchor="middle" fill="var(--n0ct-text-primary)">Mass number A</text>
+<text x="115" y="365" class="note" fill="var(--n0ct-text-muted)">Light nuclei</text>
+<text x="770" y="365" class="note" fill="var(--n0ct-text-muted)">Heavy nuclei</text>
 <path d="M245 250Q300 165 365 112" class="arrow"/>
-<text x="190" y="285" class="label">Fusion</text>
-<text x="190" y="306" class="note">towards peak</text>
+<text x="190" y="285" class="label" fill="var(--n0ct-text-primary)">Fusion</text>
+<text x="190" y="306" class="note" fill="var(--n0ct-text-muted)">towards peak</text>
 <path d="M730 165Q660 110 585 90" class="arrow"/>
-<text x="735" y="205" class="label">Fission</text>
-<text x="735" y="226" class="note">towards peak</text>
-<text x="470" y="420" class="note" text-anchor="middle">Schematic trend only; no individual nuclide data points are implied.</text>
+<text x="735" y="205" class="label" fill="var(--n0ct-text-primary)">Fission</text>
+<text x="735" y="226" class="note" fill="var(--n0ct-text-muted)">towards peak</text>
+<text x="470" y="420" class="note" text-anchor="middle" fill="var(--n0ct-text-muted)">Schematic trend only; no individual nuclide data points are implied.</text>
 </svg>

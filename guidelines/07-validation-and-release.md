@@ -85,12 +85,13 @@ These channels are separate from chapter navigation and are **opt-in only**.
 - Keep `pwa.notifications.blog` connected to the Blog RSS feed. Blog posts and general project news belong in the Blog channel, not the chapter-announcement list.
 - A banner announcement is public site content. A push notification is opt-in and requires browser notification permission, a Web Push subscription and the user's enabled channel preference. Never claim every site visitor receives a push.
 
-## Scientific image backgrounds — mandatory
+## Scientific diagram rendering — mandatory
 
-- Every static scientific image must render on a solid white #FFFFFF background, including SVG, PNG, JPEG, WebP, GIF and externally hosted images.
-- Prefer source images with a white background. For transparent diagrams, add a white canvas to the SVG/raster export or a white wrapper around the image. Never expose the site's dark or theme-dependent surface through a scientific figure.
-- Authored SVGs must use a white background shape and dark, readable text/labels; theme palette variables must not turn the image background dark. Preserve source content, labels, axes, orientation and geometry.
-- Audit each existing static figure during a science refactor and replace or update any image without an explicit white display background.
+- A custom themed `ThemeSvg` MUST have a transparent canvas: no white/background rectangle, no fixed root background style and no opaque wrapper added solely to create a white canvas.
+- Use active N0ctane `--n0ct-*` tokens for fills, strokes, axes, arrows and annotations. Text must use `--n0ct-text-primary` / `--n0ct-text-muted` or the documented semantic equivalents, never fixed black/white; verify dark text in light mode and light text in dark mode, with sufficient contrast.
+- Apply the complexity decision consistently across all subjects: simple, verifiable STEM graphs/schematics may be custom ThemeSvg; complex anatomy, biological processes, dense source-specific diagrams or any figure that cannot be reproduced accurately must use a faithful NCERT/official/scientific/traceable educational source image. Do not improvise anatomy.
+- Sourced static figures retain their original appearance and background where required. White backgrounds are valid for source scans/photos; do not apply the transparent-canvas rule to sourced images.
+- Every figure must preserve its scientific details, attribution/provenance, accessible title/description or alt text, aspect ratio and responsive screen-fit.
 
 ## YouTube availability — mandatory
 

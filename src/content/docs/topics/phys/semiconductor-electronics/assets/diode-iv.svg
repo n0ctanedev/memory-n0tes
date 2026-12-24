@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
 <title id="title">Conventional diode current-voltage characteristic</title>
 <desc id="desc">Voltage is on the horizontal axis and current on the vertical axis. Forward bias is in the first quadrant: after the knee voltage, positive current rises steeply. Reverse bias is in the third quadrant: a small negative reverse-saturation current stays nearly constant until reverse breakdown, where current becomes sharply more negative. The curve is schematic and not to scale.</desc>
-<rect width="960" height="600" fill="var(--n0ct-base)"/>
+
 <defs>
  <style>
  .axis{stroke:var(--n0ct-text-primary);stroke-width:3.2;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
@@ -11,27 +11,27 @@
  </style>
  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker>
 </defs>
-<text class="label" x="70" y="52">p–n junction diode: V–I characteristic</text>
+<text class="label" x="70" y="52" fill="var(--n0ct-text-primary)">p–n junction diode: V–I characteristic</text>
 <!-- Axes. Origin (455,300); positive V right, positive I up. -->
 <path class="axis" d="M70 300H890M455 535V72" marker-end="url(#arrow)"/>
 <path class="axis" d="M455 300H55"/>
-<text class="label" x="908" y="307">V</text><text class="label" x="469" y="65">I</text>
-<text class="body" x="475" y="326">0</text>
-<text class="body" x="812" y="330">+V</text><text class="body" x="90" y="330">−V</text>
-<text class="body" x="477" y="112">+I</text><text class="body" x="477" y="505">−I</text>
+<text class="label" x="908" y="307" fill="var(--n0ct-text-primary)">V</text><text class="label" x="469" y="65" fill="var(--n0ct-text-primary)">I</text>
+<text class="body" x="475" y="326" fill="var(--n0ct-text-primary)">0</text>
+<text class="body" x="812" y="330" fill="var(--n0ct-text-primary)">+V</text><text class="body" x="90" y="330" fill="var(--n0ct-text-primary)">−V</text>
+<text class="body" x="477" y="112" fill="var(--n0ct-text-primary)">+I</text><text class="body" x="477" y="505" fill="var(--n0ct-text-primary)">−I</text>
 <!-- Third quadrant: reverse saturation current then breakdown. -->
 <path class="curve" d="M455 300C395 300 325 301 260 303C217 304 191 306 172 309C158 312 151 326 145 348C136 381 127 427 112 476"/>
 <path class="guide" d="M270 303H455"/>
-<text class="blue" x="98" y="250">Reverse bias</text>
-<text class="body" x="225" y="355">Small reverse</text><text class="body" x="225" y="378">saturation current</text>
+<text class="blue" x="98" y="250" fill="var(--n0ct-text-primary)">Reverse bias</text>
+<text class="body" x="225" y="355" fill="var(--n0ct-text-primary)">Small reverse</text><text class="body" x="225" y="378" fill="var(--n0ct-text-primary)">saturation current</text>
 <path class="guide" d="M164 390L125 435"/>
-<text class="red" x="72" y="450">Breakdown</text><text class="body" x="72" y="474">at −V<tspan baseline-shift="sub" font-size="12">BR</tspan></text>
+<text class="red" x="72" y="450" fill="var(--n0ct-text-primary)">Breakdown</text><text class="body" x="72" y="474" fill="var(--n0ct-text-primary)">at −V<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">BR</tspan></text>
 <!-- First quadrant: forward knee and rapid rise. -->
 <path class="curve" d="M455 300C520 300 563 299 592 294C613 289 625 273 634 248C646 212 654 167 675 126C693 91 721 77 766 70"/>
 <path class="guide" d="M608 300V270H641"/>
-<text class="blue" x="682" y="270">Forward bias</text>
-<text class="body" x="607" y="344">Knee region</text>
+<text class="blue" x="682" y="270" fill="var(--n0ct-text-primary)">Forward bias</text>
+<text class="body" x="607" y="344" fill="var(--n0ct-text-primary)">Knee region</text>
 <path class="guide" d="M655 245L699 208"/>
-<text class="body" x="704" y="205">Rapid rise in</text><text class="body" x="704" y="228">forward current</text>
-<text class="body" x="70" y="570">Schematic only — not to scale. Forward: (+V, +I). Reverse: (−V, −I).</text>
+<text class="body" x="704" y="205" fill="var(--n0ct-text-primary)">Rapid rise in</text><text class="body" x="704" y="228" fill="var(--n0ct-text-primary)">forward current</text>
+<text class="body" x="70" y="570" fill="var(--n0ct-text-primary)">Schematic only — not to scale. Forward: (+V, +I). Reverse: (−V, −I).</text>
 </svg>

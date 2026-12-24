@@ -1,10 +1,10 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
 <title id="title">NEET 2023 Code F3 Question 44: semicircular conductor</title>
 <desc id="desc">A semicircular arc joins two horizontal semi-infinite leads that both extend left. Current flows right along the upper lead, down around the right-hand semicircle, and left along the lower lead. P is the centre and R the radius.</desc>
-<rect width="560" height="320" fill="var(--n0ct-base)"/>
+
 <path d="M35 60H280 A100 100 0 0 1 280 260 H35" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
 <g stroke="var(--n0ct-accent)" stroke-width="2.5" fill="none"><path d="M105 60h65m-9-7 9 7-9 7"/><path d="M420 155v55m-7-9 7 9 7-9"/><path d="M200 260h-65m9-7-9 7 9 7"/></g>
 <circle cx="280" cy="160" r="4" fill="var(--n0ct-text-primary)"/>
 <path d="M280 160H380" stroke="var(--n0ct-text-primary)" stroke-width="1.5" stroke-dasharray="5 4"/>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="18"><text x="290" y="150">P</text><text x="330" y="148">R</text><text x="260" y="45">A</text><text x="260" y="288">B</text><text x="50" y="42">I →</text><text x="50" y="294">← I</text></g>
+<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="18"><text x="290" y="150" fill="var(--n0ct-text-primary)">P</text><text x="330" y="148" fill="var(--n0ct-text-primary)">R</text><text x="260" y="45" fill="var(--n0ct-text-primary)">A</text><text x="260" y="288" fill="var(--n0ct-text-primary)">B</text><text x="50" y="42" fill="var(--n0ct-text-primary)">I →</text><text x="50" y="294" fill="var(--n0ct-text-primary)">← I</text></g>
 </svg>

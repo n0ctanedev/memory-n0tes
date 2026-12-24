@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" role="img" aria-labelledby="t d">
 <title id="t">Magnetic flux through a tilted surface</title><desc id="d">A rectangular loop with a surface normal, a magnetic field vector making angle theta with the normal, and the loop area vector.</desc>
-<rect width="820" height="390" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linejoin="round">
 <path d="M180 245 L500 245 L650 130 L330 130 Z" fill="var(--n0ct-highlight)"/>
 <path d="M180 245 L330 130 L330 48 L180 163 Z" stroke="var(--n0ct-border)" stroke-dasharray="8 7"/>
@@ -12,7 +12,7 @@
 <path d="M415 96 A88 88 0 0 1 490 111" stroke="var(--n0ct-accent)" stroke-width="3"/>
 </g>
 <g font-family="Arial,sans-serif" fill="var(--n0ct-text-primary)" font-size="22">
-<text x="425" y="36" fill="var(--n0ct-primary)">n̂, A⃗</text><text x="690" y="48" fill="var(--n0ct-secondary)">B⃗</text>
-<text x="483" y="100" fill="var(--n0ct-accent)">θ</text><text x="280" y="285">Area A</text>
-<text x="410" y="345" text-anchor="middle">θ is measured between B⃗ and the surface normal, not the plane.</text>
+<text x="425" y="36" fill="var(--n0ct-text-primary)">n̂, A⃗</text><text x="690" y="48" fill="var(--n0ct-text-primary)">B⃗</text>
+<text x="483" y="100" fill="var(--n0ct-text-primary)">θ</text><text x="280" y="285" fill="var(--n0ct-text-primary)">Area A</text>
+<text x="410" y="345" text-anchor="middle" fill="var(--n0ct-text-primary)">θ is measured between B⃗ and the surface normal, not the plane.</text>
 </g></svg>

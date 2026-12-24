@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
 <title id="title">JEE Main 2021 forward diode graph for dynamic resistance</title>
 <desc id="desc">Forward diode current versus voltage graph. At 0.65 volts the current is about 1 milliampere; at 0.70 volts it is about 3 milliamperes; at 0.75 volts it is about 5 milliamperes. The slope around 3 milliamperes gives dynamic resistance approximately 25 ohms.</desc>
-<rect width="760" height="480" fill="var(--n0ct-base)"/>
+
 <defs><style>.axis{stroke:var(--n0ct-text-primary);stroke-width:3;fill:none}.curve{stroke:var(--n0ct-primary);stroke-width:4;fill:none}.guide{stroke:var(--n0ct-border);stroke-width:2;stroke-dasharray:6 6;fill:none}.t{font:18px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 21px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.pt{fill:var(--n0ct-primary);stroke:var(--n0ct-base);stroke-width:2}</style><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-text-primary)"/></marker></defs>
-<text class="b" x="60" y="42">Forward-biased diode characteristic</text>
+<text class="b" x="60" y="42" fill="var(--n0ct-text-primary)">Forward-biased diode characteristic</text>
 <path class="axis" d="M90 390H680M90 390V70" marker-end="url(#a)"/>
-<text class="b" x="690" y="398">V<tspan baseline-shift="sub" font-size="13">D</tspan> (V)</text><text class="b" x="30" y="76">I<tspan baseline-shift="sub" font-size="13">D</tspan> (mA)</text>
+<text class="b" x="690" y="398" fill="var(--n0ct-text-primary)">V<tspan baseline-shift="sub" font-size="13" fill="var(--n0ct-text-primary)">D</tspan> (V)</text><text class="b" x="30" y="76" fill="var(--n0ct-text-primary)">I<tspan baseline-shift="sub" font-size="13" fill="var(--n0ct-text-primary)">D</tspan> (mA)</text>
 <path class="curve" d="M90 389C170 385 240 379 300 358C346 339 376 305 414 254C450 199 480 143 520 93"/>
 <path class="guide" d="M260 350V390M390 310V390M520 270V390M90 350H260M90 310H390M90 270H520"/>
 <circle class="pt" cx="260" cy="350" r="6"/><circle class="pt" cx="390" cy="310" r="6"/><circle class="pt" cx="520" cy="270" r="6"/>
-<text class="t" x="65" y="356">1</text><text class="t" x="65" y="316">3</text><text class="t" x="65" y="276">5</text>
-<text class="t" x="236" y="420">0.65</text><text class="t" x="366" y="420">0.70</text><text class="t" x="496" y="420">0.75</text>
-<text class="t" x="75" y="452">Source values redrawn; schematic curve between marked data points.</text>
+<text class="t" x="65" y="356" fill="var(--n0ct-text-primary)">1</text><text class="t" x="65" y="316" fill="var(--n0ct-text-primary)">3</text><text class="t" x="65" y="276" fill="var(--n0ct-text-primary)">5</text>
+<text class="t" x="236" y="420" fill="var(--n0ct-text-primary)">0.65</text><text class="t" x="366" y="420" fill="var(--n0ct-text-primary)">0.70</text><text class="t" x="496" y="420" fill="var(--n0ct-text-primary)">0.75</text>
+<text class="t" x="75" y="452" fill="var(--n0ct-text-primary)">Source values redrawn; schematic curve between marked data points.</text>
 </svg>

@@ -1,6 +1,6 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
 <title id="title">Moving-coil galvanometer schematic</title><desc id="desc">A rectangular coil between concave pole pieces around a soft iron core is suspended by a spring and connected to a pointer scale.</desc>
-<rect width="720" height="360" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M90 95Q65 175 90 255h70V95z" fill="var(--n0ct-highlight)"/><path d="M410 95Q435 175 410 255h-70V95z" fill="var(--n0ct-highlight)"/>
 <rect x="210" y="130" width="150" height="95" rx="6" fill="var(--n0ct-warning)" stroke="var(--n0ct-warning)" stroke-width="5"/>
@@ -13,5 +13,5 @@
 <path d="M210 130L160 95m150 130l50 35" stroke="var(--n0ct-danger)"/>
 </g>
 <g font-family="Arial,sans-serif" fill="var(--n0ct-text-primary)" font-size="18">
-<text x="22" y="75">N pole</text><text x="410" y="75">S pole</text><text x="220" y="185">Moving coil</text><text x="305" y="112">Soft-iron core</text><text x="395" y="295">Restoring spring</text><text x="520" y="95">Pointer</text><text x="525" y="130">Scale</text><text x="22" y="340" font-size="14">Simplified schematic; radial field keeps magnetic torque proportional to current.</text>
+<text x="22" y="75" fill="var(--n0ct-text-primary)">N pole</text><text x="410" y="75" fill="var(--n0ct-text-primary)">S pole</text><text x="220" y="185" fill="var(--n0ct-text-primary)">Moving coil</text><text x="305" y="112" fill="var(--n0ct-text-primary)">Soft-iron core</text><text x="395" y="295" fill="var(--n0ct-text-primary)">Restoring spring</text><text x="520" y="95" fill="var(--n0ct-text-primary)">Pointer</text><text x="525" y="130" fill="var(--n0ct-text-primary)">Scale</text><text x="22" y="340" font-size="14" fill="var(--n0ct-text-primary)">Simplified schematic; radial field keeps magnetic torque proportional to current.</text>
 </g></svg>

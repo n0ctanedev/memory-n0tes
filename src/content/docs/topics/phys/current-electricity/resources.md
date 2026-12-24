@@ -9,7 +9,7 @@ topic: phys
 
 # Current Electricity — Resources
 
-**Research audit date:** 21 December 2026. Sources below are separated by authority and use. An official syllabus defines scope; a question bank or third-party paper archive is not automatically an authenticated annual examination paper.
+**Research audit date:** 24 December 2026. Sources below are separated by authority and use. An official syllabus defines scope; a question bank or third-party paper archive is not automatically an authenticated annual examination paper.
 
 ## Syllabus and examination scope
 
@@ -58,14 +58,16 @@ The JEE Main bank contains **20 third-party paper records**. Tier counts: **0 of
 
 The NEET bank contains **20 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 20 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Fourteen selected records belong to papers for which Turron says it displays the NTA final key; six selected records (NEET 2024 × 3, NEET 2019 Odisha × 1, NEET 2020 × 1 and NEET 2018 × 1) are independently solved because the archive says it does not have the official key. These key-status statements are attributed to Turron and do not make a third-party transcript an independently verified official-paper record.
 
-## JEE Advanced 2026 paper audit
+## JEE Advanced paper audit
 
-The chapter is within the latest published JEE Advanced 2026 syllabus, but the current project bank remains **unpublished**. This focused audit verified two directly relevant questions in the official JEE Advanced 2026 Paper 2:
+The chapter is within the latest published JEE Advanced 2026 syllabus. The [Current Electricity — JEE Advanced question bank](/topics/phys/current-electricity/jee-advanced/) now contains **four distinct official-paper-verified stems**:
 
-- **Paper 2, Q1 — drift velocity:** a conductor's length, cross-sectional area, emf, internal resistance, density, atomic mass and conductivity are supplied; the required response is the electron drift speed. [Official question paper, Paper 2, printed p.1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10).
-- **Paper 2, Q13 — galvanometer half-deflection:** a circuit with a galvanometer, shunt resistance and key is supplied; the required response is the series-resistor current. [Official question paper, Paper 2, printed p.7](https://jeeadv.ac.in/documents/p2_english.pdf#page=16). [Official final answer key, Paper 2 Q13](https://jeeadv.ac.in/documents/p2_solutions_final.pdf#page=17) gives the accepted range 694–695 mA.
+- **2020 · Paper 2 · Q14 — temperature-dependent Wheatstone bridge:** the balanced bridge's lower-left arm is heated; the voltage between the two bridge midpoints is required. [Official English paper, printed p.8](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=8). The bank independently derives $V_S-V_T\approx0.27\,\mathrm V$.
+- **2021 · Paper 2 · Q17 — meter bridge and internal resistance:** a null point at $72\,\mathrm{cm}$ is used to determine the cell's internal resistance. [Official English paper, printed p.9](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=9). The bank independently derives $r_1=3\,\Omega$.
+- **2022 · Paper 1 · Q10 — eight-resistor network:** two ideal sources and eight $1\,\Omega$ resistors form a network; all four listed current-magnitude statements are verified by Kirchhoff's laws. [Official English paper, printed p.5](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=14).
+- **2026 · Paper 2 · Q1 — drift velocity:** the bank independently derives $0.208\,\mathrm{mm\,s^{-1}}$; option C is checked against the [official final answer key](https://jeeadv.ac.in/documents/p2_solutions_final.pdf). [Official question paper, printed p.1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10).
 
-Other third-party and publisher records were located, including historical current-electricity questions and Career Point's Level-4 transcription set. They have **not** all been checked against original official papers and their complete solutions; they are not being promoted into an Advanced bank or used to pad the 20-question target. The Advanced page remains a documented source-research gap until the question stems, response formats, diagrams and answer keys can be cross-checked to the chapter standard.
+The bank intentionally has four questions rather than padding its count with third-party records or out-of-chapter questions. The 2026 Paper 2 Q13 galvanometer half-deflection problem is **not** assigned to this chapter: the official syllabus lists the moving-coil galvanometer under the current-loop / current-magnetism block, so that item belongs with Moving Charges and Magnetism.
 
 ## Revision video record
 
@@ -81,6 +83,6 @@ Both selected videos are from the official Next Toppers - 12th Science channel. 
 - **Metre bridge:** included only in the final JEE Main / NEET extension and in the entrance-specific bank. It is not presented as CHSE P3 core theory.
 - **Potentiometer:** excluded from this chapter's current CHSE and mapped JEE Main/NEET banks; it is not listed in the checked current theory scope.
 - **Colour code of resistors:** excluded from notes and practice because it is not a named topic in the checked CHSE P3 / current entrance Unit 12 scope.
-- **JEE Advanced:** included in the latest published 2026 syllabus reference; no 2027 scope is claimed. Two official Paper 2 questions are recorded above, but the chapter's Advanced bank is not yet published because a full question/answer-source audit has not been completed.
+- **JEE Advanced:** the four-question official-paper-verified bank is linked above. Its scope follows the latest published 2026 syllabus; do not read it as confirmed 2027 coverage.
 - **NEET UG 2027:** no 2027 mapping is claimed while the latest official syllabus available for this audit is NEET UG 2026.
 - **CHSE marks:** only the official combined P1–P3 allocation of 16 marks is reported. No chapter-wise Current Electricity weightage is invented.

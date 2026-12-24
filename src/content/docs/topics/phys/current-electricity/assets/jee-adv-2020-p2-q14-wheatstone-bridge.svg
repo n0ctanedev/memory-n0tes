@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">JEE Advanced 2020 Paper 2 Q14 — Wheatstone bridge</title>
+  <desc id="desc">A Wheatstone bridge has R1 equal to 60 ohms and R2 equal to 100 ohms in the upper-left and upper-right arms. R3 equal to 300 ohms and R4 equal to 500 ohms are in the lower-left and lower-right arms. The 50-volt ideal cell is connected between the top midpoint P and bottom midpoint Q, with its positive terminal at P. A voltmeter measures the potential difference between left midpoint S and right midpoint T.</desc>
+
+  <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bridge outline and arm wires. -->
+    <path d="M110 180 V300 M610 180 V300"/>
+    <path d="M110 180 H165 M320 180 H400 M555 180 H610"/>
+    <path d="M110 300 H165 M320 300 H400 M555 300 H610"/>
+    <!-- Supply cell between P and Q: long plate at the top is positive. -->
+    <path d="M360 180 V226 M360 266 V300"/>
+    <path d="M333 226 H387" stroke-width="4"/>
+    <path d="M344 266 H376" stroke-width="2.5"/>
+    <!-- Voltmeter across S and T. -->
+    <path d="M110 180 V72 H342 M378 72 H610 V180"/>
+    <circle cx="360" cy="72" r="18"/>
+  </g>
+
+  <g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M165 180 L177 167 L189 193 L201 167 L213 193 L225 167 L237 193 L249 167 L261 193 L273 167 L285 193 L297 167 L309 193 L320 180"/>
+    <path d="M400 180 L412 167 L424 193 L436 167 L448 193 L460 167 L472 193 L484 167 L496 193 L508 167 L520 193 L532 167 L544 193 L555 180"/>
+    <path d="M165 300 L177 287 L189 313 L201 287 L213 313 L225 287 L237 313 L249 287 L261 313 L273 287 L285 313 L297 287 L309 313 L320 300"/>
+    <path d="M400 300 L412 287 L424 313 L436 287 L448 313 L460 287 L472 313 L484 287 L496 313 L508 287 L520 313 L532 287 L544 313 L555 300"/>
+  </g>
+
+  <g fill="var(--n0ct-text-primary)" font-family="system-ui, sans-serif" font-size="17" font-weight="600">
+    <text fill="var(--n0ct-text-primary)" x="240" y="145" text-anchor="middle">R₁ = 60 Ω</text>
+    <text fill="var(--n0ct-text-primary)" x="480" y="145" text-anchor="middle">R₂ = 100 Ω</text>
+    <text fill="var(--n0ct-text-primary)" x="240" y="345" text-anchor="middle">R₃ = 300 Ω</text>
+    <text fill="var(--n0ct-text-primary)" x="480" y="345" text-anchor="middle">R₄ = 500 Ω</text>
+    <text fill="var(--n0ct-text-primary)" x="360" y="210" text-anchor="middle" font-size="15">+</text>
+    <text fill="var(--n0ct-text-primary)" x="360" y="289" text-anchor="middle" font-size="15">−</text>
+    <text fill="var(--n0ct-text-primary)" x="395" y="250" font-size="16">50 V</text>
+    <text fill="var(--n0ct-text-primary)" x="360" y="78" text-anchor="middle">V</text>
+    <text fill="var(--n0ct-text-primary)" x="360" y="160" text-anchor="middle" font-size="16">P</text>
+    <text fill="var(--n0ct-text-primary)" x="360" y="325" text-anchor="middle" font-size="16">Q</text>
+    <text fill="var(--n0ct-text-primary)" x="92" y="190" text-anchor="end">S</text>
+    <text fill="var(--n0ct-text-primary)" x="628" y="190">T</text>
+  </g>
+
+  <g fill="var(--n0ct-text-primary)">
+    <circle cx="110" cy="180" r="4"/>
+    <circle cx="360" cy="180" r="4"/>
+    <circle cx="610" cy="180" r="4"/>
+    <circle cx="110" cy="300" r="4"/>
+    <circle cx="360" cy="300" r="4"/>
+    <circle cx="610" cy="300" r="4"/>
+  </g>
+</svg>
