@@ -60,7 +60,7 @@ The NEET bank contains **20 third-party paper records**. Tier counts: **0 offici
 
 ## JEE Advanced paper audit
 
-The chapter is within the latest published JEE Advanced 2026 syllabus. The [Current Electricity — JEE Advanced question bank](./jee-advanced) now contains **four distinct official-paper-verified stems**:
+The chapter is within the latest published JEE Advanced 2026 syllabus. The [Current Electricity — JEE Advanced question bank](/topics/phys/current-electricity/jee-advanced/) now contains **four distinct official-paper-verified stems**:
 
 - **2020 · Paper 2 · Q14 — temperature-dependent Wheatstone bridge:** the balanced bridge's lower-left arm is heated; the voltage between the two bridge midpoints is required. [Official English paper, printed p.8](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=8). The bank independently derives $V_S-V_T\approx0.27\,\mathrm V$.
 - **2021 · Paper 2 · Q17 — meter bridge and internal resistance:** a null point at $72\,\mathrm{cm}$ is used to determine the cell's internal resistance. [Official English paper, printed p.9](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=9). The bank independently derives $r_1=3\,\Omega$.
