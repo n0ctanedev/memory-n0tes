@@ -98,13 +98,13 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 
 ## STEM diagrams and image selection
 
-Use the least-complex representation that preserves the scientific meaning and remains readable at normal screen width:
+Follow the authoritative decision tree and implementation checklist in [guidelines/09-visual-assets.md](09-visual-assets.md).
 
-- **Simple original schematics and plots:** prefer a custom `ThemeSvg` when the figure can be expressed cleanly with modest geometry—for example, field-line sketches, simple circuits/coils, ray paths, labelled apparatus outlines or a basic graph. Use the active `--n0ct-*` palette for strokes, accents and series, while keeping the science-image canvas permanently solid white (`#FFFFFF`) and text/labels dark enough to remain legible on white in every theme. Never make the figure's background or label contrast depend on the reader's dark/light mode.
-- **Complex or source-specific figures:** do not force a dense apparatus, multi-branch circuit, intricate graph, detailed textbook plate or exam question figure into a hand-built ThemeSvg. Prefer an accurate, pre-existing static figure from an authoritative/traceable internet source (NCERT, official examination source, scientific publisher or reputable educational source). Preserve the source figure faithfully; download it into the chapter `assets/` folder when practical, otherwise use a stable direct image URL. Put it on an explicit white canvas/wrapper if its source is transparent, and retain source attribution and meaningful alt text.
-- Do not hand-draw a complex figure merely to satisfy theme consistency. An accurate white-background static image is better than a simplified or misleading redraw.
-- Inline custom SVG source into MDX with a raw asset import and render it through the repository's `ThemeSvg` component. Keep `<title>`, `<desc>`, `aria-labelledby`, a viewBox and valid IDs/references. Keep it within content width, preserve aspect ratio and normally below `70vh`.
-- Every diagram/image, themed or static, must remain fully visible without horizontal scrolling. If its labels become unreadable when scaled, choose a better source or split the figure.
+- **Simple graphs and diagrams:** prefer custom ThemeSvg when the complete geometry and science can be verified. Examples include basic coordinate graphs, simple circuit diagrams, field-line sketches, vector diagrams and ray paths.
+- **Complex or accuracy-sensitive figures:** use a faithful, traceable sourced image. This is mandatory for detailed anatomy, intricate biological structures/processes, dense source-specific exam figures and any diagram that would otherwise require guessing.
+- Do not publish a custom SVG merely because it looks plausible. Check labels, orientation, relationships, arrow directions, graph behaviour and geometry against a reliable source; choose an existing image when the SVG cannot be confidently verified.
+- Custom ThemeSvg uses a transparent canvas and active palette tokens for both text and geometry. Never hard-code a white canvas or fixed black/white text. Do not override root `--n0ct-*` tokens.
+- Preserve image provenance, visible attribution and meaningful alt text. Keep every figure screen-fit and readable in both dark and light modes.
 
 ## Formula sheets — optional
 
@@ -134,11 +134,10 @@ Use resources.md for a small, curated set of useful external references: textboo
 
 ## Chapter diagrams and theme-aware assets
 
-- Use custom palette-aware SVGs for original STEM schematics and graphs where theme adaptation adds value. Do not force sourced educational diagrams into hand-built ThemeSvg assets.
-- Premade, scientifically accurate sourced diagrams may be SVG or PNG and may be embedded with an image element/Markdown where that best preserves the source. Include alt text and visible attribution.
-- For custom SVGs, prefer chapter-local assets and import them as raw strings through `ThemeSvg`; use the `--n0ct-*` palette tokens, include accessible `<title>`, `<desc>` and `aria-labelledby`, and keep IDs and fragment references valid.
-- All custom and sourced SVG/image renderings must be screen-fit: `max-width: 100%`, preserved aspect ratio and normally `max-height: min(70vh, 760px)`. Never require horizontal scrolling just to inspect the whole illustration.
-- Public PWA PNG icons are a deliberate compatibility exception; they are app-install/notification assets, not chapter illustrations.
+- Apply [guidelines/09-visual-assets.md](09-visual-assets.md) to every new and existing chapter illustration.
+- ThemeSvg is for simple, fully verifiable graphs and diagrams; its canvas must be transparent and all text must inherit the active dark/light theme through `--n0ct-text-*` tokens.
+- Complex anatomy, dense processes, source-specific question figures and uncertain geometry must use an accurate sourced image rather than an improvised SVG.
+- Sourced static images retain source fidelity, alt text, attribution and responsive screen-fit. Public PWA PNG icons remain a compatibility exception; they are app-install/notification assets, not chapter illustrations.
 
 ## Incremental root Formula Sheet synchronization
 
