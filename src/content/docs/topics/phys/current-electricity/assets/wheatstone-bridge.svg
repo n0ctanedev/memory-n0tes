@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Wheatstone bridge circuit and balance relation</title>
 <desc id="desc">Four resistors P, Q, R and S form a diamond. A galvanometer connects the top and bottom junctions. A cell is connected across the left and right junctions. At balance no current passes through the galvanometer and P divided by Q equals R divided by S.</desc>
-<rect width="760" height="470" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M380 65L265 125M495 125L380 65M140 190L265 125M495 125L620 190M140 190L265 285M495 285L620 190M265 285L380 355M495 285L380 355"/>
   <path d="M380 65V168M380 252V355"/>
