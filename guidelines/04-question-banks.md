@@ -132,7 +132,7 @@ The source ledger in `resources.md` must report separate counts for official-pap
 - When the source pool already covers the relevant skill, do not create another question for it. When no original problem of sufficient quality can be designed, stop below target and report the precise remaining gap.
 - Do not silently modify a source question's data, conditions, diagram, response format or mathematical task. If materially adapted, label it **Adapted PYQ**, disclose the exact change and retain its underlying provenance tier.
 - Every selected problem needs a checked answer and worked explanation. Independently recompute the result and compare with the official final key when available. If the source figure or key is missing, unclear or contradictory, record the limitation or exclude the item; do not guess.
-- Audit every source for graph, circuit and other visual questions. Preserve labels, values, scales, units, polarity, orientation and geometry in a faithful, accessible white-background SVG redraw when needed.
+- Audit every source for graph, circuit and other visual questions. Preserve labels, values, scales, units, polarity, orientation and geometry. Use a transparent, palette-aware `ThemeSvg` for a simple redraw only when the complete figure can be reproduced accurately; use a faithful, attributed source image for complex or source-specific figures. Do not force every visual into a custom white-background SVG.
 - In resources.md, record the source search, populated tiers, number of unique questions by tier, duplicates/exclusions, graph/diagram audit and any shortfall. Never count the same paper question twice.
 - Never create NEET Mathematics or JEE Biology pages.
 
