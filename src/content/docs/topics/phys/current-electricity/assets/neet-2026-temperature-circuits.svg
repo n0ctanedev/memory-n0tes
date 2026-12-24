@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
 <title id="title">NEET 2026 question circuit arrangements with positive and negative temperature coefficient resistors</title>
 <desc id="desc">Circuit A has a cell driving current through two series resistors, one with negative and one with positive temperature coefficient. Circuit B has a cell across two parallel branches containing the same two resistor types. Both initial resistances are R zero.</desc>
 <defs><marker id="neet26-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
