@@ -9,15 +9,17 @@ topic: phys
 
 # Current Electricity — Boards Questions
 
-## Sections
-
-[Definitions and laws](#definitions-and-laws) · [Current and resistance](#current-and-resistance) · [Cells and circuit laws](#cells-and-circuit-laws) · [Long answers and derivations](#long-answers-and-derivations)
-
 The 30 questions below are written-response practice based on the **CHSE Odisha Physics Question Bank**, the **Government of Odisha Class XII Physics Workbook-cum-Question Bank**, and the prescribed NCERT Physics treatment. The suggested 2-, 3- and 5-mark styles guide answer depth; they are not claims about official marks for these individual practice questions. These source books are practice/question-bank material, not authenticated annual examination papers. No item below is labelled as a historical CHSE PYQ.
 
-## Definitions and laws
+## Quick navigation
 
-### Q01 — Electric current
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
+
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
+
+## 2 Marks
+
+### 1 - Electric current
 
 **Practice · 2-mark style**
 
@@ -33,7 +35,7 @@ Its SI unit is ampere (A), where $1\,\mathrm A=1\,\mathrm{C\,s^{-1}}$.
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, one-word/definition section, printed p.29; NCERT Class XII Physics, Chapter 3.
 
-### Q02 — Steady current
+### 2 - Steady current
 
 **Practice · 2-mark style**
 
@@ -49,7 +51,7 @@ The charge crossing in an interval $t$ is then $Q=It$.
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, one-word prompt on steady current, printed p.29; NCERT Class XII Physics, Chapter 3.
 
-### Q03 — Ohm's law
+### 3 - Ohm's law
 
 **Practice · 2-mark style**
 
@@ -65,7 +67,7 @@ Here $R$ is the constant resistance for that conductor under the stated conditio
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in/short-answer material, printed pp.23–24; NCERT Class XII Physics, Chapter 3.
 
-### Q04 — Resistivity
+### 4 - Resistivity
 
 **Practice · 2-mark style**
 
@@ -81,7 +83,7 @@ Thus $\rho=RA/L$. Its SI unit is ohm metre ($\Omega\,\mathrm m$).
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, one-word prompt on the unit of resistivity, printed p.29; NCERT Class XII Physics, Chapter 3.
 
-### Q05 — Mobility
+### 5 - Mobility
 
 **Practice · 2-mark style**
 
@@ -97,7 +99,7 @@ Its SI unit is $\mathrm{m^2\,V^{-1}\,s^{-1}}$.
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ on drift speed and field, printed p.21; NCERT Class XII Physics, Chapter 3.
 
-### Q06 — Electromotive force
+### 6 - Electromotive force
 
 **Practice · 2-mark style**
 
@@ -113,7 +115,77 @@ Its unit is volt ($\mathrm{J\,C^{-1}}$). It is called a force historically, but 
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, short-answer material on cell emf and internal resistance, printed pp.23–24; NCERT Class XII Physics, Chapter 3.
 
-### Q07 — Relaxation time, Ohm's law and temperature
+### 7 - Wheatstone bridge balance
+
+**Practice · 2-mark style**
+
+What is the balance condition of a Wheatstone bridge? What is the galvanometer current at balance?
+
+**Answer:** For the conventional arm labelling $P,Q,R,S$, the balance condition is
+
+$
+\frac PQ=\frac RS
+$
+
+At balance the two galvanometer terminals are at the same potential, so the galvanometer current is zero.
+
+**Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, Wheatstone-bridge one-word prompts, printed p.29; Odisha Government workbook, Chapter 3, bridge questions, printed pp.22–24.
+
+### 8 - Ideal cell
+
+**Practice · 2-mark style**
+
+What is an ideal cell? State the relation between its emf and terminal voltage when it supplies current.
+
+**Answer:** An ideal cell has zero internal resistance, $r=0$. For a discharging cell, $V=\mathcal E-Ir$. Hence,
+
+$
+V=\mathcal E
+$
+
+even when current flows, in the idealised model.
+
+**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in prompt on the internal resistance of an ideal cell, printed p.24.
+
+### 9 - Alloys in standard resistance coils
+
+**Practice · 2-mark style**
+
+Why are alloys commonly used to make standard resistance coils? Give two relevant material properties.
+
+**Answer:** Alloys such as manganin/constantan are preferred because they have a small temperature coefficient of resistance, so the coil resistance changes very little with temperature. They also have relatively high resistivity, allowing a required resistance to be obtained with a shorter wire. Their resistance is comparatively stable under ordinary environmental changes.
+
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.17. The question and material-property requirements are retained.
+
+### 10 - Choosing copper or aluminium for household wiring
+
+**Practice · 2-mark style**
+
+Copper and aluminium are both used for household electrical wiring. State the main considerations involved in choosing between them.
+
+**Answer:** The main considerations are electrical conductivity (or resistivity), cost and availability. Copper has higher conductivity but is generally more expensive; aluminium is lighter and usually less costly, but has higher resistivity for the same dimensions. The selection balances current-carrying requirement, wire size, installation and cost.
+
+**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.16. The material comparison and decision factors are retained.
+
+### 11 - Terminal potential difference while charging
+
+**Practice · 2-mark style**
+
+A cell of emf $\mathcal E$ and internal resistance $r$ is being charged by an external source. Write the relation between its terminal potential difference $V$, emf and charging current $I$. Explain the sign of the internal-resistance term.
+
+**Answer:** During charging, current enters the positive terminal of the cell. The external source must overcome the emf and the internal drop, so
+
+$
+\boxed{V=\mathcal E+Ir}
+$
+
+Therefore, the terminal potential difference is greater than the emf while the cell is being charged.
+
+**Source basis:** NCERT Class XII Physics, Chapter 3, cells and internal resistance; complementary charging-sign convention to the CHSE P3 cell topic.
+
+## 3 Marks
+
+### 1 - Relaxation time, Ohm's law and temperature
 
 **Practice · 3-mark style**
 
@@ -136,7 +208,8 @@ $
 Temperature changes the relaxation time (and in some materials the carrier density), so resistivity changes with temperature.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.13. The physical explanation is expanded from the source.
-### Q08 — Advantages of the null-point method
+
+### 2 - Advantages of the null-point method
 
 **Practice · 3-mark style**
 
@@ -147,41 +220,8 @@ State the advantages of the null-point method in a Wheatstone bridge. What addit
 A non-null method would require accurate measurements of the currents in the bridge arms and galvanometer, along with the galvanometer's internal resistance, so that the circuit equations could be solved.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.14. The question and answer requirements are retained.
-### Q09 — Wheatstone bridge balance
 
-**Practice · 2-mark style**
-
-What is the balance condition of a Wheatstone bridge? What is the galvanometer current at balance?
-
-**Answer:** For the conventional arm labelling $P,Q,R,S$, the balance condition is
-
-$
-\frac PQ=\frac RS
-$
-
-At balance the two galvanometer terminals are at the same potential, so the galvanometer current is zero.
-
-**Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, Wheatstone-bridge one-word prompts, printed p.29; Odisha Government workbook, Chapter 3, bridge questions, printed pp.22–24.
-
-### Q10 — Ideal cell
-
-**Practice · 2-mark style**
-
-What is an ideal cell? State the relation between its emf and terminal voltage when it supplies current.
-
-**Answer:** An ideal cell has zero internal resistance, $r=0$. For a discharging cell, $V=\mathcal E-Ir$. Hence,
-
-$
-V=\mathcal E
-$
-
-even when current flows, in the idealised model.
-
-**Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in prompt on the internal resistance of an ideal cell, printed p.24.
-
-## Current and resistance
-
-### Q11 — Drift velocity and current
+### 3 - Drift velocity and current
 
 **Practice · 3-mark style**
 
@@ -205,7 +245,7 @@ The electron drift direction is opposite to conventional current. The formula us
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, drift-velocity short-answer/exercise material, printed pp.22–24; NCERT Class XII Physics, Chapter 3.
 
-### Q12 — Conductivity and mobility
+### 4 - Conductivity and mobility
 
 **Practice · 3-mark style**
 
@@ -233,7 +273,7 @@ Here $n$ is carrier density, $e$ is carrier charge magnitude and $\mu$ is mobili
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, one-word prompt on conductivity and mobility, printed p.29; NCERT Class XII Physics, Chapter 3.
 
-### Q13 — Resistance of a stretched wire
+### 5 - Resistance of a stretched wire
 
 **Practice · 3-mark style**
 
@@ -262,7 +302,7 @@ $
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 10, printed p.21. The source values are retained.
 
-### Q14 — Resistance ratio from mass and length
+### 6 - Resistance ratio from mass and length
 
 **Practice · 3-mark style**
 
@@ -291,25 +331,7 @@ $
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, MCQ 4, printed p.20.
 
-### Q15 — Alloys in standard resistance coils
-
-**Practice · 2-mark style**
-
-Why are alloys commonly used to make standard resistance coils? Give two relevant material properties.
-
-**Answer:** Alloys such as manganin/constantan are preferred because they have a small temperature coefficient of resistance, so the coil resistance changes very little with temperature. They also have relatively high resistivity, allowing a required resistance to be obtained with a shorter wire. Their resistance is comparatively stable under ordinary environmental changes.
-
-**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.17. The question and material-property requirements are retained.
-### Q16 — Choosing copper or aluminium for household wiring
-
-**Practice · 2-mark style**
-
-Copper and aluminium are both used for household electrical wiring. State the main considerations involved in choosing between them.
-
-**Answer:** The main considerations are electrical conductivity (or resistivity), cost and availability. Copper has higher conductivity but is generally more expensive; aluminium is lighter and usually less costly, but has higher resistivity for the same dimensions. The selection balances current-carrying requirement, wire size, installation and cost.
-
-**Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Very Short Answer, Q3.16. The material comparison and decision factors are retained.
-### Q17 — Effect of scaling all circuit voltages and resistances
+### 7 - Effect of scaling all circuit voltages and resistances
 
 **Practice · 3-mark style**
 
@@ -320,22 +342,8 @@ A circuit consists only of ideal batteries and resistors. Suppose every battery 
 For a single equivalent loop, the same result follows directly from $I=\mathcal E/R$: replacing both by $2\mathcal E$ and $2R$ leaves $I$ unchanged.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.27. The scaling transformation and required proof are retained.
-### Q18 — Terminal potential difference while charging
 
-**Practice · 2-mark style**
-
-A cell of emf $\mathcal E$ and internal resistance $r$ is being charged by an external source. Write the relation between its terminal potential difference $V$, emf and charging current $I$. Explain the sign of the internal-resistance term.
-
-**Answer:** During charging, current enters the positive terminal of the cell. The external source must overcome the emf and the internal drop, so
-
-$
-\boxed{V=\mathcal E+Ir}
-$
-
-Therefore, the terminal potential difference is greater than the emf while the cell is being charged.
-
-**Source basis:** NCERT Class XII Physics, Chapter 3, cells and internal resistance; complementary charging-sign convention to the CHSE P3 cell topic.
-### Q19 — Triangle of equal resistors
+### 8 - Triangle of equal resistors
 
 **Practice · 3-mark style**
 
@@ -353,7 +361,7 @@ $
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 1, printed p.29.
 
-### Q20 — Bounds on series and parallel equivalent resistance
+### 9 - Bounds on series and parallel equivalent resistance
 
 **Practice · 3-mark style**
 
@@ -386,7 +394,8 @@ $
 Physically, parallel branches increase total conductance, while series elements add resistance.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.23. The required inequalities and proof task are retained.
-### Q21 — Slope of an I–V graph
+
+### 10 - Slope of an I–V graph
 
 **Practice · 3-mark style**
 
@@ -411,7 +420,7 @@ Do not use the slope as resistance: that would apply to a $V$-versus-$I$ graph.
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, single-formula numerical 4, printed p.29.
 
-### Q22 — Series-to-parallel resistor transformation
+### 11 - Series-to-parallel resistor transformation
 
 **Practice · 3-mark style**
 
@@ -440,7 +449,10 @@ $
 $
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.22. The source circuit conditions and factor of ten are retained.
-### Q23 — Ohmic and non-ohmic conductors
+
+## 5 Marks
+
+### 1 - Ohmic and non-ohmic conductors
 
 **Practice · 5-mark style**
 
@@ -461,7 +473,7 @@ For a graph of $V$ on the vertical axis against $I$ on the horizontal axis, slop
 
 **Source basis:** NCERT Class XII Physics, Chapter 3, Ohm's law and V–I characteristics; CHSE P3 syllabus explicitly requires linear and non-linear V–I characteristics.
 
-### Q24 — Resistance and resistivity of a uniform wire
+### 2 - Resistance and resistivity of a uniform wire
 
 **Practice · 5-mark style**
 
@@ -501,9 +513,7 @@ Assumptions: uniform material and cross-section, uniform field/potential gradien
 
 **Source basis:** NCERT Class XII Physics, Chapter 3, microscopic form of Ohm's law and resistance of a conductor; Odisha Government Class XII Physics Workbook-cum-Question Bank, Chapter 3.
 
-## Cells and circuit laws
-
-### Q25 — Cells in series and parallel
+### 3 - Cells in series and parallel
 
 **Practice · 5-mark style**
 
@@ -542,9 +552,7 @@ Series raises the available emf; parallel reduces equivalent internal resistance
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, short-answer/exercise and fill-in sections, printed pp.22–24; NCERT Class XII Physics, Chapter 3.
 
-## Long answers and derivations
-
-### Q26 — Terminal voltage as a function of load resistance
+### 4 - Terminal voltage as a function of load resistance
 
 **Practice · 5-mark style**
 
@@ -571,7 +579,8 @@ $
 As $R\to0$, $V_R\to0$. As $R\to\infty$, $V_R\to\mathcal E$. The graph starts at the origin, increases monotonically and approaches the horizontal asymptote $V_R=\mathcal E$ with a diminishing slope. At $R=r$, the load voltage is $\mathcal E/2$.
 
 **Source basis:** NCERT Exemplar Problems — Physics, Class XII, Chapter 3, Short Answer, Q3.21. The required plot relationship and limiting behaviour are retained.
-### Q27 — Kirchhoff's rules and their physical basis
+
+### 5 - Kirchhoff's rules and their physical basis
 
 **Practice · 5-mark style**
 
@@ -599,7 +608,7 @@ It follows from conservation of energy.
 
 **Source basis:** Odisha Government Class XII Physics Workbook-cum-Question Bank (2022), Chapter 3, fill-in material on conservation of charge and energy, printed p.24; NCERT Class XII Physics, Chapter 3.
 
-### Q28 — Wheatstone bridge balance condition
+### 6 - Wheatstone bridge balance condition
 
 **Practice · 5-mark style**
 
@@ -635,7 +644,7 @@ At balance the galvanometer terminals are equipotential; hence no potential diff
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, Wheatstone-bridge prompts, printed p.29; Odisha Government Class XII Physics Workbook-cum-Question Bank, Chapter 3, bridge exercise, printed pp.22–24.
 
-### Q29 — Electrical power and energy
+### 7 - Electrical power and energy
 
 **Practice · 5-mark style**
 
@@ -670,7 +679,7 @@ $
 
 **Source basis:** CHSE Odisha Physics Question Bank, Current Electricity, rated-bulb and numerical section, printed pp.29–30; NCERT Class XII Physics, Chapter 3.
 
-### Q30 — Series and parallel resistor combinations
+### 8 - Series and parallel resistor combinations
 
 **Practice · 5-mark style**
 
