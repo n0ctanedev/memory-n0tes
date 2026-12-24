@@ -55,28 +55,25 @@ for (const file of files) {
     if (!/^###\\s+/.test(line)) continue;
 
     const question = line.match(/^###\\s+(\\d+) - (.+?)\\s*$/);
-    if (question) {
-      if (activeMark === null) {
-        errors.push(`${file}:${index + 1}: question heading is outside a 2/3/5 Marks section.`);
-        continue;
-      }
-      const number = Number(question[1]);
-      const expected = (counters.get(activeMark) ?? 0) + 1;
-      if (number !== expected) {
-        errors.push(`${file}:${index + 1}: ${activeMark} question numbering must be sequential; expected ${expected}, found ${number}.`);
-      }
-      if (!question[2].trim() || question[2].trim().length < 4) {
-        errors.push(`${file}:${index + 1}: question heading needs a concise, meaningful summary.`);
-      }
-      counters.set(activeMark, number);
-      pageQuestions += 1;
-      totalQuestions += 1;
+    if (!question) {
+      errors.push(`${file}:${index + 1}: every H3 must be a question heading in the exact "### <number> - <summary>" format.`);
       continue;
     }
-
-    if (/^###\\s+(?:Q\\s*\\d+|Question\\s+\\d+)/i.test(line)) {
-      errors.push(`${file}:${index + 1}: legacy Q-numbered question heading; use "### <number> - <summary>".`);
+    if (activeMark === null) {
+      errors.push(`${file}:${index + 1}: question heading is outside a 2/3/5 Marks section.`);
+      continue;
     }
+    const number = Number(question[1]);
+    const expected = (counters.get(activeMark) ?? 0) + 1;
+    if (number !== expected) {
+      errors.push(`${file}:${index + 1}: ${activeMark} question numbering must be sequential; expected ${expected}, found ${number}.`);
+    }
+    if (!question[2].trim() || question[2].trim().length < 4) {
+      errors.push(`${file}:${index + 1}: question heading needs a concise, meaningful summary.`);
+    }
+    counters.set(activeMark, number);
+    pageQuestions += 1;
+    totalQuestions += 1;
   }
 
   if (pageQuestions === 0) {
