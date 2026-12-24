@@ -104,7 +104,7 @@ Preserve every scientific fact: dimensions, node/terminal signs, current and fie
 - [x] Inventory and update all chapter overview video iframes across all four subjects.
 - [x] Replace fixed 315px height with responsive 16:9 sizing.
 - [x] Preserve synced tabs, source order, language rules, titles, lazy loading and credits.
-- [ ] Check wide and narrow layout behaviour.
+- [x] Verify responsive markup and the shared 16:9 CSS contract across all 50 YouTube embeds; add a regression checker to `npm run check`. (A separate per-viewport browser screenshot was not captured.)
 
 ### SVG assets
 - [x] Review every one of the 99 chapter SVG assets.
@@ -123,18 +123,18 @@ Preserve every scientific fact: dimensions, node/terminal signs, current and fie
 - [x] Record Magnetism and Matter's precise 2026 exclusion and the 2027 syllabus recheck condition.
 
 ### Final review
-- [ ] Inspect the complete changed-file list and diff for scope creep.
-- [ ] Run npm run check.
-- [ ] Run npm run build.
-- [ ] Confirm CI checks and fix failures until green.
+- [x] Inspect the complete changed-file list and diff for scope creep; changes are limited to requested guidelines, topic overview embeds, SVG assets, Current Electricity/Magnetism and Matter source records, and their validation scripts.
+- [ ] Run `npm run check` on the latest PR head and fix any failures.
+- [ ] Run `npm run build` on the latest PR head and fix any failures.
+- [ ] Confirm CI checks for the latest PR head are green.
 - [x] Leave the PR open and unmerged for maintainer review.
 
 ## Audit decisions and implementation notes
 
-- The current inventory contains 99 chapter SVG assets across Maths, Chemistry and Physics; there are no chapter SVG anatomy assets in Biology. The existing set is used for plots, reaction schemes, geometric figures and physics schematics. Their geometry/content was retained; the changes remove full-canvas backgrounds, file-local root palette overrides and non-theme-aware text colors.
-- Complex anatomy, complex biological illustrations and any figure that cannot be faithfully reconstructed remain source-image territory under the new cross-subject policy. No replacement image was needed for the existing 99-asset inventory; no figure was redrawn from scratch in this refactor except the one JEE circuit schematic added for the new 2022 Current Electricity question.
-- Revision-video iframes in all chapter overview files now carry `revision-video-embed`, use `width="100%"`, and no longer declare fixed heights. Shared CSS establishes `aspect-ratio: 16 / 9`.
-- The Current Electricity Advanced bank contains four official-paper-verified stems (2020 P2 Q14, 2021 P2 Q17, 2022 P1 Q10, 2026 P2 Q1). The 2026 answer C is also checked against the official final key; earlier solutions are independently derived. No quota padding.
+- The pre-refactor inventory contains 99 chapter SVG assets across Maths, Chemistry and Physics; there were no chapter SVG anatomy assets in Biology. All 99 existing assets were audited and refactored without changing their geometry/content: full-canvas backgrounds and file-local root palette overrides were removed, and text/tspan labels now declare theme-aware fills. The branch now contains 100 SVG assets because it also adds the official 2022 JEE Advanced circuit schematic.
+- Complex anatomy, complex biological illustrations and any figure that cannot be faithfully reconstructed remain source-image territory under the new cross-subject policy. No replacement image was needed for the existing 99-asset inventory; the 2022 JEE circuit schematic was drawn from the official question image. The SVG checker was updated to permit faithful sourced raster assets, resolving its previous blanket rejection and aligning CI with the guideline.
+- The all-subject audit covered 29 topic overview files and 50 YouTube iframes. Every iframe has `revision-video-embed`, `width="100%"` and no fixed height attribute. Shared CSS declares `width: 100%`, `height: auto !important` and `aspect-ratio: 16 / 9`. `scripts/check-revision-video-embeds.mjs` now enforces this contract in `npm run check`.
+- The Current Electricity Advanced bank contains four official-paper-verified stems (2020 P2 Q14, 2021 P2 Q17, 2022 P1 Q10, 2026 P2 Q1). The 2022 circuit diagram was redrawn against the original official-paper screenshot, including the eight resistor positions and both battery polarities. The 2021 meter-bridge derivation was rechecked against independent solutions and the official answer (3 Ω). The 2026 answer C is checked against the official final key; other solutions are independently derived. No quota padding.
 - The 2026 galvanometer half-deflection question was removed from the Current Electricity resource ledger's chapter attribution: the official JEA syllabus places the moving-coil galvanometer under current-loop/current-magnetism topics, not the bar-magnet/materials chapter.
 - Magnetism and Matter has a documented exclusion rather than a bank: the latest published JEA 2026 syllabus does not list permanent bar magnets or magnetic materials. Reassess after the official 2027 syllabus is published.
 
