@@ -1,0 +1,111 @@
+---
+title: "Current Electricity — JEE Advanced"
+description: "Official-paper-verified JEE Advanced Current Electricity PYQs with independently checked working."
+sidebar:
+  label: "JEE Advanced"
+  order: 6
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import halfDeflectionSvg from './assets/jee-adv-2026-p2-q13-half-deflection.svg?raw';
+
+# Current Electricity — JEE Advanced
+
+> **Syllabus boundary:** This bank uses the latest published JEE Advanced 2026 Physics syllabus as its reference. The official 2027 syllabus was still unpublished at the 24 December 2026 audit. Both questions below were checked against the official 2026 Paper 2 question paper and final key. They test current electricity directly: drift speed in a conducting wire and the half-deflection galvanometer method.
+
+## Official-paper-verified PYQs
+
+<Quiz id="ce-adv-2026-p2-q1" title="JEE Advanced 2026 · Paper 2 · Q1">
+**Official-paper-verified PYQ · JEE Advanced 2026 Paper 2, Physics Q1.**
+
+A metal wire has cross-sectional area $0.5\,\mathrm{mm^2}$ and length $100\,\mathrm m$. It is connected to a battery of emf $2\,\mathrm V$ and internal resistance $1\,\Omega$. The metal has density $6.35\times10^3\,\mathrm{kg\,m^{-3}}$, molar mass $63.5\,\mathrm{g\,mol^{-1}}$ and conductivity $2\times10^8\,\mathrm{S\,m^{-1}}$. Assuming one conduction electron per atom, find the electron drift speed.
+
+- [ ] $0.052\,\mathrm{mm\,s^{-1}}$
+- [ ] $0.104\,\mathrm{mm\,s^{-1}}$
+- [x] $0.208\,\mathrm{mm\,s^{-1}}$
+- [ ] $0.156\,\mathrm{mm\,s^{-1}}$
+
+---
+
+**Working**
+
+The wire resistance is
+\[
+R_w=\frac{L}{\sigma A}
+=\frac{100}{(2\times10^8)(0.5\times10^{-6})}
+=1\,\Omega.
+\]
+Including the cell's internal resistance, $I=2/(1+1)=1\,\mathrm A$.
+
+The atomic number density is
+\[
+n=\frac{\rho}{M}N_A
+=\frac{6.35\times10^3}{0.0635}(6\times10^{23})
+=6\times10^{28}\,\mathrm{m^{-3}}.
+\]
+Hence
+\[
+v_d=\frac{I}{neA}
+=\frac{1}{(6\times10^{28})(1.6\times10^{-19})(0.5\times10^{-6})}
+=2.08\times10^{-4}\,\mathrm{m\,s^{-1}}
+=0.208\,\mathrm{mm\,s^{-1}}.
+\]
+
+The official final key marks option C.
+
+[Official question paper and final key · Paper 2, page 10](https://jeeadv.ac.in/past_qps/2026_2_English.pdf#page=10)
+</Quiz>
+
+<Quiz id="ce-adv-2026-p2-q13" title="JEE Advanced 2026 · Paper 2 · Q13">
+**Official-paper-verified PYQ · JEE Advanced 2026 Paper 2, Physics Q13.**
+
+In the half-deflection method, a galvanometer of resistance $6\,\Omega$ is connected in series with a resistor $R_1$ and a $10\,\mathrm V$ source. A shunt resistor $R_2=4\,\Omega$ is connected across the galvanometer by key $K$. Closing $K$ makes the galvanometer deflection half its value with $K$ open. Find the current through $R_1$ in mA.
+
+<ThemeSvg svg={halfDeflectionSvg} />
+
+Enter the current in mA: [[694.44]]
+
+---
+
+**Working**
+
+With $K$ open, the galvanometer current is
+\[
+I_0=\frac{10}{R_1+6}.
+\]
+With $K$ closed, $G$ and $R_2$ are parallel:
+\[
+R_{G\parallel2}=\frac{6\times4}{6+4}=2.4\,\Omega.
+\]
+The current through the galvanometer is the fraction $R_2/(G+R_2)=0.4$ of the total current:
+\[
+I_G=0.4\frac{10}{R_1+2.4}
+=\frac{4}{R_1+2.4}.
+\]
+The half-deflection condition gives
+\[
+\frac{4}{R_1+2.4}=\frac12\frac{10}{R_1+6}
+\quad\Longrightarrow\quad R_1=12\,\Omega.
+\]
+Therefore
+\[
+I_{R_1}=\frac{10}{12+2.4}
+=0.69444\,\mathrm A
+=694.44\,\mathrm{mA}.
+\]
+The official final key accepts $690$–$710\,\mathrm{mA}$.
+
+[Official question paper and final key · Paper 2, page 17](https://jeeadv.ac.in/past_qps/2026_2_English.pdf#page=17)
+</Quiz>
+
+## Source audit and shortfall
+
+- **Official-paper-verified:** 2 distinct questions (2026 Paper 2 Q1 and Q13); both answer records were checked against the official final key.
+- **Third-party paper records:** 0.
+- **Publisher/sample practice:** 0.
+- **Original practice:** 0.
+- **Target shortfall:** 18 below the 20-question target. The bank is intentionally not padded with unverified questions or easy substitutes.
+
+<QuizResults />
