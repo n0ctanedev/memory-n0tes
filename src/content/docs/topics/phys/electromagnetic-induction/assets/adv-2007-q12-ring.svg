@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
 <title id="title">IIT-JEE 2007 Paper 2 Q12: conducting ring above an AC coil on an iron rod</title>
 <desc id="desc">A vertical iron core passes through a conducting ring. An alternating-current coil is wound around the bottom end of the core. The induced current in the ring interacts with the fringing magnetic field and can provide an upward average force.</desc>
-<rect width="760" height="420" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M380 45 V350" stroke="var(--n0ct-border)" stroke-width="15"/>
   <path d="M380 45 V350" stroke="var(--n0ct-highlight)" stroke-width="7"/>
@@ -19,10 +19,10 @@
   <path d="M380 190 l-10 16 h20 z" fill="var(--n0ct-primary)"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
-  <text x="520" y="135" fill="var(--n0ct-primary)">Conducting ring</text>
-  <text x="500" y="290" fill="var(--n0ct-secondary)">AC coil</text>
-  <text x="405" y="65">Iron core</text>
-  <text x="405" y="215" fill="var(--n0ct-primary)">Average upward force</text>
-  <text x="380" y="390" text-anchor="middle">Schematic arrangement; the question concerns AC induction and magnetic levitation.</text>
+  <text x="520" y="135" fill="var(--n0ct-text-primary)">Conducting ring</text>
+  <text x="500" y="290" fill="var(--n0ct-text-primary)">AC coil</text>
+  <text x="405" y="65" fill="var(--n0ct-text-primary)">Iron core</text>
+  <text x="405" y="215" fill="var(--n0ct-text-primary)">Average upward force</text>
+  <text x="380" y="390" text-anchor="middle" fill="var(--n0ct-text-primary)">Schematic arrangement; the question concerns AC induction and magnetic levitation.</text>
 </g>
 </svg>
