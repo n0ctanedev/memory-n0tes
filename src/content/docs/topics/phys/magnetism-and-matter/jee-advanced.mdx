@@ -1,0 +1,74 @@
+---
+title: "Magnetism and Matter — JEE Advanced"
+description: "A carefully labelled cross-topic JEE Advanced magnetic-dipole PYQ with an independently derived solution."
+sidebar:
+  label: "JEE Advanced"
+  order: 6
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import rotatingConeSvg from './assets/jee-adv-2026-p1-q12-rotating-cone.svg?raw';
+
+# Magnetism and Matter — JEE Advanced
+
+> **Syllabus boundary:** The JEE Advanced 2026 syllabus does not list permanent-bar-magnet/material-properties treatment as a separate scope item. This page therefore contains one explicitly labelled historical **cross-topic** PYQ: a rotating charged cone whose magnetic moment and far-axis dipole field are required. It is relevant to current-loop magnetic moment and magnetic-dipole field, but it does **not** mean that all CHSE P5 or JEE Main Unit 13 material is in the JEE Advanced 2026 syllabus. The official JEE Advanced 2027 syllabus was still unpublished at the 24 December 2026 audit.
+
+## Official-paper-verified cross-topic PYQ
+
+<Quiz id="mm-adv-2026-p1-q12" title="JEE Advanced 2026 · Paper 1 · Q12">
+**Official-paper-verified PYQ · JEE Advanced 2026 Paper 1, Physics Q12 · cross-topic classification.**
+
+A hollow right circular cone has base radius $R$ and height $h$, with its tip at the origin. It rotates about the $Z$-axis with angular velocity $\omega$. A total charge $Q$ is uniformly distributed over its curved surface. At a distant point $(0,0,z)$, where $z\gg R$ and $z\gg h$, the magnetic-field magnitude is
+\[
+B=\frac{n\mu_0}{4\pi}\frac{QR^2\omega}{z^3}.
+\]
+Find $n$.
+
+<ThemeSvg svg={rotatingConeSvg} />
+
+Enter the numerical value: [[0.50]]
+
+---
+
+**Working**
+
+A narrow ring of radius $r$ carrying charge $dq$ rotates with period $2\pi/\omega$, so its current is
+\[
+dI=\frac{dq}{2\pi/\omega}=\frac{\omega\,dq}{2\pi}.
+\]
+Its magnetic moment is
+\[
+d\mu=dI\,\pi r^2=\frac12\omega r^2\,dq.
+\]
+
+Because the charge density is uniform on the cone's curved surface, an annular strip has area proportional to $r\,dr$. Normalising over the full base radius gives
+\[
+dq=\frac{2Q}{R^2}r\,dr.
+\]
+Thus the total magnetic moment is
+\[
+\mu=\frac12\omega\int_0^R r^2\,dq
+=\frac{Q\omega}{R^2}\int_0^R r^3\,dr
+=\frac{QR^2\omega}{4}.
+\]
+For a distant point on the dipole axis,
+\[
+B=\frac{\mu_0}{4\pi}\frac{2\mu}{z^3}
+=\frac{\mu_0}{4\pi}\frac{QR^2\omega}{2z^3}.
+\]
+Therefore $\boxed{n=0.50}$, matching the official final key.
+
+[Official question paper and final key · Paper 1, page 20](https://jeeadv.ac.in/past_qps/2026_1_English.pdf#page=20)
+</Quiz>
+
+## Source audit and shortfall
+
+- **Official-paper-verified:** 1 distinct historical cross-topic question (2026 Paper 1 Q12); official question and final answer were checked.
+- **Third-party paper records:** 0.
+- **Publisher/sample practice:** 0.
+- **Original practice:** 0.
+- **Target shortfall:** 19 below the 20-question target. The full permanent-bar-magnet/material-properties scope is not presented as JEE Advanced 2026 scope, and no filler questions have been added.
+
+<QuizResults />
