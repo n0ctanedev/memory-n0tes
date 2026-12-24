@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Magnetic field lines of a bar magnet</title>
 <desc id="desc">A horizontal bar magnet with south pole on the left and north pole on the right. Closed field lines travel outside from north to south and return inside the magnet from south to north.</desc>
 <defs>
@@ -9,7 +9,7 @@
     .note{font:21px system-ui,sans-serif;fill:var(--n0ct-text-primary);text-anchor:middle}
   </style>
 </defs>
-<rect width="900" height="500" fill="var(--n0ct-base)"/>
+
 <g class="field">
   <path d="M580 210 C610 85 290 85 320 210"/>
   <path d="M580 290 C610 415 290 415 320 290"/>
