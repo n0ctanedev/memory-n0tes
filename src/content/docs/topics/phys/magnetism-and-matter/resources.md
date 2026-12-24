@@ -16,7 +16,7 @@ topic: phys
 | CHSE Odisha | Physics Class XII subject syllabus, 2023 | Bar magnet as equivalent solenoid (qualitative); axial/perpendicular fields (qualitative); dipole torque in uniform field (qualitative); field lines; dia-/para-/ferromagnetism, examples, magnetisation and temperature effects. |
 | JEE Main | 2027 Physics Unit 13 | Bar magnet/equivalent solenoid, axial/equatorial fields, torque, field lines, magnetic materials and temperature effects. |
 | NEET UG | 2026 Physics Unit 13 | Bar magnet/equivalent solenoid, axial/equatorial dipole fields, torque, field lines, magnetic materials and temperature effects. |
-| JEE Advanced | 2026 Physics syllabus; 2027 syllabus page checked | No page created: the latest published 2026 syllabus does not list permanent bar magnets, magnetic-material classifications or this chapter's scope. The 2027 syllabus page still states “Coming soon” at the audit date (21 December 2026). |
+| JEE Advanced | 2026 Physics syllabus; 2027 syllabus page checked | No page created: the latest published 2026 syllabus does not list permanent bar magnets, magnetic-material classifications or this chapter's scope. The 2027 syllabus page still states “Coming soon” at the audit date (24 December 2026). |
 
 **Scope exclusions:** Earth's magnetic elements/declination/dip, hysteresis loops, coercivity and retentivity numericals are not listed in the current P5 / JEE Main 2027 Unit 13 / NEET UG 2026 Unit 13 scope. Older textbook or paper questions on those topics are not presented as current-syllabus practice.
 
@@ -72,11 +72,11 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 ### JEE Advanced
 
-No JEE Advanced question bank was created because the latest published 2026 syllabus does not include this chapter's permanent-bar-magnet and magnetic-material material. The 2027 syllabus was not published at the audit date. This is a syllabus exclusion, not a missing-page defect.
+No JEE Advanced question bank was created because the latest published 2026 syllabus does not include this chapter's permanent-bar-magnet and magnetic-material material. The official 2026 brochure places magnetic moment and torque of a **current loop**, plus the moving-coil galvanometer and its conversions, in the adjacent electricity-and-magnetism syllabus block; those topics belong under **Moving Charges and Magnetism**, not this chapter. The official 2027 syllabus page still says “Coming soon” at the audit date (24 December 2026), so the 2026 boundary is provisional for 2027. This is a syllabus exclusion, not a missing-page defect.
 
 ## Diagram and answer audit
 
-- The two authored SVG figures use an explicit white background, dark labels, scalable viewBoxes and no raster dependencies: (1) closed magnetic field lines around a bar magnet; (2) axial and equatorial field directions relative to the S-to-N magnetic moment.
+- The two authored SVG figures use transparent canvases, active N0ctane palette tokens, theme-aware label colors, scalable viewBoxes and no raster dependencies: (1) closed magnetic field lines around a bar magnet; (2) axial and equatorial field directions relative to the S-to-N magnetic moment.
 - The axial/equatorial diagram distinguishes the direction of the far-field dipole approximation. The quantitative expressions are separately derived and identified as entrance-only.
 - All included question answers were recalculated against the stated principles/formulas. Items with disputed secondary keys or uninspectable essential plots are excluded and recorded above.
 - Formula expressions use the repository's single-dollar KaTeX convention; formula-sheet entries are individually boxed.
