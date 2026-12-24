@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">PW Lakshya JEE Semiconductor DPP3 Q8 Zener regulator circuit</title>
 <desc id="desc">A 22 volt source is connected through a 35 ohm series resistor to an output node. A 15 volt Zener diode and a 90 ohm load resistor are connected in parallel from the output node to the return rail. The Zener current is the series current minus load current.</desc>
-<rect width="820" height="430" fill="var(--n0ct-base)"/>
+
 <defs><style>.w{stroke:var(--n0ct-text-primary);stroke-width:3.6;fill:none}.t{font:19px system-ui,sans-serif;fill:var(--n0ct-text-primary)}.b{font:600 22px system-ui,sans-serif;fill:var(--n0ct-text-primary)}</style></defs>
 <text class="b" x="55" y="42">PW Lakshya JEE 2025 · Semiconductor DPP 3 · Q8</text>
 <!-- Supply and series resistor. -->
