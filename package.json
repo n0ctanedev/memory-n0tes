@@ -8,12 +8,13 @@
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "preview": "astro preview --host 0.0.0.0",
-    "check": "astro check && node --check public/sw.js && node --check public/n0ctane-notifications-sw.js && node scripts/check-content.mjs && node scripts/check-katex.mjs && node scripts/check-svg-assets.mjs && node scripts/check-revision-video-embeds.mjs",
+    "check": "astro check && node --check public/sw.js && node --check public/n0ctane-notifications-sw.js && node scripts/check-content.mjs && node scripts/check-katex.mjs && node scripts/check-svg-assets.mjs && node scripts/check-revision-video-embeds.mjs && node scripts/check-board-question-format.mjs",
     "check:content": "node scripts/check-content.mjs",
     "check:katex": "node scripts/check-katex.mjs",
     "check:assets": "node scripts/check-svg-assets.mjs",
     "check:mermaid": "node scripts/check-biology-mermaid.mjs",
-    "check:videos": "node scripts/check-revision-video-embeds.mjs"
+    "check:videos": "node scripts/check-revision-video-embeds.mjs",
+    "check:boards": "node scripts/check-board-question-format.mjs"
   },
   "engines": {
     "node": ">=22.22.0"
