@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Metre bridge with neutral point D and galvanometer G</title>
 <desc id="desc">A metre bridge has resistors R and S in the two upper ratio arms meeting at junction B. A galvanometer connects B to the jockey at D on the horizontal bridge wire AC. A cell is connected across the ends A and C. D is the neutral point where the galvanometer current is zero.</desc>
-<rect width="900" height="450" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M130 220H770"/>
   <path d="M130 220V115H260M390 115H450M580 115H770V220"/>
