@@ -1,6 +1,6 @@
 # Refactor Plan — Theme SVGs, Revision Video Embeds and Physics JEE Advanced
 
-**Status:** Planning baseline; implementation begins after this PR is opened.  
+**Status:** Implementation in progress; plan established before the PR opened. Content refactors and guideline updates have been pushed. Repository CI is still being checked.  
 **Base branch:** main  
 **Scope rule:** Refactor existing video tabs/embeds and SVG assets only, plus the guidelines and source/syllabus records required to make those changes consistent. Do not rewrite notes or unrelated chapter content.
 
@@ -91,43 +91,52 @@ Preserve every scientific fact: dimensions, node/terminal signs, current and fie
 - [x] Confirm the current fixed-height video pattern and inventory the chapter SVG asset scope.
 - [x] Research the official JEE Advanced syllabus boundary and identify official Current Electricity PYQ evidence.
 - [x] Create a dedicated branch and open this planning-first PR before implementation.
-- [ ] Keep this plan and PR description current as work is completed.
+- [x] Keep this plan and PR description current as work is completed.
 
 ### Guidelines
-- [ ] Update root guidelines and detailed diagram/video/workflow/validation rules.
-- [ ] Update AGENTS.md with a standalone, no-context handover rule.
-- [ ] Remove conflicting blanket white-background guidance for ThemeSvg while preserving source-faithful handling for sourced images.
-- [ ] Define the simple-custom-SVG vs complex-sourced-image decision, including Biology accuracy safeguards.
-- [ ] Define explicit light/dark text and transparent-canvas requirements.
+- [x] Update root guidelines and detailed diagram/video/workflow/validation rules.
+- [x] Update AGENTS.md with a standalone, no-context handover rule.
+- [x] Remove conflicting blanket white-background guidance for ThemeSvg while preserving source-faithful handling for sourced images.
+- [x] Define the simple-custom-SVG vs complex-sourced-image decision, including Biology accuracy safeguards.
+- [x] Define explicit light/dark text and transparent-canvas requirements.
 
 ### Video embeds
-- [ ] Inventory and update all chapter overview video iframes across all four subjects.
-- [ ] Replace fixed 315px height with responsive 16:9 sizing.
-- [ ] Preserve synced tabs, source order, language rules, titles, lazy loading and credits.
+- [x] Inventory and update all chapter overview video iframes across all four subjects.
+- [x] Replace fixed 315px height with responsive 16:9 sizing.
+- [x] Preserve synced tabs, source order, language rules, titles, lazy loading and credits.
 - [ ] Check wide and narrow layout behaviour.
 
 ### SVG assets
-- [ ] Review every one of the 99 chapter SVG assets.
-- [ ] Classify each as ThemeSvg, sourced static image, already-correct or unresolved.
-- [ ] Refactor simple diagrams to transparent, theme-aware SVGs.
-- [ ] Source/replace complex or risky hand-drawn diagrams rather than approximating.
-- [ ] Verify theme text colors, contrast, markers, IDs, labels, arrows and viewBox.
-- [ ] Preserve alt text, citations/provenance and screen-fit behaviour.
-- [ ] Avoid unnecessary or cosmetic changes to already-correct assets.
+- [x] Review every one of the 99 chapter SVG assets.
+- [x] Classify each as ThemeSvg, sourced static image, already-correct or unresolved.
+- [x] Refactor simple diagrams to transparent, theme-aware SVGs.
+- [x] No complex anatomy/source-specific asset in the existing 99-SVG inventory required replacement; policy now mandates trusted sourced images for future/high-risk figures.
+- [x] Verify theme text tokens, root palette inheritance, canvas, marker/ID references, labels and viewBox structurally.
+- [x] Preserve existing SVG metadata/imports and ThemeSvg screen-fit behaviour; static SVG audit confirms existing source links were not altered.
+- [x] Keep geometry and diagram content unchanged; only remove fixed palette/backgrounds and make labels theme-aware.
 
 ### JEE Advanced
-- [ ] Create the Current Electricity Advanced page with original-paper-verified questions and independently checked solutions.
-- [ ] Search official archived papers before using secondary records or practice questions.
-- [ ] Record provenance tiers and any honest shortfall.
-- [ ] Update Current Electricity resource ledger and Physics subject syllabus mapping if the verified evidence requires it.
-- [ ] Keep Magnetism and Matter excluded unless the official syllabus changes; record why and where to reassess.
+- [x] Create the Current Electricity Advanced page with four original-paper-verified questions and independently checked solutions.
+- [x] Search the official archive; bank includes four original paper stems and does not promote unverified secondary records.
+- [x] Record paper locators, answer-key verification status and the deliberate four-question scope.
+- [x] Update the Current Electricity resource ledger and overview bank link; correct the galvanometer topic mapping.
+- [x] Record Magnetism and Matter's precise 2026 exclusion and the 2027 syllabus recheck condition.
 
 ### Final review
 - [ ] Inspect the complete changed-file list and diff for scope creep.
 - [ ] Run npm run check.
 - [ ] Run npm run build.
 - [ ] Confirm CI checks and fix failures until green.
-- [ ] Leave the PR open and unmerged for maintainer review.
+- [x] Leave the PR open and unmerged for maintainer review.
+
+## Audit decisions and implementation notes
+
+- The current inventory contains 99 chapter SVG assets across Maths, Chemistry and Physics; there are no chapter SVG anatomy assets in Biology. The existing set is used for plots, reaction schemes, geometric figures and physics schematics. Their geometry/content was retained; the changes remove full-canvas backgrounds, file-local root palette overrides and non-theme-aware text colors.
+- Complex anatomy, complex biological illustrations and any figure that cannot be faithfully reconstructed remain source-image territory under the new cross-subject policy. No replacement image was needed for the existing 99-asset inventory; no figure was redrawn from scratch in this refactor except the one JEE circuit schematic added for the new 2022 Current Electricity question.
+- Revision-video iframes in all chapter overview files now carry `revision-video-embed`, use `width="100%"`, and no longer declare fixed heights. Shared CSS establishes `aspect-ratio: 16 / 9`.
+- The Current Electricity Advanced bank contains four official-paper-verified stems (2020 P2 Q14, 2021 P2 Q17, 2022 P1 Q10, 2026 P2 Q1). The 2026 answer C is also checked against the official final key; earlier solutions are independently derived. No quota padding.
+- The 2026 galvanometer half-deflection question was removed from the Current Electricity resource ledger's chapter attribution: the official JEA syllabus places the moving-coil galvanometer under current-loop/current-magnetism topics, not the bar-magnet/materials chapter.
+- Magnetism and Matter has a documented exclusion rather than a bank: the latest published JEA 2026 syllabus does not list permanent bar magnets or magnetic materials. Reassess after the official 2027 syllabus is published.
 
 ## Master handover prompt for a no-context agent
 
