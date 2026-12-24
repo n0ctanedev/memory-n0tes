@@ -69,7 +69,7 @@ for (const page of pages) {
     const componentImport = /import\s+ThemeSvg\s+from\s+["'][^"']*ThemeSvg\.astro["']\s*;/.test(codeFree);
     if (!componentImport) report(page, "imports a chapter SVG without importing ThemeSvg.astro");
 
-    const rendered = new RegExp("<ThemeSvg\\\\b(?=[^>]*\\\\bsvg=\\\\{" + escapeRegExp(alias) + "\\\\})[^>]*/>").test(codeFree);
+    const rendered = new RegExp("<ThemeSvg\\b(?=[^>]*\\bsvg=\\{" + escapeRegExp(alias) + "\\})[^>]*/>").test(codeFree);
     if (!rendered) report(page, alias + " is not rendered through <ThemeSvg svg={...} />");
   }
 
