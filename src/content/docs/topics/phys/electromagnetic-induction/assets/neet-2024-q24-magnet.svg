@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" role="img" aria-labelledby="t d"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="t">NEET 2024 Q24: magnet moves from first solenoid to second</title><desc id="d">A bar magnet with north pole on the left and south pole on the right moves rightward from solenoid 1 to solenoid 2. Coil terminals A and B appear at the left coil; C and D appear at the right coil.</desc>
-<rect width="920" height="300" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none">
 <path d="M70 120 H270 M70 190 H270"/>
 <g stroke="var(--n0ct-primary)" stroke-width="5"><path d="M95 112 q-20 18 0 36 q20 18 0 36 M130 112 q-20 18 0 36 q20 18 0 36 M165 112 q-20 18 0 36 q20 18 0 36 M200 112 q-20 18 0 36 q20 18 0 36 M235 112 q-20 18 0 36 q20 18 0 36"/></g>
