@@ -1,6 +1,6 @@
 # Refactor Plan — Theme SVGs, Revision Video Embeds and Physics JEE Advanced
 
-**Status:** Implementation in progress; plan established before the PR opened. Content refactors and guideline updates have been pushed. Repository CI is still being checked.  
+**Status:** Implementation complete. The latest full CI run passed on code head `c9cfd853c604b87c1eccd6025a3a289875a15a157607277400d9d82783859b75` (Actions run `51627715519`); this checklist sync is documentation-only and will receive a final CI run.  
 **Base branch:** main  
 **Scope rule:** Refactor existing video tabs/embeds and SVG assets only, plus the guidelines and source/syllabus records required to make those changes consistent. Do not rewrite notes or unrelated chapter content.
 
@@ -124,9 +124,9 @@ Preserve every scientific fact: dimensions, node/terminal signs, current and fie
 
 ### Final review
 - [x] Inspect the complete changed-file list and diff for scope creep; changes are limited to requested guidelines, topic overview embeds, SVG assets, Current Electricity/Magnetism and Matter source records, and their validation scripts.
-- [ ] Run `npm run check` on the latest PR head and fix any failures.
-- [ ] Run `npm run build` on the latest PR head and fix any failures.
-- [ ] Confirm CI checks for the latest PR head are green.
+- [x] Run `npm run check` — passed in Actions run `51627715519`.
+- [x] Run `npm run build` — passed in Actions run `51627715519`.
+- [x] Confirm CI checks are green — Actions run `51627715519` passed (build job success).
 - [x] Leave the PR open and unmerged for maintainer review.
 
 ## Audit decisions and implementation notes
