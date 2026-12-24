@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
 <title id="title">Three conics and their tangent-defined points P, Q and R</title>
 <desc id="desc">The parabola y equals x squared contains P at (2,4). The circle x squared plus y squared equals two contains Q at (1,1). The ellipse x squared plus four y squared equals eight contains R at (2,1). The triangle PQR is drawn.</desc>
-<rect width="760" height="520" rx="18" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-border)" stroke-width="1">
 <path d="M90 60H680M90 120H680M90 180H680M90 240H680M90 300H680M90 360H680M90 420H680"/>
 <path d="M150 45V470M210 45V470M270 45V470M330 45V470M390 45V470M450 45V470M510 45V470M570 45V470M630 45V470"/>
@@ -17,11 +17,11 @@
 <circle cx="270" cy="180" r="7"/><circle cx="210" cy="360" r="7"/><circle cx="270" cy="360" r="7"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
-<text x="285" y="172" font-weight="700">P (2, 4)</text><text x="180" y="350" text-anchor="end" font-weight="700">Q (1, 1)</text><text x="283" y="382" font-weight="700">R (2, 1)</text>
-<text x="695" y="444">x</text><text x="165" y="48">y</text><text x="158" y="438">O</text>
-<text x="430" y="100" fill="var(--n0ct-primary)">Parabola: y = x²</text>
-<text x="430" y="130" fill="var(--n0ct-secondary)">Circle: x² + y² = 2</text>
-<text x="430" y="160" fill="var(--n0ct-accent)">Ellipse: x² + 4y² = 8</text>
-<text x="430" y="210" fill="var(--n0ct-warning)">Triangle PQR</text>
+<text x="285" y="172" font-weight="700" fill="var(--n0ct-text-primary)">P (2, 4)</text><text x="180" y="350" text-anchor="end" font-weight="700" fill="var(--n0ct-text-primary)">Q (1, 1)</text><text x="283" y="382" font-weight="700" fill="var(--n0ct-text-primary)">R (2, 1)</text>
+<text x="695" y="444" fill="var(--n0ct-text-primary)">x</text><text x="165" y="48" fill="var(--n0ct-text-primary)">y</text><text x="158" y="438" fill="var(--n0ct-text-primary)">O</text>
+<text x="430" y="100" fill="var(--n0ct-text-primary)">Parabola: y = x²</text>
+<text x="430" y="130" fill="var(--n0ct-text-primary)">Circle: x² + y² = 2</text>
+<text x="430" y="160" fill="var(--n0ct-text-primary)">Ellipse: x² + 4y² = 8</text>
+<text x="430" y="210" fill="var(--n0ct-text-primary)">Triangle PQR</text>
 </g>
 </svg>
