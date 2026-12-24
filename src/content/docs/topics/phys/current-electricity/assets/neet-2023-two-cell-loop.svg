@@ -1,8 +1,8 @@
-<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">NEET 2023 two-cell single-loop circuit</title>
 <desc id="desc">A rectangular single loop has a 2 ohm resistor, a 10 volt cell with its positive plate towards junction E, a 5 volt cell also with its positive plate towards E, and a 1 ohm resistor along the upper branch. The lower branch contains a 7 ohm resistor. Current flows from A to B along the top branch.</desc>
 <defs><marker id="neet-loop-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
-<rect width="900" height="430" fill="var(--n0ct-surface)"/>
+
 <g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M140 120H200M290 120H360M440 120H525M605 120H625M715 120H710V300H600M510 300H430M340 300H140V120"/>
 </g>
