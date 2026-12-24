@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
   <title id="title">Organic chemistry reaction bridge from haloalkanes to alcohols</title>
   <desc id="desc">A white-background flow diagram showing haloalkane conversion by aqueous hydroxide to alcohol, by magnesium in dry ether to Grignard reagent, and by alcoholic potassium hydroxide and heat to alkene. Grignard reagent reacts with methanal, other aldehydes, or ketones followed by acid work-up to form primary, secondary, or tertiary alcohols.</desc>
-  <rect width="1100" height="510" fill="var(--n0ct-base)"/>
+  
   <g font-family="Arial, Helvetica, sans-serif" fill="var(--n0ct-text-primary)">
     <text x="550" y="38" text-anchor="middle" font-size="23" font-weight="700">One substrate, different reaction conditions</text>
     <rect x="38" y="190" width="175" height="82" rx="10" fill="var(--n0ct-highlight)" stroke="var(--n0ct-border)" stroke-width="2"/>
