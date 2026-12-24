@@ -134,7 +134,7 @@ This is the quick-use reference for high-frequency Organic Chemistry. It must be
 
 For each C6–C9 chapter, add only verified high-frequency items from its inspected textbook, official syllabus and relevant question sources to the **existing category**. Do not create a new chapter section or duplicate the full chapter Rule Sheet. Keep each item concise but retain substrate limitations, exact reagent/conditions, product and work-up. Mark CHSE-core and entrance-only scope accurately. Include a source/chapter cue so each reference remains traceable. Grignard is a reagent family and belongs in the reagent/conversion sections; it is not a named reaction.
 
-Use a small number of clear, chemically accurate diagrams where a pathway or comparison is easier to understand visually. All static science assets require an explicit solid white background, dark legible labels, alt text and screen-fit styling. Link this page from the Chemistry sidebar, Chemistry overview and Chemistry syllabus. Update it in the same PR as each Organic chapter; do not bulk-fill future chapters.
+Use a small number of clear, chemically accurate diagrams where a pathway or comparison is easier to understand visually. Follow [09-visual-assets.md](09-visual-assets.md): simple verified reaction maps/plots may use transparent palette-aware ThemeSvg; complex structures or source-specific mechanisms should use accurate sourced images. Sourced figures require meaningful alt text, visible attribution and screen-fit styling. Link this page from the Chemistry sidebar, Chemistry overview and Chemistry syllabus. Update it in the same PR as each Organic chapter; do not bulk-fill future chapters.
 
 ## 9. Required PR reporting
 
