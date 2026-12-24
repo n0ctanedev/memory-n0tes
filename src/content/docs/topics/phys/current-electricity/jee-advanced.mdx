@@ -1,0 +1,215 @@
+---
+title: "Current Electricity — JEE Advanced"
+description: "Four official JEE Advanced Physics questions on Wheatstone bridges, meter bridges, resistor networks and drift velocity, with independently checked solutions."
+sidebar:
+  label: "JEE Advanced"
+  order: 6
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import resistorNetwork2022Svg from './assets/jee-adv-2022-p1-q10-resistor-network.svg?raw';
+
+# Current Electricity — JEE Advanced
+
+<Callout tone="note" title="Source and scope">
+  This is a deliberately short bank of **four distinct official-paper questions** verified against the original JEE Advanced papers. The 2026 syllabus includes electric current, Ohm's law, resistance/cell combinations, Kirchhoff's laws and heating effect. Numerical answers below are independently derived; the 2026 Paper 2 Q1 choice is also checked against the official final key. No unverified questions have been added to reach a target count.
+</Callout>
+
+## Official-paper-verified questions
+
+<Quiz id="ce-adv-2020-p2-q14" title="JEE Advanced 2020 · Paper 2 · Q14">
+**Official numerical-value question · answer independently derived · round to two decimal places**
+
+A Wheatstone bridge is initially balanced. Its four arms are $R_1=60\,\Omega$, $R_2=100\,\Omega$, $R_3=300\,\Omega$ and $R_4=500\,\Omega$. A $50\,\mathrm V$ ideal cell is connected between the bridge supply nodes $P$ and $Q$. The temperature coefficient of $R_3$ is $0.0004\,^{\circ}\mathrm C^{-1}$. If $R_3$ is heated by $100\,^{\circ}\mathrm C$, find the voltage developed between the bridge midpoints $S$ and $T$, in volt.
+
+[Official JEE Advanced 2020 Paper 2 · Q14 · printed page 8](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=8)
+
+**Enter the numerical value (V):** [[0.27]]
+
+---
+
+**Solution**
+
+The heated resistance is
+
+$$
+R_3'=R_3(1+\alpha\Delta T)
+=300(1+0.0004\times100)=312\,\Omega.
+$$
+
+The two supply branches are independent voltage dividers. Taking $V_Q=0$ and $V_P=50\,\mathrm V$,
+
+$$
+V_S=50\frac{312}{60+312}=41.9355\,\mathrm V,
+$$
+
+$$
+V_T=50\frac{500}{100+500}=41.6667\,\mathrm V.
+$$
+
+Therefore,
+
+$$
+V_S-V_T=0.2688\,\mathrm V\approx\boxed{0.27\,\mathrm V}.
+$$
+
+The sign is positive for the polarity shown in the official diagram; the question asks for the voltage developed between $S$ and $T$.
+</Quiz>
+
+<Quiz id="ce-adv-2021-p2-q17" title="JEE Advanced 2021 · Paper 2 · Q17">
+**Official non-negative-integer question · answer independently derived**
+
+A meter bridge has wire resistance $R_0=50\,\Omega$. The circuit also contains a resistance $R_0/2$, a cell of emf $E$ and internal resistance $r_1$, and a second cell of emf $E/2$ with internal resistance $r$ and a galvanometer. The null point is at $l=72\,\mathrm{cm}$ from the left end of the bridge wire. Find $r_1$ in ohm.
+
+[Official JEE Advanced 2021 Paper 2 · Q17 · printed page 9](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=9)
+
+**Enter the non-negative integer (Ω):** [[3]]
+
+---
+
+**Solution**
+
+At null deflection, no current flows through the branch containing the second cell, its internal resistance and the galvanometer. Hence the internal resistance $r$ does not contribute a potential drop.
+
+The main-loop current is
+
+$$
+I=\frac{E}{r_1+R_0/2+R_0}
+=\frac{E}{r_1+75}.
+$$
+
+The potential drop along the first $72\%$ of the uniform meter-bridge wire is
+
+$$
+I\left(0.72R_0\right)=36I.
+$$
+
+Using the polarity of the two cells shown in the question diagram, the null condition is
+
+$$
+\frac E2=I(r_1+36).
+$$
+
+Substitute the main-loop current:
+
+$$
+\frac E2=\frac{E(r_1+36)}{r_1+75}
+\Rightarrow r_1+75=2r_1+72.
+$$
+
+Thus $\boxed{r_1=3\,\Omega}$.
+</Quiz>
+
+<Quiz id="ce-adv-2022-p1-q10" title="JEE Advanced 2022 · Paper 1 · Q10">
+**Official-paper-verified multiple-correct question · one or more options may be correct**
+
+The figure shows a circuit containing eight resistors, each of resistance $1\,\Omega$, labelled $R_1$ to $R_8$, and two ideal batteries with emfs $\varepsilon_1=12\,\mathrm V$ and $\varepsilon_2=6\,\mathrm V$. Select **all** correct statements.
+
+<ThemeSvg svg={resistorNetwork2022Svg} />
+
+[Official JEE Advanced 2022 Paper 1 · Q10 · printed page 5](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=5)
+
+- [x] (A) The magnitude of current flowing through $R_1$ is $7.2\,\mathrm A$.
+- [x] (B) The magnitude of current flowing through $R_2$ is $1.2\,\mathrm A$.
+- [x] (C) The magnitude of current flowing through $R_3$ is $4.8\,\mathrm A$.
+- [x] (D) The magnitude of current flowing through $R_5$ is $2.4\,\mathrm A$.
+
+---
+
+**Solution**
+
+Take the central junction as $0\,\mathrm V$. Applying Kirchhoff's current law at the four outer vertices, with the source polarities as drawn, gives
+
+$$
+V_L=+1.2\,\mathrm V,\quad
+V_T=-1.2\,\mathrm V,\quad
+V_R=-4.8\,\mathrm V,\quad
+V_B=-1.2\,\mathrm V.
+$$
+
+The ideal-cell terminals adjacent to the $R_3$ and $R_1$ branches are at $V_L-6=-4.8\,\mathrm V$ and $-12\,\mathrm V$, respectively. Therefore,
+
+$$
+I_{R_1}=\frac{|-12-(-4.8)|}{1}=7.2\,\mathrm A,
+$$
+
+$$
+I_{R_2}=\frac{|-1.2-0|}{1}=1.2\,\mathrm A,
+$$
+
+$$
+I_{R_3}=\frac{|-4.8-0|}{1}=4.8\,\mathrm A,
+$$
+
+$$
+I_{R_5}=\frac{|1.2-(-1.2)|}{1}=2.4\,\mathrm A.
+$$
+
+All four statements are correct.
+</Quiz>
+
+<Quiz id="ce-adv-2026-p2-q1" title="JEE Advanced 2026 · Paper 2 · Q1">
+**Official single-correct question · answer checked against the official final answer key**
+
+A metal wire of cross-sectional area $0.5\,\mathrm{mm^2}$ and length $100\,\mathrm m$ is connected across a battery of emf $2\,\mathrm V$ and internal resistance $1\,\Omega$. The metal has density $6.35\times10^3\,\mathrm{kg\,m^{-3}}$, atomic mass $63.5\,\mathrm{g\,mol^{-1}}$ and electrical conductivity $2\times10^8\,\mathrm{S\,m^{-1}}$. Assume one conduction electron per atom. Take Avogadro's number as $6\times10^{23}$ and the electron charge as $1.6\times10^{-19}\,\mathrm C$. Find the electron drift velocity in $\mathrm{mm\,s^{-1}}$.
+
+[Official JEE Advanced 2026 Paper 2 · Q1 · printed page 1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10) · [Official final answer key · Paper 2](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
+
+- [ ] (A) $0.052$
+- [ ] (B) $0.104$
+- [x] (C) $0.208$
+- [ ] (D) $0.156$
+
+---
+
+**Solution**
+
+The wire resistance is
+
+$$
+R=\frac{L}{\sigma A}
+=\frac{100}{(2\times10^8)(0.5\times10^{-6})}
+=1\,\Omega.
+$$
+
+The total circuit resistance is $R+r=2\,\Omega$, so $I=2/2=1\,\mathrm A$.
+
+The number density of conduction electrons is
+
+$$
+n=\frac{\rho}{M}N_A
+=\frac{6.35\times10^3}{0.0635}
+(6\times10^{23})
+=6\times10^{28}\,\mathrm{m^{-3}}.
+$$
+
+Using $I=neAv_d$,
+
+$$
+v_d=\frac{1}{(6\times10^{28})(1.6\times10^{-19})(0.5\times10^{-6})}
+=2.083\times10^{-4}\,\mathrm{m\,s^{-1}}.
+$$
+
+Thus $v_d=0.2083\,\mathrm{mm\,s^{-1}}$, so option **(C)** is correct. The official final key also marks option C.
+</Quiz>
+
+<QuizResults />
+
+## Coverage and source notes
+
+- **Count:** four distinct question stems, all matched to official English paper PDFs.
+- **Answer verification:** the 2020, 2021 and 2022 solutions above are independently recomputed from the official stems/figures. The 2026 option is additionally checked against the official final key.
+- **Why only four:** the bank is not padded with questions from adjacent chapters or secondary transcriptions that could not be verified against an original paper. The 2026 syllabus also places magnetic moment of a current loop and moving-coil galvanometer under the neighbouring current-magnetism topics, not this chapter.
+- **Scope reference:** the latest published syllabus used for this audit is JEE Advanced 2026. The official JEE Advanced 2027 syllabus page still says “Coming soon”; this bank does not claim confirmed 2027 coverage.
+
+## Official source index
+
+1. [JEE Advanced official past question papers archive](https://jeeadv.ac.in/archive.html)
+2. [2020 Paper 2 · Q14](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=8)
+3. [2021 Paper 2 · Q17](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=9)
+4. [2022 Paper 1 · Q10](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=5)
+5. [2026 Paper 2 · Q1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10) and [official final answer key](https://jeeadv.ac.in/documents/p2_solutions_final.pdf)
+6. [JEE Advanced 2026 official Information Brochure · Physics syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=81)
+7. [JEE Advanced 2027 official syllabus page](https://jeeadv.ac.in/syllabus.html)
