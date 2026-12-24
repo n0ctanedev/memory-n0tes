@@ -8,38 +8,19 @@ sidebar:
 
 # Probability — Boards Questions
 
-## Quick navigation
-
-- [Exercise 6(a) — Conditional probability, multiplication and independence](#exercise-6a-conditional-probability-multiplication-and-independence)
-- [Exercise 6(b) — Sequential and repeated events](#exercise-6b-sequential-and-repeated-events)
-- [Exercise 6(c) — Total probability and Bayes' theorem](#exercise-6c-total-probability-and-bayes-theorem)
-- [Exercise 6(d) — Random variables and distributions](#exercise-6d-random-variables-and-distributions)
-
 **Primary textbook:** [Elements of Mathematics, Class XII, Part 1 — Chapter 6: Probability (maintainer-supplied PDF)](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf), Odisha State Bureau of Textbook Preparation and Production, 2017 edition, ISBN 978-81-8005-397-9.
 
 The question statements below are taken from the printed Elements exercises; original exercise and question numbers are retained. Worked solutions are supplied for revision. The regular CHSE Class XII Unit VI scope includes conditional probability, multiplication theorem, independent events, total probability, Bayes' theorem, random variables, probability distributions and the mean of a random variable. Q31–Q33 add direct Exercise 6(d) items for these topics. The variance subpart of Exercise 6(d) Q2 is omitted because variance is not listed in CHSE Unit VI.
 
-## Exercise 6(a): Conditional probability, multiplication and independence
+## Quick navigation
 
-### Q01 — Elements, Exercise 6(a), Question 1
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-Two balls are drawn from a bag containing 5 white and 7 black balls. Find the probability of selecting 2 white balls if
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-(i) the first ball is replaced before drawing the second.
+## 2 Marks
 
-(ii) the first ball is not replaced before drawing the second.
-
-**Answer**
-
-(i) With replacement, both draws have probability $5/12$ of being white:
-
-$\boxed{P(WW)=\frac{5}{12}\times\frac{5}{12}=\frac{25}{144}}$.
-
-(ii) Without replacement, one white ball is removed after the first draw:
-
-$\boxed{P(WW)=\frac{5}{12}\times\frac{4}{11}=\frac{5}{33}}$.
-
-### Q02 — Elements, Exercise 6(a), Question 2
+### 1 - Two cards are drawn from a pack of
 
 Two cards are drawn from a pack of 52 cards; find the probability that
 
@@ -57,21 +38,7 @@ $\boxed{\frac{39}{51}=\frac{13}{17}}$.
 
 $\boxed{\frac{48}{51}=\frac{16}{17}}$.
 
-### Q03 — Elements, Exercise 6(a), Question 3
-
-Do both parts of problem 2 if 3 cards drawn at random.
-
-**Answer**
-
-(i) All three suits must be different. After the first card, there are 39 choices of a different suit and then 26 choices from the two unused suits:
-
-$\boxed{\frac{39}{51}\times\frac{26}{50}=\frac{169}{425}}$.
-
-(ii) All three denominations must be different. After the first card, 48 cards have a different denomination; after the second, 44 remain:
-
-$\boxed{\frac{48}{51}\times\frac{44}{50}=\frac{352}{425}}$.
-
-### Q04 — Elements, Exercise 6(a), Question 4
+### 2 - Do both parts of problem 2 if 4
 
 Do both parts of problem 2 if 4 cards are drawn at random.
 
@@ -85,7 +52,7 @@ $\boxed{\frac{39}{51}\times\frac{26}{50}\times\frac{13}{49}=\frac{2197}{20825}}$
 
 $\boxed{\frac{48}{51}\times\frac{44}{50}\times\frac{40}{49}=\frac{2816}{4165}}$.
 
-### Q05 — Elements, Exercise 6(a), Question 5
+### 3 - A lot contains 15 items of which 5
 
 A lot contains 15 items of which 5 are defective. If three items are drawn at random, find the probability that
 
@@ -105,7 +72,7 @@ $\boxed{\frac{5}{15}\times\frac{4}{14}\times\frac{3}{13}=\frac{2}{91}}$.
 
 $\boxed{\frac{10}{15}\times\frac{9}{14}\times\frac{8}{13}=\frac{24}{91}}$.
 
-### Q06 — Elements, Exercise 6(a), Question 6
+### 4 - A pair of dice is thrown
 
 A pair of dice is thrown. Find the probability of getting a sum of at least 9 if 5 appears on at least one of the dice.
 
@@ -115,7 +82,7 @@ Let $A$ be the event that the sum is at least 9 and $B$ the event that at least 
 
 $\boxed{P(A\mid B)=\frac{5}{11}}$.
 
-### Q07 — Elements, Exercise 6(a), Question 7
+### 5 - A pair of dice is thrown
 
 A pair of dice is thrown. If the two numbers appearing are different, find the probability that
 
@@ -141,27 +108,7 @@ $\boxed{\frac{8}{30}=\frac{4}{15}}$.
 
 $\boxed{\frac{10}{30}=\frac{1}{3}}$.
 
-### Q08 — Elements, Exercise 6(a), Question 8
-
-In a class 30% of the students fail in Mathematics, 20% of the students fail in English and 10% fail in both. A student is selected at random.
-
-(i) If he has failed in English, what is the probability that he has failed in Mathematics?
-
-(ii) If he has failed in Mathematics, what is the probability that he has failed in English?
-
-(iii) What is the probability that he has failed in both?
-
-**Answer**
-
-Let $M$ and $E$ denote failure in Mathematics and English. Given $P(M)=0.30$, $P(E)=0.20$ and $P(M\cap E)=0.10$:
-
-(i) $\boxed{P(M\mid E)=\frac{0.10}{0.20}=\frac12}$.
-
-(ii) $\boxed{P(E\mid M)=\frac{0.10}{0.30}=\frac13}$.
-
-(iii) $\boxed{P(M\cap E)=0.10=\frac{1}{10}}$.
-
-### Q09 — Elements, Exercise 6(a), Question 9
+### 6 - If A, B are two events such that
 
 If A, B are two events such that $P(A)=0.3$, $P(B)=0.4$, $P(A\cup B)=0.6$, find
 
@@ -191,7 +138,7 @@ $\boxed{P(A\mid B^c)=0.2/0.6=1/3}$.
 
 $\boxed{P(B\mid A^c)=0.3/0.7=3/7}$.
 
-### Q10 — Elements, Exercise 6(a), Question 10
+### 7 - If A, B are events such that P(A)=0.6,
 
 If A, B are events such that $P(A)=0.6$, $P(B)=0.4$ and $P(A\cap B)=0.2$, then find
 
@@ -217,67 +164,7 @@ $\boxed{P(A\mid B^c)=0.4/0.6=2/3}$.
 
 $\boxed{P(B\mid A^c)=0.2/0.4=1/2}$.
 
-### Q11 — Elements, Exercise 6(a), Question 11
-
-If A and B are independent events, show that
-
-(i) $A^{c}$ and $B^{c}$ are independent,
-
-(ii) A and $B^{c}$ are independent,
-
-(iii) $A^{c}$ and B are independent.
-
-**Answer**
-
-Since A and B are independent, $P(A\cap B)=P(A)P(B)$.
-
-(i)
-
-$\begin{aligned}P(A^c\cap B^c)&=1-P(A\cup B)\\&=1-P(A)-P(B)+P(A)P(B)\\&=(1-P(A))(1-P(B))\\&=P(A^c)P(B^c).\end{aligned}$
-
-(ii)
-
-$\begin{aligned}P(A\cap B^c)&=P(A)-P(A\cap B)\\&=P(A)-P(A)P(B)\\&=P(A)P(B^c).\end{aligned}$
-
-(iii)
-
-$\begin{aligned}P(A^c\cap B)&=P(B)-P(A\cap B)\\&=P(B)-P(A)P(B)\\&=P(A^c)P(B).\end{aligned}$
-
-Each intersection factors into the product of its marginal probabilities; all three pairs are independent.
-
-### Q12 — Elements, Exercise 6(a), Question 12
-
-Two different digits are selected at random from the digits 1 through 9.
-
-(i) If the sum is even, what is the probability that 3 is one of the digits selected?
-
-(ii) If the sum is odd, what is the probability that 3 is one of the digits selected?
-
-(iii) If 3 is one of the digits selected, what is the probability that the sum is odd?
-
-(iv) If 3 is one of the digits selected, what is the probability that the sum is even?
-
-**Answer**
-
-There are 5 odd and 4 even digits.
-
-(i) Even-sum pairs: $\binom52+\binom42=16$. To include 3 and have an even sum, the other digit must be one of the 4 remaining odd digits:
-
-$\boxed{\frac{4}{16}=\frac14}$.
-
-(ii) Odd-sum pairs: $5\times4=20$. With 3 selected, the other digit must be even; there are 4 choices:
-
-$\boxed{\frac{4}{20}=\frac15}$.
-
-(iii) Given that 3 is selected, 8 other digits are possible. An odd sum requires one of the 4 even digits:
-
-$\boxed{\frac48=\frac12}$.
-
-(iv) An even sum requires one of the 4 other odd digits:
-
-$\boxed{\frac48=\frac12}$.
-
-### Q13 — Elements, Exercise 6(a), Question 13
+### 8 - If P(A)=0.4, P(B\mid A)=0.3 and P(B^{c}\mid A^{c})=0.2, find
 
 If $P(A)=0.4$, $P(B\mid A)=0.3$ and $P(B^{c}\mid A^{c})=0.2$, find
 
@@ -309,7 +196,7 @@ $\boxed{P(A\mid B)=\frac{0.12}{0.60}=0.2}$.
 
 (v) $\boxed{P(A\cup B)=0.4+0.6-0.12=0.88}$.
 
-### Q14 — Elements, Exercise 6(a), Question 14
+### 9 - If P(A)=0.6, P(B\mid A)=0.5, find P(A\cup B) if
 
 If $P(A)=0.6$, $P(B\mid A)=0.5$, find $P(A\cup B)$ if A, B are independent.
 
@@ -321,7 +208,7 @@ Independence gives $P(A\cap B)=P(A)P(B)$, so $P(B)=0.3/0.6=0.5$.
 
 $\boxed{P(A\cup B)=0.6+0.5-0.3=0.8}$.
 
-### Q15 — Elements, Exercise 6(a), Question 15
+### 10 - Two cards are drawn in succession from a
 
 Two cards are drawn in succession from a deck of 52 cards. What is the probability that both cards are of denomination greater than 2 and less than 9?
 
@@ -331,7 +218,7 @@ The eligible denominations are 3, 4, 5, 6, 7 and 8: 24 cards. Drawing without re
 
 $\boxed{\frac{24}{52}\times\frac{23}{51}=\frac{46}{221}}$.
 
-### Q16 — Elements, Exercise 6(a), Question 16
+### 11 - From a bag containing 5 black and 7
 
 From a bag containing 5 black and 7 white balls, 3 balls are drawn in succession. Find the probability that
 
@@ -349,7 +236,7 @@ $\begin{aligned}P(\text{same colour})&=\frac5{12}\frac4{11}\frac3{10}+\frac7{12}
 
 $\boxed{P(\text{both colours})=1-\frac9{44}=\frac{35}{44}}$.
 
-### Q17 — Elements, Exercise 6(a), Question 17
+### 12 - A die is rolled until a 6 is
 
 A die is rolled until a 6 is obtained. What is the probability that
 
@@ -369,37 +256,7 @@ $\boxed{\frac56\times\frac16=\frac5{36}}$.
 
 $\boxed{\left(\frac56\right)^2\times\frac16=\frac{25}{216}}$.
 
-### Q18 — Elements, Exercise 6(a), Question 18
-
-A person takes 3 tests in succession. The probability of his (her) passing the first test is 0.8. The probability of passing each successive test is 0.8 or 0.5 according as he passes or fails the preceding test. Find the probability of his (her) passing at least 2 tests.
-
-**Answer**
-
-Let S and F denote passing and failing. The paths with at least two passes are SSS, SSF, SFS and FSS.
-
-$\begin{aligned}P(\text{at least 2 passes})&=0.8^3+0.8^2(0.2)+0.8(0.2)(0.5)+(0.2)(0.5)(0.8)\\&=0.512+0.128+0.080+0.080\\&=\boxed{0.8}.\end{aligned}$
-
-### Q19 — Elements, Exercise 6(a), Question 19
-
-A person takes 4 tests in succession. The probability of his (her) passing the first test is $p$, that of his (her) passing each succeeding test is $p$ or $p/2$ depending on his (her) passing or failing the preceding test. Find the probability of his (her) passing
-
-(i) at least three tests.
-
-(ii) just three tests.
-
-**Answer**
-
-The four paths with exactly three passes are SSSF, SSFS, SFSS and FSSS. Their probabilities are $p^3(1-p)$ and three copies of $p^3(1-p)/2$. The path SSSS has probability $p^4$.
-
-(i)
-
-$\boxed{P(\text{at least 3})=p^4+\frac52p^3(1-p)=\frac{p^3(5-3p)}2}$.
-
-(ii)
-
-$\boxed{P(\text{exactly 3})=p^3(1-p)+3\frac{p^3(1-p)}2=\frac52p^3(1-p)}$.
-
-### Q20 — Elements, Exercise 6(a), Question 20
+### 13 - Given that all three faces are different in
 
 Given that all three faces are different in a throw of three dice, find the probability that
 
@@ -419,7 +276,181 @@ $\boxed{P(\text{at least one six}\mid\text{all different})=1-\frac{10}{20}=\frac
 
 $\boxed{\frac3{20}}$.
 
-### Q21 — Elements, Exercise 6(a), Question 22
+### 14 - A and B play a game by alternately
+
+A and B play a game by alternately throwing a pair of dice. One who throws 8 wins the game. If A starts the game, find their chances of winning.
+
+**Answer**
+
+The probability of throwing a sum of 8 is $p=5/36$; failure has probability $q=31/36$. A wins on A's first turn or after two failed turns:
+
+$\begin{aligned}P(A\text{ wins})&=p+q^2p+q^4p+\cdots\\&=\frac{p}{1-q^2}\\&=\boxed{\frac{36}{67}}.\end{aligned}$
+
+B wins after A fails:
+
+$\boxed{P(B\text{ wins})=\frac{qp}{1-q^2}=\frac{31}{67}}$.
+
+### 15 - A, B, C play a game by throwing
+
+A, B, C play a game by throwing a pair of dice in that order. One who throws 8 wins the game. If A starts the game, find their chances of winning.
+
+**Answer**
+
+Let $p=5/36$ be the chance of throwing 8 and $q=31/36$ the chance of not throwing 8. The chances are geometric series over cycles of three turns:
+
+$\begin{aligned}P(A\text{ wins})&=\frac{p}{1-q^3}=\boxed{\frac{1296}{3373}},\\P(B\text{ wins})&=\frac{qp}{1-q^3}=\boxed{\frac{1116}{3373}},\\P(C\text{ wins})&=\frac{q^2p}{1-q^3}=\boxed{\frac{961}{3373}}.\end{aligned}$
+
+The three probabilities add to 1.
+
+### 16 - There are 6 white and 4 black balls
+
+There are 6 white and 4 black balls in a bag. If four are drawn successively (and not replaced), find the probability that they are alternately of different colour.
+
+**Answer**
+
+The two possible alternating orders are WBWB and BWBW.
+
+$\begin{aligned}P(WBWB)&=\frac6{10}\frac4{9}\frac5{8}\frac3{7}=\frac1{14},\\P(BWBW)&=\frac4{10}\frac6{9}\frac3{8}\frac5{7}=\frac1{14}.\end{aligned}$
+
+$\boxed{P(\text{alternating colours})=\frac1{14}+\frac1{14}=\frac17}$.
+
+### 17 - If you throw a pair of dice n
+
+If you throw a pair of dice $n$ times, find the probability of getting at least one doublet.
+
+**Answer**
+
+For one throw, a doublet has probability $6/36=1/6$, so no doublet has probability $5/6$. The throws are independent:
+
+$\boxed{P(\text{at least one doublet})=1-\left(\frac56\right)^n}$.
+
+### 18 - Take the data of question number 3
+
+Take the data of question number 3. If a member from any one of the adult population of the village, chosen at random, happens to be above poverty line, then estimate the probability that he is a farmer.
+
+**Answer**
+
+From Question 29, $P(A)=0.21$. Also, $P(F\cap A)=0.5(0.1)=0.05$.
+
+$\boxed{P(F\mid A)=\frac{P(F\cap A)}{P(A)}=\frac{0.05}{0.21}=\frac5{21}}$.
+
+## 3 Marks
+
+### 1 - Two balls are drawn from a bag containing
+
+Two balls are drawn from a bag containing 5 white and 7 black balls. Find the probability of selecting 2 white balls if
+
+(i) the first ball is replaced before drawing the second.
+
+(ii) the first ball is not replaced before drawing the second.
+
+**Answer**
+
+(i) With replacement, both draws have probability $5/12$ of being white:
+
+$\boxed{P(WW)=\frac{5}{12}\times\frac{5}{12}=\frac{25}{144}}$.
+
+(ii) Without replacement, one white ball is removed after the first draw:
+
+$\boxed{P(WW)=\frac{5}{12}\times\frac{4}{11}=\frac{5}{33}}$.
+
+### 2 - Do both parts of problem 2 if 3
+
+Do both parts of problem 2 if 3 cards drawn at random.
+
+**Answer**
+
+(i) All three suits must be different. After the first card, there are 39 choices of a different suit and then 26 choices from the two unused suits:
+
+$\boxed{\frac{39}{51}\times\frac{26}{50}=\frac{169}{425}}$.
+
+(ii) All three denominations must be different. After the first card, 48 cards have a different denomination; after the second, 44 remain:
+
+$\boxed{\frac{48}{51}\times\frac{44}{50}=\frac{352}{425}}$.
+
+### 3 - In a class 30% of the students fail
+
+In a class 30% of the students fail in Mathematics, 20% of the students fail in English and 10% fail in both. A student is selected at random.
+
+(i) If he has failed in English, what is the probability that he has failed in Mathematics?
+
+(ii) If he has failed in Mathematics, what is the probability that he has failed in English?
+
+(iii) What is the probability that he has failed in both?
+
+**Answer**
+
+Let $M$ and $E$ denote failure in Mathematics and English. Given $P(M)=0.30$, $P(E)=0.20$ and $P(M\cap E)=0.10$:
+
+(i) $\boxed{P(M\mid E)=\frac{0.10}{0.20}=\frac12}$.
+
+(ii) $\boxed{P(E\mid M)=\frac{0.10}{0.30}=\frac13}$.
+
+(iii) $\boxed{P(M\cap E)=0.10=\frac{1}{10}}$.
+
+### 4 - Two different digits are selected at random from
+
+Two different digits are selected at random from the digits 1 through 9.
+
+(i) If the sum is even, what is the probability that 3 is one of the digits selected?
+
+(ii) If the sum is odd, what is the probability that 3 is one of the digits selected?
+
+(iii) If 3 is one of the digits selected, what is the probability that the sum is odd?
+
+(iv) If 3 is one of the digits selected, what is the probability that the sum is even?
+
+**Answer**
+
+There are 5 odd and 4 even digits.
+
+(i) Even-sum pairs: $\binom52+\binom42=16$. To include 3 and have an even sum, the other digit must be one of the 4 remaining odd digits:
+
+$\boxed{\frac{4}{16}=\frac14}$.
+
+(ii) Odd-sum pairs: $5\times4=20$. With 3 selected, the other digit must be even; there are 4 choices:
+
+$\boxed{\frac{4}{20}=\frac15}$.
+
+(iii) Given that 3 is selected, 8 other digits are possible. An odd sum requires one of the 4 even digits:
+
+$\boxed{\frac48=\frac12}$.
+
+(iv) An even sum requires one of the 4 other odd digits:
+
+$\boxed{\frac48=\frac12}$.
+
+### 5 - A person takes 3 tests in succession
+
+A person takes 3 tests in succession. The probability of his (her) passing the first test is 0.8. The probability of passing each successive test is 0.8 or 0.5 according as he passes or fails the preceding test. Find the probability of his (her) passing at least 2 tests.
+
+**Answer**
+
+Let S and F denote passing and failing. The paths with at least two passes are SSS, SSF, SFS and FSS.
+
+$\begin{aligned}P(\text{at least 2 passes})&=0.8^3+0.8^2(0.2)+0.8(0.2)(0.5)+(0.2)(0.5)(0.8)\\&=0.512+0.128+0.080+0.080\\&=\boxed{0.8}.\end{aligned}$
+
+### 6 - A person takes 4 tests in succession
+
+A person takes 4 tests in succession. The probability of his (her) passing the first test is $p$, that of his (her) passing each succeeding test is $p$ or $p/2$ depending on his (her) passing or failing the preceding test. Find the probability of his (her) passing
+
+(i) at least three tests.
+
+(ii) just three tests.
+
+**Answer**
+
+The four paths with exactly three passes are SSSF, SSFS, SFSS and FSSS. Their probabilities are $p^3(1-p)$ and three copies of $p^3(1-p)/2$. The path SSSS has probability $p^4$.
+
+(i)
+
+$\boxed{P(\text{at least 3})=p^4+\frac52p^3(1-p)=\frac{p^3(5-3p)}2}$.
+
+(ii)
+
+$\boxed{P(\text{exactly 3})=p^3(1-p)+3\frac{p^3(1-p)}2=\frac52p^3(1-p)}$.
+
+### 7 - Three persons hit a target with probabilities \frac12,
 
 Three persons hit a target with probabilities $\frac12$, $\frac13$ and $\frac14$ respectively. If each one shoots at the target once,
 
@@ -439,57 +470,7 @@ $\begin{aligned}P(\text{exactly one hit})&=P(AB^cC^c)+P(A^cBC^c)+P(A^cB^cC)\\&=\
 
 $\boxed{P(\text{first}\mid\text{exactly one})=\frac{1/4}{11/24}=\frac6{11}}$.
 
-## Exercise 6(b): Sequential and repeated events
-
-### Q22 — Elements, Exercise 6(b), Question 3
-
-A and B play a game by alternately throwing a pair of dice. One who throws 8 wins the game. If A starts the game, find their chances of winning.
-
-**Answer**
-
-The probability of throwing a sum of 8 is $p=5/36$; failure has probability $q=31/36$. A wins on A's first turn or after two failed turns:
-
-$\begin{aligned}P(A\text{ wins})&=p+q^2p+q^4p+\cdots\\&=\frac{p}{1-q^2}\\&=\boxed{\frac{36}{67}}.\end{aligned}$
-
-B wins after A fails:
-
-$\boxed{P(B\text{ wins})=\frac{qp}{1-q^2}=\frac{31}{67}}$.
-
-### Q23 — Elements, Exercise 6(b), Question 4
-
-A, B, C play a game by throwing a pair of dice in that order. One who throws 8 wins the game. If A starts the game, find their chances of winning.
-
-**Answer**
-
-Let $p=5/36$ be the chance of throwing 8 and $q=31/36$ the chance of not throwing 8. The chances are geometric series over cycles of three turns:
-
-$\begin{aligned}P(A\text{ wins})&=\frac{p}{1-q^3}=\boxed{\frac{1296}{3373}},\\P(B\text{ wins})&=\frac{qp}{1-q^3}=\boxed{\frac{1116}{3373}},\\P(C\text{ wins})&=\frac{q^2p}{1-q^3}=\boxed{\frac{961}{3373}}.\end{aligned}$
-
-The three probabilities add to 1.
-
-### Q24 — Elements, Exercise 6(b), Question 5
-
-There are 6 white and 4 black balls in a bag. If four are drawn successively (and not replaced), find the probability that they are alternately of different colour.
-
-**Answer**
-
-The two possible alternating orders are WBWB and BWBW.
-
-$\begin{aligned}P(WBWB)&=\frac6{10}\frac4{9}\frac5{8}\frac3{7}=\frac1{14},\\P(BWBW)&=\frac4{10}\frac6{9}\frac3{8}\frac5{7}=\frac1{14}.\end{aligned}$
-
-$\boxed{P(\text{alternating colours})=\frac1{14}+\frac1{14}=\frac17}$.
-
-### Q25 — Elements, Exercise 6(b), Question 7
-
-If you throw a pair of dice $n$ times, find the probability of getting at least one doublet.
-
-**Answer**
-
-For one throw, a doublet has probability $6/36=1/6$, so no doublet has probability $5/6$. The throws are independent:
-
-$\boxed{P(\text{at least one doublet})=1-\left(\frac56\right)^n}$.
-
-### Q26 — Elements, Exercise 6(b), Question 8
+### 8 - Suppose that the probability that your alarm goes
 
 Suppose that the probability that your alarm goes off in the morning is 0.9. If the alarm goes off, the probability is 0.8 that you attend your 8 a.m class. If the alarm does not go off, the probability that you make your 8 a.m. class is 0.5. Find the probability that you make your 8 a.m. class.
 
@@ -499,9 +480,7 @@ Let A denote the alarm going off and M denote making the class.
 
 $\begin{aligned}P(M)&=P(A)P(M\mid A)+P(A^c)P(M\mid A^c)\\&=0.9(0.8)+0.1(0.5)\\&=\boxed{0.77}.\end{aligned}$
 
-## Exercise 6(c): Total probability and Bayes' theorem
-
-### Q27 — Elements, Exercise 6(c), Question 1
+### 9 - There are 3 bags having respectively 4 white,
 
 There are 3 bags having respectively 4 white, 5 black and 3 white, 5 black and 5 white, 2 black balls. A bag is chosen at random and a ball is drawn from it. Find the probability that the ball is white.
 
@@ -511,7 +490,7 @@ The bags are equally likely. Their white-ball probabilities are $4/9$, $3/8$ and
 
 $\begin{aligned}P(W)&=\frac13\left(\frac49+\frac38+\frac57\right)\\&=\frac13\left(\frac{224+189+360}{504}\right)\\&=\boxed{\frac{773}{1512}}.\end{aligned}$
 
-### Q28 — Elements, Exercise 6(c), Question 2
+### 10 - There are 25 girls and 15 boys in
 
 There are 25 girls and 15 boys in class XI and 30 boys and 20 girls in class XII. If a student chosen from a class, selected at random, happens to be a boy, find the probability that he has been chosen from class XII.
 
@@ -525,7 +504,7 @@ By Bayes' theorem,
 
 $\begin{aligned}P(XII\mid B)&=\frac{P(XII)P(B\mid XII)}{P(XI)P(B\mid XI)+P(XII)P(B\mid XII)}\\&=\frac{\frac12\cdot\frac35}{\frac12\cdot\frac38+\frac12\cdot\frac35}\\&=\boxed{\frac8{13}}.\end{aligned}$
 
-### Q29 — Elements, Exercise 6(c), Question 3
+### 11 - Out of the adult population in a village
 
 Out of the adult population in a village 50% are farmers, 30% do business and 20% are service holders. It is known that 10% of the farmers, 20% of the business holders and 50% of service holders are above poverty line. What is the probability that a member chosen from any one of the adult population, selected at random, is above poverty line?
 
@@ -535,20 +514,7 @@ Let A denote being above the poverty line; F, B and S denote farmer, business ho
 
 $\begin{aligned}P(A)&=P(F)P(A\mid F)+P(B)P(A\mid B)+P(S)P(A\mid S)\\&=0.5(0.1)+0.3(0.2)+0.2(0.5)\\&=\boxed{0.21}.\end{aligned}$
 
-### Q30 — Elements, Exercise 6(c), Question 4
-
-Take the data of question number 3. If a member from any one of the adult population of the village, chosen at random, happens to be above poverty line, then estimate the probability that he is a farmer.
-
-**Answer**
-
-From Question 29, $P(A)=0.21$. Also, $P(F\cap A)=0.5(0.1)=0.05$.
-
-$\boxed{P(F\mid A)=\frac{P(F\cap A)}{P(A)}=\frac{0.05}{0.21}=\frac5{21}}$.
-
-
-## Exercise 6(d): Random variables and distributions
-
-### Q31 — Elements, Exercise 6(d), Question 1
+### 12 - State which of the following tables can represent
 
 State which of the following tables can represent a probability distribution of a random variable $X$. Give a reason for each.
 
@@ -568,7 +534,7 @@ A probability distribution requires non-negative probabilities and total probabi
 
 (c) The sum is $2+R+R^2$. For real $R$, this is at least $1.75$, so it cannot equal 1. Hence it is not a distribution.
 
-### Q32 — Elements, Exercise 6(d), Question 8
+### 13 - A random variable X has the following probability
 
 A random variable $X$ has the following probability distribution:
 
@@ -596,7 +562,7 @@ P(2\leq X\leq5)&=9R=0.9.
 \end{aligned}
 $
 
-### Q33 — Elements, Exercise 6(d), Question 2 (distribution and mean parts)
+### 14 - Find the probability distribution and mean of the
 
 Find the probability distribution and mean of the number of doublets in four throws of a pair of fair dice. (The printed question also asks for variance; that subpart is omitted because variance is not listed in regular CHSE Unit VI.)
 
@@ -615,3 +581,33 @@ $
 $
 E(X)=np=4\left(\frac16\right)=\boxed{\frac23}.
 $
+
+## 5 Marks
+
+### 1 - If A and B are independent events, show
+
+If A and B are independent events, show that
+
+(i) $A^{c}$ and $B^{c}$ are independent,
+
+(ii) A and $B^{c}$ are independent,
+
+(iii) $A^{c}$ and B are independent.
+
+**Answer**
+
+Since A and B are independent, $P(A\cap B)=P(A)P(B)$.
+
+(i)
+
+$\begin{aligned}P(A^c\cap B^c)&=1-P(A\cup B)\\&=1-P(A)-P(B)+P(A)P(B)\\&=(1-P(A))(1-P(B))\\&=P(A^c)P(B^c).\end{aligned}$
+
+(ii)
+
+$\begin{aligned}P(A\cap B^c)&=P(A)-P(A\cap B)\\&=P(A)-P(A)P(B)\\&=P(A)P(B^c).\end{aligned}$
+
+(iii)
+
+$\begin{aligned}P(A^c\cap B)&=P(B)-P(A\cap B)\\&=P(B)-P(A)P(B)\\&=P(A^c)P(B).\end{aligned}$
+
+Each intersection factors into the product of its marginal probabilities; all three pairs are independent.
