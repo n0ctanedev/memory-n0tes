@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">IIT-JEE 2011 Paper 1 Q45: coaxial loop inside a current-carrying cylindrical tube</title>
 <desc id="desc">A long cylindrical tube carries a time-varying circumferential surface current. A smaller circular conducting loop sits inside the tube, coaxial with the tube. The changing solenoidal field induces current in the small loop.</desc>
-<rect width="760" height="400" fill="var(--n0ct-base)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M230 65 C160 75 160 320 230 335 M520 65 C590 75 590 320 520 335" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
   <path d="M230 65 H520 M230 335 H520" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
