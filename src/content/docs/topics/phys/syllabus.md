@@ -134,7 +134,7 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 **NEET UG 2026**
 - Unit 13: bar magnet, equivalent solenoid, axial/equatorial field, torque, magnetic field lines, magnetic materials and temperature effects.
-- Included. The chapter does not currently receive a JEE Advanced page: the latest published JEE Advanced 2026 syllabus does not list the permanent-bar-magnet/material-properties material; the 2027 syllabus remains unpublished at this audit.
+- **JEE Advanced boundary:** the latest published 2026 syllabus does not list permanent-bar-magnet/material-properties treatment as a separate scope item. The chapter's JEE Advanced page therefore contains only a clearly labelled historical cross-topic PYQ on a rotating charged cone (current-loop magnetic moment and far-axis dipole field); it does not imply that the full P5 magnet/material-properties syllabus is included. The official 2027 syllabus was still unpublished at the 24 December 2026 audit; recheck when released.
 
 ### P6. Electromagnetic Induction
 
