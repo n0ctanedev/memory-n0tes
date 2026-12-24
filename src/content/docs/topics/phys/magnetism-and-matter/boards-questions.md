@@ -9,15 +9,17 @@ topic: phys
 
 # Magnetism and Matter — Boards Questions
 
-## Sections
-
-[Magnetisation and field lines](#magnetisation-and-field-lines) · [Magnetic susceptibility and materials](#magnetic-susceptibility-and-materials)
-
 The questions below are transcribed from the Odisha Government Class XII Physics Workbook-Cum-Question Bank, Chapter Five, Section B (2 marks each). They are workbook questions, **not claimed as annual CHSE PYQs**. The source section provides only short-answer items for the topics that fall within the current P5 scope; no artificial 3- or 5-mark questions have been added to fill the target.
 
-## Magnetisation and field lines
+## Quick navigation
 
-### Q01 — Intensity of magnetisation
+[2 Marks](#2-marks)
+
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
+
+## 2 Marks
+
+### 1 - Intensity of magnetisation
 
 **Odisha Government Physics Workbook · Chapter Five · Section B · source Q1 · 2 marks**
 
@@ -37,7 +39,7 @@ $
 
 where $\chi_m$ is the magnetic susceptibility. SI unit of $M$ and $H$ is $\mathrm{A\,m^{-1}}$.
 
-### Q02 — Properties of magnetic field lines
+### 2 - Properties of magnetic field lines
 
 **Odisha Government Physics Workbook · Chapter Five · Section B · source Q2 · 2 marks**
 
@@ -49,9 +51,7 @@ State any two properties of magnetic lines of induction.
 3. The tangent to a field line at any point gives the direction of the magnetic field there.
 4. The density of field lines indicates field strength; they are crowded where the field is stronger.
 
-## Magnetic susceptibility and materials
-
-### Q03 — Magnetic susceptibility
+### 3 - Magnetic susceptibility
 
 **Odisha Government Physics Workbook · Chapter Five · Section B · source Q4 · 2 marks**
 
@@ -71,7 +71,7 @@ $
 
 Here $\mu$ is absolute permeability, $\mu_r$ is relative permeability and $\mu_0$ is the permeability of free space. The workbook prints the corresponding expression in a CGS-style convention; the SI relation is used here to keep units consistent.
 
-### Q04 — Paramagnetic and ferromagnetic substances
+### 4 - Paramagnetic and ferromagnetic substances
 
 **Odisha Government Physics Workbook · Chapter Five · Section B · source Q5 · 2 marks**
 
