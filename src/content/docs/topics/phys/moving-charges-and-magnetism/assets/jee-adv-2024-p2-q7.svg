@@ -1,7 +1,7 @@
-<svg style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">JEE Advanced 2024 Paper 2 Question 7: ion in a magnetic-field region</title>
 <desc id="desc">A positive ion enters a rectangular magnetic-field region horizontally from the left. The field points out of the page, so the path bends down, returns to the left boundary and reaches a vertical detector plate to the left of the region. The field region has width w; x is the downward displacement.</desc>
-<rect width="620" height="360" fill="var(--n0ct-base)"/>
+
 <rect x="280" y="48" width="250" height="255" fill="var(--n0ct-highlight)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
 <rect x="215" y="95" width="12" height="210" fill="var(--n0ct-base)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
 <path d="M280 95A110 110 0 0 1 280 315" fill="none" stroke="var(--n0ct-accent)" stroke-width="3"/>
