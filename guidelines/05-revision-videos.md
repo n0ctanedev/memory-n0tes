@@ -50,10 +50,12 @@ The Class XI Organic Foundations page remains an explicit exception and receives
 
 ## Tabs and presentation
 
+- Every video preview must display the full **16:9** frame, including the complete thumbnail/player viewport. The shared `.video-frame` style must use `aspect-ratio: 16 / 9`, `width: 100%` and `overflow: hidden`; its iframe must fill the wrapper with `width: 100%`, `height: 100%`, `display: block` and no fixed pixel height. Never add `height="315"` or another fixed iframe height.
+
 - Put the selector near the top of `index.mdx`, immediately after the H1 and before the chapter notes.
 - Use Starlight `Tabs` and `TabItem` from `@astrojs/starlight/components`, with a unique chapter-specific `syncKey`.
 - Use the exact required labels `Quick Revision` and `Chapter One-Shot`; optional slots use `Focused Revision` and `Extended Chapter One-Shot`.
-- Embed with `https://www.youtube-nocookie.com/embed/<video-id>`, a descriptive iframe title, responsive width and lazy loading.
+- Embed with `https://www.youtube-nocookie.com/embed/<video-id>`, a descriptive iframe title and lazy loading. Use the chapter's `<div class="video-frame">` wrapper and **do not set a fixed pixel height** on the iframe. The wrapper owns a 16:9 aspect ratio; the iframe fills it at `width: 100%; height: 100%`. Do not use the default 315px height.
 - Put one concise credit line below each player: `Channel · Educator · Published: date`. Use "not listed" when a field is unavailable. Do not place syllabus warnings, methodology notes, summaries or verification disclaimers under the player or after the tab group.
 - If a required slot has no eligible public Hindi candidate, leave it empty and record the actual search gap in `resources.md`. Do not fill it with an ineligible channel.
 
