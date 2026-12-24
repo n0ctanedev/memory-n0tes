@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
   <title id="title">Semicircular weight function for the JEE Advanced 2024 shared integral</title>
   <desc id="desc">The graph of g of x equals the square root of pi x over two minus x squared is the upper semicircle of radius pi over four, centred at x equals pi over four. Its area is shaded and the vertical symmetry axis is marked.</desc>
-  <rect width="760" height="430" rx="18" fill="var(--n0ct-base)"/>
+  
   <g stroke="var(--n0ct-border)" stroke-width="1">
     <path d="M100 70H665M100 130H665M100 190H665M100 250H665M100 310H665"/>
     <path d="M100 55V335M220 55V335M340 55V335M460 55V335M580 55V335"/>
