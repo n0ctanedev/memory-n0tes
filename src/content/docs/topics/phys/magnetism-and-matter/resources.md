@@ -76,7 +76,7 @@ The latest published JEE Advanced 2026 syllabus does not list the standalone bar
 
 A separately requested [Magnetism and Matter — JEE Advanced Historical Practice bank](/topics/phys/magnetism-and-matter/jee-advanced/) now contains **20 publisher-practice questions**, selected from **PW, Lakshya JEE Advanced 2026, Physics — Abhedya, Exercise 1**. They are not PYQs and must not be described as current JEE Advanced syllabus coverage.
 
-Selected source locators: Exercise 1 Q1–4, Q6–8, Q10–16, Q19, Q21 and Q44–48. The selected answer key is checked against the publisher's Answer Key (Abhedya), in the same PDF. The page independently works each selected problem and labels the source beneath the question. No historical paper records are presented as verified JEE Advanced PYQs for this chapter.
+Selected source locators: Exercise 1 Q1–4, Q6–8, Q10–16, Q19, Q21, Q44–46 and Q48. The selected answer key is checked against the publisher's Answer Key (Abhedya), in the same PDF. The page independently works each selected problem and labels the source beneath the question. No historical paper records are presented as verified JEE Advanced PYQs for this chapter.
 
 [Publisher source PDF — Abhedya, Exercise 1 (printed page 13 onward)](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/08445508-70c9-47b1-bae0-153458ed2cb1.pdf#page=14) · [Publisher answer-key section](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/08445508-70c9-47b1-bae0-153458ed2cb1.pdf#page=23)
 
