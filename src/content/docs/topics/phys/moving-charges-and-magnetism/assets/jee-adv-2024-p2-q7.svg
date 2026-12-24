@@ -1,12 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title desc">
-<title id="title">JEE Advanced 2024 Paper 2 Question 7: ion in a magnetic-field region</title>
-<desc id="desc">A positive ion enters a rectangular magnetic-field region horizontally from the left. The field points out of the page, so the path bends down, returns to the left boundary and reaches a vertical detector plate to the left of the region. The field region has width w; x is the downward displacement.</desc>
-
-<rect x="280" y="48" width="250" height="255" fill="var(--n0ct-highlight)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
-<rect x="215" y="95" width="12" height="210" fill="var(--n0ct-base)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
-<path d="M280 95A110 110 0 0 1 280 315" fill="none" stroke="var(--n0ct-accent)" stroke-width="3"/>
-<g stroke="var(--n0ct-text-primary)" stroke-width="2" fill="none"><path d="M135 95H275m-9-7 9 7-9 7"/><path d="M280 38H530m-9-7 9 7-9 7"/><path d="M230 95V315"/></g>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="17"><text x="115" y="78" fill="var(--n0ct-text-primary)">Ion, +q</text><text x="115" y="120" fill="var(--n0ct-text-primary)">v</text><text x="325" y="30" fill="var(--n0ct-text-primary)">width w</text><text x="330" y="68" fill="var(--n0ct-text-primary)">B₀ = 0.1 k (out of page)</text><text x="180" y="200" transform="rotate(-90 180 200)" fill="var(--n0ct-text-primary)">Detector</text><text x="238" y="85" fill="var(--n0ct-text-primary)">x₀</text><text x="238" y="208" fill="var(--n0ct-text-primary)">x</text><text x="238" y="300" fill="var(--n0ct-text-primary)">x₁</text><text x="292" y="210" fill="var(--n0ct-text-primary)">r</text><text x="420" y="335" fill="var(--n0ct-text-primary)">schematic, not to scale</text></g>
-<g stroke="var(--n0ct-text-primary)" stroke-width="1.5" fill="none"><path d="M400 95V205m-6-10 6 10 6-10"/></g>
-<g stroke="var(--n0ct-text-primary)" stroke-width="1.5" fill="none"><g transform="translate(335 130)"><circle r="10" fill="none"/><circle r="2.7" fill="var(--n0ct-text-primary)"/></g><g transform="translate(400 130)"><circle r="10" fill="none"/><circle r="2.7" fill="var(--n0ct-text-primary)"/></g><g transform="translate(465 130)"><circle r="10" fill="none"/><circle r="2.7" fill="var(--n0ct-text-primary)"/></g><g transform="translate(335 245)"><circle r="10" fill="none"/><circle r="2.7" fill="var(--n0ct-text-primary)"/></g><g transform="translate(400 245)"><circle r="10" fill="none"/><circle r="2.7" fill="var(--n0ct-text-primary)"/></g><g transform="translate(465 245)"><circle r="10" fill="none"/><circle r="2.7" fill="var(--n0ct-text-primary)"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2024 Paper 2 Question 7 — positive ion in a finite magnetic-field region</title>
+<desc id="desc">A positive singly ionised atom enters a rectangular uniform magnetic-field region horizontally from the left. The magnetic field is out of the page, shown by dots. The positive ion therefore curves downward while it is inside the field region. Its circular path stays inside the rectangular region until it leaves through the lower part of the right boundary. A detector plate is drawn to the left of the region, with the horizontal displacement coordinates referenced to the entry height.</desc>
+<defs><marker id="ion-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-accent)"/></marker></defs>
+<rect x="300" y="70" width="360" height="285" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<!-- B out of page: dot symbols on a regular grid, clipped to field rectangle. -->
+<g fill="var(--n0ct-accent)" stroke="var(--n0ct-accent)">
+  <circle cx="345" cy="110" r="4"/><circle cx="415" cy="110" r="4"/><circle cx="485" cy="110" r="4"/><circle cx="555" cy="110" r="4"/><circle cx="625" cy="110" r="4"/>
+  <circle cx="345" cy="180" r="4"/><circle cx="415" cy="180" r="4"/><circle cx="485" cy="180" r="4"/><circle cx="555" cy="180" r="4"/><circle cx="625" cy="180" r="4"/>
+  <circle cx="345" cy="250" r="4"/><circle cx="415" cy="250" r="4"/><circle cx="485" cy="250" r="4"/><circle cx="555" cy="250" r="4"/><circle cx="625" cy="250" r="4"/>
+  <circle cx="345" cy="320" r="4"/><circle cx="415" cy="320" r="4"/><circle cx="485" cy="320" r="4"/><circle cx="555" cy="320" r="4"/><circle cx="625" cy="320" r="4"/>
+</g>
+<!-- Detector plate is outside the field, to the left. -->
+<rect x="185" y="78" width="12" height="275" fill="var(--n0ct-border)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
+<!-- Incoming horizontal trajectory and the in-field circular arc. -->
+<path d="M75 145H300" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" marker-end="url(#ion-arrow)"/>
+<path d="M300 145A145 145 0 0 1 445 290" fill="none" stroke="var(--n0ct-secondary)" stroke-width="4.5"/>
+<path d="M445 290H660" fill="none" stroke="var(--n0ct-secondary)" stroke-width="2.5" stroke-dasharray="7 7"/>
+<path d="M185 145V290" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M185 145H300M185 290H445" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="5 6"/>
+<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="19">
+  <text x="75" y="120">+q ion, velocity v</text>
+  <text x="480" y="45" text-anchor="middle">Uniform field: B₀ = 0.1 k̂ T (⊙)</text>
+  <text x="180" y="390" text-anchor="middle">Detector plate</text>
+  <text x="335" y="385">Finite-field region</text>
+  <text x="203" y="136">entry height</text>
+  <text x="205" y="281">x</text>
+  <text x="535" y="270">r</text>
+  <text x="380" y="420" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">The curved path is confined to the field region; schematic only.</text>
+</g>
 </svg>
