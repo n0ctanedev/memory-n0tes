@@ -1,17 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d">
-<title id="t">JEE Advanced 2025 Paper 1 Question 5 geometry</title><desc id="d">A conducting square loop moves in the positive y direction into a half-space with uniform magnetic field along positive z. The boundary is y equals zero.</desc>
-
-<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="var(--n0ct-border)"/></pattern></defs>
-<path d="M430 80 L770 80 L770 360 L430 360 Z" fill="url(#dots)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<path d="M130 80 H770" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<rect x="260" y="145" width="170" height="170" fill="var(--n0ct-highlight)" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
-<path d="M320 230 H510" stroke="var(--n0ct-secondary)" stroke-width="5" fill="none"/>
-<path d="M510 230 l-20 -12 v24 z" fill="var(--n0ct-secondary)"/>
-<path d="M565 175 V70" stroke="var(--n0ct-primary)" stroke-width="5" fill="none"/>
-<path d="M565 70 l-12 18 h24 z" fill="var(--n0ct-primary)"/>
-<path d="M130 80 V360" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
-<text x="115" y="55" fill="var(--n0ct-text-primary)">y = 0 boundary</text><text x="300" y="235" fill="var(--n0ct-text-primary)">Square loop</text><text x="350" y="205" fill="var(--n0ct-text-primary)">v₀ ŷ</text>
-<text x="590" y="70" fill="var(--n0ct-text-primary)">B = B₀ k̂</text><text x="605" y="240" fill="var(--n0ct-text-primary)">Field region (y ≥ 0)</text>
-<text x="410" y="390" text-anchor="middle" fill="var(--n0ct-text-primary)">Loop of side L enters the uniform-field half-space; reproduce geometry only.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2025 Paper 1 Question 5 — square loop entering a magnetic-field half-space</title>
+<desc id="desc">A square conducting loop of side L lies in the XY plane, with its edges parallel to the axes. The boundary y equals zero is the X axis. The loop begins on the y-negative side and moves in the positive y direction into the region y greater than or equal to zero. A uniform magnetic field B0 points along positive z in that half-space.</desc>
+<defs><pattern id="field-dots-25" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.2" fill="var(--n0ct-accent)"/></pattern><marker id="entry-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary)"/></marker></defs>
+<!-- Oblique coordinate axes: x down-left, y right, z upward. -->
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M420 315L170 475"/>
+  <path d="M420 315H820"/>
+  <path d="M420 315V70"/>
+  <path d="M170 475L187 449M170 475L200 470"/>
+  <path d="M820 315L794 300M820 315L794 330"/>
+  <path d="M420 70L405 96M420 70L435 96"/>
+</g>
+<!-- Field occupies the positive-y side, bounded by the XZ plane at y=0. -->
+<path d="M420 315H820L820 520H420Z" fill="url(#field-dots-25)" opacity="0.95"/>
+<path d="M420 315L170 475" stroke="var(--n0ct-text-primary)" stroke-width="3.5"/>
+<!-- Square loop in XY plane on the negative-y side, just before entry. -->
+<path d="M250 285L355 218L500 218L395 285Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="5"/>
+<path d="M250 285L250 420L395 420L395 285" fill="none" stroke="var(--n0ct-secondary)" stroke-width="5" opacity="0"/>
+<!-- Side lengths shown as the two axis-parallel edges. -->
+<path d="M250 285L395 285M250 285L355 218" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+<path d="M275 262L379 195" stroke="var(--n0ct-secondary)" stroke-width="2" stroke-dasharray="6 5"/>
+<!-- Motion toward +y / field region. -->
+<path d="M400 190H560" stroke="var(--n0ct-secondary)" stroke-width="4" marker-end="url(#entry-arrow)"/>
+<!-- B along +z. -->
+<path d="M650 270V130" stroke="var(--n0ct-accent)" stroke-width="4"/>
+<path d="M650 130L638 151M650 130L662 151" stroke="var(--n0ct-accent)" stroke-width="4"/>
+<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="20">
+  <text x="827" y="322">+y</text><text x="135" y="493">+x</text><text x="438" y="78">+z</text>
+  <text x="335" y="195">Square loop (side L)</text>
+  <text x="475" y="172">v₀ ŷ</text>
+  <text x="678" y="128">B = B₀ k̂</text>
+  <text x="620" y="430">Field region: y ≥ 0</text>
+  <text x="185" y="250">y &lt; 0</text>
+  <text x="460" y="545" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">Perspective sketch of the official XY-plane geometry; field is confined to y ≥ 0.</text>
+</g>
+</svg>
