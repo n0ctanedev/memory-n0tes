@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title desc" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Hydrogen atom Bohr energy levels</title>
 <desc id="desc">Horizontal energy levels approach zero at the top as n increases. The ground state n equals 1 is shown at minus 13.6 electronvolts; an arrow from n equals 3 to n equals 2 indicates photon emission.</desc>
-<rect width="900" height="420" fill="var(--n0ct-base)"/>
+
 <defs>
   <marker id="down" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 10L10 0Z" fill="var(--n0ct-secondary)"/></marker>
   <style>
