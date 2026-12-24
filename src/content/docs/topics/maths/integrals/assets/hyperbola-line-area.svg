@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="title">Region between a right branch of a hyperbola and a line</title>
 <desc id="desc">The right branch of x squared over nine minus y squared over sixteen equals one and the line eight x minus three y equals twenty-four meet at (3,0) and (5, sixteen thirds). The enclosed region is shaded.</desc>
-<rect width="760" height="430" rx="18" fill="var(--n0ct-base)"/>
+
 <g stroke="var(--n0ct-border)" stroke-width="1">
 <path d="M120 80H680M120 145H680M120 210H680M120 275H680M120 340H680"/>
 <path d="M120 60V365M245 60V365M370 60V365M495 60V365M620 60V365"/>
