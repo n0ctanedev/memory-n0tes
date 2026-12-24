@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
+<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
 <title id="title">Cell with internal resistance supplying an external load</title>
 <desc id="desc">A cell of emf E has internal resistance r and supplies conventional current I through an external load R. The cell's positive terminal is at the top. During discharge the terminal voltage across the load is E minus I times r.</desc>
 <defs><marker id="ce-cell-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>

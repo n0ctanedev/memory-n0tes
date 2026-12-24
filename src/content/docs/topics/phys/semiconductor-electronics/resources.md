@@ -1,23 +1,13 @@
 ---
-title: "Resources"
+title: "Semiconductor Electronics — Resources"
 description: "Syllabus, textbook, question-bank, entrance-paper and revision-video records for Semiconductor Electronics."
+sidebar:
+  label: "Resources"
+  order: 9
 topic: phys
-tags:
-  - Physics
-  - Semiconductor Electronics
-  - Resources
-  - CHSE Odisha
-  - NCERT
-  - Energy Bands
-  - P-N Junction
-  - Diode
-  - Rectifier
-  - JEE Main
-  - JEE Advanced
-  - NEET
 ---
 
-# Sources and revision resources
+# Semiconductor Electronics — Resources
 
 ## Syllabus authority
 
@@ -77,27 +67,14 @@ tags:
 - **Historical Advanced bank count:** **7 historical paper records**. No invented items were added to reach 20.
 - **Visual-question exclusions:** the same compilation also contains rectifier waveform and diode-temperature graph questions. They were not added because the source figure/answer mapping was not sufficiently rechecked in this pass. The 1997 diode network was included and redrawn; its reproduction as PW Lakshya JEE 2025 DPP 2 Q11 is noted but counted only once as a historical paper question.
 
-## Revision videos
+## Revision video record
 
-Both candidates had public YouTube listings when selected. Runtime was not established from the available listing and is intentionally omitted.
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Semiconductor Class 12 Rapid Revision — Chapter 14](https://www.youtube.com/watch?v=W3-xzKartaA) | Next Toppers - 12th Science · Ravi Sir | Hindi · 11 February 2026 |
+| Chapter One-Shot | [Semiconductor Class 12 Physics One Shot — NCERT Revision](https://www.youtube.com/watch?v=XGc2OCsjIdk) | NCERT Wallah (PW) · Akshay Sir | Hindi · 7 February 2026 |
 
-### Quick Revision — Next Toppers
-
-- **Title:** [Semiconductor Class 12 RAPID REVISION | 12th Physics Chapter-14 One Shot | Ravi Sir | CBSE 2026](https://www.youtube.com/watch?v=W3-xzKartaA)
-- **Channel:** Next Toppers - 12th Science.
-- **Educator:** Ravi Sir.
-- **Published:** 11 February 2026.
-- **Coverage:** semiconductor basics, intrinsic/extrinsic material, p-/n-type material and p–n diode.
-- **Scope note:** CBSE/NCERT framing; follow the CHSE scope checkpoint on the chapter page for Odisha Board limits.
-
-### Chapter One-Shot — NCERT Wallah
-
-- **Title:** [Semiconductor 12 Physics One Shot | NCERT Revision | VIJETA 2026](https://www.youtube.com/watch?v=XGc2OCsjIdk)
-- **Channel:** NCERT Wallah.
-- **Educator:** Akshay Sir.
-- **Published:** 7 February 2026.
-- **Coverage:** energy bands, intrinsic/extrinsic semiconductors, p–n junction, diode characteristics, rectification, plus Zener and logic-gate extensions.
-- **Scope note:** entrance-only extensions remain clearly separated on the chapter page.
+The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi Medium branch. The selected narration is Hindi, with English scientific terms.
 
 ## Page and content decisions
 

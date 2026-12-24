@@ -2,7 +2,7 @@
 title: "Magnetism and Matter — Boards Questions"
 description: "Source-backed CHSE Odisha written-response questions on magnetisation, magnetic field lines, susceptibility and magnetic materials."
 sidebar:
-  label: Boards Questions
+  label: "Boards Questions"
   order: 5
 topic: phys
 ---

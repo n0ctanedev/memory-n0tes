@@ -7,7 +7,7 @@ Keep the existing overview's content structure and presentation. The extension c
 - Keep concise, complete, exam-oriented notes.
 - Preserve definitions, laws, conditions, assumptions, units, exceptions, sign conventions, notation, diagrams, graphs, classifications and useful textbook examples.
 - Use headings, tables, callouts and short explanations. Avoid filler, generic study advice and repeated explanations.
-- Put the synced revision-video tabs at the very top of the chapter, before the notes; prefer Hindi/Hinglish candidates when suitable, but do not block another relevant public candidate solely because of language.
+- Put synced revision-video tabs immediately after the H1 and before the notes. Spoken teaching must be Hindi; follow the slot-specific channel priorities in [guidelines/05-revision-videos.md](05-revision-videos.md).
 - Keep the existing chapter map/quick navigation and final revision summary when present.
 - Maths follows Elements notation and treatment; distinguish CHSE scope from textbook extensions where relevant.
 - PCB notes use NCERT terminology and treatment while respecting CHSE scope.
@@ -96,12 +96,15 @@ Use diagrams-and-processes.md for useful biological diagrams, structures, pathwa
 - **Screen-fit is mandatory:** images must use `max-width: 100%`, `height: auto`, preserve aspect ratio and ordinarily `max-height: min(70vh, 760px)`. Do not require horizontal scrolling to view a normal diagram. If content cannot remain legible at screen-fit size, use a more concise diagram or split it into separate figures.
 - Never create a derivations page for Biology.
 
-## Theme-adaptive custom SVG diagrams
+## STEM diagrams and image selection
 
-- Every custom SVG used in published pages must follow the active Starlight-N0ct theme palette and light/dark appearance, including named palette switches.
-- Inline SVG source into its MDX page with a raw asset import (for example, `import diagram from './assets/diagram.svg?raw'`) and render it with `set:html`. A standalone SVG loaded through Markdown/image `src` cannot inherit the page's CSS custom properties.
-- Replace hard-coded page backgrounds, text, grid, borders and series colors with the available `--n0ct-*` CSS variables. Use semantic palette roles (base/surface, text, muted/border, primary/secondary/accent, success/warning) rather than a fixed color scheme.
-- Keep the SVG's `<title>`, `<desc>` and viewBox. Confirm text/lines/fills remain distinguishable in every supported palette and in both light and dark appearance.
+Use the least-complex representation that preserves the scientific meaning and remains readable at normal screen width:
+
+- **Simple original schematics and plots:** prefer a custom `ThemeSvg` when the figure can be expressed cleanly with modest geometry—for example, field-line sketches, simple circuits/coils, ray paths, labelled apparatus outlines or a basic graph. Use the active `--n0ct-*` palette for strokes, accents and series, while keeping the science-image canvas permanently solid white (`#FFFFFF`) and text/labels dark enough to remain legible on white in every theme. Never make the figure's background or label contrast depend on the reader's dark/light mode.
+- **Complex or source-specific figures:** do not force a dense apparatus, multi-branch circuit, intricate graph, detailed textbook plate or exam question figure into a hand-built ThemeSvg. Prefer an accurate, pre-existing static figure from an authoritative/traceable internet source (NCERT, official examination source, scientific publisher or reputable educational source). Preserve the source figure faithfully; download it into the chapter `assets/` folder when practical, otherwise use a stable direct image URL. Put it on an explicit white canvas/wrapper if its source is transparent, and retain source attribution and meaningful alt text.
+- Do not hand-draw a complex figure merely to satisfy theme consistency. An accurate white-background static image is better than a simplified or misleading redraw.
+- Inline custom SVG source into MDX with a raw asset import and render it through the repository's `ThemeSvg` component. Keep `<title>`, `<desc>`, `aria-labelledby`, a viewBox and valid IDs/references. Keep it within content width, preserve aspect ratio and normally below `70vh`.
+- Every diagram/image, themed or static, must remain fully visible without horizontal scrolling. If its labels become unreadable when scaled, choose a better source or split the figure.
 
 ## Formula sheets — optional
 
@@ -109,7 +112,7 @@ Create `formula-sheet.md` when a chapter or subject benefits from a dedicated fo
 
 Use a consistent **setup / conditions → final result** layout. This is a separate rule for `formula-sheet.md`; do not apply it mechanically to the chapter-overview notes, which also box important reusable identities and criteria:
 
-- Box only the final formula or final result that the student should recall or apply. Precede each boxed display-result block with the hidden source marker `<!-- formula-result -->`; this lets the content validator check final results without mistakenly requiring setup/case expressions to be boxed.
+- Box only the final formula or final result that the student should recall or apply. Precede each boxed display-result block with the hidden source marker: use `{/* formula-result */}` in MDX pages and `<!-- formula-result -->` in Markdown pages. This lets the content validator check final results without requiring setup/case expressions to be boxed.
 - Do not box definitions, substitutions, variable declarations, assumptions, domain restrictions, sign conventions, validity conditions, labels, case conditions or intermediate steps.
 - When a result has several cases, show the case condition as ordinary unboxed mathematics, then put only that case's final formula in a box. Keep every case visually separate.
 - A derivation or chain of transformations is not a formula card: leave its working unboxed and box only the last line/result.

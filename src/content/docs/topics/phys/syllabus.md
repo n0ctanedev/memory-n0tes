@@ -96,6 +96,10 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - Unit 12: current, drift velocity, mobility, Ohm's law, V–I characteristics, electrical energy/power, resistivity/conductivity and temperature dependence, cells/internal resistance, series/parallel combinations, Kirchhoff's laws, Wheatstone bridge and metre bridge.
 - The CHSE source lists Wheatstone bridge without a separate derivation restriction; metre bridge is an entrance-syllabus addition.
 
+**JEE Advanced 2026 — latest published reference only**
+- The official Physics syllabus, Electricity and Magnetism section, includes electric current, Ohm's law, series and parallel arrangements of resistances and cells, Kirchhoff's laws and simple applications, and heating effect of current.
+- These are Advanced-syllabus topics, but the official JEE Advanced 2027 syllabus page still showed “Coming soon” at the 21 December 2026 audit. Do not treat this 2026 reference as confirmed 2027 scope.
+
 ### P4. Moving Charges and Magnetism
 
 **CHSE Odisha**

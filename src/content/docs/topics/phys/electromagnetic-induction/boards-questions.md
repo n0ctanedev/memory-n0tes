@@ -1,10 +1,13 @@
 ---
-title: "Boards Questions"
+title: "Electromagnetic Induction — Boards Questions"
 description: "CHSE-focused written-response practice with complete worked answers for Electromagnetic Induction."
 topic: phys
+sidebar:
+  label: "Boards Questions"
+  order: 5
 ---
 
-# Boards Questions
+# Electromagnetic Induction — Boards Questions
 
 The items are written-response practice, not MCQs. The mark labels indicate suggested answer depth only; they are not claimed CHSE allocations.
 

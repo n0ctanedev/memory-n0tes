@@ -21,6 +21,9 @@ tags:
   - JEE Main
   - JEE Advanced
   - NEET
+sidebar:
+  label: "Overview"
+  order: 1
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
@@ -33,22 +36,43 @@ import mutualInductance from './assets/mutual-inductance.svg?raw';
 
 # Electromagnetic Induction
 
-<div class="revision-video-tabs">
-  <Tabs syncKey="phys-electromagnetic-induction">
-    <TabItem label="Chapter One-Shot">
-      <div class="not-content">
-        <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/EgqT-aTM-eQ" title="Electromagnetic Induction Class 12 One Shot — PW UP Board, Kishan Sir" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
-      </div>
-      PW UP Board 11th & 12th · Kishan Sir · Published: 25 August 2026
-    </TabItem>
-  </Tabs>
-</div>
+## Revision videos
+
+<Tabs syncKey="electromagnetic-induction-revision">
+  <TabItem label="Quick Revision">
+    <div class="video-frame">
+      <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/hLJxDX4CrJc" title="Electromagnetic Induction Class 12 Rapid Revision — Ravi Sir, Next Toppers" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+    </div>
+    <small>Next Toppers - 12th Science · Ravi Sir · Published: 28 January 2026</small>
+  </TabItem>
+  <TabItem label="Chapter One-Shot">
+    <div class="video-frame">
+      <iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/jUlybN1-Bys" title="Electromagnetic Induction Class 12 One Shot — Ravi Sir, Next Toppers" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+    </div>
+    <small>Next Toppers - 12th Science · Ravi Sir · Published: 13 September 2025</small>
+  </TabItem>
+</Tabs>
+
+
+**Prerequisite connection:** the magnetic field of the source coils comes from current-carrying conductors; the response of inductors in AC circuits is developed in the separate Alternating Current topic.
+
+## Chapter map
+
+- [Meaning of electromagnetic induction](#1-what-electromagnetic-induction-means)
+- [Magnetic flux](#2-magnetic-flux)
+- [Faraday's laws](#3-faradays-laws-of-electromagnetic-induction)
+- [Lenz's law](#4-lenz-law-direction-of-induced-current)
+- [Motional emf](#5-motional-emf)
+- [Self-induction](#6-self-induction-and-self-inductance)
+- [Mutual induction](#7-mutual-induction-and-mutual-inductance)
+- [Self vs mutual induction](#8-self-induction-vs-mutual-induction)
+- [Worked examples](#9-worked-examples)
+- [Common errors](#10-common-errors-to-avoid)
+- [Rapid revision](#11-quick-revision)
 
 <Callout tone="note" title="Syllabus checkpoint">
   **CHSE Odisha · Class XII Physics · Chapter 6: Electromagnetic Induction.** The prescribed core names Faraday's laws, induced emf and current, Lenz's law, self-induction and mutual induction. The chapter belongs to the combined CHSE group III–IV allocation of 17 marks shared with Moving Charges and Magnetism, Magnetism and Matter, and Alternating Current. CHSE does not publish a guaranteed individual chapter-wise mark split.
 </Callout>
-
-**Prerequisite connection:** the magnetic field of the source coils comes from current-carrying conductors; the response of inductors in AC circuits is developed in the separate Alternating Current topic.
 
 ## 1. What electromagnetic induction means
 
@@ -117,7 +141,7 @@ $
 
 A spatially non-uniform but **steady** field does not by itself induce emf in a stationary loop. What matters is change of the flux linked with the circuit.
 
-## 4. Lenz's law — direction of induced current
+## 4. Lenz law: direction of induced current
 
 **Lenz's law:** the induced current flows in such a direction that the magnetic field produced by it opposes the **change in magnetic flux** that produces it.
 

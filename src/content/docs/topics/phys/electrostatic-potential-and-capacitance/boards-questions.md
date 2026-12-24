@@ -4,6 +4,7 @@ description: "35 regular CHSE P2 practice questions (16 in 2-mark, 13 in 3-mark 
 sidebar:
   label: "Boards Questions"
   order: 5
+topic: phys
 ---
 
 # Electrostatic Potential and Capacitance — Boards Questions

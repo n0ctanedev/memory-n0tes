@@ -4,6 +4,7 @@ description: "30 solved CHSE-style questions in 2-, 3- and 5-mark answer formats
 sidebar:
   label: "Boards Questions"
   order: 5
+topic: phys
 ---
 
 # Moving Charges and Magnetism — Boards Questions

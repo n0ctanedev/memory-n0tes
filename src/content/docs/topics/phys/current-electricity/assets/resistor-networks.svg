@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
+<svg style="--n0ct-base:#FFFFFF;--n0ct-surface:#FFFFFF;--n0ct-background:#FFFFFF;--n0ct-text-primary:#171717;--n0ct-text-muted:#555555;--n0ct-border:#777777" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
 <title id="title">Series and parallel resistor combinations</title>
 <desc id="desc">Three resistors in a single series path carry the same current. Three resistors on separate parallel branches share the same potential difference.</desc>
 <rect width="960" height="350" fill="var(--n0ct-surface)"/>

@@ -3,7 +3,8 @@ title: "Current Electricity — Resources"
 description: "Official syllabus, textbook, question-bank, past-paper provenance and revision-video sources for Current Electricity."
 sidebar:
   label: "Resources"
-  order: 10
+  order: 9
+topic: phys
 ---
 
 # Current Electricity — Resources
@@ -17,7 +18,7 @@ sidebar:
 | [CHSE Odisha — Physics syllabus (2023)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf) | Primary authority for the CHSE P3 topic list and group weightage. Current Electricity is included in the combined 16-mark group with P1 and P2; CHSE does not publish a separate chapter mark allocation. |
 | [NTA — JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) | Current entrance boundary for JEE Main Unit 12. Includes metre bridge. |
 | [NMC — NEET UG 2026 syllabus (official PDF)](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf) | Latest published NEET syllabus used at the audit date, Unit 12. NEET UG 2027 syllabus was not yet available in the official syllabus register at this audit. |
-| [JEE Advanced — official information / syllabus page](https://jeeadv.ac.in/information_brochure.html) | The page marked the 2027 brochure/syllabus “Coming soon” on 21 December 2026. Therefore this chapter does not claim a JEE Advanced 2027 mapping or publish a current Advanced bank. [2026 syllabus PDF (historical reference only)](https://jeeadv.ac.in/documents/p2_english.pdf) |
+| [JEE Advanced 2026 official Information Brochure, Annexure-I: Physics](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=82) | The latest published syllabus reference includes electric current, Ohm's law, series/parallel arrangements of resistances and cells, Kirchhoff's laws and simple applications, and heating effect. The [official 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still marked the new syllabus “Coming soon” on 21 December 2026; no 2027 scope is claimed. |
 
 ## Prescribed textbook and concept references
 
@@ -57,21 +58,29 @@ The JEE Main bank contains **20 third-party paper records**. Tier counts: **0 of
 
 The NEET bank contains **20 third-party paper records**. Tier counts: **0 official-paper-verified PYQs; 20 third-party paper records; 0 sample/publisher-practice questions; 0 original-practice questions.** Fourteen selected records belong to papers for which Turron says it displays the NTA final key; six selected records (NEET 2024 × 3, NEET 2019 Odisha × 1, NEET 2020 × 1 and NEET 2018 × 1) are independently solved because the archive says it does not have the official key. These key-status statements are attributed to Turron and do not make a third-party transcript an independently verified official-paper record.
 
-## Revision-video sourcing
+## JEE Advanced 2026 paper audit
 
-### Included
+The chapter is within the latest published JEE Advanced 2026 syllabus, but the current project bank remains **unpublished**. This focused audit verified two directly relevant questions in the official JEE Advanced 2026 Paper 2:
 
-- [PW Hindi Medium — “विद्युत धारा (Current Electricity) in 1 Shot | Pure Hindi | 12th”](https://www.youtube.com/watch?v=XdTp0_KrNYc). Public listing on the PW Hindi Medium channel; description identifies Bitu Kumar Sir and explicitly labels the session “Pure Hindi”. Published 17 March 2022. Included as Focused Revision; the public description covers current, resistance, combination circuits, Ohm's law, V–I graphs, resistivity and conductivity, not the complete cells/Kirchhoff/Wheatstone scope. Runtime was not listed in the source record, so no runtime is shown in the tab.
+- **Paper 2, Q1 — drift velocity:** a conductor's length, cross-sectional area, emf, internal resistance, density, atomic mass and conductivity are supplied; the required response is the electron drift speed. [Official question paper, Paper 2, printed p.1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10).
+- **Paper 2, Q13 — galvanometer half-deflection:** a circuit with a galvanometer, shunt resistance and key is supplied; the required response is the series-resistor current. [Official question paper, Paper 2, printed p.7](https://jeeadv.ac.in/documents/p2_english.pdf#page=16). [Official final answer key, Paper 2 Q13](https://jeeadv.ac.in/documents/p2_solutions_final.pdf#page=17) gives the accepted range 694–695 mA.
 
-### Quick Revision and full Chapter One-Shot slots: intentionally unfilled
+Other third-party and publisher records were located, including historical current-electricity questions and Career Point's Level-4 transcription set. They have **not** all been checked against original official papers and their complete solutions; they are not being promoted into an Advanced bank or used to pad the 20-question target. The Advanced page remains a documented source-research gap until the question stems, response formats, diagrams and answer keys can be cross-checked to the chapter standard.
 
-The required source order was followed: official PW channels/subchannels were searched first for a Current Electricity quick-revision candidate; the official Next Toppers - 12th Science channel was checked only after no PW candidate with publicly evidenced Hindi narration was found. A Next Toppers “Current Electricity Class 12 RAPID REVISION” listing (20 January 2026) is available, and NCERT Wallah has a “Quick Revision and MCQs” listing (3 November 2021), but the public metadata reviewed did not establish the spoken language for those particular videos. They were not embedded because the channel/title alone is not accepted as proof of Hindi narration. No other channel is permitted by the project video rules. The same candidate is not promoted to a full Chapter One-Shot because its public description does not establish coverage of cells, Kirchhoff's rules and Wheatstone bridge. No distinct public PW candidate with verified Hindi narration was found for the full-chapter slot.
+## Revision video record
+
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision | [Current Electricity Class 12 Rapid Revision — Chapter 3](https://www.youtube.com/watch?v=Xg9dXAUTd7A) | Next Toppers - 12th Science · Ravi Sir | Hindi · 20 January 2026 |
+| Chapter One-Shot | [Current Electricity Class 12 One Shot — Chapter 3](https://www.youtube.com/watch?v=Swg0bDvRvQo) | Next Toppers - 12th Science · Ravi Sir | Hindi · 27 July 2025 |
+
+Both selected videos are from the official Next Toppers - 12th Science channel. The previous PW Hindi Medium clip was removed because that branch is not an approved source for Physics videos. The selected narration is Hindi, with English scientific terms.
 
 ## Scope decisions and exclusions
 
 - **Metre bridge:** included only in the final JEE Main / NEET extension and in the entrance-specific bank. It is not presented as CHSE P3 core theory.
 - **Potentiometer:** excluded from this chapter's current CHSE and mapped JEE Main/NEET banks; it is not listed in the checked current theory scope.
 - **Colour code of resistors:** excluded from notes and practice because it is not a named topic in the checked CHSE P3 / current entrance Unit 12 scope.
-- **JEE Advanced 2027:** no current Advanced bank or syllabus claim is published while the official 2027 syllabus is marked “Coming soon”. Re-check after the official release.
+- **JEE Advanced:** included in the latest published 2026 syllabus reference; no 2027 scope is claimed. Two official Paper 2 questions are recorded above, but the chapter's Advanced bank is not yet published because a full question/answer-source audit has not been completed.
 - **NEET UG 2027:** no 2027 mapping is claimed while the latest official syllabus available for this audit is NEET UG 2026.
 - **CHSE marks:** only the official combined P1–P3 allocation of 16 marks is reported. No chapter-wise Current Electricity weightage is invented.

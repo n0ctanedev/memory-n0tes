@@ -21,7 +21,7 @@ A chapter lives at topics/<subject>/<chapter-slug>/. Keep these filenames:
 
 | File | Purpose | Requirement |
 |---|---|---|
-| index.mdx | Chapter overview and notes, including synced revision-video tabs (Hindi/Hinglish preferred) | Required |
+| index.mdx | Chapter overview and notes, including synced Hindi revision-video tabs | Required |
 | general-mcq.mdx | Sectioned general MCQ bank | Required |
 | boards-questions.md | CHSE PYQs and CHSE-pattern probable questions, with worked answers | Required for a completed board-preparation chapter |
 | derivations.md | Full derivations and standard results | PCM, when appropriate |

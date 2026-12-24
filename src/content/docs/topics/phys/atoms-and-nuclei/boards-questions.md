@@ -4,6 +4,7 @@ description: "36 CHSE-syllabus written-response questions with fully worked answ
 sidebar:
   label: "Boards Questions"
   order: 5
+topic: phys
 ---
 
 # Atoms and Nuclei — Boards Questions

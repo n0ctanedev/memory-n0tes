@@ -14,7 +14,10 @@ tags:
   - "Moving-coil galvanometer"
   - "Ammeter conversion"
   - "Voltmeter conversion"
+topic: phys
 ---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
 # Moving Charges and Magnetism — Formula Sheet
 
@@ -24,14 +27,14 @@ tags:
 
 Conditions: current element $I\,d\vec\ell$; field point at displacement $r\hat r$; $\theta$ is the angle between $d\vec\ell$ and $\hat r$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}}
 $
 
 Magnitude:
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{dB=\frac{\mu_0}{4\pi}\frac{I\,d\ell\sin\theta}{r^2}}
 $
@@ -40,7 +43,7 @@ $
 
 Conditions: $N$ turns, radius $R$, current $I$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{B=\frac{\mu_0NI}{2R}}
 $
@@ -49,7 +52,7 @@ $
 
 Conditions: distance $x$ from the centre along the coil axis.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{B(x)=\frac{\mu_0NIR^2}{2(R^2+x^2)^{3/2}}}
 $
@@ -58,14 +61,14 @@ $
 
 Conditions: perpendicular distance $r$ from a straight wire carrying current $I$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{B=\frac{\mu_0I}{2\pi r}}
 $
 
 **Ampere's circuital law**
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\oint\vec B\cdot d\vec\ell=\mu_0I_{\mathrm{enc}}}
 $
@@ -76,21 +79,21 @@ $
 
 Conditions: charge $q$ moves with velocity $\vec v$ in magnetic field $\vec B$; $\theta$ is between $\vec v$ and $\vec B$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\vec F_B=q(\vec v\times\vec B)}
 $
 
 Magnitude:
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{F_B=|q|vB\sin\theta}
 $
 
 **Lorentz force**
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\vec F=q(\vec E+\vec v\times\vec B)}
 $
@@ -99,14 +102,14 @@ $
 
 Conditions: vector length $\vec\ell$, current $I$, uniform field $\vec B$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\vec F=I(\vec\ell\times\vec B)}
 $
 
 Magnitude:
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{F=BI\ell\sin\theta}
 $
@@ -115,7 +118,7 @@ $
 
 Conditions: currents $I_1,I_2$, separation $d$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\frac FL=\frac{\mu_0I_1I_2}{2\pi d}}
 $
@@ -128,7 +131,7 @@ Same-direction currents attract; opposite-direction currents repel.
 
 Conditions: $N$ turns, current $I$, area $A$; direction is along the coil normal by the right-hand rule.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\vec m=NIA\,\hat n}
 $
@@ -137,21 +140,21 @@ $
 
 Conditions: $\theta$ is the angle between the coil normal and $\vec B$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\tau=NIAB\sin\theta=mB\sin\theta}
 $
 
 Vector form:
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{\vec\tau=\vec m\times\vec B}
 $
 
 **Potential energy**
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{U=-\vec m\cdot\vec B=-mB\cos\theta}
 $
@@ -162,7 +165,7 @@ $
 
 Conditions: $N$ turns, coil area $A$, radial field $B$, torsional constant $C$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{S_I=\frac{\theta}{I}=\frac{NAB}{C}}
 $
@@ -171,7 +174,7 @@ $
 
 Conditions: galvanometer resistance $G$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{S_V=\frac{\theta}{V}=\frac{NAB}{CG}}
 $
@@ -180,7 +183,7 @@ $
 
 Conditions: galvanometer resistance $G$, full-scale current $I_g$, desired ammeter range $I$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{S=\frac{I_gG}{I-I_g}}
 $
@@ -189,22 +192,22 @@ $
 
 Conditions: galvanometer resistance $G$, full-scale current $I_g$, desired voltmeter range $V$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{R=\frac{V}{I_g}-G}
 $
 
 ## Entrance-only extension
 
-:::caution[Outside CHSE Odisha Board syllabus]
-CHSE prescribes the straight solenoid qualitatively. Use the quantitative solenoid result and charged-particle radius only for the applicable entrance syllabus; do not extend this sheet with cyclotron, velocity-selector or toroid formulas unless a later official syllabus explicitly adds them.
-:::
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  CHSE prescribes the straight solenoid qualitatively. Use the quantitative solenoid result and charged-particle radius only for the applicable entrance syllabus; do not extend this sheet with cyclotron, velocity-selector or toroid formulas unless a later official syllabus explicitly adds them.
+</Callout>
 
 **Ideal long solenoid**
 
 Conditions: long solenoid, $n$ turns per unit length, current $I$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{B=\mu_0nI}
 $
@@ -213,7 +216,7 @@ $
 
 Conditions: speed $v$, mass $m$, charge magnitude $|q|$.
 
-<!-- formula-result -->
+{/* formula-result */}
 $
 \boxed{r=\frac{mv}{|q|B}}
 $

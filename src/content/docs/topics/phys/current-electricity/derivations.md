@@ -4,6 +4,7 @@ description: "Derivations for drift current, resistance, resistor networks, cell
 sidebar:
   label: "Derivations"
   order: 4
+topic: phys
 ---
 
 # Current Electricity — Derivations

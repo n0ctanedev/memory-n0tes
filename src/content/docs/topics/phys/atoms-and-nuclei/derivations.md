@@ -4,6 +4,7 @@ description: "Reproducible derivations for Rutherford closest approach, Bohr orb
 sidebar:
   label: "Derivations"
   order: 4
+topic: phys
 ---
 
 # Atoms and Nuclei — Derivations

@@ -1,7 +1,10 @@
 ---
-title: "Derivations"
+title: "Electromagnetic Induction — Derivations"
 description: "Reproducible derivations for motional emf, solenoid self-inductance and mutual inductance."
 topic: phys
+sidebar:
+  label: "Derivations"
+  order: 4
 ---
 
 # Electromagnetic Induction — Derivations

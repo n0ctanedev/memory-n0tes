@@ -4,6 +4,7 @@ description: "Official syllabus references, textbook sources, question-source le
 sidebar:
   label: "Resources"
   order: 9
+topic: phys
 ---
 
 # Atoms and Nuclei — Resources
@@ -69,15 +70,15 @@ sidebar:
 - **Original practice (8):** labelled not PYQs and restricted to current Unit 18 concepts.
 - NEET 2025 Code 45 Q30 on Bohr quantisation under a constant central force was excluded from the current-syllabus bank because it is not the hydrogen atom specified by the NEET UG 2026 unit. Radioactive-decay/alpha-decay questions in older papers and the 2026 re-exam archive were also excluded because radioactive decay is not listed in current Unit 18.
 
-## Revision video provenance
+## Revision video record
 
-| Use | Video | Source metadata |
-|---|---|---|
-| Quick revision — Atoms | [Atoms Class 12 Physics Rapid Revision](https://www.youtube.com/watch?v=tRxnUA2xgAs) | Next Toppers – 12th Science · Ravi Sir · Published 9 February 2026 |
-| Quick revision — Nuclei | [Nuclei Class 12 Physics Rapid Revision](https://www.youtube.com/watch?v=UFlHL3497TM) | Next Toppers – 12th Science · Ravi Sir · Published 10 February 2026 |
-| Chapter one-shot | [Atoms and Nuclei One Shot](https://www.youtube.com/watch?v=NDNQRQdaNkM) | NCERT Wallah · Educator not listed · Published 4 February 2025 |
+| Slot | Public video | Channel / educator | Language and publication |
+|---|---|---|---|
+| Quick Revision — Atoms | [Atoms Class 12 Physics Rapid Revision](https://www.youtube.com/watch?v=tRxnUA2xgAs) | Next Toppers - 12th Science · Ravi Sir | Hindi · 9 February 2026 |
+| Quick Revision — Nuclei | [Nuclei Class 12 Physics Rapid Revision](https://www.youtube.com/watch?v=UFlHL3497TM) | Next Toppers - 12th Science · Ravi Sir | Hindi · 10 February 2026 |
+| Chapter One-Shot | [Atoms and Nuclei One Shot for Class 12 Physics](https://www.youtube.com/watch?v=NDNQRQdaNkM) | NCERT Wallah (PW) · Educator not listed | Hindi · 4 February 2025 |
 
-The public YouTube watch pages and channel metadata were checked during the chapter audit. No runtime is stated because it is not used as a chapter-selection criterion. The 2025 combined one-shot contains radioactivity, so students must follow the scope warning on the chapter overview.
+The two short Next Toppers clips are kept separate because Atoms and Nuclei form a combined chapter with distinct revision sequences. The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi Medium branch. The selected narration is Hindi, with English scientific terms.
 
 ## Editorial boundaries
 
