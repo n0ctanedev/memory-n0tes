@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d" style="--n0ct-base:white;--n0ct-surface:white;--n0ct-background:white;--n0ct-text-primary:black;--n0ct-text-muted:dimgray;--n0ct-border:gray;--n0ct-primary:royalblue;--n0ct-secondary:darkorange;--n0ct-accent:teal;--n0ct-highlight:aliceblue;--n0ct-danger:firebrick;--n0ct-success:seagreen;--n0ct-warning:darkorange">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d"><style>text,tspan{fill:var(--n0ct-text-primary)!important}</style>
 <title id="t">JEE Advanced 2025 Paper 1 Question 5 geometry</title><desc id="d">A conducting square loop moves in the positive y direction into a half-space with uniform magnetic field along positive z. The boundary is y equals zero.</desc>
-<rect width="820" height="410" fill="var(--n0ct-base)"/>
+
 <defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="var(--n0ct-border)"/></pattern></defs>
 <path d="M430 80 L770 80 L770 360 L430 360 Z" fill="url(#dots)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
 <path d="M130 80 H770" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
