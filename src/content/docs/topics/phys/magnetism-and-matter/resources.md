@@ -70,9 +70,16 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 - Items on Earth's magnetic field were excluded from the current Unit 13 practice page.
 - **Shortfall: 9.** No original questions were added just to reach 20.
 
-### JEE Advanced
+### JEE Advanced — historical / enrichment bank only
 
-No JEE Advanced question bank was created because the latest published 2026 syllabus does not include this chapter's permanent-bar-magnet and magnetic-material material. The official 2026 brochure places magnetic moment and torque of a **current loop**, plus the moving-coil galvanometer and its conversions, in the adjacent electricity-and-magnetism syllabus block; those topics belong under **Moving Charges and Magnetism**, not this chapter. The official 2027 syllabus page still says “Coming soon” at the audit date (24 December 2026), so the 2026 boundary is provisional for 2027. This is a syllabus exclusion, not a missing-page defect.
+The latest published JEE Advanced 2026 syllabus does not list the standalone bar-magnet, magnetic-material, susceptibility or permeability scope used by this chapter. The official [2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still says “Coming soon” at the audit date (24 December 2026). Current-loop magnetic moment/torque and the moving-coil galvanometer belong to **Moving Charges and Magnetism**, not this chapter.
+
+A separately requested [Magnetism and Matter — JEE Advanced Historical Practice bank](/topics/phys/magnetism-and-matter/jee-advanced/) now contains **20 publisher-practice questions**, selected from **PW, Lakshya JEE Advanced 2026, Physics — Abhedya, Exercise 1**. They are not PYQs and must not be described as current JEE Advanced syllabus coverage.
+
+Selected source locators: Exercise 1 Q1–4, Q6–8, Q10–16, Q19, Q21 and Q44–48. The selected answer key is checked against the publisher's Answer Key (Abhedya), in the same PDF. The page independently works each selected problem and labels the source beneath the question. No historical paper records are presented as verified JEE Advanced PYQs for this chapter.
+
+[Publisher source PDF — Abhedya, Exercise 1 (printed page 13 onward)](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/08445508-70c9-47b1-bae0-153458ed2cb1.pdf#page=14) · [Publisher answer-key section](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/08445508-70c9-47b1-bae0-153458ed2cb1.pdf#page=23)
+
 
 ## Diagram and answer audit
 
