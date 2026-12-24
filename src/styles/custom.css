@@ -29,3 +29,19 @@
 }
 
 /* SVG rendering and viewport sizing are owned by Starlight-N0ct's ThemeSvg component. */
+
+/* Revision-video iframes retain the complete 16:9 frame at every content width. */
+.sl-markdown-content .video-frame {
+  width: 100%;
+  max-width: 100%;
+}
+
+.sl-markdown-content .video-frame iframe,
+.sl-markdown-content iframe.revision-video-embed {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
