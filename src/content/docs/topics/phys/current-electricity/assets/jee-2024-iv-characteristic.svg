@@ -1,48 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
-<title id="title">Current-versus-voltage graph and resistance-measurement circuit</title>
-<desc id="desc">A source and milliammeter feed two resistors, 10 kilo-ohms and unknown R, in parallel. A voltmeter is connected across the network. The I-versus-V graph passes through 4 volts and 2 milliamperes, 6 volts and 3 milliamperes, and 8 volts and 4 milliamperes.</desc>
-<defs><marker id="jee-iv-arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-primary-500)"/></marker></defs>
-
-<text x="280" y="42" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">Measurement circuit</text>
-<text x="830" y="42" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="25" font-weight="700">I–V graph</text>
-<!-- Source and milliammeter feed a parallel resistor network; voltmeter is across it. -->
-<g stroke="var(--n0ct-primary-500)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M105 130H175M245 130H370V130H590V130M370 130V185M370 250V330H105V230M105 190V130"/>
-  <path d="M370 130H470V185M470 250V330"/>
-  <path d="M590 130V185M590 250V330"/>
-  <path d="M370 330H590"/>
-  <path d="M640 130V185M640 250V330"/>
-  <path d="M590 130H640M590 330H640"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 500" role="img" aria-labelledby="title desc">
+<title id="title">Ohm's-law measurement circuit and current-voltage graph</title>
+<desc id="desc">A DC source, rheostat, ammeter and test resistor are connected in series. A voltmeter is connected directly across the two terminals of the test resistor. The graph plots current I on the vertical axis against voltage V on the horizontal axis. The straight-line gradient is I divided by V, equal to conductance 1/R.</desc>
+<defs>
+  <marker id="iv-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-accent)"/></marker>
+</defs>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif">
+  <text x="310" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="var(--n0ct-text-primary)">Ohm's-law measurement circuit</text>
+  <text x="830" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="var(--n0ct-text-primary)">Current–voltage graph</text>
 </g>
-<g stroke="var(--n0ct-secondary-500)" stroke-width="3" fill="var(--n0ct-surface)">
-  <rect x="175" y="112" width="70" height="36" rx="4"/>
-  <rect x="452" y="185" width="36" height="65" rx="4"/>
-  <rect x="572" y="185" width="36" height="65" rx="4"/>
+<!-- Main series path: source → rheostat → ammeter → test resistor → source. -->
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M105 145H185M275 145H330M390 145H570V225M570 305V370H105V260M105 222V145M105 240V260"/>
+  <!-- Cell, with the longer plate as the positive terminal. -->
+  <path d="M82 222H128M91 240H119" stroke-width="3"/>
+  <!-- Rheostat body and sliding contact. -->
+  <path d="M185 145L198 131L211 159L224 131L237 159L250 131L263 159L275 145" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M230 104L249 83M249 83L246 103M249 83L229 83" stroke="var(--n0ct-accent)" stroke-width="3"/>
+  <!-- Test resistor is vertical because the series current passes vertically through it. -->
+  <rect x="530" y="225" width="80" height="80" rx="3" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="3"/>
+  <path d="M570 235L555 247L585 259L555 271L585 283L570 295" stroke="var(--n0ct-secondary)" stroke-width="3"/>
+  <!-- Voltmeter branch joins the actual upper and lower resistor terminals. -->
+  <path d="M570 225H465V237M465 293V305H570" stroke="var(--n0ct-accent)" stroke-width="3"/>
 </g>
-<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">
-  <text x="210" y="137" fill="var(--n0ct-text-primary)">mA</text>
-  <text x="470" y="177" fill="var(--n0ct-text-primary)">10 kΩ</text>
-  <text x="590" y="177" fill="var(--n0ct-text-primary)">R</text>
-  <text x="80" y="180" text-anchor="end" fill="var(--n0ct-text-primary)">E</text>
-  <text x="80" y="210" text-anchor="end" font-size="15" fill="var(--n0ct-text-primary)">DC source</text>
-</g>
-<g stroke="var(--n0ct-text-primary)" stroke-width="4"><path d="M88 190H122M94 216H116"/></g>
-<circle cx="640" cy="220" r="28" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent-500)" stroke-width="3"/>
-<text x="640" y="227" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle">V</text>
-<path d="M275 82H340" stroke="var(--n0ct-primary-500)" stroke-width="3" fill="none" marker-end="url(#jee-iv-arr)"/>
-<text x="308" y="65" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">I</text>
-<!-- I versus V graph -->
-<g stroke="var(--n0ct-text-primary)" stroke-width="3" fill="none">
-  <path d="M700 370H1040M730 395V85"/>
-</g>
-<path d="M730 370L970 130" fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4"/>
-<g fill="var(--n0ct-secondary-500)" stroke="var(--n0ct-surface)" stroke-width="2">
-  <circle cx="850" cy="250" r="7"/><circle cx="910" cy="190" r="7"/><circle cx="970" cy="130" r="7"/>
-</g>
+<circle cx="360" cy="145" r="30" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<text x="360" y="153" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">A</text>
+<circle cx="465" cy="265" r="28" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<text x="465" y="273" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">V</text>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
-  <text x="1045" y="377" fill="var(--n0ct-text-primary)">V (volt)</text><text x="710" y="82" fill="var(--n0ct-text-primary)">I (mA)</text>
-  <text x="840" y="278" fill="var(--n0ct-text-primary)">(4, 2)</text><text x="920" y="178" fill="var(--n0ct-text-primary)">(6, 3)</text><text x="980" y="118" fill="var(--n0ct-text-primary)">(8, 4)</text>
+  <text x="105" y="190" text-anchor="middle" fill="var(--n0ct-text-primary)">DC source</text>
+  <text x="230" y="68" text-anchor="middle" fill="var(--n0ct-text-primary)">Rheostat</text>
+  <text x="360" y="202" text-anchor="middle" fill="var(--n0ct-text-primary)">Ammeter</text>
+  <text x="570" y="200" text-anchor="middle" fill="var(--n0ct-text-primary)">Test resistor R</text>
+  <text x="420" y="324" text-anchor="end" fill="var(--n0ct-text-primary)">Voltmeter</text>
+  <text x="138" y="225" fill="var(--n0ct-text-primary)">+</text><text x="138" y="247" fill="var(--n0ct-text-primary)">−</text>
 </g>
-<g stroke="var(--n0ct-border)" stroke-width="1.5"><path d="M850 370V250M910 370V190M970 370V130" stroke-dasharray="5 5"/></g>
-<text x="835" y="435" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">Slope I/V = 0.5 mA/V · R<tspan baseline-shift="sub" font-size="12" fill="var(--n0ct-text-primary)">eq</tspan> = V/I = 2 kΩ</text>
+<!-- I–V axes: I is vertical, V is horizontal. -->
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M690 400H1010M720 430V82"/>
+  <path d="M1010 400L994 391M1010 400L994 409M720 82L711 98M720 82L729 98"/>
+</g>
+<path d="M720 400L950 135" fill="none" stroke="var(--n0ct-accent)" stroke-width="4.5"/>
+<circle cx="720" cy="400" r="4.5" fill="var(--n0ct-text-primary)"/>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="19">
+  <text x="1017" y="407" fill="var(--n0ct-text-primary)">V</text>
+  <text x="704" y="72" fill="var(--n0ct-text-primary)">I</text>
+  <text x="850" y="118" fill="var(--n0ct-text-muted)" font-size="17">Ohmic conductor</text>
+  <text x="850" y="457" text-anchor="middle" font-size="17" fill="var(--n0ct-text-primary)">Gradient = I/V = 1/R</text>
+</g>
 </svg>

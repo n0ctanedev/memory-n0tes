@@ -13,13 +13,93 @@ Thirty written-response problems on the CHSE M1 syllabus. Labels identify the so
 
 ## Quick navigation
 
-- [Relations and relation properties](#relations-and-relation-properties)
-- [Equivalence relations](#equivalence-relations)
-- [Functions: one-one and onto](#functions-one-one-and-onto)
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-## Relations and relation properties
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-### Q01 — Classifying relations (3 marks)
+## 2 Marks
+
+### 1 - Inverse of a relation
+
+**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group D, Q14 (chapter printed p. 9).
+
+Let $R$ be the relation from $\{11,12,13\}$ to $\{8,10,12\}$ defined by $y=x-3$. Find $R^{-1}$.
+
+**Solution**
+
+The pairs satisfying the condition are $(11,8)$ and $(13,10)$. Therefore
+$
+R^{-1}=\{(8,11),(10,13)\}.
+$
+
+### 2 - Relation from a formula
+
+**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q11; written-response expansion.
+
+Let $R=\{(x,x^3):x\text{ is a prime number less than }5\}$. Find the domain and range.
+
+**Solution**
+
+The primes less than $5$ are $2$ and $3$. Hence
+$R=\{(2,8),(3,27)\},\quad \operatorname{Dom}(R)=\{2,3\},\quad \operatorname{Ran}(R)=\{8,27\}$.
+
+### 3 - Number of relations
+
+**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q2/Q8; written-response expansion.
+
+If a finite set $A$ has $n$ elements, derive the number of relations on $A$.
+
+**Solution**
+
+A relation on $A$ is any subset of $A\times A$. Since $|A\times A|=n^2$, each of its $n^2$ ordered pairs may independently be included or excluded. Therefore the number of relations is
+$
+\boxed{2^{n^2}}.
+$
+
+### 4 - Number of relations between sets
+
+**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q1.
+
+If $|A|=m$ and $|B|=n$, find the number of relations from $A$ to $B$.
+
+**Solution**
+
+There are $mn$ ordered pairs in $A\times B$. Every relation is a subset of this Cartesian product, so the number is $\boxed{2^{mn}}$.
+
+### 5 - One-one function on finite sets
+
+**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group C, Q14 (chapter printed p. 8).
+
+Let $A=\{1,2,3\}$, $B=\{4,5,6,7\}$ and $f=\{(1,4),(2,5),(3,6)\}$. Is $f$ one-one?
+
+**Solution**
+
+The images $4,5,6$ are pairwise distinct. Therefore different elements of $A$ have different images, and $f$ is one-one.
+
+### 6 - Relations that are not functions
+
+**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q23; expanded with a counting solution.
+
+If $|A|=3$ and $|B|=2$, find the number of relations from $A$ to $B$ that are not functions.
+
+**Solution**
+
+There are $2^{|A||B|}=2^6=64$ relations from A to B. The number of functions is $|B|^{|A|}=2^3=8$. Therefore the number of relations that are not functions is
+$\boxed{64-8=56}$.
+
+### 7 - Absolute-value function with a changed codomain
+
+**Source:** Original CHSE-pattern practice — not a PYQ.
+
+For $f:\mathbb R\to[0,\infty)$ defined by $f(x)=|x|$, determine whether it is injective and surjective.
+
+**Solution**
+
+It is not injective because $f(1)=f(-1)=1$ with $1\ne-1$. It is surjective onto $[0,\infty)$ because for every $y\ge0$, choosing $x=y$ gives $f(x)=y$.
+
+## 3 Marks
+
+### 1 - Classifying relations
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q1; printed p. 8 (PDF p. 17).
 
@@ -43,7 +123,147 @@ For $A=\{a,b,c,d\}$, classify each of the following relations by checking reflex
 
 (v) This relation contains every ordered pair within $\{a,c,d\}$, and the singleton pair $(b,b)$, with no pairs between the two blocks. It is reflexive, symmetric and transitive; its equivalence classes are $\{a,c,d\}$ and $\{b\}$.
 
-### Q02 — Constructing relations with prescribed properties (5 marks)
+### 2 - Bounded-sum relation
+
+**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group B, Q9 (chapter printed p. 11).
+
+On $\mathbb Z$, define $mRn$ if $-10\le m+n\le10$. Test whether $R$ is reflexive, symmetric and transitive.
+
+**Solution**
+
+It is not reflexive: for $m=6$, $m+m=12$, which is outside the interval. It is symmetric because $m+n=n+m$. It is not transitive: $10R0$ and $0R10$, but $10\not R10$ because $10+10=20$.
+
+### 3 - A symmetric relation that is not an equivalence relation
+
+**Source:** Original CHSE-pattern practice — not a PYQ.
+
+On $\mathbb Z$, define $mRn$ if $m+n=0$. Test reflexivity, symmetry and transitivity.
+
+**Solution**
+
+It is not reflexive because $m+m=0$ holds only for $m=0$. It is symmetric because $m+n=0\Rightarrow n+m=0$. It is not transitive: $1R(-1)$ and $(-1)R1$, but $1\not R1$. Hence it is not an equivalence relation.
+
+### 4 - Congruence modulo an integer
+
+**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group D, Q3 (chapter printed p. 9).
+
+Explain the relation $a\equiv b\pmod 5$ on $\mathbb Z$, and prove that it is an equivalence relation.
+
+**Solution**
+
+It means $5\mid(a-b)$. Reflexivity follows from $5\mid0$. If $5\mid(a-b)$, then $5\mid(b-a)$, proving symmetry. If $5\mid(a-b)$ and $5\mid(b-c)$, then $5\mid[(a-b)+(b-c)]=a-c$, proving transitivity. Hence it is an equivalence relation.
+
+### 5 - Equivalence class
+
+**Source:** Original CHSE-pattern practice; based on the official M1 equivalence-relation scope.
+
+On $\mathbb Z$, define $aRb$ if $a-b$ is divisible by $4$. Find the equivalence classes of $0,1,2,3$.
+
+**Solution**
+
+Two integers are equivalent exactly when they have the same remainder on division by $4$. Thus
+$
+[0]=4\mathbb Z,\quad [1]=4\mathbb Z+1,
+$
+$
+[2]=4\mathbb Z+2,\quad [3]=4\mathbb Z+3.
+$
+These four classes are disjoint and their union is $\mathbb Z$.
+
+### 6 - Domain and range of an equivalence relation
+
+**Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q5; printed p. 9 (PDF p. 18).
+
+If $R$ is an equivalence relation on a set $X$, prove that $\operatorname{dom}R=\operatorname{ran}R=X$.
+
+**Solution**
+
+Since $R$ is reflexive, $(x,x)\in R$ for every $x\in X$. Thus every $x\in X$ appears as a first component and as a second component, so $X\subseteq\operatorname{dom}R$ and $X\subseteq\operatorname{ran}R$. Because $R\subseteq X\times X$, both the domain and range are subsets of $X$. Therefore
+$
+\boxed{\operatorname{dom}R=\operatorname{ran}R=X}.
+$
+
+### 7 - Symmetric relation and inverse
+
+**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q5 (concept expanded; the source prompt asks for an example with $R=R^{-1}$).
+
+Prove that a relation $R$ on $A$ is symmetric if and only if $R=R^{-1}$.
+
+**Solution**
+
+If $R$ is symmetric, $(a,b)\in R\Rightarrow(b,a)\in R$, so every pair of $R$ is in $R^{-1}$, and conversely; hence $R=R^{-1}$.
+
+If $R=R^{-1}$ and $(a,b)\in R$, then $(b,a)\in R^{-1}=R$. Thus $R$ is symmetric.
+
+### 8 - Bijective function
+
+**Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q1; printed p. 24 (PDF p. 33).
+
+Let $X=\{x,y\}$, $Y=\{u,v\}$. List all functions from $X$ to $Y$, and identify the bijections.
+
+**Solution**
+
+There are $2^2=4$ functions:
+$
+\{(x,u),(y,u)\},\ \{(x,u),(y,v)\},
+$
+$
+\{(x,v),(y,u)\},\ \{(x,v),(y,v)\}.
+$
+The middle two functions are one-one and onto, hence bijective. The first and last are constant and are neither one-one nor onto.
+
+### 9 - Counting functions and injections
+
+**Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q2(i)–(ii); printed p. 24 (PDF p. 33).
+
+Let $|X|=m$ and $|Y|=n$. Find (i) the total number of functions $X\to Y$, and (ii) the number of one-one functions for $m<n$, $m>n$ and $m=n$.
+
+**Solution**
+
+Each of the $m$ elements of $X$ has $n$ independent image choices, so the total number is $\boxed{n^m}$.
+
+For an injection, distinct elements must have distinct images: $N_{\mathrm{1-1}}=\frac{n!}{(n-m)!}$ when $m\le n$, and $N_{\mathrm{1-1}}=0$ when $m>n$. When $m=n$, this becomes $n!$.
+
+### 10 - Onto function
+
+**Source:** Original CHSE-pattern practice; based on the official M1 one-one/onto scope.
+
+Let $A=\{1,2,3,4\}$, $B=\{a,b,c\}$ and $f:A\to B$ be defined by $f(1)=a,\ f(2)=b,\ f(3)=c,\ f(4)=a$. Determine whether $f$ is one-one and onto.
+
+**Solution**
+
+It is not one-one because $f(1)=f(4)=a$ for distinct inputs. Its range is $\{a,b,c\}=B$, so it is onto.
+
+### 11 - Examples of function types
+
+**Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q6(i)–(iv); printed p. 25 (PDF p. 34).
+
+Give one example each of a function that is (i) surjective but not injective, (ii) injective but not surjective, (iii) neither injective nor surjective, and (iv) bijective.
+
+**Solution**
+
+(i) $f:\mathbb R\to[0,\infty)$, $f(x)=x^2$ is onto but not one-one.
+(ii) $f:\mathbb R\to\mathbb R$, $f(x)=e^x$ is one-one but not onto.
+(iii) $f:\mathbb R\to\mathbb R$, $f(x)=x^2$ is neither one-one nor onto.
+(iv) $f:\mathbb R\to\mathbb R$, $f(x)=x^3$ is bijective.
+
+### 12 - Onto and one-one criterion
+
+**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q13; written-response expansion.
+
+Let $f:\mathbb R^+\to A$ be defined by $f(x)=9x^2+6x-5$. Find $A$ so that $f$ is bijective.
+
+**Solution**
+
+For $x>0$, $f'(x)=18x+6>0$, so $f$ is strictly increasing and one-one. Also
+$
+\lim_{x\to0^+}f(x)=-5,\qquad \lim_{x\to\infty}f(x)=\infty.
+$
+The value $-5$ is not attained. Thus the range is $(-5,\infty)$, and the required codomain is $\boxed{A=(-5,\infty)}$.
+
+## 5 Marks
+
+### 1 - Constructing relations with prescribed properties
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q6; printed p. 9 (PDF p. 18).
 
@@ -75,7 +295,7 @@ Take $A=\{1,2,3\}$ for (i), (iv) and (v), and $A=\{1,2\}$ for (ii) and (iii).
 
 (vii) The universal relation is $R=A\times A$.
 
-### Q03 — Tabular forms and relation properties (5 marks)
+### 2 - Tabular forms and relation properties
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q2(i)–(iv); printed pp. 8–9 (PDF pp. 17–18).
 
@@ -106,20 +326,7 @@ It is not reflexive (for example, $(3,3)\notin R$), not symmetric ($(1,2)\in R$,
 $R=\{(1,1),(2,1),(2,2),(3,1),(3,2),(3,3),(4,1),(4,2),(4,3),(4,4)\}$.
 It is not reflexive because $(5,5)\notin R$; it is not symmetric because $(2,1)\in R$ but $(1,2)\notin R$. It is transitive because $z\le y\le x\le4$ implies $z\le x\le4$.
 
-### Q04 — Inverse of a relation (2 marks)
-
-**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group D, Q14 (chapter printed p. 9).
-
-Let $R$ be the relation from $\{11,12,13\}$ to $\{8,10,12\}$ defined by $y=x-3$. Find $R^{-1}$.
-
-**Solution**
-
-The pairs satisfying the condition are $(11,8)$ and $(13,10)$. Therefore
-$
-R^{-1}=\{(8,11),(10,13)\}.
-$
-
-### Q05 — Classifying six relations on the integers (5 marks)
+### 3 - Classifying six relations on the integers
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q3(i)–(vi); printed p. 9 (PDF p. 18).
 
@@ -146,17 +353,7 @@ For each relation, test reflexivity, symmetry and transitivity on the stated set
 
 (vi) Reflexive, symmetric and transitive by the congruence-modulo-3 properties. It is an equivalence relation.
 
-### Q06 — Bounded-sum relation (3 marks)
-
-**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group B, Q9 (chapter printed p. 11).
-
-On $\mathbb Z$, define $mRn$ if $-10\le m+n\le10$. Test whether $R$ is reflexive, symmetric and transitive.
-
-**Solution**
-
-It is not reflexive: for $m=6$, $m+m=12$, which is outside the interval. It is symmetric because $m+n=n+m$. It is not transitive: $10R0$ and $0R10$, but $10\not R10$ because $10+10=20$.
-
-### Q07 — Relations induced by partitions (5 marks)
+### 4 - Relations induced by partitions
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q4; printed p. 9 (PDF p. 18).
 
@@ -182,63 +379,7 @@ The classes are $[1]=[2]=[3]=\{1,2,3\}$ and $[4]=\{4\}$.
 
 (iii) $R=X\times X$, containing all 16 ordered pairs. Every element has the single equivalence class $X$.
 
-### Q08 — Relation from a formula (2 marks)
-
-**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q11; written-response expansion.
-
-Let $R=\{(x,x^3):x\text{ is a prime number less than }5\}$. Find the domain and range.
-
-**Solution**
-
-The primes less than $5$ are $2$ and $3$. Hence
-$R=\{(2,8),(3,27)\},\quad \operatorname{Dom}(R)=\{2,3\},\quad \operatorname{Ran}(R)=\{8,27\}$.
-
-### Q09 — Number of relations (2 marks)
-
-**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q2/Q8; written-response expansion.
-
-If a finite set $A$ has $n$ elements, derive the number of relations on $A$.
-
-**Solution**
-
-A relation on $A$ is any subset of $A\times A$. Since $|A\times A|=n^2$, each of its $n^2$ ordered pairs may independently be included or excluded. Therefore the number of relations is
-$
-\boxed{2^{n^2}}.
-$
-
-### Q10 — Number of relations between sets (2 marks)
-
-**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q1.
-
-If $|A|=m$ and $|B|=n$, find the number of relations from $A$ to $B$.
-
-**Solution**
-
-There are $mn$ ordered pairs in $A\times B$. Every relation is a subset of this Cartesian product, so the number is $\boxed{2^{mn}}$.
-
-## Equivalence relations
-
-### Q11 — A symmetric relation that is not an equivalence relation (3 marks)
-
-**Source:** Original CHSE-pattern practice — not a PYQ.
-
-On $\mathbb Z$, define $mRn$ if $m+n=0$. Test reflexivity, symmetry and transitivity.
-
-**Solution**
-
-It is not reflexive because $m+m=0$ holds only for $m=0$. It is symmetric because $m+n=0\Rightarrow n+m=0$. It is not transitive: $1R(-1)$ and $(-1)R1$, but $1\not R1$. Hence it is not an equivalence relation.
-
-### Q12 — Congruence modulo an integer (3 marks)
-
-**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group D, Q3 (chapter printed p. 9).
-
-Explain the relation $a\equiv b\pmod 5$ on $\mathbb Z$, and prove that it is an equivalence relation.
-
-**Solution**
-
-It means $5\mid(a-b)$. Reflexivity follows from $5\mid0$. If $5\mid(a-b)$, then $5\mid(b-a)$, proving symmetry. If $5\mid(a-b)$ and $5\mid(b-c)$, then $5\mid[(a-b)+(b-c)]=a-c$, proving transitivity. Hence it is an equivalence relation.
-
-### Q13 — Equivalence relation on real numbers (5 marks)
+### 5 - Equivalence relation on real numbers
 
 **Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group C, Q3 (chapter printed p. 17).
 
@@ -252,7 +393,7 @@ If $aRb$, then $a-b=k$ for some $k\in\mathbb Z$. Thus $b-a=-k\in\mathbb Z$, so $
 
 If $aRb$ and $bRc$, write $a-b=k$ and $b-c=l$, where $k,l\in\mathbb Z$. Then $a-c=k+l\in\mathbb Z$, so $aRc$. Therefore $R$ is an equivalence relation.
 
-### Q14 — Intersection of equivalence relations (5 marks)
+### 6 - Prove that the intersection of two equivalence relations is an equivalence relation
 
 **Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group C, Q6 (chapter printed p. 17).
 
@@ -266,24 +407,7 @@ If $(a,b)\in R\cap S$, then it belongs to both $R$ and $S$. Their symmetry gives
 
 If $(a,b),(b,c)\in R\cap S$, transitivity of each relation gives $(a,c)\in R$ and $(a,c)\in S$. Thus $(a,c)\in R\cap S$. All three properties hold.
 
-### Q15 — Equivalence class (3 marks)
-
-**Source:** Original CHSE-pattern practice; based on the official M1 equivalence-relation scope.
-
-On $\mathbb Z$, define $aRb$ if $a-b$ is divisible by $4$. Find the equivalence classes of $0,1,2,3$.
-
-**Solution**
-
-Two integers are equivalent exactly when they have the same remainder on division by $4$. Thus
-$
-[0]=4\mathbb Z,\quad [1]=4\mathbb Z+1,
-$
-$
-[2]=4\mathbb Z+2,\quad [3]=4\mathbb Z+3.
-$
-These four classes are disjoint and their union is $\mathbb Z$.
-
-### Q16 — Smallest equivalence relation (5 marks)
+### 7 - Smallest equivalence relation
 
 **Source:** Original CHSE-pattern practice — not a PYQ.
 
@@ -297,44 +421,7 @@ $
 $
 It is an equivalence relation and is contained in every equivalence relation containing $R$, so it is the smallest one.
 
-### Q17 — Domain and range of an equivalence relation (3 marks)
-
-**Source:** Elements of Mathematics, Class XII, Exercise 1(a), Q5; printed p. 9 (PDF p. 18).
-
-If $R$ is an equivalence relation on a set $X$, prove that $\operatorname{dom}R=\operatorname{ran}R=X$.
-
-**Solution**
-
-Since $R$ is reflexive, $(x,x)\in R$ for every $x\in X$. Thus every $x\in X$ appears as a first component and as a second component, so $X\subseteq\operatorname{dom}R$ and $X\subseteq\operatorname{ran}R$. Because $R\subseteq X\times X$, both the domain and range are subsets of $X$. Therefore
-$
-\boxed{\operatorname{dom}R=\operatorname{ran}R=X}.
-$
-
-### Q18 — Symmetric relation and inverse (3 marks)
-
-**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q5 (concept expanded; the source prompt asks for an example with $R=R^{-1}$).
-
-Prove that a relation $R$ on $A$ is symmetric if and only if $R=R^{-1}$.
-
-**Solution**
-
-If $R$ is symmetric, $(a,b)\in R\Rightarrow(b,a)\in R$, so every pair of $R$ is in $R^{-1}$, and conversely; hence $R=R^{-1}$.
-
-If $R=R^{-1}$ and $(a,b)\in R$, then $(b,a)\in R^{-1}=R$. Thus $R$ is symmetric.
-
-## Functions: one-one and onto
-
-### Q19 — One-one function on finite sets (2 marks)
-
-**Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group C, Q14 (chapter printed p. 8).
-
-Let $A=\{1,2,3\}$, $B=\{4,5,6,7\}$ and $f=\{(1,4),(2,5),(3,6)\}$. Is $f$ one-one?
-
-**Solution**
-
-The images $4,5,6$ are pairwise distinct. Therefore different elements of $A$ have different images, and $f$ is one-one.
-
-### Q20 — Classifying nine functions (5 marks)
+### 8 - Classifying nine functions
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q3(a)–(i); printed p. 24 (PDF p. 33).
 
@@ -364,7 +451,7 @@ For each function, state whether it is injective, surjective, bijective or none 
 | (h) | Neither | Its range is $\{-1,0,1\}$ and many inputs share an image. |
 | (i) | Bijective | Every real number is its own unique image. |
 
-### Q21 — Proving four functions injective (5 marks)
+### 9 - Proving four functions injective
 
 **Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q4(i)–(iv); printed p. 24 (PDF p. 33).
 
@@ -384,94 +471,7 @@ Prove that each of the following functions is injective:
 
 A strictly monotonic function is injective, so all four are one-one.
 
-### Q22 — Bijective function (3 marks)
-
-**Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q1; printed p. 24 (PDF p. 33).
-
-Let $X=\{x,y\}$, $Y=\{u,v\}$. List all functions from $X$ to $Y$, and identify the bijections.
-
-**Solution**
-
-There are $2^2=4$ functions:
-$
-\{(x,u),(y,u)\},\ \{(x,u),(y,v)\},
-$
-$
-\{(x,v),(y,u)\},\ \{(x,v),(y,v)\}.
-$
-The middle two functions are one-one and onto, hence bijective. The first and last are constant and are neither one-one nor onto.
-
-### Q23 — Counting functions and injections (3 marks)
-
-**Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q2(i)–(ii); printed p. 24 (PDF p. 33).
-
-Let $|X|=m$ and $|Y|=n$. Find (i) the total number of functions $X\to Y$, and (ii) the number of one-one functions for $m<n$, $m>n$ and $m=n$.
-
-**Solution**
-
-Each of the $m$ elements of $X$ has $n$ independent image choices, so the total number is $\boxed{n^m}$.
-
-For an injection, distinct elements must have distinct images: $N_{\mathrm{1-1}}=\frac{n!}{(n-m)!}$ when $m\le n$, and $N_{\mathrm{1-1}}=0$ when $m>n$. When $m=n$, this becomes $n!$.
-
-### Q24 — Onto function (3 marks)
-
-**Source:** Original CHSE-pattern practice; based on the official M1 one-one/onto scope.
-
-Let $A=\{1,2,3,4\}$, $B=\{a,b,c\}$ and $f:A\to B$ be defined by $f(1)=a,\ f(2)=b,\ f(3)=c,\ f(4)=a$. Determine whether $f$ is one-one and onto.
-
-**Solution**
-
-It is not one-one because $f(1)=f(4)=a$ for distinct inputs. Its range is $\{a,b,c\}=B$, so it is onto.
-
-### Q25 — Examples of function types (3 marks)
-
-**Source:** Elements of Mathematics, Class XII, Exercise 1(b), Q6(i)–(iv); printed p. 25 (PDF p. 34).
-
-Give one example each of a function that is (i) surjective but not injective, (ii) injective but not surjective, (iii) neither injective nor surjective, and (iv) bijective.
-
-**Solution**
-
-(i) $f:\mathbb R\to[0,\infty)$, $f(x)=x^2$ is onto but not one-one.
-(ii) $f:\mathbb R\to\mathbb R$, $f(x)=e^x$ is one-one but not onto.
-(iii) $f:\mathbb R\to\mathbb R$, $f(x)=x^2$ is neither one-one nor onto.
-(iv) $f:\mathbb R\to\mathbb R$, $f(x)=x^3$ is bijective.
-
-### Q26 — Onto and one-one criterion (3 marks)
-
-**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q13; written-response expansion.
-
-Let $f:\mathbb R^+\to A$ be defined by $f(x)=9x^2+6x-5$. Find $A$ so that $f$ is bijective.
-
-**Solution**
-
-For $x>0$, $f'(x)=18x+6>0$, so $f$ is strictly increasing and one-one. Also
-$
-\lim_{x\to0^+}f(x)=-5,\qquad \lim_{x\to\infty}f(x)=\infty.
-$
-The value $-5$ is not attained. Thus the range is $(-5,\infty)$, and the required codomain is $\boxed{A=(-5,\infty)}$.
-
-### Q27 — Relations that are not functions (2 marks)
-
-**Source:** CHSE Odisha official Mathematics Question Bank, One Mark Questions, Q23; expanded with a counting solution.
-
-If $|A|=3$ and $|B|=2$, find the number of relations from $A$ to $B$ that are not functions.
-
-**Solution**
-
-There are $2^{|A||B|}=2^6=64$ relations from A to B. The number of functions is $|B|^{|A|}=2^3=8$. Therefore the number of relations that are not functions is
-$\boxed{64-8=56}$.
-
-### Q28 — Absolute-value function with a changed codomain (2 marks)
-
-**Source:** Original CHSE-pattern practice — not a PYQ.
-
-For $f:\mathbb R\to[0,\infty)$ defined by $f(x)=|x|$, determine whether it is injective and surjective.
-
-**Solution**
-
-It is not injective because $f(1)=f(-1)=1$ with $1\ne-1$. It is surjective onto $[0,\infty)$ because for every $y\ge0$, choosing $x=y$ gives $f(x)=y$.
-
-### Q29 — Prove bijectivity (5 marks)
+### 10 - Prove bijectivity
 
 **Source:** Original CHSE-pattern practice; based on the official M1 one-one/onto scope.
 
@@ -488,7 +488,7 @@ $
 \boxed{f^{-1}(y)=\frac{y+7}{5}}.
 $
 
-### Q30 — Prove a nonlinear function bijective (5 marks)
+### 11 - Prove a nonlinear function bijective
 
 **Source:** Original CHSE-pattern practice — not a PYQ.
 

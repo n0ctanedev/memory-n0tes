@@ -60,14 +60,16 @@ The NEET bank contains **20 third-party paper records**. Tier counts: **0 offici
 
 ## JEE Advanced paper audit
 
-The chapter is within the latest published JEE Advanced 2026 syllabus. The [Current Electricity — JEE Advanced question bank](/topics/phys/current-electricity/jee-advanced/) now contains **four distinct official-paper-verified stems**:
+The chapter is within the latest published JEE Advanced 2026 syllabus. The [Current Electricity — JEE Advanced question bank](/topics/phys/current-electricity/jee-advanced/) now contains **20 distinct questions**, with provenance separated:
 
-- **2020 · Paper 2 · Q14 — temperature-dependent Wheatstone bridge:** the balanced bridge's lower-left arm is heated; the voltage between the two bridge midpoints is required. [Official English paper, printed p.8](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=8). The bank independently derives $V_S-V_T\approx0.27\,\mathrm V$.
-- **2021 · Paper 2 · Q17 — meter bridge and internal resistance:** a null point at $72\,\mathrm{cm}$ is used to determine the cell's internal resistance. [Official English paper, printed p.9](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=9). The bank independently derives $r_1=3\,\Omega$.
-- **2022 · Paper 1 · Q10 — eight-resistor network:** two ideal sources and eight $1\,\Omega$ resistors form a network; all four listed current-magnitude statements are verified by Kirchhoff's laws. [Official English paper, printed p.5](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=14).
-- **2026 · Paper 2 · Q1 — drift velocity:** the bank independently derives $0.208\,\mathrm{mm\,s^{-1}}$; option C is checked against the [official final answer key](https://jeeadv.ac.in/documents/p2_solutions_final.pdf). [Official question paper, printed p.1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10).
+- **4 official-paper-verified stems:** 2020 Paper 2 Q14 (temperature-dependent Wheatstone bridge), 2021 Paper 2 Q17 (meter bridge/internal resistance), 2022 Paper 1 Q10 (eight-resistor network), and 2026 Paper 2 Q1 (drift velocity). The first three are independently solved from the original official English papers; the 2026 drift-velocity answer is also checked against the official final key.
+- **16 historical third-party paper records:** JEE Advanced 2022 Paper 2 Q5 and Q6; 2015 Paper 1 Q15; 2014 Paper 1 Q17 and Q19; 2014 Paper 2 Q20; 2013 Paper 2 Q11; **IIT-JEE** 2012 Paper 1 Q22; 2011 Paper 1 Q23; 2010 Paper 1 Q25, Q28, Q29 and Q30; 2008 Paper 1 Q32 and Q33; and 2007 Paper 1 Q34. The 2012-and-earlier papers are labelled IIT-JEE, the examination name used before JEE Advanced began in 2013. Each entry links its PYQBox question record; source figures are linked where required. They are not described as independently verified against primary paper PDFs in this audit.
+- **Publisher/original filler:** 0. The count is met using distinct source-recorded questions, not synthetic exercises or adjacent-chapter questions.
 
-The bank intentionally has four questions rather than padding its count with third-party records or out-of-chapter questions. The 2026 Paper 2 Q13 galvanometer half-deflection problem is **not** assigned to this chapter: the official syllabus lists the moving-coil galvanometer under the current-loop / current-magnetism block, so that item belongs with Moving Charges and Magnetism.
+Official PDF locators for the four primary-verified stems: [2020 Paper 2 Q14](https://jeeadv.ac.in/past_qps/2020_2_English.pdf#page=8), [2021 Paper 2 Q17](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=9), [2022 Paper 1 Q10](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=14), [2026 Paper 2 Q1](https://jeeadv.ac.in/documents/p2_english.pdf#page=10) and [official 2026 Paper 2 final answer key](https://jeeadv.ac.in/documents/p2_solutions_final.pdf).
+
+Older-paper coverage is historical practice, not a claim that every older question falls within the latest 2026 syllabus. The official 2027 syllabus was not yet published at the audit date. The 2026 Paper 2 Q13 galvanometer half-deflection problem is **not** assigned to this chapter: the official syllabus lists the moving-coil galvanometer under the current-loop/current-magnetism block, so that item belongs with Moving Charges and Magnetism.
+
 
 ## Revision video record
 

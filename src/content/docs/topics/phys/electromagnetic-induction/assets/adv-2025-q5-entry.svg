@@ -1,17 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" role="img" aria-labelledby="t d">
-<title id="t">JEE Advanced 2025 Paper 1 Question 5 geometry</title><desc id="d">A conducting square loop moves in the positive y direction into a half-space with uniform magnetic field along positive z. The boundary is y equals zero.</desc>
-
-<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="var(--n0ct-border)"/></pattern></defs>
-<path d="M430 80 L770 80 L770 360 L430 360 Z" fill="url(#dots)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<path d="M130 80 H770" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<rect x="260" y="145" width="170" height="170" fill="var(--n0ct-highlight)" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
-<path d="M320 230 H510" stroke="var(--n0ct-secondary)" stroke-width="5" fill="none"/>
-<path d="M510 230 l-20 -12 v24 z" fill="var(--n0ct-secondary)"/>
-<path d="M565 175 V70" stroke="var(--n0ct-primary)" stroke-width="5" fill="none"/>
-<path d="M565 70 l-12 18 h24 z" fill="var(--n0ct-primary)"/>
-<path d="M130 80 V360" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
-<text x="115" y="55" fill="var(--n0ct-text-primary)">y = 0 boundary</text><text x="300" y="235" fill="var(--n0ct-text-primary)">Square loop</text><text x="350" y="205" fill="var(--n0ct-text-primary)">v₀ ŷ</text>
-<text x="590" y="70" fill="var(--n0ct-text-primary)">B = B₀ k̂</text><text x="605" y="240" fill="var(--n0ct-text-primary)">Field region (y ≥ 0)</text>
-<text x="410" y="390" text-anchor="middle" fill="var(--n0ct-text-primary)">Loop of side L enters the uniform-field half-space; reproduce geometry only.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2025 Paper 1 Question 5 — square loop entering a magnetic half-space</title>
+<desc id="desc">A square conducting loop lies in the XY plane with its edges parallel to the axes. At time zero, its leading edge lies exactly on the boundary y equals zero and the rest of the loop is in y less than zero. The loop moves in the positive y direction toward the field region y greater than or equal to zero. The uniform field is B0 in the positive z direction.</desc>
+<defs>
+  <pattern id="field-hatch-25" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 12H24M12 0V24" stroke="var(--n0ct-text-muted)" stroke-width="1.4" opacity="0.7"/>
+  </pattern>
+  <marker id="entry-25" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--n0ct-secondary)"/></marker>
+</defs>
+<!-- +z upward, +y rightward, +x diagonally down-left. -->
+<path d="M420 315L820 315L570 475L170 475Z" fill="var(--n0ct-surface)" stroke="none"/>
+<path d="M420 315L820 315L570 475L170 475Z" fill="url(#field-hatch-25)" stroke="none"/>
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M420 315L170 475M420 315H820M420 315V70"/>
+  <path d="M170 475L187 449M170 475L200 470M820 315L794 300M820 315L794 330M420 70L405 96M420 70L435 96"/>
+</g>
+<!-- At t=0 the leading edge is coincident with y=0; the loop lies on the y<0 side. -->
+<path d="M420 315L170 475L30 475L280 315Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M395 205H565" stroke="var(--n0ct-secondary)" stroke-width="4" marker-end="url(#entry-25)"/>
+<path d="M640 276V135" stroke="var(--n0ct-accent)" stroke-width="4" marker-end="url(#entry-25)"/>
+<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="20">
+  <text x="827" y="322" fill="var(--n0ct-text-primary)">+y</text>
+  <text x="135" y="493" fill="var(--n0ct-text-primary)">+x</text>
+  <text x="438" y="78" fill="var(--n0ct-text-primary)">+z</text>
+  <text x="195" y="358" fill="var(--n0ct-text-primary)">Square loop</text>
+  <text x="278" y="299" fill="var(--n0ct-text-primary)">L</text>
+  <text x="135" y="425" fill="var(--n0ct-text-primary)">L</text>
+  <text x="472" y="182" fill="var(--n0ct-text-primary)">v₀ ĵ</text>
+  <text x="666" y="133" fill="var(--n0ct-text-primary)">B = B₀ k̂</text>
+  <text x="625" y="430" fill="var(--n0ct-text-primary)">Field: y ≥ 0</text>
+  <text x="170" y="247" fill="var(--n0ct-text-primary)">y &lt; 0</text>
+  <text x="455" y="545" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">The leading edge lies on the y = 0 boundary at t = 0.</text>
+</g>
+</svg>

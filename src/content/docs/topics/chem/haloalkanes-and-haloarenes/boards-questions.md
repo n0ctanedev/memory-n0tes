@@ -11,15 +11,15 @@ sidebar:
 
 30 written-response practice questions on the regular CHSE +2 Science Unit VI outline. Items are independently phrased from NCERT chapter and syllabus concepts; they are not represented as annual CHSE PYQs. Mark bands indicate intended answer depth, not official allocation for each question.
 
-## Sections
+## Quick navigation
 
-- [Two-mark questions](#two-mark-questions)
-- [Three-mark questions](#three-mark-questions)
-- [Five-mark questions](#five-mark-questions)
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-## Two-mark questions
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-### Q01 — Define haloalkanes and haloarenes. Give one example of each.
+## 2 Marks
+
+### 1 - Define haloalkanes and haloarenes. Give one example of each
 
 **Practice · 2 marks**
 
@@ -27,7 +27,7 @@ sidebar:
 
 <small>Source basis: NCERT Class XII Chemistry Part II — opening classification.</small>
 
-### Q02 — Distinguish between a benzylic halide and an aryl halide with examples.
+### 2 - Distinguish between a benzylic halide and an aryl halide with examples
 
 **Practice · 2 marks**
 
@@ -35,7 +35,7 @@ sidebar:
 
 <small>Source basis: NCERT — haloalkane/haloarene classification.</small>
 
-### Q03 — What is meant by a primary, secondary and tertiary haloalkane?
+### 3 - What is meant by a primary, secondary and tertiary haloalkane
 
 **Practice · 2 marks**
 
@@ -43,7 +43,7 @@ sidebar:
 
 <small>Source basis: NCERT — classification.</small>
 
-### Q04 — Write the polarity of a carbon–halogen bond and identify the partially negative atom.
+### 4 - Write the polarity of a carbon–halogen bond and identify
 
 **Practice · 2 marks**
 
@@ -51,7 +51,7 @@ sidebar:
 
 <small>Source basis: NCERT — nature of C–X bond.</small>
 
-### Q05 — Arrange C–X bonds in increasing bond length.
+### 5 - Arrange C–X bonds in increasing bond length
 
 **Practice · 2 marks**
 
@@ -59,7 +59,7 @@ sidebar:
 
 <small>Source basis: NCERT — nature of C–X bond.</small>
 
-### Q06 — Arrange methyl halides in decreasing order of C–X bond enthalpy.
+### 6 - Arrange methyl halides in decreasing order of C–X bond enthalpy
 
 **Practice · 2 marks**
 
@@ -67,7 +67,7 @@ sidebar:
 
 <small>Source basis: NCERT — nature of C–X bond.</small>
 
-### Q07 — Why are haloalkanes sparingly soluble in water?
+### 7 - Why are haloalkanes sparingly soluble in water
 
 **Practice · 2 marks**
 
@@ -75,7 +75,7 @@ sidebar:
 
 <small>Source basis: NCERT — physical properties.</small>
 
-### Q08 — Define an optically active substance.
+### 8 - Define an optically active substance
 
 **Practice · 2 marks**
 
@@ -83,7 +83,7 @@ sidebar:
 
 <small>Source basis: NCERT — optical rotation.</small>
 
-### Q09 — Define a racemic mixture.
+### 9 - Define a racemic mixture
 
 **Practice · 2 marks**
 
@@ -91,7 +91,7 @@ sidebar:
 
 <small>Source basis: NCERT — optical rotation.</small>
 
-### Q10 — State the stereochemical result of an SN2 reaction at a chiral carbon.
+### 10 - State the stereochemical result of an SN2 reaction at a chiral carbon
 
 **Practice · 2 marks**
 
@@ -99,9 +99,9 @@ sidebar:
 
 <small>Source basis: NCERT — stereochemical aspects of substitution.</small>
 
-## Three-mark questions
+## 3 Marks
 
-### Q11 — Explain why carbon in a C–X bond is susceptible to nucleophilic attack.
+### 1 - Explain why carbon in a C–X bond is susceptible to nucleophilic attack
 
 **Practice · 3 marks**
 
@@ -109,7 +109,7 @@ sidebar:
 
 <small>Source basis: NCERT — nature of C–X bond.</small>
 
-### Q12 — Why does leaving-group ability generally increase from fluoride to iodide?
+### 2 - Why does leaving-group ability generally increase from fluoride to iodide
 
 **Practice · 3 marks**
 
@@ -117,7 +117,7 @@ sidebar:
 
 <small>Source basis: NCERT — C–X bond and substitution.</small>
 
-### Q13 — Explain the general boiling-point trend in a homologous series of haloalkanes.
+### 3 - Explain the general boiling-point trend in a homologous series of haloalkanes
 
 **Practice · 3 marks**
 
@@ -125,7 +125,7 @@ sidebar:
 
 <small>Source basis: NCERT — physical properties.</small>
 
-### Q14 — What are enantiomers? State their optical behaviour.
+### 4 - What are enantiomers? State their optical behaviour
 
 **Practice · 3 marks**
 
@@ -133,7 +133,7 @@ sidebar:
 
 <small>Source basis: NCERT — optical activity.</small>
 
-### Q15 — Distinguish between SN1 and SN2 reactions using their rate laws.
+### 5 - Distinguish between SN1 and SN2 reactions using their rate laws
 
 **Practice · 3 marks**
 
@@ -141,7 +141,7 @@ sidebar:
 
 <small>Source basis: NCERT — nucleophilic substitution.</small>
 
-### Q16 — Why can an SN1 reaction of a chiral substrate lead to racemisation?
+### 6 - Why can an SN1 reaction of a chiral substrate lead to racemisation
 
 **Practice · 3 marks**
 
@@ -149,7 +149,7 @@ sidebar:
 
 <small>Source basis: NCERT — stereochemical aspects of substitution.</small>
 
-### Q17 — Why does a tertiary haloalkane generally favour SN1 more than a primary haloalkane?
+### 7 - Why does a tertiary haloalkane generally favour SN1 more
 
 **Practice · 3 marks**
 
@@ -157,7 +157,7 @@ sidebar:
 
 <small>Source basis: NCERT — substitution mechanisms.</small>
 
-### Q18 — State two reasons why haloarenes resist ordinary nucleophilic substitution.
+### 8 - State two reasons why haloarenes resist ordinary nucleophilic substitution
 
 **Practice · 3 marks**
 
@@ -165,7 +165,7 @@ sidebar:
 
 <small>Source basis: NCERT — haloarene C–X bond.</small>
 
-### Q19 — Why are halogens deactivating but ortho/para directing in electrophilic substitution?
+### 9 - Why are halogens deactivating but ortho/para directing in electrophilic
 
 **Practice · 3 marks**
 
@@ -173,7 +173,7 @@ sidebar:
 
 <small>Source basis: NCERT — directive influence of halogen.</small>
 
-### Q20 — Why can p-dichlorobenzene have a higher melting point than o-dichlorobenzene?
+### 10 - Why can p-dichlorobenzene have a higher melting point than o-dichlorobenzene
 
 **Practice · 3 marks**
 
@@ -181,9 +181,9 @@ sidebar:
 
 <small>Source basis: NCERT — physical properties of haloarenes.</small>
 
-## Five-mark questions
+## 5 Marks
 
-### Q21 — Describe the SN2 mechanism and explain its stereochemical result.
+### 1 - Describe the SN2 mechanism and explain its stereochemical result
 
 **Practice · 5 marks**
 
@@ -191,7 +191,7 @@ sidebar:
 
 <small>Source basis: NCERT — SN2 mechanism.</small>
 
-### Q22 — Describe the SN1 mechanism and explain why it often produces racemisation.
+### 2 - Describe the SN1 mechanism and explain why it often produces racemisation
 
 **Practice · 5 marks**
 
@@ -199,7 +199,7 @@ sidebar:
 
 <small>Source basis: NCERT — SN1 mechanism.</small>
 
-### Q23 — Explain the physical-property trends of haloalkanes with reference to solubility and boiling point.
+### 3 - Explain haloalkane solubility and boiling-point trends
 
 **Practice · 5 marks**
 
@@ -207,7 +207,7 @@ sidebar:
 
 <small>Source basis: NCERT — physical properties.</small>
 
-### Q24 — Explain optical activity, enantiomers and racemic mixtures.
+### 4 - Explain optical activity, enantiomers and racemic mixtures
 
 **Practice · 5 marks**
 
@@ -215,7 +215,7 @@ sidebar:
 
 <small>Source basis: NCERT — optical rotation.</small>
 
-### Q25 — Explain the difference between the C–X bonds in chloroethane and chlorobenzene.
+### 5 - Explain the difference between the C–X bonds in chloroethane and chlorobenzene
 
 **Practice · 5 marks**
 
@@ -223,7 +223,7 @@ sidebar:
 
 <small>Source basis: NCERT — haloarene C–X bond.</small>
 
-### Q26 — Explain the directive influence of chlorine in chlorobenzene.
+### 6 - Explain the directive influence of chlorine in chlorobenzene
 
 **Practice · 5 marks**
 
@@ -231,7 +231,7 @@ sidebar:
 
 <small>Source basis: NCERT — directive influence of halogen.</small>
 
-### Q27 — Write short notes on dichloromethane, chloroform and carbon tetrachloride, including one concern for each.
+### 7 - Write short notes on dichloromethane, chloroform and carbon tetrachloride,
 
 **Practice · 5 marks**
 
@@ -239,7 +239,7 @@ sidebar:
 
 <small>Source basis: NCERT — polyhalogen compounds.</small>
 
-### Q28 — Explain the uses and environmental effects of freons and DDT.
+### 8 - Explain the uses and environmental effects of freons and DDT
 
 **Practice · 5 marks**
 
@@ -247,7 +247,7 @@ sidebar:
 
 <small>Source basis: NCERT — polyhalogen compounds.</small>
 
-### Q29 — Write a short note on iodoform and explain why CFCs are environmentally significant.
+### 9 - Write a short note on iodoform and explain why
 
 **Practice · 5 marks**
 
@@ -255,7 +255,7 @@ sidebar:
 
 <small>Source basis: NCERT — polyhalogen compounds.</small>
 
-### Q30 — A sample of an optically active alkyl halide reacts by SN2. Explain what can be concluded about the product, and contrast it with SN1.
+### 10 - A sample of an optically active alkyl halide reacts
 
 **Practice · 5 marks**
 

@@ -10,13 +10,13 @@ sidebar:
 
 ## Quick navigation
 
-- [Increasing and decreasing functions](#increasing-and-decreasing-functions)
-- [Rates of change](#rates-of-change)
-- [Maxima, minima and optimisation](#maxima-minima-and-optimisation)
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-## Increasing and decreasing functions
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-### Q01 — Interval of increase of the logarithmic function
+## 2 Marks
+
+### 1 - Interval of increase of the logarithmic function
 
 <badge>CHSE PYQ · 2025 · Set A · Group A Q1(o)</badge>
 
@@ -36,7 +36,7 @@ $
 \boxed{(0,\infty)}
 $
 
-### Q02 — Decreasing interval from an antiderivative
+### 2 - Decreasing interval from an antiderivative
 
 <badge>CHSE PYQ · 2026 · Set A · Group A Q1(h)</badge>
 
@@ -62,39 +62,7 @@ $
 \boxed{F\text{ is decreasing on }(1,2).}
 $
 
-### Q03 — Monotonicity of a quartic polynomial
-
-<badge>Probable</badge>
-
-For $f(x)=x^4-4x^3-6x^2+20$, find all intervals of increase and decrease.
-
-**Answer**
-
-$
-\begin{aligned}
-f'(x)&=4x^3-12x^2-12x\\
-&=4x(x^2-3x-3).
-\end{aligned}
-$
-
-The critical numbers are
-
-$
-x=0,\qquad x=\frac{3-\sqrt{21}}{2},\qquad x=\frac{3+\sqrt{21}}{2}.
-$
-
-Let these numbers be $a<0<b$. The sign of $f'(x)$ changes as follows:
-
-| Interval | Sign of $f'(x)$ | Behaviour |
-|---|---:|---|
-| $(-\infty,a)$ | $-$ | Decreasing |
-| $(a,0)$ | $+$ | Increasing |
-| $(0,b)$ | $-$ | Decreasing |
-| $(b,\infty)$ | $+$ | Increasing |
-
-Hence the function increases on $(a,0)\cup(b,\infty)$ and decreases on $(-\infty,a)\cup(0,b)$.
-
-### Q04 — Increasing and decreasing intervals of a cubic
+### 3 - Increasing and decreasing intervals of a cubic
 
 <badge>Probable</badge>
 
@@ -120,63 +88,7 @@ $
 \boxed{\text{Decreasing: }(-2,2)}
 $
 
-### Q05 — Monotonicity of a trigonometric expression
-
-<badge>Probable</badge>
-
-Show that $f(x)=\sin^2x-x$ is strictly decreasing on $\mathbb{R}$.
-
-**Answer**
-
-Differentiate:
-
-$
-f'(x)=2\sin x\cos x-1=\sin 2x-1.
-$
-
-Since $-1\le\sin 2x\le1$,
-
-$
-f'(x)\le0
-$
-
-for all real $x$. Equality occurs only at isolated values of $x$; the derivative is not identically zero on any interval. Therefore, for any $a<b$,
-
-$
-f(b)-f(a)=\int_a^b(\sin 2x-1)\,dx<0.
-$
-
-Thus,
-
-$
-\boxed{f\text{ is strictly decreasing on }\mathbb{R}.}
-$
-
-### Q06 — Proving strict increase using a positive derivative
-
-<badge>Probable</badge>
-
-Prove that $f(x)=2x^3+3x-7$ is strictly increasing for all real $x$.
-
-**Answer**
-
-$
-f'(x)=6x^2+3.
-$
-
-Since $x^2\ge0$,
-
-$
-f'(x)=6x^2+3\ge3>0
-$
-
-for every real $x$. Therefore,
-
-$
-\boxed{f\text{ is strictly increasing on }\mathbb{R}.}
-$
-
-### Q07 — Parameter condition for an increasing cubic
+### 4 - Parameter condition for an increasing cubic
 
 <badge>Probable</badge>
 
@@ -203,7 +115,7 @@ $
 \boxed{-3\le a\le3.}
 $
 
-### Q08 — Sign chart for a fourth-degree function
+### 5 - Sign chart for a fourth-degree function
 
 <badge>Probable</badge>
 
@@ -234,25 +146,7 @@ $
 \boxed{\text{Decreasing: }(-\infty,-\sqrt2)\cup(0,\sqrt2)}
 $
 
-### Q09 — Decreasing nature of a reciprocal function
-
-<badge>Probable</badge>
-
-Show that $f(x)=1/x$ is strictly decreasing on $(0,\infty)$.
-
-**Answer**
-
-$
-f'(x)=-\frac{1}{x^2}.
-$
-
-For every $x>0$, $f'(x)<0$. Hence,
-
-$
-\boxed{f\text{ is strictly decreasing on }(0,\infty).}
-$
-
-### Q10 — Monotonicity and maximum of a logarithmic function
+### 6 - Monotonicity and maximum of a logarithmic function
 
 <badge>Probable</badge>
 
@@ -274,9 +168,7 @@ $
 \boxed{f_{\max}=-1-\ln2\text{ at }x=\frac12}
 $
 
-## Rates of change
-
-### Q11 — Rate of change of the area of a circle
+### 7 - Rate of change of the area of a circle
 
 <badge>Probable</badge>
 
@@ -300,7 +192,7 @@ $
 \boxed{2\pi\ \mathrm{cm^2\,s^{-1}}}
 $
 
-### Q12 — Rate of change of the volume of a sphere
+### 8 - Rate of change of the volume of a sphere
 
 <badge>Probable</badge>
 
@@ -330,7 +222,7 @@ $
 \boxed{\frac{dV}{dt}=-32\pi\ \mathrm{cm^3\,s^{-1}}}
 $
 
-### Q13 — Rate of change of the volume of a cube
+### 9 - Rate of change of the volume of a cube
 
 <badge>Probable</badge>
 
@@ -354,7 +246,7 @@ $
 \boxed{2.7\ \mathrm{cm^3\,s^{-1}}}
 $
 
-### Q14 — Rate of change of the area of a square
+### 10 - Rate of change of the area of a square
 
 <badge>Probable</badge>
 
@@ -378,7 +270,7 @@ $
 \boxed{10\ \mathrm{cm^2\,min^{-1}}}
 $
 
-### Q15 — Rate of change of circle area using circumference
+### 11 - Rate of change of circle area using circumference
 
 <badge>Probable</badge>
 
@@ -406,7 +298,7 @@ $
 \boxed{-\frac{40}{\pi}\ \mathrm{cm^2\,min^{-1}}}
 $
 
-### Q16 — Velocity and acceleration from displacement
+### 12 - Velocity and acceleration from displacement
 
 <badge>Probable</badge>
 
@@ -442,7 +334,7 @@ $
 \boxed{v=-3\ \mathrm{m\,s^{-1}},\quad a=0\ \mathrm{m\,s^{-2}}}
 $
 
-### Q17 — Marginal cost
+### 13 - Marginal cost
 
 <badge>Probable</badge>
 
@@ -466,7 +358,7 @@ $
 \boxed{\text{Marginal cost}=\text{Rs. }20\text{ per additional unit}}
 $
 
-### Q18 — Related rates for a cone
+### 14 - Related rates for a cone
 
 <badge>Probable</badge>
 
@@ -499,7 +391,7 @@ $
 \boxed{\frac{dV}{dt}=1.3\pi\ \mathrm{cm^3\,s^{-1}}}
 $
 
-### Q19 — Surface-area rate and volume rate of a sphere
+### 15 - Surface-area rate and volume rate of a sphere
 
 <badge>Probable</badge>
 
@@ -538,7 +430,7 @@ $
 \boxed{\frac{dV}{dt}=8\pi\ \mathrm{cm^3\,s^{-1}}}
 $
 
-### Q20 — Increasing and decreasing displacement
+### 16 - Increasing and decreasing displacement
 
 <badge>Probable</badge>
 
@@ -566,9 +458,7 @@ The critical times are $t=4/3$ and $t=4$.
 
 Therefore the position increases on $(0,4/3)\cup(4,\infty)$ and decreases on $(4/3,4)$.
 
-## Maxima, minima and optimisation
-
-### Q21 — Maximum product for a fixed sum
+### 17 - Maximum product for a fixed sum
 
 <badge>Probable</badge>
 
@@ -595,7 +485,7 @@ $
 \boxed{P_{\max}=15\times15=225}
 $
 
-### Q22 — Maximum area of a rectangle with fixed perimeter
+### 18 - Maximum area of a rectangle with fixed perimeter
 
 <badge>Probable</badge>
 
@@ -631,7 +521,7 @@ $
 \boxed{A_{\max}=64\ \mathrm{cm^2},\quad x=y=8\ \mathrm{cm}}
 $
 
-### Q23 — Minimum sum for a fixed product
+### 19 - Minimum sum for a fixed product
 
 <badge>Probable</badge>
 
@@ -661,7 +551,7 @@ $
 \boxed{S_{\min}=8+8=16}
 $
 
-### Q24 — Absolute maximum and minimum on a closed interval
+### 20 - Absolute maximum and minimum on a closed interval
 
 <badge>Probable</badge>
 
@@ -692,7 +582,7 @@ $
 \boxed{f_{\min}=-2\text{ at }x=-2,1}
 $
 
-### Q25 — Local maxima and minima by the first derivative test
+### 21 - Local maxima and minima by the first derivative test
 
 <badge>Probable</badge>
 
@@ -724,7 +614,7 @@ $
 \boxed{\text{Local minimum }1\text{ at }x=3}
 $
 
-### Q26 — Second derivative test
+### 22 - Second derivative test
 
 <badge>Probable</badge>
 
@@ -762,37 +652,7 @@ $
 f(\pm\sqrt2)=4-8=-4.
 $
 
-### Q27 — When the second derivative test is inconclusive
-
-<badge>Probable</badge>
-
-For $f(x)=x^4$, test the stationary point at $x=0$. Explain why the second derivative test alone is inconclusive.
-
-**Answer**
-
-$
-f'(x)=4x^3,
-$
-
-so $f'(0)=0$. Also,
-
-$
-\begin{aligned}
-&f''(x)=12x^2 \\
-&\quad\Longrightarrow\quad \\
-&f''(0)=0.
-\end{aligned}
-$
-
-The second derivative test gives no conclusion when $f''(0)=0$. However,
-
-$
-f(x)=x^4\ge0=f(0)
-$
-
-for all real $x$. Thus $x=0$ is a strict local (and absolute) minimum.
-
-### Q28 — Maximum volume of an open box
+### 23 - Maximum volume of an open box
 
 <badge>Probable</badge>
 
@@ -831,7 +691,7 @@ $
 \end{aligned}
 $
 
-### Q29 — Maximum area of a right triangle
+### 24 - Maximum area of a right triangle
 
 <badge>Probable</badge>
 
@@ -871,7 +731,7 @@ $
 \boxed{A_{\max}=\frac12(6)(3)=9\text{ square units}}
 $
 
-### Q30 — Maximum profit
+### 25 - Maximum profit
 
 <badge>Probable</badge>
 
@@ -909,4 +769,144 @@ $
 
 $
 \boxed{\text{Maximum profit}=\text{Rs. }500\text{ at }20\text{ units}}
+$
+
+## 3 Marks
+
+### 1 - Monotonicity of a quartic polynomial
+
+<badge>Probable</badge>
+
+For $f(x)=x^4-4x^3-6x^2+20$, find all intervals of increase and decrease.
+
+**Answer**
+
+$
+\begin{aligned}
+f'(x)&=4x^3-12x^2-12x\\
+&=4x(x^2-3x-3).
+\end{aligned}
+$
+
+The critical numbers are
+
+$
+x=0,\qquad x=\frac{3-\sqrt{21}}{2},\qquad x=\frac{3+\sqrt{21}}{2}.
+$
+
+Let these numbers be $a<0<b$. The sign of $f'(x)$ changes as follows:
+
+| Interval | Sign of $f'(x)$ | Behaviour |
+|---|---:|---|
+| $(-\infty,a)$ | $-$ | Decreasing |
+| $(a,0)$ | $+$ | Increasing |
+| $(0,b)$ | $-$ | Decreasing |
+| $(b,\infty)$ | $+$ | Increasing |
+
+Hence the function increases on $(a,0)\cup(b,\infty)$ and decreases on $(-\infty,a)\cup(0,b)$.
+
+### 2 - When the second derivative test is inconclusive
+
+<badge>Probable</badge>
+
+For $f(x)=x^4$, test the stationary point at $x=0$. Explain why the second derivative test alone is inconclusive.
+
+**Answer**
+
+$
+f'(x)=4x^3,
+$
+
+so $f'(0)=0$. Also,
+
+$
+\begin{aligned}
+&f''(x)=12x^2 \\
+&\quad\Longrightarrow\quad \\
+&f''(0)=0.
+\end{aligned}
+$
+
+The second derivative test gives no conclusion when $f''(0)=0$. However,
+
+$
+f(x)=x^4\ge0=f(0)
+$
+
+for all real $x$. Thus $x=0$ is a strict local (and absolute) minimum.
+
+## 5 Marks
+
+### 1 - Monotonicity of a trigonometric expression
+
+<badge>Probable</badge>
+
+Show that $f(x)=\sin^2x-x$ is strictly decreasing on $\mathbb{R}$.
+
+**Answer**
+
+Differentiate:
+
+$
+f'(x)=2\sin x\cos x-1=\sin 2x-1.
+$
+
+Since $-1\le\sin 2x\le1$,
+
+$
+f'(x)\le0
+$
+
+for all real $x$. Equality occurs only at isolated values of $x$; the derivative is not identically zero on any interval. Therefore, for any $a<b$,
+
+$
+f(b)-f(a)=\int_a^b(\sin 2x-1)\,dx<0.
+$
+
+Thus,
+
+$
+\boxed{f\text{ is strictly decreasing on }\mathbb{R}.}
+$
+
+### 2 - Proving strict increase using a positive derivative
+
+<badge>Probable</badge>
+
+Prove that $f(x)=2x^3+3x-7$ is strictly increasing for all real $x$.
+
+**Answer**
+
+$
+f'(x)=6x^2+3.
+$
+
+Since $x^2\ge0$,
+
+$
+f'(x)=6x^2+3\ge3>0
+$
+
+for every real $x$. Therefore,
+
+$
+\boxed{f\text{ is strictly increasing on }\mathbb{R}.}
+$
+
+### 3 - Decreasing nature of a reciprocal function
+
+<badge>Probable</badge>
+
+Show that $f(x)=1/x$ is strictly decreasing on $(0,\infty)$.
+
+**Answer**
+
+$
+f'(x)=-\frac{1}{x^2}.
+$
+
+For every $x>0$, $f'(x)<0$. Hence,
+
+$
+\boxed{f\text{ is strictly decreasing on }(0,\infty).}
 $

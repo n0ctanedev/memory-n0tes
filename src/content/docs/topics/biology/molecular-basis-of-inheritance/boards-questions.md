@@ -17,13 +17,13 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 ## Quick navigation
 
-- [Short answers](#short-answers)
-- [Connections and comparisons](#connections-and-comparisons)
-- [Long answers](#long-answers)
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-## Short answers
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-### Q01 — Nucleoside and nucleotide
+## 2 Marks
+
+### 1 - Nucleoside and nucleotide
 
 **Probable · CHSE Botany Question Bank 2023 · Group A, nucleoside concept · 2-mark style**
 
@@ -31,7 +31,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** A **nucleoside** consists of a nitrogenous base attached to a pentose sugar. A **nucleotide** consists of a nucleoside with one or more phosphate groups. Thus, the phosphate group is absent from a nucleoside but present in a nucleotide. Nucleotides are the monomeric units of nucleic acids.
 
-### Q02 — Phosphodiester linkage
+### 2 - Phosphodiester linkage
 
 **Probable · CHSE Botany Question Bank 2023 · Group A, phosphodiester linkage · 2-mark style**
 
@@ -39,7 +39,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** It is the covalent linkage formed between the 3′-OH group of one pentose sugar and the 5′-phosphate group of the next nucleotide. Repetition of this linkage forms the sugar-phosphate backbone of a DNA or RNA strand and gives the strand its 5′ and 3′ polarity.
 
-### Q03 — Purine–pyrimidine pairing
+### 3 - Purine–pyrimidine pairing
 
 **Probable · CHSE Botany Question Bank 2023 · Group A, base-pairing concept · 2-mark style**
 
@@ -47,7 +47,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** A purine is larger and has two rings, whereas a pyrimidine is smaller and has one ring. Each pair contains one purine and one pyrimidine: A–T or G–C. Pairing two purines would be too wide and two pyrimidines too narrow. Complementary pairing therefore maintains a nearly uniform helix diameter.
 
-### Q04 — Three major types of RNA
+### 4 - Three major types of RNA
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, short notes on mRNA, tRNA and rRNA · 2-mark style**
 
@@ -58,7 +58,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 - **tRNA:** carries a specific amino acid to the ribosome and recognises an mRNA codon through its anticodon.
 - **rRNA:** forms the structural and catalytic core of ribosomes.
 
-### Q05 — Nucleosome
+### 5 - Nucleosome
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, nucleosome short note · 2-mark style**
 
@@ -66,7 +66,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** A nucleosome is the basic repeating unit of eukaryotic chromatin, formed by DNA wrapped around a histone octamer. The octamer contains two copies each of histones H2A, H2B, H3 and H4. Linker DNA connects neighbouring nucleosomes; histone H1 associates with linker DNA.
 
-### Q06 — Split genes
+### 6 - Split genes
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, split-gene short note · 2-mark style**
 
@@ -74,7 +74,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** A split gene contains coding and intervening non-coding sequences. **Exons** are expressed sequences retained in mature RNA; **introns** are intervening sequences removed during RNA splicing. The primary transcript is processed to join exons and form mature mRNA.
 
-### Q07 — Codon and anticodon
+### 7 - Codon and anticodon
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, codon and anticodon · 2-mark style**
 
@@ -82,7 +82,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** A **codon** is a three-nucleotide sequence on mRNA that specifies an amino acid or translation signal. An **anticodon** is a complementary three-nucleotide sequence on tRNA that pairs antiparallel with the codon. Codons are read 5′→3′ on mRNA.
 
-### Q08 — Start and stop codons
+### 8 - Start and stop codons
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, nonsense codons · 2-mark style**
 
@@ -90,7 +90,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** **AUG** is the usual initiation codon and specifies methionine. **UAA, UAG and UGA** are termination codons. They do not specify amino acids; release factors recognise them and bring translation to an end.
 
-### Q09 — Promoter and terminator
+### 9 - Promoter and terminator
 
 **Probable · CHSE Botany Question Bank 2023 · Group A, transcription-unit components · 2-mark style**
 
@@ -98,7 +98,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** The **promoter** is the DNA sequence where RNA polymerase binds to initiate transcription. It helps determine which strand is used as the template. The **terminator** is the DNA sequence that signals the end of transcription.
 
-### Q10 — Okazaki fragments
+### 10 - Okazaki fragments
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, replication short note · 2-mark style**
 
@@ -106,7 +106,7 @@ The 2-, 3- and 5-mark labels indicate answer depth for revision. They are not of
 
 **Answer:** Okazaki fragments are short DNA segments synthesised discontinuously on the **lagging strand** during replication. They are formed because DNA polymerase synthesises DNA only in the 5′→3′ direction. After primer removal and replacement, DNA ligase joins the fragments.
 
-### Q11 — Central dogma
+### 11 - Central dogma
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, central-dogma short note · 2-mark style**
 
@@ -120,7 +120,7 @@ $
 
 DNA also replicates to produce DNA. Reverse transcription occurs in certain viruses as a special route from RNA to DNA.
 
-### Q12 — DNA fingerprinting
+### 12 - DNA fingerprinting
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, DNA-fingerprinting short note · 2-mark style**
 
@@ -128,7 +128,7 @@ DNA also replicates to produce DNA. Reverse transcription occurs in certain viru
 
 **Answer:** DNA fingerprinting (DNA profiling) identifies or compares biological samples by analysing variable DNA regions. The classical NCERT method uses polymorphism in **VNTRs (variable number tandem repeats)**, which differ in repeat number among individuals and produce distinctive DNA fragment patterns.
 
-### Q13 — Reverse transcription
+### 13 - Reverse transcription
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, reverse-transcription short note · 2-mark style**
 
@@ -136,9 +136,9 @@ DNA also replicates to produce DNA. Reverse transcription occurs in certain viru
 
 **Answer:** Reverse transcription is the synthesis of DNA using RNA as a template. It is carried out by reverse transcriptase in retroviruses such as HIV. It is a special pathway and is distinct from the usual DNA→RNA→protein flow of information.
 
-## Connections and comparisons
+## 3 Marks
 
-### Q14 — DNA and RNA
+### 1 - DNA and RNA
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, DNA/RNA differentiation · 3-mark style**
 
@@ -155,7 +155,7 @@ DNA also replicates to produce DNA. Reverse transcription occurs in certain viru
 
 The 2′-OH group of ribose makes RNA more reactive and generally less chemically stable than DNA.
 
-### Q15 — Replication and transcription
+### 2 - Replication and transcription
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, replication/transcription differentiation · 3-mark style**
 
@@ -173,7 +173,7 @@ The 2′-OH group of ribose makes RNA more reactive and generally less chemicall
 
 Both processes use a DNA template and synthesise a new nucleic-acid chain in the 5′→3′ direction.
 
-### Q16 — Transcription and translation
+### 3 - Transcription and translation
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, transcription/translation differentiation · 3-mark style**
 
@@ -189,7 +189,7 @@ Both processes use a DNA template and synthesise a new nucleic-acid chain in the
 | In eukaryotes, the initial transcript is processed | In eukaryotes, translation occurs on cytoplasmic or rough-ER-associated ribosomes |
 | Product is RNA | Product is a polypeptide |
 
-### Q17 — Exons and introns
+### 4 - Exons and introns
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, exon/intron differentiation · 3-mark style**
 
@@ -204,7 +204,7 @@ Both processes use a DNA template and synthesise a new nucleic-acid chain in the
 | Contribute to the mature coding or functional RNA sequence | Usually do not appear in mature mRNA |
 | Remain after processing | Are excised by the splicing machinery |
 
-### Q18 — Coding and template strands
+### 5 - Coding and template strands
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, coding/template strand topic · 3-mark style**
 
@@ -221,7 +221,7 @@ Both processes use a DNA template and synthesise a new nucleic-acid chain in the
 
 For a coding strand 5′-ATGAATG-3′, the RNA transcript is 5′-AUGAAUG-3′.
 
-### Q19 — DNA packaging and nucleosome
+### 6 - DNA packaging and nucleosome
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, nucleosome and chromatin topics · 3-mark style**
 
@@ -234,7 +234,7 @@ For a coding strand 5′-ATGAATG-3′, the RNA transcript is 5′-AUGAAUG-3′.
 4. DNA wraps around the octamer to form a nucleosome; linker DNA connects neighbouring units.
 5. Histone H1 associates with linker DNA and supports further chromatin compaction.
 
-### Q20 — Three phases of DNA replication
+### 7 - Three phases of DNA replication
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, replication mechanism · 3-mark style**
 
@@ -245,7 +245,7 @@ For a coding strand 5′-ATGAATG-3′, the RNA transcript is 5′-AUGAAUG-3′.
 - **Elongation:** DNA polymerase extends primers in the 5′→3′ direction. The leading strand is continuous and the lagging strand is made as Okazaki fragments.
 - **Completion:** RNA primers are removed and replaced with DNA; ligase seals nicks to form continuous daughter strands. Replication forks meet or reach termination regions.
 
-### Q21 — Three RNAs in translation
+### 8 - Three RNAs in translation
 
 **Probable · CHSE Botany Question Bank 2023 · Group B, RNA roles and information flow · 3-mark style**
 
@@ -258,7 +258,7 @@ For a coding strand 5′-ATGAATG-3′, the RNA transcript is 5′-AUGAAUG-3′.
 
 Together, these RNAs convert the nucleotide sequence of mRNA into the amino-acid sequence of a polypeptide.
 
-### Q22 — Human and Rice Genome Projects
+### 9 - Human and Rice Genome Projects
 
 **Probable · CHSE Odisha Botany syllabus · Genome projects; official CHSE Botany Question Bank 2023, HGP topic · 3-mark style**
 
@@ -270,9 +270,9 @@ Together, these RNAs convert the nucleotide sequence of mRNA into the amino-acid
 
 The CHSE syllabus lists both projects. Rice Genome Project is not separately named in the NEET UG 2026 syllabus.
 
-## Long answers
+## 5 Marks
 
-### Q23 — Double-helical structure of DNA
+### 1 - Double-helical structure of DNA
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, double-helix long answer · 5-mark style**
 
@@ -287,7 +287,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 
 **Diagram to draw:** two antiparallel strands, sugar-phosphate backbones, A–T and G–C pairs, hydrogen bonds, 5′/3′ labels and pitch.
 
-### Q24 — Evidence that DNA is the genetic material
+### 2 - Evidence that DNA is the genetic material
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, DNA as genetic material · 5-mark style**
 
@@ -313,7 +313,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 
 **Conclusion:** DNA is the hereditary material in these experiments and is the genetic material in most organisms; RNA is genetic material in some viruses.
 
-### Q25 — Mechanism of DNA replication
+### 3 - Mechanism of DNA replication
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, DNA replication · 5-mark style**
 
@@ -328,7 +328,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 
 **Evidence:** Meselson and Stahl transferred ¹⁵N-labelled *E. coli* to ¹⁴N medium. One generation gave hybrid DNA; two generations gave hybrid and light DNA, supporting semiconservative replication.
 
-### Q26 — Transcription in prokaryotes
+### 4 - Transcription in prokaryotes
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, transcription in prokaryotes · 5-mark style**
 
@@ -341,7 +341,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 4. RNA elongation continues until termination signals are recognised and the transcript is released.
 5. Prokaryotic mRNA usually does not require the cap, tail and splicing processing characteristic of eukaryotic hnRNA. Since transcription and translation both occur in the cytoplasm, translation can begin before transcription is complete.
 
-### Q27 — Translation in prokaryotes
+### 5 - Translation in prokaryotes
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, translation in prokaryotes · 5-mark style**
 
@@ -354,7 +354,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 4. The growing polypeptide is transferred from one tRNA to the next as the ribosome advances through codons.
 5. **Termination:** a stop codon enters the A site; a release factor releases the polypeptide and the ribosomal complex dissociates.
 
-### Q28 — Regulation through lac operon
+### 6 - Regulation through lac operon
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, lac-operon long answer · 5-mark style**
 
@@ -369,7 +369,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 
 **Diagram to draw:** promoter, operator, lacZ, lacY, lacA and the repressor in OFF and ON conditions.
 
-### Q29 — Properties of genetic code
+### 7 - Properties of genetic code
 
 **Probable · CHSE Botany Question Bank 2023 · Group C, genetic-code long answer · 5-mark style**
 
@@ -386,7 +386,7 @@ The CHSE syllabus lists both projects. Rice Genome Project is not separately nam
 
 There are 64 possible codons: 61 sense codons and three stop codons.
 
-### Q30 — Genome projects and DNA fingerprinting
+### 8 - Genome projects and DNA fingerprinting
 
 **Probable · CHSE Odisha Botany syllabus · Genome projects and DNA fingerprinting; CHSE Botany Question Bank 2023, Group B topics · 5-mark style**
 

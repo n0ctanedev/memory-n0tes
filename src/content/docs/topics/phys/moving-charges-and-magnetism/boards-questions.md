@@ -13,14 +13,13 @@ topic: phys
 
 ## Quick navigation
 
-- [2-mark questions](#2-mark-questions)
-- [3-mark questions](#3-mark-questions)
-- [5-mark questions](#5-mark-questions)
-- [Source audit](#source-audit)
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-## 2-mark questions
+**Mark groups indicate suggested answer depth, not official CHSE marks, unless an original mark allocation is verified from an official Board paper.**
 
-### Q01 — 2 marks
+## 2 Marks
+
+### 1 - Distinguish between an ammeter and a voltmeter
 
 **Government workbook · Section B**
 
@@ -28,7 +27,7 @@ Distinguish between an ammeter and a voltmeter.
 
 **Answer:** An **ammeter** measures current, is connected in series and has very low resistance. A **voltmeter** measures potential difference, is connected in parallel and has very high resistance.
 
-### Q02 — 2 marks
+### 2 - Why are concave pole-pieces used in a moving-coil
 
 **Government workbook · Section B**
 
@@ -36,7 +35,7 @@ Why are concave pole-pieces used in a moving-coil galvanometer?
 
 **Answer:** Concave pole-pieces and a soft-iron core produce a strong radial magnetic field. The coil's normal remains perpendicular to the field throughout its motion, so magnetic torque is independent of deflection angle and the scale is linear.
 
-### Q03 — 2 marks
+### 3 - Find the relation between weber and maxwell
 
 **Government workbook · Section B**
 
@@ -44,7 +43,7 @@ Find the relation between weber and maxwell.
 
 **Answer:** Weber is the SI unit of magnetic flux and maxwell is the CGS unit. $\boxed{1\ \mathrm{Wb}=10^8\ \mathrm{Mx}}$.
 
-### Q04 — 2 marks
+### 4 - State Fleming's left-hand rule
 
 **Government workbook · Section B**
 
@@ -52,7 +51,7 @@ State Fleming's left-hand rule.
 
 **Answer:** Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular. The forefinger points along magnetic field, the middle finger along conventional current, and the thumb gives the force or motion of the conductor.
 
-### Q05 — 2 marks
+### 5 - State Ampere's circuital law
 
 **Government workbook · Section B**
 
@@ -61,7 +60,7 @@ State Ampere's circuital law.
 **Answer:** The line integral of magnetic field around a closed path equals $\mu_0$ times the net current enclosed:
 $\boxed{\oint\vec B\cdot d\vec\ell=\mu_0 I_{\rm enc}}$.
 
-### Q06 — 2 marks
+### 6 - State Biot–Savart's law
 
 **Government workbook · Section B**
 
@@ -71,7 +70,7 @@ State Biot–Savart's law.
 $\boxed{d\vec B=\frac{\mu_0}{4\pi}\frac{I(d\vec\ell\times\hat r)}{r^2}}$,
 where $r$ is the distance to the field point and $\hat r$ is its direction.
 
-### Q07 — 2 marks
+### 7 - What is Lorentz force
 
 **Government workbook · Section B**
 
@@ -80,7 +79,7 @@ What is Lorentz force?
 **Answer:** The total electromagnetic force on a charge $q$ moving with velocity $\vec v$ in electric and magnetic fields is
 $\boxed{\vec F=q(\vec E+\vec v\times\vec B)}$.
 
-### Q08 — 2 marks
+### 8 - Define magnetic flux
 
 **Government workbook · A-IV**
 
@@ -88,7 +87,7 @@ Define magnetic flux.
 
 **Answer:** Magnetic flux through a surface is $\Phi_B=\int\vec B\cdot d\vec A$. For a uniform field through a plane surface, $\boxed{\Phi_B=BA\cos\theta}$, where $\theta$ is the angle between $\vec B$ and the area normal. SI unit: weber.
 
-### Q09 — 2 marks
+### 9 - How is an ammeter connected in an electric
 
 **Government workbook · A-IV**
 
@@ -96,7 +95,7 @@ How is an ammeter connected in an electric circuit?
 
 **Answer:** It is connected in series with the branch whose current is measured. Its resistance is made very small to minimise the voltage drop and disturbance to circuit current.
 
-### Q10 — 2 marks
+### 10 - How is a voltmeter connected in an electric
 
 **Government workbook · A-IV**
 
@@ -104,7 +103,7 @@ How is a voltmeter connected in an electric circuit?
 
 **Answer:** It is connected in parallel across the component. Its resistance is made very high so that it draws negligible current.
 
-### Q11 — 2 marks
+### 11 - What is current sensitivity of a galvanometer
 
 **Government workbook · Section B**
 
@@ -113,7 +112,7 @@ What is current sensitivity of a galvanometer?
 **Answer:** Current sensitivity is deflection per unit current:
 $\boxed{S_I=\theta/I}$. For a radial-field moving-coil galvanometer, $S_I=NAB/C$.
 
-### Q12 — 2 marks
+### 12 - What is voltage sensitivity of a moving-coil galvanometer
 
 **Government workbook · Section B**
 
@@ -122,7 +121,7 @@ What is voltage sensitivity of a moving-coil galvanometer?
 **Answer:** Voltage sensitivity is deflection per unit potential difference:
 $\boxed{S_V=\theta/V}$. If galvanometer resistance is $G$, then $S_V=S_I/G$.
 
-### Q13 — 2 marks
+### 13 - What is the force on a current-carrying conductor
 
 **Government workbook · A-IV**
 
@@ -130,7 +129,7 @@ What is the force on a current-carrying conductor placed in a magnetic field?
 
 **Answer:** For a straight conductor, $\boxed{\vec F=I(\vec\ell\times\vec B)}$. Its magnitude is $F=BI\ell\sin\theta$.
 
-### Q14 — 2 marks
+### 14 - Write the expression for magnetic induction at distance
 
 **Government workbook · A-IV**
 
@@ -138,7 +137,7 @@ Write the expression for magnetic induction at distance r from a long straight c
 
 **Answer:** $\boxed{B=\frac{\mu_0I}{2\pi r}}$. The field lines are concentric circles around the wire.
 
-### Q15 — 2 marks
+### 15 - Write the expression for torque on a rectangular
 
 **Government workbook · A-IV**
 
@@ -147,11 +146,11 @@ Write the expression for torque on a rectangular N-turn current-carrying coil in
 **Answer:** If $\theta$ is the angle between the coil's normal and $\vec B$,
 $\boxed{\tau=NIAB\sin\theta}$, where $A$ is the coil area.
 
-## 3-mark questions
-
 *These are expanded-answer practice versions of prompts present in the official workbook, CHSE question bank or prescribed text. The 3-mark label is a study-format guide, not a claim about the original source's mark allocation.*
 
-### Q16 — 3 marks
+## 3 Marks
+
+### 1 - Derive the current-sensitivity expression for a moving-coil galvanometer
 
 **Government workbook · Section B · expanded answer**
 
@@ -163,7 +162,7 @@ Therefore,
 $\boxed{S_I=\frac{\theta}{I}=\frac{NAB}{C}}$.
 Here $C$ is the torsional constant.
 
-### Q17 — 3 marks
+### 2 - Derive the voltage-sensitivity expression for a moving-coil galvanometer
 
 **Government workbook · Section B · expanded answer**
 
@@ -174,7 +173,7 @@ $S_V=\frac{\theta}{IG}=\frac{1}{G}\frac{\theta}{I}$.
 Using $S_I=NAB/C$,
 $\boxed{S_V=\frac{NAB}{CG}=\frac{S_I}{G}}$.
 
-### Q18 — 3 marks
+### 3 - Explain conversion of a galvanometer into an ammeter and derive the shunt formula
 
 **Government workbook · Section B · expanded answer**
 
@@ -186,7 +185,7 @@ Hence,
 $\boxed{S=\frac{I_gG}{I-I_g}}$.
 The ammeter is connected in series with the circuit branch.
 
-### Q19 — 3 marks
+### 4 - Explain conversion of a galvanometer into a voltmeter and derive the series-resistance formula
 
 **Government workbook · Section B · expanded answer**
 
@@ -198,7 +197,7 @@ Therefore,
 $\boxed{R=\frac{V}{I_g}-G}$.
 The voltmeter is connected in parallel across the component.
 
-### Q20 — 3 marks
+### 5 - Find the magnetic force on a moving charge and state when it is zero or maximum
 
 **Government workbook · A-IV · expanded answer**
 
@@ -208,7 +207,7 @@ Find the magnitude of magnetic force on a charge q moving with speed v at angle 
 $\boxed{F=|q|vB\sin\theta}$.
 It is zero for $\theta=0^\circ$ or $180^\circ$ (velocity parallel to the field), and maximum for $\theta=90^\circ$.
 
-### Q21 — 3 marks
+### 6 - Derive the magnetic force on a straight current-carrying conductor straight
 
 **Government workbook · A-IV · expanded answer**
 
@@ -218,7 +217,7 @@ Obtain the expression for force on a straight current-carrying conductor in a un
 $\boxed{\vec F=I(\vec\ell\times\vec B)}$.
 Thus $F=BI\ell\sin\theta$. The force is zero when the conductor is parallel to the field and maximum when it is perpendicular.
 
-### Q22 — 3 marks
+### 7 - Derive the magnetic field at the centre of a circular current-carrying coil
 
 **Government workbook · A-IV · expanded answer**
 
@@ -228,7 +227,7 @@ Write the expression for magnetic field at the centre of a circular coil and exp
 $\boxed{B=\frac{\mu_0NI}{2R}}$.
 The direction is along the coil axis, given by the right-hand grip rule.
 
-### Q23 — 3 marks
+### 8 - State Ampere's circuital law and derive the field near a long straight conductor
 
 **CHSE Question Bank 2023 · Long-question prompt · adapted answer length**
 
@@ -239,7 +238,7 @@ $B(2\pi r)=\mu_0I$.
 Hence,
 $\boxed{B=\frac{\mu_0I}{2\pi r}}$.
 
-### Q24 — 3 marks
+### 9 - Describe Oersted's experiment and state the right-hand thumb
 
 **Prescribed Class XII Physics text · practice expansion**
 
@@ -247,7 +246,7 @@ Describe Oersted's experiment and state the right-hand thumb rule.
 
 **Answer:** A compass placed near a straight wire deflects when current flows through the wire, showing that electric current produces a magnetic field. Reversing current reverses the compass deflection. By the right-hand thumb rule, point the right thumb along conventional current; curled fingers give the direction of the magnetic field lines around the wire.
 
-### Q25 — 3 marks
+### 10 - Obtain the force per unit length between two
 
 **CHSE syllabus / prescribed Class XII Physics text · practice expansion**
 
@@ -257,9 +256,9 @@ Obtain the force per unit length between two long parallel current-carrying cond
 $\boxed{\frac FL=\frac{\mu_0I_1I_2}{2\pi d}}$.
 Currents in the same direction attract; currents in opposite directions repel. The ampere definition follows from this force law.
 
-## 5-mark questions
+## 5 Marks
 
-### Q26 — 5 marks
+### 1 - State and explain Biot–Savart law
 
 **Government workbook · Section C · Long Question 1**
 
@@ -281,7 +280,7 @@ For N turns,
 $\boxed{B=\frac{\mu_0NI}{2R}}$.
 Direction follows the right-hand grip rule.
 
-### Q27 — 5 marks
+### 2 - State Biot–Savart law and derive the magnetic field
 
 **CHSE Question Bank 2023 · Long Question 4 / Government workbook · Long Question 2**
 
@@ -299,7 +298,7 @@ Since $\oint d\ell=2\pi R$,
 $\boxed{B_x=\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$.
 For N turns, multiply by N. At $x=0$, this reduces to $B=\mu_0NI/(2R)$.
 
-### Q28 — 5 marks
+### 3 - Derive the torque on a rectangular current-carrying coil in a uniform magnetic field
 
 **Government workbook · Section C · Long Question 3**
 
@@ -314,7 +313,7 @@ Hence,
 $\boxed{\tau=NIAB\sin\theta}$.
 The magnetic dipole moment is $\vec m=NIA\hat n$, so $\vec\tau=\vec m\times\vec B$.
 
-### Q29 — 5 marks
+### 4 - Describe the principle, construction and working of a moving-coil galvanometer
 
 **Government workbook · Section C · Long Question 4**
 
@@ -332,7 +331,7 @@ Thus,
 $\boxed{I=\frac{C}{NAB}\theta}$.
 Deflection is proportional to current, giving a uniform scale.
 
-### Q30 — 5 marks · practice adaptation of CHSE 2024 Set-A Q9
+### 5 - State Biot–Savart law
 
 **Third-party paper record · not official-paper-verified · CHSE 2024 Set-A Q9:** The secondary paper record assigns 7 marks. The answer below is a shortened 5-mark practice response; the original mark value is not changed in the source record.
 

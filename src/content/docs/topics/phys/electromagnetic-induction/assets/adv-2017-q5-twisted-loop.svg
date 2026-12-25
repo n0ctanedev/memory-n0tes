@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
-<title id="title">JEE Advanced 2017 Paper 1 Q5: twisted two-area loop</title>
-<desc id="desc">An insulated copper wire forms two connected lobes with areas A and 2A. The crossing is insulated, so the lobes have opposite effective loop orientations. The loop rotates about their common diameter in a magnetic field into the page.</desc>
-
-<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5">
-  <path d="M380 170 C320 55 150 65 145 190 C140 300 300 340 380 210 C460 80 635 70 630 190 C625 300 460 335 380 210"/>
-  <path d="M145 190 C210 190 300 190 380 190 C460 190 560 190 630 190" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="8 8"/>
-  <path d="M380 45 V345" stroke="var(--n0ct-secondary)" stroke-width="3" stroke-dasharray="10 8"/>
-  <path d="M380 70 l-12 18 h24 z" fill="var(--n0ct-secondary)"/>
-  <path d="M380 320 l-12 -18 h24 z" fill="var(--n0ct-secondary)"/>
-  <path d="M220 185 C220 135 270 105 310 125" stroke="var(--n0ct-primary)" stroke-width="3"/>
-  <path d="M310 125 l-20 -2 10 17" stroke="var(--n0ct-primary)" stroke-width="3"/>
-  <path d="M530 195 C530 245 480 275 440 255" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-  <path d="M440 255 l20 2 -10 -17" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-</g>
-<g fill="var(--n0ct-text-primary)" font-family="Arial,sans-serif" font-size="22">
-  <text x="250" y="170" fill="var(--n0ct-text-primary)">Area A</text>
-  <text x="475" y="170" fill="var(--n0ct-text-primary)">Area 2A</text>
-  <text x="398" y="55" fill="var(--n0ct-text-primary)">Common diameter / rotation axis</text>
-  <text x="380" y="370" text-anchor="middle" fill="var(--n0ct-text-primary)">Opposite loop orientations: net linked area has magnitude 2A − A = A.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 620" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2017 Paper 1 Question 5 — twisted two-area loop</title>
+<desc id="desc">An insulated copper wire forms two vertically stacked circular lobes with areas A and 2A. The two circles are tangent at one common insulated crossover point on their common vertical diameter, which is the rotation axis. The larger lower lobe has radius square-root-of-two times the upper radius. Current circulates around the two lobes in opposite senses. The uniform magnetic field points into the page.</desc>
+<defs>
+  <pattern id="twisted-field-17" width="46" height="46" patternUnits="userSpaceOnUse">
+    <path d="M14 14L32 32M32 14L14 32" stroke="var(--n0ct-text-muted)" stroke-width="1.8"/>
+  </pattern>
+  <marker id="twisted-upper" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-accent)"/></marker>
+  <marker id="twisted-lower" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-secondary)"/></marker>
+</defs>
+<rect x="65" y="48" width="550" height="520" fill="url(#twisted-field-17)" opacity="0.75"/>
+<!-- Two tangent circular lobes: r2/r1 = sqrt(2), with a single shared point. -->
+<circle cx="340" cy="160" r="100" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5"/>
+<circle cx="340" cy="401.4" r="141.4" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="5"/>
+<!-- The common diameter / rotation axis runs through both centres and the tangent point. -->
+<path d="M340 38V578" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 7"/>
+<!-- Opposite circulation directions are shown on separate, unobstructed arcs. -->
+<path d="M340 60A100 100 0 0 1 410 88" fill="none" stroke="var(--n0ct-accent)" stroke-width="4" marker-end="url(#twisted-upper)"/>
+<path d="M340 542.8A141.4 141.4 0 0 0 440 443" fill="none" stroke="var(--n0ct-secondary)" stroke-width="4" marker-end="url(#twisted-lower)"/>
+<!-- Insulated touch/crossover at the exact tangent point. -->
+<circle cx="340" cy="260" r="8" fill="var(--n0ct-surface)" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<path d="M351 260H470" stroke="var(--n0ct-accent)" stroke-width="2.5"/>
+<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="19">
+  <text x="340" y="160" text-anchor="middle" fill="var(--n0ct-text-primary)">Area A</text>
+  <text x="340" y="402" text-anchor="middle" fill="var(--n0ct-text-primary)">Area 2A</text>
+  <text x="484" y="254" fill="var(--n0ct-text-primary)">Insulated tangent</text>
+  <text x="484" y="278" fill="var(--n0ct-text-primary)">crossover</text>
+  <text x="360" y="45" fill="var(--n0ct-text-primary)">Common diameter / rotation axis</text>
+  <text x="430" y="96" fill="var(--n0ct-text-primary)">Upper lobe current</text>
+  <text x="430" y="458" fill="var(--n0ct-text-primary)">Lower lobe current</text>
+  <text x="430" y="482" fill="var(--n0ct-text-muted)" font-size="16">(opposite circulation)</text>
+  <text x="520" y="75" fill="var(--n0ct-text-primary)">B into page (×)</text>
+  <text x="340" y="596" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">The lobe boundaries touch at one insulated point; they do not overlap.</text>
 </g>
 </svg>

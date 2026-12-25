@@ -16,7 +16,7 @@ topic: phys
 | CHSE Odisha | Physics Class XII subject syllabus, 2023 | Bar magnet as equivalent solenoid (qualitative); axial/perpendicular fields (qualitative); dipole torque in uniform field (qualitative); field lines; dia-/para-/ferromagnetism, examples, magnetisation and temperature effects. |
 | JEE Main | 2027 Physics Unit 13 | Bar magnet/equivalent solenoid, axial/equatorial fields, torque, field lines, magnetic materials and temperature effects. |
 | NEET UG | 2026 Physics Unit 13 | Bar magnet/equivalent solenoid, axial/equatorial dipole fields, torque, field lines, magnetic materials and temperature effects. |
-| JEE Advanced | 2026 Physics syllabus; 2027 syllabus page checked | No page created: the latest published 2026 syllabus does not list permanent bar magnets, magnetic-material classifications or this chapter's scope. The 2027 syllabus page still states “Coming soon” at the audit date (24 December 2026). |
+| JEE Advanced | 2026 Physics syllabus; 2027 syllabus page checked | The latest published 2026 syllabus does not list permanent bar magnets, magnetic-material classifications or this chapter's scope, so no current-syllabus bank is claimed. A separately labelled **20-question publisher-practice historical bank** exists for enrichment only; it is not a PYQ bank or a current-syllabus checklist. The 2027 syllabus page still states “Coming soon” at the audit date (24 December 2026). |
 
 **Scope exclusions:** Earth's magnetic elements/declination/dip, hysteresis loops, coercivity and retentivity numericals are not listed in the current P5 / JEE Main 2027 Unit 13 / NEET UG 2026 Unit 13 scope. Older textbook or paper questions on those topics are not presented as current-syllabus practice.
 
@@ -70,9 +70,16 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 - Items on Earth's magnetic field were excluded from the current Unit 13 practice page.
 - **Shortfall: 9.** No original questions were added just to reach 20.
 
-### JEE Advanced
+### JEE Advanced — historical / enrichment bank only
 
-No JEE Advanced question bank was created because the latest published 2026 syllabus does not include this chapter's permanent-bar-magnet and magnetic-material material. The official 2026 brochure places magnetic moment and torque of a **current loop**, plus the moving-coil galvanometer and its conversions, in the adjacent electricity-and-magnetism syllabus block; those topics belong under **Moving Charges and Magnetism**, not this chapter. The official 2027 syllabus page still says “Coming soon” at the audit date (24 December 2026), so the 2026 boundary is provisional for 2027. This is a syllabus exclusion, not a missing-page defect.
+The latest published JEE Advanced 2026 syllabus does not list the standalone bar-magnet, magnetic-material, susceptibility or permeability scope used by this chapter. The official [2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still says “Coming soon” at the audit date (24 December 2026). Current-loop magnetic moment/torque and the moving-coil galvanometer belong to **Moving Charges and Magnetism**, not this chapter.
+
+A separately requested [Magnetism and Matter — JEE Advanced Historical Practice bank](/topics/phys/magnetism-and-matter/jee-advanced/) now contains **20 publisher-practice questions**, selected from **PW, Lakshya JEE Advanced 2026, Physics — Abhedya, Exercise 1**. They are not PYQs and must not be described as current JEE Advanced syllabus coverage.
+
+Selected source locators: Exercise 1 Q1–4, Q6–8, Q10–16, Q19, Q21, Q44–46 and Q48. The selected answer key is checked against the publisher's Answer Key (Abhedya), in the same PDF. The page independently works each selected problem and labels the source beneath the question. No historical paper records are presented as verified JEE Advanced PYQs for this chapter.
+
+[Publisher source PDF — Abhedya, Exercise 1 (printed page 13 onward)](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/08445508-70c9-47b1-bae0-153458ed2cb1.pdf#page=14) · [Publisher answer-key section](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/08445508-70c9-47b1-bae0-153458ed2cb1.pdf#page=23)
+
 
 ## Diagram and answer audit
 

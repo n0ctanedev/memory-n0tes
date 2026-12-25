@@ -46,18 +46,23 @@ The installed `starlight-quiz` integration supports single-choice, multiple-choi
 
 Boards Questions are **written-response board-exam practice**, not MCQ banks. Preserve the established, uncluttered Markdown question-and-solution format used by the existing Board pages. Do not convert Board questions into Starlight Quiz blocks.
 
-### Page layout and response type
+### Page layout and response type — strict format
 
-- Begin with a compact section index / quick-navigation list linking to the real question sections below.
-- Organise the bank by examinable chapter topic and/or question type.
-- Number each distinct question with a stable heading such as `### Q01 — Increasing functions`. The question count is based on these numbered question headings.
-- Put the complete question stem immediately under its heading, followed by a clearly marked **Answer** or **Solution** with a complete worked response.
-- Use written-response questions in **2-mark, 3-mark and 5-mark styles**. Include a balanced mix of short, medium and long answers according to the subject and chapter; do not pad the bank with one-mark objective items or MCQs.
-- A mark label on a practice question is guidance, not an official CHSE allocation, unless the mark value is verified from an actual Board paper. Never invent official marks or imply a sourced textbook exercise carries an official CHSE mark allocation.
+Every existing and newly generated Boards Questions page MUST use mark-wise sections. This is a formatting requirement, not a suggestion.
+
+- The only question-bearing H2 sections are `## 2 Marks`, `## 3 Marks` and `## 5 Marks`, in that order. Omit a mark section only when the page has no suitable questions at that answer depth; never create an empty section or pad a section to make it look balanced.
+- Within each mark section, every distinct question MUST use this exact heading shape: `### <number> - <concise question summary>`. Use an Arabic numeral, one space, an ASCII hyphen, one space, and a meaningful summary. Example: `### 1 - Kirchhoff's junction rule`.
+- Number questions sequentially from `1` inside each mark section. Restart at `1` when the next mark section begins. Do not use `Q01`, `Question 1`, Roman numerals, em dashes, en dashes, colon separators or source locators in place of the requested heading shape.
+- The summary must identify the actual task/concept (for example, `3 - Equivalent resistance of a mixed network`), not merely say `Question 3`, repeat a textbook exercise locator, or name the source. Keep source/exercise/question identifiers in the provenance line beneath the heading.
+- Start the page with a compact quick-navigation line linking to the mark sections that actually exist. Do not keep the former topic-wise H2 navigation as the primary page structure.
+- Do not add topic-wise H2/H3 groups inside mark sections. When a topic cue is genuinely useful, use a short bold inline label inside the relevant question block; do not interrupt the 2/3/5-mark structure with a topic heading.
+- Put the complete question stem immediately after its heading, followed by a clearly marked **Answer** or **Solution** with a complete worked response. Keep every answer visible in the normal page flow.
+- Use written-response questions in 2-mark, 3-mark and 5-mark styles. The mark section represents the expected answer depth and amount of working. A section label is only an official mark allocation when that mark value is verified from an actual CHSE Board paper; for all textbook, workbook, probable and practice questions, state or imply that the mark style is suggested guidance only. Never invent official marks.
+- A sourced question may be grouped under a suggested answer depth different from its original source's mark value only when it is clearly labelled as an adapted/shortened practice response; preserve and disclose the original source allocation.
 - Do not use native `<Quiz>` or `<QuizResults>` in Boards Questions. Native Quiz IDs, choice syntax and post-submission content rules do not apply to these written-response pages.
 - Do not use `<details>`, `<summary>`, accordions, disclosure widgets or legacy question wrappers. Keep the question and worked answer visible in the normal page flow.
-- Keep the page direct and uncluttered. No long preamble, source-rule essay, repeated syllabus explanation or publisher branding beside each question.
-- Use compact provenance labels where relevant, such as **CHSE PYQ · 2025**, **Probable**, **Practice · 2 marks** or **Practice · 5 marks**. Keep source records and detailed verification notes in `resources.md` where useful; maintain repository-wide acknowledgements in `SOURCE-DISCLOSURE.md`.
+- Keep the page direct and uncluttered. Keep any source/search methodology in `resources.md`, not as a long preamble. Use compact provenance labels where relevant, such as **CHSE PYQ · 2025**, **Probable**, **Practice · 2 marks** or **Practice · 5 marks**. Do not repeat publisher branding as the question heading.
+- Every H3 on a Boards Questions page MUST be an actual numbered question heading in the exact `### <number> - <concise question summary>` form; no topic headings, unnumbered H3s or thematic H3 dividers are allowed. Use bold paragraph labels for topic grouping. All question headings on every `boards-questions.md` or `boards-questions.mdx` page MUST pass `scripts/check-board-question-format.mjs`. This validator is wired into `npm run check`; a Board-bank page that fails it is not ready for PR.
 
 ### Coverage and question quality
 
@@ -94,7 +99,7 @@ General MCQ must also be source-led: inspect relevant official PYQs/papers first
 
 ## JEE Main, JEE Advanced and NEET
 
-Use the existing exam-page filenames and the native Starlight Quiz for choice-based questions. Create a page only when the chapter belongs to that exam's current syllabus.
+Use the existing exam-page filenames and the native Starlight Quiz for choice-based questions. Create a current-preparation page only when the chapter belongs to that exam's current syllabus. For an out-of-syllabus chapter, a maintainer-directed historical/enrichment bank is permitted only when explicitly requested: label the page title and its first callout as historical/enrichment, state the latest published syllabus year and the exclusion boundary, keep verified/third-party historical-paper records separate from publisher practice, and never imply that the content is part of the current exam syllabus. Do not add original-practice fillers to an out-of-syllabus archive.
 
 ### Required page order, provenance labels and visibility
 

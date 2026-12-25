@@ -139,7 +139,7 @@ function checkBoardsPage(data, label, minimum = 0) {
     errors.push(label + ": Boards Questions must use written-response Markdown, not native Quiz blocks or QuizResults");
   }
 
-  const questions = [...data.matchAll(/^###\s+Q\d{2,3}\b[^\r\n]*$/gm)];
+  const questions = [...data.matchAll(/^###\s+\d+ - .+$/gm)];
   if (minimum > 0 && questions.length < minimum) {
     errors.push(label + ": has " + questions.length + " numbered written-response questions; minimum is " + minimum);
   }

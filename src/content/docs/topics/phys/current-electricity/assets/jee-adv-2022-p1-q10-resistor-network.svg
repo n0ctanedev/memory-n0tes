@@ -1,70 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
-  <title id="title">JEE Advanced 2022 Paper 1 Physics Q10 — eight-resistor diamond circuit</title>
-  <desc id="desc">The original diamond network has four outer one-ohm resistors R6, R7, R5 and R8 on its sloping sides. A vertical branch through the centre contains R2 above the centre junction and R4 below it. The horizontal branch from the left vertex to the centre contains a 6-volt ideal cell, positive toward the left vertex, and R3. The branch from the centre to the right vertex contains a 12-volt ideal cell, positive toward the centre, and R1. Every resistor is one ohm.</desc>
-
-  <!-- Outer diamond: the four sloping branches each contain one resistor. -->
-  <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M72 260 L108 230"/>
-    <path d="M274 112 L320 55"/>
-    <path d="M366 112 L412 150"/>
-    <path d="M532 230 L568 260"/>
-    <path d="M72 260 L108 290"/>
-    <path d="M274 408 L320 465"/>
-    <path d="M366 408 L412 370"/>
-    <path d="M532 290 L568 260"/>
-
-    <!-- Upper-left outer resistor R6. -->
-    <path d="M108 230 L124 213 L133 229 L148 196 L158 212 L173 179 L183 195 L198 162 L208 178 L223 145 L233 161 L248 128 L258 144 L274 112" stroke="var(--n0ct-secondary-500)" stroke-width="4"/>
-    <!-- Upper-right outer resistor R7. -->
-    <path d="M366 112 L382 144 L392 128 L407 161 L417 145 L432 178 L442 162 L457 195 L467 179 L482 212 L492 196 L507 229 L516 213 L532 230" stroke="var(--n0ct-secondary-500)" stroke-width="4"/>
-    <!-- Lower-left outer resistor R5. -->
-    <path d="M108 290 L124 307 L133 291 L148 324 L158 308 L173 341 L183 325 L198 358 L208 342 L223 375 L233 359 L248 392 L258 376 L274 408" stroke="var(--n0ct-secondary-500)" stroke-width="4"/>
-    <!-- Lower-right outer resistor R8. -->
-    <path d="M366 408 L382 376 L392 392 L407 359 L417 375 L432 342 L442 358 L457 325 L467 341 L482 308 L492 324 L507 291 L516 307 L532 290" stroke="var(--n0ct-secondary-500)" stroke-width="4"/>
-  </g>
-
-  <!-- Centre vertical branches R2 and R4. -->
-  <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M320 55 V112 M320 215 V260"/>
-    <path d="M320 260 V305 M320 408 V465"/>
-  </g>
-  <g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M320 112 L307 124 L333 138 L307 152 L333 166 L307 180 L333 194 L307 208 L320 215"/>
-    <path d="M320 305 L307 317 L333 331 L307 345 L333 359 L307 373 L333 387 L320 408"/>
-  </g>
-
-  <!-- Horizontal branch: ε2 (positive on the left), R3, centre junction,
-       then ε1 (positive at the centre), R1. -->
-  <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M72 260 H143 M158 260 H198 M286 260 H320"/>
-    <path d="M320 260 H355 M370 260 H405 M493 260 H568"/>
-    <!-- Cell plates: longer plate is positive. -->
-    <path d="M143 242 V278" stroke-width="3.5"/>
-    <path d="M158 250 V270" stroke-width="2.5"/>
-    <path d="M355 242 V278" stroke-width="3.5"/>
-    <path d="M370 250 V270" stroke-width="2.5"/>
-  </g>
-  <path d="M198 260 L210 247 L222 273 L234 247 L246 273 L258 247 L270 273 L286 260"
-        fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M405 260 L417 247 L429 273 L441 247 L453 273 L465 247 L477 273 L493 260"
-        fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <circle cx="320" cy="260" r="4.5" fill="var(--n0ct-text-primary)"/>
-
-  <g fill="var(--n0ct-text-primary)" font-family="system-ui, sans-serif" font-size="18" font-weight="600">
-    <text fill="var(--n0ct-text-primary)" x="181" y="158">R₆</text>
-    <text fill="var(--n0ct-text-primary)" x="458" y="158">R₇</text>
-    <text fill="var(--n0ct-text-primary)" x="181" y="367">R₅</text>
-    <text fill="var(--n0ct-text-primary)" x="458" y="367">R₈</text>
-    <text fill="var(--n0ct-text-primary)" x="340" y="165">R₂</text>
-    <text fill="var(--n0ct-text-primary)" x="340" y="370">R₄</text>
-    <text fill="var(--n0ct-text-primary)" x="238" y="240">R₃</text>
-    <text fill="var(--n0ct-text-primary)" x="446" y="240">R₁</text>
-    <text fill="var(--n0ct-text-primary)" x="139" y="300" text-anchor="middle" font-size="16">ε₂</text>
-    <text fill="var(--n0ct-text-primary)" x="362" y="300" text-anchor="middle" font-size="16">ε₁</text>
-  </g>
-  <g fill="var(--n0ct-text-muted)" font-family="system-ui, sans-serif" font-size="15">
-    <text fill="var(--n0ct-text-muted)" x="320" y="502" text-anchor="middle">All eight resistors: 1 Ω each</text>
-    <text fill="var(--n0ct-text-muted)" x="320" y="22" text-anchor="middle">ε₁ = 12 V · ε₂ = 6 V</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 610" role="img" aria-labelledby="title desc">
+<title id="title">JEE Advanced 2022 Paper 1 Question 10 — eight-resistor diamond circuit</title>
+<desc id="desc">The official diamond circuit has four outer one-ohm resistors: R6 upper left, R7 upper right, R5 lower left and R8 lower right. A central vertical branch has R2 above and R4 below the centre junction. The horizontal branch has the 6 volt battery E2 and R3 to the left, and the 12 volt battery E1 and R1 to the right. E2 positive plate faces the left outer node; E1 positive plate faces the centre node. All eight resistors are one ohm.</desc>
+<g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 300L154 255M308 129L380 70M380 70L452 129M606 255L660 300M100 300L154 345M308 471L380 530M380 530L452 471M606 345L660 300"/>
+  <path d="M154 255L170 242L182 260L198 224L210 242L226 206L238 224L254 188L266 206L282 170L294 188L308 129" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M452 129L466 170L478 152L494 188L506 170L522 206L534 188L550 224L562 206L578 242L590 224L606 255" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M154 345L170 358L182 340L198 376L210 358L226 394L238 376L254 412L266 394L282 430L294 412L308 471" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M452 471L466 430L478 448L494 412L506 430L522 394L534 412L550 376L562 394L578 358L590 376L606 345" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M380 70V145M380 245V300M380 300V355M380 455V530"/>
+  <path d="M380 145L364 157L396 171L364 185L396 199L364 213L396 227L380 245" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M380 355L364 367L396 381L364 395L396 409L364 423L396 437L380 455" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M100 300H184M211 300H230M348 300H380M380 300H445M472 300H500M638 300H660"/>
+  <path d="M184 278V322" stroke-width="4"/><path d="M211 287V313" stroke-width="2.5"/>
+  <path d="M445 278V322" stroke-width="4"/><path d="M472 287V313" stroke-width="2.5"/>
+  <path d="M230 300L242 285L254 315L266 285L278 315L290 285L302 315L314 285L326 315L338 285L348 300" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+  <path d="M500 300L512 285L524 315L536 285L548 315L560 285L572 315L584 285L596 315L608 285L620 315L638 300" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+</g>
+<circle cx="380" cy="300" r="5" fill="var(--n0ct-text-primary)"/>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="21" font-weight="600">
+  <text x="192" y="215" fill="var(--n0ct-text-primary)">R₆</text><text x="552" y="215" fill="var(--n0ct-text-primary)">R₇</text>
+  <text x="192" y="410" fill="var(--n0ct-text-primary)">R₅</text><text x="552" y="410" fill="var(--n0ct-text-primary)">R₈</text>
+  <text x="405" y="203" fill="var(--n0ct-text-primary)">R₂</text><text x="405" y="412" fill="var(--n0ct-text-primary)">R₄</text>
+  <text x="270" y="274" fill="var(--n0ct-text-primary)">R₃</text><text x="565" y="274" fill="var(--n0ct-text-primary)">R₁</text>
+  <text x="182" y="349" fill="var(--n0ct-text-primary)">ε₂ = 6 V</text><text x="446" y="349" fill="var(--n0ct-text-primary)">ε₁ = 12 V</text>
+  <text x="173" y="270" font-size="15" fill="var(--n0ct-text-primary)">+</text><text x="213" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
+  <text x="434" y="270" font-size="15" fill="var(--n0ct-text-primary)">+</text><text x="474" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
+</g>
+<g fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="17">
+  <text x="380" y="575" text-anchor="middle" fill="var(--n0ct-text-primary)">R₁ = R₂ = … = R₈ = 1 Ω</text>
+  <text x="380" y="31" text-anchor="middle" fill="var(--n0ct-text-primary)">Official Paper 1 Q10 topology · schematic</text>
+</g>
 </svg>
