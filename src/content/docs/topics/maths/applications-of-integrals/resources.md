@@ -18,30 +18,17 @@ sidebar:
 
 ## Board-bank coverage audit
 
-The Board page now contains **16 distinct questions**, one for every subpart in Exercise 10:
+**30 written-response questions exactly · 0 annual CHSE PYQ claims.**
 
-| Elements locator | Board page | Distinct question |
+| Source tier | Count | Selection |
 |---|---:|---|
-| Q1(i) | Q01 | Exponential curve, x from 2 to 4 |
-| Q1(ii) | Q02 | Area under $y=x^2$ |
-| Q1(iii) | Q03 | Area under $xy=a^2$, vertical strips |
-| Q1(iv) | Q04 | Area under $y=\sin x$ |
-| Q2(i) | Q05 | $y=e^x$, horizontal limits 2 and 3 |
-| Q2(ii) | Q06 | $y^2=x$, horizontal strips |
-| Q2(iii) | Q07 | $xy=a^2$, horizontal strips |
-| Q2(iv) | Q08 | $y^2=x^3$, first-quadrant region |
-| Q3(i) | Q09 | Full ellipse |
-| Q3(ii) | Q10 | Circle $x^2+y^2=2ax$ |
-| Q3(iii) | Q11 | Parabolic segment cut by $x=3$ |
-| Q3(iv) | Q12 | $y^2=x^3$ segment cut by $x=2$ |
-| Q4(i) | Q13 | Circle divided by a line |
-| Q4(ii) | Q14 | Region between cosine and sine |
-| Q4(iii) | Q15 | Region between two parabolas |
-| Q4(iv) | Q16 | Common area of a parabola and circle |
+| Elements of Mathematics, Class XII, Chapter 10, Exercise 10 | 16 | All 16 distinct exercise subparts, retained in full. |
+| Odisha Government SCSTRTI Workbook-Cum-Question Bank, Chapter 9 | 6 | Six distinct written-response questions from Groups B and C. |
+| NCERT Exemplar Class XII Mathematics, Chapter 8 | 8 | Eight distinct short-/long-answer questions. |
+| Original practice | 0 | Not required; source tiers reached the exact quota. |
 
-**Deduplication:** one heading corresponds to one printed subpart. There are no repeated prompts, no invented variants, no questions borrowed from coaching material, and no artificial 30-question padding. The previous repeated Q05–Q30 entries have all been removed.
+**Final allocation:** 9 two-mark, 13 three-mark and 8 five-mark style questions. Mark labels are guidance, not verified annual CHSE marks. One workbook answer-key discrepancy is corrected: its printed curves in Group B Q3 yield $9/32$, not the printed key value $1/4$.
 
-**Scope clarification:** this bank deliberately includes the complete Elements exercise, not merely the conic-only subset. In particular, the printed exercise includes exponential, trigonometric and semicubical-parabola regions. These are genuine textbook items. Their inclusion must not be described as proof that every item is in the currently prescribed CHSE examination scope.
 
 ## JEE Main
 
