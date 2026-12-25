@@ -286,7 +286,7 @@ $
 
 **Result:** $4.0\,\mathrm H$.
 
-### 8 - Determine inductance from the flux linkage of a 1000-turn coil carrying 2.5 A
+### 8 - Determine a coil's inductance from its flux linkage and 2.5 A current
 
 **3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q19**
 
