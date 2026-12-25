@@ -19,6 +19,8 @@ topic: phys
 
 ## 2 Marks
 
+## 2 Marks
+
 ### 1 - Intensity of magnetisation
 **Official source · Odisha Government Physics Workbook-Cum-Question Bank · Chapter Five · Section B · Q1.**
 
@@ -82,33 +84,37 @@ Distinguish between paramagnetic and diamagnetic substances.
 | Susceptibility is small and negative. | Susceptibility is small and positive. |
 | Weakly repelled by stronger-field regions. | Weakly attracted towards stronger-field regions. |
 
-### 7 - Magnetic field inside a bar magnet
+### 7 - Dimensional formula and SI unit of magnetic permeability
+**Adapted CHSE paper record · Physics 2024 · Group A, Q2(c) · original allocation 1 mark; expanded to 2-mark style.** [Question-paper transcription](https://djstudyforum.com/pages/chse/class_12/physics/previous-year-question-with-solution-2024-physics-class-12-board-exam-chse-odisha.php)
+
+Write the dimensional formula and SI unit of magnetic permeability $\mu$.
+
+**Answer:** From $B=\mu H$, $[B]=[M T^{-2}A^{-1}]$ and $[H]=[A L^{-1}]$. Therefore
+
+$[\mu]=[M L T^{-2}A^{-2}]$.
+
+Its SI unit is $\mathrm{N\,A^{-2}}$, equivalently $\mathrm{H\,m^{-1}}$. The original paper asked only for the dimensional formula; the SI-unit part is the disclosed expansion for the 2-mark practice format.
+
+### 8 - Magnetic field inside a bar magnet
 **Published practice · NCERT Exemplar, Class XII Physics, Chapter 5, Q5.20.** [NCERT Exemplar PDF](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep105.pdf)
 
 State the directions of magnetic field $\vec B$ and magnetic field intensity $\vec H$ inside a bar magnet.
 
 **Answer:** Inside a bar magnet, $\vec B$ points from S to N, opposite to its direction outside the magnet. In the usual pole model, $\vec H$ inside points from N to S.
 
-### 8 - Dimensions of magnetic susceptibility
+### 9 - Dimensions of magnetic susceptibility
 **Published practice · NCERT Exemplar, Class XII Physics, Chapter 5, Q5.22.** [NCERT Exemplar PDF](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep105.pdf)
 
 What are the dimensions of magnetic susceptibility? Give a reason.
 
 **Answer:** Magnetic susceptibility is dimensionless because $\chi_m=M/H$ and both magnetisation $M$ and field intensity $H$ have SI unit $\mathrm{A\,m^{-1}}$.
 
-### 9 - Magnetic dipole moment of a bar magnet
+### 10 - Magnetic dipole moment of a bar magnet
 **Original practice — not a PYQ.**
 
 A bar magnet has pole strength $p_m$ and magnetic length $2l$. Write its magnetic dipole moment and SI unit.
 
 **Answer:** $m=p_m(2l)$. Its SI unit is $\mathrm{A\,m^2}$ (equivalently $\mathrm{J\,T^{-1}}$).
-
-### 10 - Stable orientation of a magnetic dipole
-**Original practice — not a PYQ.**
-
-At what orientation is a magnetic dipole in a uniform field in stable equilibrium? State its potential energy there.
-
-**Answer:** Stable equilibrium occurs when $\vec m$ is parallel to $\vec B$ ($\theta=0$). Its potential energy is minimum: $U=-mB$.
 
 ### 11 - Direction of torque on a magnetic dipole
 **Original practice — not a PYQ.**
@@ -116,6 +122,8 @@ At what orientation is a magnetic dipole in a uniform field in stable equilibriu
 Write the vector expression for the torque on a magnetic dipole in a uniform magnetic field and state when its magnitude is maximum.
 
 **Answer:** $\vec\tau=\vec m\times\vec B$, so $\tau=mB\sin\theta$. It is maximum at $\theta=90^\circ$.
+
+## 3 Marks
 
 ## 3 Marks
 
@@ -200,6 +208,8 @@ A specimen of volume $V$ has a resultant magnetic dipole moment $m_{\mathrm{net}
 
 ## 5 Marks
 
+## 5 Marks
+
 ### 1 - Magnetic moment and torque of a bar magnet
 **Published practice · NCERT Class XII Physics, Chapter 5, Example 5.2 (adapted into one written-response item).** [NCERT textbook chapter](https://philoid.com/ncert/chapter/leph105)
 
@@ -218,6 +228,7 @@ $
 W=U_{180^\circ}-U_{0^\circ}=2mB
 =2(0.40)(0.08)=0.064\,\mathrm J.
 $
+
 ### 2 - Magnetic field of a bar magnet as an equivalent solenoid
 **Original practice — not a PYQ.**
 
