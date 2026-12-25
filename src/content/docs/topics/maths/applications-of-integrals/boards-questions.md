@@ -154,9 +154,9 @@ Find the area bounded by $y=x$, the $x$-axis and the ordinates $x=-2$ and $x=2$.
 **Solution**
 $
 A=\int_{-2}^{0}(-x)\,dx+\int_0^2x\,dx=2+2=4\text{ sq units.}
-
-## 3 Marks
 $
+## 3 Marks
+
 ### 1 - Circle
 **Elements · Chapter 10 · Exercise 10 · Q3(ii)**
 
@@ -366,9 +366,9 @@ $
 A=\int_1^5\sqrt{x-1}\,dx
 =\left[\frac23(x-1)^{3/2}\right]_1^5
 =\frac{16}{3}\text{ sq units.}
-
-## 5 Marks
 $
+## 5 Marks
+
 ### 1 - Sine and cosine
 **Elements · Chapter 10 · Exercise 10 · Q4(ii)**
 
