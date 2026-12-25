@@ -22,27 +22,19 @@ topic: phys
 
 ### Question provenance
 
-The `boards-questions.md` page now contains 41 numbered written-response questions: 40 independently worded CHSE-syllabus Practice items and one separately identified, paraphrased 2025(A) Group A Q1(a) annual-paper record (Q31). Q32–Q41 were added to cover the regular P1 syllabus families that the earlier BFC-based audit had wrongly left outside the Board core. Only Q31 is presented as an annual-paper PYQ; official Question Bank items below are source-family references, not annual examination questions. The printed-paper scan is hosted by a third party, not by CHSE.
+The `boards-questions.md` page now contains **30 numbered written-response questions exactly**: 29 independently worded CHSE-syllabus Practice items and one separately identified, paraphrased 2025(A) Group A Q1(a) annual-paper record. The paper question is currently the second question in the 3 Marks group; its original one-mark allocation is disclosed, and the practice-depth adaptation is not represented as the original marking scheme. Official Question Bank items below are source-family references, not annual examination papers. The printed-paper scan is hosted by a third party, not by CHSE.
 
 ### Board-bank question-family source map
 
-The following is a source map for the current 41-question Board page. Practice questions are independently worded; source question numbers identify the topic families used for grounding, not verbatim reproductions.
+The page uses marks-wise numbering, reset within each section. Practice questions are independently worded; the source question numbers below identify topic families used for grounding, not verbatim reproductions of the current page headings.
 
 | Board-page questions | Coverage | Source / locator |
 |---|---|---|
-| Q01–Q06 | Elementary charge, quantisation, charge transfer, conservation and additivity | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q1–Q7. |
-| Q07–Q16 | Coulomb's law, force direction, inverse-square dependence and multiple-charge interactions | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q8–Q14 and Unit I MCQs Q8, Q18 and Q32; regular P1 syllabus. |
-| Q17–Q26 | Electric-field definition, SI unit, point-charge field, test-charge force and field comparisons | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q15–Q17; regular P1 syllabus for the point-charge field. |
-| Q27–Q30 | Direction, field-line tangent, non-intersection and relative field strength | Regular CHSE Physics 2023–24 P1 syllabus topic “electric field lines”; these are independently written Practice prompts. |
-| Q31 | Coulomb's law annual-paper record | CHSE Physics 2025(A), Group A Q1(a), paraphrased; third-party-hosted printed-paper scan identified below. |
-| Q32 | Superposition / field due to multiple charges | CHSE Physics Question Bank 2023, Unit I MCQ Q2; numerical values independently written for Practice. |
-| Q33 | Linear, surface and volume charge densities | Regular CHSE Physics 2023–24 P1 syllabus, which includes continuous charge distributions. |
-| Q34 | Dipole moment magnitude and direction | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q18–Q19. |
-| Q35 | Short-dipole axial/equatorial field | CHSE Physics Question Bank 2023, Unit I MCQ Q13; derivation aligned to regular P1. |
-| Q36 | Dipole torque, potential energy and equilibrium | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q20–Q21 and Q26–Q27. |
-| Q37 | Electric flux definition, SI unit and angle dependence | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q22–Q23; regular P1 syllabus. |
-| Q38 | Gauss's law and zero net flux for an enclosed dipole | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q24–Q25. |
-| Q39–Q41 | Gauss-law applications to an infinite line, infinite plane sheet and thin spherical shell | Regular CHSE Physics 2023–24 P1 syllabus, which names all three applications explicitly. |
+| Page section and current item range | Coverage retained | Source-family evidence |
+|---|---|---|
+| 2 Marks · Q1–Q19 | Charge properties, Coulomb interaction, field definition and point-charge field, field lines, dipole moment and electric flux | CHSE Physics Question Bank 2023 Electrostatics fill-ins Q1–Q17 and Unit I MCQs; regular P1 syllabus. |
+| 3 Marks · Q1–Q6 | Coulomb-law application, superposition, continuous charge density, dipole torque/energy and net flux of a dipole | CHSE Physics Question Bank 2023 fill-ins/MCQs and regular P1 syllabus. The second question is the paraphrased CHSE 2025(A) Group A Q1(a) Coulomb-law record. |
+| 5 Marks · Q1–Q5 | Derivation/application of point-charge field, dipole axial/equatorial field, infinite line, infinite sheet and spherical-shell field | Regular CHSE P1 syllabus, which includes all three Gauss-law applications; calculations are independently worked. |
 
 ## Entrance-exam syllabus references
 
@@ -118,7 +110,7 @@ Only Q31 is treated as the paraphrased 2025(A) annual-paper record; all other Bo
 
 ### Bank composition, selection and exclusions
 
-The NEET page contains **31 distinct native Quiz questions**, all in the third-party-paper-record tier. There are no official-paper-verified items, publisher/sample questions or independently authored quota fillers. NTA final-key cross-checks are separately identified; they do not convert a secondary question record into an official-paper-verified item. The bank exceeds the 20-question minimum using past-paper records alone.
+The NEET page contains **20 selected native Quiz questions exactly**, all in the third-party-paper-record tier. There are no official-paper-verified items, publisher/sample questions or independently authored quota fillers. NTA final-key cross-checks are separately identified; they do not convert a secondary question record into an official-paper-verified item. The wider chapter-wise candidate search was used to choose the strongest 20 syllabus-matched records; lower-ranked candidates were not published.
 
 Coverage includes charge quantisation and transfer; force, acceleration and equilibrium of charges; field superposition and line/sheet/spherical distributions; dipoles and their field/torque; conductors; electric flux and Gauss's law; and symmetry-based applications. The repeated NEET 2016 Phase II / 2023 dipole-torque stem is retained once, not counted twice.
 
