@@ -41,12 +41,9 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 ## Question-bank source ledger
 
-### Boards Questions — 4 / 30 target
+### Boards Questions — 30 / 30 exact target
 
-- Four written-response items from the Odisha Government Class XII Physics Workbook-Cum-Question Bank (2022), Chapter Five, Section B; each is a 2-mark workbook question.
-- No annual CHSE P5 paper question was authenticated in this source pass.
-- The CHSE question-bank P5 material located for magnetic materials is objective, not written-response; it was not converted into Board-style questions.
-- **Shortfall: 26.** The inspected written-response source section contains only four applicable items. No invented Board PYQs, marks or filler questions were added.
+- **Boards Questions — 30 exactly.** Four official Odisha Government workbook items, nine published NCERT/NCERT Exemplar items, and 17 clearly labelled original practice questions. The original items are placed after the inspected official and published source tiers; none is described as a CHSE PYQ. Mark labels are suggested answer depth, not official allocations.
 
 ### General MCQ — 18 / 25 target
 
