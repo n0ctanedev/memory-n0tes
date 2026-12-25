@@ -199,7 +199,7 @@ sidebar:
 
 <small>Source basis: NCERT — SN1 mechanism.</small>
 
-### 3 - Explain the physical-property trends of haloalkanes with reference to
+### 3 - Explain haloalkane solubility and boiling-point trends
 
 **Practice · 5 marks**
 
