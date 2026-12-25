@@ -20,7 +20,7 @@ The CHSE Board bank uses independently worded, syllabus-mapped questions and doe
 
 ## JEE Main — 20 selected entries (23 candidates audited)
 
-The Main bank contains **23 distinct paper questions**, all represented by native Quiz blocks, and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
+The published Main bank contains **20 distinct paper questions exactly**, all represented by native Quiz blocks. The audit identified 23 candidate stems; the 20 strongest eligible, syllabus-matched and answer-checked records are retained, while three lower-ranked candidates are excluded. The final allocation is 15 verified paper questions and 5 additional sourced paper records. No publisher-sample or original-practice fillers are used.
 
 | Paper identity | Source / verification record |
 |---|---|
@@ -53,7 +53,7 @@ NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/document
 
 ## JEE Advanced — 20 selected stems (39 candidates audited)
 
-The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**, all represented by native Quiz blocks. Shared stems with multiple subparts count once. Choice, numerical and matching response types are preserved; no sample-paper or original-practice fillers are used. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
+The published Advanced bank contains **20 distinct JEE Advanced Integral Calculus stems exactly**, all represented by native Quiz blocks. The research audit identified 39 candidates from official papers across 2007–2026; the 20 strongest eligible, answer-checked and syllabus-matched stems were selected. The remaining 19 candidates are research-only exclusions and do not appear in the bank. No sample-paper or original-practice fillers are used. The scope excludes unrelated Limits/Continuity questions; cross-topic items are identified where the exam problem combines an integral technique with another topic.
 
 | Official paper | Integral Calculus questions included |
 |---|---|

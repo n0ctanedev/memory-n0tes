@@ -24,7 +24,7 @@ sidebar:
 - [Elements of Mathematics — Exercise 6(d)](https://www.embibe.com/books/Odisha-Board-Elements-of-Mathematics-Class-12/Probability/EXERCISES-6%28d%29/kve4418054-4) — direct exercise locators for distribution and mean questions.
 - [Chapter 6 contents scan](https://odishabooksolutions.com/adminPanel/assets/uploads/1704089929-chapter-file.pdf#page=7) — the contents list covers conditional probability, independence, total probability/Bayes, random variables, mean/variance, Bernoulli trials and binomial distribution in Sections 6.1–6.9. This is a textbook reference, not the authority for the CHSE syllabus.
 
-The Boards Questions bank now contains 33 direct Elements of Mathematics Class XII Chapter 6 questions/subparts. Q01–Q30 retain exact locators from Exercises 6(a), 6(b) and 6(c); Q31–Q33 add Exercise 6(d) Q1 (validity of distributions), Q8 (normalisation and interval probabilities), and Q2 (distribution and mean for four doublet throws; variance omitted because it is not in CHSE Unit VI). These are textbook exercise selections, not annual-paper PYQs.
+The Boards Questions bank contains **30 direct Elements of Mathematics Class XII Chapter 6 questions exactly**. The selected items retain their printed exercise locators from the eligible Chapter 6 exercise pool; three lower-ranked candidate subparts from Exercise 6(d) were not selected after the exact quota was reached. These are textbook exercise selections, not annual-paper PYQs.
 
 ## JEE Main
 
@@ -32,7 +32,7 @@ The Boards Questions bank now contains 33 direct Elements of Mathematics Class X
 - [Pyqside Probability question archive](https://pyqside.com/pyq/jee-main/mathematics/probability/) and [Wegenz Probability archive](https://pyq.wegenz.in/main/maths/probability/) — secondary question-level discovery sources for the linked Main records from 2022–2026.
 - [Official NTA JEE Main portal](https://jeemain.nta.nic.in/) — official notices, syllabus and answer-key access.
 
-The JEE Main bank contains **41 third-party paper records** from 2022–2026: 34 choice-based questions and 7 numerical-response questions. Twenty-nine existing records were retained (including the three formerly collapsed numerical questions converted to native exact-match inputs), and 12 additional 2025–2026 records were added after duplicate and syllabus checks. Every item has a question-level source locator and a recalculated solution. None is represented as independently verified against the original NTA paper; secondary records are labelled as such. No publisher/sample questions or invented fillers are mixed into this set.
+The JEE Main bank contains **20 third-party paper records exactly**, selected from a 41-record discovery pool spanning 2022–2026. Each retained item has a question-level secondary locator and a recalculated solution; none is represented as independently verified against the original NTA paper. Excess candidates are research-only exclusions. No publisher/sample or original-practice fillers are included.
 
 ## JEE Advanced
 
@@ -66,7 +66,7 @@ The JEE Main bank contains **41 third-party paper records** from 2022–2026: 34
 |---|---|
 | JEE Advanced 2024 · Paper 1 · Maths Q13 | Discrete random variable with linearly increasing probability mass; third-party paper record reports answer 42. The original paper was not independently inspected in this audit. [Question record](https://www.dronacharya.ai/exams/jee-advanced/2024/paper-1/maths/q13). |
 
-The JEE Advanced bank now contains **24 supported third-party paper stems**, represented by 24 native Quiz blocks (14 choice-based and 10 numerical-response). Shared 2021 Paper 1 Q5–Q6 remains one stem with two answer fields. All entries have question-level secondary locators and checked solutions; no question is described as official-paper-verified without direct inspection.
+The JEE Advanced bank contains **20 distinct source-recorded questions exactly**. The selected set comprises 10 third-party paper records and 10 year-labelled JEE Advanced paper records; shared 2021 Paper 1 Q5–Q6 remains one stem with two answer fields. All retained items have question-level locators and checked solutions. Four lower-ranked candidates from the 24-stem discovery pool were not selected and remain research-only exclusions.
 
 **Source-format exclusions:** JEE Advanced 2022 Paper 1 Q16 is matching type; the installed Starlight Quiz has no matching response widget, so it is not reproduced in a false format. JEE Advanced 2018 Paper 1 Q17–Q18 shares one seating passage but requires two independent single-correct responses; the Quiz component accepts one response per block, so the shared passage cannot be retained faithfully without splitting or duplicating the stem. A 2026 Paper 2 Q11 random-variable record was also reviewed but not added: its reported accepted answer is a tolerance interval (99–101), while the installed numerical Quiz checker uses exact matching. These are deliberate format-preserving exclusions, not a claim that the PYQ pool is exhausted.
 
