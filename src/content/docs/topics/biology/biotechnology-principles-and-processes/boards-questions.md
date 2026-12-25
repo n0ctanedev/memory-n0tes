@@ -232,7 +232,7 @@ Agrobacterium-mediated transfer using a modified Ti plasmid is also used for pla
 
 **Answer:** Cells are disrupted to release their nucleic acids. Suitable enzymes remove cell walls, RNA and proteins according to the source organism. DNA is separated from other cell components, precipitated (commonly with chilled ethanol), collected and dissolved in buffer.
 
-### 11 - PCR
+### 11 - Polymerase chain reaction
 
 **Practice · 3-mark style**
 
