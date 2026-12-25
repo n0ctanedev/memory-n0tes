@@ -150,7 +150,7 @@ $\boxed{\tau=NIAB\sin\theta}$, where $A$ is the coil area.
 
 ## 3 Marks
 
-### 1 - Obtain the expression for current sensitivity of a
+### 1 - Derive the current-sensitivity expression for a moving-coil galvanometer
 
 **Government workbook · Section B · expanded answer**
 
@@ -162,7 +162,7 @@ Therefore,
 $\boxed{S_I=\frac{\theta}{I}=\frac{NAB}{C}}$.
 Here $C$ is the torsional constant.
 
-### 2 - Obtain the expression for voltage sensitivity of a
+### 2 - Derive the voltage-sensitivity expression for a moving-coil galvanometer
 
 **Government workbook · Section B · expanded answer**
 
@@ -173,7 +173,7 @@ $S_V=\frac{\theta}{IG}=\frac{1}{G}\frac{\theta}{I}$.
 Using $S_I=NAB/C$,
 $\boxed{S_V=\frac{NAB}{CG}=\frac{S_I}{G}}$.
 
-### 3 - Explain how a galvanometer is converted into an
+### 3 - Explain conversion of a galvanometer into an ammeter and derive the shunt formula
 
 **Government workbook · Section B · expanded answer**
 
@@ -185,7 +185,7 @@ Hence,
 $\boxed{S=\frac{I_gG}{I-I_g}}$.
 The ammeter is connected in series with the circuit branch.
 
-### 4 - Explain how a galvanometer is converted into a
+### 4 - Explain conversion of a galvanometer into a voltmeter and derive the series-resistance formula
 
 **Government workbook · Section B · expanded answer**
 
@@ -197,7 +197,7 @@ Therefore,
 $\boxed{R=\frac{V}{I_g}-G}$.
 The voltmeter is connected in parallel across the component.
 
-### 5 - Find the magnitude of magnetic force on a
+### 5 - Find the magnetic force on a moving charge and state when it is zero or maximum
 
 **Government workbook · A-IV · expanded answer**
 
@@ -207,7 +207,7 @@ Find the magnitude of magnetic force on a charge q moving with speed v at angle 
 $\boxed{F=|q|vB\sin\theta}$.
 It is zero for $\theta=0^\circ$ or $180^\circ$ (velocity parallel to the field), and maximum for $\theta=90^\circ$.
 
-### 6 - Obtain the expression for force on a straight
+### 6 - Derive the magnetic force on a straight current-carrying conductor straight
 
 **Government workbook · A-IV · expanded answer**
 
@@ -217,7 +217,7 @@ Obtain the expression for force on a straight current-carrying conductor in a un
 $\boxed{\vec F=I(\vec\ell\times\vec B)}$.
 Thus $F=BI\ell\sin\theta$. The force is zero when the conductor is parallel to the field and maximum when it is perpendicular.
 
-### 7 - Write the expression for magnetic field at the
+### 7 - Derive the magnetic field at the centre of a circular current-carrying coil
 
 **Government workbook · A-IV · expanded answer**
 
@@ -227,7 +227,7 @@ Write the expression for magnetic field at the centre of a circular coil and exp
 $\boxed{B=\frac{\mu_0NI}{2R}}$.
 The direction is along the coil axis, given by the right-hand grip rule.
 
-### 8 - State Ampere's circuital law and use it to
+### 8 - State Ampere's circuital law and derive the field near a long straight conductor
 
 **CHSE Question Bank 2023 · Long-question prompt · adapted answer length**
 
@@ -298,7 +298,7 @@ Since $\oint d\ell=2\pi R$,
 $\boxed{B_x=\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$.
 For N turns, multiply by N. At $x=0$, this reduces to $B=\mu_0NI/(2R)$.
 
-### 3 - Obtain an expression for the torque acting on
+### 3 - Derive the torque on a rectangular current-carrying coil in a uniform magnetic field
 
 **Government workbook · Section C · Long Question 3**
 
@@ -313,7 +313,7 @@ Hence,
 $\boxed{\tau=NIAB\sin\theta}$.
 The magnetic dipole moment is $\vec m=NIA\hat n$, so $\vec\tau=\vec m\times\vec B$.
 
-### 4 - Describe the principle, construction and working of a
+### 4 - Describe the principle, construction and working of a moving-coil galvanometer
 
 **Government workbook · Section C · Long Question 4**
 
