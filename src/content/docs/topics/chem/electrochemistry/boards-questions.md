@@ -53,7 +53,7 @@ $
 \end{aligned}
 $
 
-### 3 - A conductivity cell has cell constant $1.25\ \mathrm{cm^{-1}}$ and
+### 3 - Calculate conductivity from a cell constant of 1.25 cm⁻¹ and measured conductance
 
 **Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: specific conductivity numerical**
 
@@ -350,7 +350,7 @@ This is further oxidised to iron(III) hydroxide, which ultimately forms hydrated
 - calculating standard cell EMF using $E^\circ_{\mathrm{cell}}=E^\circ_{\mathrm{cathode}}-E^\circ_{\mathrm{anode}}$;
 - comparing oxidising strength of oxidised forms and reducing strength of reduced forms.
 
-### 18 - Can $\ce{ZnSO4(aq)}$ be stored in a copper container? Give
+### 18 - Determine whether zinc sulfate solution can be stored in a copper container
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q3: ZnSO₄ in a Cu container**
 
@@ -393,7 +393,7 @@ $
 
 The negative EMF makes the reaction non-spontaneous under standard conditions. Hence zinc liberates hydrogen from dilute acid, whereas copper does not.
 
-### 20 - Write the Nernst equation for the cell $\ce{Mg(s)|Mg^{2+}(aq)||Ag+(aq)|Ag(s)}$ at
+### 20 - Write the Nernst equation for a magnesium–silver cell at 298 K
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q9: Mg/Ag cell Nernst equation**
 
