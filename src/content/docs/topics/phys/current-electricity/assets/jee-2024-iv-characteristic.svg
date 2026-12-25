@@ -10,7 +10,7 @@
 </g>
 <!-- Main series path: source → rheostat → ammeter → test resistor → source. -->
 <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M105 145H185M275 145H330M390 145H570V225M570 305V370H105V260M105 222V145"/>
+  <path d="M105 145H185M275 145H330M390 145H570V225M570 305V370H105V260M105 222V145M105 240V260"/>
   <!-- Cell, with the longer plate as the positive terminal. -->
   <path d="M82 222H128M91 240H119" stroke-width="3"/>
   <!-- Rheostat body and sliding contact. -->
