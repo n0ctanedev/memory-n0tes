@@ -163,13 +163,13 @@ The anode/cathode reaction definitions never change; only the electrode signs di
 
 **Answer:** Zinc is the anode and is oxidised. Electrons flow through the external wire from zinc to copper. Conventional current flows in the opposite direction, from copper to zinc through the external circuit.
 
-### 5 - Define standard electrode potential. Why is the standard hydrogen
+### 5 - Define standard electrode potential and explain the standard hydrogen electrode's reference role
 
 **Probable · NCERT Class XII Chemistry, Electrochemistry: electrode potentials**
 
 **Answer:** Standard electrode potential is the potential of a half-cell measured relative to the standard hydrogen electrode under standard conditions. An individual half-cell potential cannot be measured absolutely; only potential differences are measurable. The SHE is assigned $0.00\ \mathrm V$ by convention, providing a common reference for tabulating standard reduction potentials.
 
-### 6 - Calculate the standard EMF of a cell made from
+### 6 - Calculate standard EMF of a Zn/Cu cell using standard reduction potentials
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q14: Zn/Cu cell EMF**
 
@@ -184,7 +184,7 @@ E^\circ_{\mathrm{cell}}
 \end{aligned}
 $
 
-### 7 - What is the criterion for spontaneity of a galvanic
+### 7 - State the spontaneity criterion for a galvanic cell in terms of cell EMF and Gibbs energy
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit II, 2/3-mark Q2: free-energy change of galvanic/electrolytic cells**
 
