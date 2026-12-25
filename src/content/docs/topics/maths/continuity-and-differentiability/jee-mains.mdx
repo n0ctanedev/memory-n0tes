@@ -9,6 +9,8 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Continuity and Differentiability — JEE Main
 
+## Third-party paper records
+
 <Quiz id="cnd-main-p01" title="JEE Main 2025 · 7 Apr · Shift 1 · Q25">
 **Third-party paper record · NTA final-key locator**
 
@@ -69,244 +71,295 @@ Let $f:\mathbb R\to(0,\infty)$ be strictly increasing and $\lim_{x\to\infty}f(7x
 For positive large $x$, strict increase gives $f(x)\le f(5x)\le f(7x)$. Divide by $f(x)>0$ and use squeeze theorem: ratio tends to 1; subtract 1 gives 0. Source: https://www.lumineet.com/past-papers/jee-main/2024/jan-31-shift-2/q9
 </Quiz>
 
-<Quiz id="cnd-main-p05" title="Piecewise continuity parameter">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2026-jan23-s2" title="JEE Main 2026 · 23 January · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/if-f-x-a-x-x-2-2-x-x-x-x-0-b-x-0-is-continuous-at-x-0-288de648/)
 
-For $f(x)=\begin{cases}x^2+ax,&x<1\\3x+a,&x\ge1\end{cases}$, continuity at 1 requires:
+If
+\[
+f(x)=
+\begin{cases}
+\dfrac{a|x|+x^2-2\sin|x|\cos|x|}{x},&x\ne0,\\
+b,&x=0,
+\end{cases}
+\]
+is continuous at $x=0$, find $a+b$.
 
-- [x] No real value of $a$
-- [ ] $a=0$
-- [ ] $a=2$
-- [ ] $a=3$
+- [ ] $4$
+- [ ] $1$
+- [x] $2$
+- [ ] $0$
 
----
-
-The left limit is $1+a$, whereas $f(1)=3+a$. Equality would require $1+a=3+a$, which is impossible.
+For $x\to0^+$, use $2\sin x\cos x=\sin2x$:
+\[
+\frac{ax+x^2-\sin2x}{x}\longrightarrow a-2.
+\]
+For $x\to0^-$, $|x|=-x$ and $\sin|x|\cos|x|=-\sin x\cos x$, so the limit is $2-a$. Equality requires $a=2$. Both limits are then zero, hence $b=0$ and $a+b=2$.
 </Quiz>
 
-<Quiz id="cnd-main-p06" title="Differentiability at a junction">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2026-jan24-s1" title="JEE Main 2026 · 24 January · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-r-be-such-that-the-function-f-x-2-x-2-2-2-x-x-1-3-3124271e/)
 
-For $f(x)=|x-2|$, which statement is correct?
+Let $\alpha,\beta\in\mathbb R$ be such that
+\[
+f(x)=
+\begin{cases}
+2\alpha(x^2-2)+2\beta x,&x<1,\\
+(\alpha+3)x+(\alpha-\beta),&x\ge1
+\end{cases}
+\]
+is differentiable for all real $x$. Find $34(\alpha+\beta)$.
 
-- [ ] It is discontinuous at 2
-- [x] It is continuous but not differentiable at 2
-- [ ] It is differentiable at 2 with derivative 0
-- [ ] It is differentiable everywhere
+- [ ] $36$
+- [ ] $24$
+- [ ] $84$
+- [x] $48$
 
----
-
-The one-sided derivatives at 2 are −1 and +1; the function itself is continuous.
+Continuity at $1$ gives $-4\alpha+3\beta=3$. Equality of one-sided derivatives gives $3\alpha+2\beta=3$. Solving, $\alpha=3/17$ and $\beta=21/17$, so $34(\alpha+\beta)=48$.
 </Quiz>
 
-<Quiz id="cnd-main-p07" title="Oscillating quotient">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2026-apr08-s2" title="JEE Main 2026 · 8 April · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/for-the-function-f-x-e-x-x-x-r-consider-the-following-385430f9/)
 
-For $f(x)=x\sin(1/x)$ when $x\ne0$ and $f(0)=0$, the function at 0 is:
+For $f(x)=e^{\sin|x|}-|x|$, $x\in\mathbb R$, consider:
 
-- [ ] Discontinuous
-- [x] Continuous but not differentiable
-- [ ] Differentiable with derivative 1
-- [ ] Differentiable with derivative 0
+I. $f$ is differentiable for all real $x$.
 
----
+II. $f$ is increasing on $(-\pi,-\pi/2)$.
 
-Continuity follows from $|x\sin(1/x)|\le|x|$. The difference quotient is $\sin(1/x)$, which has no limit.
+Choose the correct statement.
+
+- [x] Both I and II are true.
+- [ ] Both I and II are false.
+- [ ] I is true but II is false.
+- [ ] I is false but II is true.
+
+For $x>0$, $f'(x)=e^{\sin x}\cos x-1$; for $x<0$, $f'(x)=-e^{-\sin x}\cos x+1$. Both one-sided derivatives at zero are $0$, so $f$ is differentiable there. On $(-\pi,-\pi/2)$, $\cos x<0$, hence $f'(x)=1-e^{-\sin x}\cos x>0$. Both statements hold.
 </Quiz>
 
-<Quiz id="cnd-main-p08" title="Derivative from definition">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2026-apr04-s2" title="JEE Main 2026 · 4 April · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-e-x-1-x-0-x-2-5x-6-x-0-and-g-x-f-x-f-x-if-the-727f3119/)
 
-If $f(x)=x^2$, then $f'(a)$ from the definition is:
+Let
+\[
+f(x)=
+\begin{cases}
+e^{x-1},&x<0,\\
+x^2-5x+6,&x\ge0
+\end{cases}
+\qquad\text{and}\qquad
+g(x)=f(|x|)+|f(x)|.
+\]
+If $\alpha$ and $\beta$ are the numbers of points where $g$ is not continuous and not differentiable, respectively, find $\alpha+\beta$.
 
-- [ ] $a$
-- [x] $2a$
-- [ ] $a^2$
+[[4]]
+
+For $x<0$, $g(x)=x^2+5x+6+e^{x-1}$. At $x=0$, the left limit is $6+e^{-1}$, while $g(0)=12$, so there is one discontinuity. For $x\ge0$, with $p(x)=x^2-5x+6$, $g(x)=2p(x)$ where $p\ge0$ and $g(x)=0$ where $p<0$. The joins at $x=2$ and $x=3$ are corners. Therefore $\alpha=1$, $\beta=3$, and the sum is $4$.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2026-apr02-s2" title="JEE Main 2026 · 2 April · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/the-number-of-points-in-the-interval-2-4-at-which-the-8ad29b46/)
+
+The number of points in $[2,4]$ at which
+\[
+f(x)=\left[x^2-x-\frac12\right]
+\]
+is discontinuous is:
+
+[[10]]
+
+Here $[\cdot]$ is the greatest-integer function. The inner polynomial is strictly increasing on $[2,4]$, with endpoint values $3/2$ and $23/2$. It crosses each integer from $2$ through $11$ exactly once, giving ten jumps.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2026-apr04-s1" title="JEE Main 2026 · 4 April · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/the-number-of-points-at-which-the-function-f-x-6x-2-3x-8bf40c97/)
+
+For $x\in(-\pi,\pi)$, find the number of points where
+\[
+f(x)=\max\{6x,2+3x^2\}
++|x-1|\left|\cos\left|x^2-\frac14\right|\right|
+\]
+is not differentiable.
+
+[[9]]
+
+The maximum term has corners where $6x=2+3x^2$, at $x=1\pm1/\sqrt3$ (two points). The factor $|x-1|$ contributes a corner at $x=1$. The outer absolute cosine contributes corners where $|x^2-1/4|=(2k+1)\pi/2$. Within $(-\pi,\pi)$, $k=0,1,2$ each gives two points, six more. The nine points are distinct.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2026-apr08-s2-q11" title="JEE Main 2026 · 8 April · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-1-3-x-2-b-1-x-2x-2-x-2-if-f-is-continuous-at-x-ad25e228/)
+
+Let
+\[
+f(x)=
+\begin{cases}
+\dfrac13,&x\le\pi/2,\\[2pt]
+\dfrac{b(1-\sin x)}{(\pi-2x)^2},&x>\pi/2.
+\end{cases}
+\]
+If $f$ is continuous at $x=\pi/2$, find
+\[
+\int_0^{3b-6}|x^2+2x-3|\,dx.
+\]
+
+- [ ] $5$
+- [ ] $2$
+- [ ] $3$
+- [x] $4$
+
+Put $h=x-\pi/2$. Then $1-\sin x=1-\cos h\sim h^2/2$ and $(\pi-2x)^2=4h^2$. The right-hand limit is $b/8$, so continuity gives $b=8/3$ and the upper limit is $2$. Splitting at the root $x=1$, the integral is $5/3+7/3=4$.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2026-jan22-s2" title="JEE Main 2026 · 22 January · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-denote-the-greatest-integer-function-and-let-f-x-2-c2fae3ca/)
+
+Let $[\cdot]$ denote the greatest-integer function and
+\[
+f(x)=\min\{\sqrt2\,x,x^2\}.
+\]
+Let $S\subset(-2,2)$ be the set of points where $g(x)=|x|[x^2]$ is discontinuous. Find $\sum_{x\in S}f(x)$.
+
+- [ ] $\sqrt6-2\sqrt2$
+- [x] $1-\sqrt2$
+- [ ] $2-\sqrt2$
+- [ ] $2\sqrt6-3\sqrt2$
+
+The floor term jumps when $x^2=1,2,3$, so $S=\{\pm1,\pm\sqrt2,\pm\sqrt3\}$. For $x<0$, $f(x)=\sqrt2x$; for $x>0$, $f(x)=x^2$ up to $\sqrt2$ and $f(x)=\sqrt2x$ above it. The contributions at $\pm\sqrt2$ and $\pm\sqrt3$ cancel, while $f(1)+f(-1)=1-\sqrt2$.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2026-jan24-s1-q13" title="JEE Main 2026 · 24 January · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/if-the-function-f-x-e-x-e-x-x-1-e-x-x-x-x-x-is-f52ffcd9/)
+
+If
+\[
+f(x)=\frac{e^x(e^{\tan x-x}-1)+\ln(\sec x+\tan x)-x}{\tan x-x}
+\]
+is continuous at $x=0$, find $f(0)$.
+
+- [ ] $\dfrac23$
+- [ ] $2$
+- [x] $\dfrac32$
+- [ ] $\dfrac12$
+
+Continuity requires $f(0)=\lim_{x\to0}f(x)$. Since $\tan x-x\sim x^3/3$, $e^x(e^{\tan x-x}-1)\sim x^3/3$ and $\ln(\sec x+\tan x)-x\sim x^3/6$. Thus the numerator is asymptotic to $x^3/2$, giving $f(0)=3/2$.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2025-ap03-s1" title="JEE Main 2025 · 3 April · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-1-ax-1-x-x-0-1-b-x-0-x-4-1-2-2-x-c-1-3-2-be-0cea14bb/)
+
+Let
+\[
+f(x)=
+\begin{cases}
+(1+ax)^{1/x},&x<0,\\
+1+b,&x=0,\\
+\dfrac{\sqrt{x+4}-2}{\sqrt[3]{x+c}-2},&x>0.
+\end{cases}
+\]
+If $f$ is continuous at zero, find $e^a b c$.
+
+- [ ] $64$
+- [ ] $72$
+- [x] $48$
+- [ ] $36$
+
+The left-hand limit is $e^a$. A finite right-hand limit requires $c=8$, and then the quotient tends to $(1/4)/(1/12)=3$. Thus $1+b=3$ and $e^a=3$, so $b=2$ and $e^abc=48$.
+</Quiz>
+
+<Quiz id="cnd-main-pyq-2025-jan29-s2" title="JEE Main 2025 · 29 January · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-the-function-f-x-x-2-1-x-2-a-x-2-x-be-not-130d0063/)
+
+Let
+\[
+f(x)=(x^2+1)|x^2-ax+2|+\cos|x|
+\]
+be non-differentiable at $x=\alpha=2$ and $x=\beta$. Find the distance of $(\alpha,\beta)$ from $12x+5y+10=0$.
+
+- [ ] $5$
+- [ ] $4$
+- [x] $3$
 - [ ] $2$
 
----
-
-$( (a+h)^2-a^2)/h=2a+h$, which tends to $2a$.
+Since $\cos|x|=\cos x$ is differentiable everywhere, the corners arise from the absolute quadratic. The stated non-differentiability at $x=2$ means $4-2a+2=0$, so $a=3$ and the quadratic factors as $(x-1)(x-2)$. Hence $\beta=1$. The distance is $|24+5+10|/13=3$.
 </Quiz>
 
-<Quiz id="cnd-main-p09" title="Inverse cosine derivative">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2025-jan22-s1" title="JEE Main 2025 · 22 January · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-be-a-real-differentiable-function-such-that-f-528db596/)
 
-For $|x|<1$, $d(\cos^{-1}(3x))/dx$ equals:
+Let differentiable $f:\mathbb R\to\mathbb R$ satisfy $f(0)=1$ and
+\[
+f(x+y)=f(x)f'(y)+f'(x)f(y)
+\]
+for all real $x,y$. Find $\sum_{n=1}^{100}\ln f(n)$.
 
-- [ ] $3/\sqrt{1-9x^2}$
-- [x] $-3/\sqrt{1-9x^2}$
-- [ ] $-3/(1+9x^2)$
-- [ ] $1/\sqrt{1-x^2}$
+- [x] $2525$
+- [ ] $5220$
+- [ ] $2384$
+- [ ] $2406$
 
----
-
-Apply the inverse-cosine derivative and chain rule.
+Putting $x=y=0$ gives $f'(0)=1/2$. Putting $y=0$ then gives $f'(x)=f(x)/2$. With $f(0)=1$, $f(x)=e^{x/2}$. Hence the sum is $\frac12\sum_{n=1}^{100}n=2525$.
 </Quiz>
 
-<Quiz id="cnd-main-p10" title="Implicit differentiation">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2025-jan28-s1" title="JEE Main 2025 · 28 January · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-3-x-x-0-1-x-x-x-2-x-0-x-2-5-x-2-where-denotes-543e0a17/)
 
-If $x^2+xy+y^2=7$, find $dy/dx$.
+Let
+\[
+f(x)=
+\begin{cases}
+3x,&x<0,\\
+\min\{1+x+[x],x+2[x]\},&0\le x\le2,\\
+5,&x>2,
+\end{cases}
+\]
+where $[\cdot]$ is the greatest-integer function. If $\alpha$ and $\beta$ are the numbers of points where $f$ is not continuous and not differentiable, respectively, find $\alpha+\beta$.
 
-- [x] $-(2x+y)/(x+2y)$
-- [ ] $(2x+y)/(x+2y)$
-- [ ] $-(x+2y)/(2x+y)$
-- [ ] $-x/y$
+[[5]]
 
----
-
-Differentiate: $2x+y+xy'+2yy'=0$; solve for $y'$.
+For $0\le x<1$, the middle branch reduces to $x$; for $1\le x<2$, it reduces to $x+2$. At $x=0$ the one-sided derivatives are $3$ and $1$, so there is one corner. At $x=1$ the left limit is $1$ but $f(1)=3$; at $x=2$ the left limit is $4$ but $f(2)=5$. Thus $\alpha=2$ and $\beta=3$, giving $5$.
 </Quiz>
 
-<Quiz id="cnd-main-p11" title="Logarithmic differentiation">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2025-ap04-s1" title="JEE Main 2025 · 4 April · Shift 1">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-m-and-n-be-the-number-of-points-at-which-the-ba5f9b78/)
 
-For $x>0$, $y=(1+x)^{\sqrt{x}}$. Then $y'/y$ equals:
+Let
+\[
+f(x)=\max\{x,x^3,x^5,\ldots,x^{21}\},\qquad x\in\mathbb R.
+\]
+If $m$ and $n$ are the numbers of points where $f$ is not differentiable and not continuous, respectively, find $m+n$.
 
-- [x] $\frac{1}{2\sqrt{x}}\ln(1+x)+\frac{\sqrt{x}}{1+x}$
-- [ ] $\sqrt{x}/(1+x)$
-- [ ] $\ln(1+x)$
-- [ ] $1/(1+x)$
+[[3]]
 
----
-
-Take logs: $\ln y=\sqrt{x}\ln(1+x)$ and differentiate by product rule.
+For $x<-1$, $f=x$; for $-1\le x<0$, $f=x^{21}$; for $0\le x<1$, $f=x$; and for $x\ge1$, $f=x^{21}$. The function is continuous everywhere and has corners at $x=-1,0,1$. Hence $m=3$, $n=0$ and the sum is $3$.
 </Quiz>
 
-<Quiz id="cnd-main-p12" title="Parametric derivative">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2024-feb01-s2" title="JEE Main 2024 · 1 February · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-2x-2-5-x-3-x-r-if-m-and-n-denote-the-number-of-1840f4a8/)
 
-If $x=a\cos t$, $y=a\sin t$, then $dy/dx$ is:
+Let $f(x)=|2x^2+5|x|-3|$, $x\in\mathbb R$. If $m$ and $n$ are the numbers of points where $f$ is not continuous and not differentiable, respectively, find $m+n$.
 
-- [ ] $\tan t$
-- [x] $-\cot t$
-- [ ] $\cot t$
-- [ ] $-\tan t$
+- [ ] $5$
+- [ ] $2$
+- [ ] $0$
+- [x] $3$
 
----
-
-The ratio is $a\cos t/(-a\sin t)=-\cot t$.
+The function is continuous everywhere, so $m=0$. Put $t=|x|$; then $2t^2+5t-3=(2t-1)(t+3)$. The absolute-value cusps occur at $|x|=1/2$, and the inner $|x|$ creates a corner at $x=0$. Hence $n=3$ and $m+n=3$.
 </Quiz>
 
-<Quiz id="cnd-main-p13" title="Second derivative formula">
-**Original practice — not a PYQ**
+<Quiz id="cnd-main-pyq-2024-jan31-s2" title="JEE Main 2024 · 31 January · Shift 2">
+**Third-party paper record · PYQBox chapterwise transcription.** [Question locator](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/consider-the-function-f-0-r-defined-by-f-x-e-log-e-x-2bc13777/)
 
-If $x=t^2$ and $y=t^3$, then $d^2y/dx^2$ is:
+For $f:(0,\infty)\to\mathbb R$ defined by
+\[
+f(x)=e^{-|\ln x|},
+\]
+let $m$ and $n$ be the numbers of points where $f$ is not continuous and not differentiable, respectively. Find $m+n$.
 
-- [ ] $3/(2t)$
-- [x] $3/(4t)$
-- [ ] $3t/2$
-- [ ] $6t$
+- [ ] $0$
+- [ ] $3$
+- [x] $1$
+- [ ] $2$
 
----
-
-$dy/dx=3t/2$. Differentiate with respect to $t$ and divide by $dx/dt=2t$, giving $3/(4t)$.
-</Quiz>
-
-<Quiz id="cnd-main-p14" title="Differentiability of modulus">
-**Original practice — not a PYQ**
-
-Which function is differentiable at $x=0$?
-
-- [ ] $|x|$
-- [x] $|x|^2$
-- [ ] $|x|/x$ for $x\ne0$, 0 at 0
-- [ ] $\sqrt{|x|}$
-
----
-
-$|x|^2=x^2$, so derivative at 0 exists and is 0.
-</Quiz>
-
-<Quiz id="cnd-main-p15" title="Derivative of inverse tangent">
-**Original practice — not a PYQ**
-
-If $y=\tan^{-1}(2x/(1-x^2))$ and $|x|<1$, then $y'$ is:
-
-- [x] $2/(1+x^2)$
-- [ ] $1/(1+x^2)$
-- [ ] $-2/(1+x^2)$
-- [ ] $2/(1-x^2)$
-
----
-
-Let $u=2x/(1-x^2)$; the chain rule simplifies $u'/(1+u^2)$ to $2/(1+x^2)$.
-</Quiz>
-
-<Quiz id="cnd-main-p16" title="Continuity composition">
-**Original practice — not a PYQ**
-
-If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then:
-
-- [x] $g\circ f$ is continuous at $a$
-- [ ] $g\circ f$ must be differentiable
-- [ ] $f$ is constant
-- [ ] $g$ is bounded globally
-
----
-
-Continuity is preserved under composition at the corresponding points.
-</Quiz>
-
-<Quiz id="cnd-main-p17" title="Implicit exponential">
-**Original practice — not a PYQ**
-
-If $e^{xy}+y=2$, then $dy/dx$ equals:
-
-- [x] $-ye^{xy}/(xe^{xy}+1)$
-- [ ] $ye^{xy}/(xe^{xy}+1)$
-- [ ] $-xe^{xy}/(ye^{xy}+1)$
-- [ ] $-1$
-
----
-
-Differentiate: $e^{xy}(y+xy')+y'=0$.
-</Quiz>
-
-<Quiz id="cnd-main-p18" title="Differentiable composition">
-**Original practice — not a PYQ**
-
-If $y=\ln(1+\sin x)$, then $y'$ is:
-
-- [ ] $\sin x/(1+\sin x)$
-- [x] $\cos x/(1+\sin x)$
-- [ ] $1/(1+\sin x)$
-- [ ] $\cos x$
-
----
-
-Use $u'/u$ for the logarithm.
-</Quiz>
-
-<Quiz id="cnd-main-p19" title="Rational power">
-**Original practice — not a PYQ**
-
-For $x>0$, derivative of $x^{1/x}$ is:
-
-- [x] $x^{1/x}(1-\ln x)/x^2$
-- [ ] $x^{1/x}\ln x$
-- [ ] $x^{1/x}/x$
-- [ ] $x^{1/x}(1+\ln x)/x$
-
----
-
-Take logs: $\ln y=(\ln x)/x$, giving $y'/y=(1-\ln x)/x^2$.
-</Quiz>
-
-<Quiz id="cnd-main-p20" title="Continuity and derivative">
-**Original practice — not a PYQ**
-
-If $f'(a)$ exists, which must hold?
-
-- [x] $f$ is continuous at $a$
-- [ ] $f$ has a local extremum at $a$
-- [ ] $f'(a)=0$
-- [ ] $f''(a)$ exists
-
----
-
-Differentiability implies continuity only.
+For $0<x<1$, $f(x)=x$; for $x\ge1$, $f(x)=1/x$. The pieces agree at $x=1$, so $f$ is continuous. Their derivatives at $1$ are $1$ and $-1$, so there is one non-differentiability point and $m+n=1$.
 </Quiz>
 
 <QuizResults />

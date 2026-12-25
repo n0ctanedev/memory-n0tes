@@ -25,19 +25,20 @@ The Board bank stays within continuity, chain rule, CHSE-listed inverse-trigonom
 
 ## JEE Main 2027 — question provenance
 
-The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. Four paper records in the bank are transcribed in a third-party source that explicitly states the question text comes from the official NTA paper and its answer from the final answer key. They are deliberately labelled **Third-party paper record**, because this authoring pass did not independently compare each transcription against the original NTA PDF. The remaining 16 questions are independently authored and labelled original practice.
+The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The published bank contains **20 third-party paper records exactly**: four retained from LumiPrep's dated shift-wise question index and 16 selected from PYQBox's 148-record chapterwise archive (2010–2026). The original NTA question booklets were not independently compared against every transcript in this authoring pass; no item is promoted to the official-paper-verified tier. The student-facing page preserves the examination year/session/date metadata supplied by each archive, links each selected record, and gives an independently checked worked answer. No publisher-practice or original-practice filler remains.
 
 | Source tier | Count |
 |---|---:|
 | Official-paper-verified PYQ | 0 |
-| Third-party paper record | 4 |
+| Third-party paper record | 20 |
 | Published sample / publisher | 0 |
-| Original practice — not PYQ | 16 |
+| Original practice — not PYQ | 0 |
 
-- [2025 · 7 April · Shift 1 · Maths Q25](https://www.lumineet.com/past-papers/jee-main/2025/apr-07-shift-1/q25) — greatest-integer discontinuity count; final-key answer 8.
-- [2024 · 27 January · Shift 1 · Maths Q23](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q23) — functional inequality determines $f'$, numerical answer 2890.
-- [2024 · 27 January · Shift 1 · Maths Q25](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q25) — self-referential polynomial derivative values, answer 202.
-- [2024 · 31 January · Shift 2 · Maths Q9](https://www.lumineet.com/past-papers/jee-main/2024/jan-31-shift-2/q9) — squeeze argument for a monotone function, answer option 4 (0).
+**Selected source records**
+
+- LumiPrep: [JEE Main 2025 · 7 April · Shift 1](https://www.lumineet.com/past-papers/jee-main/2025/apr-07-shift-1/q25); [2024 · 27 January · Shift 1](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q23) and [Q25](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q25); [2024 · 31 January · Shift 2](https://www.lumineet.com/past-papers/jee-main/2024/jan-31-shift-2/q9).
+- PYQBox: [2026 · 23 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/if-f-x-a-x-x-2-2-x-x-x-x-0-b-x-0-is-continuous-at-x-0-288de648/); [2026 · 24 January · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-r-be-such-that-the-function-f-x-2-x-2-2-2-x-x-1-3-3124271e/); [2026 · 8 April · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/for-the-function-f-x-e-x-x-x-r-consider-the-following-385430f9/); [2026 · 4 April · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-e-x-1-x-0-x-2-5x-6-x-0-and-g-x-f-x-f-x-if-the-727f3119/); [2026 · 2 April · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/the-number-of-points-in-the-interval-2-4-at-which-the-8ad29b46/); [2026 · 4 April · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/the-number-of-points-at-which-the-function-f-x-6x-2-3x-8bf40c97/); [2026 · 8 April · Shift 2 (second selected record)](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-1-3-x-2-b-1-x-2x-2-x-2-if-f-is-continuous-at-x-ad25e228/); [2026 · 22 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-denote-the-greatest-integer-function-and-let-f-x-2-c2fae3ca/); [2026 · 24 January · Shift 1 (second selected record)](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/if-the-function-f-x-e-x-e-x-x-1-e-x-x-x-x-x-is-f52ffcd9/); [2025 · 3 April · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-1-ax-1-x-x-0-1-b-x-0-x-4-1-2-2-x-c-1-3-2-be-0cea14bb/); [2025 · 29 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-the-function-f-x-x-2-1-x-2-a-x-2-x-be-not-130d0063/); [2025 · 22 January · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-be-a-real-differentiable-function-such-that-f-528db596/); [2025 · 28 January · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-3-x-x-0-1-x-x-x-2-x-0-x-2-5-x-2-where-denotes-543e0a17/); [2025 · 4 April · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-m-and-n-be-the-number-of-points-at-which-the-ba5f9b78/); [2024 · 1 February · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-2x-2-5-x-3-x-r-if-m-and-n-denote-the-number-of-1840f4a8/); [2024 · 31 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/consider-the-function-f-0-r-defined-by-f-x-e-log-e-x-2bc13777/).
+
 - [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — current scope reference.
 
 ## JEE Advanced
