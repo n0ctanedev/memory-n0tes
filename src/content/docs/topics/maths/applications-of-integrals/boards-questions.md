@@ -10,6 +10,8 @@ sidebar:
 
 **30 distinct written-response questions · all answers worked · no annual CHSE PYQ claims.** The bank follows the source sequence: all 16 Elements Exercise 10 questions first, then six distinct Odisha Government workbook questions, then eight distinct NCERT Exemplar questions. Mark labels are suggested answer depth, not official CHSE allocations.
 
+## Quick navigation
+
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
 ## 2 Marks
