@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — Boards Questions"
-description: "41 regular CHSE P1 questions: one verified 2025(A) PYQ and 40 fully worked Practice questions."
+description: "30 regular CHSE P1 written-response questions: one verified 2025(A) PYQ and 29 fully worked Practice questions."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -9,7 +9,7 @@ topic: phys
 
 # Electric Charges and Fields — Boards Questions
 
-Q31 is a paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**. The other 40 questions are independently worded Practice items aligned to the regular CHSE Odisha +2 Science Class XII Physics 2023–24 syllabus, Chapter P1. Q01–Q30 retain their original charge, Coulomb-law, point-field and field-line coverage; Q32–Q41 add the prescribed superposition, continuous-distribution, dipole, flux and Gauss-law application families. The CHSE Physics Question Bank (2023 upload) is used as a question-family reference, not as an annual examination paper. Practice mark labels guide answer depth and are not claims of official mark allocation.
+The page contains **30 written-response questions exactly**: one paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**, retained as a one-mark source record within the three-mark practice group with its original allocation disclosed, and 29 independently worded CHSE-syllabus Practice items. The practice set covers charge and Coulomb’s law, electric fields, dipoles, flux and Gauss-law applications. The CHSE Physics Question Bank (2023 upload) is used as a question-family reference, not as an annual examination paper. Practice mark labels guide answer depth and are not claims of official mark allocation.
 
 ## Quick navigation
 

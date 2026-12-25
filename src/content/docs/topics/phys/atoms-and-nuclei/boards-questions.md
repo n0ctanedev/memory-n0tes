@@ -1,6 +1,6 @@
 ---
 title: "Atoms and Nuclei — Boards Questions"
-description: "36 CHSE-syllabus written-response questions with fully worked answers on atomic models, Bohr orbits, nuclear properties and binding energy."
+description: "30 CHSE-syllabus written-response questions with fully worked answers on atomic models, Bohr orbits, nuclear properties and binding energy."
 sidebar:
   label: "Boards Questions"
   order: 5

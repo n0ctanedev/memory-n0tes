@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Boards Questions"
-description: "35 regular CHSE P2 practice questions (16 in 2-mark, 13 in 3-mark and 6 in 5-mark styles), plus two separately identified CHSE PYQs."
+description: "30 CHSE P2 written-response practice questions: 16 in 2-mark, 8 in 3-mark and 6 in 5-mark styles."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -9,7 +9,7 @@ topic: phys
 
 # Electrostatic Potential and Capacitance — Boards Questions
 
-The **Practice** section contains 35 independently worded written-response questions: 16 in a 2-mark style, 13 in a 3-mark style and 6 in a 5-mark style. These mark values guide answer depth; they are not claims about an official allocation for each practice question. The final two questions are paraphrased CHSE Odisha annual-paper questions and retain their actual 1-mark format. The previous bank audit used the vocational BFC PCMB scope, so this page has been re-audited against the regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2. Q31–Q35 restore the prescribed dipole-potential, equipotential-surface, dielectric-polarisation and parallel-plate-capacitance topics. Official CHSE Question Bank locators are used as topic-family evidence; the Practice items are independently worded and are not presented as PYQs.
+The page contains **30 written-response Practice questions exactly**: 16 in a 2-mark style, 8 in a 3-mark style and 6 in a 5-mark style. Mark values guide answer depth; they are not claims about an official allocation for each practice question. The bank is aligned to the regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2, rather than the vocational BFC PCMB scope. The selected questions cover potential and potential energy, conductors, equipotentials, dipoles, dielectrics, capacitance and capacitor energy. CHSE Question Bank and Odisha Government workbook locators are used as topic-family evidence; the page does not claim annual-paper PYQs.
 
 **Potential and potential difference**
 
