@@ -36,7 +36,7 @@ Integrate $\int 3x^2\,dx$.
 
 $\int 3x^2\,dx=3\cdot\frac{x^3}{3}+C=\boxed{x^3+C}$.
 
-### 3 - Integrate \int\left(2\sqrt{x}+\frac{3}{\sqrt{x}}\right)\,dx
+### 3 - Integrate the sum of a square-root term and a reciprocal square-root term
 
 Integrate $\int\left(2\sqrt{x}+\frac{3}{\sqrt{x}}\right)\,dx$.
 
