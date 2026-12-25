@@ -56,7 +56,7 @@ $
 
 For a plane surface in a uniform field, $\Phi_B=BA\cos\theta$, where $\theta$ is measured from the surface normal. The SI unit is weber (Wb).
 
-### 4 - Why is the angle in $\Phi_B=BA\cos\theta$ measured from the normal
+### 4 - Explain why magnetic flux uses the angle between the field and surface normal
 
 **2 marks** · **Original practice — not a PYQ**
 
@@ -72,7 +72,7 @@ Flux is the dot product of the magnetic field and the area vector. The area vect
 
 Induced emf is the energy supplied per unit charge around the circuit due to changing flux. Induced current is the actual rate of charge flow. An induced emf can exist in an open circuit, but sustained induced current requires a closed conducting path.
 
-### 6 - Explain why a coil in a strong but steady
+### 6 - Explain why a stationary coil in a steady magnetic field has no induced emf
 
 **2 marks** · **Original practice — not a PYQ**
 
@@ -88,7 +88,7 @@ Faraday's law depends on the rate of change of flux, not on the magnitude of the
 
 Motional emf is the emf induced across a conductor because it moves through a magnetic field and charges in it experience magnetic force. For a straight rod, $\mathcal E=Blv$ when the rod, its velocity and the uniform magnetic field are mutually perpendicular.
 
-### 8 - A rod of length $0.25\,\mathrm m$ moves at $4.0\,\mathrm{m\,s^{-1}}$
+### 8 - Calculate motional emf for a 0.25 m rod moving at 4.0 m s⁻¹
 
 **2 marks** · **Original numerical practice — not a PYQ**
 
@@ -124,7 +124,7 @@ $
 
 The SI unit is henry (H). A coil has inductance $1\,\mathrm H$ if a current changing at $1\,\mathrm{A\,s^{-1}}$ induces an emf of magnitude $1\,\mathrm V$.
 
-### 11 - A coil has a self-induced emf of $30\,\mathrm{mV}$ when
+### 11 - Calculate self-inductance from a 30 mV emf and a 3.0 A s⁻¹ current-change rate
 
 **2 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q18**
 
@@ -160,7 +160,7 @@ $
 M=\frac{N_2\Phi_{21}}{I_1}
 $
 
-### 14 - Two coils have mutual inductance $1.5\,\mathrm H$. If the
+### 14 - Calculate flux-linkage change for 1.5 H mutual inductance and a 20 A current change
 
 **2 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q17**
 
@@ -184,7 +184,7 @@ $
 
 **Result:** $30\,\mathrm{Wb\,turn}$.
 
-### 15 - A changing current of $3.0\,\mathrm{A\,s^{-1}}$ in one coil induces
+### 15 - Calculate mutual inductance from a 30 mV induced emf and a 3.0 A s⁻¹ current-change rate
 
 **2 marks** · **Original practice — not a PYQ**
 
@@ -260,7 +260,7 @@ Lenz's law opposes the change in flux, not the external field itself. If the ext
 
 When a magnet is moved toward a conducting coil, the induced current produces a magnetic force opposing the approach. An external agent must do work to continue moving the magnet. This work is converted into electrical energy and, in a resistive circuit, heat. If the induced current aided the change, energy would be produced without external work. Thus Lenz's law is consistent with conservation of energy.
 
-### 6 - A rod slides on conducting rails in a uniform
+### 6 - Explain the magnetic braking force on a rod sliding along conducting rails
 
 **3 marks** · **Original practice — not a PYQ**
 
@@ -268,7 +268,7 @@ When a magnet is moved toward a conducting coil, the induced current produces a 
 
 The motion produces an emf and current in the closed rail circuit. The current-carrying rod experiences a magnetic force. By Lenz's law, this force opposes the motion that causes the change in flux. An external pull is required to maintain constant speed.
 
-### 7 - A coil's current falls uniformly from $5.0\,\mathrm A$ to
+### 7 - Calculate self-inductance for a 5.0 A current drop in 0.10 s with 200 V induced emf
 
 **3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q16**
 
@@ -286,7 +286,7 @@ $
 
 **Result:** $4.0\,\mathrm H$.
 
-### 8 - A coil has 1000 turns and current $2.5\,\mathrm A$.
+### 8 - Determine inductance from the flux linkage of a 1000-turn coil carrying 2.5 A
 
 **3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q19**
 
@@ -354,7 +354,7 @@ $
 
 No, the induced emf does not depend on the coil's resistance. Resistance changes the induced current according to $I=|\mathcal E|/R$, not the Faraday emf itself.
 
-### 13 - A 50-turn coil has flux per turn $\Phi_B=2.0\times10^{-3}t$ Wb,
+### 13 - Calculate induced emf in a 50-turn coil with flux per turn increasing linearly
 
 **3 marks** · **Original numerical practice — not a PYQ**
 
