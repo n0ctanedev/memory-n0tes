@@ -11,6 +11,8 @@ topic: phys
 
 **30 distinct written-response questions · worked answers · no annual CHSE PYQ claims.** The bank follows the source sequence: official Odisha workbook questions, published NCERT/NCERT Exemplar questions, then clearly labelled original practice for the remaining gap. Mark labels are suggested answer depth, not verified annual-paper allocations.
 
+## Quick navigation
+
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
 ## 2 Marks

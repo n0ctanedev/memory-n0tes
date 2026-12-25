@@ -23,7 +23,7 @@ Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics p
 ### What counts as one question
 
 - One distinct problem or MCQ counts as one question.
-- A multi-part problem counts as one question, not one per subpart.
+- A multi-part problem counts as one question, not one per subpart. For an interactive bank that needs multiple Quiz blocks to preserve the original response types, put the same immediately preceding HTML comment on every block in that shared stem: `<!-- question-group: stable-shared-stem-id -->`. The validator counts that marked group once while still validating every subpart block. Do not group unrelated questions.
 - Repeating the same concept with only changed numbers, names or symbols does not create a new question.
 - A question duplicated across sections or pages does not increase the count.
 - Every counted question must have a complete, checked answer. Board questions need full worked answers; entrance questions need a worked explanation, not just an answer key.

@@ -116,8 +116,20 @@ function checkQuizPage(data, label, expectedCount = null) {
     if (results.length !== 1) errors.push(label + ": expected exactly one QuizResults after the question bank");
     else if (data.indexOf("<QuizResults") < data.lastIndexOf("</Quiz>")) errors.push(label + ": QuizResults must appear after the final Quiz");
   }
-  if (expectedCount !== null && matches.length !== expectedCount) errors.push(label + ": has " + matches.length + " native Quiz questions; exact required count is " + expectedCount);
-  return matches.length;
+  const questionUnits = new Set();
+  const groupCounts = new Map();
+  for (const [index, match] of matches.entries()) {
+    const preceding = data.slice(Math.max(0, match.index - 180), match.index);
+    const group = preceding.match(/<!--[ \\t]*question-group:[ \\t]*([a-z0-9][a-z0-9._-]*)[ \\t]*-->[ \\t\\r\\n]*$/i)?.[1];
+    const id = (match[1] ?? "").match(/\\bid\\s*=\\s*"([^"]+)"/)?.[1];
+    questionUnits.add(group ? "group:" + group : "quiz:" + (id ?? index + 1));
+    if (group) groupCounts.set(group, (groupCounts.get(group) ?? 0) + 1);
+  }
+  for (const [group, count] of groupCounts) {
+    if (count < 2) errors.push(label + ": question-group " + group + " is marked on only one Quiz block");
+  }
+  if (expectedCount !== null && questionUnits.size !== expectedCount) errors.push(label + ": has " + questionUnits.size + " distinct questions across " + matches.length + " native Quiz blocks; exact required count is " + expectedCount);
+  return questionUnits.size;
 }
 
 function checkEntrancePage(data, label) {
