@@ -32,12 +32,12 @@
 <path d="M210 185V250M235 185V335M260 185V430" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" marker-start="url(#ion-dimension)" marker-end="url(#ion-dimension)"/>
 <path d="M210 250H300M235 335H300M260 430H300" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="5 5"/>
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
-  <text x="194" y="222" text-anchor="end">x₀</text>
-  <text x="219" y="273" text-anchor="end">x</text>
-  <text x="244" y="392" text-anchor="end">x₁</text>
-  <text x="135" y="151">Positive ion</text>
-  <text x="135" y="216">v →</text>
-  <text x="574" y="468" text-anchor="middle">B₀ = 0.1 k̂ T (out of page, ⊙)</text>
+  <text x="194" y="222" text-anchor="end" fill="var(--n0ct-text-primary)">x₀</text>
+  <text x="219" y="273" text-anchor="end" fill="var(--n0ct-text-primary)">x</text>
+  <text x="244" y="392" text-anchor="end" fill="var(--n0ct-text-primary)">x₁</text>
+  <text x="135" y="151" fill="var(--n0ct-text-primary)">Positive ion</text>
+  <text x="135" y="216" fill="var(--n0ct-text-primary)">v →</text>
+  <text x="574" y="468" text-anchor="middle" fill="var(--n0ct-text-primary)">B₀ = 0.1 k̂ T (out of page, ⊙)</text>
 </g>
 <!-- Radius of the semicircular orbit. -->
 <path d="M525 260L450 185" stroke="var(--n0ct-text-primary)" stroke-width="2.5"/>
@@ -50,6 +50,6 @@
   <path d="M75 290L48 317M48 317L51 302M48 317L63 314"/>
 </g>
 <g font-family="system-ui,sans-serif" font-size="16" fill="var(--n0ct-text-primary)">
-  <text x="130" y="295">y</text><text x="84" y="353">x</text><text x="36" y="333">z</text>
+  <text x="130" y="295" fill="var(--n0ct-text-primary)">y</text><text x="84" y="353" fill="var(--n0ct-text-primary)">x</text><text x="36" y="333" fill="var(--n0ct-text-primary)">z</text>
 </g>
 </svg>
