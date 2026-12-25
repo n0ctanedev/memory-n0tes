@@ -19,8 +19,6 @@ Q31 is a paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**. The other 40 ques
 
 ## 2 Marks
 
-## 2 Marks
-
 ### 1 - Elementary charge and quantisation
 
 **Practice · 2 marks**
@@ -284,8 +282,6 @@ The SI unit is $\mathrm{N\,m^2\,C^{-1}}$ (equivalently $\mathrm{J\,m\,C^{-1}}$).
 
 ## 3 Marks
 
-## 3 Marks
-
 ### 1 - Finding an unknown separation
 
 **Practice · 3 marks**
@@ -418,8 +414,6 @@ $
 The result depends only on the net enclosed charge, not on the radius or shape of the closed surface. The electric field need not be zero at individual points on the sphere.
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Electrostatics fill-in-the-blanks Q24–Q25 (net flux for enclosed charges and for an enclosed dipole).
-
-## 5 Marks
 
 ## 5 Marks
 

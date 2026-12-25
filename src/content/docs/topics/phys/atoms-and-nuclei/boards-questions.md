@@ -19,8 +19,6 @@ All questions below are CHSE Odisha Class XII P12–P13 syllabus-aligned written
 
 ## 2 Marks
 
-## 2 Marks
-
 ### 1 - Alpha particle
 
 **Practice · 2 marks**
@@ -273,8 +271,6 @@ What is nuclear fusion?
 
 ## 3 Marks
 
-## 3 Marks
-
 ### 1 - Observations of Rutherford's experiment
 
 **Practice · 3 marks**
@@ -398,8 +394,6 @@ Describe the variation of binding energy per nucleon with mass number.
 - It is nearly flat for many medium-mass nuclei and decreases slowly for very heavy nuclei.
 
 The curve explains why both fusion of suitable light nuclei and fission of suitable heavy nuclei can release energy.
-
-## 5 Marks
 
 ## 5 Marks
 

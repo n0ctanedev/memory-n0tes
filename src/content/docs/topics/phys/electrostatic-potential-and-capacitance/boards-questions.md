@@ -21,8 +21,6 @@ The **Practice** section contains 35 independently worded written-response quest
 
 ## 2 Marks
 
-## 2 Marks
-
 ### 1 - Electric potential
 
 **Practice · 2-mark style**
@@ -156,8 +154,6 @@ Define an equipotential surface. State two properties of such a surface in an el
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q10–Q11 (equipotential surfaces of a point charge and their orientation to the electric field).
 
 **Dielectrics and electric polarisation**
-
-## 3 Marks
 
 ## 3 Marks
 
