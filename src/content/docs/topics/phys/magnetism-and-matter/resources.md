@@ -65,10 +65,10 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 ### NEET — 11 / 20 target
 
-- **Official-paper-verified PYQs: 0.** Original NTA/AIPMT paper pages and final keys were not independently matched during this audit.
-- **Third-party paper records: 11.** Chapter-wise records from the NEET Physics Kota archive, spanning NEET/AIPMT 2009–2024. The page preserves them as third-party records, not officially verified PYQs.
-- Items on Earth's magnetic field were excluded from the current Unit 13 practice page.
-- **Shortfall: 9.** No original questions were added just to reach 20.
+- **Official-paper-verified PYQs: 0.** The source pages reproduce paper records; no original official booklet was independently matched in this authoring pass. Seven added records carry an answer cross-check against the NTA final key, but remain third-party paper records.
+- **Third-party paper records: 18.** The original 11 NEET/AIPMT 2009–2024 records are retained. Seven distinct records were added from PrepWiser's 16-question archive: NEET 2024 Re-test Q18; NEET 2024 Q5, Q28 and Q48; NEET 2023 Manipur Q15; NEET 2023 Q24; and NEET 2020 Q174. The 2019/2017 Earth-magnetism items in that archive are excluded as out of current Unit 13 scope.
+- **Published practice: 2.** NCERT Exemplar Class XII Physics Chapter 5 Q5.3 (domain alignment) and Q5.5 (Curie's law) complete the bank after the third-party record pool. Both are clearly labelled as publisher practice, not NEET PYQs.
+- **Final allocation: 20 exactly (18 third-party paper records + 2 published practice; 0 original filler).** The source sequence stops at the quota.
 
 ### JEE Advanced — historical / enrichment bank only
 
