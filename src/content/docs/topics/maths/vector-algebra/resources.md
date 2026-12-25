@@ -63,3 +63,11 @@ The JEE Main bank contains **29 third-party paper records** from 2024–2026: 26
 - **Optional extended chapter one-shot (120–150 min):** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session. Publication date: not listed.
 
 The former PW JEE English session is approximately 282 minutes and is not a chapter-level 60–90-minute recap. The 76-minute NCERT Wallah Mind Map Series upload above is the selected PW full-chapter resource.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| JEE Main | 20 | 20 third-party paper records selected from the larger archive; lower-ranked excess records removed. |
+| JEE Advanced | 20 | 20 source-recorded questions: 12 third-party paper records and 8 year-labelled JEE Advanced records. |
+

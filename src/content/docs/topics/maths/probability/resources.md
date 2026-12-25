@@ -78,3 +78,12 @@ The JEE Advanced bank now contains **24 supported third-party paper stems**, rep
 - **Optional extended one-shot (120–150 minutes):** [Probability One Shot Maths 2024–25](https://www.youtube.com/watch?v=I4WvS7_rk8k) — Ushank Sir, official Science and Fun Education; 135 minutes (2 h 15 min), with NCERT concepts and worked examples. Publication date: not listed.
 
 The CBSE/NCERT videos are supplementary resources, not evidence that the lesson exactly follows CHSE's rationalised scope. Use the CHSE syllabus as the board authority.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| Board Questions | 30 | 30 retained written-response questions; three lower-ranked appended questions removed. |
+| JEE Main | 20 | 20 third-party paper records selected in source-priority order from the larger archive. |
+| JEE Advanced | 20 | 20 source-recorded paper questions: 10 third-party paper records and 10 year-labelled JEE Advanced records. |
+

@@ -108,3 +108,12 @@ The question-by-question [Integral Calculus index](https://test.shiwamsclass.com
 **Optional — Extended Chapter One-Shot (120–150 min)**
 
 - No suitable full-chapter session in the 120–150-minute range was verified. [JEE Wallah — Indefinite Integration, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) is approximately 6 h 12 min and does not cover the complete definite-integral portion.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| General MCQ | 25 | 24 original practice questions and 1 Elements extension; five lower-ranked original questions removed. |
+| JEE Main | 20 | 15 verified PYQs and 5 additional sourced PYQs; the page stops at the exact limit. |
+| JEE Advanced | 20 | 20 verified PYQs; no publisher or original fillers. |
+
