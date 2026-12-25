@@ -19,7 +19,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 <Tabs>
   <TabItem label="Question">
-    <Quiz id="chem-solutions-q01" autoNumber={true} autoSubmit={true}>
+
+<Quiz id="chem-solutions-q01" autoNumber={true} autoSubmit={true}>
       Which statement defines a solution correctly?
 
       - [ ] A heterogeneous mixture with visible boundaries
@@ -29,48 +30,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       A solution has uniform composition and properties throughout.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    A solution may contain two or more components and may be gaseous, liquid or solid.
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q04" autoNumber={true} autoSubmit={true}>
-      For a binary solution, which relation is always true for the two mole fractions?
-
-      - [ ] $x_1-x_2=1$
-      - [ ] $x_1x_2=1$
-      - [x] $x_1+x_2=1$
-      - [ ] $x_1/x_2=1$
-
-      Each mole fraction is a component's moles divided by the total moles. Their sum is therefore unity.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q05" autoNumber={true} autoSubmit={true}>
-      Which concentration unit is conventionally used for extremely small amounts of a component?
-
-      - [ ] Molarity
-      - [ ] Molality
-      - [x] Parts per million
-      - [ ] Mole fraction only
-
-      Parts per million expresses the number of parts of a component per million parts of the total mixture.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    For very dilute aqueous solutions, ppm is often used to express trace concentrations.
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q06" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q06" autoNumber={true} autoSubmit={true}>
       Which pair correctly identifies the denominators of molarity and molality?
 
       - [ ] kg of solution; L of solvent
@@ -80,15 +41,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Molarity uses volume of solution; molality uses mass of solvent.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This denominator distinction is a frequent source of numerical errors.
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q08" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q08" autoNumber={true} autoSubmit={true}>
       A solution contains 5.85 g of NaCl in 500 g of water. What is its molality? (Molar mass of NaCl = 58.5 g mol⁻¹.)
 
       - [ ] $0.02\ \mathrm{mol\,kg^{-1}}$
@@ -98,17 +52,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Moles of NaCl = $5.85/58.5=0.10$ mol; solvent mass = 0.500 kg. Thus $m=0.10/0.500=0.20\ \mathrm{mol\,kg^{-1}}$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Use the mass of water, not the mass of the final solution, in the denominator.
-  </TabItem>
-</Tabs>
 
 ## B · Raoult's law and vapour composition — CHSE core
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q16" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q16" autoNumber={true} autoSubmit={true}>
       For an ideal binary solution of two volatile liquids, the partial vapour pressure of component 1 is:
 
       - [ ] $p_1=p_1^0/x_1$
@@ -118,30 +65,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Raoult's law states that the partial vapour pressure equals liquid mole fraction multiplied by the pure-component vapour pressure.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q17" autoNumber={true} autoSubmit={true}>
-      In an ideal binary solution, $x_1=0.40$, $p_1^0=100$ kPa, $x_2=0.60$ and $p_2^0=50$ kPa. What is the total vapour pressure?
-
-      - [ ] 30 kPa
-      - [ ] 50 kPa
-      - [x] 70 kPa
-      - [ ] 90 kPa
-
-      $P=x_1p_1^0+x_2p_2^0=(0.40)(100)+(0.60)(50)=70$ kPa.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Calculate each partial pressure first, then add them using Dalton's law.
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q19" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q19" autoNumber={true} autoSubmit={true}>
       A component has a partial pressure of 40 kPa in a vapour mixture whose total pressure is 100 kPa. What is its vapour-phase mole fraction?
 
       - [ ] 0.04
@@ -151,27 +76,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       By Dalton's law, $y_i=p_i/P=40/100=0.40$.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q21" autoNumber={true} autoSubmit={true}>
-      A non-volatile solute is dissolved in a volatile solvent. The relative lowering of vapour pressure is equal to:
-
-      - [ ] Mole fraction of solvent
-      - [x] Mole fraction of solute
-      - [ ] Molarity of solvent
-      - [ ] Mole fraction of vapour
-
-      For an ideal solution with a non-volatile solute, $(p_1^0-p_1)/p_1^0=x_2$.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q22" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q22" autoNumber={true} autoSubmit={true}>
       The exact expression for relative lowering of vapour pressure in a binary solution is:
 
       - [ ] $n_2/n_1$
@@ -181,17 +87,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       RLVP equals the solute mole fraction $x_2=n_2/(n_1+n_2)$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    $n_2/n_1$ is only the dilute-solution approximation when $n_2$ is much smaller than $n_1$.
-  </TabItem>
-</Tabs>
 
 ## C · Ideal and non-ideal solutions — NCERT / entrance extension
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q23" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q23" autoNumber={true} autoSubmit={true}>
       An ideal solution is one that:
 
       - [ ] Obeys Raoult's law only at infinite dilution
@@ -201,12 +100,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Full-range obedience to Raoult's law is the defining ideal-solution condition.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q25" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q25" autoNumber={true} autoSubmit={true}>
       Positive deviation from Raoult's law occurs when A–B intermolecular attractions are:
 
       - [ ] Stronger than both A–A and B–B
@@ -216,27 +111,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Weaker A–B attractions increase escaping tendency and produce vapour pressure above the ideal prediction.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q26" autoNumber={true} autoSubmit={true}>
-      Which observation is associated with negative deviation from Raoult's law?
-
-      - [ ] Higher vapour pressure and positive mixing enthalpy
-      - [x] Lower vapour pressure and stronger A–B attraction
-      - [ ] Lower vapour pressure and weaker A–B attraction
-      - [ ] No change in vapour pressure at any composition
-
-      Stronger A–B attraction reduces escaping tendency and lowers vapour pressure below the ideal prediction.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q30" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q30" autoNumber={true} autoSubmit={true}>
       An azeotrope is a liquid mixture in which:
 
       - [ ] The solute is non-volatile
@@ -246,17 +122,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       At the azeotropic composition, liquid and vapour compositions are identical and the mixture boils at constant temperature.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Since vapour has the same composition as the boiling liquid, fractional distillation cannot separate the azeotrope.
-  </TabItem>
-</Tabs>
 
 ## D · Colligative properties — CHSE core
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q33" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q33" autoNumber={true} autoSubmit={true}>
       In the dilute-solution limit, what determines the magnitude of a colligative property?
 
       - [x] The relative number of dissolved solute particles
@@ -266,12 +135,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Colligative properties depend on the number of solute particles relative to the amount of solvent, not on the chemical identity of those particles in the ideal dilute limit.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q34" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q34" autoNumber={true} autoSubmit={true}>
       For a dilute solution, the elevation in boiling point is:
 
       - [ ] $\Delta T_b=K_fm$
@@ -281,30 +146,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       The ebullioscopic relation is $\Delta T_b=K_bm$.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q35" autoNumber={true} autoSubmit={true}>
-      Which expression correctly defines depression in freezing point?
-
-      - [ ] $T_f-T_f^0$
-      - [x] $T_f^0-T_f$
-      - [ ] $T_f+T_f^0$
-      - [ ] $T_f/T_f^0$
-
-      The solution freezes below the pure solvent, so the positive depression is $T_f^0-T_f$.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    The sign convention is deliberately different from boiling-point elevation: $\Delta T_b=T_b-T_b^0$ but $\Delta T_f=T_f^0-T_f$.
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q37" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q37" autoNumber={true} autoSubmit={true}>
       A solution contains 1 g solute in 100 g solvent. Its boiling-point elevation is 0.52 K, and the solvent has $K_b=0.52\ \mathrm{K\,kg\,mol^{-1}}$. What is the solute molar mass?
 
       - [ ] 1 g mol⁻¹
@@ -314,30 +157,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       $m=\Delta T_b/K_b=1\ \mathrm{mol\,kg^{-1}}$. In 0.100 kg solvent, moles of solute = 0.100 mol. Therefore $M_2=1/0.100=10\ \mathrm{g\,mol^{-1}}$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    The same result follows from $M_2=1000K_bw_2/(\Delta T_bw_1)$. Keep both masses in the same unit.
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q38" autoNumber={true} autoSubmit={true}>
-      A non-volatile solute is added to a solvent. Which direction do the boiling point and freezing point shift?
-
-      - [ ] Both decrease
-      - [ ] Both increase
-      - [x] Boiling point increases; freezing point decreases
-      - [ ] Neither changes
-
-      Lower solvent vapour pressure means a higher temperature is required to boil and the solution freezes at a lower temperature.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q39" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q39" autoNumber={true} autoSubmit={true}>
       Which relation gives osmotic pressure for a dilute solution?
 
       - [ ] $\Pi=K_fm$
@@ -347,12 +168,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Osmotic pressure is proportional to molar concentration and absolute temperature: $\Pi=CRT$.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q40" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q40" autoNumber={true} autoSubmit={true}>
       A dilute solution has concentration 0.50 mol L⁻¹ at 300 K. Taking $R=0.0831\ \mathrm{L\,bar\,mol^{-1}\,K^{-1}}$, estimate its osmotic pressure.
 
       - [ ] 0.249 bar
@@ -362,17 +179,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       $\Pi=CRT=(0.50)(0.0831)(300)=12.465$ bar, approximately 12.5 bar.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Use kelvin and match the volume and pressure units to the chosen value of $R$.
-  </TabItem>
-</Tabs>
 
 ## E · Osmosis and osmotic pressure — CHSE core
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q41" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q41" autoNumber={true} autoSubmit={true}>
       Through a semipermeable membrane, solvent moves by osmosis:
 
       - [ ] From concentrated to dilute solution
@@ -382,45 +192,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       The membrane allows solvent molecules to pass but hinders solute particles. Net solvent flow is towards the more concentrated solution.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q42" autoNumber={true} autoSubmit={true}>
-      What condition is required to produce reverse osmosis?
-
-      - [ ] Apply pressure smaller than the osmotic pressure
-      - [ ] Remove the semipermeable membrane
-      - [x] Apply pressure greater than the osmotic pressure on the solution side
-      - [ ] Increase the solute molar mass
-
-      When applied pressure exceeds $\Pi$, solvent is forced through the membrane in the reverse direction.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    NCERT application: desalination of sea water.
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q43" autoNumber={true} autoSubmit={true}>
-      Two solutions having equal osmotic pressure at the same temperature are called:
-
-      - [ ] Hypertonic
-      - [ ] Hypotonic
-      - [x] Isotonic
-      - [ ] Azeotropic
-
-      Isotonic solutions have equal osmotic pressure at the same temperature.
-    </Quiz>
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q45" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q45" autoNumber={true} autoSubmit={true}>
       Why is osmotic pressure especially useful for determining molar masses of proteins and polymers?
 
       - [ ] It requires very high temperature
@@ -430,17 +203,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Osmotic pressure can be measured at ordinary temperatures and remains appreciable in dilute macromolecular solutions.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This avoids heating substances that may be affected by high temperatures.
-  </TabItem>
-</Tabs>
 
 ## F · Henry's law — JEE Advanced 2026 reference only
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q10" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q10" autoNumber={true} autoSubmit={true}>
       At constant temperature, Henry's law in mole-fraction form is:
 
       - [ ] $p=K_H/x$
@@ -450,30 +216,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       The partial pressure of the gas is directly proportional to its mole fraction in the solution.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q11" autoNumber={true} autoSubmit={true}>
-      At the same temperature and gas pressure, which gas has the lower solubility according to Henry's law?
-
-      - [ ] The gas with smaller $K_H$
-      - [x] The gas with larger $K_H$
-      - [ ] The gas with smaller molar mass in every case
-      - [ ] Both gases must have equal solubility
-
-      From $x=p/K_H$, a larger Henry's law constant gives a smaller dissolved mole fraction at the same pressure.
-    </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    Do not reverse the proportionality: at fixed pressure, solubility is inversely proportional to $K_H$.
-  </TabItem>
-</Tabs>
-
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q13" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q13" autoNumber={true} autoSubmit={true}>
       For the gases discussed in NCERT, why does warming water generally reduce the solubility of oxygen and nitrogen?
 
       - [ ] Their molar masses increase
@@ -483,15 +227,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       For these gases, $K_H$ increases with temperature; at fixed pressure, $x=p/K_H$ decreases.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This is why cold water can contain more dissolved gas and support aquatic life more comfortably.
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q14" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q14" autoNumber={true} autoSubmit={true}>
       A gas has $K_H=200\ \mathrm{bar}$ at a given temperature. If its partial pressure is 2 bar, what is its mole fraction in solution?
 
       - [ ] $0.10$
@@ -501,12 +238,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       $x=p/K_H=2/200=0.010$.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q20" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q20" autoNumber={true} autoSubmit={true}>
       Raoult's law is a special case of Henry's law when:
 
       - [ ] $K_H=0$
@@ -516,17 +249,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Both laws have the form $p=Kx$. For Raoult's law, the proportionality constant is the pure-component vapour pressure.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    The proportionality constant has pressure units; it is not generally the dimensionless number 1.
-  </TabItem>
-</Tabs>
 
 ## G · Abnormal molar masses and van't Hoff factor — JEE Main 2027 / NEET UG 2026 extension
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q46" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q46" autoNumber={true} autoSubmit={true}>
       What does a van't Hoff factor smaller than unity usually indicate?
 
       - [ ] Dissociation
@@ -536,12 +262,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Association reduces the number of solute particles and lowers the observed colligative effect, so $i<1$.
     </Quiz>
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q48" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q48" autoNumber={true} autoSubmit={true}>
       A solute associates completely as a dimer. What is the van't Hoff factor?
 
       - [ ] 2
@@ -551,15 +273,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       Two initial solute particles combine to form one dimer particle, halving the particle count. Thus $i=0.5$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    For partial dimerisation, $i=1-\alpha/2$, where $\alpha$ is the degree of association.
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q50" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q50" autoNumber={true} autoSubmit={true}>
       If a solute dissociates into three particles and its degree of dissociation is $\alpha$, the ideal particle-counting relation is:
 
       - [ ] $i=1-\alpha$
@@ -569,17 +284,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       For $\nu$ particles, $i=1+(\nu-1)\alpha$. With $\nu=3$, $i=1+2\alpha$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This relation assumes the dissociation event produces the stated number of particles and uses the degree of dissociation definition.
-  </TabItem>
-</Tabs>
 
 ## H · Multi-step synthesis
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q52" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q52" autoNumber={true} autoSubmit={true}>
       An ideal binary solution contains 2 mol of A and 3 mol of B. Their pure-component vapour pressures are 120 kPa and 60 kPa, respectively. What are the total vapour pressure and the vapour-phase mole fraction of A?
 
       - [ ] 72 kPa; 0.50
@@ -589,15 +297,8 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       The liquid mole fractions are $x_A=2/5=0.40$ and $x_B=3/5=0.60$. Raoult's law gives $p_A=48$ kPa and $p_B=36$ kPa. Thus $P=84$ kPa. By Dalton's law, $y_A=p_A/P=48/84=\\boxed{4/7}$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    The question combines liquid composition, Raoult's law, Dalton's law and vapour composition. Keep liquid mole fractions $x_i$ separate from vapour mole fractions $y_i$.
-  </TabItem>
-</Tabs>
 
-<Tabs>
-  <TabItem label="Question">
-    <Quiz id="chem-solutions-q53" autoNumber={true} autoSubmit={true}>
+<Quiz id="chem-solutions-q53" autoNumber={true} autoSubmit={true}>
       Solution X contains 9.0 g glucose (molar mass 180 g mol⁻¹) in 100 g water. Solution Y contains 5.85 g NaCl (molar mass 58.5 g mol⁻¹) in 200 g water. Assuming complete dissociation of NaCl, what is the ratio of their boiling-point elevations, $\\Delta T_{b,Y}/\\Delta T_{b,X}$?
 
       - [ ] 1/2
@@ -607,10 +308,5 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
       For X, $n=9/180=0.05$ mol in 0.100 kg, so $m_X=0.50$ mol kg⁻¹. For Y, $n=5.85/58.5=0.10$ mol in 0.200 kg, so $m_Y=0.50$ mol kg⁻¹. Glucose does not dissociate. NaCl gives two ions, so $i=2$ and its effective particle molality is $i m_Y=1.00$. Thus $\\Delta T_{b,Y}/\\Delta T_{b,X}=1.00/0.50=\\boxed{2}$.
     </Quiz>
-  </TabItem>
-  <TabItem label="More">
-    This cross-topic entrance-extension problem combines molality, dissociation and colligative properties. The complete-dissociation assumption is stated explicitly.
-  </TabItem>
-</Tabs>
 
 <QuizResults />

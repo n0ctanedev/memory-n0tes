@@ -69,24 +69,24 @@ The 30-question Boards Questions page has now been re-audited against the regula
 
 ## General MCQ — question-quality and scope audit
 
-**Final bank:** 35 native Starlight Quiz questions, all independently authored original practice and **0 PYQs**. The bank retains 33 useful existing stable question IDs after removing repetitive recall items and adds two new multi-step synthesis questions. Each item has four options, one keyed answer and a worked post-submission explanation. Exactly one QuizResults component follows the final item. Original MCQ wording and distractors are not copied from annual papers or publisher banks.
+**Final bank:** **25 native Starlight Quiz questions exactly**, all independently authored original practice and **0 PYQs**. Each item has four options, one keyed answer and a worked post-submission explanation. The selected set preserves the main CHSE core relationships, selected entrance extensions, and both multi-step synthesis items. Exactly one QuizResults component follows the final item.
 
 | Section | Count | Scope / source basis |
 |---|---:|---|
-| A · Components and concentration | 5 | Regular CHSE Class XII core; NCERT concentration definitions and examples. |
-| B · Raoult's law and vapour composition | 5 | CHSE core; Raoult's law, Dalton's law and NCERT vapour-composition concepts. |
-| C · Ideal/non-ideal solutions | 4 | NCERT concept and examples; JEE Main 2027 / NEET UG 2026 extension, not the rationalised CHSE theory list. Azeotrope is NCERT enrichment, not asserted as a separate current Board-syllabus item. |
-| D · Colligative properties | 7 | CHSE core; particle-count basis, boiling/freezing relations, molar-mass calculation and osmotic pressure. |
-| E · Osmosis and osmotic pressure | 4 | CHSE core; osmosis, reverse osmosis, tonicity and macromolecular molar-mass method. |
-| F · Henry's law | 5 | JEE Advanced 2026 Solutions reference. JEE Main 2027 and NEET UG 2026 classify Henry's law under Equilibrium, not Solutions. |
+| A · Components and concentration | 3 | Regular CHSE Class XII core; NCERT concentration definitions and examples. |
+| B · Raoult's law and vapour composition | 3 | CHSE core; Raoult's law, Dalton's law and NCERT vapour-composition concepts. |
+| C · Ideal/non-ideal solutions | 3 | NCERT concept and examples; JEE Main 2027 / NEET UG 2026 extension, not the rationalised CHSE theory list. Azeotrope is NCERT enrichment, not asserted as a separate current Board-syllabus item. |
+| D · Colligative properties | 5 | CHSE core; particle-count basis, boiling/freezing relations, molar-mass calculation and osmotic pressure. |
+| E · Osmosis and osmotic pressure | 2 | CHSE core; osmosis, reverse osmosis, tonicity and macromolecular molar-mass method. |
+| F · Henry's law | 4 | JEE Advanced 2026 Solutions reference. JEE Main 2027 and NEET UG 2026 classify Henry's law under Equilibrium, not Solutions. |
 | G · Abnormal molar masses / van't Hoff factor | 3 | Shared CHSE Board and JEE Main 2027 / NEET UG 2026 Solutions topic; keep the concept/formula in the Board core. |
 | H · Multi-step synthesis | 2 | Q52 combines mole fraction, Raoult's law and Dalton's law (CHSE core); Q53 combines molality, dissociation and boiling-point elevation (entrance extension). |
 
-**Retained existing Quiz IDs:** chem-solutions-q01, chem-solutions-q04, chem-solutions-q05, chem-solutions-q06, chem-solutions-q08, chem-solutions-q16, chem-solutions-q17, chem-solutions-q19, chem-solutions-q21, chem-solutions-q22, chem-solutions-q23, chem-solutions-q25, chem-solutions-q26, chem-solutions-q30, chem-solutions-q33, chem-solutions-q34, chem-solutions-q35, chem-solutions-q37, chem-solutions-q38, chem-solutions-q39, chem-solutions-q40, chem-solutions-q41, chem-solutions-q42, chem-solutions-q43, chem-solutions-q45, chem-solutions-q10, chem-solutions-q11, chem-solutions-q13, chem-solutions-q14, chem-solutions-q20, chem-solutions-q46, chem-solutions-q48, chem-solutions-q50.
+**Retained existing Quiz IDs:** chem-solutions-q01, chem-solutions-q06, chem-solutions-q08, chem-solutions-q16, chem-solutions-q19, chem-solutions-q22, chem-solutions-q23, chem-solutions-q25, chem-solutions-q30, chem-solutions-q33, chem-solutions-q34, chem-solutions-q37, chem-solutions-q39, chem-solutions-q40, chem-solutions-q41, chem-solutions-q45, chem-solutions-q10, chem-solutions-q14, chem-solutions-q46, chem-solutions-q48, chem-solutions-q50, chem-solutions-q52, chem-solutions-q53.
 
 **New Quiz IDs:** chem-solutions-q52 combines liquid composition, Raoult's law and vapour composition using original numerical values. chem-solutions-q53 compares boiling-point elevations for a non-electrolyte and a completely dissociated electrolyte, with all quantities and assumptions stated.
 
-**Coverage decisions:** removed duplicate or overly elementary items on solvent-state classification, repeated Henry-law applications, overlapping Raoult's-law definitions/examples, redundant deviation/azeotrope recall, repeated colligative-property definitions and near-identical van't Hoff-factor recall. Retained one distinct question for each important Board-core relationship and clearly separated the entrance extensions.
+**Coverage decisions:** removed 10 lowest-value/repetitive items to enforce the exact 25-question limit while retaining topic balance: concentration (3), Raoult's law/vapour composition (3), ideal/non-ideal solutions (3), colligative properties (5), osmosis (2), Henry's law (4), van't Hoff factor (3), and multi-step synthesis (2). Both multi-step synthesis items were preserved; question count is not increased for variety.
 
 **Primary concept/syllabus references:** [regular CHSE Chemistry Class XI–XII 2023–24, Class XII Theory](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf#page=6); [NCERT Class XII Chemistry textbook portal](https://ncert.nic.in/textbook.php); [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/); [NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/); [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The official JEE Advanced 2027 syllabus was not yet published during this audit.
 

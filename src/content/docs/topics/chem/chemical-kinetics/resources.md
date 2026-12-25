@@ -86,21 +86,21 @@ The original 20 practice questions remain separate. Validation: 20 unique Quiz I
 
 ## Chemical Kinetics JEE Advanced — PYQ expansion and audit
 
-The JEE Advanced bank now contains 40 native Quiz blocks: 20 paper-record PYQs (2007–2026) and 20 original advanced practice questions. The three formerly collapsed PYQ records (2025 Paper 2, 2024 Paper 1 and 2019 Paper 2) were converted to exact-response Quiz blocks. Twelve additional PYQs were added from MolSynapse topic archives, with source year/paper retained and answers independently recomputed. Question links are attached to each item and grouped in [rate law and order](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/rate-law-and-order/), [radioactive decay](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/radioactive-decay/), and [Arrhenius equation and activation energy](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/arrhenius-equation-and-activation-energy/).
+The JEE Advanced bank now contains **20 distinct questions exactly**: 2 official-paper-verified 2026 records, 15 in-scope third-party paper records and 3 original advanced questions retained only for remaining syllabus skills after excluding three unrelated nuclear-decay records from the paper-record discovery set. The other 17 original practice items and three off-topic nuclear questions were removed from the published bank. The three formerly collapsed PYQ records (2025 Paper 2, 2024 Paper 1 and 2019 Paper 2) were converted to exact-response Quiz blocks. Twelve additional PYQs were added from MolSynapse topic archives, with source year/paper retained and answers independently recomputed. Question links are attached to each item and grouped in [rate law and order](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/rate-law-and-order/), [radioactive decay](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/radioactive-decay/), and [Arrhenius equation and activation energy](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/arrhenius-equation-and-activation-energy/).
 
 ### New paper records added
 
-- 2020 Paper 1: U-238 alpha-particle count after three half-lives.
-- 2019 Paper 1: U/Th/Pa decay sequence (multiple correct) and rate-law inference from four experiments.
+- Excluded from this chapter's bank: 2020 Paper 1 U-238 alpha-particle count; it is nuclear physics, not chemical kinetics.
+- 2019 Paper 1: the U/Th/Pa decay-sequence question is excluded as nuclear physics; the separate rate-law inference from four experiments remains in the selected paper-record tier.
 - 2018 Paper 2: reversible-reaction activation-energy difference and absolute Gibbs energy.
 - 2016 Paper 1: Arrhenius statements (multiple correct).
 - 2015 Paper 2: stoichiometric rate-of-change ratio in permanganate oxidation.
 - 2014 Paper 2: elementary-reaction order from an eightfold rate change.
 - 2013 Paper 1: overall order from first-order half-life and zero-order graph diagnostics.
 - 2010 Paper 1: zero-order identification from constant interval rates.
-- 2009 Paper 2: Arrhenius parameters and total alpha/beta emission count.
+- 2009 Paper 2: Arrhenius parameters are retained; the separate alpha/beta-emission count is excluded as nuclear physics.
 - 2007 Paper 2: overall order from concentration-change experiments.
 
-The two 2026 PYQs remain cross-checked against official paper PDFs; third-party transcriptions are explicitly labelled as such and are not described as verbatim official text. The source index lists additional candidates; this bank prioritises records with reconstructible stems, response type and independently checkable answers. Validation: 40 unique Quiz IDs, 20 PYQ labels, 20 practice questions, one QuizResults, zero disclosure wrappers; numerical questions use exact-response blanks and multiple-correct questions retain multiple keyed options.
+The two 2026 PYQs remain cross-checked against official paper PDFs; third-party transcriptions are explicitly labelled as such and are not described as verbatim official text. The source index lists additional candidates; this bank prioritises records with reconstructible stems, response type and independently checkable answers. Validation: 20 unique Quiz IDs, 2 official-paper-verified records, 15 third-party paper records, 3 original practice questions, one QuizResults, zero disclosure wrappers; numerical questions use exact-response blanks and multiple-correct questions retain multiple keyed options.
 
 - **2027 status checkpoint (15 December 2026):** The official NEET UG 2027 syllabus is not yet published/listed. The bank's 2026 Unit 8 scope remains provisional until NMC/NTA releases the 2027 syllabus.

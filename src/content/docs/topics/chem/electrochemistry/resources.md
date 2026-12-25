@@ -149,7 +149,7 @@ Current bank: **20 native Quiz items exactly**, comprising 20 eligible third-par
 
 ## JEE Advanced PYQ source and verification ledger
 
-**Bank status:** 38 native Quiz blocks: 20 paper-record PYQs (4 cross-checked against official JEE Advanced papers and 16 sourced from a chapter-wise third-party archive) plus 18 original advanced-level practice items. The four formerly collapsed PYQs (2025 Papers 1 and 2, 2022 Paper 1, 2018 Paper 2) are now native exact-response Quiz blocks. Eleven additional distinct PYQs have been added, preserving the original response type.
+**Bank status:** **20 native Quiz blocks exactly**: all 20 eligible paper-record questions (4 cross-checked against official JEE Advanced papers and 16 sourced from a chapter-wise third-party archive). The 18 lower-ranked original practice questions were removed because the exact quota was already reached in the paper-record tier. The four formerly collapsed PYQs (2025 Papers 1 and 2, 2022 Paper 1, 2018 Paper 2) are now native exact-response Quiz blocks. Eleven additional distinct PYQs have been added, preserving the original response type.
 
 ### Syllabus scope
 
