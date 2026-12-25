@@ -303,7 +303,7 @@ A fuel cell can operate continuously while fuel and oxygen are supplied; water i
 
 **Answer:** Resistance $R$ opposes current and is measured in ohms ($\Omega$). Conductance is $G=1/R$ and is measured in siemens (S). Conductivity $\kappa$ is the reciprocal of resistivity and is measured in S cm$^{-1}$ or S m$^{-1}$, depending on the unit system.
 
-### 14 - Distinguish between the effect of dilution on conductivity and
+### 14 - Distinguish between how dilution affects conductivity and molar conductivity
 
 **Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: concentration variation**
 
