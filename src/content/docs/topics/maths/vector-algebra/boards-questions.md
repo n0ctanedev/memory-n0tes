@@ -167,7 +167,7 @@ $
 \boxed{\overrightarrow{OM}=6\hat i-\hat j}.
 $
 
-### 10 - Find the vectors from the origin to the
+### 10 - Find the position vectors of the trisection points of a directed line segment
 
 <small>Elements · Exercise 12(a), Question 7</small>
 
@@ -203,7 +203,7 @@ $
 \boxed{-\hat i-2\hat j\quad\text{and}\quad2\hat i-7\hat j}.
 $
 
-### 11 - Find the vector from the origin to the
+### 11 - Find the position vector of a triangle's centroid
 
 <small>Elements · Exercise 12(a), Question 8</small>
 
