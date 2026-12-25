@@ -79,7 +79,7 @@ $
 
 The rate becomes four times as large.
 
-### 5 - Write the integrated rate equation and half-life expression for
+### 5 - Write the integrated rate equation and half-life expression for a zero-order reaction
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: zero-order integrated equation and half-life**
 
@@ -125,7 +125,7 @@ k&=\frac{[A]_0-[A]_t}{t}\\
 \end{aligned}
 $
 
-### 8 - Write the integrated rate equation and half-life expression for
+### 8 - Write the integrated rate equation and half-life expression for a first-order reaction
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: first-order integrated equation and half-life**
 
@@ -272,7 +272,7 @@ $
 1+2=3.
 $
 
-### 9 - Explain why the half-life of a first-order reaction does
+### 9 - Explain why a first-order reaction's half-life is independent of its initial concentration
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: first-order half-life**
 
