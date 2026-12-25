@@ -1,6 +1,6 @@
 ---
 title: "Human Reproduction — Boards Questions"
-description: "32 CHSE Odisha Human Reproduction probable questions in 2-, 3- and 5-mark written-response styles."
+description: "30 CHSE Odisha Human Reproduction probable questions in 2-, 3- and 5-mark written-response styles."
 sidebar:
   label: "Boards Questions"
   order: 6
@@ -8,7 +8,7 @@ sidebar:
 
 # Human Reproduction · Boards Questions
 
-**32 distinct questions · CHSE-pattern probable practice · worked answers**
+**30 distinct questions · CHSE-pattern probable practice · worked answers**
 
 The order intentionally interleaves 2-, 3- and 5-mark styles in a non-linear difficulty curve. Mark-style labels are revision guidance, not official allocations.
 
@@ -46,23 +46,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Leydig cells are interstitial cells located in the spaces between seminiferous tubules. They secrete androgens, mainly testosterone, which support male reproductive-organ function and spermatogenesis.
 
-### 4 - Pathway of sperm
-
-**Probable · CHSE Class XII Unit VI scope / NCERT Human Reproduction · sperm-transport sequence · 2-mark style (practice guidance; not official marks)**
-
-**Question:** Trace the route followed by sperm from its site of formation to the outside of the male body.
-
-**Answer:** Seminiferous tubules → rete testis → vasa efferentia → epididymis → vas deferens → ejaculatory duct → urethra → external urethral opening. Sperm are formed in seminiferous tubules, mature in the epididymis and are carried through the ducts during ejaculation.
-
-### 5 - Composition of semen
-
-**Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q4 (Semen composition); Group A MCQ Q3 (major semen secretion) · 2-mark style (practice guidance; not official marks)**
-
-**Question:** What is semen? Name the major components of seminal plasma.
-
-**Answer:** Semen consists of spermatozoa mixed with seminal plasma. Seminal plasma is formed by secretions of the seminal vesicles, prostate and bulbourethral glands. It contains fructose, calcium and enzymes; it nourishes sperm and provides a fluid medium for transport.
-
-### 6 - Structure of a sperm
+### 4 - Structure of a sperm
 
 **Probable · NCERT Class XII Biology · sperm structure and acrosome function; CHSE Unit VI scope · 2-mark style (practice guidance; not official marks)**
 
@@ -70,7 +54,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** A sperm has a head, neck, middle piece and tail. The head contains the haploid nucleus and an acrosome. The acrosome contains enzymes that help the sperm penetrate the egg coverings during fertilisation. The middle piece contains mitochondria for ATP supply; the tail enables movement.
 
-### 7 - Temperature of testes
+### 5 - Temperature of testes
 
 **Probable · CHSE Zoology Question Bank 2023 · Group A MCQ Q4 (Scrotal location of testes and spermatogenesis) · 2-mark style (practice guidance; not official marks)**
 
@@ -78,7 +62,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Sperm formation requires a temperature about 2–2.5 °C below normal internal body temperature. The scrotum keeps the testes at this lower temperature, which supports normal spermatogenesis.
 
-### 8 - Spermiogenesis and spermiation
+### 6 - Spermiogenesis and spermiation
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B differentiate Q1 (Spermatogenesis and spermiogenesis) · 2-mark style (practice guidance; not official marks)**
 
@@ -88,7 +72,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 - **Spermiogenesis:** differentiation of haploid spermatids into spermatozoa.
 - **Spermiation:** release of the formed spermatozoa from Sertoli cells into the lumen of seminiferous tubules.
 
-### 9 - Spermatogenesis
+### 7 - Spermatogenesis
 
 **Probable · CHSE Zoology Question Bank 2023 · Group C long-answer Q3 (Spermatogenesis topic family) · 2-mark style (practice guidance; not official marks)**
 
@@ -96,7 +80,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Spermatogenesis is the formation of haploid spermatozoa from diploid spermatogonia. It occurs in the seminiferous tubules of the testes and begins at puberty.
 
-### 10 - Hormonal control of spermatogenesis
+### 8 - Hormonal control of spermatogenesis
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q9 (Role of LH in male and female) · 2-mark style (practice guidance; not official marks)**
 
@@ -104,7 +88,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** GnRH from the hypothalamus stimulates the anterior pituitary to release LH and FSH. LH acts on Leydig cells and stimulates androgen secretion. FSH acts on Sertoli cells, which support developing germ cells and release factors required for spermatogenesis.
 
-### 11 - Oviduct pathway
+### 9 - Oviduct pathway
 
 **Probable · NCERT Class XII Biology · oviduct anatomy; CHSE Class XII Unit VI scope · 2-mark style (practice guidance; not official marks)**
 
@@ -112,7 +96,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Infundibulum → ampulla → isthmus. The fimbriae of the infundibulum help collect the ovulated secondary oocyte; the isthmus joins the uterus.
 
-### 12 - Layers of the uterus
+### 10 - Layers of the uterus
 
 **Probable · NCERT Class XII Biology · uterine-wall anatomy; CHSE Class XII Unit VI scope · 2-mark style (practice guidance; not official marks)**
 
@@ -123,7 +107,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 - **Myometrium:** thick middle layer of smooth muscle; produces strong contractions during childbirth.
 - **Endometrium:** inner glandular lining; undergoes cyclic changes and receives the implanted blastocyst.
 
-### 13 - Beginning of oogenesis
+### 11 - Beginning of oogenesis
 
 **Probable · CHSE Zoology Question Bank 2023 · Group C long-answer Q4 (Oogenesis topic family); NCERT meiotic arrest · 2-mark style (practice guidance; not official marks)**
 
@@ -131,7 +115,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Oogenesis begins during foetal development. Primary oocytes enter meiosis I and remain arrested in prophase I within ovarian follicles until they resume development after puberty.
 
-### 14 - Completion of meiosis in the secondary oocyte
+### 12 - Completion of meiosis in the secondary oocyte
 
 **Probable · NCERT Class XII Biology · secondary-oocyte meiotic completion; CHSE Class XII Unit VI scope · 2-mark style (practice guidance; not official marks)**
 
@@ -139,7 +123,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** The secondary oocyte is released while arrested at metaphase II. Meiosis II is completed only after sperm entry, producing the ovum and a second polar body.
 
-### 15 - Follicular development
+### 13 - Follicular development
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q6 (Follicular atresia) and Q13 (Graafian follicle); NCERT follicular sequence · 2-mark style (practice guidance; not official marks)**
 
@@ -147,7 +131,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Primordial follicle → primary follicle → secondary follicle → tertiary follicle → mature Graafian follicle. After ovulation, the ruptured follicle is transformed into the corpus luteum.
 
-### 16 - Menstrual cycle phases
+### 14 - Menstrual cycle phases
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q11 (Luteal phase); NCERT full menstrual-cycle sequence · 2-mark style (practice guidance; not official marks)**
 
@@ -155,7 +139,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Menstrual phase, follicular (proliferative) phase, ovulatory phase and luteal (secretory) phase. The follicular and luteal labels describe ovarian events; proliferative and secretory describe corresponding uterine changes.
 
-### 17 - LH surge
+### 15 - LH surge
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q8 (LH surge) · 2-mark style (practice guidance; not official marks)**
 
@@ -163,7 +147,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** A sharp mid-cycle rise in LH triggers rupture of the mature Graafian follicle and release of the secondary oocyte (ovulation). The remaining follicular tissue develops into the corpus luteum.
 
-### 18 - Corpus luteum
+### 16 - Corpus luteum
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q5 (Corpus luteum); Group A MCQs Q1 and Q5 · 2-mark style (practice guidance; not official marks)**
 
@@ -171,7 +155,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** The corpus luteum is the temporary endocrine structure formed from the ruptured Graafian follicle after ovulation. It secretes mainly progesterone, which maintains the uterine endometrium during the luteal phase and early pregnancy.
 
-### 19 - Site of fertilisation
+### 17 - Site of fertilisation
 
 **Probable · CHSE Zoology Question Bank 2023 · Group C long-answer Q5 (Fertilisation topic family); NCERT ampullary-isthmic site · 2-mark style (practice guidance; not official marks)**
 
@@ -179,7 +163,7 @@ These are not claimed as annual CHSE PYQs. The questions are independently worde
 
 **Answer:** Fertilisation usually occurs at the ampullary–isthmic junction of the fallopian tube, provided the secondary oocyte and sperm reach this region at the appropriate time.
 
-### 20 - Implantation
+### 18 - Implantation
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-answer Q16 (Implantation) · 2-mark style (practice guidance; not official marks)**
 

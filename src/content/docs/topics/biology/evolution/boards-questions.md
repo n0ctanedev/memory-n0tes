@@ -1,6 +1,6 @@
 ---
 title: "Evolution — Boards Questions"
-description: "35 Evolution written-response practice questions with fully worked CHSE-style answers."
+description: "30 Evolution written-response practice questions with fully worked CHSE-style answers."
 topic: biology
 sidebar:
   label: "Boards Questions"
@@ -9,7 +9,7 @@ sidebar:
 
 # Evolution · Boards Questions
 
-**35 distinct written-response questions · source-grounded CHSE practice · worked answers**
+**30 distinct written-response questions · source-grounded CHSE practice · worked answers**
 
 Practice mark styles are guidance, not official CHSE allocations. No question below is claimed to be an annual CHSE examination PYQ. The questions are independently worded from the CHSE Zoology Question Bank 2023 topic families and NCERT Class XII Biology.
 
@@ -111,37 +111,7 @@ Modern chemical evolution is a separate hypothesis concerning the very early Ear
 
 “Living fossil” is an informal descriptive term; it does not mean that the modern organism has remained genetically unchanged.
 
-### 3 - Homologous and analogous organs
-
-**Probable · CHSE Zoology Question Bank 2023 · Group B differentiate topic: Homologous and analogous organs · 3-mark style**
-
-**Question:** Differentiate between homologous and analogous organs, giving one example of each.
-
-**Answer:**
-
-| Homologous organs | Analogous organs |
-|---|---|
-| Similar basic structure and evolutionary origin. | Different basic structure and evolutionary origin. |
-| Functions may be different. | Functions are similar. |
-| Indicate common ancestry and divergent evolution. | Illustrate convergent evolution. |
-| Example: forelimbs of human and whale. | Example: wings of bird and insect. |
-
-The comparison is based on underlying origin and structure, not simply on whether two organs perform the same function.
-
-### 4 - Convergent and divergent evolution
-
-**Probable · CHSE Zoology Question Bank 2023 · Group B differentiate topic: Convergent and divergent evolution · 3-mark style**
-
-**Question:** Explain the difference between convergent and divergent evolution with examples.
-
-**Answer:**
-
-- **Divergent evolution:** related organisms from a common ancestral group become different as they adapt to different environments or functions. Homologous forelimbs of mammals are an example.
-- **Convergent evolution:** unrelated or distantly related organisms independently develop similar adaptations under similar environmental or functional pressures. The wings of birds and insects are an example.
-
-Thus, divergence produces different forms from a common structural origin, whereas convergence produces similar functional features from different origins.
-
-### 5 - Embryological evidence
+### 3 - Embryological evidence
 
 **Probable · CHSE Zoology Question Bank 2023 · Group C long-answer topic: Evidence from embryology · 3-mark style**
 
@@ -149,7 +119,7 @@ Thus, divergence produces different forms from a common structural origin, where
 
 **Answer:** Early embryos of related vertebrates show shared developmental patterns and structures. These similarities can reflect inherited developmental programmes and support common ancestry when considered with other evidence. However, embryos do not pass through the adult stages of their ancestors. Haeckel's strong claim that ontogeny literally repeats phylogeny is not accepted as a universal biological law.
 
-### 6 - Molecular evidence
+### 4 - Molecular evidence
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -163,7 +133,7 @@ Thus, divergence produces different forms from a common structural origin, where
 
 Molecular evidence complements the fossil, anatomical and embryological records. Sequence differences must be interpreted with attention to gene history and different evolutionary rates.
 
-### 7 - Criticisms and limitations of Darwin's original theory
+### 5 - Criticisms and limitations of Darwin's original theory
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-note topic: Criticisms of Darwinism · 3-mark style**
 
@@ -177,7 +147,7 @@ Molecular evidence complements the fossil, anatomical and embryological records.
 
 The modern synthetic theory combines natural selection with Mendelian inheritance, mutation, recombination and population genetics.
 
-### 8 - Natural selection and genetic drift
+### 6 - Natural selection and genetic drift
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B differentiate topic: Natural selection and genetic drift · 3-mark style**
 
@@ -194,7 +164,7 @@ The modern synthetic theory combines natural selection with Mendelian inheritanc
 
 Both mechanisms can change allele frequencies and therefore cause evolution.
 
-### 9 - Industrial melanism
+### 7 - Industrial melanism
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -202,7 +172,7 @@ Both mechanisms can change allele frequencies and therefore cause evolution.
 
 **Answer:** Before heavy industrial pollution in parts of Britain, lighter peppered moths were less visible on lichen-covered tree trunks and were less likely to be eaten by birds. Soot-darkened surfaces changed the background, making darker moths less conspicuous in many polluted areas. Darker moths then tended to survive and reproduce more successfully, so their frequency increased. As pollution declined and lichens returned, the relative advantage could change. The example shows selection acting on existing heritable variation; moths did not deliberately change colour.
 
-### 10 - Mutation and recombination
+### 8 - Mutation and recombination
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-note topic: Mutation / CHSE Unit VII scope · 3-mark style**
 
@@ -214,23 +184,7 @@ Both mechanisms can change allele frequencies and therefore cause evolution.
 - **Recombination** reshuffles existing alleles into new combinations, mainly through crossing over, independent assortment and random fertilisation in sexually reproducing organisms.
 - Mutation can create a new allele; recombination generally creates new combinations of alleles already present. Both contribute to genetic variation on which evolutionary mechanisms can act.
 
-### 11 - Founder effect
-
-**Probable · CHSE Zoology Question Bank 2023 · Group B short-note topic: Founder effect · 3-mark style**
-
-**Question:** Explain the founder effect and relate it to genetic drift.
-
-**Answer:** The founder effect occurs when a small number of individuals become separated from a larger population and establish a new population. The founders carry only a sample of the original gene pool, so allele frequencies in the new population may differ by chance. This is a form of genetic drift and can reduce genetic variation in the new population.
-
-### 12 - Bottleneck effect
-
-**Probable · CHSE Zoology Question Bank 2023 · Group B short-note topic: Bottleneck effect · 3-mark style**
-
-**Question:** What is the bottleneck effect? How can it affect genetic variation?
-
-**Answer:** The bottleneck effect occurs when a population is drastically reduced in size by a chance event such as a natural disaster. The few surviving individuals carry only part of the original genetic variation. When the population later increases in size, some alleles may remain lost and the new population may have reduced genetic diversity. It is a form of genetic drift.
-
-### 13 - Founder effect and bottleneck effect
+### 9 - Founder effect and bottleneck effect
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -246,7 +200,7 @@ Both mechanisms can change allele frequencies and therefore cause evolution.
 
 Both are forms of genetic drift and may reduce genetic variation.
 
-### 14 - Hardy–Weinberg numerical application
+### 10 - Hardy–Weinberg numerical application
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -270,7 +224,7 @@ Using the Hardy–Weinberg equation:
 
 Therefore, the expected frequencies are $0.49$, $0.42$ and $0.09$ respectively.
 
-### 15 - Adaptive radiation
+### 11 - Adaptive radiation
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-note topic: Adaptive radiation · 3-mark style**
 
@@ -278,15 +232,7 @@ Therefore, the expected frequencies are $0.49$, $0.42$ and $0.09$ respectively.
 
 **Answer:** Adaptive radiation is the diversification of one ancestral lineage into several species adapted to different ecological niches, usually within a geographical region. Darwin's finches on the Galápagos Islands are a classic example. Their descendants evolved different beak forms associated with different food sources and feeding habits. This illustrates diversification from a common ancestral lineage.
 
-### 16 - Australian marsupials
-
-**Probable · CHSE Zoology Question Bank 2023 · Group B short-note topic: Adaptive radiation · 3-mark style**
-
-**Question:** How do Australian marsupials illustrate adaptive radiation?
-
-**Answer:** Australian marsupials diversified into several ecological forms adapted to different ways of life and food resources. Examples include the marsupial mole, Tasmanian wolf, numbat, spotted cuscus and flying phalanger. Their range of forms illustrates diversification from an ancestral marsupial lineage into different ecological niches.
-
-### 17 - Adaptive radiation and convergent evolution
+### 12 - Adaptive radiation and convergent evolution
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -298,7 +244,7 @@ Therefore, the expected frequencies are $0.49$, $0.42$ and $0.09$ respectively.
 - **Convergent evolution** is the independent evolution of similar features in unrelated or distantly related lineages facing similar ecological pressures.
 - Some Australian marsupials and placental mammals evolved similar ecological forms independently. Their similarity is an example of convergence; the diversification within the marsupial or placental lineage is adaptive radiation.
 
-### 18 - Homo habilis and Homo erectus
+### 13 - Homo habilis and Homo erectus
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -314,7 +260,7 @@ Therefore, the expected frequencies are $0.49$, $0.42$ and $0.09$ respectively.
 
 These values are textbook approximations for fossil comparisons, not exact boundaries for every fossil specimen.
 
-### 19 - Neanderthals
+### 14 - Neanderthals
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -322,7 +268,7 @@ These values are textbook approximations for fossil comparisons, not exact bound
 
 **Answer:** Neanderthals are described as robust humans with a large brain capacity of about 1,400 cc in the textbook account. They used tools, wore animal hides to protect themselves from cold and buried their dead. These features indicate complex behaviour and adaptation to their environments. The brain-capacity figure is an approximate textbook comparison, not a complete measure of intelligence.
 
-### 20 - Biological and cultural evolution of modern humans
+### 15 - Biological and cultural evolution of modern humans
 
 **Probable · CHSE Class XII Unit VII scope · NCERT Class XII Biology · 3-mark style**
 
@@ -330,7 +276,7 @@ These values are textbook approximations for fossil comparisons, not exact bound
 
 **Answer:** Fossil and molecular evidence supports an African origin for modern *Homo sapiens*, followed by dispersal to other continents. Human evolution involved branching populations and migrations rather than a single population moving through a fixed, simple ladder. Cultural developments such as tools, art and agriculture occurred at different times in different regions; they should not be confused with the origin of the species itself.
 
-### 21 - Atavism and vestigial organs
+### 16 - Atavism and vestigial organs
 
 **Probable · CHSE Zoology Question Bank 2023 · Group B short-note topics: Vestigial organs and atavism · 3-mark style**
 
