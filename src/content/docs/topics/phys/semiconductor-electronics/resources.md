@@ -90,5 +90,5 @@ The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi M
 
 | Bank | Exact count | Retained selection |
 |---|---:|---|
-| JEE Advanced historical/enrichment page | 20 | 18 third-party historical IIT-JEE paper records and 2 Studyadda published-practice questions; zero original practice fillers. |
+| JEE Advanced historical/enrichment page | 20 | 18 third-party historical IIT-JEE paper records, 1 third-party MP PET 1993 paper record and 1 Studyadda published-practice question; zero original practice fillers. |
 
