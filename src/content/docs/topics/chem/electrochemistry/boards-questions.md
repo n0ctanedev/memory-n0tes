@@ -67,7 +67,7 @@ $
 \end{aligned}
 $
 
-### 4 - A solution has conductivity $0.012\ \mathrm{S\,cm^{-1}}$ and concentration $0.10\
+### 4 - Calculate molar conductivity from conductivity 0.012 S cm⁻¹ and concentration 0.10 mol L⁻¹
 
 **Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: molar conductivity**
 
