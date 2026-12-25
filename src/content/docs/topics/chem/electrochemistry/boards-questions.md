@@ -38,7 +38,7 @@ $
 \ce{Zn(s) + Cu^{2+}(aq) -> Zn^{2+}(aq) + Cu(s)}.
 $
 
-### 2 - A cell reaction transfers 2 electrons and has $E^\circ_{\mathrm{cell}}=1.10\
+### 2 - Calculate standard Gibbs energy for a two-electron cell with 1.10 V EMF
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit II, 1-mark Q11: $\Delta G=-nFE_{\mathrm{cell}}$**
 
