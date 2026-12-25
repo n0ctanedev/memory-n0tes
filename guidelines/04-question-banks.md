@@ -62,7 +62,7 @@ Every existing and newly generated Boards Questions page MUST use mark-wise sect
 - Do not use native `<Quiz>` or `<QuizResults>` in Boards Questions. Native Quiz IDs, choice syntax and post-submission content rules do not apply to these written-response pages.
 - Do not use `<details>`, `<summary>`, accordions, disclosure widgets or legacy question wrappers. Keep the question and worked answer visible in the normal page flow.
 - Keep the page direct and uncluttered. Keep any source/search methodology in `resources.md`, not as a long preamble. Use compact provenance labels where relevant, such as **CHSE PYQ · 2025**, **Probable**, **Practice · 2 marks** or **Practice · 5 marks**. Do not repeat publisher branding as the question heading.
-- All question headings on every `boards-questions.md` or `boards-questions.mdx` page MUST pass `scripts/check-board-question-format.mjs`. This validator is wired into `npm run check`; a Board-bank page that fails it is not ready for PR.
+- Every H3 on a Boards Questions page MUST be an actual numbered question heading in the exact `### <number> - <concise question summary>` form; no topic headings, unnumbered H3s or thematic H3 dividers are allowed. Use bold paragraph labels for topic grouping. All question headings on every `boards-questions.md` or `boards-questions.mdx` page MUST pass `scripts/check-board-question-format.mjs`. This validator is wired into `npm run check`; a Board-bank page that fails it is not ready for PR.
 
 ### Coverage and question quality
 
