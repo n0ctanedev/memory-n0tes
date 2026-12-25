@@ -50,9 +50,10 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 ### General MCQ — 18 / 25 target
 
-- Eighteen progressive concept questions in native Starlight Quiz blocks. Direct workbook MCQ source locators represented include Chapter Five A-I Q9 (magnetic-moment unit), Q10 (moment dimensions), Q12 (bar-magnet moment), Q13 (Curie point), Q14 (permeability unit), Q16 (diamagnet motion), Q17 (semicircular bending), Q21 (coil moment) and Q22 (field-line properties). The official CHSE question-bank P5 set supplies the diamagnetic repulsion/susceptibility, paramagnetic permeability, demagnetisation and temperature-response concepts. NCERT Chapter 5 is used for cross-checking.
-- The items are concept-preserving practice rephrasings, not dated annual examination PYQs. No item is represented as an authenticated past-paper stem. The answer and explanation are included after every quiz item.
-- **Shortfall: 7.** No easy count-fillers have been added.
+- **Official CHSE Odisha Physics Question Bank: 5** verbatim-source items, P5 MCQ 51–55 (diamagnetic repulsion, paramagnetic permeability, demagnetisation, diamagnetic susceptibility and Curie's law). The official answer key is checked against the PDF.
+- **Published practice: 5** NCERT Exemplar Chapter 5 Q5.4 and Q5.6–Q5.9. These preserve the original single-/multiple-correct response types and are labelled separately from CHSE question-bank items.
+- **Original practice: 15** independently authored items. Four lower-value originals that duplicated the official question-bank coverage were removed; the remaining original items are clearly labelled and fully explained. One additional Curie-law calculation is placed after the published source tiers.
+- **Final allocation: 25 exactly (5 official question-bank + 5 published Exemplar + 15 original practice).** No annual CHSE PYQ claim is made.
 
 ### JEE Main — 12 / 20 target
 
