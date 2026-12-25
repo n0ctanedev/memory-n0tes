@@ -154,8 +154,8 @@ The mind-map is a quick-revision aid rather than an exhaustive course. The NEET 
 | NEET extension section | None needed; no Evolution-only NEET additions were identified by the syllabus map. |
 | JEE Biology page | Not created; not applicable. |
 | General MCQ | 25 original native Quiz questions with keyed answers, explanations and one QuizResults. |
-| Boards Questions | 35 written-response questions with worked answers; 2/3/5-mark styles; no MCQ or Quiz block. |
-| NEET | 26 native Quiz questions; one provenance tier; one QuizResults; all paper records explicitly secondary. |
+| Boards Questions | 30 written-response questions exactly, with worked answers and 2/3/5-mark sections; no MCQ or Quiz block. |
+| NEET | 20 native Quiz questions exactly; one third-party paper-record tier; one QuizResults; all paper records explicitly secondary. |
 | Diagrams & Processes | Two sourced, attributed scientific figures plus original process maps. |
 | Formula / Rule Sheet | Not created; the chapter's only compact quantitative reference is the Hardy–Weinberg relationship, already included in Notes. |
 | Resources | Source map, question locator table, visual provenance and revision-video audit included. |

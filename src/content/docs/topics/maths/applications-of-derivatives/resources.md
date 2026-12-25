@@ -25,7 +25,7 @@ The Board probable set is written as practice, not as a prediction. Its items ar
 
 ## JEE Main — 20 selected paper questions (24 candidates audited)
 
-The bank contains **24 distinct source-located questions**, represented by 24 native Quiz blocks. Direct Applications of Derivatives items and relevant cross-topic derivative/optimisation problems are identified in their labels. Official-paper-verified questions are listed before third-party scans and paper records. There are no publisher-sample or original-practice quota fillers.
+The bank contains **20 selected native Quiz questions exactly**: **16 official-paper-verified records** followed by **4 third-party paper records**. Direct Applications of Derivatives items and relevant cross-topic derivative/optimisation problems are identified in their labels. The table below preserves the 24-candidate discovery audit; only the 20 selected stems appear in the JEE Main question page. No publisher-sample or original-practice filler is used.
 
 | Paper identity | Skill / source record |
 |---|---|
@@ -53,13 +53,15 @@ The bank contains **24 distinct source-located questions**, represented by 24 na
 | 2022 · 26 Jul · Shift 1 · Maths Q9 · third-party record | [LumiPrep question and NTA final-key locator](https://www.lumiprep.com/past-papers/jee-main/2022/jul-26-shift-1/q9) — maximum at a piecewise-function junction. |
 | [2023 · 13 Apr · Shift 1 · Maths Q10](https://www.lumiprep.com/past-papers/jee-main/2023/apr-13-shift-1/q10) | Trigonometric maximum on a closed interval; official paper text and NTA final-key answer option 2. |
 
+Four lower-ranked candidates were not selected after the exact quota was filled: JEE Main 2023 · 10 April · Shift 2 · Maths Q9; 12 April · Shift 1 · Maths Q9; JEE Main 2022 · 25 July · Shift 1 · Maths Q7; and 26 July · Shift 1 · Maths Q9. These are retained here only as unselected research records; they are not Quiz questions in the bank.
+
 Question-level verification status is stated in each bank item. Third-party paper scans/records remain explicitly labelled and are not upgraded to official-paper-verified status merely because they report an NTA answer key.
 
 Cross-topic items are explicitly identified as such; they are not falsely represented as official NTA chapter classifications. Current syllabus boundaries: [official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
 
 ## JEE Advanced — 20 selected stems (23 candidates audited)
 
-The Advanced bank contains **23 distinct paper stems: 22 verified PYQs and one clearly labelled Adapted PYQ** (2017 Paper 1 Q52). Shared-stem subparts count once. No publisher-sample or original-practice quota fillers are used.
+The Advanced bank contains **20 selected paper stems exactly: 19 verified PYQs and one clearly labelled Adapted PYQ** (2017 Paper 1 Q52). Shared-stem subparts count once. The 23-stem research audit includes three additional candidates not selected for the exact quota; they are listed below as research-only exclusions. No publisher-sample or original-practice quota fillers are used.
 
 | Paper | Question identities and source |
 |---|---|
@@ -78,6 +80,8 @@ The Advanced bank contains **23 distinct paper stems: 22 verified PYQs and one c
 | [2017 Paper 1 archive](https://jeeadv.ac.in/archive.html) | Q52 retained only as **Adapted PYQ**, not verbatim. |
 | [2014 Paper 1](https://jeeadv.ac.in/past_qps/2014_1.pdf) | Q41 accumulated-integral function, continuity/differentiability (A, C); Q47 integral-defined monotonicity and reciprocal symmetry (A, C, D). Both are verified against the [Paper 1 solution scan](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2014/papers/JEE-Advanced-2014-Solution-Paper-1-Code-8.pdf#page=37). |
 | [2012 Paper 2](https://jeeadv.ac.in/past_qps/2012_2.pdf) | Q54 integral-defined function: derivative sign, local extrema and existence of a zero of $f''$ (A–D). |
+
+The 2014 Paper 1 Q41 and Q47 records and the 2012 Paper 2 Q54 record were audited but not selected after the 20-question quota was reached. They remain research notes only and do not appear in the JEE Advanced question page.
 
 The official [JEE Advanced archive](https://jeeadv.ac.in/archive.html) contains the original papers. The 2027 syllabus page was still marked “Coming soon” when checked; use the [2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) provisionally.
 
@@ -112,6 +116,6 @@ Student-facing labels stay compact (year/paper/shift, **Probable**, **Adapted PY
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
-| JEE Main | 20 | 5 verified cross-topic PYQs, 7 verified PYQs, 4 official-paper-verified PYQs, 1 additional PYQ, 2 third-party paper scans and 1 third-party paper record. |
-| JEE Advanced | 20 | 19 verified PYQs and 1 transparently adapted PYQ. |
+| JEE Main | 20 | 16 official-paper-verified PYQs and 4 third-party paper records (2 scans and 2 secondary archive records). |
+| JEE Advanced | 20 | 19 verified PYQs and 1 transparently adapted PYQ. Three lower-ranked candidates are excluded and retained only in the research ledger. |
 
