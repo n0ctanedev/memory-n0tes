@@ -20,7 +20,7 @@ sidebar:
 
 ## 2 Marks
 
-### 1 - Integrate $\int 2\,dx$
+### 1 - Find $\int 2\,dx$
 
 Integrate $\int 2\,dx$.
 
@@ -56,7 +56,7 @@ Integrate $\int\frac{4}{x}\,dx$.
 
 $\boxed{4\ln|x|+C}$.
 
-### 5 - Integrate $\int(x+3)(2-x)\,dx$
+### 5 - Find $\int(x+3)(2-x)\,dx$
 
 Integrate $\int(x+3)(2-x)\,dx$.
 
@@ -68,7 +68,7 @@ $\int(x+3)(2-x)\,dx=-\frac{x^3}{3}-\frac{x^2}{2}+6x+C$.
 
 $\boxed{-\frac{x^3}{3}-\frac{x^2}{2}+6x+C}$.
 
-### 6 - Integrate $\int\frac{dx}{\cos^2x}$
+### 6 - Find $\int\frac{dx}{\cos^2x}$
 
 Integrate $\int\frac{dx}{\cos^2x}$.
 
@@ -76,7 +76,7 @@ Integrate $\int\frac{dx}{\cos^2x}$.
 
 $\int\sec^2x\,dx=\boxed{\tan x+C}$.
 
-### 7 - Integrate $\int(e^x+2)\,dx$
+### 7 - Find $\int(e^x+2)\,dx$
 
 Integrate $\int(e^x+2)\,dx$.
 
@@ -86,7 +86,7 @@ $\int(e^x+2)\,dx=e^x+2x+C$.
 
 $\boxed{e^x+2x+C}$.
 
-### 8 - Integrate $\int\sin 3x\,dx$
+### 8 - Find $\int\sin 3x\,dx$
 
 Integrate $\int\sin 3x\,dx$.
 
@@ -96,7 +96,7 @@ Put $u=3x$, so $du=3\,dx$.
 
 $\int\sin 3x\,dx=\frac{1}{3}\int\sin u\,du=\boxed{-\frac{1}{3}\cos 3x+C}$.
 
-### 9 - Integrate $\int x^2\cos x^3\,dx$
+### 9 - Find $\int x^2\cos x^3\,dx$
 
 Integrate $\int x^2\cos x^3\,dx$.
 
@@ -106,7 +106,7 @@ Put $u=x^3$, so $du=3x^2\,dx$.
 
 $\int x^2\cos x^3\,dx=\frac{1}{3}\int\cos u\,du=\boxed{\frac{1}{3}\sin x^3+C}$.
 
-### 10 - Integrate $\int\sin x\cos x\,dx$
+### 10 - Find $\int\sin x\cos x\,dx$
 
 Integrate $\int\sin x\cos x\,dx$.
 
@@ -116,7 +116,7 @@ Put $u=\sin x$, so $du=\cos x\,dx$.
 
 $\int\sin x\cos x\,dx=\int u\,du=\boxed{\frac{1}{2}\sin^2x+C}$.
 
-### 11 - Integrate $\int\frac{\cosec^2x}{1+\cot x}\,dx$
+### 11 - Find $\int\frac{\cosec^2x}{1+\cot x}\,dx$
 
 Integrate $\int\frac{\cosec^2x}{1+\cot x}\,dx$.
 
@@ -126,7 +126,7 @@ Put $u=1+\cot x$, so $du=-\cosec^2x\,dx$.
 
 $\int\frac{\cosec^2x}{1+\cot x}\,dx=-\int\frac{du}{u}=\boxed{-\ln|1+\cot x|+C}$.
 
-### 12 - Integrate $\int\frac{dx}{\sqrt{11-4x^2}}$
+### 12 - Find $\int\frac{dx}{\sqrt{11-4x^2}}$
 
 Integrate $\int\frac{dx}{\sqrt{11-4x^2}}$.
 
@@ -136,7 +136,7 @@ Put $u=\frac{2x}{\sqrt{11}}$. Then $dx=\frac{\sqrt{11}}{2}\,du$ and $\sqrt{11-4x
 
 $\int\frac{dx}{\sqrt{11-4x^2}}=\frac{1}{2}\int\frac{du}{\sqrt{1-u^2}}=\boxed{\frac{1}{2}\sin^{-1}\left(\frac{2x}{\sqrt{11}}\right)+C}$.
 
-### 13 - Integrate $\int\frac{x+3}{\sqrt{9-x^2}}\,dx$
+### 13 - Find $\int\frac{x+3}{\sqrt{9-x^2}}\,dx$
 
 Integrate $\int\frac{x+3}{\sqrt{9-x^2}}\,dx$.
 
@@ -150,7 +150,7 @@ The first integral is $-\sqrt{9-x^2}$ and the second is $3\sin^{-1}(x/3)$.
 
 $\boxed{-\sqrt{9-x^2}+3\sin^{-1}\left(\frac{x}{3}\right)+C}$.
 
-### 14 - Integrate $\int\frac{dx}{\sqrt{5-x^2-4x}}$; use x+2=z
+### 14 - Find $\int\frac{dx}{\sqrt{5-x^2-4x}}$; use x+2=z
 
 Integrate $\int\frac{dx}{\sqrt{5-x^2-4x}}$; use $x+2=z$.
 
@@ -160,7 +160,7 @@ Complete the square: $5-x^2-4x=9-(x+2)^2$.
 
 $\int\frac{dx}{\sqrt{9-(x+2)^2}}=\boxed{\sin^{-1}\left(\frac{x+2}{3}\right)+C}$.
 
-### 15 - Integrate $\int\frac{dx}{x^2+6x+13}$; use x+3=z
+### 15 - Find $\int\frac{dx}{x^2+6x+13}$; use x+3=z
 
 Integrate $\int\frac{dx}{x^2+6x+13}$; use $x+3=z$.
 
@@ -170,7 +170,7 @@ Complete the square: $x^2+6x+13=(x+3)^2+4$.
 
 $\int\frac{dx}{(x+3)^2+4}=\boxed{\frac{1}{2}\tan^{-1}\left(\frac{x+3}{2}\right)+C}$.
 
-### 16 - Integrate $\int\frac{x+5}{x^2+6x+13}\,dx$
+### 16 - Find $\int\frac{x+5}{x^2+6x+13}\,dx$
 
 Integrate $\int\frac{x+5}{x^2+6x+13}\,dx$.
 
@@ -182,7 +182,7 @@ $\int\frac{x+5}{x^2+6x+13}\,dx=\frac{1}{2}\ln(x^2+6x+13)+\tan^{-1}\left(\frac{x+
 
 $\boxed{\frac{1}{2}\ln(x^2+6x+13)+\tan^{-1}\left(\frac{x+3}{2}\right)+C}$.
 
-### 17 - Integrate $\int(1+x)e^x\,dx$
+### 17 - Find $\int(1+x)e^x\,dx$
 
 Integrate $\int(1+x)e^x\,dx$.
 
@@ -194,7 +194,7 @@ $\int(1+x)e^x\,dx=(1+x)e^x-\int e^x\,dx=xe^x+C$.
 
 $\boxed{xe^x+C}$.
 
-### 18 - Integrate $\int x\sin x\,dx$
+### 18 - Find $\int x\sin x\,dx$
 
 Integrate $\int x\sin x\,dx$.
 
@@ -206,7 +206,7 @@ $\int x\sin x\,dx=-x\cos x+\int\cos x\,dx$.
 
 $\boxed{-x\cos x+\sin x+C}$.
 
-### 19 - Integrate $\int x^2\cos x\,dx$
+### 19 - Find $\int x^2\cos x\,dx$
 
 Integrate $\int x^2\cos x\,dx$.
 
@@ -220,7 +220,7 @@ Using Q20's integration-by-parts result (or repeating the same steps),
 
 $\boxed{x^2\sin x+2x\cos x-2\sin x+C}$.
 
-### 20 - Integrate $\int\frac{4x-9}{x^2-5x+6}\,dx$
+### 20 - Find $\int\frac{4x-9}{x^2-5x+6}\,dx$
 
 Integrate $\int\frac{4x-9}{x^2-5x+6}\,dx$.
 
@@ -232,7 +232,7 @@ $\frac{4x-9}{(x-2)(x-3)}=\frac{1}{x-2}+\frac{3}{x-3}$.
 
 $\boxed{\ln|x-2|+3\ln|x-3|+C}$.
 
-### 21 - Integrate $\int\frac{3x}{(x-4)(x+2)}\,dx$
+### 21 - Find $\int\frac{3x}{(x-4)(x+2)}\,dx$
 
 Integrate $\int\frac{3x}{(x-4)(x+2)}\,dx$.
 
@@ -244,7 +244,7 @@ $\frac{3x}{(x-4)(x+2)}=\frac{2}{x-4}+\frac{1}{x+2}$.
 
 $\boxed{2\ln|x-4|+\ln|x+2|+C}$.
 
-### 22 - Integrate $\int\frac{dx}{x^2-5}$
+### 22 - Find $\int\frac{dx}{x^2-5}$
 
 Integrate $\int\frac{dx}{x^2-5}$.
 
@@ -254,7 +254,7 @@ Use the standard form $\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+
 
 $\boxed{\frac{1}{2\sqrt{5}}\ln\left|\frac{x-\sqrt{5}}{x+\sqrt{5}}\right|+C}$.
 
-### 23 - Integrate $\int\frac{dx}{2x^2+8x+7}$
+### 23 - Find $\int\frac{dx}{2x^2+8x+7}$
 
 Integrate $\int\frac{dx}{2x^2+8x+7}$.
 
@@ -304,7 +304,7 @@ $\int_0^1\frac{dx}{3x+2}=\left[\frac{1}{3}\ln|3x+2|\right]_0^1=\boxed{\frac{1}{3
 
 ## 3 Marks
 
-### 1 - Integrate $\int\left(\frac{5}{\sqrt{1-x^2}}+\frac{7}{1+x^2}\right)\,dx$
+### 1 - Find $\int\left(\frac{5}{\sqrt{1-x^2}}+\frac{7}{1+x^2}\right)\,dx$
 
 Integrate $\int\left(\frac{5}{\sqrt{1-x^2}}+\frac{7}{1+x^2}\right)\,dx$.
 
@@ -316,7 +316,7 @@ $\boxed{5\sin^{-1}x+7\tan^{-1}x+C}$.
 
 *Standard worked practice — approximately 3-mark style.*
 
-### 2 - Integrate $\int\frac{dx}{3-x^2}$
+### 2 - Find $\int\frac{dx}{3-x^2}$
 
 Integrate $\int\frac{dx}{3-x^2}$.
 
@@ -330,7 +330,7 @@ $\boxed{\frac{1}{2\sqrt{3}}\ln\left|\frac{\sqrt{3}+x}{\sqrt{3}-x}\right|+C}$.
 
 ## 5 Marks
 
-### 1 - Integrate $\int\frac{2x+11}{\sqrt{x^2+10x+29}}\,dx$; use x+5=z
+### 1 - Find $\int\frac{2x+11}{\sqrt{x^2+10x+29}}\,dx$; use x+5=z
 
 Integrate $\int\frac{2x+11}{\sqrt{x^2+10x+29}}\,dx$; use $x+5=z$.
 
