@@ -96,22 +96,21 @@ The NCERT Wallah mind-map is a revision aid, not a substitute for the chapter no
 
 ### Boards Questions coverage and mark-style map
 
-The 32 original question stems and worked answers are unchanged. Their display order and Q01–Q32 labels now follow a non-linear easy-to-hard progression; the new Q numbers are display positions, not official paper question numbers.
+The current Boards Questions page contains **30 selected questions exactly**: 18 two-mark, 4 three-mark and 8 five-mark styles. Two lower-ranked candidates from the earlier 32-item draft were removed: the sperm-transport pathway prompt and the composition-of-semen prompt. Current page headings restart their numbering in each mark section. The Q01–Q32 identifiers in the source-family table below belong to the earlier research-candidate map; they are not the current page's displayed question numbers or published count.
 
 - **Q01–Q08:** puberty, Sertoli/Leydig cells, sperm route and structure, male reproductive system — foundations with an early long-answer challenge.
 - **Q09–Q16:** gametogenesis, testicular temperature, spermiogenesis/spermiation, hormonal control, oviduct and female reproductive system — mixed recall, comparison and extended explanation.
 - **Q17–Q24:** uterine layers, oogenesis, follicular development, ovarian phases, menstrual cycle and LH surge — mixed short, medium and long responses.
 - **Q25–Q32:** corpus luteum, sperm/ovum, fertilisation, implantation, blastocyst, placenta, parturition and lactation — final mixed set ending in extended developmental/endocrine synthesis.
-- **2-mark style:** Q01, Q02, Q04, Q05, Q07, Q08, Q10, Q11, Q12, Q14, Q15, Q17, Q18, Q20, Q21, Q23, Q24, Q25, Q27, Q29 (20 questions).
-- **3-mark style:** Q03, Q09, Q22, Q26 (4 questions).
-- **5-mark style:** Q06, Q13, Q16, Q19, Q28, Q30, Q31, Q32 (8 questions). Mark-style tags remain practice guidance, not official allocations.
-- Annual CHSE papers and matching official marking keys were not authenticated in this source pass. Accordingly, all 32 remain Probable; none is falsely labelled PYQ.
+- **Current selection:** 18 two-mark, 4 three-mark and 8 five-mark questions (30 total). Mark-style tags remain practice guidance, not official allocations.
+- **Research-only exclusions:** the earlier sperm-transport pathway and semen-composition prompts were removed; they are not part of the published page.
+- Annual CHSE papers and matching official marking keys were not authenticated in this source pass. Accordingly, all 30 retained questions remain Probable; none is falsely labelled PYQ.
 
 ### CHSE Zoology Question Bank 2023 · question-family map
 
-The official CHSE Class XII Zoology Question Bank separates Human Reproduction prompts into Group A MCQs (PDF pp.1–3), Group B short notes (p.12), Group B differentiate questions (p.14), and Group C long-answer questions (p.15). The question references below identify source families, not copied annual-paper questions. The new Q01–Q32 labels are this page's display order.
+The official CHSE Class XII Zoology Question Bank separates Human Reproduction prompts into Group A MCQs (PDF pp.1–3), Group B short notes (p.12), Group B differentiate questions (p.14), and Group C long-answer questions (p.15). The table is a **pre-curation research-candidate source map** retained for provenance; its Q01–Q32 identifiers do not represent the current 30-question page order. Source families identify topic grounding, not copied annual-paper questions.
 
-| Board display Q | Source-family locator | Scope note |
+| Earlier research-candidate ID | Source-family locator | Scope note |
 |---|---|---|
 | Q01 | Group B short-answer Q3 — Puberty | Independently worded definition/significance prompt. |
 | Q02 | Group B differentiate Q3 — Sertoli and Leydig cells | Focuses on Sertoli-cell location/functions within the paired comparison topic. |
