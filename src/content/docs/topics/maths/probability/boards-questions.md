@@ -20,7 +20,7 @@ The question statements below are taken from the printed Elements exercises; ori
 
 ## 2 Marks
 
-### 1 - Two cards are drawn from a pack of
+### 1 - Find the probabilities of drawing two cards of different suits and different denominations
 
 Two cards are drawn from a pack of 52 cards; find the probability that
 
@@ -108,7 +108,7 @@ $\boxed{\frac{8}{30}=\frac{4}{15}}$.
 
 $\boxed{\frac{10}{30}=\frac{1}{3}}$.
 
-### 6 - If A, B are two events such that
+### 6 - Find conditional probabilities from P(A), P(B) and P(A∪B)
 
 If A, B are two events such that $P(A)=0.3$, $P(B)=0.4$, $P(A\cup B)=0.6$, find
 
@@ -208,7 +208,7 @@ Independence gives $P(A\cap B)=P(A)P(B)$, so $P(B)=0.3/0.6=0.5$.
 
 $\boxed{P(A\cup B)=0.6+0.5-0.3=0.8}$.
 
-### 10 - Two cards are drawn in succession from a
+### 10 - Find the probability that both cards have denominations from 3 to 8
 
 Two cards are drawn in succession from a deck of 52 cards. What is the probability that both cards are of denomination greater than 2 and less than 9?
 
@@ -236,7 +236,7 @@ $\begin{aligned}P(\text{same colour})&=\frac5{12}\frac4{11}\frac3{10}+\frac7{12}
 
 $\boxed{P(\text{both colours})=1-\frac9{44}=\frac{35}{44}}$.
 
-### 12 - A die is rolled until a 6 is
+### 12 - Find probabilities that the first six appears on the second or third roll
 
 A die is rolled until a 6 is obtained. What is the probability that
 
@@ -256,7 +256,7 @@ $\boxed{\frac56\times\frac16=\frac5{36}}$.
 
 $\boxed{\left(\frac56\right)^2\times\frac16=\frac{25}{216}}$.
 
-### 13 - Given that all three faces are different in
+### 13 - Find conditional probabilities when three dice show distinct faces
 
 Given that all three faces are different in a throw of three dice, find the probability that
 
@@ -388,7 +388,7 @@ Let $M$ and $E$ denote failure in Mathematics and English. Given $P(M)=0.30$, $P
 
 (iii) $\boxed{P(M\cap E)=0.10=\frac{1}{10}}$.
 
-### 4 - Two different digits are selected at random from
+### 4 - Find conditional probabilities for two distinct digits selected from 1 to 9
 
 Two different digits are selected at random from the digits 1 through 9.
 
@@ -490,7 +490,7 @@ The bags are equally likely. Their white-ball probabilities are $4/9$, $3/8$ and
 
 $\begin{aligned}P(W)&=\frac13\left(\frac49+\frac38+\frac57\right)\\&=\frac13\left(\frac{224+189+360}{504}\right)\\&=\boxed{\frac{773}{1512}}.\end{aligned}$
 
-### 10 - There are 25 girls and 15 boys in
+### 10 - Use Bayes' theorem to find the probability that a selected boy is from class XII
 
 There are 25 girls and 15 boys in class XI and 30 boys and 20 girls in class XII. If a student chosen from a class, selected at random, happens to be a boy, find the probability that he has been chosen from class XII.
 
@@ -562,7 +562,7 @@ P(2\leq X\leq5)&=9R=0.9.
 \end{aligned}
 $
 
-### 14 - Find the probability distribution and mean of the
+### 14 - Find the distribution and expected number of doublets in four throws of a pair of dice
 
 Find the probability distribution and mean of the number of doublets in four throws of a pair of fair dice. (The printed question also asks for variance; that subpart is omitted because variance is not listed in regular CHSE Unit VI.)
 
