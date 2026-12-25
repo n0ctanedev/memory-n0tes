@@ -23,14 +23,14 @@
 <path d="M250 335H470" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.5" marker-end="url(#mot-arrow)"/>
 <path d="M520 300V190" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="2.8" marker-end="url(#mot-arrow)"/>
 <g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="19">
-  <text x="380" y="54" text-anchor="middle">Rod velocity v →</text>
-  <text x="320" y="160">B into page (×)</text>
-  <text x="540" y="150">+ (upper end)</text>
-  <text x="552" y="214" font-size="16">Force on +q ↑</text>
-  <text x="540" y="317">− (lower end)</text>
-  <text x="555" y="245">Sliding rod</text>
-  <text x="180" y="180" text-anchor="end">R</text>
-  <text x="380" y="395" text-anchor="middle">ε = Blv</text>
+  <text x="380" y="54" text-anchor="middle" fill="var(--n0ct-text-primary)">Rod velocity v →</text>
+  <text x="320" y="160" fill="var(--n0ct-text-primary)">B into page (×)</text>
+  <text x="540" y="150" fill="var(--n0ct-text-primary)">+ (upper end)</text>
+  <text x="552" y="214" font-size="16" fill="var(--n0ct-text-primary)">Force on +q ↑</text>
+  <text x="540" y="317" fill="var(--n0ct-text-primary)">− (lower end)</text>
+  <text x="555" y="245" fill="var(--n0ct-text-primary)">Sliding rod</text>
+  <text x="180" y="180" text-anchor="end" fill="var(--n0ct-text-primary)">R</text>
+  <text x="380" y="395" text-anchor="middle" fill="var(--n0ct-text-primary)">ε = Blv</text>
   <text x="380" y="430" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">For v right and B into the page, induced current is counterclockwise.</text>
 </g>
 </svg>
