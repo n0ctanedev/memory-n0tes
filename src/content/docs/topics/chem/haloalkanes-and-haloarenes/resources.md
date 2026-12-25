@@ -31,7 +31,7 @@ sidebar:
 ## JEE Main 2027 — question provenance
 
 - **Official-paper-verified PYQs:** 0. Original NTA paper booklets were not independently matched for the retained records.
-- **Third-party paper records (not official-paper-verified):** 21. All were adapted from the MolSynapse Haloalkanes and Haloarenes JEE Main archive, last updated 27 November 2026. The archive reports 192 chapter records from 2002–2026; the bank selects 21 distinct records from SN1/SN2, stereochemistry, polyhalogen compounds, named reactions and haloarene chemistry.
+- **Third-party paper records (not official-paper-verified):** 20 selected from 21 eligible records in the MolSynapse Haloalkanes and Haloarenes JEE Main archive, last updated 27 November 2026. The bank stops at 20; one lower-ranked candidate is not included. The archive reports 192 chapter records from 2002–2026; selected questions cover SN1/SN2, stereochemistry, polyhalogen compounds, named reactions and haloarene chemistry.
 - **Published sample/publisher practice:** 0.
 - **Original practice:** 0.
 - Discovery/source archive: [MolSynapse — JEE Main Haloalkanes and Haloarenes](https://www.molsynapse.com/pyq/jee-main/haloalkanes-haloarenes/). Secondary archive, not an NTA publication. Paper/date identities are reproduced only where the archive provides them; the student-facing stems are paraphrased and solutions independently checked.
