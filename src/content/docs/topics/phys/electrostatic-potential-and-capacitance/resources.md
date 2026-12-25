@@ -254,3 +254,15 @@ The question pool was searched across the following chapter-wise and paper-speci
 | Chapter One-Shot | [Electrostatic Potential and Capacitance Class 12 One Shot](https://www.youtube.com/watch?v=wKBMy5jPXxs) | Next Toppers - 12th Science · Ravi Sir | Hindi · 13 July 2025 |
 
 The One-Shot is a long full-chapter session; it is labelled by its actual coverage rather than presented as a short recap. The selected narration is Hindi, with English scientific terms.
+
+## Final exact question-bank selection
+
+These are final retained page counts; larger figures above describe candidate archives before the quota cutoff.
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| Board Questions | 30 | 30 selected written-response practice questions; seven lower-ranked candidates removed. |
+| General MCQ | 25 | 10 NCERT Exemplar adaptations and 15 original practice MCQs. |
+| JEE Main | 20 | 20 adapted paper-record questions; four lower-ranked candidates excluded. |
+| NEET | 20 | 18 third-party paper records and 2 additional paper-record questions; no original filler. |
+

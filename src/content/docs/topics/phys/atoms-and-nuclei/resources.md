@@ -87,3 +87,14 @@ The two short Next Toppers clips are kept separate because Atoms and Nuclei form
 - No radioactive-decay material appears in the CHSE, JEE Main 2027 or NEET UG 2026 core notes/question banks.
 - Radioactive decay and hydrogen-like ions are isolated in the dated JEE Advanced 2026 reference extension.
 - No separate chapter-wise CHSE marks or JEE/NEET weightage is inferred.
+
+## Final exact question-bank selection
+
+The counts below are the published page contents after the source-priority cutoff. Earlier larger figures in this audit describe candidate pools, not retained questions.
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| Board Questions | 30 | 30 CHSE-pattern practice questions; six lower-ranked candidates removed. |
+| General MCQ | 25 | 25 selected practice MCQs; five lower-ranked candidates removed. |
+| JEE Advanced | 20 | 2 official-paper-verified PYQs, 5 published practice questions, 13 original Advanced-level practice questions. |
+

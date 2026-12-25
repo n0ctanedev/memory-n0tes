@@ -85,3 +85,10 @@ The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi M
 - A separate Advanced page holds 18 historical IIT-JEE records plus two clearly labelled publisher-practice items; it is not a current-syllabus bank.
 - The Board Questions page contains 30 independently written, clearly labelled **Original practice — not a PYQ** questions. No unverified question has been attributed to a CHSE annual examination year.
 - Practice counts: 25 General MCQ; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 20 exact entries (18 historical IIT-JEE records + 2 publisher practice; not current JEE Advanced coverage); 20 NEET entries (the existing 8 legacy original-practice entries were not changed in this focused update).
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| JEE Advanced historical/enrichment page | 20 | 18 third-party historical IIT-JEE paper records and 2 Studyadda published-practice questions; zero original practice fillers. |
+

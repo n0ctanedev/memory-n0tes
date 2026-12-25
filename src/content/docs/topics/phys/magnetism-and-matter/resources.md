@@ -85,3 +85,16 @@ Selected source locators: Exercise 1 Q1–4, Q6–8, Q10–16, Q19, Q21, Q44–4
 - The axial/equatorial diagram distinguishes the direction of the far-field dipole approximation. The quantitative expressions are separately derived and identified as entrance-only.
 - All included question answers were recalculated against the stated principles/formulas. Items with disputed secondary keys or uninspectable essential plots are excluded and recorded above.
 - Formula expressions use the repository's single-dollar KaTeX convention; formula-sheet entries are individually boxed.
+
+## Final exact question-bank selection
+
+The following are retained page counts, not source-pool totals.
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| Board Questions | 30 | 4 official Odisha workbook items, 3 third-party CHSE 2024 paper records, 9 NCERT/NCERT Exemplar published questions and 14 original practice questions. |
+| General MCQ | 25 | 5 official CHSE question-bank items, 5 NCERT Exemplar questions and 15 original practice MCQs. |
+| JEE Main | 20 | 20 third-party paper records; no publisher or original filler. |
+| NEET | 20 | 18 third-party paper records and 2 NCERT Exemplar published-practice items. |
+| JEE Advanced | 20 | 20 publisher-practice questions for this out-of-current-syllabus historical/enrichment topic; not represented as PYQs. |
+

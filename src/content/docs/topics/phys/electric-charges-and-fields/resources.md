@@ -141,3 +141,15 @@ The selected diagram-dependent records were reviewed at source: the 2008 conduct
 | Chapter One-Shot | [Electric Charges and Fields Class 12 One Shot](https://www.youtube.com/watch?v=PKE3NhcOays) | Next Toppers - 12th Science · Ravi Sir | Hindi · 6 June 2025 |
 
 The earlier SWAHA-series link has been replaced with the verified Next Toppers full-chapter session. The selected narration is Hindi, with English scientific terms.
+
+## Final exact question-bank selection
+
+These are final retained page counts; larger numbers above refer to source-candidate pools.
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| Board Questions | 30 | 1 CHSE paper question and 29 CHSE-pattern practice questions. |
+| JEE Advanced | 20 | 9 official-paper-verified PYQs, 1 third-party paper record, 10 original Advanced-level practice questions. |
+| JEE Main | 20 | 1 official-paper-verified PYQ and 19 third-party paper records; no original filler. |
+| NEET | 20 | 18 third-party records with final-key cross-checks and 2 additional third-party paper records. |
+
