@@ -16,7 +16,7 @@
 </g>
 <!-- Rod motion and positive-charge force. -->
 <path d="M420 82H585" fill="none" stroke="var(--n0ct-accent)" stroke-width="4" marker-end="url(#mot-arrow)"/>
-<path d="M520 290V165" fill="none" stroke="var(--n0ct-accent)" stroke-width="4" marker-end="url(#mot-arrow)"/>
+
 <!-- Conventional induced current is counterclockwise: left along top, down through R, right along bottom, up the rod. -->
 <path d="M495 125H260" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.5" marker-end="url(#mot-arrow)"/>
 <path d="M180 300V285" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.5" marker-end="url(#mot-arrow)"/>
@@ -26,6 +26,7 @@
   <text x="380" y="54" text-anchor="middle">Rod velocity v →</text>
   <text x="320" y="160">B into page (×)</text>
   <text x="540" y="150">+ (upper end)</text>
+  <text x="552" y="214" font-size="16">Force on +q ↑</text>
   <text x="540" y="317">− (lower end)</text>
   <text x="555" y="245">Sliding rod</text>
   <text x="180" y="180" text-anchor="end">R</text>
