@@ -35,7 +35,27 @@ $
 
 The sign of $n$ indicates whether the body has excess positive or negative charge.
 
-### 2 - Conservation of charge in an isolated system
+### 2 - Number of electrons corresponding to one coulomb
+
+**Practice · 2 marks**
+
+Calculate the number of elementary electronic charges whose total magnitude is $1\ \mathrm C$.
+
+**Answer:**
+
+Given $Q=1\ \mathrm C$ and $e=1.6\times10^{-19}\ \mathrm C$,
+
+$
+\begin{aligned}
+N&=\frac{Q}{e}\\
+&=\frac{1}{1.6\times10^{-19}}\\
+&=6.25\times10^{18}
+\end{aligned}
+$
+
+Therefore, $1\ \mathrm C$ corresponds to a charge magnitude equal to approximately $6.25\times10^{18}$ electron charges.
+
+### 3 - Conservation of charge in an isolated system
 
 **Practice · 2 marks**
 
@@ -51,7 +71,7 @@ $
 
 Charge conservation means rearrangement cannot change this total. The final algebraic sum remains $+3\ \mu\mathrm C$.
 
-### 3 - Statement and mathematical form
+### 4 - Statement and mathematical form
 
 **Practice · 2 marks**
 
@@ -68,7 +88,7 @@ $
 
 The force is repulsive for like charges and attractive for unlike charges.
 
-### 4 - Direct Coulomb-force calculation
+### 5 - Direct Coulomb-force calculation
 
 **Practice · 2 marks**
 
@@ -86,7 +106,7 @@ $
 
 Both charges are positive, so the force is repulsive. Each charge experiences a force of magnitude $0.60\ \mathrm N$ in opposite directions.
 
-### 5 - Force between unlike charges
+### 6 - Force between unlike charges
 
 **Practice · 2 marks**
 
@@ -103,7 +123,7 @@ $
 
 The charges have opposite signs, so the force is attractive.
 
-### 6 - Force in a dielectric medium
+### 7 - Force in a dielectric medium
 
 **Practice · 2 marks**
 
@@ -117,7 +137,7 @@ $
 
 The new force magnitude is $4\ \mathrm N$.
 
-### 7 - Vector nature and line of action
+### 8 - Vector nature and line of action
 
 **Practice · 2 marks**
 
@@ -125,7 +145,7 @@ Why is Coulomb's force called a central force? State the line along which it act
 
 **Answer:** It is called a central force because its direction is along the line joining the two interacting charges and its magnitude depends on their separation. The force on either charge acts along the line joining the pair.
 
-### 8 - Definition and SI unit
+### 9 - Definition and SI unit
 
 **Practice · 2 marks**
 
@@ -139,7 +159,7 @@ $
 
 Its SI unit is $\mathrm{N\,C^{-1}}$ (equivalently $\mathrm{V\,m^{-1}}$).
 
-### 9 - Field due to a point charge
+### 10 - Field due to a point charge
 
 **Practice · 2 marks**
 
@@ -153,7 +173,7 @@ $
 
 For $q>0$, the field is radially outward. For $q<0$, it is radially inward. The magnitude is $E=k|q|/r^2$.
 
-### 10 - Direction for a negative source
+### 11 - Direction for a negative source
 
 **Practice · 2 marks**
 
@@ -161,7 +181,7 @@ A point P is located to the left of a negative point charge. State the direction
 
 **Answer:** To the right, towards the negative source charge.
 
-### 11 - Force on a test charge
+### 12 - Force on a test charge
 
 **Practice · 2 marks**
 
@@ -175,7 +195,7 @@ $
 
 The magnitude is $0.06\ \mathrm N$. Since the charge is negative, the force is opposite to the electric-field direction.
 
-### 12 - Find the ratio of field magnitudes produced by charges q and 3q at equal distances
+### 13 - Find the ratio of field magnitudes produced by charges q and 3q at equal distances
 
 **Practice · 2 marks**
 
@@ -189,7 +209,7 @@ $
 
 Therefore $E_1:E_2=1:3$.
 
-### 13 - Coulomb force versus electric field
+### 14 - Coulomb force versus electric field
 
 **Practice · 2 marks**
 
@@ -197,7 +217,7 @@ Distinguish between Coulomb force and electric field in terms of what each descr
 
 **Answer:** Coulomb force is the interaction force between specified charges; for a fixed source charge it is proportional to the test charge. Electric field is a property of the source configuration at a point, defined as force per unit positive test charge. It does not depend on the magnitude of the sufficiently small test charge used to measure it.
 
-### 14 - Meaning of a field-line tangent
+### 15 - Meaning of a field-line tangent
 
 **Practice · 2 marks**
 
@@ -205,7 +225,7 @@ What does the tangent to an electric-field line at a point represent, and what d
 
 **Answer:** It gives the direction of the electric field at that point.
 
-### 15 - Why field lines do not intersect
+### 16 - Why field lines do not intersect
 
 **Practice · 2 marks**
 
@@ -213,7 +233,7 @@ Give the physical reason why two electrostatic field lines cannot intersect.
 
 **Answer:** If two lines intersected, their tangents at the intersection would indicate two different directions of electric field at the same point. The field has a unique direction at any point where it is non-zero, so intersection is impossible.
 
-### 16 - Field lines around an isolated negative charge
+### 17 - Field lines around an isolated negative charge
 
 **Practice · 2 marks**
 
@@ -221,7 +241,7 @@ Describe the pattern and arrow direction of electric field lines around an isola
 
 **Answer:** The lines are radial and symmetrically distributed around the charge. Their arrows point radially inward, terminating on the negative charge. A denser pattern would represent a larger field magnitude.
 
-### 17 - Dipole moment and direction
+### 18 - Dipole moment and direction
 
 **Practice · 2 marks**
 
@@ -241,7 +261,7 @@ The dipole moment vector is directed from the negative charge towards the positi
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Electrostatics fill-in-the-blanks Q18–Q19 (dipole-moment magnitude and direction); the charges and separation here are original Practice data.
 
-### 18 - Electric flux through a plane surface
+### 19 - Electric flux through a plane surface
 
 **Practice · 2 marks**
 

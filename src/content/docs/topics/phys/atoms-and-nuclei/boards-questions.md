@@ -400,3 +400,24 @@ Describe the variation of binding energy per nucleon with mass number.
 The curve explains why both fusion of suitable light nuclei and fission of suitable heavy nuclei can release energy.
 
 ## 5 Marks
+
+## 5 Marks
+
+### 1 - Why fission and fusion release energy
+
+**Practice · 5 marks**
+
+Explain, using the binding-energy-per-nucleon curve, why suitable nuclear fission and fusion reactions release energy.
+
+**Answer:** Binding energy per nucleon is relatively low for very light nuclei and for very heavy nuclei. It has a broad maximum near the iron/nickel region.
+
+- In fusion, light nuclei combine to form a heavier nucleus closer to the maximum. The final nucleus has a larger binding energy per nucleon and, for suitable reactions, a greater total binding energy.
+- In fission, a very heavy nucleus divides into medium-mass fragments. The fragments generally have a greater binding energy per nucleon and a greater total binding energy than the original heavy nucleus.
+
+The increase in total binding energy is released as kinetic energy of the products and radiation. In mass–energy terms,
+
+$
+\boxed{Q=(m_{\mathrm{initial}}-m_{\mathrm{final}})c^2=B_{\mathrm{products}}-B_{\mathrm{reactants}}}
+$
+
+A positive $Q$ denotes energy release. Both nucleon number and electric charge are conserved.
