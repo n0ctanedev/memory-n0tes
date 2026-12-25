@@ -105,3 +105,10 @@ Additional discovery/cross-check source:
 - The official NCERT and CHSE syllabus/question-bank PDFs were accessible as extracted text during research. The PDF page-screenshot service returned an access error for the official question-bank PDF, so source PDF figures were not independently screenshot-checked in this pass. No claim of visual verification of those PDF figures is made.
 - The Wikimedia source pages and metadata were inspected for figure identity, author and licence information. The remote images have not been downloaded into the repository.
 - The overview now includes both a quick concept-revision candidate and the full-chapter revision. The quick candidate's exact runtime and presenter are not listed; no details have been inferred.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| NEET | 20 | 20 third-party NEET/AIPMT paper-record adaptations; two lower-ranked records excluded at the quota. |
+

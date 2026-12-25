@@ -170,3 +170,12 @@ The CHSE Question Bank is a practice resource, not an annual examination paper. 
 ## NEET difficulty-order audit
 
 The 20 selected adapted paper records are ordered by a non-linear difficulty progression rather than chronology: direct recall opens the bank; multi-statement, matching and assertion–reason items introduce harder reasoning; easier recall items reset the pace after difficult stretches; and the final two records are higher-order matching/assertion–reason applications. All 20 selected stable Quiz IDs and source locators remain unchanged. Every item remains a **secondary paper record, not official-paper-verified**; this reordering does not upgrade provenance or imply that the original NTA booklet was inspected.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| Board Questions | 30 | 30 CHSE-pattern probable/practice written-response questions; no annual CHSE PYQ claims. |
+| General MCQ | 25 | 25 independently authored original practice MCQs, including five synthesis/application items; five lower-ranked items removed. |
+| NEET | 20 | 20 selected third-party NEET/AIPMT paper-record adaptations; ten lower-ranked older/overlapping records excluded. |
+

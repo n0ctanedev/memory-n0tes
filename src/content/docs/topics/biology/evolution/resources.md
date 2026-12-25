@@ -161,3 +161,11 @@ The mind-map is a quick-revision aid rather than an exhaustive course. The NEET 
 | Resources | Source map, question locator table, visual provenance and revision-video audit included. |
 
 Evolution is registered in the Biology subject overview, subject sidebar and Biology syllabus overview link. This pull request itself remains a draft; no chapter announcement or PWA Chapter Updates entry has been created or modified.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| Board Questions | 30 | 30 CHSE-pattern probable/practice written-response questions; no annual CHSE PYQ claims. |
+| NEET | 20 | 20 adapted third-party NEET/AIPMT paper records; six lower-ranked records excluded at the quota. |
+
