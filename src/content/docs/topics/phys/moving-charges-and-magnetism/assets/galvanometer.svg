@@ -13,9 +13,9 @@
 <path d="M550 42L538 52L555 59Z" fill="var(--n0ct-secondary)"/>
 <circle cx="482" cy="150" r="7" fill="var(--n0ct-text-primary)"/>
 <g font-family="system-ui,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">
-  <text x="620" y="78">Pointer</text>
+  <text x="620" y="78" fill="var(--n0ct-text-primary)">Pointer</text>
   <path d="M610 73L553 48" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
-  <text x="620" y="112">Graduated scale</text>
+  <text x="620" y="112" fill="var(--n0ct-text-primary)">Graduated scale</text>
   <path d="M610 107L578 95" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
 </g>
 <!-- Upper suspension fibre and lower control spring. -->
@@ -52,22 +52,22 @@
 <circle cx="762" cy="590" r="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
 <!-- Uncluttered callout column on the right. -->
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)" stroke="none">
-  <text x="920" y="222">N-turn moving coil</text>
+  <text x="920" y="222" fill="var(--n0ct-text-primary)">N-turn moving coil</text>
   <path d="M900 216H660L630 245" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
-  <text x="920" y="285">Soft-iron cylindrical core</text>
+  <text x="920" y="285" fill="var(--n0ct-text-primary)">Soft-iron cylindrical core</text>
   <path d="M900 279H540L510 300" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
-  <text x="920" y="348">Radial magnetic field (N → S)</text>
+  <text x="920" y="348" fill="var(--n0ct-text-primary)">Radial magnetic field (N → S)</text>
   <path d="M900 342H740L690 325" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
-  <text x="920" y="411">Upper suspension fibre</text>
+  <text x="920" y="411" fill="var(--n0ct-text-primary)">Upper suspension fibre</text>
   <path d="M900 405H530L485 190" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
-  <text x="920" y="474">Lower control spring</text>
+  <text x="920" y="474" fill="var(--n0ct-text-primary)">Lower control spring</text>
   <path d="M900 468H530L493 510" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
 </g>
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
-  <text x="95" y="184" font-weight="600">North pole piece</text>
-  <text x="790" y="184" font-weight="600">South pole piece</text>
-  <text x="205" y="628" text-anchor="middle">Terminal 1</text>
-  <text x="762" y="628" text-anchor="middle">Terminal 2</text>
+  <text x="95" y="184" font-weight="600" fill="var(--n0ct-text-primary)">North pole piece</text>
+  <text x="790" y="184" font-weight="600" fill="var(--n0ct-text-primary)">South pole piece</text>
+  <text x="205" y="628" text-anchor="middle" fill="var(--n0ct-text-primary)">Terminal 1</text>
+  <text x="762" y="628" text-anchor="middle" fill="var(--n0ct-text-primary)">Terminal 2</text>
   <text x="482" y="672" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">The coil and pointer rotate; the pole pieces and soft-iron core remain fixed.</text>
 </g>
 </svg>
