@@ -18,16 +18,16 @@
 </g>
 <circle cx="380" cy="300" r="5" fill="var(--n0ct-text-primary)"/>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="21" font-weight="600">
-  <text x="192" y="215">R₆</text><text x="552" y="215">R₇</text>
-  <text x="192" y="410">R₅</text><text x="552" y="410">R₈</text>
-  <text x="405" y="203">R₂</text><text x="405" y="412">R₄</text>
-  <text x="270" y="274">R₃</text><text x="565" y="274">R₁</text>
-  <text x="182" y="349">ε₂ = 6 V</text><text x="446" y="349">ε₁ = 12 V</text>
-  <text x="173" y="270" font-size="15" fill="var(--n0ct-accent)">+</text><text x="213" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
-  <text x="434" y="270" font-size="15" fill="var(--n0ct-accent)">+</text><text x="474" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
+  <text x="192" y="215" fill="var(--n0ct-text-primary)">R₆</text><text x="552" y="215" fill="var(--n0ct-text-primary)">R₇</text>
+  <text x="192" y="410" fill="var(--n0ct-text-primary)">R₅</text><text x="552" y="410" fill="var(--n0ct-text-primary)">R₈</text>
+  <text x="405" y="203" fill="var(--n0ct-text-primary)">R₂</text><text x="405" y="412" fill="var(--n0ct-text-primary)">R₄</text>
+  <text x="270" y="274" fill="var(--n0ct-text-primary)">R₃</text><text x="565" y="274" fill="var(--n0ct-text-primary)">R₁</text>
+  <text x="182" y="349" fill="var(--n0ct-text-primary)">ε₂ = 6 V</text><text x="446" y="349" fill="var(--n0ct-text-primary)">ε₁ = 12 V</text>
+  <text x="173" y="270" font-size="15" fill="var(--n0ct-text-primary)">+</text><text x="213" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
+  <text x="434" y="270" font-size="15" fill="var(--n0ct-text-primary)">+</text><text x="474" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
 </g>
 <g fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="17">
-  <text x="380" y="575" text-anchor="middle">R₁ = R₂ = … = R₈ = 1 Ω</text>
-  <text x="380" y="31" text-anchor="middle">Official Paper 1 Q10 topology · schematic</text>
+  <text x="380" y="575" text-anchor="middle" fill="var(--n0ct-text-primary)">R₁ = R₂ = … = R₈ = 1 Ω</text>
+  <text x="380" y="31" text-anchor="middle" fill="var(--n0ct-text-primary)">Official Paper 1 Q10 topology · schematic</text>
 </g>
 </svg>
