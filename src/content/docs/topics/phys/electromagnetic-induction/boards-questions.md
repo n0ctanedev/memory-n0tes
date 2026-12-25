@@ -244,7 +244,7 @@ $
 
 The approaching north pole increases magnetic flux through the coil. By Lenz's law, the coil produces a field opposing this increase. Its face nearest the magnet becomes a north pole, repelling the approaching north pole. The current direction follows from the right-hand grip rule.
 
-### 4 - Explain why the induced magnetic field may point in
+### 4 - Explain why the induced field can reinforce a decreasing external field
 
 **3 marks** · **Original practice — not a PYQ**
 
@@ -340,7 +340,7 @@ Mutual inductance depends on the number of turns of both coils, their area and g
 
 Self-induction occurs when a changing current in a coil induces emf in the same coil; its coefficient is $L$ and $\mathcal E=-L\,dI/dt$. Mutual induction occurs when current change in one coil induces emf in another; its coefficient is $M$ and $\mathcal E_2=-M\,dI_1/dt$. Both have SI unit henry.
 
-### 12 - Does the induced emf in a coil depend on
+### 12 - Explain how induced emf depends on turn count and why it is independent of coil resistance
 
 **3 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section B, Q6**
 
@@ -388,7 +388,7 @@ $
 
 ## 5 Marks
 
-### 1 - Two parallel conductors $ab$ and $cd$ are joined at
+### 1 - Derive the motional-emf relation for a sliding rod on parallel rails in a uniform magnetic field
 
 **5 marks** · **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section C, Q2**
 
