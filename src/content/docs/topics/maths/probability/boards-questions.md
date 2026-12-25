@@ -164,7 +164,7 @@ $\boxed{P(A\mid B^c)=0.4/0.6=2/3}$.
 
 $\boxed{P(B\mid A^c)=0.2/0.4=1/2}$.
 
-### 8 - If P(A)=0.4, P(B\mid A)=0.3 and P(B^{c}\mid A^{c})=0.2, find
+### 8 - Determine joint, conditional and union probabilities from the given conditional data
 
 If $P(A)=0.4$, $P(B\mid A)=0.3$ and $P(B^{c}\mid A^{c})=0.2$, find
 
@@ -196,7 +196,7 @@ $\boxed{P(A\mid B)=\frac{0.12}{0.60}=0.2}$.
 
 (v) $\boxed{P(A\cup B)=0.4+0.6-0.12=0.88}$.
 
-### 9 - If P(A)=0.6, P(B\mid A)=0.5, find P(A\cup B) if
+### 9 - Find the union probability when events A and B are independent
 
 If $P(A)=0.6$, $P(B\mid A)=0.5$, find $P(A\cup B)$ if A, B are independent.
 
@@ -450,7 +450,7 @@ $\boxed{P(\text{at least 3})=p^4+\frac52p^3(1-p)=\frac{p^3(5-3p)}2}$.
 
 $\boxed{P(\text{exactly 3})=p^3(1-p)+3\frac{p^3(1-p)}2=\frac52p^3(1-p)}$.
 
-### 7 - Three persons hit a target with probabilities \frac12,
+### 7 - Find exactly-one-hit and conditional probabilities for three shooters
 
 Three persons hit a target with probabilities $\frac12$, $\frac13$ and $\frac14$ respectively. If each one shoots at the target once,
 
