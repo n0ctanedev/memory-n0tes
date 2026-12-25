@@ -11,7 +11,7 @@ topic: phys
 
 The **Practice** section contains 35 independently worded written-response questions: 16 in a 2-mark style, 13 in a 3-mark style and 6 in a 5-mark style. These mark values guide answer depth; they are not claims about an official allocation for each practice question. The final two questions are paraphrased CHSE Odisha annual-paper questions and retain their actual 1-mark format. The previous bank audit used the vocational BFC PCMB scope, so this page has been re-audited against the regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2. Q31–Q35 restore the prescribed dipole-potential, equipotential-surface, dielectric-polarisation and parallel-plate-capacitance topics. Official CHSE Question Bank locators are used as topic-family evidence; the Practice items are independently worded and are not presented as PYQs.
 
-### Potential and potential difference
+**Potential and potential difference**
 
 ## Quick navigation
 
@@ -133,7 +133,7 @@ For a legacy colour-coded polyester capacitor, the first three bands are brown, 
 
 **Answer:** The first two bands give the digits 1 and 0. The third band gives the multiplier $10^3$. Therefore $C=10\times10^3\,\mathrm{pF}=10\,000\,\mathrm{pF}=\boxed{10\,\mathrm{nF}}$. This older colour-band system is not a universal marking system for all modern capacitors; check the component's own marking convention.
 
-### Stored energy and colour code
+**Stored energy and colour code**
 
 ### 15 - Energy stored in a capacitor
 
@@ -153,7 +153,7 @@ Define an equipotential surface. State two properties of such a surface in an el
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q10–Q11 (equipotential surfaces of a point charge and their orientation to the electric field).
 
-### Dielectrics and electric polarisation
+**Dielectrics and electric polarisation**
 
 ## 3 Marks
 
@@ -203,7 +203,7 @@ A dipole of moment $2\times10^{-6}\,\mathrm{C\,m}$ is rotated slowly from parall
 
 **Answer:** Initially, $\theta_i=0^\circ$ and $U_i=-pE$. Finally, $\theta_f=180^\circ$ and $U_f=+pE$. Thus $\Delta U=U_f-U_i=2pE=2(2\times10^{-6})(3\times10^5)=\boxed{1.2\,\mathrm J}$. For slow rotation, the external work equals this increase: $W_{\mathrm{ext}}=+1.2\,\mathrm J$.
 
-### Conductors and insulators
+**Conductors and insulators**
 
 ### 6 - Free and bound charges in a conductor
 
@@ -259,7 +259,7 @@ For a short dipole with $r\gg a$, $r^2-a^2\approx r^2$. Therefore $V\approx kp/r
 
 **Source basis:** Regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2, which explicitly includes potential due to an electric dipole. This derivation is independently worded Practice.
 
-### Equipotential surfaces
+**Equipotential surfaces**
 
 ### 12 - Dielectric polarisation and relative permittivity
 
@@ -271,7 +271,7 @@ What is a dielectric? Explain electric polarisation in a dielectric placed in an
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q18–Q20 (non-polar molecule and dielectric constants of water and mica); regular CHSE P2 syllabus explicitly includes dielectrics and electric polarisation.
 
-### Parallel-plate capacitance
+**Parallel-plate capacitance**
 
 ### 13 - Parallel-plate capacitor fully filled with a dielectric
 
@@ -319,7 +319,7 @@ Taking $V(\infty)=0$, the potential is $V=W_{\mathrm{ext}}/q_0=kQ/r=Q/(4\pi\vare
 
 For $Q=4\times10^{-6}\,\mathrm C$ and $r=0.20\,\mathrm m$, $V=(9\times10^9)(4\times10^{-6})/0.20=\boxed{1.8\times10^5\,\mathrm V}$.
 
-### Potential energy
+**Potential energy**
 
 ### 2 - Potential energy of a two-charge system: derivation
 
@@ -341,7 +341,7 @@ The same type of charging process leaves a metal sphere and a glass sphere with 
 
 For an isolated conducting sphere, mobile charges redistribute until electrostatic equilibrium is reached. The field inside the conducting material is zero and the conductor is at one potential. The net excess charge is found on its outer surface. Thus the key difference is the availability of mobile charge carriers, not a different kind of electric charge.
 
-### Capacitance and combinations
+**Capacitance and combinations**
 
 ### 4 - Series and parallel combinations: derivation
 
@@ -369,7 +369,7 @@ A $24\,\mu\mathrm F$ capacitor is charged to $500\,\mathrm V$. Calculate (i) the
 
 (iii) The new voltage is $250\,\mathrm V$. The capacitance is unchanged, so $Q'=CV'=(24\times10^{-6})(250)=\boxed{6.0\,\mathrm{mC}}$. The new energy is $U'=\frac12C(V')^2=\frac12(24\times10^{-6})(250)^2=\boxed{0.75\,\mathrm J}$, one quarter of the original energy because $U\propto V^2$ for fixed $C$.
 
-### Potential due to an electric dipole
+**Potential due to an electric dipole**
 
 ### 6 - Capacitance of a parallel-plate capacitor in vacuum
 
