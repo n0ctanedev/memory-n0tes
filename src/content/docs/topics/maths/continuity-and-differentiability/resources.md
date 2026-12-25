@@ -41,9 +41,35 @@ The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The
 
 - [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — current scope reference.
 
-## JEE Advanced
+## JEE Advanced 2026 — question provenance
 
-The bank contains 20 independently authored higher-difficulty questions and is labelled **Original practice — not PYQs**. Check the [official JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) and [paper archive](https://jeeadv.ac.in/archive.html) when adding sourced questions. At the audit date, the 2027 syllabus page was not yet published as a final syllabus.
+The page contains **20 selected third-party paper records exactly**. The source is the [PYQBox Continuity and Differentiability archive](https://pyqbox.com/jee/advanced/maths/continuity-and-differentiability/), which indexes 35 chapterwise records. The original official JEE Advanced/IIT-JEE paper booklets were not independently matched against every transcription in this pass; none is promoted to the official-paper-verified tier. Answers are independently checked and full worked reasoning is included with each selected question.
+
+| Source tier | Count |
+|---|---:|
+| Official-paper-verified PYQ | 0 |
+| Third-party paper record | 20 |
+| Published sample / publisher practice | 0 |
+| Original practice — not PYQ | 0 |
+
+**Selected records**
+
+- JEE Advanced 2026: Paper 1 Q1, Q2; Paper 2 Q3.
+- JEE Advanced 2025: Paper 1 Q4; Paper 2 Q5.
+- JEE Advanced 2024: Paper 2 Q7. The 2024 Paper 1 Q6 matching-type record is not included because the installed Starlight Quiz component has no faithful matching response type.
+- JEE Advanced 2023: Paper 2 Q8.
+- JEE Advanced 2022: Paper 1 Q9; Paper 2 Q10 and Q11.
+- JEE Advanced 2021: Paper 1 Q12; Paper 2 Q13.
+- JEE Advanced 2020: Paper 1 Q14 and Q15; Paper 2 Q16, Q17 and Q18.
+- JEE Advanced 2016: Paper 2 Q22.
+- **IIT-JEE 2011** (pre-2013 examination name): Paper 2 Q29.
+- JEE Advanced 2018: Paper 1 Q21.
+
+The archive contains additional candidates not selected after the exact quota was reached. Matching-type questions are excluded rather than converted to multiple choice or fill-in; lower-ranked candidates are not presented as part of the student-facing bank. The source list also includes an older 2019 Paper 2 item whose extracted denominator notation could not be reconciled confidently during this audit; it is excluded rather than silently corrected.
+
+**Visual/source audit:** no selected item depends on a diagram. Each Quiz stem preserves its source question's single-correct, multiple-correct or exact-numerical response mode. The 2011 record is named IIT-JEE, not JEE Advanced, because the modern JEE Advanced examination name began in 2013.
+
+**Syllabus boundary:** the latest complete official reference for this pass is the [JEE Advanced 2026 Information Brochure, Annexure-I: Mathematics](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Its Differential Calculus scope includes limits, continuity, differentiability, L'Hospital's rule, composite continuity, intermediate-value property, derivatives, monotonicity, second derivatives, extrema, Rolle's theorem and Lagrange's mean value theorem. The [official 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) had not yet published a final syllabus at the audit date. Recheck against the 2027 syllabus once available.
 
 ## Revision-video audit
 
