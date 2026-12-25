@@ -156,7 +156,7 @@ $
 A=\int_{-2}^{0}(-x)\,dx+\int_0^2x\,dx=2+2=4\text{ sq units.}
 
 ## 3 Marks
-
+$
 ### 1 - Circle
 **Elements · Chapter 10 · Exercise 10 · Q3(ii)**
 
@@ -258,7 +258,7 @@ $
 A=\int_0^1(2\sqrt{x}-2x)\,dx
 =\left[\frac43x^{3/2}-x^2\right]_0^1
 =\frac13\text{ sq unit.}
-
+$
 ### 6 - Parabola and line with two intersections
 **Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group B, Q3.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
 
@@ -291,7 +291,7 @@ Put $x=2\sqrt3\sin\theta$; the upper limit is $\theta=\pi/3$:
 $
 A=16\sqrt3\left[\frac\theta2+\frac{\sin2\theta}{4}\right]_0^{\pi/3}
 =6+\frac{8\sqrt3\pi}{3}\text{ sq units.}
-
+$
 ### 8 - Area of a semicubical region
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 2.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=171)
 
@@ -304,7 +304,7 @@ $
 A&=\int_a^{2a}a^{1/3}y^{2/3}\,dy\\
 &=\frac35a^{1/3}\left[(2a)^{5/3}-a^{5/3}\right]\\
 &=\frac35a^2(2^{5/3}-1)\text{ sq units.}
-
+$
 ### 9 - Area between a parabola and an oblique line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 3.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=171)
 
@@ -317,7 +317,7 @@ Write $x=y^2/2$ and $x=y+4$. Intersections satisfy $y^2=2y+8$, so $y=-2,4$:
 $
 A=\int_{-2}^{4}\left(y+4-\frac{y^2}{2}\right)dy
 =18\text{ sq units.}
-
+$
 ### 10 - Area between a cubic and a straight line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q3.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -331,7 +331,7 @@ $
 A=\int_0^2(x+6-x^3)\,dx
 =\left[\frac{x^2}{2}+6x-\frac{x^4}{4}\right]_0^2
 =10\text{ sq units.}
-
+$
 ### 11 - Area between a parabola and a line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -343,7 +343,7 @@ The intersections satisfy $x^2=x+2$, so $x=-1,2$:
 
 $
 A=\int_{-1}^{2}(x+2-x^2)\,dx=\frac92\text{ sq units.}
-
+$
 ### 12 - Area under a semicircle
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q8.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -354,7 +354,7 @@ Find the area under $y=\sqrt{4-x^2}$ between $x=0$ and $x=2$.
 $
 A=\int_0^2\sqrt{4-x^2}\,dx
 =\frac14\pi(2)^2=\pi\text{ sq units.}
-
+$
 ### 13 - Area under a shifted square-root curve
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q11.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -368,7 +368,7 @@ A=\int_1^5\sqrt{x-1}\,dx
 =\frac{16}{3}\text{ sq units.}
 
 ## 5 Marks
-
+$
 ### 1 - Sine and cosine
 **Elements · Chapter 10 · Exercise 10 · Q4(ii)**
 
@@ -473,7 +473,7 @@ The line meets the circle at $(4,4)$, and the circle meets the positive $x$-axis
 $
 A=\int_0^4x\,dx+\int_4^{4\sqrt2}\sqrt{32-x^2}\,dx
 =8+(4\pi-8)=4\pi\text{ sq units.}
-
+$
 ### 6 - Ellipse segment cut by a chord
 **Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group C, Q5.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
 
@@ -486,7 +486,7 @@ The chord joins $(3,0)$ and $(0,2)$. The required segment is the first-quadrant 
 $
 A=\frac14(\pi\cdot3\cdot2)-\frac12(3)(2)
 =\frac32(\pi-2)\text{ sq units.}
-
+$
 ### 7 - Area between a parabola and a straight line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=173)
 
@@ -501,7 +501,7 @@ $
 A&=\int_{-2}^{4}\left(\frac{3x+12}{2}-\frac{3x^2}{4}\right)dx\\
 &=\left[\frac{3x^2}{4}+6x-\frac{x^3}{4}\right]_{-2}^{4}
 =27\text{ sq units.}
-
+$
 ### 8 - Area of a triangle by integration
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Long Answer Q18.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -516,4 +516,4 @@ $
 A&=\int_{-1}^{0}\left(4x+5-\frac{x+5}{4}\right)dx\\
 &\quad+\int_0^3\left(-x+5-\frac{x+5}{4}\right)dx\\
 &=\frac{15}{8}+\frac{45}{8}=\frac{15}{2}\text{ sq units.}
-
+$
