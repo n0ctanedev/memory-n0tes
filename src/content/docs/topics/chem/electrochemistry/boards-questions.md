@@ -104,7 +104,7 @@ $
 m\propto Q,\qquad Q=It.
 $
 
-### 7 - Calculate the mass of copper deposited by passing $2.0\
+### 7 - Calculate copper deposited by a 2.0 A current flowing for 965 s
 
 **Probable · CHSE Chemistry Question Bank 2023, Electrochemistry: electrolysis numerical**
 
