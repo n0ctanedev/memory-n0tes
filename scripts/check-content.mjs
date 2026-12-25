@@ -120,8 +120,8 @@ function checkQuizPage(data, label, expectedCount = null) {
   const groupCounts = new Map();
   for (const [index, match] of matches.entries()) {
     const preceding = data.slice(Math.max(0, match.index - 180), match.index);
-    const group = preceding.match(/<!--[ \\t]*question-group:[ \\t]*([a-z0-9][a-z0-9._-]*)[ \\t]*-->[ \\t\\r\\n]*$/i)?.[1];
-    const id = (match[1] ?? "").match(/\\bid\\s*=\\s*"([^"]+)"/)?.[1];
+    const group = preceding.match(/<!--[ \t]*question-group:[ \t]*([a-z0-9][a-z0-9._-]*)[ \t]*-->[ \t\r\n]*$/i)?.[1];
+    const id = (match[1] ?? "").match(/\bid\s*=\s*"([^"]+)"/)?.[1];
     questionUnits.add(group ? "group:" + group : "quiz:" + (id ?? index + 1));
     if (group) groupCounts.set(group, (groupCounts.get(group) ?? 0) + 1);
   }
