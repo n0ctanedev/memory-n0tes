@@ -36,14 +36,14 @@ topic: phys
 
 ### Board written practice
 
-- **Q01–Q18:** authored written practice aligned with CHSE P12: alpha-particle scattering, Rutherford's model, Bohr's postulates and orbit expressions, and the qualitative hydrogen spectrum.
-- **Q19–Q36:** authored written practice aligned with CHSE P13: nuclear notation and size, nuclear force, mass defect, binding energy, the binding-energy curve, fission and fusion.
+- **Board bank: 30 authored written-response practice questions exactly**, selected from a 36-candidate chapter set. The retained page is organised into marks-wise sections with numbering reset per section; the older Q01–Q36 candidate locators are not current page question numbers.
+- Scope is split between CHSE P12 (alpha-particle scattering, Rutherford's model, Bohr's postulates and qualitative hydrogen spectrum) and P13 (nuclear notation and size, nuclear force, mass defect, binding energy, fission and fusion).
 - The CHSE Question Bank was used as the topic-and-style reference: Atoms section (PDF p. 20) and Nuclei section (PDF pp. 21–23), alongside the official P12/P13 syllabus. [Official CHSE Physics Question Bank](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf).
-- The 36 answers are chapter-specific practice questions written for this site. They are not verbatim copies and are **not claimed to be annual CHSE PYQs**. The labels 2/3/5 marks describe answer depth only.
+- The 30 answers are chapter-specific practice questions written for this site. They are not verbatim copies and are **not claimed to be annual CHSE PYQs**. The labels 2/3/5 marks describe answer depth only.
 
 ### General MCQ
 
-- 30 original single-best-answer concept checks, with explanations.
+- **25 original single-best-answer concept checks exactly**, with explanations. Five lower-ranked concept checks were removed after the syllabus/coverage and source review.
 - Not presented as Board or entrance PYQs.
 
 ### JEE Main 2027
@@ -55,12 +55,10 @@ topic: phys
 
 ### JEE Advanced — 2026 syllabus reference only
 
-- **Official-paper-verified PYQs (2):**
-  - JEE Advanced 2026, Paper 2, Physics Q2: a nuclide produced at a constant rate and decaying while its emitted energy heats a liquid. The stem and final answer A were checked against the official paper and final solutions. [Official 2026 paper](https://jeeadv.ac.in/past_qps/2026_2_English.pdf) · [Official final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf#page=10).
-  - JEE Advanced 2023, Paper 2, Physics Q11: a He⁺ transition between specified Bohr-orbit radii. Checked against the official paper, p. 27. [Official 2023 Paper 2](https://jeeadv.ac.in/past_qps/2023_2_English.pdf#page=27).
-- **Published sample practice (5):** Directorate of Education, Delhi, Class XII Physics Support Material 2026–27, Chapter 12–13, MCQ 1, 2, 4, 5 and 6 (PDF p. 180). [Official support-material PDF](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Physics.pdf#page=180). These are published practice items, not Advanced PYQs.
-- **Original Advanced-level practice (16):** multi-step items labelled not PYQs; the decay and hydrogen-like-ion questions sit only in the Advanced section.
-- The official [JEE Advanced 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still stated “Coming soon” on **20 December 2026**. Do not treat the 2026 reference bank as a confirmed 2027 syllabus bank.
+- **Official-paper-verified PYQs (2):** JEE Advanced 2026 Paper 2 Physics Q2 and JEE Advanced 2023 Paper 2 Physics Q11; the original papers were inspected and their solutions checked.
+- **Third-party paper records (18):** JEE Advanced 2026 P1 Q5; 2025 P1 Q13; 2024 P1 Q5 and P2 Q3; 2023 P1 Q8 and P2 Q12; 2022 P1 Q2/Q14 and P2 Q2; 2021 P1 Q14/Q4 and P2 Q5; 2020 P1 Q7 and P2 Q10; 2019 P1 Q4; 2018 P2 Q5; and 2017 P1 Q9/Q12. Their year/paper locators are preserved, but they are not represented as independently official-paper-verified.
+- **Final allocation: 20 exactly (2 official-paper-verified + 18 third-party paper records).** Five Directorate of Education published-practice candidates and 16 original-practice candidates from the earlier draft were not selected: the higher source tiers filled the exact quota first. They are not in the published bank.
+- The official [JEE Advanced 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still stated “Coming soon” on **20 December 2026**. Do not treat the 2026 reference as a confirmed 2027 syllabus bank.
 - The 2026-reference extension covers radioactive decay, decay constant, alpha/beta/gamma radiation, half-life, mean life, nuclear binding and hydrogen-like atoms.
 
 ### NEET UG 2026
@@ -96,5 +94,5 @@ The counts below are the published page contents after the source-priority cutof
 |---|---:|---|
 | Board Questions | 30 | 30 CHSE-pattern practice questions; six lower-ranked candidates removed. |
 | General MCQ | 25 | 25 selected practice MCQs; five lower-ranked candidates removed. |
-| JEE Advanced | 20 | 2 official-paper-verified PYQs, 5 published practice questions, 13 original Advanced-level practice questions. |
+| JEE Advanced | 20 | 2 official-paper-verified PYQs and 18 third-party paper records; zero published-sample or original-practice fillers. |
 
