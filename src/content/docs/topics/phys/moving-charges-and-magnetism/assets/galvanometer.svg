@@ -1,51 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 650" role="img" aria-labelledby="title desc">
-<title id="title">Moving-coil galvanometer — labelled construction</title>
-<desc id="desc">A moving-coil galvanometer has a light rectangular multi-turn coil suspended between concave north and south pole pieces. A cylindrical soft-iron core makes the magnetic field radial. A control fibre or upper suspension and a lower spiral control spring provide restoring torque and carry current. A spindle and pointer move over a graduated scale. Current enters and leaves through the terminals.</desc>
-<g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Pole pieces with concave faces; leave a narrow air gap around the coil. -->
-  <path d="M95 155Q55 300 95 445H245V155Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
-  <path d="M945 155Q985 300 945 445H795V155Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
-  <path d="M245 155Q285 300 245 445" stroke="var(--n0ct-accent)" stroke-width="3" stroke-dasharray="7 7"/>
-  <path d="M795 155Q755 300 795 445" stroke="var(--n0ct-accent)" stroke-width="3" stroke-dasharray="7 7"/>
-  <!-- Cylindrical soft iron core. -->
-  <rect x="480" y="175" width="80" height="250" rx="38" fill="var(--n0ct-border)" stroke="var(--n0ct-text-muted)" stroke-width="3"/>
-  <ellipse cx="520" cy="175" rx="40" ry="13" fill="var(--n0ct-border)" stroke="var(--n0ct-text-muted)" stroke-width="3"/>
-  <!-- Rectangular moving coil shown in perspective with multiple turns. -->
-  <path d="M350 205L665 205L665 395L350 395Z" stroke="var(--n0ct-secondary)" stroke-width="8"/>
-  <path d="M363 218L652 218L652 382L363 382Z" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-  <path d="M376 231L639 231L639 369L376 369Z" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-  <!-- Upper suspension and lower control spring. -->
-  <path d="M520 38V85L510 96L530 108L510 120L530 132L520 145V205" stroke="var(--n0ct-primary)" stroke-width="4"/>
-  <path d="M520 395V438L510 450L530 462L510 474L530 486L520 498V535" stroke="var(--n0ct-primary)" stroke-width="4"/>
-  <path d="M520 38H520" stroke="var(--n0ct-text-primary)" stroke-width="6"/>
-  <!-- Spindle and pointer. -->
-  <path d="M520 85V35L770 35" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-  <path d="M770 35L785 27L785 43Z" fill="var(--n0ct-text-primary)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
-  <!-- Graduated scale arc. -->
-  <path d="M730 70A160 160 0 0 1 920 180" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-  <path d="M757 78L748 65M796 69L793 52M835 72L839 55M874 92L883 78M905 123L919 114" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
-  <!-- Current leads. -->
-  <path d="M350 300H280V535H220" stroke="var(--n0ct-secondary)" stroke-width="3.5"/>
-  <path d="M665 300H735V535H810" stroke="var(--n0ct-secondary)" stroke-width="3.5"/>
-  <!-- Radial field direction arrows across the air gap. -->
-  <path d="M285 245H335M322 235L335 245L322 255" stroke="var(--n0ct-accent)" stroke-width="3"/>
-  <path d="M285 300H335M322 290L335 300L322 310" stroke="var(--n0ct-accent)" stroke-width="3"/>
-  <path d="M705 245H755M742 235L755 245L742 255" stroke="var(--n0ct-accent)" stroke-width="3"/>
-  <path d="M705 300H755M742 290L755 300L742 310" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Moving-coil galvanometer — construction and labelled parts</title>
+<desc id="desc">A detailed front-view schematic of a moving-coil galvanometer. A light rectangular multi-turn coil is suspended between concave north and south pole pieces around a cylindrical soft-iron core. The shaped pole pieces and core provide a strong radial magnetic field directed from N to S. An upper suspension fibre and lower control spring carry current and provide restoring torque. The spindle moves a pointer across a graduated scale. Two terminals connect the coil to the external circuit.</desc>
+<defs>
+  <marker id="galv-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-accent)"/></marker>
+</defs>
+<!-- Graduated scale and pointer, above the moving system. -->
+<path d="M350 150A132 132 0 0 1 614 150" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<g stroke="var(--n0ct-text-primary)" stroke-width="2">
+  <path d="M373 91L365 78M408 58L403 42M447 38L446 21M487 38L489 21M526 58L533 42M562 91L572 78"/>
 </g>
-<g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)" font-size="19">
-  <text x="82" y="128" font-size="23" font-weight="700">N pole piece</text>
-  <text x="812" y="128" font-size="23" font-weight="700">S pole piece</text>
-  <text x="520" y="285" text-anchor="middle" font-size="18" font-weight="700">Soft-iron</text>
-  <text x="520" y="309" text-anchor="middle" font-size="18" font-weight="700">cylindrical core</text>
-  <text x="520" y="340" text-anchor="middle" font-size="16">Radial field</text>
-  <text x="390" y="190">Moving coil (N turns)</text>
-  <text x="540" y="65">Upper suspension / current lead</text>
-  <text x="545" y="520">Lower control spring / lead</text>
-  <text x="800" y="25">Pointer</text>
-  <text x="835" y="210">Graduated scale</text>
-  <text x="94" y="570">Current terminal (−)</text>
-  <text x="790" y="570">Current terminal (+)</text>
-  <text x="520" y="620" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">The coil turns; the core and pole pieces remain fixed. The spring supplies restoring torque.</text>
+<path d="M482 150L550 42" fill="none" stroke="var(--n0ct-secondary)" stroke-width="4" stroke-linecap="round"/>
+<path d="M550 42L538 52L555 59Z" fill="var(--n0ct-secondary)"/>
+<circle cx="482" cy="150" r="7" fill="var(--n0ct-text-primary)"/>
+<g font-family="system-ui,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">
+  <text x="620" y="78">Pointer</text>
+  <path d="M610 73L553 48" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+  <text x="620" y="112">Graduated scale</text>
+  <path d="M610 107L578 95" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+</g>
+<!-- Upper suspension fibre and lower control spring. -->
+<path d="M482 150V228" stroke="var(--n0ct-primary)" stroke-width="4"/>
+<path d="M482 430V474L472 486L492 498L472 510L492 522L482 534V552" fill="none" stroke="var(--n0ct-primary)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M482 552V590" stroke="var(--n0ct-secondary)" stroke-width="3.5"/>
+<!-- Concave pole pieces; inner faces oppose one another. -->
+<path d="M95 220H238Q290 325 238 430H95Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
+<path d="M870 220H726Q674 325 726 430H870Z" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="4"/>
+<text x="155" y="335" text-anchor="middle" font-family="system-ui,sans-serif" font-size="31" font-weight="700" fill="var(--n0ct-text-primary)">N</text>
+<text x="810" y="335" text-anchor="middle" font-family="system-ui,sans-serif" font-size="31" font-weight="700" fill="var(--n0ct-text-primary)">S</text>
+<!-- Moving coil and multiple visible turns. -->
+<g fill="none" stroke="var(--n0ct-secondary)" stroke-linejoin="round">
+  <rect x="330" y="238" width="304" height="194" stroke-width="7"/>
+  <rect x="343" y="250" width="278" height="170" stroke-width="3"/>
+  <rect x="356" y="262" width="252" height="146" stroke-width="3"/>
+</g>
+<!-- Cylindrical soft-iron core. -->
+<rect x="455" y="264" width="54" height="142" rx="26" fill="var(--n0ct-border)" stroke="var(--n0ct-text-muted)" stroke-width="3"/>
+<ellipse cx="482" cy="264" rx="27" ry="8" fill="var(--n0ct-border)" stroke="var(--n0ct-text-muted)" stroke-width="3"/>
+<!-- Radial magnetic field is directed from N to S across the air gap. -->
+<g fill="none" stroke="var(--n0ct-accent)" stroke-width="3" marker-end="url(#galv-arrow)">
+  <path d="M268 278H316"/>
+  <path d="M268 325H316"/>
+  <path d="M268 372H316"/>
+  <path d="M648 278H696"/>
+  <path d="M648 325H696"/>
+  <path d="M648 372H696"/>
+</g>
+<!-- Current leads and terminals. -->
+<path d="M330 335H255V590H220" fill="none" stroke="var(--n0ct-secondary)" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M634 335H710V590H746" fill="none" stroke="var(--n0ct-secondary)" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="205" cy="590" r="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<circle cx="762" cy="590" r="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<!-- Uncluttered callout column on the right. -->
+<g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)" stroke="none">
+  <text x="920" y="222">N-turn moving coil</text>
+  <path d="M900 216H660L630 245" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+  <text x="920" y="285">Soft-iron cylindrical core</text>
+  <path d="M900 279H540L510 300" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+  <text x="920" y="348">Radial magnetic field (N → S)</text>
+  <path d="M900 342H740L690 325" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+  <text x="920" y="411">Upper suspension fibre</text>
+  <path d="M900 405H530L485 190" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+  <text x="920" y="474">Lower control spring</text>
+  <path d="M900 468H530L493 510" stroke="var(--n0ct-text-muted)" stroke-width="1.8" fill="none"/>
+</g>
+<g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
+  <text x="95" y="184" font-weight="600">North pole piece</text>
+  <text x="790" y="184" font-weight="600">South pole piece</text>
+  <text x="205" y="628" text-anchor="middle">Terminal 1</text>
+  <text x="762" y="628" text-anchor="middle">Terminal 2</text>
+  <text x="482" y="672" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">The coil and pointer rotate; the pole pieces and soft-iron core remain fixed.</text>
 </g>
 </svg>
