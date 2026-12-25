@@ -57,11 +57,11 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 ### JEE Main — 12 / 20 target
 
 - **Official-paper-verified PYQs: 0.** No question is promoted to this tier because the original official NTA paper and key were not independently matched within this chapter audit.
-- **Third-party paper records: 12.** Traceable question locators from LumiPrep/Lumiprep paper records (2021–2025) and a Dronacharya record for 2026. Every item remains explicitly marked as not independently verified against the official paper/key. Answers are worked and independently recomputed in the page.
+- **Third-party paper records: 20 exactly.** The original 12 records are retained, and eight additional records are selected from Dronacharya's chapterwise archive: JEE Main 2025 (3 Apr S2 Q36; 7 Apr S1 Q39; 7 Apr S2 Q36), 2024 (29 Jan S1 Q57; 4 Apr S2 Q37; 8 Apr S1 Q31), and 2022 (24 Jun S2 Q38; 26 Jun S2 Q42). Every record remains explicitly marked as not independently verified against the official paper/key. Answers are recomputed in the page.
 - A 10 April 2023 Shift 2 item on a diamagnetic susceptibility interval was excluded because the secondary record's keyed option conflicts with the standard SI classification in NCERT; it is not reproduced pending original-paper/key reconciliation.
-- A graph-dependent 6 April 2024 Shift 2 candidate was not included because its plotted visual and answer mapping could not be reliably inspected in the available record.
-- Coercivity/retentivity-only candidates and questions on topics outside the currently listed Unit 13 scope were excluded.
-- **Shortfall: 8.** No mock/publisher or original questions were inserted solely to meet the target.
+- A graph-dependent 6 April 2024 Shift 2 candidate and the 6 April 2024 Shift 2 Ampere's-law match item were excluded because the figure/source is not necessary to cover this chapter's Unit 13 scope and the latter is an Ampere's-circuital-law item.
+- Coercivity/retentivity-only and Earth's-magnetism candidates were excluded because those topics are outside the current Unit 13 scope.
+- **Final allocation: 20 third-party records, 0 official-paper-verified, 0 publisher sample, 0 original practice.** The source sequence stops at 20; no original or publisher fillers are used.
 
 ### NEET — 11 / 20 target
 
