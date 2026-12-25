@@ -82,7 +82,7 @@ The 30-question Boards Questions page has now been re-audited against the regula
 | G · Abnormal molar masses / van't Hoff factor | 3 | Shared CHSE Board and JEE Main 2027 / NEET UG 2026 Solutions topic; keep the concept/formula in the Board core. |
 | H · Multi-step synthesis | 2 | Q52 combines mole fraction, Raoult's law and Dalton's law (CHSE core); Q53 combines molality, dissociation and boiling-point elevation (entrance extension). |
 
-**Retained existing Quiz IDs:** chem-solutions-q01, chem-solutions-q06, chem-solutions-q08, chem-solutions-q16, chem-solutions-q19, chem-solutions-q22, chem-solutions-q23, chem-solutions-q25, chem-solutions-q30, chem-solutions-q33, chem-solutions-q34, chem-solutions-q37, chem-solutions-q39, chem-solutions-q40, chem-solutions-q41, chem-solutions-q45, chem-solutions-q10, chem-solutions-q14, chem-solutions-q46, chem-solutions-q48, chem-solutions-q50, chem-solutions-q52, chem-solutions-q53.
+**Retained existing Quiz IDs:** chem-solutions-q01, chem-solutions-q06, chem-solutions-q08, chem-solutions-q16, chem-solutions-q19, chem-solutions-q22, chem-solutions-q23, chem-solutions-q25, chem-solutions-q30, chem-solutions-q33, chem-solutions-q34, chem-solutions-q37, chem-solutions-q39, chem-solutions-q40, chem-solutions-q41, chem-solutions-q45, chem-solutions-q10, chem-solutions-q13, chem-solutions-q14, chem-solutions-q20, chem-solutions-q46, chem-solutions-q48, chem-solutions-q50, chem-solutions-q52, chem-solutions-q53.
 
 **New Quiz IDs:** chem-solutions-q52 combines liquid composition, Raoult's law and vapour composition using original numerical values. chem-solutions-q53 compares boiling-point elevations for a non-electrolyte and a completely dissociated electrolyte, with all quantities and assumptions stated.
 
