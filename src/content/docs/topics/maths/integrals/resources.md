@@ -18,7 +18,7 @@ sidebar:
 
 The CHSE Board bank uses independently worded, syllabus-mapped questions and does not claim the workbook variants as PYQs or future-paper predictions.
 
-## JEE Main — 23 distinct question entries
+## JEE Main — 20 selected entries (23 candidates audited)
 
 The Main bank contains **23 distinct paper questions**, all represented by native Quiz blocks, and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
 
@@ -51,7 +51,7 @@ The Main bank contains **23 distinct paper questions**, all represented by nativ
 These three older entries are explicitly third-party paper records. ExamArc supplies paper/session locators and worked records; the full original NTA shift PDFs were not independently inspected for these additions in this follow-up. They are therefore not described as separately official-paper-verified.
 NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
-## JEE Advanced — 39 distinct question stems
+## JEE Advanced — 20 selected stems (39 candidates audited)
 
 The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**, all represented by native Quiz blocks. Shared stems with multiple subparts count once. Choice, numerical and matching response types are preserved; no sample-paper or original-practice fillers are used. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
 

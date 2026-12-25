@@ -23,7 +23,7 @@ sidebar:
 
 The Board probable set is written as practice, not as a prediction. Its items are not claimed to be verbatim future-paper questions.
 
-## JEE Main — 24 distinct paper questions
+## JEE Main — 20 selected paper questions (24 candidates audited)
 
 The bank contains **24 distinct source-located questions**, represented by 24 native Quiz blocks. Direct Applications of Derivatives items and relevant cross-topic derivative/optimisation problems are identified in their labels. Official-paper-verified questions are listed before third-party scans and paper records. There are no publisher-sample or original-practice quota fillers.
 
@@ -57,7 +57,7 @@ Question-level verification status is stated in each bank item. Third-party pape
 
 Cross-topic items are explicitly identified as such; they are not falsely represented as official NTA chapter classifications. Current syllabus boundaries: [official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/).
 
-## JEE Advanced — 23 distinct stems
+## JEE Advanced — 20 selected stems (23 candidates audited)
 
 The Advanced bank contains **23 distinct paper stems: 22 verified PYQs and one clearly labelled Adapted PYQ** (2017 Paper 1 Q52). Shared-stem subparts count once. No publisher-sample or original-practice quota fillers are used.
 

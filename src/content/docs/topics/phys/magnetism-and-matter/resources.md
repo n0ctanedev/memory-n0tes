@@ -45,14 +45,14 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 - **Boards Questions — 30 exactly.** Four official Odisha Government workbook items, three third-party CHSE 2024 paper records (one is transparently adapted from its original 1-mark allocation to a 2-mark practice answer), nine published NCERT/NCERT Exemplar items, and 14 clearly labelled original practice questions. The original items appear only after the inspected paper and published source tiers. Mark labels are suggested answer depth, not official allocations.
 
-### General MCQ — 18 / 25 target
+### General MCQ — 25 / 25 exact quota
 
 - **Official CHSE Odisha Physics Question Bank: 5** verbatim-source items, P5 MCQ 51–55 (diamagnetic repulsion, paramagnetic permeability, demagnetisation, diamagnetic susceptibility and Curie's law). The official answer key is checked against the PDF.
 - **Published practice: 5** NCERT Exemplar Chapter 5 Q5.4 and Q5.6–Q5.9. These preserve the original single-/multiple-correct response types and are labelled separately from CHSE question-bank items.
 - **Original practice: 15** independently authored items. Four lower-value originals that duplicated the official question-bank coverage were removed; the remaining original items are clearly labelled and fully explained. One additional Curie-law calculation is placed after the published source tiers.
 - **Final allocation: 25 exactly (5 official question-bank + 5 published Exemplar + 15 original practice).** No annual CHSE PYQ claim is made.
 
-### JEE Main — 12 / 20 target
+### JEE Main — 20 / 20 exact quota
 
 - **Official-paper-verified PYQs: 0.** No question is promoted to this tier because the original official NTA paper and key were not independently matched within this chapter audit.
 - **Third-party paper records: 20 exactly.** The original 12 records are retained, and eight additional records are selected from Dronacharya's chapterwise archive: JEE Main 2025 (3 Apr S2 Q36; 7 Apr S1 Q39; 7 Apr S2 Q36), 2024 (29 Jan S1 Q57; 4 Apr S2 Q37; 8 Apr S1 Q31), and 2022 (24 Jun S2 Q38; 26 Jun S2 Q42). Every record remains explicitly marked as not independently verified against the official paper/key. Answers are recomputed in the page.
@@ -61,14 +61,14 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 - Coercivity/retentivity-only and Earth's-magnetism candidates were excluded because those topics are outside the current Unit 13 scope.
 - **Final allocation: 20 third-party records, 0 official-paper-verified, 0 publisher sample, 0 original practice.** The source sequence stops at 20; no original or publisher fillers are used.
 
-### NEET — 11 / 20 target
+### NEET — 20 / 20 exact quota
 
 - **Official-paper-verified PYQs: 0.** The source pages reproduce paper records; no original official booklet was independently matched in this authoring pass. Seven added records carry an answer cross-check against the NTA final key, but remain third-party paper records.
 - **Third-party paper records: 18.** The original 11 NEET/AIPMT 2009–2024 records are retained. Seven distinct records were added from PrepWiser's 16-question archive: NEET 2024 Re-test Q18; NEET 2024 Q5, Q28 and Q48; NEET 2023 Manipur Q15; NEET 2023 Q24; and NEET 2020 Q174. The 2019/2017 Earth-magnetism items in that archive are excluded as out of current Unit 13 scope.
 - **Published practice: 2.** NCERT Exemplar Class XII Physics Chapter 5 Q5.3 (domain alignment) and Q5.5 (Curie's law) complete the bank after the third-party record pool. Both are clearly labelled as publisher practice, not NEET PYQs.
 - **Final allocation: 20 exactly (18 third-party paper records + 2 published practice; 0 original filler).** The source sequence stops at the quota.
 
-### JEE Advanced — historical / enrichment bank only
+### JEE Advanced — 20 / 20 historical / enrichment bank
 
 The latest published JEE Advanced 2026 syllabus does not list the standalone bar-magnet, magnetic-material, susceptibility or permeability scope used by this chapter. The official [2027 syllabus page](https://jeeadv.ac.in/syllabus.html) still says “Coming soon” at the audit date (24 December 2026). Current-loop magnetic moment/torque and the moving-coil galvanometer belong to **Moving Charges and Magnetism**, not this chapter.
 
