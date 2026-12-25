@@ -19,6 +19,8 @@ All questions below are CHSE Odisha Class XII P12–P13 syllabus-aligned written
 
 ## 2 Marks
 
+## 2 Marks
+
 ### 1 - Alpha particle
 
 **Practice · 2 marks**
@@ -271,6 +273,8 @@ What is nuclear fusion?
 
 ## 3 Marks
 
+## 3 Marks
+
 ### 1 - Observations of Rutherford's experiment
 
 **Practice · 3 marks**
@@ -282,18 +286,7 @@ State three important observations made in the alpha-particle scattering experim
 2. Some alpha particles were deflected through small angles.
 3. A very small fraction suffered large-angle deflection; a few were scattered nearly backwards.
 
-### 2 - Conclusions from alpha scattering
-
-**Practice · 3 marks**
-
-How did Rutherford explain the observations of the alpha-particle scattering experiment?
-
-**Answer:**
-- Most of an atom is empty space, because most alpha particles passed through the foil.
-- Almost all positive charge and most of the atomic mass are concentrated in a very small central nucleus, because only a few alpha particles experienced strong deflection.
-- The nucleus is positively charged and much smaller than the atom.
-
-### 3 - Closest approach in a head-on collision
+### 2 - Closest approach in a head-on collision
 
 **Practice · 3 marks**
 
@@ -313,17 +306,7 @@ $
 
 This expression assumes a head-on trajectory and neglects nuclear forces at the turning point.
 
-### 4 - Rutherford model and atomic stability
-
-**Practice · 3 marks**
-
-State one success and two limitations of Rutherford's atomic model.
-
-**Answer:** Its success was the explanation of the concentrated positive nucleus and the large-angle alpha scattering. Its limitations were:
-1. An electron revolving around the nucleus is accelerated and, according to classical electrodynamics, should radiate energy and spiral into the nucleus. The model therefore cannot explain atomic stability.
-2. It does not explain the discrete line spectra of atoms.
-
-### 5 - Energy required for ionisation from the ground state
+### 3 - Energy required for ionisation from the ground state
 
 **Practice · 3 marks**
 
@@ -340,7 +323,7 @@ $
 
 The required energy is $13.6$ eV.
 
-### 6 - Photon energy during a transition
+### 4 - Photon energy during a transition
 
 **Practice · 3 marks**
 
@@ -365,15 +348,7 @@ E_\gamma&=|E_2-E_3|\\
 \end{aligned}
 $
 
-### 7 - Origin of hydrogen line spectrum
-
-**Practice · 3 marks**
-
-Why does hydrogen produce a line spectrum instead of a continuous spectrum?
-
-**Answer:** The electron in hydrogen can occupy only discrete stationary energy levels. A transition between two permitted levels emits or absorbs a photon with energy equal to the difference between those levels. Only certain photon frequencies are therefore possible, producing discrete spectral lines.
-
-### 8 - Hydrogen spectral series
+### 5 - Hydrogen spectral series
 
 **Practice · 3 marks**
 
@@ -386,46 +361,7 @@ Name the Lyman, Balmer and Paschen series by the final orbit of the transition a
 
 For CHSE Board preparation, the hydrogen line spectrum is qualitative: know that each series contains discrete lines arising from transitions to a fixed lower level.
 
-### 9 - Nuclear density
-
-**Practice · 3 marks**
-
-Show briefly why nuclear density is approximately independent of mass number.
-
-**Answer:** Nuclear mass is approximately proportional to $A$, while
-
-$
-\begin{aligned}
-V&=\frac43\pi R^3\\
-&=\frac43\pi R_0^3A
-\end{aligned}
-$
-
-because $R=R_0A^{1/3}$. Therefore,
-
-$
-\begin{aligned}
-\rho&\approx\frac{Am_N}{(4/3)\pi R_0^3A}\\
-&=\frac{3m_N}{4\pi R_0^3}
-\end{aligned}
-$
-
-The mass number cancels, so nuclear density is approximately constant.
-
-### 10 - Nature of nuclear force
-
-**Practice · 3 marks**
-
-State three important properties of nuclear force.
-
-**Answer:**
-1. It is a very strong attractive interaction over the usual separation between nucleons.
-2. It is short-ranged, effective over distances of a few femtometres.
-3. It shows saturation: a nucleon interacts most strongly with nearby nucleons rather than equally with every nucleon in the nucleus.
-
-At extremely small separation the interaction becomes strongly repulsive, preventing the nucleus from collapsing to zero size.
-
-### 11 - Nuclear force and stability
+### 6 - Nuclear force and stability
 
 **Practice · 3 marks**
 
@@ -433,19 +369,7 @@ Why is a strong nuclear force necessary inside a nucleus containing more than on
 
 **Answer:** Protons repel one another through electrostatic force. The attractive strong nuclear interaction between nearby nucleons is sufficiently strong at nuclear distances to overcome this repulsion and bind the nucleus. Neutrons contribute nuclear attraction without adding electric repulsion.
 
-### 12 - Mass defect using atomic masses
-
-**Practice · 3 marks**
-
-Why is the neutral hydrogen-atom mass used instead of the proton mass when calculating mass defect from a neutral atomic mass?
-
-**Answer:** A neutral atom contains $Z$ electrons in addition to its nucleus. A neutral hydrogen atom contains one proton and one electron. Using $Zm_{\mathrm H}$ on the constituent side includes the same $Z$ electron masses as the measured neutral atom, so the electron masses cancel. The expression is
-
-$
-\boxed{\Delta m=Zm_{\mathrm H}+(A-Z)m_n-M_{\mathrm{atom}}}
-$
-
-### 13 - Binding energy from mass defect
+### 7 - Binding energy from mass defect
 
 **Practice · 3 marks**
 
@@ -462,7 +386,7 @@ $
 
 Therefore the binding energy is approximately $23.3$ MeV.
 
-### 14 - Interpreting the binding-energy curve
+### 8 - Interpreting the binding-energy curve
 
 **Practice · 3 marks**
 
@@ -476,22 +400,3 @@ Describe the variation of binding energy per nucleon with mass number.
 The curve explains why both fusion of suitable light nuclei and fission of suitable heavy nuclei can release energy.
 
 ## 5 Marks
-
-### 1 - Why fission and fusion release energy
-
-**Practice · 5 marks**
-
-Explain, using the binding-energy-per-nucleon curve, why suitable nuclear fission and fusion reactions release energy.
-
-**Answer:** Binding energy per nucleon is relatively low for very light nuclei and for very heavy nuclei. It has a broad maximum near the iron/nickel region.
-
-- In fusion, light nuclei combine to form a heavier nucleus closer to the maximum. The final nucleus has a larger binding energy per nucleon and, for suitable reactions, a greater total binding energy.
-- In fission, a very heavy nucleus divides into medium-mass fragments. The fragments generally have a greater binding energy per nucleon and a greater total binding energy than the original heavy nucleus.
-
-The increase in total binding energy is released as kinetic energy of the products and radiation. In mass–energy terms,
-
-$
-\boxed{Q=(m_{\mathrm{initial}}-m_{\mathrm{final}})c^2=B_{\mathrm{products}}-B_{\mathrm{reactants}}}
-$
-
-A positive $Q$ denotes energy release. Both nucleon number and electric charge are conserved.
