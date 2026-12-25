@@ -147,7 +147,7 @@ $
 t_{1/2}=\frac{\ln2}{k}=\frac{0.693}{k}.
 $
 
-### 9 - The rate constant of a first-order reaction is $0.0231\
+### 9 - Calculate the half-life for a first-order rate constant of 0.0231 min⁻¹
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: first-order half-life numerical**
 
