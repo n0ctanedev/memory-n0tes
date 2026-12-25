@@ -72,7 +72,7 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 
 ## NEET question-bank source-status ledger
 
-**22 adapted paper records; 0 original filler; 0 publisher-sample questions.** All 22 are Tier 2 secondary paper records. Memory N0ctes has not matched the selected items to their original NTA booklet codes and final answer keys; therefore none is labelled official-paper-verified.
+**20 adapted paper records exactly; 0 original filler; 0 publisher-sample questions.** All 20 are Tier 2 secondary paper records; two lower-ranked records were excluded at the exact quota. Memory N0ctes has not matched the selected items to their original NTA booklet codes and final answer keys; therefore none is labelled official-paper-verified.
 
 | Stable Quiz ID | Secondary locator | Paper identity reported by source | Verification status |
 |---|---|---|---|
@@ -86,7 +86,6 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 | bio-mbi-neet-2020-q12 | BrainIt PDF, listed Q12 | NEET 2020 Q12 | Third-party paper record; original NTA booklet/key not matched |
 | bio-mbi-neet-2020-q24 | BrainIt PDF, listed Q24 | NEET 2020 Q24 | Third-party paper record; original NTA booklet/key not matched |
 | bio-mbi-neet-2020-q62 | BrainIt PDF, listed Q62 | NEET 2020 Q62 | Third-party paper record; original NTA booklet/key not matched |
-| bio-mbi-neet-2017-q1 | [RJ Vision PDF](https://www.rjvision.org/files/catalog/PYQ%2011%20YEARS/Ch-5%28Molecular-Basis-of-Inheritance%29.pdf), archive item 1, p.22 | NEET 2017 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-aipmt-2010-q2 | RJ Vision PDF, archive item 2, p.22 | AIPMT 2010 Mains | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-aipmt-2011-q3 | RJ Vision PDF, archive item 3, p.22 | AIPMT 2011 Pre | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-aipmt-2013-q4 | RJ Vision PDF, archive item 4, p.22 | AIPMT 2013 | Third-party archive record; printed item locator, not independently matched to NTA paper |
@@ -95,7 +94,6 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 | bio-mbi-neet-2017-q20 | RJ Vision PDF, archive item 20, p.23 | NEET 2017 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2018-q21 | RJ Vision PDF, archive item 21, p.23 | NEET 2018 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2016-p2-q28 | RJ Vision PDF, archive item 28, p.23 | NEET 2016 Phase II | Third-party archive record; printed item locator, not independently matched to NTA paper |
-| bio-mbi-neet-2017-q30 | RJ Vision PDF, archive item 30, p.23 | NEET 2017 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2016-p2-q38 | RJ Vision PDF, archive item 38, p.24 | NEET 2016 Phase II | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2016-p1-q42 | RJ Vision PDF, archive item 42, p.24 | NEET 2016 Phase I | Third-party archive record; printed item locator, not independently matched to NTA paper |
 

@@ -77,22 +77,19 @@ The CHSE question bank prompts were used as topic-family provenance. Board quest
 
 ### Board question count and coverage
 
-**35 written-response questions · 0 annual PYQ claims.** Every item has a worked answer. Practice labels use a balanced spread of 2-, 3- and 5-mark styles; these labels are guidance, not official CHSE allocations.
+**30 written-response questions exactly · 0 annual PYQ claims.** All items have fully worked answers. The page contains 7 two-mark, 16 three-mark and 7 five-mark questions; mark labels are guidance, not official CHSE allocations.
 
-| Board question range | Main coverage |
-|---|---|
-| Q01–Q04 | Chemical evolution, coacervates, Miller–Urey experiment, biogenesis and classical spontaneous generation. |
-| Q05–Q13 | Fossils, living fossils, homology, analogy, convergent/divergent evolution, comparative anatomy, embryology and molecular evidence. |
-| Q14–Q18 | Darwin's natural selection, limitations of Darwin's original theory, natural selection versus drift, selection patterns and industrial melanism. |
-| Q19–Q26 | Mutation, recombination, gene flow, genetic drift, founder/bottleneck effects and Hardy–Weinberg calculations. |
-| Q27–Q29 | Adaptive radiation, Darwin's finches, Australian marsupials and convergence. |
-| Q30–Q35 | Broad human evolutionary history, Homo comparisons, Neanderthals, modern human dispersal, vestigial organs and atavism, and integrated evidence. |
+| Mark group | Count | Coverage |
+|---|---:|---|
+| 2 Marks | 7 | Chemical evolution, coacervates, fossils, homology/analogy, gene flow and genetic drift. |
+| 3 Marks | 16 | Biogenesis, evolutionary evidence, Darwin's theory/limitations, selection patterns, mutation/recombination, drift, Hardy–Weinberg calculations, adaptive radiation and human evolution. |
+| 5 Marks | 7 | Miller–Urey experiment, comparative anatomy, natural selection, selection types, Hardy–Weinberg principle, human evolution and integrated evidence. |
 
 **Question-source distinction:** Q items that name a CHSE Question Bank group/page are linked to the corresponding topic family above. Questions based on the wider CHSE syllabus/NCERT chapter scope are identified as such. No paper year, paper code or annual question number is invented.
 
 ### NEET question-bank provenance
 
-**26 adapted paper records · 0 officially verified original booklets in this release · 0 original filler.**
+**20 adapted paper records exactly · 0 officially verified original booklets in this release · 0 original filler.**
 
 The question bank uses the Turron secondary Evolution archive as a question locator. The archive states that its entries are taken from published copies of papers rather than NTA's own booklets. It reports NTA final-key answers for selected sessions, but that is the archive's statement, not an independent paper-and-key verification performed by this repository.
 
@@ -112,9 +109,7 @@ The question bank uses the Turron secondary Evolution archive as a question loca
 | `bio-evolution-neet-2024-q173` | NEET 2024, Q173 | Penguin/dolphin flippers and convergence. |
 | `bio-evolution-neet-2024-q180` | NEET 2024, Q180 | Broad sequence of Homo forms. |
 | `bio-evolution-neet-2023-manipur-q179` | NEET 2023 Manipur, Q179 | Neanderthal features. |
-| `bio-evolution-neet-2023-q177` | NEET 2023, Q177 | Australian marsupials and adaptive radiation. |
 | `bio-evolution-neet-2022-q180` | NEET 2022, Q180 | Directional selection. |
-| `bio-evolution-neet-2022-q186` | NEET 2022, Q186 | Homology and analogy; penguin/dolphin flippers. |
 | `bio-evolution-neet-2021-q123` | NEET 2021, Q123 | Founder effect and genetic drift. |
 | `bio-evolution-neet-2021-q191` | NEET 2021, Q191 | Matching evolutionary patterns and examples. |
 | `bio-evolution-neet-2020-q2` | NEET 2020, Q2 | Human-caused selection and anthropogenic evolution. |
@@ -122,18 +117,14 @@ The question bank uses the Turron secondary Evolution archive as a question loca
 | `bio-evolution-neet-2019-q105` | NEET 2019, Q105 | Stabilising selection from newborn-weight distribution. |
 | `bio-evolution-neet-2019-q129` | NEET 2019, Q129 | Random and directionless mutation. |
 | `bio-evolution-neet-2019-q147` | NEET 2019, Q147 | Textbook brain-capacity comparisons among hominins. |
-| `bio-evolution-neet-2019-q166` | NEET 2019, Q166 | Hardy–Weinberg genotype-frequency calculation. |
-| `bio-evolution-neet-2018-q101` | NEET 2018, Q101 | Homologous forelimbs. |
-| `bio-evolution-neet-2017-q102` | NEET 2017, Q102 | Directional artificial selection in cattle breeding. |
 | `bio-evolution-neet-2016-phase2-q100` | NEET 2016 Phase II, Q100 | Genetic drift in small isolated populations. |
 | `bio-evolution-neet-2016-phase2-q136` | NEET 2016 Phase II, Q136 | Chemical-evolution sequence. |
-| `bio-evolution-neet-2016-phase2-q146` | NEET 2016 Phase II, Q146 | Hardy–Weinberg heterozygote frequency. |
 
-All 26 items are presented in the single visible tier **Third-party paper records — not official-paper-verified**. Each item retains its year/session and archive question locator. Explanations were independently checked against the chapter concepts and calculations; this does not upgrade the source identity to official-paper-verified status.
+All 20 selected items are presented in the single visible tier **Third-party paper records — not official-paper-verified**. Each item retains its year/session and archive question locator. Explanations were independently checked against the chapter concepts and calculations; this does not upgrade the source identity to official-paper-verified status.
 
 **Cancellation boundary:** the cancelled NEET UG 2026 sitting held on 3 May is excluded. The 2026 entries used here are from the Re-NEET held on 21 June.
 
-**Source split:** 26 secondary paper records; 0 directly verified official-paper records; 0 independently confirmed official final-key records in this project; 0 publisher/sample questions; 0 original filler. An archive's statement that a question has an NTA key is not counted as this project's official-key verification.
+**Published-bank count: 20 exactly.** All 20 are secondary paper records; 0 directly verified official-paper records, 0 independently confirmed official final-key records in this project, 0 publisher/sample questions and 0 original filler. Six lower-ranked candidates were not included. An archive's statement that a question has an NTA key is not counted as this project's official-key verification.
 
 ## Diagram and asset provenance
 
