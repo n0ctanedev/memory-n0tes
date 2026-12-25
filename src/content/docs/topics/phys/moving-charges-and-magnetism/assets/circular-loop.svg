@@ -2,7 +2,7 @@
 <title id="title">Magnetic field at the centre of a circular current loop</title>
 <desc id="desc">A circular N-turn current loop is viewed face-on. Conventional current is counterclockwise as seen by the observer. By the right-hand rule, the magnetic field at the centre points out of the page, normal to the plane of the loop. The loop radius is R.</desc>
 <g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)">
-  <text x="380" y="34" text-anchor="middle" font-size="24" font-weight="700">Circular current loop — face-on view</text>
+  <text x="380" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="var(--n0ct-text-primary)">Circular current loop — face-on view</text>
 </g>
 <circle cx="330" cy="190" r="125" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="6"/>
 <!-- Counterclockwise current arrows, both with the same sense. -->
@@ -16,12 +16,12 @@
 <!-- Radius indication only; no in-plane arrow is used for the axial field. -->
 <path d="M330 190H455" stroke="var(--n0ct-text-muted)" stroke-width="2.5" stroke-dasharray="6 5"/>
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
-  <text x="356" y="180">R</text>
-  <text x="487" y="113">I (counterclockwise)</text>
-  <text x="487" y="160">B at centre: ⊙</text>
-  <text x="487" y="207">Normal to loop, out of page</text>
-  <text x="487" y="270">For N turns:</text>
-  <text x="487" y="302">B = μ₀NI/(2R)</text>
+  <text x="356" y="180" fill="var(--n0ct-text-primary)">R</text>
+  <text x="487" y="113" fill="var(--n0ct-text-primary)">I (counterclockwise)</text>
+  <text x="487" y="160" fill="var(--n0ct-text-primary)">B at centre: ⊙</text>
+  <text x="487" y="207" fill="var(--n0ct-text-primary)">Normal to loop, out of page</text>
+  <text x="487" y="270" fill="var(--n0ct-text-primary)">For N turns:</text>
+  <text x="487" y="302" fill="var(--n0ct-text-primary)">B = μ₀NI/(2R)</text>
   <text x="330" y="355" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">The field at the centre is perpendicular to the plane of the loop.</text>
 </g>
 </svg>
