@@ -23,6 +23,8 @@
   <text x="405" y="203">R₂</text><text x="405" y="412">R₄</text>
   <text x="270" y="274">R₃</text><text x="565" y="274">R₁</text>
   <text x="182" y="349">ε₂ = 6 V</text><text x="446" y="349">ε₁ = 12 V</text>
+  <text x="173" y="270" font-size="15" fill="var(--n0ct-accent)">+</text><text x="213" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
+  <text x="434" y="270" font-size="15" fill="var(--n0ct-accent)">+</text><text x="474" y="270" font-size="15" fill="var(--n0ct-text-muted)">−</text>
 </g>
 <g fill="var(--n0ct-text-muted)" font-family="system-ui,sans-serif" font-size="17">
   <text x="380" y="575" text-anchor="middle">R₁ = R₂ = … = R₈ = 1 Ω</text>
