@@ -17,7 +17,7 @@ topic: phys
 
 ## General MCQ research and provenance
 
-The General MCQ page contains **28 distinct native Quiz questions**: **10 NCERT Exemplar adaptations** and **18 independently written practice questions**. None is represented as a CHSE, JEE Main, JEE Advanced or NEET previous-year question.
+The General MCQ page contains **25 distinct native Quiz questions exactly**: **10 NCERT Exemplar adaptations** and **15 independently written practice questions**. None is represented as a CHSE, JEE Main, JEE Advanced or NEET previous-year question.
 
 ### Exemplar source and adaptation notes
 
@@ -31,23 +31,21 @@ The General MCQ page contains **28 distinct native Quiz questions**: **10 NCERT 
 
 The General MCQ bank contains interactive practice across the chapter, including point-charge/system/dipole potential, equipotentials, conductor reasoning, dielectric polarisation, parallel-plate capacitance, series/parallel combinations and capacitor-energy changes. These are not all entrance-only: the regular CHSE P2 syllabus explicitly includes the potential-system/dipole, equipotential, dielectric/polarisation and parallel-plate topics. The Quiz page is not a Board prediction set; its question format and scope are distinct from the written-response Boards Questions page.
 
-The 28 items progress from foundational potential calculations to potential-energy systems, equipotential geometry, conductor reasoning, dielectric/capacitor conditions, network reduction and charge-sharing energy. Repetitive unit/definition drills were removed. Multi-select questions use native Quiz keys. All 10 Exemplar adaptations are identified within their Quiz blocks; all 18 original questions are labelled “Original practice — not a PYQ”.
+The 25 retained items progress from foundational potential calculations to potential-energy systems, equipotential geometry, conductor reasoning, dielectric/capacitor conditions, network reduction and charge-sharing energy. Three lower-ranked original-practice candidates were removed to keep the exact count. Multi-select questions use native Quiz keys. All 10 Exemplar adaptations are identified within their Quiz blocks; all 15 original questions are labelled “Original practice — not a PYQ”.
 
 ## CHSE question-bank sources
 
 - [CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — Chapter 2 includes fill-in-the-blank and objective questions on potential, potential difference, capacitors, combinations and dielectric concepts. It is a question bank, not an annual examination paper.
 - [Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter Two exercises. It follows an older examination pattern and is used only as a supplementary question-family/practice locator. The regular subject-specific Physics 2023–24 P2 syllabus above is the authority for Board scope; the vocational BFC PCMB syllabus is not applicable to regular +2 Science.
 
-The Boards Questions page now contains 35 independently worded written-response Practice items (16 in 2-mark style, 13 in 3-mark style and 6 in 5-mark style), plus two separately identified 1-mark CHSE annual-paper records. Q31–Q35 add regular-P2 coverage of dipole potential, equipotential surfaces, dielectric polarisation and parallel-plate capacitance with and without dielectric. The annual-paper identities are unchanged but appear as Q36 (2024(A), Group A Q1(d)) and Q37 (2025(A), Group A Q1(c)). Practice marks guide answer depth and are not claims of official allocation; none of Q31–Q35 is presented as a PYQ.
+The Boards Questions page contains **30 written-response Practice questions exactly**: 16 in a 2-mark style, 8 in a 3-mark style and 6 in a 5-mark style. The earlier 37-item candidate page was curated to the exact count. Two identified annual-paper one-mark records remain in the source audit but are not selected in the current Board page; the selected page does not claim annual-paper PYQs. Mark labels guide answer depth and are not claims of official allocation.
 
 ### Board practice source mapping and syllabus coverage
 
-- **Potential and potential difference (Q01–Q08):** CHSE Physics Question Bank, Chapter 2, printed page 2, fill-ins Q1–Q7 on path independence, potential units, work/potential difference and zero potential at the midpoint of equal opposite charges; Government of Odisha Class XII Physics Workbook-cum-Question Bank (2022), Chapter Two, Section B Q6 and Section C Q2 (printed pages 15–16), used as source models for work/potential and point-charge potential. **Q31** adds the regular-P2 dipole-potential topic from the subject-specific syllabus.
-- **Potential energy (Q09–Q16):** CHSE Physics Question Bank, Unit I fill-ins 26–27 (dipole potential energy and torque) and Chapter 2 MCQ Q35 (two equal negative point charges); the prompts and data in this Practice page are independently written and the answers recomputed.
-- **Conductors and insulators (Q17–Q20):** CHSE Physics Question Bank, Unit I fill-in Q16 (field inside a charged conductor) and the regular CHSE P2 syllabus. **Q33** adds dielectric polarisation, grounded in Chapter 2 fill-ins Q18–Q20 (non-polar molecule and dielectric constants of water/mica) and the P2 syllabus statement on polarisation.
-- **Capacitance and combinations (Q21–Q28):** CHSE Physics Question Bank, Chapter 2 fill-ins Q12 and Q16 (capacitance unit and series combination); Government of Odisha workbook, Chapter Two, Section C Q6 (series and parallel combinations). The colour-code item uses the legacy polyester three-band convention described by [Electronics Club — Capacitor Colour Code](https://electronicsclub.info/capacitors.htm); it is supplementary technical guidance for the syllabus-listed colour-code topic, not a CHSE PYQ. **Q34–Q35** add parallel-plate capacitance in vacuum and with a fully filling dielectric, matching regular P2; official CHSE Question Bank Chapter 2 fill-in Q15 tests dielectric capacitance ratio and MCQ Q26 concerns a conducting sheet in a parallel-plate gap.
-- **Stored energy (Q29–Q30):** CHSE Physics Question Bank, Chapter 2 fill-in Q17 (work to charge a capacitor), with the rationalised syllabus instruction that energy-storage formulae are required but their derivation is not.
-- **Scope correction:** regular CHSE P2 explicitly includes dipole potential, equipotential surfaces, dielectric polarisation and parallel-plate capacitance with and without dielectric. The earlier BFC-based audit had wrongly excluded them. They are now represented by independently worded Practice questions Q31–Q35. Potential-gradient questions and partially filled dielectric-slab derivations remain outside the named P2 scope; capacitor-energy derivations remain excluded (formulae only).
+- **2 Marks · Q1–Q16:** point-charge and system potential, work/potential difference, potential energy, conductors/insulators, capacitance, parallel combinations, capacitor marking, stored energy and equipotential properties. Source-family checks: CHSE Physics Question Bank Chapter 2 fill-ins/objective items and Government of Odisha Chapter Two workbook exercises.
+- **3 Marks · Q1–Q8:** unequal-distance potential, path independence, dipole potential energy/rotation, conductor charge mobility, short-dipole potential, dielectric polarisation and capacitance with a dielectric. Source-family checks: CHSE Physics Question Bank and Government workbook; regular P2 syllabus.
+- **5 Marks · Q1–Q6:** derivations and multi-step applications for point-charge potential, two-charge potential energy, conductor/insulator charge mobility, capacitor combinations, stored energy and parallel-plate capacitance. Concept and method cross-checks use NCERT and the prescribed syllabus.
+- **Excluded from the retained page:** two identified annual-paper one-mark questions and five lower-ranked practice candidates were not carried into the 30-item page because the present Board-page format is limited to two-, three- and five-mark written-response groups. They remain source-audit records only; the Board page makes no annual-PYQ claim.
 - **Format audit:** practice questions are written-response items with worked answers, not MCQs or native Quiz blocks. Actual annual-paper PYQs are kept in their own section, with their true 1-mark format and source identity unchanged. No marks are attributed to the independently worded Practice items as official CHSE allocations.
 
 ### Verified CHSE PYQ
@@ -137,9 +135,9 @@ The Advanced page contains **20 paraphrased PYQs identified from original JEE Ad
 
 ### Provenance split and verification
 
-The page contains **41 historical NEET/AIPMT paper-question records**: **18 with NTA final-key confirmation** and **23 third-party paper records** whose solutions are independently recomputed. No generic original-practice fillers or publisher sample questions remain. This selection covers all 41 chapter-tagged records indexed in the Turron 2014–2026 archive; it is not a claim that every question from every historical NEET/AIPMT paper has been exhausted.
+The page contains **20 selected NEET/AIPMT paper-question records exactly** from a 41-record chapter-wise candidate audit: **18 secondary records carrying an NTA final-key cross-check reference** and **2 further third-party paper records** whose solutions were independently recomputed. The original NTA question booklet was not independently inspected for every stem, so none is labelled official-paper-verified. No publisher-sample or original-practice fillers are included.
 
-The 18 NTA-final-key records are NEET 2026 Re-Examination Q13/Q19/Q25/Q41; NEET 2025 Q2/Q42; NEET 2023 Q20/Q46 and Manipur Q27/Q46; NEET 2022 Q25/Q35/Q36; NEET 2021 Q7/Q16/Q19/Q21/Q42. The remaining 23 entries are third-party paper records with independently recomputed answers. The May 2026 cancelled-paper sharing item appears as Q31 in Turron and Q23 in VocoStudy; the page omits that disputed question number.
+The 18 selected records carrying NTA final-key cross-check references are NEET 2026 Re-Examination Q13/Q19/Q25/Q41; NEET 2025 Q2/Q42; NEET 2023 Q20/Q46 and Manipur Q27/Q46; NEET 2022 Q25/Q35/Q36; and NEET 2021 Q7/Q16/Q19/Q21/Q42. The two additional selected third-party records are NEET 2024 Q17 and Q19. The other indexed records, including cancelled-paper entries, remain research-only candidates and are not included in the exact 20-question page.
 
 | Page Quiz ID | Paper locator | Provenance |
 |---|---|---|
@@ -188,7 +186,7 @@ The 18 NTA-final-key records are NEET 2026 Re-Examination Q13/Q19/Q25/Q41; NEET 
 
 ## JEE Main bank — question provenance and verification (14 December 2026)
 
-The JEE Main page contains **24 adapted PYQs reported in third-party paper archives**. For this pass:
+The JEE Main page contains **20 selected adapted PYQs exactly**, all from third-party paper archives. The wider question search identified 24 candidates; four lower-ranked records were not selected after the exact quota was reached. For this pass:
 
 | Provenance tier | Count | Treatment |
 |---|---:|---|
