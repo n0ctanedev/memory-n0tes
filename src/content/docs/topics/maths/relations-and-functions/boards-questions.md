@@ -393,7 +393,7 @@ If $aRb$, then $a-b=k$ for some $k\in\mathbb Z$. Thus $b-a=-k\in\mathbb Z$, so $
 
 If $aRb$ and $bRc$, write $a-b=k$ and $b-c=l$, where $k,l\in\mathbb Z$. Then $a-c=k+l\in\mathbb Z$, so $aRc$. Therefore $R$ is an equivalence relation.
 
-### 6 - If R and S are equivalence relations on
+### 6 - Prove that the intersection of two equivalence relations is an equivalence relation
 
 **Source:** Odisha Government CHSE Mathematics Workbook-cum-Question Bank, Class XII, Chapter 1, Group C, Q6 (chapter printed p. 17).
 
