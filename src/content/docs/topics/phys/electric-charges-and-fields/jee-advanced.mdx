@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — JEE Advanced"
-description: "JEE Advanced PYQs plus multi-step practice on Coulomb interaction, dipoles, electric fields, flux and Gauss law."
+description: "20 exact JEE Advanced questions: 9 official-paper-verified PYQs and 11 third-party paper records; no original practice fillers."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -8,12 +8,10 @@ topic: phys
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
-import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import fieldLinesSvg from './assets/field-lines.svg?raw';
 
 # Electric Charges and Fields — JEE Advanced
 
-**Syllabus boundary:** Established JEE Advanced Electrostatics topics. The bank is ordered by source provenance: official-paper-verified PYQs, third-party paper records, then original practice. The official 2027 syllabus should be rechecked when its final detailed document is published.
+**Syllabus boundary:** Established JEE Advanced Electrostatics topics. The bank is ordered by source provenance: 9 official-paper-verified PYQs followed by 11 third-party paper records. No original practice questions are used. The official 2027 syllabus should be rechecked when its final detailed document is published.
 
 ## Official-paper-verified PYQs
 
@@ -297,148 +295,157 @@ Source: [JEE Advanced 2024 · Paper 2 · Physics Q10](https://jeeneetai.com/pyq/
 [Question record](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point)
 </Quiz>
 
-### Charge configurations and Coulomb interaction
+<Quiz id="ecf-adv-2025-p2-q5">
+**Third-party paper record · JEE Advanced 2025 · Paper 2 · Q5 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2025_p2_p05/)
 
-<Quiz id="ecf-adv-01" title="Equilibrium of a third charge">
-Two identical positive charges $+Q$ are fixed at $x=-a$ and $x=+a$. A charge $q$ is placed at the origin. Which statements are correct?
+A positive point charge $10^{-8}\,\mathrm C$ is at $20\,\mathrm{cm}$ from the centre of a neutral conducting sphere of radius $10\,\mathrm{cm}$. The sphere is grounded; grounding is removed; the point charge is then moved $10\,\mathrm{cm}$ farther away. Take $1/(4\pi\varepsilon_0)=9\times10^9\,\mathrm{N\,m^2/C^2}$. Which statements are correct?
 
-- [x] The net force on $q$ is zero for every value of $q$.
-- [x] The potential at the origin due to the fixed charges is $2kQ/a$.
-- [ ] The potential at the origin is zero.
-- [ ] The equilibrium is stable for every small displacement of $q$.
+![JEE Advanced 2025 Paper 2 Q5 source figure and options](https://img.collegepipe.in/ja/JEEADV2025_P2_P05_q.png)
 
----
+- [x] Before grounding, the sphere's potential is $450\,\mathrm V$.
+- [x] Charge flowing from the sphere to ground is $5\times10^{-9}\,\mathrm C$.
+- [x] After grounding is removed, the sphere's charge is $-5\times10^{-9}\,\mathrm C$.
+- [ ] The final potential of the sphere is $300\,\mathrm V$.
 
-The fields at the origin cancel, so the force is zero for any test charge. Potentials add as scalars: $V=2kQ/a$. The zero-force location does not imply stable equilibrium in all directions.
+Before grounding, $V=kq/r=450\,\mathrm V$. Grounding requires the sphere potential to become zero, giving induced net charge $Q=-qR/r=-5\times10^{-9}\,\mathrm C$. After removing the ground, this charge remains. When the point charge moves to $0.30\,\mathrm m$, the final potential is $kQ/R+kq/0.30=-450+300=-150\,\mathrm V$, so D is false.
 </Quiz>
 
-<Quiz id="ecf-adv-02" title="Stability along the line of two charges">
-Two equal positive charges are fixed at $x=\pm a$. A small positive test charge is displaced a little along the x-axis from the origin. The resulting force is:
+<Quiz id="ecf-adv-2025-p2-q7">
+**Third-party paper record · JEE Advanced 2025 · Paper 2 · Q7 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2025_p2_p07/)
 
-- [x] Towards the origin
-- [ ] Away from the origin
-- [ ] Zero to first order
-- [ ] Always perpendicular to the axis
+Six infinite, thin, non-conducting sheets carry the surface charge densities shown. Consecutive sheets are separated by $1\,\mu\mathrm m$ and $\sigma_0=9\,\mu\mathrm C\,\mathrm m^{-2}$. Take $\varepsilon_0=9\times10^{-12}\,\mathrm{F\,m^{-1}}$. Which statements are correct?
 
----
+![JEE Advanced 2025 Paper 2 Q7 source diagrams and options](https://img.collegepipe.in/ja/JEEADV2025_P2_P07_q.png)
 
-For a small displacement $x>0$, the charge at $+a$ is closer and repels the test charge more strongly towards the left; the charge at $-a$ repels it towards the right with a smaller force. The net force is therefore towards the origin. The same restoring tendency holds for $x<0$.
+- [x] In region 4 of configuration I, the electric field is zero.
+- [ ] In region 3 of configuration II, the field magnitude is $\sigma_0/\varepsilon_0$.
+- [ ] The potential difference between the first and last sheets of configuration I is $5\,\mathrm V$.
+- [ ] The potential difference between the first and last sheets of configuration II is zero.
+
+For each infinite sheet, the field contribution has magnitude $|\sigma|/(2\varepsilon_0)$ and points away from a positive sheet and toward a negative sheet. Superposition gives $E_4=0$ in configuration I. In configuration II, region 3 has zero field, not $\sigma_0/\varepsilon_0$; the end-to-end potential differences are $3\,\mathrm V$ and $0.5\,\mathrm V$, respectively.
 </Quiz>
 
-<Quiz id="ecf-adv-03" title="Maximum resultant force with constrained charge sum">
-Two positive charges have fixed sum $Q$. Which division maximises their mutual force at fixed separation?
+<Quiz id="ecf-adv-2020-p2-q5">
+**Third-party paper record · JEE Advanced 2020 · Paper 2 · Q5 · numerical answer.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2020_p2_p05/)
 
-- [x] $Q/2$ and $Q/2$
-- [ ] $Q/3$ and $2Q/3$
-- [ ] $Q/4$ and $3Q/4$
-- [ ] $Q/5$ and $4Q/5$
+A point charge $q$ of mass $m$ hangs from a string of length $l$. A point dipole of moment $\vec p$ is brought from infinity until the charge reaches the final equilibrium shown. If the work done is $N(mgh)$, find $N$.
+
+![JEE Advanced 2020 Paper 2 Q5 source diagram](https://img.collegepipe.in/ja/JEEADV2020_P2_P05_q.png)
+
+[[2]]
 
 ---
 
-For fixed sum, $q_1q_2=q_1(Q-q_1)$ is maximised at $q_1=Q/2$.
+At the final equilibrium, the gravitational potential-energy increase is $mgh$. The dipole–charge interaction energy has magnitude $mgh$ from the force-equilibrium geometry. The external work is the total potential-energy change, $W=2mgh$, hence $N=2$.
 </Quiz>
 
-<Quiz id="ecf-adv-04" title="Charge at the centre of a square">
-Four equal positive charges are fixed at the vertices of a square. The net electric field at the square's centre is:
+<Quiz id="ecf-adv-2019-p1-q8">
+**Third-party paper record · JEE Advanced 2019 · Paper 1 · Q8 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2019_p1_p08/)
 
-- [x] Zero
-- [ ] Directed towards one vertex
-- [ ] Directed away from all four vertices
-- [ ] Non-zero along a diagonal
+A charged spherical shell of radius $R$ carries total charge $Q$. The electric flux through a closed coaxial cylinder of height $h$ and radius $r$ is $\phi$. Which statements are correct?
 
----
+![JEE Advanced 2019 Paper 1 Q8 source question and options](https://img.collegepipe.in/ja/JEEADV2019_P1_P08_q.png)
 
-Opposite vertices give equal and opposite field vectors at the centre. The two diagonal pairs cancel independently.
+- [x] If $h<8R/5$ and $r=3R/5$, then $\phi=0$.
+- [x] If $h>2R$ and $r>R$, then $\phi=Q/\varepsilon_0$.
+- [ ] If $h>2R$ and $r=4R/5$, then $\phi=Q/(5\varepsilon_0)$.
+- [x] If $h>2R$ and $r=3R/5$, then $\phi=Q/(5\varepsilon_0)$.
+
+For A, the cylinder lies entirely inside the spherical shell and encloses no shell charge. For B, it encloses the entire shell charge, so Gauss's law gives $Q/\varepsilon_0$. For D, the cylinder cuts out the appropriate spherical caps; the enclosed fraction is $1/5$. The $r=4R/5$ geometry in C gives a different fraction.
 </Quiz>
 
-### Field lines and dipoles
+<Quiz id="ecf-adv-2018-p2-q3">
+**Third-party paper record · JEE Advanced 2018 · Paper 2 · Q3 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2018_p2_p03/)
 
-<Quiz id="ecf-adv-05" title="Reading a field-line sketch">
-Use the field-line sketch above. Which statements are correct?
+An infinitely long non-conducting wire with uniform line charge density $\lambda$ is parallel to the $z$-axis and pierces a thin non-conducting spherical shell of radius $R$. The chord $PQ$ subtends $120^\circ$ at the centre. Which statements are true?
 
-- [x] The arrows around an isolated positive charge point outward.
-- [x] The arrows around an isolated negative charge point inward.
-- [x] Dipole field lines connect the positive and negative charges.
-- [ ] A field line can cross another field line at a point.
+![JEE Advanced 2018 Paper 2 Q3 source diagram and options](https://img.collegepipe.in/ja/JEEADV2018_P2_P03_q.png)
 
----
+- [x] The electric flux through the shell is $\sqrt3R\lambda/\varepsilon_0$.
+- [x] The $z$-component of the electric field is zero at every point on the shell.
+- [ ] The electric flux through the shell is $\sqrt2R\lambda/\varepsilon_0$.
+- [ ] The electric field is normal to the shell at every point.
 
-The field-line directions encode the local field vector. Lines start on positive charge and end on negative charge; they cannot cross because the field direction is unique.
+The wire segment inside the sphere has length $2R\cos30^\circ=\sqrt3R$, so the enclosed charge is $\sqrt3R\lambda$. Gauss's law gives the stated flux. The field of an infinite line charge is perpendicular to the wire, so its $z$-component is zero; it is not generally normal to the spherical surface.
 </Quiz>
 
-<Quiz id="ecf-adv-06" title="Axial versus equatorial dipole field">
-At the same large distance $r$ from a short dipole, the ratio of axial to equatorial field magnitudes is:
+<Quiz id="ecf-adv-2018-p2-q9">
+**Third-party paper record · JEE Advanced 2018 · Paper 2 · Q9 · numerical answer.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2018_p2_p09/)
 
-- [ ] $1:1$
-- [x] $2:1$
-- [ ] $1:2$
-- [ ] $4:1$
+A particle of mass $10^{-3}\,\mathrm{kg}$ and charge $1.0\,\mathrm C$ starts from rest in an electric field $\vec E(t)=E_0\sin(\omega t)\hat i$, where $E_0=1.0\,\mathrm{N/C}$ and $\omega=10^3\,\mathrm{rad/s}$. Considering only the electric force, find the maximum speed in $\mathrm{m/s}$.
+
+![JEE Advanced 2018 Paper 2 Q9 source question](https://img.collegepipe.in/ja/JEEADV2018_P2_P09_q.png)
+
+[[2]]
 
 ---
 
-The far-field magnitudes are $2kp/r^3$ axially and $kp/r^3$ equatorially.
+From $m\,dv/dt=qE_0\sin\omega t$ and $v(0)=0$,
+
+$v(t)=\frac{qE_0}{m\omega}(1-\cos\omega t)=1-\cos\omega t$.
+
+The maximum occurs when $\cos\omega t=-1$, giving $v_{\max}=2\,\mathrm{m/s}$.
 </Quiz>
 
-<Quiz id="ecf-adv-07" title="Dipole torque and energy">
-A dipole is at angle $\theta$ to a uniform field. Which statements are correct?
+<Quiz id="ecf-adv-2015-p1-q14">
+**Third-party paper record · JEE Advanced 2015 · Paper 1 · Q14 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2015_p1_p14/)
 
-- [x] Torque magnitude is $pE\sin\theta$.
-- [x] Potential energy is $-pE\cos\theta$.
-- [ ] The torque is maximum at $\theta=0$.
-- [x] Potential energy is minimum at $\theta=0$.
+Two parallel infinite line charges each have positive linear density $\lambda$. In two separate arrangements, a charge $+q$ or $-q$ is placed between them and constrained to move along the horizontal axis. For a small displacement from equilibrium, which statement is correct?
 
----
+![JEE Advanced 2015 Paper 1 Q14 source diagrams and options](https://img.collegepipe.in/ja/JEEADV2015_P1_P14_q.png)
 
-The torque is maximum at $90^\circ$, while the potential energy is minimum at parallel alignment, $\theta=0$.
+- [ ] Both charges execute simple harmonic motion.
+- [ ] Both charges continue moving in the direction of displacement.
+- [x] Charge $+q$ executes simple harmonic motion while charge $-q$ moves in the direction of its displacement.
+- [ ] Charge $-q$ executes simple harmonic motion while charge $+q$ moves in the direction of its displacement.
+
+For $+q$, the resultant force near the midpoint is restoring: $F\approx-\lambda qx/(\pi\varepsilon_0r^2)$, so the motion is SHM. Reversing the sign of the test charge reverses the force, making the equilibrium unstable.
 </Quiz>
 
-<Quiz id="ecf-adv-08" title="Dipole field direction">
-At a distant point on the equatorial line of an electric dipole, the electric field is:
+<Quiz id="ecf-adv-2015-p1-q2">
+**Third-party paper record · JEE Advanced 2015 · Paper 1 · Q2 · numerical answer.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2015_p1_p02/)
 
-- [ ] Along the dipole moment
-- [x] Opposite to the dipole moment
-- [ ] Perpendicular to the dipole axis
-- [ ] Zero
+An infinite line charge of density $\lambda$ is parallel to the $y$-axis at $z=\sqrt3a/2$. A rectangular surface $ABCD$ lies in the $xy$-plane, has centre at the origin and dimensions shown. If the magnitude of flux through it is $\lambda L/(n\varepsilon_0)$, find $n$.
+
+![JEE Advanced 2015 Paper 1 Q2 source diagram](https://img.collegepipe.in/ja/JEEADV2015_P1_P02_q.png)
+
+[[6]]
 
 ---
 
-The components along the dipole axis add in the direction from positive to negative charge; hence the field is opposite to $\vec p$.
+The rectangle subtends $60^\circ$ at the line charge. Its flux is one-sixth of the total flux through a cylindrical surface of length $L$, so $\phi=\lambda L/(6\varepsilon_0)$ and $n=6$.
 </Quiz>
 
-<Quiz id="ecf-adv-09" title="Torque from a vector orientation">
-A dipole has $\vec p=p\hat i$ and is placed in $\vec E=E(\hat i+\hat j)/\sqrt2$. The torque vector is:
+<Quiz id="ecf-adv-2014-p1-q8">
+**Third-party paper record · JEE Advanced 2014 · Paper 1 · Q8 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2014_p1_p08/)
 
-- [ ] $pE\hat i$
-- [ ] $pE\hat j$
-- [x] $(pE/\sqrt2)\hat k$
-- [ ] $-(pE/\sqrt2)\hat k$
+Let $E_1(r)$, $E_2(r)$ and $E_3(r)$ be the electric fields at distance $r$ from a point charge $Q$, an infinite line charge of density $\lambda$, and an infinite plane sheet of density $\sigma$, respectively. If $E_1(r_0)=E_2(r_0)=E_3(r_0)$, which statements are correct?
 
----
+![JEE Advanced 2014 Paper 1 Q8 source options](https://img.collegepipe.in/ja/JEEADV2014_P1_P08_q.png)
 
-$
-\begin{aligned}
-\vec\tau&=\vec p\times\vec E\\
-&=p\hat i\times\frac{E}{\sqrt2}(\hat i+\hat j)\\
-&=\frac{pE}{\sqrt2}\hat k
-\end{aligned}
-$
+- [ ] $Q=4\pi\sigma r_0^2$
+- [ ] $r_0=\lambda/(2\pi\sigma)$
+- [x] $E_1(r_0/2)=2E_2(r_0/2)$
+- [ ] $E_2(r_0/2)=4E_3(r_0/2)$
+
+At $r_0$, the three field magnitudes are equal. Halving the distance makes the point-charge field four times larger, the line-charge field twice as large, and the sheet field unchanged. Thus only C is true.
 </Quiz>
 
-### Flux and Gaussian surfaces
+<Quiz id="ecf-adv-2013-p1-q15">
+**Third-party paper record · JEE Advanced 2013 · Paper 1 · Q15 · MSQ.** [CollegePIPE question record](https://collegepipe.in/tests/q/jeeadv2013_p1_p15/)
 
-<Quiz id="ecf-adv-10" title="Charge at a cube vertex">
-A point charge $q$ is placed at a vertex of a cube. The net flux through the three faces not meeting at that vertex is:
+Two non-conducting solid spheres of radii $R$ and $2R$, with uniform volume charge densities $\rho_1$ and $\rho_2$, touch each other. The net electric field is zero at a point on the line joining their centres, at a distance $2R$ from the centre of the smaller sphere. Which values of $\rho_1/\rho_2$ are possible?
 
-- [x] $q/(8\varepsilon_0)$
-- [ ] $q/(6\varepsilon_0)$
-- [ ] $q/(4\varepsilon_0)$
-- [ ] $q/\varepsilon_0$
+![JEE Advanced 2013 Paper 1 Q15 source question and options](https://img.collegepipe.in/ja/JEEADV2013_P1_P15_q.png)
 
----
+- [ ] $-4$
+- [x] $-32/25$
+- [ ] $32/25$
+- [x] $4$
 
-Eight identical cubes can be arranged around the vertex to form a larger cube with the charge at its centre. Total flux through the larger cube is $q/\varepsilon_0$; each small cube contributes $q/(8\varepsilon_0)$. The three faces meeting at the vertex have zero flux because the field is tangent to them.
+There are two possible points on the line at the specified distance. Between the centres, one sphere contributes its external field and the other its internal field, giving $\rho_1/\rho_2=4$. On the far side of the smaller sphere, cancellation gives $\rho_1/\rho_2=-32/25$. Both ratios are therefore possible.
 </Quiz>
 
 <QuizResults />
 
-The 20 items under the Practice headings are independently authored JEE Advanced-level questions. Dated questions above are paraphrased from the cited official papers. Native results require the complete correct set for multi-select questions and do not emulate JEE Advanced's section-specific partial-marking rules.
+The 20-question bank contains 9 official-paper-verified PYQs and 11 third-party paper records. The latter are labelled conservatively and are not claimed as independently matched to the original paper booklets. Native results require the complete correct set for multi-select questions and do not emulate JEE Advanced's section-specific partial-marking rules.

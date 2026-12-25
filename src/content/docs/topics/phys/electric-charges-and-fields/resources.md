@@ -81,10 +81,10 @@ The following is a source map for the current 41-question Board page. Practice q
 - [PreviousYearQuestions — JEE Advanced Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/) — chapter-level locator covering 37 electrostatics questions from 22 official JEE Advanced papers (2016–2026). It separates Electric Charges and Fields topics (Coulomb force, fields, dipoles, flux/Gauss law) from potential/capacitance topics. Each retained item is labelled by year, paper and question number and checked against the official paper/final key where available.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative question papers and final keys. Examples checked for this page include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), [2025 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and the official archive's 2024, 2022 and 2020 papers.
 
-**Electric Charges and Fields — JEE Advanced provenance split:** 9 official-paper-verified PYQs (7 existing choice-based items plus 2022 Paper 2 Q6 and 2020 Paper 1 Q18 converted to numerical Quiz responses), 1 third-party paper record (2024 Paper 2 Q10 numerical response), and 20 independently authored Original Practice questions. The 2025 Paper 1 Q14 matching-list item is a single-correct question with four complete mapping combinations, so its actual choice response is preserved as a native single-choice Quiz. The 2022 Paper 2 Q9 remains a multiple-correct Quiz even though only option B is true.
+**Electric Charges and Fields — JEE Advanced provenance split:** 9 official-paper-verified PYQs (7 choice-based items plus 2022 Paper 2 Q6 and 2020 Paper 1 Q18 as numerical Quiz responses), and 11 third-party paper records (2024 P2 Q10, 2025 P2 Q5/Q7, 2020 P2 Q5, 2019 P1 Q8, 2018 P2 Q3/Q9, 2015 P1 Q2/Q14, 2014 P1 Q8 and 2013 P1 Q15). There are zero original-practice fillers. The 2025 Paper 1 Q14 matching-list item is a single-correct question with four complete mapping combinations, so its actual choice response is preserved as a native single-choice Quiz. The 2022 Paper 2 Q9 remains a multiple-correct Quiz even though only option B is true.
 - [2022 Paper 1 electrostatics solution record](https://cdn1.byjus.com/wp-content/uploads/2022/08/August-28-JEE-Main-Advanced-2022-Paper-1-Physics-Solution.pdf) and [2022 Paper 2 electrostatics solution record](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2022/Solutions/Paper-2/Physics.pdf) were used as independent solution checks; official papers remain the provenance authority.
 
-**Electric Charges and Fields — JEE Main provenance split:** 1 official-paper-verified PYQ (2026, 2 April, Shift 1, Physics Q36; NTA paper and final key checked); 27 third-party paper records, not independently authenticated against the original NTA paper in this pass; and 20 original Practice questions. No publisher/sample questions are included. The JEE Main page orders these tiers as official → third-party → original practice. The JEE Advanced page is documented separately.
+**Electric Charges and Fields — JEE Main provenance split:** 1 official-paper-verified PYQ (2026, 2 April, Shift 1, Physics Q36; NTA paper and final key checked); 19 third-party paper records, not independently authenticated against the original NTA paper in this pass; and zero original Practice questions. No publisher/sample questions are included. The JEE Main page orders these tiers as official → third-party → original practice. The JEE Advanced page is documented separately.
 
 ## Verified CHSE PYQ and paper-scope audit
 
@@ -103,7 +103,7 @@ Only Q31 is treated as the paraphrased 2025(A) annual-paper record; all other Bo
 
 ### Paper sources and answer-key verification
 
-- **Provenance limit:** no original NTA question booklet was independently retrieved and inspected for this bank. An NTA final key can check an answer for a paper code, but does not by itself authenticate that a secondary transcription faithfully reproduces the original question. Accordingly, **all 31 entries are third-party paper records (not official-paper-verified)**.
+- **Provenance limit:** no original NTA question booklet was independently retrieved and inspected for this bank. An NTA final key can check an answer for a paper code, but does not by itself authenticate that a secondary transcription faithfully reproduces the original question. Accordingly, **all 20 selected entries are third-party paper records (not official-paper-verified)**.
 - [Turron — Electric Charges and Fields NEET PYQs](https://www.turron.in/neet/pyq/physics/electric-charges-and-fields) — chapter-wise discovery and option/answer cross-check; secondary archive, not an NTA booklet.
 - [NEETCoaching — Electric Charges and Fields PYQ archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields) — secondary discovery archive with transcription/option-order inconsistencies; do not use its snippet alone to authenticate a question.
 - [VocoStudy — Electric Charges and Fields PYQs](https://www.vocostudy.com/neet/physics/electric-charges-and-fields/pyq) and [Parth Goyal — NEET Physics PYQs](https://parthgoyal.in/neet/pyq/physics/electric-charges-and-fields) — additional secondary locators and solution cross-checks.
@@ -149,7 +149,7 @@ These are final retained page counts; larger numbers above refer to source-candi
 | Bank | Exact count | Retained selection |
 |---|---:|---|
 | Board Questions | 30 | 1 CHSE paper question and 29 CHSE-pattern practice questions. |
-| JEE Advanced | 20 | 9 official-paper-verified PYQs, 1 third-party paper record, 10 original Advanced-level practice questions. |
+| JEE Advanced | 20 | 9 official-paper-verified PYQs and 11 third-party paper records; zero original practice fillers. |
 | JEE Main | 20 | 1 official-paper-verified PYQ and 19 third-party paper records; no original filler. |
 | NEET | 20 | 18 third-party records with final-key cross-checks and 2 additional third-party paper records. |
 
