@@ -283,7 +283,7 @@ A parallel-plate capacitor has plate area $2.0\times10^{-2}\,\mathrm{m^2}$ and s
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q15 (capacitance change on inserting a dielectric); the numerical values are independently written Practice data.
 
-### 14 - Two identical capacitors are connected in series and
+### 14 - Find the ratio of series to parallel equivalent capacitance for two identical capacitors
 
 **CHSE PYQ · 1 mark · paraphrased from the scanned paper**
 
