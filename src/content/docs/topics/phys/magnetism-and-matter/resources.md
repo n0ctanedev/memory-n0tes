@@ -16,7 +16,7 @@ topic: phys
 | CHSE Odisha | Physics Class XII subject syllabus, 2023 | Bar magnet as equivalent solenoid (qualitative); axial/perpendicular fields (qualitative); dipole torque in uniform field (qualitative); field lines; dia-/para-/ferromagnetism, examples, magnetisation and temperature effects. |
 | JEE Main | 2027 Physics Unit 13 | Bar magnet/equivalent solenoid, axial/equatorial fields, torque, field lines, magnetic materials and temperature effects. |
 | NEET UG | 2026 Physics Unit 13 | Bar magnet/equivalent solenoid, axial/equatorial dipole fields, torque, field lines, magnetic materials and temperature effects. |
-| JEE Advanced | 2026 Physics syllabus; 2027 syllabus page checked | No page created: the latest published 2026 syllabus does not list permanent bar magnets, magnetic-material classifications or this chapter's scope. The 2027 syllabus page still states “Coming soon” at the audit date (24 December 2026). |
+| JEE Advanced | 2026 Physics syllabus; 2027 syllabus page checked | The latest published 2026 syllabus does not list permanent bar magnets, magnetic-material classifications or this chapter's scope, so no current-syllabus bank is claimed. A separately labelled **20-question publisher-practice historical bank** exists for enrichment only; it is not a PYQ bank or a current-syllabus checklist. The 2027 syllabus page still states “Coming soon” at the audit date (24 December 2026). |
 
 **Scope exclusions:** Earth's magnetic elements/declination/dip, hysteresis loops, coercivity and retentivity numericals are not listed in the current P5 / JEE Main 2027 Unit 13 / NEET UG 2026 Unit 13 scope. Older textbook or paper questions on those topics are not presented as current-syllabus practice.
 
