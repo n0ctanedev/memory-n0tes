@@ -28,7 +28,7 @@ Integrate $\int 2\,dx$.
 
 $\boxed{2x+C}$.
 
-### 2 - Integrate \int 3x^2\,dx
+### 2 - Integrate three times the square of x
 
 Integrate $\int 3x^2\,dx$.
 
@@ -48,7 +48,7 @@ $\int\left(2x^{1/2}+3x^{-1/2}\right)\,dx=\frac{4}{3}x^{3/2}+6x^{1/2}+C$.
 
 $\boxed{\frac{4}{3}x\sqrt{x}+6\sqrt{x}+C}$.
 
-### 4 - Integrate \int\frac{4}{x}\,dx
+### 4 - Integrate four divided by x
 
 Integrate $\int\frac{4}{x}\,dx$.
 
