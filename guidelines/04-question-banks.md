@@ -34,7 +34,7 @@ Native Starlight Quiz blocks are required for **General MCQ, JEE Main, JEE Advan
 
 ### Interactive Quiz banks
 
-Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question only counts toward its page target when it is represented by a valid Quiz block.
+Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question counts toward the exact page limit only when it is represented by a valid Quiz block.
 
 - Single-correct and multiple-correct questions use the plugin's native checkbox-list syntax (`- [x]` / `- [ ]`). Multiple correct answers are represented by multiple checked choices.
 - Exact-response questions may use the plugin's fill-in-the-blank syntax (`[[answer]]`) only when the original response can be faithfully and deterministically graded by its exact-match behaviour. State any required unit, sign and rounding format in the stem. Do not assume numerical tolerance, aliases or symbolic equivalence.
