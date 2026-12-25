@@ -1,32 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
 <title id="title">Magnetic field at the centre of a circular current loop</title>
-<desc id="desc">A circular N-turn current loop is viewed face-on. Conventional current is counterclockwise as seen by the observer. By the right-hand rule, the magnetic field at the centre points out of the page along the loop axis. The loop radius is R.</desc>
+<desc id="desc">A circular N-turn current loop is viewed face-on. Conventional current is counterclockwise as seen by the observer. By the right-hand rule, the magnetic field at the centre points out of the page, normal to the plane of the loop. The loop radius is R.</desc>
 <g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)">
   <text x="380" y="34" text-anchor="middle" font-size="24" font-weight="700">Circular current loop — face-on view</text>
 </g>
 <circle cx="330" cy="190" r="125" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="6"/>
-<!-- Current arrows: CCW viewed from front. -->
+<!-- Counterclockwise current arrows, both with the same sense. -->
 <path d="M330 65A125 125 0 0 0 205 190" fill="none" stroke="var(--n0ct-accent)" stroke-width="5" stroke-linecap="round"/>
 <path d="M205 190L205 168L225 181Z" fill="var(--n0ct-accent)"/>
 <path d="M330 315A125 125 0 0 0 455 190" fill="none" stroke="var(--n0ct-accent)" stroke-width="5" stroke-linecap="round"/>
 <path d="M455 190L433 199L445 176Z" fill="var(--n0ct-accent)"/>
-<!-- Axis/field direction from the page towards the observer. -->
-<circle cx="330" cy="190" r="19" fill="none" stroke="var(--n0ct-secondary)" stroke-width="3"/>
+<!-- A dot at the centre represents B normal to the loop and directed towards the observer. -->
+<circle cx="330" cy="190" r="18" fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary)" stroke-width="3"/>
 <circle cx="330" cy="190" r="6" fill="var(--n0ct-secondary)"/>
-<path d="M330 190L330 67" stroke="var(--n0ct-secondary)" stroke-width="3" stroke-dasharray="6 6"/>
-<path d="M330 67L319 85M330 67L341 85" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-<path d="M330 190L330 66" stroke="var(--n0ct-secondary)" stroke-width="3" opacity="0"/>
-<path d="M330 190L330 190" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-<path d="M330 190L330 190" stroke="var(--n0ct-secondary)" stroke-width="3"/>
-<!-- Radius indicator. -->
-<path d="M330 190L455 190" stroke="var(--n0ct-text-muted)" stroke-width="2.5" stroke-dasharray="6 5"/>
+<!-- Radius indication only; no in-plane arrow is used for the axial field. -->
+<path d="M330 190H455" stroke="var(--n0ct-text-muted)" stroke-width="2.5" stroke-dasharray="6 5"/>
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
   <text x="356" y="180">R</text>
   <text x="487" y="113">I (counterclockwise)</text>
   <text x="487" y="160">B at centre: ⊙</text>
-  <text x="487" y="207">Direction: out of page</text>
+  <text x="487" y="207">Normal to loop, out of page</text>
   <text x="487" y="270">For N turns:</text>
   <text x="487" y="302">B = μ₀NI/(2R)</text>
-  <text x="330" y="355" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">The field at the centre is normal to the plane of the loop.</text>
+  <text x="330" y="355" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">The field at the centre is perpendicular to the plane of the loop.</text>
 </g>
 </svg>
