@@ -84,15 +84,15 @@ Do not create empty/generic pages to fill a folder. Formula sheets and derivatio
 
 ## 6. Class XII question banks
 
-Apply `guidelines/04-question-banks.md` without weakening the minimums:
+Apply `guidelines/04-question-banks.md` and the exact stop-at-quota source-allocation rule:
 
-| Page | Minimum |
+| Page | Exact required count |
 |---|---:|
-| General MCQ | 25 distinct native Quiz questions |
-| Boards Questions | 30 distinct written-response questions for CHSE Class XII |
-| JEE Main | 20 distinct questions when the current syllabus includes the chapter |
-| JEE Advanced | 20 distinct questions when the current syllabus includes the chapter |
-| NEET | 20 distinct questions when the current syllabus includes the chapter |
+| General MCQ | **25 exactly** distinct native Quiz questions |
+| Boards Questions | **30 exactly** distinct written-response questions for CHSE Class XII |
+| JEE Main | **20 exactly** distinct questions when the current syllabus includes the chapter |
+| JEE Advanced | **20 exactly** distinct questions when the current syllabus includes the chapter |
+| NEET | **20 exactly** distinct questions when the current syllabus includes the chapter |
 
 - Research official-paper-verified PYQs first, then third-party paper records, then published sample/publisher questions, and finally original difficult practice for a documented gap.
 - Preserve actual response formats and source diagrams; never fabricate provenance or official-key checks.

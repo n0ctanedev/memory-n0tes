@@ -19,10 +19,10 @@ Before a PR, confirm:
 - JEE Main and JEE Advanced have received a documented graph/diagram-source audit; preserve real PYQ figures and include original, clearly labelled graphical Practice questions wherever the subject supports them.
 - Each chapter should search for distinct Quick Revision and Chapter One-Shot candidates; Focused Revision and Extended Chapter One-Shot are optional. Under-30-minute, 15–20-minute and 120–150-minute bands are preferences, not hard gates. For every slot, search official PW channels first and the official Next Toppers - 12th Science channel second. No other channels are permitted. Spoken instruction must be Hindi; English technical terms are acceptable, but English-medium narration is not. Verify channel family and language before embedding. Add eligible public candidates without waiting for full metadata; keep unknown duration, educator, publication date and coverage details unclaimed. Never embed a video explicitly marked private, members-only, deleted or unavailable.
 - Record the public video title, channel, educator, language, runtime and chapter scope to the extent those details are available. A public YouTube result or channel post is sufficient to add a useful candidate; a fetch/preview error does not prove that a video is private. Do not invent missing metadata.
-- Boards Questions begins with a section index, contains at least **30 distinct numbered written-response questions**, and supplies complete, checked worked answers in the established Markdown format. Use 2-, 3- and 5-mark styles; no MCQs or native Quiz blocks.
+- Boards Questions begins with a section index, contains **exactly 30 distinct numbered written-response questions**, and supplies complete, checked worked answers in the established Markdown format. Use 2-, 3- and 5-mark styles; no MCQs or native Quiz blocks.
 - Maths Board source priority was followed: Elements textbook first, then verified official CHSE question banks/actual CHSE papers, then Odisha Government CHSE-pattern workbooks/question banks, and clearly labelled original practice only for a documented remaining gap. Each item has verified provenance and CHSE M1 scope.
-- General MCQ contains at least **25 distinct native Quiz blocks**, with stable unique IDs, keyed answers and explanations.
-- Every applicable JEE Main page and JEE Advanced page contains at least **20 distinct questions**; every applicable NEET page also contains at least **20**.
+- General MCQ contains **exactly 25 distinct native Quiz blocks**, with stable unique IDs, keyed answers and explanations.
+- Every applicable JEE Main, JEE Advanced and NEET page contains **exactly 20 distinct questions**; no applicable entrance page may contain more or fewer.
 - Each question bank covers the full applicable syllabus, with varied question types and a progressive spread of difficulty.
 - CHSE PYQs are not confused with probable/sample questions; PYQ year/paper/shift and official answer record are verified.
 - Entrance PYQs carry the correct year/paper/session and worked explanations.
@@ -44,13 +44,13 @@ Before a PR, confirm:
 - `integrations.tags.show` is false so internal search tags are not displayed as page chips.
 - Question banks, derivations, diagrams/processes and resources do not receive these internal concept tags.
 
-A page below its minimum is incomplete. Do not report it as finished or merge it as a completed question bank.
+A bank below or above its exact count is incomplete. Do not report it as finished or merge it as a completed question bank. Exact quotas are CI-enforced for every applicable page.
 
 ## Question-bank validation
 
-The content validator counts numbered `Q01`, `Q02`, … written-response headings for Boards Questions and checks for a worked **Answer** or **Solution** in every question section; it does not count or require Quiz blocks on Board pages. Native `<Quiz>` quotas apply only to General MCQ, JEE Main, JEE Advanced and NEET. Every Quiz must have a unique stable ID, a keyed response, a post-submission explanation and a valid response syntax supported by the locked integration. Every interactive bank page with quizzes must have exactly one `QuizResults` after the final question. Any details/summary/disclosure use or legacy question wrapper in a question-bank page is a validation error.
+The content validator counts exact `### <number> - <concise question summary>` written-response headings for Boards Questions and checks for a worked **Answer** or **Solution** in every question section; it does not count or require Quiz blocks on Board pages. Native `<Quiz>` quotas apply only to General MCQ, JEE Main, JEE Advanced and NEET. Every Quiz must have a unique stable ID, a keyed response, a post-submission explanation and a valid response syntax supported by the locked integration. Every interactive bank page with quizzes must have exactly one `QuizResults` after the final question. Any details/summary/disclosure use or legacy question wrapper in a question-bank page is a validation error.
 
-A question whose source response cannot be represented faithfully remains a documented technical blocker; do not count it toward the page quota and do not weaken the validator to pass it.
+A question whose source response cannot be represented faithfully remains a documented technical blocker; do not count it toward the page quota and do not weaken the validator to pass it. Validate exact counts (not minimums) and the provenance tier sequence; after the final selected item reaches the quota, no lower-tier item may appear in that bank.
 
 ## Organic Foundations — Class XI single-page exception
 
