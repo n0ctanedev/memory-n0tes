@@ -153,7 +153,8 @@ Find the area bounded by $y=x$, the $x$-axis and the ordinates $x=-2$ and $x=2$.
 
 **Solution**
 
-\[
+$$
+
 A=\int_{-2}^{0}(-x)\,dx+\int_0^2x\,dx=2+2=4\text{ sq units.}
 
 ## 3 Marks
@@ -275,7 +276,8 @@ A&=\int_{-1/2}^{1}\left(\frac{y+1}{4}-\frac{y^2}{2}\right)dy\\
 &=\left[\frac{y^2}{8}+\frac y4-\frac{y^3}{6}\right]_{-1/2}^{1}
 =\frac9{32}\text{ sq unit.}
 \end{aligned}
-\]
+
+$$
 
 The workbook's printed key lists $1/4$; direct evaluation of the printed curves gives $9/32$, so the worked answer corrects that key entry.
 
@@ -286,9 +288,11 @@ Find the area of the portion of the ellipse $\frac{x^2}{12}+\frac{y^2}{16}=1$ be
 
 **Solution**
 
-\[
+$$
+
 A=2\int_0^3 4\sqrt{1-\frac{x^2}{12}}\,dx.
-\]
+
+$$
 
 Put $x=2\sqrt3\sin\theta$; the upper limit is $\theta=\pi/3$:
 

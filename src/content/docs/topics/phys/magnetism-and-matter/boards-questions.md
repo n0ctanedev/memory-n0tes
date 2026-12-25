@@ -25,9 +25,11 @@ Define intensity of magnetisation. How is it related to magnetic field intensity
 
 **Answer:** Magnetisation $M$ is the net magnetic dipole moment per unit volume:
 
-\[
+$$
+
 M=\frac{m_{\mathrm{net}}}{V}
-\]
+
+$$
 
 For a linear isotropic material, $M=\chi_m H$, where $\chi_m$ is magnetic susceptibility. SI units of $M$ and $H$ are $\mathrm{A\,m^{-1}}$.
 
@@ -226,16 +228,20 @@ Convert the field: $800\,\mathrm G=0.08\,\mathrm T$.
 
 Using $\tau=mB\sin\theta$,
 
-\[
+$$
+
 m=\frac{0.016}{0.08\sin30^\circ}=0.40\,\mathrm{A\,m^2}.
-\]
+
+$$
 
 The most stable and unstable orientations are $0^\circ$ and $180^\circ$. Since $U=-mB\cos\theta$,
 
-\[
+$$
+
 W=U_{180^\circ}-U_{0^\circ}=2mB
 =2(0.40)(0.08)=0.064\,\mathrm J.
-\]
+
+$$
 
 ### 2 - Magnetic field of a bar magnet as an equivalent solenoid
 
@@ -245,9 +251,11 @@ Explain the equivalent-solenoid picture of a bar magnet. Include the magnetic mo
 
 **Answer:** A current-carrying solenoid produces a field pattern similar to that of a bar magnet. A bar magnet can therefore be modelled as many microscopic circulating currents. Its magnetic moment is the moment of an equivalent solenoid:
 
-\[
+$$
+
 m=NIA.
-\]
+
+$$
 
 The field lines form continuous closed loops. Cutting the magnet produces smaller complete magnets, not isolated poles.
 
@@ -259,16 +267,20 @@ A magnetic dipole of moment $m$ is placed at angle $\theta$ in a uniform field $
 
 **Answer:**
 
-\[
+$$
+
 \vec\tau=\vec m\times\vec B,
 \qquad \tau=mB\sin\theta.
-\]
+
+$$
 
 The torque tends to align the dipole with the field. Parallel alignment ($\theta=0$) is stable and has minimum energy; antiparallel alignment ($\theta=180^\circ$) is unstable and has maximum energy.
 
-\[
+$$
+
 U=-\vec m\cdot\vec B=-mB\cos\theta.
-\]
+
+$$
 
 At $90^\circ$, torque magnitude is maximum and potential energy is zero under this reference convention.
 
@@ -295,9 +307,11 @@ Explain how temperature affects paramagnetic and ferromagnetic materials. Includ
 
 **Answer:** In a paramagnet, thermal agitation opposes alignment with an applied field. In the Curie-law range,
 
-\[
+$$
+
 \chi_m=\frac{C}{T}.
-\]
+
+$$
 
 In a ferromagnet, neighbouring atomic moments align cooperatively within domains. An unmagnetised specimen can have nearly zero net moment because its domains point in different directions. Heating weakens this order; above the Curie temperature, the material becomes paramagnetic.
 
@@ -309,9 +323,11 @@ State Gauss's law for magnetism and explain how it accounts for the closed-loop 
 
 **Answer:**
 
-\[
+$$
+
 \oint_S\vec B\cdot d\vec S=0.
-\]
+
+$$
 
 The net magnetic flux through any closed surface is zero. There are no isolated magnetic monopoles acting as sources or sinks of $\vec B$. A field line that enters a closed surface must leave it, so magnetic field lines form continuous closed loops. Outside a bar magnet they run from N to S; inside they return from S to N.
 
@@ -331,15 +347,19 @@ For a linear isotropic material, derive the relation between relative permeabili
 
 **Answer:** By definition $\vec B=\mu_0(\vec H+\vec M)$ and for a linear material $\vec M=\chi_m\vec H$.
 
-\[
+$$
+
 \vec B=\mu_0(1+\chi_m)\vec H
-\]
+
+$$
 
 Comparing with $\vec B=\mu\vec H=\mu_0\mu_r\vec H$ gives
 
-\[
+$$
+
 \mu_r=1+\chi_m.
-\]
+
+$$
 
 Diamagnets have $\chi_m<0$, so $\mu_r<1$. Paramagnets have small $\chi_m>0$, so $\mu_r>1$.
 
