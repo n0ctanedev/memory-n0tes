@@ -21,7 +21,7 @@ All 30 questions below are independently worded **Probable** written-response pr
 
 ## 2 Marks
 
-### 1 - For $2A\rightarrow B$, the concentration of A falls from
+### 1 - Calculate the average disappearance rate for 2A → B from a concentration change
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: average-rate numerical**
 
@@ -111,7 +111,7 @@ t_{1/2}&=\frac{0.60}{2(0.015)}\\
 \end{aligned}
 $
 
-### 7 - A zero-order reaction starts at $0.90\ \mathrm{mol\,L^{-1}}$. After $20$
+### 7 - Find the rate constant for a zero-order reaction after 20 minutes
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: zero-order concentration-time calculation**
 
@@ -223,7 +223,7 @@ On a concentration–time graph, average rate is the magnitude of a secant slope
 
 **Answer:** A catalyst changes the rate of a reaction by providing an alternative reaction pathway. A positive catalyst increases the rate and is regenerated at the end; it is not consumed in the overall reaction. The rate change is observed under otherwise comparable conditions.
 
-### 5 - What is a rate law? Why must its exponents
+### 5 - Define the rate law and explain why its exponents are determined experimentally
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III: rate law and order**
 
@@ -367,13 +367,13 @@ $
 
 Thus 25% remains and 75% has reacted.
 
-### 16 - On which factor does the specific rate constant of
+### 16 - Identify the factor that controls the specific rate constant
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III, Group A Q5: dependence of specific rate constant**
 
 **Answer:** **Temperature.** At a fixed temperature, the specific rate constant does not depend on the instantaneous reactant or product concentrations or on elapsed time. Changing temperature changes the value of the rate constant.
 
-### 17 - Define threshold energy and activation energy. State the relation
+### 17 - Define threshold and activation energies and state the relation between them
 
 **Probable · CHSE Chemistry Question Bank 2023, Unit III, Group B Q16 and Group A Q25 (threshold and activation energy); NCERT Class XII Chemistry, Chemical Kinetics**
 
