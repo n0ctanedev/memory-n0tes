@@ -84,7 +84,7 @@ The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi M
 - No standalone formula sheet: the CHSE core does not contain a substantial set of formulas that warrants a separate chapter sheet.
 - A separate Advanced page holds 18 historical IIT-JEE records plus two clearly labelled publisher-practice items; it is not a current-syllabus bank.
 - The Board Questions page contains 30 independently written, clearly labelled **Original practice — not a PYQ** questions. No unverified question has been attributed to a CHSE annual examination year.
-- Practice counts: 25 General MCQ; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 20 exact entries (18 historical IIT-JEE records + 2 publisher practice; not current JEE Advanced coverage); 20 NEET entries (the existing 8 legacy original-practice entries were not changed in this focused update).
+- Practice counts: 25 General MCQ; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 20 exact entries (18 historical IIT-JEE records + 2 publisher practice; not current JEE Advanced coverage); 20 third-party NEET/AIPMT paper records (12 retained from the 2019–2026 source pool plus eight additional 2005–2018 records from the RankUp archive); zero original-practice fillers.
 
 ## Final exact question-bank selection
 
