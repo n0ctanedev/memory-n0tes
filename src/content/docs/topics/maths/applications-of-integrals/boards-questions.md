@@ -255,9 +255,11 @@ Find the area enclosed by $y^2=4x$ and $y=2x$.
 The intersections satisfy $4x^2=4x$, so $x=0,1$ and $y=0,2$.
 
 $
-A=\int_0^1(2\sqrt{x}-2x)\,dx
-=\left[\frac43x^{3/2}-x^2\right]_0^1
-=\frac13\text{ sq unit.}
+\begin{aligned}
+A&=\int_0^1(2\sqrt{x}-2x)\,dx\\
+&=\left[\frac43x^{3/2}-x^2\right]_0^1\\
+&=\frac13\text{ sq unit.}
+\end{aligned}
 $
 ### 6 - Parabola and line with two intersections
 **Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group B, Q3.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
@@ -271,8 +273,8 @@ The intersections satisfy $x=y^2/2$ and $y=4x-1$, giving $2y^2-y-1=0$ and $y=-1/
 $
 \begin{aligned}
 A&=\int_{-1/2}^{1}\left(\frac{y+1}{4}-\frac{y^2}{2}\right)dy\\
-&=\left[\frac{y^2}{8}+\frac y4-\frac{y^3}{6}\right]_{-1/2}^{1}
-=\frac9{32}\text{ sq unit.}
+&=\left[\frac{y^2}{8}+\frac y4-\frac{y^3}{6}\right]_{-1/2}^{1}\\
+&=\frac9{32}\text{ sq unit.}
 \end{aligned}
 $
 The workbook's printed key lists $1/4$; direct evaluation of the printed curves gives $9/32$, so the worked answer corrects that key entry.
@@ -289,8 +291,10 @@ $
 Put $x=2\sqrt3\sin\theta$; the upper limit is $\theta=\pi/3$:
 
 $
-A=16\sqrt3\left[\frac\theta2+\frac{\sin2\theta}{4}\right]_0^{\pi/3}
-=6+\frac{8\sqrt3\pi}{3}\text{ sq units.}
+\begin{aligned}
+A&=16\sqrt3\left[\frac\theta2+\frac{\sin2\theta}{4}\right]_0^{\pi/3}\\
+&=6+\frac{8\sqrt3\pi}{3}\text{ sq units.}
+\end{aligned}
 $
 ### 8 - Area of a semicubical region
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 2.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=171)
@@ -304,6 +308,7 @@ $
 A&=\int_a^{2a}a^{1/3}y^{2/3}\,dy\\
 &=\frac35a^{1/3}\left[(2a)^{5/3}-a^{5/3}\right]\\
 &=\frac35a^2(2^{5/3}-1)\text{ sq units.}
+\end{aligned}
 $
 ### 9 - Area between a parabola and an oblique line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 3.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=171)
@@ -315,8 +320,10 @@ Find the area bounded by $y^2=2x$ and $x-y=4$.
 Write $x=y^2/2$ and $x=y+4$. Intersections satisfy $y^2=2y+8$, so $y=-2,4$:
 
 $
-A=\int_{-2}^{4}\left(y+4-\frac{y^2}{2}\right)dy
-=18\text{ sq units.}
+\begin{aligned}
+A&=\int_{-2}^{4}\left(y+4-\frac{y^2}{2}\right)dy\\
+&=18\text{ sq units.}
+\end{aligned}
 $
 ### 10 - Area between a cubic and a straight line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q3.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
@@ -328,9 +335,11 @@ Find the area enclosed by $y=x^3$, $y=x+6$ and the $y$-axis.
 The curves meet at $x=2$ in the non-negative region:
 
 $
-A=\int_0^2(x+6-x^3)\,dx
-=\left[\frac{x^2}{2}+6x-\frac{x^4}{4}\right]_0^2
-=10\text{ sq units.}
+\begin{aligned}
+A&=\int_0^2(x+6-x^3)\,dx\\
+&=\left[\frac{x^2}{2}+6x-\frac{x^4}{4}\right]_0^2\\
+&=10\text{ sq units.}
+\end{aligned}
 $
 ### 11 - Area between a parabola and a line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
@@ -352,8 +361,10 @@ Find the area under $y=\sqrt{4-x^2}$ between $x=0$ and $x=2$.
 **Solution**
 
 $
-A=\int_0^2\sqrt{4-x^2}\,dx
-=\frac14\pi(2)^2=\pi\text{ sq units.}
+\begin{aligned}
+A&=\int_0^2\sqrt{4-x^2}\,dx\\
+&=\frac14\pi(2)^2=\pi\text{ sq units.}
+\end{aligned}
 $
 ### 13 - Area under a shifted square-root curve
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q11.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
@@ -363,9 +374,11 @@ Find the area under $y=\sqrt{x-1}$ between $x=1$ and $x=5$.
 **Solution**
 
 $
-A=\int_1^5\sqrt{x-1}\,dx
-=\left[\frac23(x-1)^{3/2}\right]_1^5
-=\frac{16}{3}\text{ sq units.}
+\begin{aligned}
+A&=\int_1^5\sqrt{x-1}\,dx\\
+&=\left[\frac23(x-1)^{3/2}\right]_1^5\\
+&=\frac{16}{3}\text{ sq units.}
+\end{aligned}
 $
 ## 5 Marks
 
@@ -471,8 +484,10 @@ Find the area enclosed in the first quadrant by the $x$-axis, the line $y=x$ and
 The line meets the circle at $(4,4)$, and the circle meets the positive $x$-axis at $(4\sqrt2,0)$. Split at $x=4$:
 
 $
-A=\int_0^4x\,dx+\int_4^{4\sqrt2}\sqrt{32-x^2}\,dx
-=8+(4\pi-8)=4\pi\text{ sq units.}
+\begin{aligned}
+A&=\int_0^4x\,dx+\int_4^{4\sqrt2}\sqrt{32-x^2}\,dx\\
+&=8+(4\pi-8)=4\pi\text{ sq units.}
+\end{aligned}
 $
 ### 6 - Ellipse segment cut by a chord
 **Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group C, Q5.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
@@ -484,8 +499,10 @@ Find the smaller region bounded by the ellipse $\frac{x^2}{9}+\frac{y^2}{4}=1$ a
 The chord joins $(3,0)$ and $(0,2)$. The required segment is the first-quadrant quarter of the ellipse minus the right triangle below the chord:
 
 $
-A=\frac14(\pi\cdot3\cdot2)-\frac12(3)(2)
-=\frac32(\pi-2)\text{ sq units.}
+\begin{aligned}
+A&=\frac14(\pi\cdot3\cdot2)-\frac12(3)(2)\\
+&=\frac32(\pi-2)\text{ sq units.}
+\end{aligned}
 $
 ### 7 - Area between a parabola and a straight line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=173)
@@ -499,8 +516,9 @@ The intersections satisfy $3x^2-6x-24=0$, so $x=-2,4$:
 $
 \begin{aligned}
 A&=\int_{-2}^{4}\left(\frac{3x+12}{2}-\frac{3x^2}{4}\right)dx\\
-&=\left[\frac{3x^2}{4}+6x-\frac{x^3}{4}\right]_{-2}^{4}
-=27\text{ sq units.}
+&=\left[\frac{3x^2}{4}+6x-\frac{x^3}{4}\right]_{-2}^{4}\\
+&=27\text{ sq units.}
+\end{aligned}
 $
 ### 8 - Area of a triangle by integration
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Long Answer Q18.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
@@ -516,4 +534,5 @@ $
 A&=\int_{-1}^{0}\left(4x+5-\frac{x+5}{4}\right)dx\\
 &\quad+\int_0^3\left(-x+5-\frac{x+5}{4}\right)dx\\
 &=\frac{15}{8}+\frac{45}{8}=\frac{15}{2}\text{ sq units.}
+\end{aligned}
 $
