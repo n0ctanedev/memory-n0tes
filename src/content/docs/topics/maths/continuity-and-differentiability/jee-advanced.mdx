@@ -20,8 +20,11 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 Consider
 $
-f(x)=(|x|+|x-1|)\sin x+\lfloor x\sin x\rfloor,
-\qquad -\frac\pi2<x<\frac\pi2.
+\begin{gathered}
+f(x)=(|x|+|x-1|)\sin x+\lfloor x\sin x\rfloor, \\
+\qquad -\frac\pi2<x<\frac\pi2. \\
+
+\end{gathered}
 $
 Let $\alpha$ be the number of points where $f$ is discontinuous and $\beta$ the number where it is not differentiable. Find $\alpha+\beta$.
 
@@ -50,10 +53,16 @@ Since $g(0)=0$, $g'(0)=\lim_{x\to0}g(x)/x=\lim_{x\to0}f(x)$ whenever this deriva
 
 For $\{x\}=x-\lfloor x\rfloor$, define on $(-3,3)$
 $
-f(x)=\lfloor x^3\rfloor\ln(1+\sin^2(\pi\{x\})),
+\begin{gathered}
+f(x)=\lfloor x^3\rfloor\ln(1+\sin^2(\pi\{x\})), \\
+
+\end{gathered}
 $
 $
-g(x)=x^3\sin^2(\pi\ln(1+\{x\})).
+\begin{gathered}
+g(x)=x^3\sin^2(\pi\ln(1+\{x\})). \\
+
+\end{gathered}
 $
 Let $A$ and $B$ be the sets of discontinuities of $f$ and $g$, respectively. Find $|A|+2|B|-|A\cap B|$.
 
@@ -84,7 +93,10 @@ Which statement is true?
 
 The difference quotient at zero is $-2x-x\sin(1/x)\to0$, so $f'(0)=0$ and A is false. For $x\ne0$,
 $
-f'(x)=-4x-2x\sin(1/x)+\cos(1/x).
+\begin{gathered}
+f'(x)=-4x-2x\sin(1/x)+\cos(1/x). \\
+
+\end{gathered}
 $
 The oscillating cosine takes values near $-1$ at arbitrarily small negative $x$, making the derivative negative there; hence no interval $(-\delta,0)$ can be entirely increasing, so C is true. The same oscillation also prevents monotonic decrease on every sufficiently small positive interval, and $f(x)-2=-x^2(2+\sin(1/x))\le0$, so zero is a local maximum, not a minimum.
 </Quiz>
@@ -109,7 +121,10 @@ Which statements are true?
 
 For $x\ne0$,
 $
-f'(x)=\frac{4(\sin x-x\cos x)}{(2x+\sin x)^2}.
+\begin{gathered}
+f'(x)=\frac{4(\sin x-x\cos x)}{(2x+\sin x)^2}. \\
+
+\end{gathered}
 $
 Near zero, $f(x)=\frac73+c x^2+O(x^4)$ with $c>0$, so zero is a local minimum. The nonzero stationary points satisfy $\tan x=x$. There is one such root in each interval $(n\pi,n\pi+\pi/2)$ for positive integer $n$; the derivative changes from positive to negative at odd multiples' intervals and from negative to positive at even ones. This gives three maxima in $[\pi,6\pi]$ and one minimum in $[2\pi,4\pi]$.
 </Quiz>
@@ -140,8 +155,11 @@ For $x\ne0$, the zeros satisfy $\pi/x^2=k\pi$, so $x=1/\sqrt{k}$ for positive in
 
 Let
 $
-f(x)=\lfloor4x\rfloor\left(x-\frac14\right)^2\left(x-\frac12\right),
-\qquad 0<x<1.
+\begin{gathered}
+f(x)=\lfloor4x\rfloor\left(x-\frac14\right)^2\left(x-\frac12\right), \\
+\qquad 0<x<1. \\
+
+\end{gathered}
 $
 Which statements are true?
 
@@ -158,9 +176,12 @@ At $x=3/4$, the floor factor jumps while the polynomial factor is nonzero, so th
 
 Let $\alpha>0$ and define
 $
-f(x)=\sin\left(\frac{\pi x}{12}\right),\qquad
-g(x)=\frac{2\ln(\sqrt{x}-\sqrt{\alpha})}{\ln(e^{\sqrt{x}}-e^{\sqrt{\alpha}})}
-\quad(x>\alpha).
+\begin{gathered}
+f(x)=\sin\left(\frac{\pi x}{12}\right),\qquad \\
+g(x)=\frac{2\ln(\sqrt{x}-\sqrt{\alpha})}{\ln(e^{\sqrt{x}}-e^{\sqrt{\alpha}})} \\
+\quad(x>\alpha). \\
+
+\end{gathered}
 $
 Find $\displaystyle\lim_{x\to\alpha^+}f(g(x))$.
 
@@ -170,9 +191,12 @@ Find $\displaystyle\lim_{x\to\alpha^+}f(g(x))$.
 
 Put $t=\sqrt{x}-\sqrt{\alpha}\to0^+$. Then
 $
-\ln(e^{\sqrt{x}}-e^{\sqrt{\alpha}})
-=\sqrt{\alpha}+\ln(e^t-1)
-=\sqrt{\alpha}+\ln t+o(1).
+\begin{aligned}
+\ln(e^{\sqrt{x}}-e^{\sqrt{\alpha}}) \\
+&=\sqrt{\alpha}+\ln(e^t-1) \\
+&=\sqrt{\alpha}+\ln t+o(1). \\
+
+\end{aligned}
 $
 Thus $g(x)\to2$, and the requested limit is $\sin(2\pi/12)=1/2$.
 </Quiz>
@@ -199,16 +223,22 @@ Find $\displaystyle\lim_{n\to\infty}f(n)$.
 
 The $r$th fraction has the form
 $
-\frac{16r+(9-4r)n-3n^2}{4rn+3n^2}
-=\frac{16r+9n}{n(4r+3n)}-1.
+\begin{aligned}
+\frac{16r+(9-4r)n-3n^2}{4rn+3n^2} \\
+&=\frac{16r+9n}{n(4r+3n)}-1. \\
+
+\end{aligned}
 $
 The $-1$ terms cancel the initial $n$. Hence
 $
-f(n)=\frac1n\sum_{r=1}^{n}
-\frac{16(r/n)+9}{4(r/n)+3}
-\longrightarrow
-\int_0^1\frac{16t+9}{4t+3}\,dt
-=4-\frac34\ln\left(\frac73\right).
+\begin{aligned}
+f(n)=\frac1n\sum_{r=1}^{n} \\
+\frac{16(r/n)+9}{4(r/n)+3} \\
+\longrightarrow \\
+\int_0^1\frac{16t+9}{4t+3}\,dt \\
+&=4-\frac34\ln\left(\frac73\right). \\
+
+\end{aligned}
 $
 </Quiz>
 
@@ -217,9 +247,12 @@ $
 
 If
 $
-\beta=\lim_{x\to0}
-\frac{e^{x^3}-(1-x^3)^{1/3}+\big((1-x^2)^{1/2}-1\big)\sin x}
-{x\sin^2x},
+\begin{gathered}
+\beta=\lim_{x\to0} \\
+\frac{e^{x^3}-(1-x^3)^{1/3}+\big((1-x^2)^{1/2}-1\big)\sin x} \\
+{x\sin^2x}, \\
+
+\end{gathered}
 $
 find $6\beta$.
 
@@ -229,16 +262,22 @@ find $6\beta$.
 
 Using expansions at zero,
 $
-e^{x^3}-(1-x^3)^{1/3}
-=\left(1+x^3+O(x^6)\right)
--\left(1-\frac{x^3}{3}+O(x^6)\right)
-=\frac43x^3+O(x^6),
+\begin{aligned}
+e^{x^3}-(1-x^3)^{1/3} \\
+&=\left(1+x^3+O(x^6)\right) \\
+-\left(1-\frac{x^3}{3}+O(x^6)\right) \\
+&=\frac43x^3+O(x^6), \\
+
+\end{aligned}
 $
 and
 $
-\big(\sqrt{1-x^2}-1\big)\sin x
-=\left(-\frac{x^2}{2}+O(x^4)\right)(x+O(x^3))
-=-\frac12x^3+O(x^5).
+\begin{aligned}
+\big(\sqrt{1-x^2}-1\big)\sin x \\
+&=\left(-\frac{x^2}{2}+O(x^4)\right)(x+O(x^3)) \\
+&=-\frac12x^3+O(x^5). \\
+
+\end{aligned}
 $
 The numerator is therefore $\frac56x^3+o(x^3)$, while $x\sin^2x\sim x^3$. Hence $\beta=5/6$ and $6\beta=5$.
 </Quiz>
@@ -248,7 +287,10 @@ The numerator is therefore $\frac56x^3+o(x^3)$, while $x\sin^2x\sim x^3$. Hence 
 
 Let
 $
-f(x)=\frac{x^2-3x-6}{x^2+2x+4}.
+\begin{gathered}
+f(x)=\frac{x^2-3x-6}{x^2+2x+4}. \\
+
+\end{gathered}
 $
 Which statements are true?
 
@@ -259,7 +301,10 @@ Which statements are true?
 
 Differentiation gives
 $
-f'(x)=\frac{5x(x+4)}{(x^2+2x+4)^2}.
+\begin{gathered}
+f'(x)=\frac{5x(x+4)}{(x^2+2x+4)^2}. \\
+
+\end{gathered}
 $
 The denominator is positive. Thus $f'<0$ on $(-4,0)$ and $f'>0$ on $(0,\infty)$, proving A and B. The global minimum is $f(0)=-3/2$ and the global maximum is $f(-4)=11/6$, so the range is $[-3/2,11/6]$. Hence C and D are false.
 </Quiz>
@@ -269,7 +314,10 @@ The denominator is positive. Thus $f'<0$ on $(-4,0)$ and $f'>0$ on $(0,\infty)$,
 
 Let $f:[-\pi/2,\pi/2]\to\mathbb R$ be continuous, with $f(0)=1$ and
 $
-\int_0^{\pi/3}f(t)\,dt=0.
+\begin{gathered}
+\int_0^{\pi/3}f(t)\,dt=0. \\
+
+\end{gathered}
 $
 Which statements are true?
 
@@ -286,8 +334,11 @@ For A, apply Rolle's theorem to $H(x)=\int_0^x f(t)\,dt-\sin3x$: its values at $
 
 Find the real number $a$ for which
 $
-\lim_{x\to0^+}
-\frac{(1-x)^{1/x}-e^{-1}}{x^a}
+\begin{gathered}
+\lim_{x\to0^+} \\
+\frac{(1-x)^{1/x}-e^{-1}}{x^a} \\
+
+\end{gathered}
 $
 is a nonzero finite real number.
 
@@ -297,10 +348,13 @@ is a nonzero finite real number.
 
 Using $\ln(1-x)=-x-x^2/2+O(x^3)$,
 $
-(1-x)^{1/x}
-=\exp\left(\frac{\ln(1-x)}x\right)
-=e^{-1}\exp\left(-\frac x2+O(x^2)\right)
-=e^{-1}\left(1-\frac x2+O(x^2)\right).
+\begin{aligned}
+(1-x)^{1/x} \\
+&=\exp\left(\frac{\ln(1-x)}x\right) \\
+&=e^{-1}\exp\left(-\frac x2+O(x^2)\right) \\
+&=e^{-1}\left(1-\frac x2+O(x^2)\right). \\
+
+\end{aligned}
 $
 The numerator is asymptotic to $-e^{-1}x/2$, so the only exponent giving a nonzero finite limit is $a=1$.
 </Quiz>
@@ -317,9 +371,12 @@ Let $f(x)=x^3-x^2+(x-1)\sin x$ and let $g:\mathbb R\to\mathbb R$ be arbitrary. D
 
 Here $f(1)=0$ and $f'(1)=1+\sin1\ne0$. If $g$ is continuous at 1, then
 $
-\lim_{x\to1}\frac{h(x)-h(1)}{x-1}
-=\lim_{x\to1}\frac{f(x)}{x-1}g(x)
-=f'(1)g(1),
+\begin{aligned}
+\lim_{x\to1}\frac{h(x)-h(1)}{x-1} \\
+&=\lim_{x\to1}\frac{f(x)}{x-1}g(x) \\
+&=f'(1)g(1), \\
+
+\end{aligned}
 $
 so A holds. If $g$ is differentiable, it is continuous, so the same argument proves C. The converse implications fail: multiplication by a function with a simple zero at 1 can make the product differentiable even when $g$ is not.
 </Quiz>
@@ -329,8 +386,11 @@ so A holds. If $g$ is differentiable, it is continuous, so the same argument pro
 
 For $x\in(-1,1)$, let
 $
-f(x)=|2x-1|+|2x+1|,\qquad
-g(x)=x-\lfloor x\rfloor.
+\begin{gathered}
+f(x)=|2x-1|+|2x+1|,\qquad \\
+g(x)=x-\lfloor x\rfloor. \\
+
+\end{gathered}
 $
 If $c$ and $d$ count the points where $f\circ g$ is discontinuous and not differentiable, respectively, find $c+d$.
 
@@ -346,22 +406,30 @@ For $x\in(-1,0)$, $g(x)=x+1$; for $x\in[0,1)$, $g(x)=x$. On $0\le y<1$, $f(y)=2$
 
 Evaluate
 $
-\lim_{x\to\pi/2}
-\frac{4\sqrt2(\sin3x+\sin x)}
-{2\sin2x\sin(3x/2)+\cos(5x/2)-\left(\sqrt2+\sqrt2\cos2x+\cos(3x/2)\right)}.
-$
+\begin{gathered}
+\lim_{x\to\pi/2} \\
+\frac{4\sqrt2(\sin3x+\sin x)} \\
+{2\sin2x\sin(3x/2)+\cos(5x/2)-\left(\sqrt2+\sqrt2\cos2x+\cos(3x/2)\right)}. \\
 
+\end{gathered}
+$
 [[8]]
 
 ---
 
 Put $x=\pi/2+h$. Taylor expansion gives
 $
-4\sqrt2(\sin3x+\sin x)=16\sqrt2h^2+O(h^4),
+\begin{gathered}
+4\sqrt2(\sin3x+\sin x)=16\sqrt2h^2+O(h^4), \\
+
+\end{gathered}
 $
 while the denominator is
 $
-2\sqrt2h^2+O(h^3).
+\begin{gathered}
+2\sqrt2h^2+O(h^3). \\
+
+\end{gathered}
 $
 The limit is therefore $16\sqrt2/(2\sqrt2)=8$.
 </Quiz>
@@ -371,7 +439,10 @@ The limit is therefore $16\sqrt2/(2\sqrt2)=8$.
 
 Let $f,g:\mathbb R\to\mathbb R$ satisfy
 $
-f(x+y)=f(x)+f(y)+f(x)f(y),\qquad f(x)=xg(x),
+\begin{gathered}
+f(x+y)=f(x)+f(y)+f(x)f(y),\qquad f(x)=xg(x), \\
+
+\end{gathered}
 $
 and $\lim_{x\to0}g(x)=1$. Which statements are true?
 
@@ -382,7 +453,10 @@ and $\lim_{x\to0}g(x)=1$. Which statements are true?
 
 Set $F(x)=1+f(x)$. Then $F(x+y)=F(x)F(y)$, and
 $
-F'(0)=\lim_{x\to0}\frac{f(x)}x=1.
+\begin{gathered}
+F'(0)=\lim_{x\to0}\frac{f(x)}x=1. \\
+
+\end{gathered}
 $
 The multiplicative Cauchy equation and this derivative imply $F(x)=e^x$, so $f(x)=e^x-1$ and A and D hold. If $g(0)=1$, then $g(x)=(e^x-1)/x$ for $x\ne0$ with removable value 1 at zero, so it is differentiable everywhere (B). But $f'(1)=e\ne1$, so C is false.
 </Quiz>
@@ -392,7 +466,10 @@ The multiplicative Cauchy equation and this derivative imply $F(x)=e^x$, so $f(x
 
 Let
 $
-f(x)=a\cos|x^3-x|+b|x|\sin|x^3+x|.
+\begin{gathered}
+f(x)=a\cos|x^3-x|+b|x|\sin|x^3+x|. \\
+
+\end{gathered}
 $
 Which statements are true?
 
@@ -432,7 +509,10 @@ At $x=-\pi/2$, both one-sided values are zero. At zero, the one-sided derivative
 
 Let $f,g:\mathbb R\to\mathbb R$ be non-constant differentiable functions satisfying
 $
-f'(x)=e^{f(x)-g(x)}g'(x)\quad\text{for all }x\in\mathbb R,
+\begin{gathered}
+f'(x)=e^{f(x)-g(x)}g'(x)\quad\text{for all }x\in\mathbb R, \\
+
+\end{gathered}
 $
 with $f(1)=1$ and $g(2)=1$. Which statements are true?
 
@@ -443,11 +523,17 @@ with $f(1)=1$ and $g(2)=1$. Which statements are true?
 
 Multiplying by $e^{-f(x)}$ gives $e^{-f(x)}f'(x)=e^{-g(x)}g'(x)$, so
 $
-\frac{d}{dx}\left(e^{-f(x)}-e^{-g(x)}\right)=0.
+\begin{gathered}
+\frac{d}{dx}\left(e^{-f(x)}-e^{-g(x)}\right)=0. \\
+
+\end{gathered}
 $
 Hence $e^{-f(x)}-e^{-g(x)}$ is constant. Evaluating at $x=1$ and $x=2$ gives
 $
-e^{-f(2)}+e^{-g(1)}=2e^{-1}.
+\begin{gathered}
+e^{-f(2)}+e^{-g(1)}=2e^{-1}. \\
+
+\end{gathered}
 $
 Both terms are positive and therefore each is less than $2/e$, which implies $f(2)>1-\ln2$ and $g(1)>1-\ln2$. Thus B and C hold.
 </Quiz>
