@@ -43,7 +43,7 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 ### Boards Questions — 30 / 30 exact target
 
-- **Boards Questions — 30 exactly.** Four official Odisha Government workbook items, nine published NCERT/NCERT Exemplar items, and 17 clearly labelled original practice questions. The original items are placed after the inspected official and published source tiers; none is described as a CHSE PYQ. Mark labels are suggested answer depth, not official allocations.
+- **Boards Questions — 30 exactly.** Four official Odisha Government workbook items, two third-party transcriptions of CHSE 2024 Board questions (not independently matched to the official paper), nine published NCERT/NCERT Exemplar items, and 15 clearly labelled original practice questions. The original items appear only after the inspected paper and published source tiers. Mark labels are suggested answer depth, not official allocations.
 
 ### General MCQ — 18 / 25 target
 
