@@ -310,7 +310,7 @@ $
 
 Thus $E'=E/16$.
 
-### 21 - Two positive point charges q and 3q are
+### 21 - Find the ratio of field magnitudes produced by charges q and 3q at equal distances
 
 **Practice · 2 marks**
 
