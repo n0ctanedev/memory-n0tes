@@ -17,10 +17,6 @@ topic: phys
 
 ## 2 Marks
 
-## 2 Marks
-
-## 2 Marks
-
 ### 1 - Intensity of magnetisation
 **Official source · Odisha Government Physics Workbook-Cum-Question Bank · Chapter Five · Section B · Q1.**
 
@@ -125,8 +121,6 @@ Write the vector expression for the torque on a magnetic dipole in a uniform mag
 
 ## 3 Marks
 
-## 3 Marks
-
 ### 1 - Temperature dependence of magnetic materials
 **Published practice · NCERT Exemplar, Class XII Physics, Chapter 5, Q5.14.** [NCERT Exemplar PDF](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep105.pdf)
 
@@ -203,10 +197,6 @@ State Curie's law for a paramagnetic material and explain the symbols.
 A specimen of volume $V$ has a resultant magnetic dipole moment $m_{\mathrm{net}}$. Define its magnetisation and state how the value changes if the same moment is confined to half the volume.
 
 **Answer:** $M=m_{\mathrm{net}}/V$. If the moment remains unchanged while the volume is halved, magnetisation doubles: $M'=m_{\mathrm{net}}/(V/2)=2M$.
-
-## 5 Marks
-
-## 5 Marks
 
 ## 5 Marks
 
@@ -314,4 +304,3 @@ $
 \mu_r=1+\chi_m.
 $
 Diamagnets have $\chi_m<0$, so $\mu_r<1$. Paramagnets have small $\chi_m>0$, so $\mu_r>1$.
-

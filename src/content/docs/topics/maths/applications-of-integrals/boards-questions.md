@@ -155,6 +155,7 @@ Find the area bounded by $y=x$, the $x$-axis and the ordinates $x=-2$ and $x=2$.
 $
 A=\int_{-2}^{0}(-x)\,dx+\int_0^2x\,dx=2+2=4\text{ sq units.}
 $
+
 ## 3 Marks
 
 ### 1 - Circle
@@ -261,6 +262,7 @@ A&=\int_0^1(2\sqrt{x}-2x)\,dx\\
 &=\frac13\text{ sq unit.}
 \end{aligned}
 $
+
 ### 6 - Parabola and line with two intersections
 **Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group B, Q3.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
 
@@ -296,6 +298,7 @@ A&=16\sqrt3\left[\frac\theta2+\frac{\sin2\theta}{4}\right]_0^{\pi/3}\\
 &=6+\frac{8\sqrt3\pi}{3}\text{ sq units.}
 \end{aligned}
 $
+
 ### 8 - Area of a semicubical region
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 2.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=171)
 
@@ -310,6 +313,7 @@ A&=\int_a^{2a}a^{1/3}y^{2/3}\,dy\\
 &=\frac35a^2(2^{5/3}-1)\text{ sq units.}
 \end{aligned}
 $
+
 ### 9 - Area between a parabola and an oblique line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 3.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=171)
 
@@ -325,6 +329,7 @@ A&=\int_{-2}^{4}\left(y+4-\frac{y^2}{2}\right)dy\\
 &=18\text{ sq units.}
 \end{aligned}
 $
+
 ### 10 - Area between a cubic and a straight line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q3.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -341,6 +346,7 @@ A&=\int_0^2(x+6-x^3)\,dx\\
 &=10\text{ sq units.}
 \end{aligned}
 $
+
 ### 11 - Area between a parabola and a line
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -353,6 +359,7 @@ The intersections satisfy $x^2=x+2$, so $x=-1,2$:
 $
 A=\int_{-1}^{2}(x+2-x^2)\,dx=\frac92\text{ sq units.}
 $
+
 ### 12 - Area under a semicircle
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q8.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -366,6 +373,7 @@ A&=\int_0^2\sqrt{4-x^2}\,dx\\
 &=\frac14\pi(2)^2=\pi\text{ sq units.}
 \end{aligned}
 $
+
 ### 13 - Area under a shifted square-root curve
 **Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Short Answer Q11.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
 
@@ -380,6 +388,97 @@ A&=\int_1^5\sqrt{x-1}\,dx\\
 &=\frac{16}{3}\text{ sq units.}
 \end{aligned}
 $
+
+### 14 - Ellipse
+**Elements · Chapter 10 · Exercise 10 · Q3(i)**
+
+Determine the total area inside the ellipse
+$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, where $a,b>0$.
+
+**Solution**
+
+The ellipse is symmetric about both coordinate axes. Its first-quadrant area is:
+
+$
+\begin{aligned}
+A_1&=\int_0^a b\sqrt{1-\frac{x^2}{a^2}}\,dx\\
+&=ab\int_0^1\sqrt{1-u^2}\,du\\
+&=\frac{\pi ab}{4}.
+\end{aligned}
+$
+
+All four quadrants have equal area, so:
+
+$
+\boxed{A=4A_1=\pi ab}
+$
+
+### 15 - Area bounded by a line and a circle in the first quadrant
+**Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group B, Q4.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
+
+Find the area enclosed in the first quadrant by the $x$-axis, the line $y=x$ and the circle $x^2+y^2=32$.
+
+**Solution**
+
+The line meets the circle at $(4,4)$, and the circle meets the positive $x$-axis at $(4\sqrt2,0)$. Split at $x=4$:
+
+$
+\begin{aligned}
+A&=\int_0^4x\,dx+\int_4^{4\sqrt2}\sqrt{32-x^2}\,dx\\
+&=8+(4\pi-8)=4\pi\text{ sq units.}
+\end{aligned}
+$
+
+### 16 - Ellipse segment cut by a chord
+**Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group C, Q5.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
+
+Find the smaller region bounded by the ellipse $\frac{x^2}{9}+\frac{y^2}{4}=1$ and the line $\frac{x}{3}+\frac{y}{2}=1$.
+
+**Solution**
+
+The chord joins $(3,0)$ and $(0,2)$. The required segment is the first-quadrant quarter of the ellipse minus the right triangle below the chord:
+
+$
+\begin{aligned}
+A&=\frac14(\pi\cdot3\cdot2)-\frac12(3)(2)\\
+&=\frac32(\pi-2)\text{ sq units.}
+\end{aligned}
+$
+
+### 17 - Area between a parabola and a straight line
+**Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=173)
+
+Find the area enclosed by $y=\frac{3x^2}{4}$ and $3x-2y+12=0$.
+
+**Solution**
+
+The intersections satisfy $3x^2-6x-24=0$, so $x=-2,4$:
+
+$
+\begin{aligned}
+A&=\int_{-2}^{4}\left(\frac{3x+12}{2}-\frac{3x^2}{4}\right)dx\\
+&=\left[\frac{3x^2}{4}+6x-\frac{x^3}{4}\right]_{-2}^{4}\\
+&=27\text{ sq units.}
+\end{aligned}
+$
+
+### 18 - Area of a triangle by integration
+**Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Long Answer Q18.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
+
+Using integration, find the area of the triangle with vertices $(-1,1)$, $(0,5)$ and $(3,2)$.
+
+**Solution**
+
+The side equations are $y=4x+5$ on $[-1,0]$, $y=-x+5$ on $[0,3]$, and $y=(x+5)/4$ as the lower boundary:
+
+$
+\begin{aligned}
+A&=\int_{-1}^{0}\left(4x+5-\frac{x+5}{4}\right)dx\\
+&\quad+\int_0^3\left(-x+5-\frac{x+5}{4}\right)dx\\
+&=\frac{15}{8}+\frac{45}{8}=\frac{15}{2}\text{ sq units.}
+\end{aligned}
+$
+
 ## 5 Marks
 
 ### 1 - Sine and cosine
@@ -442,97 +541,8 @@ A&=\int_{-1}^{1}\left(1+\sqrt{1-y^2}-y^2\right)dy\\
 \end{aligned}
 $
 
-## 3 Marks
-
-### 4 - Ellipse
-**Elements · Chapter 10 · Exercise 10 · Q3(i)**
-
-Determine the total area inside the ellipse
-$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, where $a,b>0$.
-
-**Solution**
-
-The ellipse is symmetric about both coordinate axes. Its first-quadrant area is:
-
-$
-\begin{aligned}
-A_1&=\int_0^a b\sqrt{1-\frac{x^2}{a^2}}\,dx\\
-&=ab\int_0^1\sqrt{1-u^2}\,du\\
-&=\frac{\pi ab}{4}.
-\end{aligned}
-$
-
-All four quadrants have equal area, so:
-
-$
-\boxed{A=4A_1=\pi ab}
-$
-
 ## Source and syllabus note
 
 - This page contains all 16 subparts in *Elements of Mathematics, Class XII*, Chapter 10, Exercise 10. There are no repeated entries and no invented questions.
 - The CHSE syllabus describes areas under simple curves, particularly lines, circles, parabolas and ellipses in standard form. The full Elements exercise also includes exponential, trigonometric and $y^2=x^3$ questions. They are retained because they are actual textbook exercise questions; their inclusion does not claim that every subpart is within the current CHSE examination scope.
 - These are textbook practice questions, not authenticated annual CHSE paper questions or JEE PYQs. See [Resources](/topics/maths/applications-of-integrals/resources/) for the textbook and syllabus references.
-
-### 5 - Area bounded by a line and a circle in the first quadrant
-**Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group B, Q4.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
-
-Find the area enclosed in the first quadrant by the $x$-axis, the line $y=x$ and the circle $x^2+y^2=32$.
-
-**Solution**
-
-The line meets the circle at $(4,4)$, and the circle meets the positive $x$-axis at $(4\sqrt2,0)$. Split at $x=4$:
-
-$
-\begin{aligned}
-A&=\int_0^4x\,dx+\int_4^{4\sqrt2}\sqrt{32-x^2}\,dx\\
-&=8+(4\pi-8)=4\pi\text{ sq units.}
-\end{aligned}
-$
-### 6 - Ellipse segment cut by a chord
-**Official source · Odisha Government Workbook-Cum-Question Bank, Chapter 9, Group C, Q5.** [Official workbook PDF](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf#page=152)
-
-Find the smaller region bounded by the ellipse $\frac{x^2}{9}+\frac{y^2}{4}=1$ and the line $\frac{x}{3}+\frac{y}{2}=1$.
-
-**Solution**
-
-The chord joins $(3,0)$ and $(0,2)$. The required segment is the first-quadrant quarter of the ellipse minus the right triangle below the chord:
-
-$
-\begin{aligned}
-A&=\frac14(\pi\cdot3\cdot2)-\frac12(3)(2)\\
-&=\frac32(\pi-2)\text{ sq units.}
-\end{aligned}
-$
-### 7 - Area between a parabola and a straight line
-**Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Solved Example 6.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=173)
-
-Find the area enclosed by $y=\frac{3x^2}{4}$ and $3x-2y+12=0$.
-
-**Solution**
-
-The intersections satisfy $3x^2-6x-24=0$, so $x=-2,4$:
-
-$
-\begin{aligned}
-A&=\int_{-2}^{4}\left(\frac{3x+12}{2}-\frac{3x^2}{4}\right)dx\\
-&=\left[\frac{3x^2}{4}+6x-\frac{x^3}{4}\right]_{-2}^{4}\\
-&=27\text{ sq units.}
-\end{aligned}
-$
-### 8 - Area of a triangle by integration
-**Published practice · NCERT Exemplar Class XII Mathematics, Chapter 8, Long Answer Q18.** [NCERT Exemplar chapter](https://delan5sxrj8jj.cloudfront.net/NCERT-Exemplar/Class-12/Mathematics/NCERT-Exemplar---Mathematics---Class-12.pdf#page=177)
-
-Using integration, find the area of the triangle with vertices $(-1,1)$, $(0,5)$ and $(3,2)$.
-
-**Solution**
-
-The side equations are $y=4x+5$ on $[-1,0]$, $y=-x+5$ on $[0,3]$, and $y=(x+5)/4$ as the lower boundary:
-
-$
-\begin{aligned}
-A&=\int_{-1}^{0}\left(4x+5-\frac{x+5}{4}\right)dx\\
-&\quad+\int_0^3\left(-x+5-\frac{x+5}{4}\right)dx\\
-&=\frac{15}{8}+\frac{45}{8}=\frac{15}{2}\text{ sq units.}
-\end{aligned}
-$
