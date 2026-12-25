@@ -32,7 +32,7 @@
   <text x="360" y="202" text-anchor="middle" fill="var(--n0ct-text-primary)">Ammeter</text>
   <text x="570" y="200" text-anchor="middle" fill="var(--n0ct-text-primary)">Test resistor R</text>
   <text x="420" y="324" text-anchor="end" fill="var(--n0ct-text-primary)">Voltmeter</text>
-  <text x="105" y="285" text-anchor="middle" fill="var(--n0ct-text-primary)">+</text>
+  <text x="138" y="225" fill="var(--n0ct-text-primary)">+</text><text x="138" y="247" fill="var(--n0ct-text-primary)">−</text>
 </g>
 <!-- I–V axes: I is vertical, V is horizontal. -->
 <g fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
