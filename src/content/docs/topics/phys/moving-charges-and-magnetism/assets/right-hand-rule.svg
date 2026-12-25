@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" role="img" aria-labelledby="title desc">
 <title id="title">Right-hand thumb rule for a straight current-carrying conductor</title>
-<desc id="desc">Two consistent views show the right-hand grip rule. In the side view, conventional current flows upward in a vertical straight wire, and the magnetic field circles the wire. In the top view, current is out of the page and the magnetic field direction is counterclockwise when viewed from above.</desc>
+<desc id="desc">Two consistent views illustrate the right-hand grip rule. Conventional current flows upward in the straight conductor. Viewed from above, current is out of the page and the magnetic field circles counterclockwise around the wire.</desc>
 <g font-family="system-ui,sans-serif" fill="var(--n0ct-text-primary)">
   <text x="205" y="34" text-anchor="middle" font-size="23" font-weight="700">Side view</text>
   <text x="615" y="34" text-anchor="middle" font-size="23" font-weight="700">View from above</text>
 </g>
-<!-- Side view: conductor and field-loop perspective. -->
+<!-- Side view: a vertical conductor with circular magnetic field lines around it. -->
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M205 290V76" stroke="var(--n0ct-secondary)" stroke-width="13"/>
   <path d="M205 76L190 99M205 76L220 99" stroke="var(--n0ct-secondary)" stroke-width="4"/>
   <ellipse cx="205" cy="185" rx="124" ry="49" stroke="var(--n0ct-accent)" stroke-width="4"/>
-  <path d="M326 185L305 169M326 185L303 199" stroke="var(--n0ct-accent)" stroke-width="4"/>
+  <path d="M326 185L304 171M326 185L304 199" stroke="var(--n0ct-accent)" stroke-width="4"/>
   <path d="M205 290V76" stroke="var(--n0ct-text-primary)" stroke-width="2" stroke-dasharray="6 8"/>
 </g>
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
   <text x="230" y="70">I upward</text>
-  <text x="65" y="250">B wraps around wire</text>
-  <text x="205" y="326" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">The field is tangent to concentric circles.</text>
+  <text x="65" y="250">B circles the wire</text>
+  <text x="205" y="326" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">The magnetic field is tangent to concentric circles.</text>
 </g>
-<!-- Top view: dot for current out of the page; CCW arrow on the circular field line. -->
-<circle cx="615" cy="183" r="7" fill="var(--n0ct-text-primary)"/>
-<circle cx="615" cy="183" r="4" fill="var(--n0ct-text-primary)"/>
+<!-- Top view: dot is current toward the observer; B is counterclockwise. -->
 <circle cx="615" cy="183" r="116" fill="none" stroke="var(--n0ct-accent)" stroke-width="4"/>
-<path d="M516 124A116 116 0 0 1 571 75" fill="none" stroke="var(--n0ct-accent)" stroke-width="4" stroke-linecap="round"/>
-<path d="M571 75L550 76L563 94Z" fill="var(--n0ct-accent)"/>
+<path d="M571 75A116 116 0 0 0 516 124" fill="none" stroke="var(--n0ct-accent)" stroke-width="4" stroke-linecap="round"/>
+<path d="M516 124L517 101L538 119Z" fill="var(--n0ct-accent)"/>
+<circle cx="615" cy="183" r="9" fill="var(--n0ct-text-primary)"/>
+<circle cx="615" cy="183" r="3" fill="var(--n0ct-surface)"/>
 <g font-family="system-ui,sans-serif" font-size="18" fill="var(--n0ct-text-primary)">
   <text x="615" y="211" text-anchor="middle">I out of page (⊙)</text>
-  <text x="615" y="59" text-anchor="middle">B is counterclockwise</text>
+  <text x="615" y="59" text-anchor="middle">B counterclockwise</text>
   <text x="615" y="326" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">Reverse the current and the field direction reverses.</text>
 </g>
 </svg>
