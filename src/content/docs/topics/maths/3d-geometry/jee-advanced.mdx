@@ -1,0 +1,299 @@
+---
+title: "Three-Dimensional Geometry — JEE Advanced"
+description: "Exactly 20 supported-format questions: three IIT-paper-verified items and seventeen secondary-archive PYQ records."
+topic: maths
+sidebar:
+  label: "JEE Advanced"
+  order: 6
+tags:
+  - "JEE Advanced 3D geometry"
+  - "Planes"
+  - "Lines in space"
+  - "Shortest distance"
+  - "Reflection in a plane"
+  - "Angle between planes"
+  - "Distance from point to plane"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Three-Dimensional Geometry — JEE Advanced
+
+**20 questions exactly · 3 verified against IIT-hosted question papers + 17 secondary-archive records · 0 original fillers.**
+
+<Callout tone="note" title="Syllabus year">
+  The plane material in this entrance bank follows the latest published JEE Advanced syllabus, **2026**. On 26 December 2026 the official 2027 syllabus was still marked “Coming soon”. Recheck the official syllabus when it is published. These plane problems are not part of the CHSE or JEE Main 2027 core chapter.
+</Callout>
+
+**Format policy:** only the supported single-correct, multiple-correct and numerical formats are included. Five matching-type archive questions were deliberately omitted because the chapter quiz integration does not represent matching questions faithfully. Each question is labelled as either IIT-paper verified or a secondary archive record. Where a secondary source supplied the only final key, the solution is independently checked below where a direct calculation is practical.
+
+## A · Verified against IIT-hosted question papers
+
+<Quiz id="math-3d-adv-2026-p1-q6" autoNumber={true} autoSubmit={true}>
+**IIT-paper verified · JEE Advanced 2026 · Paper 1 · Q6 · Multiple correct**
+
+A plane $P$ contains the line
+$\frac{x-1}{2}=\frac{y-3}{3}=\frac{z+2}{1}$
+and is perpendicular to the plane $x+2y+3z=4$. A parallel plane $P_1$ passes through $(4,2,2)$. Which statements are true?
+
+- [x] **A.** $P$ is $7x-5y+z=-10$.
+- [ ] **B.** The distance between $P$ and $P_1$ is $30$.
+- [ ] **C.** The distance of $P$ from the origin is $2\sqrt3$.
+- [x] **D.** The acute angle between $P$ and $2x+2y+z=3$ is $\cos^{-1}\!\left(\frac1{3\sqrt3}\right)$.
+
+**Explanation:** The required normal is perpendicular to both $(2,3,1)$ and $(1,2,3)$, so it is parallel to $(7,-5,1)$. Substitution of $(1,3,-2)$ gives $7x-5y+z=-10$. Its normal has magnitude $5\sqrt3$; the distance from the origin is $10/(5\sqrt3)=2/\sqrt3$, not $2\sqrt3$. The parallel plane through $(4,2,2)$ is $7x-5y+z=20$, so the separation is $30/(5\sqrt3)=2\sqrt3$, not 30. The dot product with the second plane's normal $(2,2,1)$ is $5$, giving the cosine $1/(3\sqrt3)$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2026-p2-q7" autoNumber={true} autoSubmit={true}>
+**IIT-paper verified · JEE Advanced 2026 · Paper 2 · Q7 · Multiple correct**
+
+Let $P=(1,2,-1)$, $Q=(2,3,1)$ and let $L=PQ$. Let $S$ be the perpendicular foot from $R=(4,-1,5)$ to $L$. A second line through $R$ meets $L$ at $T$, where $S$ divides $PT$ internally with $PS:ST=1:2$. In triangle $PRT$, which statements are true?
+
+- [x] **A.** The orthocentre is $\left(\frac{23}{5},-4,\frac{31}{5}\right)$.
+- [ ] **B.** The orthocentre is $(4,3,5)$.
+- [ ] **C.** The area is $6\sqrt5$.
+- [x] **D.** The area is $18\sqrt5$.
+
+**Explanation:** The direction of $L$ is $d=Q-P=(1,1,2)$. The perpendicular foot parameter is $t=((R-P)\cdot d)/|d|^2=12/6=2$, so $S=P+2d=(3,4,3)$. Since $PS:ST=1:2$, $T=P+6d=(7,8,11)$. Then $\frac12|(R-P)\times(T-P)|=18\sqrt5$. Checking the two altitude dot products gives orthocentre $\left(23/5,-4,31/5\right)$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2023-p1-q5" autoNumber={true} autoSubmit={true}>
+**IIT-paper verified · JEE Advanced 2023 · Paper 1 · Q5 · Single correct**
+
+For the unit cube with vertices $(0,0,0)$ to $(1,1,1)$, let $F$ contain all twelve face-diagonal lines and $S$ contain all four body-diagonal lines. The maximum shortest distance between one line from $F$ and one line from $S$ is:
+
+- [x] $\frac1{\sqrt6}$
+- [ ] $\frac1{\sqrt8}$
+- [ ] $\frac1{\sqrt3}$
+- [ ] $\frac1{\sqrt{12}}$
+
+**Explanation:** For each face diagonal and body diagonal, use $d=\frac{|(a_2-a_1)\cdot(b_1\times b_2)|}{|b_1\times b_2|}$ when directions are non-parallel, and the parallel-line formula otherwise. Checking the symmetry-distinct pairs gives the largest value $1/\sqrt6$.
+</Quiz>
+
+## B · Secondary archive records — supported formats
+
+<Quiz id="math-3d-adv-2025-p1-q3" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2025 · Paper 1 · Multiple correct**
+
+Let $L_1$ be the intersection of $2x+3y+z=4$ and $x+2y+z=5$. Let $L_2$ pass through $P=(2,-1,3)$ parallel to $L_1$. Let $M$ be $2x+y-2z=6$, with $Q=L_2\cap M$ and $R$ the perpendicular foot from $P$ to $M$. Which statements are true?
+
+- [x] **A.** $PQ=9\sqrt3$.
+- [ ] **B.** $QR=15$.
+- [x] **C.** Area of $\triangle PQR$ is $\frac32\sqrt{234}$.
+- [ ] **D.** The acute angle between $PQ$ and $PR$ is $\cos^{-1}\!\left(\frac1{2\sqrt3}\right)$.
+
+**Explanation:** The direction of $L_1$ is $(1,-1,1)$. Substituting $P+t(1,-1,1)$ in $M$ gives $t=-9$, so $PQ=9\sqrt3$. The plane normal is $(2,1,-2)$; the foot is $R=(4,0,1)$, so $PR=3$. The cross product of $PQ=(-9,9,-9)$ and $PR=(2,1,-2)$ has magnitude $3\sqrt{234}$, giving area $\frac32\sqrt{234}$. The acute angle has cosine $1/(3\sqrt3)$, not the value in D.
+</Quiz>
+
+<Quiz id="math-3d-adv-2024-p1-q5" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2024 · Paper 1 · Multiple correct**
+
+Let $P=(1,2,3)$ and $Q=(4,2,7)$. Define
+$S=\{X:|X-P|^2-|X-Q|^2=50\}$ and
+$T=\{Y:|Y-Q|^2-|Y-P|^2=50\}$.
+Which statements are true?
+
+- [x] **A.** A triangle of area $1$ can have all three vertices in $S$.
+- [x] **B.** There are distinct $L,M\in T$ such that the whole segment $LM$ lies in $T$.
+- [x] **C.** Infinitely many rectangles of perimeter $48$ can have two vertices in $S$ and two in $T$.
+- [ ] **D.** A square of perimeter $48$ can have two vertices in $S$ and two in $T$.
+
+**Explanation:** Expanding the squared-distance difference reduces $S$ and $T$ to the parallel planes $6x+8z=105$ and $6x+8z=5$. Their perpendicular separation is $100/10=10$. Each plane contains triangles and line segments, proving A and B. Rectangles with height 10 and width 14 have perimeter 48 and can be translated/rotated in infinitely many ways, proving C. A square of perimeter 48 has side 12, incompatible with the plane separation 10.
+</Quiz>
+
+<Quiz id="math-3d-adv-2024-p2-q6" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2024 · Paper 2 · Multiple correct**
+
+From $P=(1,3,2)$ draw a line parallel to direction $(1,2,1)$ to meet plane $L_1:x-y+3z=6$ at $Q$. Through $Q$, draw a line perpendicular to $L_1$ to meet $L_2:2x-y+z=-4$ at $R$. Which statements are true?
+
+- [x] **A.** $PQ=\sqrt6$.
+- [ ] **B.** $R=(1,6,3)$.
+- [x] **C.** The centroid of $\triangle PQR$ is $\left(\frac43,\frac{14}3,\frac53\right)$.
+- [ ] **D.** The perimeter is $\sqrt2+\sqrt6+\sqrt{11}$.
+
+**Explanation:** Substituting $P+t(1,2,1)$ into $L_1$ gives $t=1$, hence $Q=(2,5,3)$ and $PQ=\sqrt6$. The perpendicular direction is $(1,-1,3)$; writing $R=Q+s(1,-1,3)$ in $L_2$ gives $s=-1$, so $R=(1,6,0)$. The centroid is the stated value. The three side lengths are $\sqrt6$, $\sqrt{11}$ and $\sqrt{13}$, so D is false.
+</Quiz>
+
+<Quiz id="math-3d-adv-2023-p1-numerical" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2023 · Paper 1 · Numerical**
+
+Let $P$ be the plane $\sqrt3x+2y+3z=16$. Let $S$ contain unit vectors $(\alpha,\beta,\gamma)$ whose distance from $P$ is $7/2$. Choose three distinct vectors $u,v,w\in S$ with all pairwise distances equal. If $V$ is the volume of the parallelepiped formed by $u,v,w$, find $\frac{80}{\sqrt3}V$.
+
+Enter: [[45]]
+
+**Explanation:** The plane normal has magnitude $4$, and its distance from the origin is $4$. For a unit vector $u$, $|u\cdot n-16|/4=7/2$ gives $u\cdot n=2$ (the alternative 30 violates Cauchy–Schwarz). The set is a circle of radius $\sqrt3/2$ in a plane at distance $1/2$ from the origin. The three equal-chord endpoints form an equilateral triangle of area $9\sqrt3/16$. The parallelepiped volume is six times the tetrahedron volume, $V=2(\text{area})(1/2)=9\sqrt3/16$. Thus the required value is $45$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2022-p1-q10" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2022 · Paper 1 · Multiple correct**
+
+The planes are $P_1:10x+15y+12z-60=0$ and $P_2:-2x+5y+4z-20=0$. Which of the following lines can be an edge of a tetrahedron with two faces lying on $P_1$ and $P_2$?
+
+- [x] **A.** $x=1,\ y=1,\ z=1+5t$.
+- [x] **B.** $(x,y,z)=(6,0,0)+t(-5,2,3)$.
+- [ ] **C.** $(x,y,z)=t(-2,5,4)+(0,4,0)$.
+- [x] **D.** $(x,y,z)=t(1,-2,3)+(0,4,0)$.
+
+**Explanation:** Such an edge must either lie in one of the two face planes or meet both planes at distinct points. Substituting the parameter forms into the two plane equations shows that A, B and D meet the required condition; C does not.
+</Quiz>
+
+<Quiz id="math-3d-adv-2022-p1-q11" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2022 · Paper 1 · Multiple correct**
+
+The plane is represented parametrically by
+$\vec r=-(t+p)\hat i+t\hat j+(1+p)\hat k$.
+If $Q=(10,15,20)$ and $S=(\alpha,\beta,\gamma)$ is its reflection in this plane, which statements are true?
+
+- [x] **A.** $3(\alpha+\beta)=-101$.
+- [x] **B.** $3(\beta+\gamma)=-71$.
+- [x] **C.** $3(\gamma+\alpha)=-86$.
+- [ ] **D.** $3(\alpha+\beta+\gamma)=-121$.
+
+**Explanation:** The parametric plane has normal $(1,1,1)$ and equation $x+y+z=1$. Reflection of $Q$ gives $S=Q-\frac{2(45-1)}3(1,1,1)=(-58/3,-43/3,-28/3)$. Substitution proves A, B and C; the coordinate sum is $-43$, so D would equal $-129$, not $-121$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2020-p1-q12" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2020 · Paper 1 · Multiple correct**
+
+The two lines are
+$L_1:\frac{x-1}{1}=\frac{y}{-1}=\frac{z-1}{3}$ and
+$L_2:\frac{x-1}{-3}=\frac{y}{-1}=\frac{z-1}{1}$.
+The line $L:\frac{x-\alpha}{l}=\frac{y-1}{m}=\frac{z-\gamma}{-2}$ lies in their plane, passes through their intersection and bisects their acute angle. Which statements are true?
+
+- [x] **A.** $\alpha-\gamma=3$.
+- [x] **B.** $l+m=2$.
+- [ ] **C.** $\alpha-\gamma=1$.
+- [ ] **D.** $l+m=0$.
+
+**Explanation:** The two lines meet at $(1,0,1)$ and their directions are $(1,-1,3)$ and $(-3,-1,1)$. Their acute-angle bisector has direction proportional to $(1,1,-2)$, so $(l,m,-2)=(1,1,-2)$. Requiring the line through $(1,0,1)$ gives $(\alpha,\gamma)=(2,-1)$. Therefore A and B.
+</Quiz>
+
+<Quiz id="math-3d-adv-2020-p2-q13" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2020 · Paper 2 · Multiple correct**
+
+The point $(3,2,-1)$ is the mirror image of $(1,0,-1)$ in the plane $\alpha x+\beta y+\gamma z=\delta$, where $\alpha+\gamma=1$. Which statements are true?
+
+- [x] **A.** $\alpha+\beta=2$.
+- [x] **B.** $\delta-\gamma=3$.
+- [x] **C.** $\delta+\beta=4$.
+- [ ] **D.** $\alpha+\beta+\gamma=\delta$.
+
+**Explanation:** The midpoint $(2,1,-1)$ lies on the mirror plane and the displacement $(2,2,0)$ is normal to it. Thus $(\alpha,\beta,\gamma)$ is proportional to $(1,1,0)$. With $\alpha+\gamma=1$, $(\alpha,\beta,\gamma)=(1,1,0)$ and $\delta=3$. Hence A, B and C are true; D is false.
+</Quiz>
+
+<Quiz id="math-3d-adv-2019-p1-q15" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2019 · Paper 1 · Numerical**
+
+The lines $\vec r=\lambda\hat i$, $\vec r=\mu(\hat i+\hat j)$ and $\vec r=\nu(\hat i+\hat j+\hat k)$ meet the plane $x+y+z=1$ at $A,B,C$, respectively. If $\Delta$ is the area of $\triangle ABC$, find $(6\Delta)^2$.
+
+Enter: [[0.75]]
+
+**Explanation:** The intersections are $A=(1,0,0)$, $B=(1/2,1/2,0)$ and $C=(1/3,1/3,1/3)$. Then $\Delta=\frac12|(B-A)\times(C-A)|=\sqrt3/12$. Therefore $(6\Delta)^2=3/4=0.75$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2018-p1-q17" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2018 · Paper 1 · Multiple correct**
+
+Let $P_1:2x+y-z=3$ and $P_2:x+2y+z=2$. Which statements are true?
+
+- [ ] **A.** Their line of intersection has direction ratios $(1,2,-1)$.
+- [ ] **B.** The line $\frac{3x-4}{9}=\frac{1-3y}{9}=\frac z3$ is perpendicular to their intersection line.
+- [x] **C.** Their acute angle is $60^\circ$.
+- [x] **D.** The plane through $(4,2,-2)$ perpendicular to their intersection line is at distance $2/\sqrt3$ from $(2,1,1)$.
+
+**Explanation:** The normals are $(2,1,-1)$ and $(1,2,1)$. Their cross product is $(3,-3,3)$, so A is false. The direction of the line in B is $(3,-3,3)$, parallel rather than perpendicular to the intersection line. The normals have dot product $3$ and magnitudes $\sqrt6$, giving an acute plane angle of $60^\circ$. For D, the plane normal is $(1,-1,1)$; point-to-plane distance is $|(2-1+1)-(4-2-2)|/\sqrt3=2/\sqrt3$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2018-p2-q18" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2018 · Paper 2 · Numerical**
+
+A point $P$ in the first octant is reflected in the plane $x+y=3$ to $Q$, which lies on the $z$-axis. The distance of $P$ from the $x$-axis is $5$. If $R$ is the reflection of $P$ in the $xy$-plane, find $PR$.
+
+Enter: [[8]]
+
+**Explanation:** Since $PQ$ is perpendicular to $x+y=3$, its direction is parallel to $(1,1,0)$ and its midpoint lies in that plane. Write $P=(a,a,z)$ and $Q=(0,0,z)$. The midpoint condition gives $a=3$. The distance from $P$ to the $x$-axis is $\sqrt{a^2+z^2}=5$, so $z=4$. Reflection in the $xy$-plane changes $z$ to $-z$, hence $PR=2z=8$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2017-p2-q19" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2017 · Paper 2 · Single correct**
+
+The plane through $(1,1,1)$ is perpendicular to both $2x+y-2z=5$ and $3x-6y-2z=7$. Its equation is:
+
+- [ ] $14x+2y-15z=1$
+- [ ] $14x-2y+15z=27$
+- [x] $14x+2y+15z=31$
+- [ ] $-14x+2y+15z=3$
+
+**Explanation:** A normal to the required plane is perpendicular to both given plane normals $(2,1,-2)$ and $(3,-6,-2)$, so take their cross product $(14,2,15)$. Passing through $(1,1,1)$ gives $14x+2y+15z=31$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2016-p1-q20" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2016 · Paper 1 · Multiple correct**
+
+A pyramid $OPQRS$ is in the first octant, with $O$ at the origin and $OP$, $OR$ along the positive $x$- and $y$-axes. The square base $OPQR$ has side $3$. Vertex $S$ is vertically above the midpoint of diagonal $OQ$ at height $3$. Which statements are true?
+
+- [ ] **A.** The acute angle between $OQ$ and $OS$ is $\pi/3$.
+- [x] **B.** The plane containing $O,Q,S$ is $x-y=0$.
+- [x] **C.** The perpendicular distance from $P$ to that plane is $3/\sqrt2$.
+- [x] **D.** The perpendicular distance from $O$ to line $RS$ is $\sqrt{15/2}$.
+
+**Explanation:** Take $P=(3,0,0)$, $R=(0,3,0)$, $Q=(3,3,0)$ and $S=(3/2,3/2,3)$. Points $O,Q,S$ satisfy $x=y$, proving B. Distance of $P$ to this plane is $3/\sqrt2$. For line $RS$, use $|R\times(S-R)|/|S-R|=\sqrt{15/2}$. Finally, $\cos\angle(OQ,OS)=1/\sqrt3$, not $1/2$, so A is false.
+</Quiz>
+
+<Quiz id="math-3d-adv-2016-p2-q21" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2016 · Paper 2 · Single correct**
+
+Let $P$ be the image of $(3,1,7)$ in the plane $x-y+z=3$. Find the plane through $P$ that contains the line $x/1=y/2=z/1$.
+
+- [ ] $x+y-3z=0$
+- [ ] $3x+z=0$
+- [x] $x-4y+7z=0$
+- [ ] $2x-y=0$
+
+**Explanation:** The reflection point is $P=(3,1,7)-2(6/3)(1,-1,1)=(-1,5,3)$. The required plane also contains the origin and has direction $(1,2,1)$. A normal is $(1,2,1)\times(-1,5,3)=(1,-4,7)$, giving the stated equation.
+</Quiz>
+
+<Quiz id="math-3d-adv-2021-p1-qnum" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2021 · Paper 1 · Numerical**
+
+For consistency of
+$x+2y+3z=\alpha$,
+$4x+5y+6z=\beta$,
+$7x+8y+9z=\gamma-1$,
+the parameters $(\alpha,\beta,\gamma)$ lie on a plane $P$. Find the square of the distance of $(0,1,0)$ from $P$.
+
+Enter: [[1.5]]
+
+**Explanation:** The coefficient rows are linearly dependent, with the third row equal to twice the second minus the first. Consistency therefore requires $\gamma-1=2\beta-\alpha$, or $\alpha-2\beta+\gamma=1$. The squared distance from $(0,1,0)$ is $\frac{(0-2+0-1)^2}{1^2+(-2)^2+1^2}=9/6=3/2$.
+</Quiz>
+
+<Quiz id="math-3d-adv-2015-p1-q22" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2015 · Paper 1 · Multiple correct**
+
+Let $P_1:y=0$ and $P_2:x+z=1$. A plane $P_3$, different from both, contains their intersection line. Its distance from $(0,1,0)$ is $1$. If the distance of $(\alpha,\beta,\gamma)$ from $P_3$ is $2$, which relations are true?
+
+- [ ] **A.** $2\alpha+\beta+2\gamma+2=0$.
+- [x] **B.** $2\alpha-\beta+2\gamma+4=0$.
+- [ ] **C.** $2\alpha+\beta-2\gamma-10=0$.
+- [x] **D.** $2\alpha-\beta+2\gamma-8=0$.
+
+**Explanation:** A plane through the common line has equation $\lambda y+\mu(x+z-1)=0$. The unit-distance condition from $(0,1,0)$ gives either $\mu=0$ (the excluded plane $P_1$) or $\mu=-2\lambda$. Thus $P_3$ is $2x-y+2z-2=0$. The distance-2 locus satisfies $|2\alpha-\beta+2\gamma-2|=6$, which gives B or D.
+</Quiz>
+
+<Quiz id="math-3d-adv-2015-p1-q23" autoNumber={true} autoSubmit={true}>
+**Secondary archive record · JEE Advanced 2015 · Paper 1 · Multiple correct**
+
+A line $L$ through the origin has every point at a constant distance from both planes
+$P_1:x+2y-z+1=0$ and $P_2:2x-y+z-1=0$.
+Let $M$ be the locus of perpendicular feet from points on $L$ to $P_1$. Which points lie on $M$?
+
+- [x] **A.** $(0,-5/6,-2/3)$
+- [x] **B.** $(-1/6,-1/3,1/6)$
+- [ ] **C.** $(-5/6,0,1/6)$
+- [ ] **D.** $(-1/3,0,2/3)$
+
+**Explanation:** For distance from every point on a line through the origin to remain constant for each plane, its direction must be perpendicular to both plane normals. The line direction is therefore parallel to $(1,-3,-5)$. The perpendicular foot of the origin on $P_1$ is $(-1/6,-1/3,1/6)$, and the feet form a line parallel to $(1,-3,-5)$. Exactly A and B lie on it.
+</Quiz>
+
+<QuizResults />
