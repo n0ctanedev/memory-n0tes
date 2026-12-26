@@ -23,6 +23,28 @@ The Board bank stays within continuity, chain rule, CHSE-listed inverse-trigonom
 - Exercise 7(m): Rolle's theorem / Mean Value Theorem material.
 - Inverse cotangent, secant and cosecant variants not listed in the current CHSE chapter description are not represented as CHSE Board core.
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly · 2 CHSE annual-paper MCQs +23 Odisha Government CHSE Workbook MCQs · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| CHSE Odisha Mathematics 2025, Set A, Group A | 2 | Q1(m), continuity at $x=0$; Q1(n), derivative of $\tan^{-1}x$ with respect to $\sin^{-1}x$. |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 6 | 23 | MCQ Q2, Q4–Q5, Q10, Q13–Q15, Q19–Q21, Q23, Q25–Q37 excluding Q36 and Q38; see the selected IDs below. |
+| Original practice | 0 | Not needed. |
+
+**Exact Government workbook selection:** Q2, Q4, Q5, Q10, Q13, Q14, Q15, Q19, Q20, Q21, Q23, Q25, Q26, Q27, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35 and Q37.
+
+**Source exclusions**
+- Q1 refers to continuity at the wrong point; Q3's printed answer key conflicts with the limit; Q8 is ambiguous in the printed expression; Q9's printed key is wrong.
+- Q11's printed derivative options do not contain the correct derivative; Q12 uses degree notation rather than the syllabus's radian convention; Q16's keyed answer is incorrect; Q17 lacks the interval needed to resolve the inverse-trigonometric branch.
+- Q18 duplicates Q10; Q22 omits the arbitrary constant in the general solution; Q24's keyed derivative is incorrect.
+- Q6 and Q7 are near-identical removable-continuity variants of Q5; only the stronger double-root item Q5 is retained. Q36 is a low-value direct continuity fact; Q38 is a shifted copy of the absolute-value differentiability item Q37.
+
+Sources:
+- [CHSE Odisha Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — printed page 8, Group A Q1(m) and Q1(n); the scan host is not represented as the Council.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 6, printed pages 98–100, MCQ Group A and printed answer key.
+
 ## JEE Main 2027 — question provenance
 
 The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The published bank contains **20 third-party paper records exactly**: four retained from LumiPrep's dated shift-wise question index and 16 selected from PYQBox's 148-record chapterwise archive (2010–2026). The original NTA question booklets were not independently compared against every transcript in this authoring pass; no item is promoted to the official-paper-verified tier. The student-facing page preserves the examination year/session/date metadata supplied by each archive, links each selected record, and gives an independently checked worked answer. No publisher-practice or original-practice filler remains.
@@ -30,7 +52,7 @@ The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The
 | Source tier | Count |
 |---|---:|
 | Official-paper-verified PYQ | 0 |
-| Third-party paper record | 18 | Secondary chapterwise transcriptions; original papers not independently matched in this pass. |
+| Third-party paper record | 18 | Four LumiPrep and 16 PYQBox records; original papers not independently matched in this pass. |
 | Published sample / publisher | 0 |
 | Original practice — not PYQ | 0 |
 
