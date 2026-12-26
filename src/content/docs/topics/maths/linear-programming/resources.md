@@ -107,7 +107,7 @@ The channel's public listings identify the chapter coverage, official channel an
 | Page | Exact count | Verified source allocation |
 |---|---:|---|
 | Boards Questions | **30** | 17 Elements + 8 official CHSE Question Bank + 5 Government of Odisha workbook |
-| General MCQ | **25** | 7 Government workbook MCQs + 7 NCERT Exemplar distinct problems (Q32–Q33 count once) + 11 original practice |
+| General MCQ | **25** | 7 Government workbook MCQs + 8 NCERT Exemplar distinct problems (Q27–Q29 and Q32–Q33 each count once) + 10 original practice |
 | JEE Main | Not applicable | LPP is not in the 2027 Paper 1 Mathematics syllabus |
 | JEE Advanced | Not applicable | No current LPP scope is claimed; 2027 syllabus not published at audit |
 | NEET | Not applicable | NEET has no Mathematics paper |
