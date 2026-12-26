@@ -116,7 +116,7 @@ A point in three-dimensional Cartesian space is written $P(x,y,z)$. The three co
 For $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$, the displacement components are the coordinate differences. Applying the three-dimensional Pythagorean theorem gives:
 
 {/* reference-formula */}
-$oxed{AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}}$
+$\oxed{AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}}$
 
 **Example.** If $A(1,-2,3)$ and $B(4,2,-1)$, then
 
@@ -127,16 +127,16 @@ $AB=\sqrt{3^2+4^2+(-4)^2}=\sqrt{41}$.
 Let $P$ divide $AB$ internally in the ratio $AP:PB=m:n$, where $m,n>0$. The position vector of $P$ is the weighted average of the endpoints, with the opposite segment as each coefficient:
 
 {/* reference-formula */}
-$oxed{P\left(\frac{nx_1+mx_2}{m+n},\frac{ny_1+my_2}{m+n},\frac{nz_1+mz_2}{m+n}\right)}$
+$\oxed{P\left(\frac{nx_1+mx_2}{m+n},\frac{ny_1+my_2}{m+n},\frac{nz_1+mz_2}{m+n}\right)}$
 
 For external division in directed ratio $m:n$:
 
 {/* reference-formula */}
-$oxed{P\left(\frac{mx_2-nx_1}{m-n},\frac{my_2-ny_1}{m-n},\frac{mz_2-nz_1}{m-n}\right),\quad m\ne n}$
+$\oxed{P\left(\frac{mx_2-nx_1}{m-n},\frac{my_2-ny_1}{m-n},\frac{mz_2-nz_1}{m-n}\right),\quad m\ne n}$
 
 The midpoint is the special internal case $m=n=1$:
 
-$oxed{M\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2},\frac{z_1+z_2}{2}\right)}$.
+$\oxed{M\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2},\frac{z_1+z_2}{2}\right)}$.
 
 **Check:** an internal division point must lie on the segment; an external division point lies on its extension. Substituting the ratio into the formula is safer than memorising the order of coefficients.
 
@@ -151,7 +151,7 @@ The numbers $a,b,c$ are direction ratios. They are not unique: $(a,b,c)$ and $(k
 If two distinct points $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$ lie on a line, one set of DRs is:
 
 {/* reference-formula */}
-$oxed{(a,b,c)=(x_2-x_1,\ y_2-y_1,\ z_2-z_1)}$
+$\oxed{(a,b,c)=(x_2-x_1,\ y_2-y_1,\ z_2-z_1)}$
 
 ### Direction cosines (DCs)
 
@@ -160,12 +160,12 @@ If a directed line makes angles $\alpha,\beta,\gamma$ with the positive $x,y,z$ 
 For a direction vector $(a,b,c)$, set $D=\sqrt{a^2+b^2+c^2}$. Then:
 
 {/* reference-formula */}
-$oxed{l=\frac aD,\qquad m=\frac bD,\qquad n=\frac cD}$
+$\oxed{l=\frac aD,\qquad m=\frac bD,\qquad n=\frac cD}$
 
 The fundamental identity is:
 
 {/* reference-formula */}
-$oxed{l^2+m^2+n^2=1}$
+$\oxed{l^2+m^2+n^2=1}$
 
 A direction is determined by its DCs; the sign matters because the line is directed. Reversing direction changes $(l,m,n)$ to $(-l,-m,-n)$.
 
@@ -183,7 +183,7 @@ A direction is determined by its DCs; the sign matters because the line is direc
 For direction vectors $\vec a=(a_1,a_2,a_3)$ and $\vec b=(b_1,b_2,b_3)$, the cosine of the acute angle between the two *unoriented lines* is:
 
 {/* reference-formula */}
-$oxed{\cos\theta=\frac{|\vec a\cdot\vec b|}{|\vec a|\,|\vec b|}}$
+$\oxed{\cos\theta=\frac{|\vec a\cdot\vec b|}{|\vec a|\,|\vec b|}}$
 
 with $0\le\theta\le\pi/2$. If a directed angle between the direction vectors is required, remove the absolute value and state the angle convention.
 
@@ -202,7 +202,7 @@ A line is fixed by one point on it and one non-zero direction vector.
 If the line passes through $A$ with position vector $\vec a$ and has direction vector $\vec d\ne\vec0$, every point $P$ on it has:
 
 {/* reference-formula */}
-$oxed{\vec r=\vec a+\lambda\vec d,\qquad \lambda\in\mathbb R}$
+$\oxed{\vec r=\vec a+\lambda\vec d,\qquad \lambda\in\mathbb R}$
 
 Here $\lambda=0$ gives $A$; changing $\lambda$ moves forward or backward along the line.
 
@@ -211,14 +211,14 @@ Here $\lambda=0$ gives $A$; changing $\lambda$ moves forward or backward along t
 For $A(x_1,y_1,z_1)$ and DRs $(a,b,c)$:
 
 {/* reference-formula */}
-$oxed{x=x_1+a\lambda,\quad y=y_1+b\lambda,\quad z=z_1+c\lambda}$
+$\oxed{x=x_1+a\lambda,\quad y=y_1+b\lambda,\quad z=z_1+c\lambda}$
 
 ### Symmetric form
 
 If all of $a,b,c$ are non-zero, eliminating $\lambda$ gives:
 
 {/* reference-formula */}
-$oxed{\frac{x-x_1}{a}=\frac{y-y_1}{b}=\frac{z-z_1}{c}}$
+$\oxed{\frac{x-x_1}{a}=\frac{y-y_1}{b}=\frac{z-z_1}{c}}$
 
 **Zero DR warning:** if a denominator is zero, do not write a division by zero. For example, if $a=0$, write $x=x_1$ and retain the other two ratios.
 
@@ -226,7 +226,7 @@ $oxed{\frac{x-x_1}{a}=\frac{y-y_1}{b}=\frac{z-z_1}{c}}$
 
 The direction vector is $\overrightarrow{AB}=\vec b-\vec a$. Thus:
 
-$oxed{\vec r=\vec a+\lambda(\vec b-\vec a)}$.
+$\oxed{\vec r=\vec a+\lambda(\vec b-\vec a)}$.
 
 This is the standard setup when a question gives two points rather than a direction vector.
 
@@ -234,11 +234,11 @@ This is the standard setup when a question gives two points rather than a direct
 
 A line may also be specified as the common intersection of two non-parallel planes:
 
-$egin{cases}a_1x+b_1y+c_1z+d_1=0,\\a_2x+b_2y+c_2z+d_2=0.end{cases}$
+$\egin{cases}a_1x+b_1y+c_1z+d_1=0,\\a_2x+b_2y+c_2z+d_2=0.end{cases}$
 
 Its direction vector is parallel to the cross product of the plane normals:
 
-$ec d=(a_1,b_1,c_1)\times(a_2,b_2,c_2)$.
+$\ec d=(a_1,b_1,c_1)\times(a_2,b_2,c_2)$.
 
 This representation occurs in Elements exercises and entrance papers. Check that the normals are not parallel, or the intersection may not be a unique line.
 
@@ -259,7 +259,7 @@ Solve the three coordinate equations simultaneously. A consistent solution $(\la
 Their directions are parallel:
 
 {/* reference-formula */}
-$oxed{\vec b_1\times\vec b_2=\vec0}$
+$\oxed{\vec b_1\times\vec b_2=\vec0}$
 
 If they also share a point, they are coincident; otherwise they are distinct parallel lines.
 
@@ -270,7 +270,7 @@ Two lines are skew if they are neither parallel nor intersecting. They are neces
 For non-parallel directions, the coplanarity test is:
 
 {/* reference-formula */}
-$oxed{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0}$
+$\oxed{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0}$
 
 - Zero scalar triple product: the two lines are coplanar; then test whether they intersect or are parallel.
 - Non-zero scalar triple product: the lines are skew.
@@ -286,7 +286,7 @@ The common perpendicular is perpendicular to both line directions. Its direction
 For non-parallel lines:
 
 {/* reference-formula */}
-$oxed{d=\frac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}}$
+$\oxed{d=\frac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}}$
 
 The numerator is the absolute scalar triple product; the denominator is the area of the parallelogram generated by the direction vectors. The quotient is the perpendicular separation.
 
@@ -295,7 +295,7 @@ The numerator is the absolute scalar triple product; the denominator is the area
 The skew-line formula has zero denominator when directions are parallel. Use the point-to-line distance instead:
 
 {/* reference-formula */}
-$oxed{d=\frac{|(\vec a_2-\vec a_1)\times\vec b|}{|\vec b|}}$
+$\oxed{d=\frac{|(\vec a_2-\vec a_1)\times\vec b|}{|\vec b|}}$
 
 where $\vec b$ is any non-zero common direction vector.
 
@@ -390,7 +390,7 @@ Hence $\theta=90^\circ$. (The arithmetic in the previous example is the same dot
 A plane is fixed by a point and a non-zero normal vector. If it passes through $A(\vec a)$ and has normal $\vec n=(A,B,C)$:
 
 {/* reference-formula */}
-$oxed{\vec n\cdot(\vec r-\vec a)=0}$
+$\oxed{\vec n\cdot(\vec r-\vec a)=0}$
 
 The general Cartesian form is $Ax+By+Cz+D=0$.
 
@@ -407,14 +407,14 @@ Then use the point-normal equation. If the cross product is zero, the three poin
 For $P(x_1,y_1,z_1)$ and plane $Ax+By+Cz+D=0$:
 
 {/* reference-formula */}
-$oxed{d=\frac{|Ax_1+By_1+Cz_1+D|}{\sqrt{A^2+B^2+C^2}}}$.
+$\oxed{d=\frac{|Ax_1+By_1+Cz_1+D|}{\sqrt{A^2+B^2+C^2}}}$.
 
 ### Angle between a line and a plane
 
 If a line has direction $\vec d$ and the plane has normal $\vec n$, the acute angle $\theta$ between the line and the plane obeys:
 
 {/* reference-formula */}
-$oxed{\sin\theta=\frac{|\vec d\cdot\vec n|}{|\vec d|\,|\vec n|}}$.
+$\oxed{\sin\theta=\frac{|\vec d\cdot\vec n|}{|\vec d|\,|\vec n|}}$.
 
 A line parallel to a plane has $\vec d\cdot\vec n=0$; a line perpendicular to a plane has $\vec d$ parallel to $\vec n$.
 
@@ -423,7 +423,7 @@ A line parallel to a plane has $\vec d\cdot\vec n=0$; a line perpendicular to a 
 For normal vectors $\vec n_1,\vec n_2$:
 
 {/* reference-formula */}
-$oxed{\cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1|\,|\vec n_2|}}$.
+$\oxed{\cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1|\,|\vec n_2|}}$.
 
 ### Plane through a point and containing a line
 
