@@ -57,12 +57,12 @@ The overview retains the two required tabs, **Quick Revision** and **Chapter One
 
 ### Boards Questions — exact source-tier audit
 
-**30 distinct written-response questions exactly: 15 official CHSE Question Bank prompts + 15 NCERT Exemplar prompts.**
+**30 distinct written-response questions exactly: 14 official CHSE Question Bank prompts + 15 NCERT Exemplar prompts + 1 written-response practice item derived from the official CHSE syllabus and NCERT textbook.**
 
 - The questions are distributed as 10/10/10 under suggested 2-, 3- and 5-mark answer-depth headings. These headings are revision guidance, not a claim that the original source assigns those exact Board marks.
-- CHSE prompts include ethanol reactions and preparation, phenol acidity/nitration/aspirin/picric acid, Reimer–Tiemann, Williamson synthesis, Lucas identification, ether cleavage and alcohol interconversions.
-- NCERT Exemplar prompts include glycerol nomenclature, alcohol solubility, denatured alcohol, relative acidity, diazonium hydrolysis, acidity order, phenol C–O bonding, ether polarity/geometry, Williamson restrictions, boiling points and bromination.
-- Each entry identifies whether it comes from the CHSE Question Bank or NCERT Exemplar. Full worked answers are visible in normal page flow.
+- The 14 CHSE Question Bank prompts include ethanol reactions and preparation, phenol acidity/nitration/aspirin/picric acid, Reimer–Tiemann, Williamson synthesis, Lucas identification, ether cleavage and alcohol interconversions.
+- The 15 NCERT Exemplar prompts include glycerol nomenclature, alcohol solubility, denatured alcohol, relative acidity, diazonium hydrolysis, acidity order, phenol C–O bonding, ether polarity/geometry, Williamson restrictions, boiling points and bromination. The remaining item addresses the CHSE-prescribed ethanol dehydration mechanism using the official syllabus and NCERT textbook, not a fabricated past-paper source.
+- Each entry identifies whether it comes from the CHSE Question Bank, NCERT Exemplar, or the syllabus-derived category. Full worked answers are visible in normal page flow.
 - The set does not claim that these source-bank questions appeared in annual CHSE Board papers.
 
 ### JEE Main — exact source-tier audit
