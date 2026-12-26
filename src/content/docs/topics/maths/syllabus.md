@@ -185,6 +185,8 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 ### M11. Three-Dimensional Geometry
 
+[Open 3D Geometry notes, formula sheet and exam-specific question banks](/topics/maths/3d-geometry/)
+
 **CHSE Odisha**
 - Direction cosines and direction ratios of a line joining two points.
 - Cartesian and vector equations of a line.
