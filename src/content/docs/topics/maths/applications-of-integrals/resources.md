@@ -30,6 +30,30 @@ sidebar:
 **Final allocation:** 9 two-mark, 13 three-mark and 8 five-mark style questions. Mark labels are guidance, not verified annual CHSE marks. One workbook answer-key discrepancy is corrected: its printed curves in Group B Q3 yield $9/32$, not the printed key value $1/4$.
 
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly · 6 Odisha Government CHSE Workbook MCQs +10 NCERT Exemplar MCQs +9 O.P. Gupta published-test MCQs · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 9 | 6 | MCQ Q1–Q5 and Q10. |
+| NCERT Exemplar Class XII Mathematics, Chapter 8 | 10 | Objective Q24, Q25 and Q27–Q34. |
+| O.P. Gupta, Class XII Mathematics, Test 08: Application of Integrals | 9 | Q1, Q4, Q5 and Q9–Q14. |
+| Original practice | 0 | Not needed; the published tiers filled the quota. |
+
+**Source screening**
+- CHSE Workbook Q6 duplicates Q5's same line-and-axis triangle; Q7 repeats Q3's sine-area question. Q8 and Q9 were not selected because their option text is not fully recoverable from the available scan extraction; their answer-key entries alone are not used to reconstruct choices.
+- NCERT Exemplar Q26 is excluded because the correct upper-semicircle area is $8\pi$, which is absent from the printed options.
+- O.P. Gupta Q2/Q3 overlap the selected simple trigonometric-area items; Q6 overlaps the selected $y^2=x$ area skill; Q7/Q8 repeat the latus-rectum parabola item; Q15 repeats the NCERT cosine-area question.
+- CHSE 2025 Set A Group A Q1(p) was inspected but excluded because the scan's visible integral expression and marked option do not reconcile. No options are invented to repair it.
+- All retained answers were recalculated independently. The O.P. Gupta source is a published third-party test, not an official CHSE paper.
+
+Sources:
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 9, printed pages 146–147, Group A MCQs.
+- [NCERT Exemplar Class XII Mathematics · Chapter 8 — Application of Integrals](https://educationsource.in/wp-content/uploads/2022/09/NCERT-EXEMPLAR-CLASS-12TH-CHAPTER-8.pdf) — Exercise objective Q24–Q34.
+- [O.P. Gupta · Class XII Mathematics · Test 08: Application of Integrals](https://theopgupta.com/storage/courses/pdf/8%20MCQ%20-%20Application%20Of%20Integrals.pdf) — 15-question published test; nine distinct questions selected.
+- [CHSE Odisha Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — Group A Q1(p) checked and excluded as described above.
+
 ## JEE Main
 
 **Syllabus boundary:** the [official JEE Main 2027 Mathematics syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) includes Integral Calculus and applications/areas of bounded regions.
