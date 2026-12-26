@@ -52,9 +52,30 @@ The repository's entrance-question minimum is 20 native Quiz blocks per bank. So
 
 ### General MCQ
 
-- **25 native Quiz blocks.**
-- **8 questions** are directly based on the Government of Odisha workbook's Chapter Six Section A items (magnetic flux, flux linkage, Faraday's rate, Lenz's direction/energy, motional emf, henry, and self-inductance dependence).
-- **17 questions** are original concept/calculation practice, visibly presented as unlabelled practice rather than PYQs. They are not assigned invented paper years or shifts.
+**25 questions exactly · 2 CHSE annual-paper MCQs +9 Odisha Government CHSE Workbook MCQs +8 NCERT Exemplar MCQs +6 published CBSE MCQs · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| CHSE Odisha Physics annual papers | 2 | 2024 Group A Q1(e), SI unit of self-inductance; 2025 Group A Q1(c), induced emf from a changing current. |
+| Odisha Government CHSE Physics Workbook (2022), Chapter 6 | 9 | MCQ Q1–Q6, Q8, Q12 and Q13. |
+| NCERT Exemplar Class XII Physics, Chapter 6 | 8 | MCQ I Q6.1–Q6.4; MCQ II Q6.7–Q6.10. |
+| Competishun published CBSE Physics collection, Chapter 6 | 6 | MCQ 17, 19, 22, 23, 24 and 25. |
+| Original practice | 0 | Not needed. |
+
+**Source screening**
+- The Government workbook's Q7 (Henry as the unit of self/mutual inductance) is omitted because the higher-tier CHSE 2024 annual paper already supplies that exact concept. Q9 is excluded because its printed self-inductance options and answer key do not consistently represent $L=\mu N^2A/l$. Q10, Q11 and Q14 concern generator/motor operation and motor starting, outside the CHSE Chapter 6 core as described by the current syllabus.
+- NCERT Exemplar Q6.5 is not used because its diagram-based current-direction configuration was not recoverable unambiguously; Q6.6 repeats the selected self-inductance dependence item.
+- Competishun Q18 repeats the induced-charge-on-coil setup; Q21 and Q27 repeat self-inductance scaling; Q28 is an AC-generator rotation item; Q29 repeats the motional-emf dependence already selected from the Government workbook; Q30 repeats Lenz's-law direction already selected. These are not added merely to fill a quota.
+- The selected Competishun questions retain their published CBSE sample/board labels. They are not represented as CHSE annual-paper questions.
+- All retained numerical answers were recalculated. Multiple-answer NCERT Exemplar questions preserve every correct option.
+
+Sources:
+- [CHSE Odisha Physics 2024 paper scan](https://djstudyforum.com/pages/chse/class_12/physics/previous-year-question-with-solution-2024-physics-class-12-board-exam-chse-odisha.php) — Group A Q1(e).
+- [CHSE Odisha Physics 2025 paper](https://brainsedu.in/wp-content/uploads/2026/11/2025-Physics-chse-board.pdf) — Group A Q1(c).
+- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf#page=62) — Chapter 6, printed pp. 57–67, Section A.
+- [NCERT Exemplar Problems, Class XII Physics, Chapter 6](https://ndl.iitkgp.ac.in/se_document/ncert/ncert_v/exemplar_491) — official NCERT rights-holder record and objective-question locator.
+- [Competishun · CBSE Class XII Physics · Chapter 6: Electromagnetic Induction](https://competishun.com/wp-content/uploads/2026/03/Competishun_CBSE_Class12_Physics_Ch06_Electromagnetic_Induction.pdf) — published MCQ 17, 19 and 22–25.
+
 
 ### JEE Main
 
