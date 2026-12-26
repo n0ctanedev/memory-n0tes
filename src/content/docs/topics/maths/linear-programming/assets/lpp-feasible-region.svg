@@ -16,16 +16,16 @@
     <path d="M140 448V76" marker-end="url(#lpp-axis-arrow)"/>
   </g>
   <g font-family="Inter, Arial, sans-serif" font-size="15" fill="var(--n0ct-text-muted)">
-    <text x="138" y="455" text-anchor="middle">0</text>
-    <text x="250" y="455" text-anchor="middle">1</text>
-    <text x="360" y="455" text-anchor="middle">2</text>
-    <text x="470" y="455" text-anchor="middle">3</text>
-    <text x="580" y="455" text-anchor="middle">4</text>
-    <text x="125" y="435" text-anchor="end">0</text>
-    <text x="125" y="355" text-anchor="end">1</text>
-    <text x="125" y="275" text-anchor="end">2</text>
-    <text x="125" y="195" text-anchor="end">3</text>
-    <text x="125" y="115" text-anchor="end">4</text>
+    <text x="138" y="455" text-anchor="middle" fill="var(--n0ct-text-primary)">0</text>
+    <text x="250" y="455" text-anchor="middle" fill="var(--n0ct-text-primary)">1</text>
+    <text x="360" y="455" text-anchor="middle" fill="var(--n0ct-text-primary)">2</text>
+    <text x="470" y="455" text-anchor="middle" fill="var(--n0ct-text-primary)">3</text>
+    <text x="580" y="455" text-anchor="middle" fill="var(--n0ct-text-primary)">4</text>
+    <text x="125" y="435" text-anchor="end" fill="var(--n0ct-text-primary)">0</text>
+    <text x="125" y="355" text-anchor="end" fill="var(--n0ct-text-primary)">1</text>
+    <text x="125" y="275" text-anchor="end" fill="var(--n0ct-text-primary)">2</text>
+    <text x="125" y="195" text-anchor="end" fill="var(--n0ct-text-primary)">3</text>
+    <text x="125" y="115" text-anchor="end" fill="var(--n0ct-text-primary)">4</text>
     <text x="644" y="435" fill="var(--n0ct-text-primary)" font-size="18" font-weight="600">x</text>
     <text x="130" y="63" fill="var(--n0ct-text-primary)" font-size="18" font-weight="600">y</text>
   </g>
@@ -37,9 +37,9 @@
     <path d="M140 430 L470 430 L470 350 L360 270 L140 270 Z" fill="none" stroke="var(--n0ct-primary)" stroke-width="3.5"/>
   </g>
   <g font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600">
-    <text x="515" y="380" fill="var(--n0ct-primary)">x + y = 4</text>
-    <text x="484" y="160" fill="var(--n0ct-secondary)">x = 3</text>
-    <text x="165" y="255" fill="var(--n0ct-accent)">y = 2</text>
+    <text x="515" y="380" fill="var(--n0ct-text-primary)">x + y = 4</text>
+    <text x="484" y="160" fill="var(--n0ct-text-primary)">x = 3</text>
+    <text x="165" y="255" fill="var(--n0ct-text-primary)">y = 2</text>
   </g>
   <g fill="var(--n0ct-text-primary)" stroke="var(--n0ct-text-primary)" stroke-width="1">
     <circle cx="140" cy="430" r="4"/>
@@ -51,13 +51,13 @@
     <circle cx="470" cy="350" r="9" fill="var(--n0ct-secondary)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
     <path d="M480 345L518 321" stroke="var(--n0ct-secondary)" stroke-width="2" fill="none"/>
     <rect x="514" y="294" width="190" height="44" rx="8" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)"/>
-    <text x="526" y="312" font-family="Inter, Arial, sans-serif" font-size="13" fill="var(--n0ct-text-muted)">OPTIMAL CORNER</text>
+    <text x="526" y="312" font-family="Inter, Arial, sans-serif" font-size="13" fill="var(--n0ct-text-primary)">OPTIMAL CORNER</text>
     <text x="526" y="330" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="var(--n0ct-text-primary)">(3, 1) · Z = 11</text>
   </g>
   <g font-family="Inter, Arial, sans-serif" font-size="14" fill="var(--n0ct-text-primary)">
-    <text x="476" y="418">(3, 0)</text>
-    <text x="372" y="262">(2, 2)</text>
-    <text x="150" y="290">(0, 2)</text>
-    <text x="150" y="420">(0, 0)</text>
+    <text x="476" y="418" fill="var(--n0ct-text-primary)">(3, 0)</text>
+    <text x="372" y="262" fill="var(--n0ct-text-primary)">(2, 2)</text>
+    <text x="150" y="290" fill="var(--n0ct-text-primary)">(0, 2)</text>
+    <text x="150" y="420" fill="var(--n0ct-text-primary)">(0, 0)</text>
   </g>
 </svg>
