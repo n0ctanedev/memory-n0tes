@@ -73,12 +73,13 @@ The prior 20-item all-original set was removed. The replacement bank selects the
 
 | Source tier | Selected | Allocation |
 |---|---:|---|
-| Official archived JEE Advanced / IIT-JEE paper questions | **20** | All selected questions below are traceable to the linked original paper and question number. |
-| Third-party paper records | 0 | No third-party transcription was needed in the published selection. |
+| Official-paper-verified PYQs | **19** | Original paper stems and question numbers were checked against linked official PDFs. |
+| Adapted PYQ (underlying official paper) | **1** | JEE Advanced 2019 Paper 1 Q4; the missing $x\ge0$ condition is made explicit and disclosed in the quiz stem. |
+| Third-party paper records | 0 | No secondary-only transcription is selected. |
 | Published publisher/sample practice | 0 | Stop condition reached at 20. |
-| Original practice — not a PYQ | 0 | All 20 authored fillers from the previous draft were purged. |
+| Original practice — not a PYQ | 0 | All 20 authored fillers from the previous draft were removed. |
 
-**Exact paper allocation (20 questions)**
+**Exact paper allocation (20 questions; 19 exact official stems + 1 adapted stem)**
 
 | Paper | Selected question(s) | Count |
 |---|---|---:|
