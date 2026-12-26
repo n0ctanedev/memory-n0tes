@@ -1,6 +1,6 @@
 ---
 title: "Chemical Kinetics — General MCQ"
-description: "Syllabus-matched interactive Chemical Kinetics practice with worked explanations."
+description: "25 source-led Chemical Kinetics MCQs from the CHSE Question Bank and NCERT Exemplar, with checked explanations."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,424 +10,337 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Chemical Kinetics — General MCQ
 
-30 original, chapter-wide questions · foundations → calculations → multi-step kinetic reasoning. All questions are practice, not PYQs; the final five form a harder synthesis tail.
+**25 distinct sourced questions exactly · 11 official CHSE Chemistry Question Bank MCQs +14 NCERT Exemplar MCQs · 0 original fillers**
 
-## A · Foundations and reaction rate
+Source priority is applied in sequence. Eleven usable items are selected from the official CHSE Chemistry Question Bank 2023, Unit III. Fourteen further MCQs are selected from NCERT Exemplar Class XII Chemistry, Chapter 4. The quota is then full; no original-practice items are added.
 
-<Quiz id="chem-kinetics-general-01" title="Meaning of reaction rate" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+## A · Official CHSE Chemistry Question Bank 2023
 
-Which statement best defines the rate of a chemical reaction?
+<Quiz id="chem-kinetics-chse-2023-q01" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q1**
 
-- [x] Change in concentration of a species per unit time, adjusted for stoichiometry
-- [ ] Total mass of products at equilibrium
-- [ ] Energy released per mole of reactant
-- [ ] Time required for a reaction to start
+What is the unit of the rate constant for a zero-order reaction?
 
----
+- [x] $\mathrm{mol\,L^{-1}\,s^{-1}}$
+- [ ] $\mathrm{s^{-1}}$
+- [ ] $\mathrm{L\,mol^{-1}\,s^{-1}}$
+- [ ] $\mathrm{L^2\,mol^{-2}\,s^{-1}}$
 
-Reaction rate is defined from the time derivative of concentration. Stoichiometric coefficients are included so that different species give the same reaction rate.
+**Explanation:** For a zero-order reaction, rate $=k$. The rate and rate constant therefore have the same units: concentration per unit time.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-02" title="Stoichiometric rate expression" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-chse-2023-q02" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q2**
 
-For $2A\rightarrow3B$, which expression equals the reaction rate?
+What is the unit of the rate constant for a first-order reaction?
 
-- [ ] $-d[A]/dt$
-- [x] $-(1/2)d[A]/dt$
-- [ ] $(1/3)d[B]/dt$
-- [ ] $-3d[B]/dt$
+- [x] $\mathrm{s^{-1}}$
+- [ ] $\mathrm{mol\,L^{-2}\,s^{-2}}$
+- [ ] $\mathrm{L\,mol^{-1}\,s^{-1}}$
+- [ ] $\mathrm{L^2\,mol^{-2}\,s^{-1}}$
 
----
-
-Divide the disappearance rate of A by its coefficient 2. The equivalent product expression is $(1/3)d[B]/dt$.
+**Explanation:** For a first-order reaction, rate $=k[A]$. Dividing rate units by concentration leaves inverse time.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-03" title="Average disappearance rate" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-chse-2023-q03" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q3**
 
-For $A\rightarrow B$, [A] falls from $0.70$ to $0.40\ \mathrm{mol\,L^{-1}}$ in $10$ s. What is the average reaction rate?
+Which is the unit of a second-order rate constant?
 
-- [ ] $0.010\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-- [ ] $0.020\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-- [x] $0.030\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-- [ ] $0.110\ \mathrm{mol\,L^{-1}\,s^{-1}}$
+- [ ] $\mathrm{s^{-1}}$
+- [ ] $\mathrm{mol\,L^{-2}\,s^{-2}}$
+- [x] $\mathrm{L\,mol^{-1}\,s^{-1}}$
+- [ ] $\mathrm{L^2\,mol^{-2}\,s^{-1}}$
 
----
-
-$r_{avg}=-\Delta[A]/\Delta t=-(0.40-0.70)/10=0.030\ \mathrm{mol\,L^{-1}\,s^{-1}}$.
+**Explanation:** For an overall second-order reaction, $k$ has units concentration$^{-1}$ time$^{-1}$, or $\mathrm{L\,mol^{-1}\,s^{-1}}$.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-04" title="Instantaneous rate" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-chse-2023-q04" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q4**
 
-On a concentration-versus-time graph, the instantaneous rate at a selected time is obtained from the:
+The half-life of a first-order reaction is related to its rate constant by:
 
-- [ ] Slope of the secant joining start and finish
-- [ ] Intercept on the time axis
-- [x] Slope of the tangent at that time
-- [ ] Area under the curve
+- [x] $t_{1/2}=\dfrac{0.693}{k}$
+- [ ] $t_{1/2}=\dfrac{2.303}{k}$
+- [ ] $t_{1/2}=0.693k$
+- [ ] $t_{1/2}=\dfrac{k}{2}$
 
----
-
-The derivative is the limiting slope of a tangent. For a reactant, its disappearance rate is the negative of that slope.
+**Explanation:** For a first-order reaction, $[A]_t=[A]_0e^{-kt}$. Setting $[A]_t=[A]_0/2$ gives $t_{1/2}=\ln2/k=0.693/k$.
 </Quiz>
 
-## B · Rate law, order and molecularity
+<Quiz id="chem-kinetics-chse-2023-q05" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q5**
 
-<Quiz id="chem-kinetics-general-06" title="Overall order" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+The specific rate constant of a first-order reaction depends on the:
 
-For $r=k[A]^2[B]$, the overall order is:
+- [ ] Concentration of the reactant
+- [ ] Concentration of the product
+- [ ] Elapsed time
+- [x] Temperature
 
-- [ ] 1
-- [ ] 2
-- [x] 3
-- [ ] 4
-
----
-
-Add the experimentally determined powers: $2+1=3$.
+**Explanation:** At a fixed temperature, the rate constant is independent of reactant and product concentrations. It changes with temperature according to the Arrhenius equation.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-07" title="Experimental nature of order" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-chse-2023-q08" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q8**
 
-For a complex reaction, why are rate-law exponents not generally taken from the balanced equation?
+The acid-catalysed hydrolysis of ethyl acetate is treated as a:
 
-- [ ] The equation gives only product states
-- [x] The exponents are determined experimentally and depend on mechanism
-- [ ] Concentration has no effect on rate
-- [ ] All reactions are first-order
+- [ ] Zero-order reaction
+- [x] First-order reaction
+- [ ] Second-order reaction
+- [ ] Third-order reaction
 
----
-
-The overall equation does not reveal the sequence of elementary steps. The observed rate law must be determined experimentally.
+**Explanation:** Water is present in large excess, so its concentration is effectively constant. The observed kinetics are pseudo-first-order with respect to ethyl acetate.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-08" title="Molecularity" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-chse-2023-q11" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q11**
 
-Molecularity is defined for:
+A first-order reaction has a half-life of 100 s. If the initial mass of reactant is 2.0 g, what mass remains after 400 s?
 
-- [ ] An overall complex reaction only
-- [ ] An equilibrium mixture
-- [x] An elementary step
-- [ ] Any rate law with fractional powers
+- [ ] 0.25 g
+- [ ] 0.35 g
+- [x] 0.125 g
+- [ ] 30.3 g
 
----
-
-Molecularity counts the reacting species participating in a single elementary step. It is not assigned to an overall complex reaction.
+**Explanation:** Four half-lives elapse: $2.0(1/2)^4=0.125$ g.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-09" title="Possible order" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-chse-2023-q12" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q12**
 
-Which value can be an experimentally observed order of an overall reaction?
+For a plot of $\log_{10}k$ against $1/T$ based on the Arrhenius equation, the slope is:
 
+- [ ] $+\dfrac{E_a}{2.303R}$
+- [x] $-\dfrac{E_a}{2.303R}$
+- [ ] $+\dfrac{E_a}{R}$
+- [ ] $-\dfrac{E_a}{R}$
+
+**Explanation:** Taking common logarithms gives $\log_{10}k=\log_{10}A-\dfrac{E_a}{2.303R}(1/T)$. The coefficient of $1/T$ is the slope.
+</Quiz>
+
+<Quiz id="chem-kinetics-chse-2023-q13" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q13**
+
+Which of the following is not itself a factor that directly determines the rate of a reaction?
+
+- [ ] Nature of the reactants
+- [ ] Temperature
+- [x] Molecularity
+- [ ] Reactant concentration
+
+**Explanation:** The reaction rate depends on factors such as reactant nature, concentration, temperature and catalysts. Molecularity is the number of reacting species in an elementary step, not an external rate-control factor.
+</Quiz>
+
+<Quiz id="chem-kinetics-chse-2023-q14" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q14**
+
+Which equilibrium constant indicates the strongest product-favoured equilibrium among the following choices?
+
+- [x] $K=10^2$
+- [ ] $K=10^{-2}$
+- [ ] $K=10$
+- [ ] $K=1$
+
+**Explanation:** A larger equilibrium constant indicates a greater product-to-reactant ratio at equilibrium. Of the listed values, $10^2$ is the largest and most strongly favours products.
+</Quiz>
+
+<Quiz id="chem-kinetics-chse-2023-q15" autoNumber={true} autoSubmit={true}>
+**Official CHSE Chemistry Question Bank 2023 · Unit III · Group A · Q15**
+
+For an endothermic reaction with enthalpy change $\Delta H>0$, the minimum possible forward activation energy is:
+
+- [ ] Less than $\Delta H$
 - [ ] Zero
-- [ ] One-half
-- [ ] Three
-- [x] All of these
+- [x] Equal to $\Delta H$
+- [ ] Greater than $\Delta H$
 
----
-
-Order may be zero, fractional or integral. It is not restricted to positive integers.
+**Explanation:** $E_{a,\mathrm{forward}}-E_{a,\mathrm{reverse}}=\Delta H$. Since the reverse activation energy cannot be negative, the minimum forward activation energy occurs when it approaches zero and equals $\Delta H$.
 </Quiz>
 
-## C · Integrated rate equations
+## B · NCERT Exemplar Class XII Chemistry · Chapter 4
 
-<Quiz id="chem-kinetics-general-12" title="Zero-order integrated equation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q01" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q1**
 
-Which is the integrated concentration-time expression for a zero-order reaction?
+A catalyst changes which quantity of a reaction?
 
-- [ ] $[A]_t=[A]_0e^{-kt}$
-- [x] $[A]_t=[A]_0-kt$
-- [ ] $\ln([A]_0/[A]_t)=kt$
-- [ ] $1/[A]_t=1/[A]_0+kt$
+- [ ] Gibbs energy change
+- [ ] Enthalpy change
+- [x] Activation energy
+- [ ] Equilibrium constant
 
----
-
-Integrating $-d[A]/dt=k$ gives a linear decrease: $[A]_t=[A]_0-kt$.
+**Explanation:** A catalyst provides an alternative reaction pathway with a lower activation energy. It does not change the reaction's thermodynamic $\Delta G$, $\Delta H$ or equilibrium constant.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-13" title="Zero-order concentration" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q02" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q2**
 
-A zero-order reaction has $[A]_0=0.50$ M and $k=0.02$ M min$^{-1}$. What is [A] after 8 min?
+In the presence of a catalyst, the heat evolved or absorbed during a reaction:
 
-- [ ] 0.16 M
-- [ ] 0.24 M
-- [x] 0.34 M
-- [ ] 0.42 M
+- [ ] Increases
+- [ ] Decreases
+- [x] Remains unchanged
+- [ ] May increase or decrease
 
----
-
-$[A]_t=[A]_0-kt=0.50-(0.02)(8)=0.34$ M.
+**Explanation:** A catalyst changes the pathway and activation energy, not the enthalpy difference between reactants and products.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-14" title="Zero-order half-life" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q03" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q3**
 
-For a zero-order reaction, doubling the initial concentration while keeping k fixed makes the half-life:
+Which data are sufficient to determine the activation energy using the Arrhenius equation?
 
-- [ ] Half as large
-- [ ] Unchanged
-- [x] Twice as large
-- [ ] Four times as large
+- [ ] The rate constant at only one temperature
+- [x] Rate constants measured at two different temperatures
+- [ ] The probability of collision only
+- [ ] The presence of a catalyst
 
----
-
-$t_{1/2}=[A]_0/(2k)$, so it is directly proportional to the initial concentration.
+**Explanation:** From $\ln(k_2/k_1)=\frac{E_a}{R}(1/T_1-1/T_2)$, two rate constants measured at different known temperatures allow calculation of $E_a$.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-15" title="First-order half-life" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q07" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q7**
 
-The half-life of a first-order reaction is:
+According to the Arrhenius equation, the rate constant increases when:
 
-- [ ] $[A]_0/(2k)$
-- [x] $0.693/k$
-- [ ] $1/k[A]_0$
-- [ ] $2.303/k$
+- [ ] Activation energy increases and temperature decreases.
+- [ ] Activation energy increases and temperature increases.
+- [ ] Activation energy decreases and temperature decreases.
+- [x] Activation energy decreases and temperature increases.
 
----
-
-Substitution of $[A]_t=[A]_0/2$ into the first-order integrated law gives $t_{1/2}=\ln2/k=0.693/k$.
+**Explanation:** $k=Ae^{-E_a/RT}$. Decreasing $E_a$ and increasing $T$ both make the exponential factor larger.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-16" title="First-order remaining fraction" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q09" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q9**
 
-After three half-lives of a first-order reaction, what fraction of the original reactant remains?
+Which statement about reaction order is incorrect?
 
-- [ ] $1/2$
-- [ ] $1/4$
-- [ ] $1/6$
-- [x] $1/8$
+- [ ] The order of a reaction can be fractional.
+- [ ] Reaction order is determined experimentally.
+- [x] Reaction order is always the sum of stoichiometric coefficients in the balanced equation.
+- [ ] Reaction order is the sum of powers of reactant concentrations in the rate law.
 
----
-
-Each half-life halves the amount remaining: $(1/2)^3=1/8$.
+**Explanation:** The rate law is determined experimentally. Order need not match stoichiometric coefficients except for an elementary reaction.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-17" title="First-order linear plot" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q11" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q11**
 
-Which plot is linear for a first-order reaction?
+Which statement about reaction rate is correct?
 
-- [ ] $[A]$ against $t$
-- [x] $\ln[A]$ against $t$
-- [ ] $1/[A]$ against $t$
-- [ ] $[A]^2$ against $t$
+- [x] The rate of a reaction often decreases with time as reactant concentrations decrease.
+- [ ] The rate is identical at every instant.
+- [ ] The rate is independent of temperature.
+- [ ] The rate decreases when reactant concentration increases in every reaction.
 
----
-
-Rearrangement gives $\ln[A]_t=\ln[A]_0-kt$, a straight line with slope $-k$.
+**Explanation:** For many reactions, reactant concentrations fall with time, reducing the rate. The exact dependence is given by the rate law; it is not universal for all reactions.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-18" title="Zero-order linear plot" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q14" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q14**
 
-Which plot has slope $-k$ for a zero-order reaction?
+For $A+2B\rightarrow C$, the experimentally determined rate law is $r=k[A][B]$. If $[B]$ is doubled while $[A]$ remains constant, the numerical value of the rate constant $k$:
 
-- [x] $[A]$ against $t$
-- [ ] $\ln[A]$ against $t$
-- [ ] $1/[A]$ against $t$
-- [ ] $\log k$ against $1/T$
+- [x] Remains unchanged
+- [ ] Doubles
+- [ ] Quadruples
+- [ ] Becomes half
 
----
-
-The integrated equation $[A]_t=[A]_0-kt$ is a straight-line relation between [A] and t.
+**Explanation:** The reaction rate doubles, but the rate constant is characteristic of the reaction at a given temperature and does not change when reactant concentration changes.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-19" title="Pseudo-first-order" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q15" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q15**
 
-Ester hydrolysis in a large excess of water can appear first-order because:
+Which statement is incorrect according to collision theory?
 
-- [ ] Water is absent from the reaction
-- [x] Water concentration remains effectively constant
-- [ ] The reaction has molecularity one
-- [ ] The ester concentration is constant
+- [ ] Reacting particles may be treated approximately as hard spheres in the simple model.
+- [ ] The number of effective collisions influences reaction rate.
+- [ ] Sufficient energy alone guarantees product formation.
+- [x] Effective collisions require sufficient energy and suitable orientation.
 
----
-
-The water concentration is effectively constant and is absorbed into an observed rate constant, leaving a rate proportional to ester concentration.
+**Explanation:** Suitable orientation and sufficient energy are both required. The source question asks which statement is incorrect; the statement “sufficient energy alone guarantees products” is the incorrect one.  
 </Quiz>
 
-## D · Temperature and reaction mechanism
+<Quiz id="chem-kinetics-ncert-exemplar-q16" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q16**
 
-<Quiz id="chem-kinetics-general-20" title="Arrhenius slope" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+A first-order reaction is 50% complete in $1.26\times10^{14}$ s. The time required for exactly 100% completion is:
 
-The slope of a plot of $\ln k$ against $1/T$ is:
+- [ ] $1.26\times10^{15}$ s
+- [ ] $2.52\times10^{14}$ s
+- [ ] $2.52\times10^{28}$ s
+- [x] Infinite
 
-- [ ] $E_a/R$
-- [x] $-E_a/R$
-- [ ] $\ln A$
-- [ ] $-R/E_a$
-
----
-
-Taking logarithms gives $\ln k=\ln A-(E_a/R)(1/T)$, so the slope is $-E_a/R$.
+**Explanation:** A first-order reaction approaches complete conversion asymptotically. The reactant concentration becomes arbitrarily small but does not reach exactly zero in finite time.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-23" title="Effective collision" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q18" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q18**
 
-Which pair of conditions is required for an effective collision in elementary collision theory?
+Which statement about a catalyst is not correct?
 
-- [ ] High pressure and low concentration only
-- [x] Sufficient energy and suitable orientation
-- [ ] A catalyst and zero activation energy
-- [ ] Equal masses and equal speeds
+- [ ] It catalyses forward and reverse reactions to the same extent.
+- [x] It changes the Gibbs energy of the reaction.
+- [ ] It does not change the equilibrium constant.
+- [ ] It provides an alternative pathway with lower activation energy.
 
----
-
-Colliding particles need energy at least equal to the activation energy and a suitable orientation.
+**Explanation:** A catalyst changes kinetics, not thermodynamics. The Gibbs energy change and equilibrium constant remain the same.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-24" title="Catalyst and equilibrium" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-q19" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-I · Q19**
 
-At fixed temperature, a catalyst changes:
+For a pseudo-first-order reaction, the observed rate constant depends on the concentration of the reactant present in:
 
-- [ ] The equilibrium constant
-- [ ] The equilibrium composition
-- [x] The rate at which equilibrium is reached
-- [ ] The overall enthalpy change
+- [ ] Small amount
+- [x] Large excess
+- [ ] No concentration dependence
+- [ ] Temperature only
 
----
-
-A catalyst speeds both forward and reverse processes through a lower-barrier route. It does not change equilibrium constant or composition.
+**Explanation:** The true rate law includes the excess reactant. Because its concentration is approximately constant, it is incorporated into the observed pseudo-first-order rate constant.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-25" title="Enzyme catalysis" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-msq-q02" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-II · Q2 · Multiple correct**
 
-The intermediate formed when an enzyme binds its substrate is called:
+Which statements apply to an elementary reaction?
 
-- [ ] Activated solvent
-- [x] Enzyme-substrate complex
-- [ ] Free radical chain
-- [ ] Precipitated product
+- [x] The order equals the molecularity.
+- [ ] The order is always less than the molecularity.
+- [ ] The order is always greater than the molecularity.
+- [x] Molecularity cannot be zero.
 
----
-
-The enzyme and substrate form an enzyme-substrate (ES) complex before product is released and the enzyme is regenerated.
+**Explanation:** For a single elementary step, the rate-law exponents correspond to the molecularity. Molecularity counts reacting species and must be a positive integer.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-26" title="Determine a rate law from initial-rate data" autoNumber={true} autoSubmit={true}>
-**Original synthesis practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-msq-q09" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-II · Q9 · Multiple correct**
 
-For a reaction A + B → products, the following initial-rate data are measured:
+Which statements agree with the Arrhenius equation?
 
-| Experiment | [A] (mol L⁻¹) | [B] (mol L⁻¹) | Initial rate (mol L⁻¹ s⁻¹) |
-|---|---:|---:|---:|
-| 1 | 0.10 | 0.10 | 0.0020 |
-| 2 | 0.20 | 0.10 | 0.0080 |
-| 3 | 0.20 | 0.20 | 0.0160 |
+- [x] The rate constant increases as temperature increases.
+- [x] The rate constant increases as activation energy decreases.
+- [ ] The rate constant decreases exponentially as temperature increases.
+- [ ] The rate decreases as activation energy decreases.
 
-What is the rate at [A] = 0.15 M and [B] = 0.05 M?
-
-- [ ] $1.125\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-- [x] $2.25\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-- [ ] $4.50\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-- [ ] $9.00\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$
-
----
-
-Doubling [A] at fixed [B] quadruples the rate, so order in A is 2. Doubling [B] at fixed [A] doubles the rate, so order in B is 1. Thus $r=k[A]^2[B]$. From experiment 1, $k=0.002/(0.10^2\times0.10)=2\ \mathrm{L^2\,mol^{-2}\,s^{-1}}$. Therefore $r=2(0.15)^2(0.05)=2.25\times10^{-3}\ \mathrm{mol\,L^{-1}\,s^{-1}}$.
+**Explanation:** From $k=Ae^{-E_a/RT}$, raising temperature or lowering activation energy increases the rate constant.
 </Quiz>
 
-<Quiz id="chem-kinetics-general-27" title="First-order completion time and half-life" autoNumber={true} autoSubmit={true}>
-**Original synthesis practice · not a PYQ.**
+<Quiz id="chem-kinetics-ncert-exemplar-msq-q10" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Chemistry · Chapter 4 · MCQ Type-II · Q10 · Multiple correct**
 
-A first-order reaction is 80% complete in 20 min. What is its half-life?
+Which statements about catalysts are incorrect?
 
-- [ ] 4.30 min
-- [x] 8.61 min
-- [ ] 13.86 min
-- [ ] 20.0 min
+- [ ] A catalyst provides an alternative reaction pathway.
+- [x] A catalyst raises the activation energy.
+- [ ] A catalyst lowers the activation energy.
+- [x] A catalyst changes the enthalpy of reaction.
 
----
-
-If 80% is complete, 20% remains. Hence $k=\ln(5)/20=0.08047\ \mathrm{min^{-1}}$. The half-life is $t_{1/2}=0.693/k=8.61$ min.
-</Quiz>
-
-<Quiz id="chem-kinetics-general-28" title="Activation energy from two temperatures" autoNumber={true} autoSubmit={true}>
-**Original synthesis practice · not a PYQ.**
-
-A reaction has $k_1=2.0\times10^{-3}\ \mathrm{s^{-1}}$ at 300 K and $k_2=8.0\times10^{-3}\ \mathrm{s^{-1}}$ at 320 K. Calculate the activation energy. Take $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
-
-- [ ] $27.7\ \mathrm{kJ\,mol^{-1}}$
-- [x] $55.3\ \mathrm{kJ\,mol^{-1}}$
-- [ ] $83.0\ \mathrm{kJ\,mol^{-1}}$
-- [ ] $110.6\ \mathrm{kJ\,mol^{-1}}$
-
----
-
-Using the two-temperature Arrhenius equation,
-
-$
-\begin{aligned}
-\ln\frac{k_2}{k_1}
-&=\frac{E_a}{R}\left(\frac1{T_1}-\frac1{T_2}\right).
-\end{aligned}
-$
-
-Substitute $k_2/k_1=4$, $T_1=300$ K and $T_2=320$ K:
-
-$
-\begin{aligned}
-E_a&=\frac{8.314\ln4}{(1/300)-(1/320)}\\
-&\approx5.53\times10^4\ \mathrm{J\,mol^{-1}}\\
-&=55.3\ \mathrm{kJ\,mol^{-1}}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="chem-kinetics-general-29" title="Catalyst and Arrhenius rate enhancement" autoNumber={true} autoSubmit={true}>
-**Original synthesis practice · not a PYQ.**
-
-At 300 K, a catalyst lowers the activation energy of a reaction by 20.0 kJ mol⁻¹. Assuming the pre-exponential factor remains unchanged, by approximately what factor does the rate constant increase? Take $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$.
-
-- [ ] $3.0\times10^2$
-- [x] $3.0\times10^3$
-- [ ] $3.0\times10^4$
-- [ ] $3.0\times10^5$
-
----
-
-With unchanged $A$, the Arrhenius ratio is
-
-$
-\begin{aligned}
-\frac{k_{\mathrm{cat}}}{k_{\mathrm{uncat}}}
-&=\exp\left(\frac{\Delta E_a}{RT}\right)\\
-&=\exp\left(\frac{20000}{8.314(300)}\right)\\
-&\approx e^{8.02}\\
-&\approx3.0\times10^3.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="chem-kinetics-general-30" title="Two-stage first-order conversion" autoNumber={true} autoSubmit={true}>
-**Original synthesis practice · not a PYQ.**
-
-A first-order reaction is 90% complete in 30 min. What percentage of the original reactant remains after 60 min?
-
-- [ ] 10%
-- [ ] 5%
-- [x] 1%
-- [ ] 0.1%
-
----
-
-After 30 min, 10% remains. Another 30 min is one more equal time interval, so the remaining fraction is multiplied by 0.10 again: $0.10\times0.10=0.01$. Therefore 1% of the original reactant remains.
+**Explanation:** A catalyst lowers activation energy but leaves the reaction enthalpy unchanged. Thus statements II and IV are incorrect.
 </Quiz>
 
 <QuizResults />
