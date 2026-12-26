@@ -29,6 +29,23 @@ sidebar:
 - **Original CHSE-pattern practice — not PYQs:** Q11, Q15, Q16, Q24 and Q28–Q30. These fill remaining scope/response-form coverage and are labelled explicitly.
 - **Count audit:** 30 distinct numbered questions. Multi-part textbook problems Q1–Q6 are each counted once; subparts are not counted as separate questions. The question labels 2/3/5 marks are practice guidance, not official CHSE allocations.
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly · 25 Odisha Government CHSE Workbook MCQs · 0 NCERT Exemplar fillers · 0 original practice.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| Odisha Government CHSE Mathematics Workbook-cum-Question Bank (2022), Chapter 1, Group A | 25 | Q1, Q2, Q3, Q6, Q7, Q8, Q10, Q12, Q13, Q15, Q17, Q19, Q22, Q26, Q28, Q30, Q31, Q32, Q33, Q35, Q37, Q39, Q40, Q42 and Q46. |
+| NCERT Exemplar / other published material | 0 | Not searched after the exact quota was reached in the Government workbook tier. |
+| Original practice | 0 | Not needed. |
+
+The 47-question Group A pool was screened for correct keys, current CHSE M1 scope, duplicate concepts and mathematical validity. Lower-ranked relation-property variants, duplicate inverse/composition items, a wrong-key function-count item, an underdetermined functional identity and a composition with incompatible domains were excluded. The workbook's even/odd-function and binary-operation material remains outside this CHSE M1 General MCQ bank.
+
+No Relations and Functions MCQ was identified in the inspected CHSE 2025 Set A Group A paper; the Government workbook is the first usable source tier for this bank. The quota is filled at this tier, so no NCERT Exemplar or original item is added.
+
+Source:
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 1, printed pp. 1–10, Group A MCQ Q1–Q47 and printed answer key.
+
 ## Entrance-exam syllabus references
 
 - [JEE Main 2027 — official syllabus page](https://jeemain.nta.nic.in/document/syllabus-2027/) — Unit 1 includes set operations, relations, one-one/into/onto functions and composition. Only the additions beyond the CHSE M1 list are placed in the final extension section of the notes.
