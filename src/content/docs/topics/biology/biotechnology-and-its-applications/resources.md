@@ -41,6 +41,47 @@ No non-PW channel is embedded. The one-shot is NEET-oriented; use the chapter no
 - The diagrams/process page uses original Mermaid flowcharts for Bt toxin action, RNAi, recombinant insulin, ex-vivo ADA gene therapy, molecular diagnosis and transgenic-animal applications.
 - No static external scientific images are embedded. The process order and labels were checked against NCERT Chapter 10 and CHSE chapter scope.
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly: 20 official CHSE Botany Question Bank 2023 Group A MCQs +5 official CBSE Competency Focused Practice Questions · 0 NCERT Exemplar · 0 original fillers.**
+
+| Source tier | Available candidates | Selected |
+|---|---:|---:|
+| Official CHSE Botany Question Bank 2023 · Biotechnology and its Applications · Group A | 25 printed candidates | **20 distinct, valid and answerable questions** |
+| Official CBSE Competency Focused Practice Questions · Biology Grade 12 · Chapter 2 | More than 5 MCQ and competency-based items | **5** |
+| NCERT Exemplar / other published practice | Not searched after quota | 0 |
+| Original practice | Not used | 0 |
+
+### CHSE first-tier selection
+
+The selected CHSE items are Q1–Q5, Q7–Q8, Q10, Q12–Q14 and Q16–Q24 (20 total). This retains the distinct antisense, Bt/Cry, recombinant-insulin, plant-vector, protoxin, C-peptide, alpha-1-antitrypsin, molecular-probe, retrovirus, ADA, pathophysiology, Cry activation, cryIAb, nematode/RNAi, gene-therapy, ADA terminology and biopiracy concepts.
+
+**Five first-tier candidates excluded**
+
+- **Q6:** the source stem asks which application genetic engineering has successfully produced but presents several independently correct possibilities; it is not a valid single-best-answer item.
+- **Q9:** the printed expansion “Genetic Engineering Approval Committee” is obsolete. The body has been renamed the Genetic Engineering Appraisal Committee; the question is excluded rather than preserving an outdated expansion.
+- **Q11:** duplicate of Q3 (recombinant human insulin produced in *E. coli*).
+- **Q15:** duplicate of Q5 (Bt produces an inactive protoxin).
+- **Q25:** the printed key says recombinant-DNA insulin is not a transgenic product, which is scientifically incorrect; recombinant insulin is produced using transgenic microorganisms. The item is excluded.
+
+### CBSE second-tier selection
+
+The five selected questions are from the official CBSE *Competency Focused Practice Questions, Biology (Volume 2), Grade 12*, Chapter 2, printed pages 3–5:
+
+- **Q4:** correct sequence of ex-vivo ADA gene therapy.
+- **Q6:** selection of recombinant colonies using ampicillin resistance and lacZ/white-colony screening (the original figure is re-expressed as a self-contained table in the question).
+- **Q9:** PCR mimics cellular DNA replication.
+- **Q10:** steam maintains sterility in a bioprocessor.
+- **Q12:** recombinant DNA is formed naturally during crossing-over in prophase I of meiosis.
+
+The CBSE practice booklet is a published competency resource, not an annual CBSE or CHSE examination paper. The original PDF pages 3–5 were visually inspected; the retained question identifiers and options are traceable to the original booklet. The answer key was checked against the source and scientific reasoning independently. No further lower-tier item is selected once the 20+5 allocation reaches 25.
+
+- [Official CHSE Odisha Botany Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Botany%20Qn%20Bank.pdf) — first-tier question pool; official practice material, not an annual examination paper.
+- [CBSE Competency Focused Practice Questions · Biology Grade 12, Volume 2](https://cbseacademic.nic.in/web_material/Manuals/Biology_Grade12_V2.pdf) — official CBSE second-tier competency resource, Chapter 2, printed pages 3–5.
+- [NCERT Class XII Biology, Chapter 10 — Biotechnology and its Applications](https://ncert.nic.in/textbook/pdf/lebo110.pdf) — syllabus/content reference; NCERT Exemplar was not needed after the two higher tiers filled the exact quota.
+
+**Validation:** 25 distinct native Quiz IDs; 20 CHSE and 5 CBSE competency questions; one keyed answer per question; worked explanations; one QuizResults component; zero disclosure wrappers; zero original fillers.
+
 ## Boards Questions provenance
 
 - **30 written-response questions** in Q01–Q30 format; 2-, 3- and 5-mark response styles.
@@ -83,7 +124,7 @@ No official NTA booklet/final-key pair was individually matched to the selected 
 ## Validation record
 
 - Scope used: CHSE Biology 2023–24 and NMC/NEET UG 2026 Unit 9. Stem-cell technology remains tagged CHSE-specific. JEE Biology is not applicable.
-- Question quotas: General MCQ 25; Boards Questions 30; NEET 20.
+- Question quotas: General MCQ **25 exactly (20 official CHSE Botany Question Bank MCQs +5 official CBSE competency-practice MCQs; 0 original fillers)**; Boards Questions 30; NEET 20.
 - Every NEET question is visibly Tier 2 and linked to its secondary archive. None is represented as official-paper-verified.
 - Diagrams use Mermaid flowcharts; no static image assets are embedded.
 - Repository `npm run check` and `npm run build` results must be confirmed before the chapter is described as fully validated; actual outcomes are reported in the pull request.
