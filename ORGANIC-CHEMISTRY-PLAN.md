@@ -229,18 +229,21 @@ Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shall
 
 ### Current workstream status — 26 December 2026
 
-- **C6 — Haloalkanes and Haloarenes:** merged in PR #74 after the preceding branch completed its validation cycle. C6 is the completed prerequisite for the current workstream.
-- **C7 — Alcohols, Phenols and Ethers:** content generation and source audit completed on `chapter/chem-alcohols-phenols-and-ethers`. The PR is being opened for review; this status will be updated with its URL and CI result after creation.
-- C7 deliverables on the branch:
-  - Chapter notes and a compact rule sheet, with the CHSE primary-alcohol boundary kept explicit; Grignard and hydroboration–oxidation are isolated in the entrance-only extension.
-  - General MCQ: exactly 25; Board written-response bank: exactly 30, with 10 each under suggested 2-, 3- and 5-mark sections.
-  - JEE Main: exactly 20 (19 secondary paper records plus one original visual practice item).
-  - JEE Advanced: exactly 20 (six official IIT-paper-verified items, one secondary archive record, and 13 original advanced practice items; 2026 syllabus remains provisional until the 2027 syllabus is published).
-  - NEET: exactly 20 (nine secondary paper transcriptions, five NCERT Exemplar questions, and six original NEET-focused practice items).
-  - Syllabus/source resource ledger, two original theme-aware structure SVGs, three C7 named-reaction entries, cumulative Organic Cheatsheet updates, and Chemistry sidebar/index/syllabus registration.
-- Source provenance is explicit: official CHSE Question Bank is not labelled as an annual Board paper; secondary Main/NEET records are not claimed as official-paper-verified; six JEE Advanced items link to the IIT-hosted paper; original practice is labelled as original.
-- **Release gate:** static source/count checks are being completed. Do not mark C7 merged or published, do not publish an announcement/blog, and do not update the public deployment until review and the required repository CI/build checks are successful.
-- The C7 pull request must remain open for maintainer review and must not be merged as part of this work.
+- **C6 — Haloalkanes and Haloarenes:** merged through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74).
+- **C7 — Alcohols, Phenols and Ethers:** merged through [PR #91](https://github.com/n0ctanedev/memory-n0tes/pull/91). The earlier C7 “being opened” checkpoint is superseded by the merged repository state.
+- **C8 — Aldehydes, Ketones and Carboxylic Acids:** active workstream on `chapter/chem-aldehydes-ketones-carboxylic-acids`, based on the verified current main commit. The focused PR is prepared for maintainer review and must remain unmerged.
+- C8 deliverables:
+  - CHSE Unit VIII notes with the exact 8-theory-mark / 10-period boundary, separate Main 2027, NEET 2026 and provisional Advanced 2026 extensions, plus a focused Rule Sheet.
+  - General MCQ: exactly 25 (20 official CHSE Chemistry Question Bank items + 5 NCERT Exemplar items).
+  - Board written-response bank: exactly 30 (27 official CHSE Question Bank prompts + 3 NCERT-derived prompts), 10 each under suggested 2-, 3- and 5-mark answer styles.
+  - JEE Main: exactly 20 (11 third-party paper records, 3 NCERT Exemplar items, 6 original practice items).
+  - JEE Advanced: exactly 20 (1 official-paper-verified 2019 item, 1 third-party image-backed 2023 record, 7 NCERT Exemplar items, 11 original advanced practice items; 2026 syllabus remains provisional until 2027 is published).
+  - NEET: exactly 20 (7 third-party transcriptions, 11 NCERT Exemplar items, 2 original practice items).
+  - Source/resource ledger, nine C8 named-reaction contributions, cumulative Organic Cheatsheet update, and Chemistry sidebar/index/syllabus registration.
+- Provenance is explicit: CHSE QBank is not labelled as an annual Board paper; Main/NEET third-party archives are not claimed as official-paper reproductions; the 2023 Advanced visual question remains a secondary record; the 2019 IIT paper was visually inspected and independently solved; original questions are labelled as original.
+- **Release gate:** repository CI/build must be inspected on the PR. Do not publish an announcement/blog, update PWA Chapter Updates or deploy as part of ordinary chapter work.
+- **Maintainer instruction:** open the C8 pull request against `main` and do not merge it.
+
 ## 9. Per-task workflow
 
 1. Read this plan, \`guidelines/08-organic-chemistry.md\`, root/agent guidelines and relevant generic guidelines.

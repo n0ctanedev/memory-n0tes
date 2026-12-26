@@ -15,14 +15,17 @@ tags:
   - "Wurtz reaction"
   - "Fittig reaction"
   - "Wurtz-Fittig reaction"
-  - "Halogen exchange"
-  - "Sodium coupling"
-  - "Diazonium salts"
-  - "Organic synthesis"
-  - "Reaction conditions"
   - "Williamson ether synthesis"
   - "Kolbe-Schmitt reaction"
   - "Reimer-Tiemann reaction"
+  - "Rosenmund reduction"
+  - "Stephen reaction"
+  - "Etard reaction"
+  - "Aldol condensation"
+  - "Cannizzaro reaction"
+  - "Haloform reaction"
+  - "Clemmensen reduction"
+  - "Wolff-Kishner reduction"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
@@ -46,6 +49,7 @@ This sheet is updated only when a Class XII chapter is researched. Entries remai
 | Halogen exchange | Finkelstein, Swarts |
 | Diazonium substitution | Sandmeyer |
 | Sodium-mediated coupling | Wurtz, Fittig, Wurtz–Fittig |
+| Carbonyls and carboxylic acids | Rosenmund, Stephen, Etard, aldol, Cannizzaro, haloform, Clemmensen, Wolff–Kishner, HVZ |
 
 ## Class XI — Organic Chemistry: Some Basic Principles and Techniques
 
@@ -91,6 +95,37 @@ This sheet is updated only when a Class XII chapter is researched. Entries remai
 
 **Source provenance:** NCERT Class XII Chemistry Part II, chapter “Alcohols, Phenols and Ethers”; official CHSE Odisha Chemistry Question Bank 2023, Unit VII (Williamson ether synthesis and Reimer–Tiemann prompts); official JEE Advanced 2023 Paper 1 Q7 (Kolbe–Schmitt sequence to aspirin), official JEE Advanced 2007 Paper 2 Q40 (dichlorocarbene electrophile), and official JEE Advanced 2014 Paper 1 Q21 where applicable. The exact substrate restrictions and product conditions are retained in the C7 chapter and [C7 resource ledger](/topics/chem/alcohols-phenols-and-ethers/resources/).
 
+## Class XII — Aldehydes, Ketones and Carboxylic Acids (C8 · selected entrance reactions)
+
+<Callout title="CHSE boundary" tone="note">
+  CHSE Unit VIII explicitly includes carbonyl chemistry, nucleophilic addition, alpha-hydrogen reactivity and carboxylic-acid properties. The syllabus does not list every named reaction below by name. Use the detailed syllabus map and relevant examination's scope before treating an individual named transformation as a Board requirement.
+</Callout>
+
+| Name | Reaction skeleton / example | Word definition |
+|---|---|---|
+| **Rosenmund reduction** | $\ce{RCOCl + H2 ->[Pd/BaSO4] RCHO + HCl}$ (poisoned catalyst) | Selective hydrogenation of an acid chloride to an aldehyde using a poisoned palladium catalyst that suppresses further reduction. |
+| **Stephen aldehyde synthesis** (Stephen reduction) | $\ce{RCN ->[SnCl2/HCl] RCH=NH.HCl ->[H2O] RCHO}$ | Partial reduction of a nitrile to an iminium salt followed by hydrolysis to an aldehyde. |
+| **Etard reaction** | $\ce{ArCH3 ->[CrO2Cl2,\ CS2/CCl4][hydrolysis] ArCHO}$ | Controlled oxidation of a benzylic methyl group to an aldehyde using chromyl chloride, followed by hydrolysis. |
+| **Aldol condensation** | $\ce{2CH3CHO ->[dil.\ OH^-] CH3CH(OH)CH2CHO ->[\Delta] CH3CH=CHCHO + H2O}$ | Carbon–carbon bond formation when an enol/enolate from a carbonyl compound bearing alpha-hydrogen adds to another carbonyl; heating may dehydrate the beta-hydroxy product. |
+| **Cannizzaro reaction** | $\ce{2RCHO + OH^- -> RCOO^- + RCH2OH}$ (aldehyde has no alpha-H) | Base-induced disproportionation of an aldehyde without alpha-hydrogen: one molecule is oxidised to carboxylate and another reduced to alcohol. |
+| **Haloform reaction** (iodoform when X = I) | $\ce{RCOCH3 + 3I2 + 4OH^- -> RCOO^- + CHI3 + 3I^- + 3H2O}$ | Exhaustive alpha-halogenation and cleavage of a methyl ketone in halogen/alkali to give a carboxylate and haloform. |
+| **Clemmensen reduction** | $\ce{R2C=O ->[Zn(Hg),\ conc.\ HCl] R2CH2}$ | Reduction of an aldehyde/ketone carbonyl group to methylene under strongly acidic conditions. |
+| **Wolff–Kishner reduction** | $\ce{R2C=O ->[NH2NH2][KOH,\ \Delta] R2CH2 + N2}$ | Reduction of an aldehyde/ketone through its hydrazone to methylene under strongly basic, heated conditions. |
+| **Hell–Volhard–Zelinsky (HVZ) reaction** | $\ce{RCH2COOH ->[Br2,\ red\ P][H2O] RCHBrCOOH}$ | Alpha-halogenation of a carboxylic acid containing an alpha-hydrogen using halogen and phosphorus, followed by hydrolysis. |
+
+**Conditions and limitations**
+
+- Rosenmund reduction requires a poisoned catalyst; ordinary unpoisoned catalytic hydrogenation can continue beyond the aldehyde.
+- Stephen reduction stops at an iminium salt before hydrolysis; do not describe it as complete reduction of a nitrile to an amine.
+- Etard oxidation is controlled benzylic oxidation; strong aqueous oxidants may continue to the acid.
+- Aldol requires at least one alpha-hydrogen on the carbonyl partner that forms the enol/enolate. Crossed aldol mixtures are possible.
+- Cannizzaro applies to aldehydes without alpha-hydrogen; it is not the standard reaction for ketones.
+- Haloform requires a methyl ketone or a substrate oxidisable to one under the reaction conditions.
+- Clemmensen and Wolff–Kishner have opposite compatibility profiles: strongly acidic vs strongly basic.
+- HVZ requires an alpha-hydrogen adjacent to the carboxyl group.
+
+**Source provenance:** NCERT Class XII Chemistry Part II, Chapter 12; official CHSE Chemistry Question Bank 2023, Unit VIII (including named-conversion/reagent prompts); official JEE Main 2027 Unit 17 and NEET UG 2026 Unit 17; official JEE Advanced 2026 syllabus as a provisional Advanced reference. See the [C8 source and resource record](/topics/chem/aldehydes-ketones-and-carboxylic-acids/resources/).
+
 ## Not separate named-reaction entries
 
 The following are important, but they are not counted as extra named transformations in this catalogue:
@@ -110,4 +145,5 @@ Future chapter contributions are intentionally absent until their textbook and s
 | Class XI — Hydrocarbons | No additional named transformations added; this source was not used for a bulk catalogue sweep |
 | C6 — Haloalkanes and Haloarenes | 6 named transformations: Finkelstein, Swarts, Sandmeyer, Wurtz, Fittig and Wurtz–Fittig |
 | C7 — Alcohols, Phenols and Ethers | 3 named transformations: Williamson ether synthesis, Kolbe–Schmitt reaction and Reimer–Tiemann reaction |
+| C8 — Aldehydes, Ketones and Carboxylic Acids | 9 named transformations: Rosenmund, Stephen, Etard, aldol, Cannizzaro, haloform, Clemmensen, Wolff–Kishner and HVZ |
 

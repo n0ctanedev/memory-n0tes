@@ -49,11 +49,13 @@ Anything that does not support one or more Class XII chapters should be omitted.
 
 C6–C10 remain separate Class XII chapters and must follow the ordinary repository standards.
 
-### Current chapter queue — 20 December 2026
+### Current chapter queue — 26 December 2026
 
-- **C6 — Haloalkanes and Haloarenes:** merged into `main` through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74) on 20 December 2026. Its final post-sync CI run [#50613251448](https://github.com/n0ctanedev/memory-n0tes/actions/runs/50613251448) completed successfully.
-- **Next chapter: C7 — Alcohols, Phenols and Ethers.** C6 is closed and integrated, so C7 is now the active chapter. Keep its chapter work in a focused PR, and update both Chemistry-root Organic reference sheets in that chapter PR.
-- Do not create an announcement or PWA push for C6 or C7 unless the maintainer requests that specific notification.
+- **C6 — Haloalkanes and Haloarenes:** merged into `main` through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74).
+- **C7 — Alcohols, Phenols and Ethers:** merged into `main` through [PR #91](https://github.com/n0ctanedev/memory-n0tes/pull/91).
+- **Next chapter: C8 — Aldehydes, Ketones and Carboxylic Acids.** Its focused work is on `chapter/chem-aldehydes-ketones-carboxylic-acids`; open a PR against `main` and leave it unmerged for maintainer review.
+- Do not create an announcement or PWA push for C6, C7 or C8 unless the maintainer requests that specific notification.
+
 
 - C6–C9: CHSE-centred notes; distinct JEE Main, NEET and JEE Advanced session mapping; complete applicable Board/General MCQ/entrance banks; useful Rule Sheet where appropriate.
 - C10 Biomolecules: retain its own biochemical content and applicable exam boundaries; do not force an Organic Reaction Rule Sheet if it adds no value.
