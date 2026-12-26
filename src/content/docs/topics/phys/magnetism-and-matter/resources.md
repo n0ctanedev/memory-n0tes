@@ -112,7 +112,7 @@ The following are retained page counts, not source-pool totals.
 | Bank | Exact count | Retained selection |
 |---|---:|---|
 | Board Questions | 30 | 4 official Odisha workbook items, 3 third-party CHSE 2024 paper records, 9 NCERT/NCERT Exemplar published questions and 14 original practice questions. |
-| General MCQ | 25 | 5 official CHSE question-bank items, 5 NCERT Exemplar questions and 15 original practice MCQs. |
+| General MCQ | 25 | 5 official CHSE Physics Question Bank MCQs +19 Odisha Government CHSE workbook MCQs +1 NCERT Exemplar MCQ; 0 original fillers. |
 | JEE Main | 20 | 20 third-party paper records; no publisher or original filler. |
 | NEET | 20 | 18 third-party paper records and 2 NCERT Exemplar published-practice items. |
 | JEE Advanced | 20 | 20 publisher-practice questions for this out-of-current-syllabus historical/enrichment topic; not represented as PYQs. |
