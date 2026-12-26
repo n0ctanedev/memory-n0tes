@@ -59,11 +59,11 @@ The quota stops at 25. Original practice is labelled at question level. No quest
 | Tier | Selected | Notes |
 |---|---:|---|
 | Official-paper-verified PYQs | 0 | No selected question was represented as directly matched to an original official NTA paper in this audit. |
-| Third-party paper records | 20 | 2025–2026 JEE Main paper-labelled records located in the Parth Goyal chapter archive. Question identity and NTA-key claims remain secondary-source records; they are not labelled official-paper-verified. |
+| Third-party paper records | 20 | Seventeen entries have a paper/date/shift/question locator in the Parth Goyal archive; three additional 2026 archive records supplied the complete stem and key but did not expose a full paper/date/question locator in the retrieved record. All 20 remain secondary-source records, not official-paper-verified. |
 | Published sample / publisher practice | 0 | The third-party paper tier fills the quota. |
 | Original practice | 0 | No filler after reaching 20. |
 
-Primary discovery ledger: [JEE Main 3D Geometry PYQ archive (39 paper-labelled records from 2025–2026)](https://jee.parthgoyal.in/jee-main-pyq/mathematics/three-dimensional-geometry/). The archive reports 39 questions and its own NTA-key/solution checks; the project keeps their status at the third-party tier unless an original paper is independently inspected. Only current line-geometry topics were selected; plane material was excluded. The selected paper/date/shift and printed question identifiers remain visible in each Quiz.
+Primary discovery ledger: [JEE Main 3D Geometry PYQ archive (39 paper-labelled records from 2025–2026)](https://jee.parthgoyal.in/jee-main-pyq/mathematics/three-dimensional-geometry/). The archive reports 39 questions and its own NTA-key/solution checks; the project keeps their status at the third-party tier unless an original paper is independently inspected. Only current line-geometry topics were selected; plane material was excluded. Seventeen Quiz labels preserve the full paper/date/shift/question locator; the other three are explicitly marked as archive records with no full locator in the retrieved entry, rather than inventing missing metadata.
 
 A second pool was checked for cross-coverage: [PrepWiser Three-Dimensional Geometry JEE Main PYQ PDF (2020–2026)](https://prepwiser.in/pyq-pdfs/mathematics/PrepWiser_Three-Dimensional-Geometry_JEE-Main-PYQs.pdf). Its historical collection includes older plane questions; these were excluded from current Main preparation. It was not needed to fill the quota.
 
