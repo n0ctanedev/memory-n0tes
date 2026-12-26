@@ -33,6 +33,28 @@ sidebar:
 
 The Boards Questions page contains 30 direct written-response subquestions from Elements, Part II, Chapter 12, Exercises 12(a)–12(c). Printed task wording, mathematical data and exercise locators are retained; worked solutions are independently written. The multiple-choice items in Exercise 12(a), Question 1 are not converted into written questions. Exercise 12(d)'s triple-product/coplanarity/volume material is excluded from the current CHSE Vector bank.
 
+## General MCQ — exact source-tier audit
+
+**25 distinct MCQs exactly · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| Elements of Mathematics, Part II, Chapter 12, Exercise 12(a), Q1 | 3 | Subparts (i), (iii), and (v). |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 11: Vectors | 22 | MCQ Q6–Q10, Q14–Q15, Q19–Q21, Q23–Q29, Q31–Q32, Q34–Q35 and Q40. |
+| NCERT Exemplar / other published material | 0 | Not searched further after the exact quota was filled. |
+| Original practice | 0 | Not needed. |
+
+**Elements source screening**
+- Q1(i), Q1(iii) and Q1(v) are retained with the printed values/options.
+- Q1(ii) is excluded: the printed stem uses $-\alpha\hat i-\hat j+2\hat k$, for which parallelism gives $\alpha=+2/3$, while the printed key says $-2/3$.
+- Q1(iv) is excluded: from $|k\vec a|=1$, the scalar can be $k=\pm1/|\vec a|$; the printed key gives only the positive value.
+
+The 22 workbook questions were independently recalculated. The workbook is a 2022 CHSE-pattern resource from SCSTRTI, Government of Odisha; it is not represented as an annual Board examination paper. The quota is filled at this source tier, so no NCERT Exemplar or original-practice question is added.
+
+Sources:
+- [Elements of Mathematics II · Exercise 12(a), Q1](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-ex-12a/) — readable locator for the five textbook MCQ subparts; the prescribed textbook scan is linked in the primary textbook section above.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 11, printed pages 163–166; Vector MCQ Group A and printed answer key.
+
 ## CHSE syllabus
 
 - [Official CHSE Odisha Mathematics syllabus (2023–24 revised syllabus PDF)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — Class XII Unit IV lists vector types, direction cosines/ratios, position vectors, components, addition, scalar multiplication, section formula, dot product and cross product. It does not list scalar/vector triple products in the Vector unit. Use the latest Council notice if the syllabus is amended.
@@ -70,6 +92,7 @@ The former PW JEE English session is approximately 282 minutes and is not a chap
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
+| General MCQ | 25 | 3 Elements of Mathematics Exercise 12(a) Q1 subparts +22 Odisha Government CHSE Workbook MCQs; 0 original fillers. |
 | JEE Main | 20 | 20 third-party paper records selected from the larger archive; lower-ranked excess records removed. |
 | JEE Advanced | 20 | 20 source-recorded questions: 12 third-party paper records and 8 year-labelled JEE Advanced records. |
 
