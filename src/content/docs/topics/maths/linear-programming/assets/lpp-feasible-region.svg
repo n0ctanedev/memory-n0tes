@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="lpp-fig-title lpp-fig-desc">
+  <title id="lpp-fig-title">Linear programming feasible region and optimum</title>
+  <desc id="lpp-fig-desc">A first-quadrant feasible polygon bounded by x plus y equals four, x equals three, y equals two, and the coordinate axes. Its corner points are zero zero, three zero, three one, two two, and zero two. The objective maximum is at three one.</desc>
+  <defs>
+    <marker id="lpp-axis-arrow" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-text-muted)"/>
+    </marker>
+    <clipPath id="lpp-plot-clip"><rect x="104" y="74" width="506" height="366"/></clipPath>
+  </defs>
+  <g stroke="var(--n0ct-border)" stroke-width="1" opacity=".65">
+    <path d="M140 110V430 M250 110V430 M360 110V430 M470 110V430 M580 110V430"/>
+    <path d="M140 110H580 M140 190H580 M140 270H580 M140 350H580 M140 430H580"/>
+  </g>
+  <g stroke="var(--n0ct-text-muted)" stroke-width="2.4" fill="none">
+    <path d="M125 430H630" marker-end="url(#lpp-axis-arrow)"/>
+    <path d="M140 448V76" marker-end="url(#lpp-axis-arrow)"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="var(--n0ct-text-muted)">
+    <text x="138" y="455" text-anchor="middle">0</text>
+    <text x="250" y="455" text-anchor="middle">1</text>
+    <text x="360" y="455" text-anchor="middle">2</text>
+    <text x="470" y="455" text-anchor="middle">3</text>
+    <text x="580" y="455" text-anchor="middle">4</text>
+    <text x="125" y="435" text-anchor="end">0</text>
+    <text x="125" y="355" text-anchor="end">1</text>
+    <text x="125" y="275" text-anchor="end">2</text>
+    <text x="125" y="195" text-anchor="end">3</text>
+    <text x="125" y="115" text-anchor="end">4</text>
+    <text x="644" y="435" fill="var(--n0ct-text-primary)" font-size="18" font-weight="600">x</text>
+    <text x="130" y="63" fill="var(--n0ct-text-primary)" font-size="18" font-weight="600">y</text>
+  </g>
+  <g clip-path="url(#lpp-plot-clip)">
+    <path d="M140 430 L470 430 L470 350 L360 270 L140 270 Z" fill="var(--n0ct-primary)" opacity=".17"/>
+    <path d="M140 110 L580 430" fill="none" stroke="var(--n0ct-primary)" stroke-width="3.2" stroke-dasharray="9 6"/>
+    <path d="M470 95V430" fill="none" stroke="var(--n0ct-secondary)" stroke-width="3.2" stroke-dasharray="8 6"/>
+    <path d="M140 270H600" fill="none" stroke="var(--n0ct-accent)" stroke-width="3.2" stroke-dasharray="8 6"/>
+    <path d="M140 430 L470 430 L470 350 L360 270 L140 270 Z" fill="none" stroke="var(--n0ct-primary)" stroke-width="3.5"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600">
+    <text x="515" y="380" fill="var(--n0ct-primary)">x + y = 4</text>
+    <text x="484" y="160" fill="var(--n0ct-secondary)">x = 3</text>
+    <text x="165" y="255" fill="var(--n0ct-accent)">y = 2</text>
+  </g>
+  <g fill="var(--n0ct-text-primary)" stroke="var(--n0ct-text-primary)" stroke-width="1">
+    <circle cx="140" cy="430" r="4"/>
+    <circle cx="470" cy="430" r="4"/>
+    <circle cx="360" cy="270" r="4"/>
+    <circle cx="140" cy="270" r="4"/>
+  </g>
+  <g>
+    <circle cx="470" cy="350" r="9" fill="var(--n0ct-secondary)" stroke="var(--n0ct-text-primary)" stroke-width="2"/>
+    <path d="M480 345L518 321" stroke="var(--n0ct-secondary)" stroke-width="2" fill="none"/>
+    <rect x="514" y="294" width="190" height="44" rx="8" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)"/>
+    <text x="526" y="312" font-family="Inter, Arial, sans-serif" font-size="13" fill="var(--n0ct-text-muted)">OPTIMAL CORNER</text>
+    <text x="526" y="330" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="var(--n0ct-text-primary)">(3, 1) · Z = 11</text>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="14" fill="var(--n0ct-text-primary)">
+    <text x="476" y="418">(3, 0)</text>
+    <text x="372" y="262">(2, 2)</text>
+    <text x="150" y="290">(0, 2)</text>
+    <text x="150" y="420">(0, 0)</text>
+  </g>
+</svg>
