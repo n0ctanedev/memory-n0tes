@@ -12,7 +12,14 @@ sidebar:
 
 The governing subject map is [Mathematics Syllabus — M12: Linear Programming](/topics/maths/syllabus/). The CHSE Odisha Class XII scope is Unit V (5 marks): formulation, two-variable graphical solution, constraints, feasible/infeasible solutions and regions, bounded/unbounded regions, and optimal feasible solutions with up to three non-trivial constraints.
 
-The latest published JEE Main 2027 Paper 1 Mathematics syllabus does **not** include Linear Programming. NEET has no Mathematics paper. The JEE Advanced 2027 syllabus was not yet published at the time of this chapter audit; no Advanced page or historical entrance bank has been created.
+The official JEE Main 2027 Paper 1 Mathematics syllabus does **not** include Linear Programming. The latest published JEE Advanced syllabus (2026) also does **not** list Linear Programming in its Mathematics section. The official JEE Advanced 2027 syllabus page still says “Coming soon” (checked 26 December 2026), so the next-session scope cannot yet be confirmed. NEET has no Mathematics paper.
+
+**Why there are no JEE banks or sidebar entries:** as of 26 December 2026, Linear Programming is outside both published JEE Main 2027 and JEE Advanced 2026 Mathematics syllabi. The repository requires entrance banks to be syllabus-applicable and to contain exactly 20 eligible questions; it does not permit an out-of-syllabus bank to be padded with historical or invented questions. Recheck JEE Advanced when the official 2027 syllabus is released; add an exact-20 bank only if the chapter becomes applicable.
+
+Official syllabus references:
+- [JEE Main 2027 — NTA official syllabus page](https://jeemain.nta.nic.in/document/syllabus-2027/)
+- [JEE Advanced 2027 — official syllabus status](https://jeeadv.ac.in/syllabus.html)
+- [JEE Advanced 2026 — official syllabus PDF](https://jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf)
 
 ## Prescribed Elements textbook — Board-question source tier 1
 
@@ -100,7 +107,7 @@ The channel's public listings identify the chapter coverage, official channel an
 - `assets/lpp-feasible-region.svg` is an original, responsive ThemeSvg for the worked example. It marks all five vertices and the maximum at ((3,1)). Its canvas is transparent; strokes, labels, markers and fills use N0ctane theme tokens and it includes accessible title/description text.
 - A separate Formula Sheet was not added: the chapter has no substantial formula catalogue independent of the overview's objective-function form and graphical procedure.
 - A Derivations page was not added: the syllabus is a formulation-and-graphical-optimization chapter and has no standalone algebraic derivation sequence that justifies a separate page.
-- No JEE Main, JEE Advanced or NEET question page is applicable to this chapter's current published syllabus scope.
+- No JEE Main or JEE Advanced question page is applicable to the published syllabus scope checked on 26 December 2026; recheck Advanced when its 2027 syllabus is published. NEET Mathematics remains inapplicable.
 
 ## Final exact bank counts
 
@@ -109,5 +116,5 @@ The channel's public listings identify the chapter coverage, official channel an
 | Boards Questions | **30** | 17 Elements + 8 official CHSE Question Bank + 5 Government of Odisha workbook |
 | General MCQ | **25** | 7 Government workbook MCQs + 8 NCERT Exemplar distinct problems (Q27–Q29 and Q32–Q33 each count once) + 10 original practice |
 | JEE Main | Not applicable | LPP is not in the 2027 Paper 1 Mathematics syllabus |
-| JEE Advanced | Not applicable | No current LPP scope is claimed; 2027 syllabus not published at audit |
+| JEE Advanced | Not applicable at present | LPP is absent from the latest published 2026 syllabus; 2027 syllabus page is still “Coming soon” |
 | NEET | Not applicable | NEET has no Mathematics paper |
