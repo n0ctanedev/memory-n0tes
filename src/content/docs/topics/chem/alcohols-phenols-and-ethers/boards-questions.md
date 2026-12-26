@@ -1,6 +1,6 @@
 ---
 title: "Alcohols, Phenols and Ethers — Boards Questions"
-description: "Exactly 30 written-response practice questions with worked solutions, grouped by suggested answer depth."
+description: "Exactly 30 distinct written-response questions with complete worked answers, grouped by suggested answer depth."
 topic: chem
 sidebar:
   label: "Boards Questions"
@@ -9,334 +9,378 @@ sidebar:
 
 # Alcohols, Phenols and Ethers — Boards Questions
 
-**30 distinct written-response questions exactly · 10 suggested 2-mark + 10 suggested 3-mark + 10 suggested 5-mark responses.**
+**30 distinct written-response questions exactly · 10 each in the suggested 2-, 3- and 5-mark sections.**
 
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
-**Marking note:** These are suggested answer-depth groupings for revision. They are not asserted to be the official allocation of the source questions unless a CHSE Board paper explicitly confirms the marks. Official CHSE Question Bank prompts and NCERT Exemplar/textbook exercises are identified below each question. No item is labelled as an annual Board PYQ.
+**Marking note:** Mark groups are suggested answer-depth guidance, not claims about the official allocation of the source prompts. The CHSE source is the official 2023 Chemistry Question Bank, not an annual Board PYQ. NCERT items are Exemplar practice, not CHSE PYQs. Every answer is shown in the normal page flow.
 
 ## 2 Marks
 
-### 1 - Why phenol is more acidic than ethanol
+### 1 - Ethanol and phenol acidity
 
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q5 · adapted as a suggested 2-mark response**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q5**
 
-Explain why phenol is more acidic than ethanol.
-
-**Answer**
-
-Phenol loses $\ce{H+}$ to form phenoxide, whose negative charge is delocalised by resonance over oxygen and the aromatic ring. Ethanol forms ethoxide, where the negative charge is localised mainly on oxygen and receives no comparable resonance stabilisation. Hence phenol is much more acidic. $\ce{C6H5OH + NaOH -> C6H5ONa + H2O}$; ethanol does not react appreciably with aqueous $\ce{NaOH}$.
-
-### 2 - Lucas reagent and its function
-
-**CHSE Question Bank 2023 · Unit VII · Group A Q11 · short-answer form; mark style suggested**
-
-What is Lucas reagent? State its use.
+Explain why ethanol is less acidic than phenol.
 
 **Answer**
 
-Lucas reagent is concentrated $\ce{HCl}$ containing anhydrous $\ce{ZnCl2}$. It converts alcohols into alkyl chlorides. The insoluble alkyl chloride produces turbidity, so the time taken for turbidity is used to distinguish primary, secondary and tertiary alcohols.
+Phenol loses a proton to form phenoxide, whose negative charge is delocalised between oxygen and the aromatic ring by resonance. Ethanol forms ethoxide, where the negative charge remains localised mainly on oxygen; it has no comparable resonance stabilisation. The conjugate base of phenol is therefore more stable, so phenol is more acidic than ethanol. Phenol reacts with aqueous $\ce{NaOH}$; ethanol does not react appreciably under the same conditions.
 
-### 3 - Intramolecular bonding in o-nitrophenol
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Q31**
+### 2 - Nitration of phenol
 
-Why is o-nitrophenol more volatile in steam than p-nitrophenol?
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q8**
 
-**Answer**
-
-o-Nitrophenol forms intramolecular hydrogen bonding between its –OH and –NO2 groups. This reduces intermolecular association, so its molecules escape more readily into the vapour phase. p-Nitrophenol forms intermolecular hydrogen-bonded associations, increasing its effective association and boiling point.
-
-### 4 - Phenol and ethanol identification
-
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Q20, adapted to a written-response format**
-
-Give two chemical tests to distinguish phenol from ethanol, with observations.
+How is phenol nitrated? Write the reaction with dilute nitric acid.
 
 **Answer**
 
-(1) Neutral $\ce{FeCl3}$: phenol gives a characteristic violet/coloured complex; ethanol gives no such colour. (2) Bromine water: phenol decolourises it and gives a white precipitate of 2,4,6-tribromophenol; ethanol does not give this ring-substitution precipitate.
+The –OH group donates electron density to the ring by resonance and directs electrophilic substitution to the ortho and para positions. With dilute nitric acid, phenol gives a mixture of 2-nitrophenol and 4-nitrophenol: $\ce{C6H5OH + HNO3 ->[dil.] o-HOC6H4NO2 + p-HOC6H4NO2 + H2O}$. The ortho and para products are formed because those positions are activated by the –OH group.
 
-### 5 - Boiling point difference between alcohols and ethers
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**NCERT textbook · Unit 11.4/11.6 · physical-properties discussion**
+### 3 - Preparation of aspirin from salicylic acid
 
-Why does ethanol have a much higher boiling point than dimethyl ether of comparable molar mass?
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q10**
 
-**Answer**
-
-Ethanol molecules form intermolecular hydrogen bonds because ethanol contains an O–H bond. Dimethyl ether has a polar C–O–C bond but no O–H hydrogen to donate; ether molecules cannot form the same self-associated hydrogen-bond network. More energy is therefore needed to separate ethanol molecules.
-
-### 6 - Two reactions of ethanol
-
-**CHSE Question Bank 2023 · Unit VII · Long Q2, reaction set narrowed for a suggested 2-mark answer**
-
-Write equations for the reaction of ethanol with sodium and phosphorus pentachloride.
+How can aspirin be prepared from salicylic acid? Give the reaction.
 
 **Answer**
 
-With sodium: $\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}$. With phosphorus pentachloride: $\ce{C2H5OH + PCl5 -> C2H5Cl + POCl3 + HCl}$. The first involves O–H bond cleavage; the second replaces –OH by chlorine.
+Aspirin (acetylsalicylic acid) is prepared by acetylating the **phenolic –OH** group of salicylic acid using acetic anhydride, usually with an acid catalyst: $\ce{C7H6O3 + (CH3CO)2O ->[H^+] C9H8O4 + CH3COOH}$. The product is 2-acetoxybenzoic acid; its carboxyl group remains intact.
 
-### 7 - Classify three alcohol structures
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**NCERT textbook · Unit 11.3 classification of alcohols**
+### 4 - Conversion of phenol into picric acid
 
-Classify $\ce{C6H5CH2OH}$, $\ce{C6H5CH(OH)CH3}$ and $\ce{CH3CH(OH)CH3}$ as primary, secondary or tertiary alcohols.
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q13**
+
+How can phenol be converted into picric acid? Name the product.
 
 **Answer**
 
-$\ce{C6H5CH2OH}$ is primary: its –OH carbon is attached to one carbon group. $\ce{C6H5CH(OH)CH3}$ is secondary: the –OH carbon is attached to the phenyl-bearing carbon and a methyl group. $\ce{CH3CH(OH)CH3}$ is also secondary: its –OH carbon is bonded to two methyl groups.
+Strong nitration introduces three nitro groups at the activated 2, 4 and 6 positions. The product is 2,4,6-trinitrophenol (picric acid): $\ce{C6H5OH + 3HNO3 ->[conc. nitrating conditions] C6H2(NO2)3OH + 3H2O}$. The –OH group is ortho/para-directing, so the three substituents occupy the 2, 4 and 6 positions.
+
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
+
+### 5 - Williamson synthesis of an unsymmetrical ether
+
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q16**
+
+Give one example of preparing an unsymmetrical ether by Williamson ether synthesis.
+
+**Answer**
+
+An alkoxide reacts with a primary alkyl halide by $S_N2$ substitution. For example, sodium methoxide reacts with bromoethane: $\ce{CH3ONa + C2H5Br -> CH3OC2H5 + NaBr}$. The product is methoxyethane (ethyl methyl ether). Use the less hindered alkyl halide as the electrophile; secondary and tertiary halides favour elimination.
+
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
+
+### 6 - Structure and IUPAC name of glycerol
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q22**
+
+Write the structure and IUPAC name of glycerol.
+
+**Answer**
+
+Glycerol has three hydroxyl groups, one on each carbon of a three-carbon chain: $\ce{HOCH2-CH(OH)-CH2OH}$. Its IUPAC name is **propane-1,2,3-triol**. It is a triol because the molecule contains three –OH groups.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 7 - Factors controlling alcohol solubility in water
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q25**
+
+Name the factors responsible for the solubility of alcohols in water.
+
+**Answer**
+
+Two opposing structural features control the trend. (1) The –OH group forms hydrogen bonds with water, favouring dissolution. (2) The non-polar alkyl group opposes dissolution; as the carbon chain becomes longer, its hydrophobic contribution increases and water solubility falls. Thus lower alcohols are much more soluble than higher homologues.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
 
 ### 8 - Denatured alcohol
 
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Q26**
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q26**
 
 What is denatured alcohol?
 
 **Answer**
 
-Denatured alcohol is ethanol made unfit for drinking by adding substances that impart an unpleasant taste, odour or toxicity. The NCERT Exemplar gives copper sulphate and pyridine as examples of denaturants. It is intended for industrial use, not consumption.
+Denatured alcohol is ethanol to which substances have been added to make it unsuitable for drinking, while retaining it for industrial or laboratory use. The additives change its taste, odour or toxicity. It must not be consumed.
 
-### 9 - Williamson ether synthesis
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
 
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q16 · short-form adaptation**
+### 9 - Relative acidity of 2-chloroethanol and ethanol
 
-Write the general equation for Williamson ether synthesis and give one example.
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q28**
 
-**Answer**
-
-An alkoxide or phenoxide reacts with a suitable primary alkyl halide by nucleophilic substitution: $\ce{RONa + R'X -> ROR' + NaX}$. Example: $\ce{C2H5ONa + CH3I -> C2H5OCH3 + NaI}$. The alkyl halide should be the less hindered partner so that $S_N2$ substitution is favoured.
-
-### 10 - IUPAC name of an ether
-
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Type-I MCQ Q9 adapted to written response**
-
-Give the IUPAC name of $\ce{CH3OCH(CH3)2}$.
+Which is more acidic, 2-chloroethanol or ethanol? Explain.
 
 **Answer**
 
-The longest carbon chain is propane. The smaller $\ce{-OCH3}$ group is named as a methoxy substituent attached to carbon 2. The IUPAC name is **2-methoxypropane**.
+2-Chloroethanol is more acidic. Chlorine withdraws electron density through the $-I$ inductive effect and stabilises the conjugate base $\ce{ClCH2CH2O^-}$. Ethoxide lacks this nearby electron-withdrawing substituent, so it is less stabilised.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 10 - Phenol formation from benzenediazonium chloride
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q36**
+
+What happens when benzenediazonium chloride is heated with water?
+
+**Answer**
+
+On warming with water, the diazonium group is replaced by –OH and nitrogen gas is released. The product is phenol: $\ce{C6H5N2+Cl^- + H2O ->[warm] C6H5OH + N2 ^ + HCl}$. Evolution of nitrogen drives the conversion.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
 
 
 ## 3 Marks
 
 ### 1 - Dehydrogenation of ethanol over copper
 
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q1**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q1**
 
-What happens when ethanol vapour is passed over heated copper at about 573 K? Write the equation and identify the reaction.
-
-**Answer**
-
-A primary alcohol undergoes dehydrogenation over heated copper. Ethanol gives ethanal and hydrogen: $\ce{CH3CH2OH ->[Cu, 573 K] CH3CHO + H2}$. This is an oxidation/dehydrogenation of ethanol; the carbon skeleton is unchanged.
-
-### 2 - Phenol preparation from benzene sulphonic acid
-
-**CHSE Question Bank 2023 · Unit VII · Long Q5 · preparation part selected**
-
-Describe the preparation of phenol from benzene sulphonic acid.
+What happens when ethanol vapour is passed over reduced copper at about $300^\circ\mathrm C$? Write the equation.
 
 **Answer**
 
-Benzene is first sulphonated to benzene sulphonic acid. The sodium salt is fused with molten sodium hydroxide; the sulphonate group is replaced by –ONa. Acidification then gives phenol. The key sequence is $\ce{C6H5SO3Na ->[fused NaOH] C6H5ONa ->[H+] C6H5OH}$. Strong alkaline-fusion conditions are required.
+Primary alcohol vapour undergoes catalytic dehydrogenation over heated copper. Ethanol forms ethanal and hydrogen: $\ce{CH3CH2OH ->[Cu, 573 K] CH3CHO + H2 ^}$. The carbon skeleton remains unchanged; the product is an aldehyde.
 
-### 3 - Phenol acidity and substituent effect
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q11**
+### 2 - Conversion of methanol into ethanol and ethanol into methanol
 
-Explain the acidity of phenol and how substituents affect it.
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q4**
 
-**Answer**
-
-Phenol is more acidic than an ordinary alcohol because its conjugate base, phenoxide, is resonance-stabilised. Electron-withdrawing groups such as –NO2 stabilise the phenoxide ion and increase acidity. Electron-releasing groups such as –CH3 destabilise it relative to phenol and decrease acidity. A nitro group at ortho or para can also stabilise phenoxide by resonance; at meta, the main effect is inductive.
-
-### 4 - Bromination of phenol
-
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Q33 and Q72(b)**
-
-What is formed when phenol is treated with bromine water? Write the balanced equation and state the observation.
+Show a chemically valid route for converting methanol into ethanol and ethanol into methanol.
 
 **Answer**
 
-Phenol strongly activates the ring and directs electrophilic substitution to ortho and para positions. With bromine water, substitution occurs at all three activated positions: $\ce{C6H5OH + 3Br2 -> C6H2Br3OH + 3HBr}$. A white precipitate of 2,4,6-tribromophenol forms.
+**Methanol → ethanol:** Convert methanol to a methyl halide, then form a Grignard reagent under anhydrous conditions. Addition to methanal followed by hydrolysis lengthens the chain by one carbon: $\ce{CH3OH ->[HBr] CH3Br ->[Mg, dry\ ether] CH3MgBr ->[HCHO][H3O^+] CH3CH2OH}$.\n\n**Ethanol → methanol:** Oxidise ethanol to ethanoic acid, form sodium ethanoate, and decarboxylate with soda lime to methane. Controlled chlorination followed by aqueous hydrolysis gives methanol: $\ce{C2H5OH ->[K2Cr2O7/H^+] CH3COOH ->[NaOH] CH3COONa ->[NaOH/CaO, \Delta] CH4 ->[Cl2,h\nu] CH3Cl ->[aq.\ KOH] CH3OH}$. In the chlorination step, use controlled conditions to limit further substitution.
 
-### 5 - Cleavage of methoxyethane with HI
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**NCERT textbook · Unit 11.6 ether cleavage; CHSE Question Bank Unit VII Q14 is a related cleavage-mechanism prompt**
+### 3 - Reimer–Tiemann reaction
 
-Predict the products from cleavage of methoxyethane with one mole of HI under conditions favouring ether cleavage. Explain the bond broken.
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q9**
 
-**Answer**
-
-Iodide attacks the less hindered methyl group by $S_N2$ cleavage: $\ce{CH3OC2H5 + HI -> CH3I + C2H5OH}$. The alkyl–oxygen bond on the methyl side is broken first. With excess HI and stronger heating, the ethanol product can react further to form ethyl iodide and water.
-
-### 6 - Mechanism of ethanol dehydration — outline
-
-**NCERT textbook · Unit 11.4.4 and Exemplar Q71 is an ether-cleavage mechanism; dehydration is the prescribed CHSE mechanism**
-
-Outline the acid-catalysed dehydration of ethanol to ethene and explain why a free primary carbocation is not drawn.
+What is the Reimer–Tiemann reaction? State the major product when phenol is used.
 
 **Answer**
 
-First ethanol is protonated: $\ce{CH3CH2OH + H+ <=> CH3CH2OH2+}$. Water is then removed with concerted assistance from a base removing a β-hydrogen, forming $\ce{CH2=CH2}$ and regenerating $\ce{H+}$. A primary ethyl carbocation is too unstable to be treated as a stable intermediate in this primary-alcohol pathway.
+Phenol is heated with chloroform and aqueous sodium hydroxide; after acid work-up the major product is **2-hydroxybenzaldehyde (salicylaldehyde)**. The reaction introduces a formyl group mainly at the ortho position. In the mechanism, base converts chloroform into dichlorocarbene, $\ce{:CCl2}$, the electrophile that attacks the activated ring.
 
-### 7 - Methanol–ethanol interconversion
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q4**
+### 4 - Phenol acidity and substituent effects
 
-Outline a chemically valid route for converting methanol into ethanol. Why is a carbon-chain extension required?
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q11**
 
-**Answer**
-
-Methanol is first converted to a methyl halide, then to a Grignard reagent under anhydrous conditions: $\ce{CH3OH ->[HBr] CH3Br ->[Mg, dry ether] CH3MgBr}$. Addition to methanal followed by hydrolysis gives ethanol: $\ce{CH3MgBr + HCHO ->[ether][H3O+] CH3CH2OH}$. The Grignard carbon adds one carbon to the original one-carbon fragment.
-
-### 8 - Ethanol from starch
-
-**CHSE Question Bank 2023 · Unit VII · Long Q4(a) · process shortened for a suggested 3-mark answer**
-
-Describe the conversion of starch into ethanol using enzymes.
+Explain the acidic character of phenol. How do substituents affect its acidity?
 
 **Answer**
 
-Starch is hydrolysed to smaller sugars by amylolytic enzymes; maltose is converted to glucose by maltase. Yeast enzymes then ferment glucose anaerobically: $\ce{C6H12O6 ->[zymase] 2C2H5OH + 2CO2}$. The distillate is separated to obtain ethanol. The exact enzyme sequence depends on the feedstock and process conditions.
+Phenol ionises to form phenoxide, $\ce{C6H5O^-}$, which is stabilised by resonance: the negative charge is delocalised from oxygen into the aromatic ring. Ordinary alkoxide ions lack this aromatic delocalisation, so phenol is more acidic than an ordinary alcohol. Electron-withdrawing groups such as $\ce{-NO2}$ stabilise phenoxide and increase acidity. Electron-releasing groups such as $\ce{-CH3}$ destabilise it and decrease acidity. At ortho/para positions, nitro can act by both induction and resonance; at meta, mainly by induction.
 
-### 9 - Hydrogen bonding and alcohol solubility
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Q25**
+### 5 - Cleavage mechanism of methoxymethane by HI
 
-State two factors that determine the solubility of alcohols in water, and explain their effects.
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Two-/Three-Mark Q14**
 
-**Answer**
-
-(1) Hydrogen bonding: the –OH group forms hydrogen bonds with water and favours dissolution. (2) Size of the hydrocarbon group: as the alkyl chain becomes longer, the non-polar portion becomes more dominant and water solubility decreases.
-
-### 10 - Ortho- and para-nitrophenol comparison
-
-**NCERT Exemplar Class XII Chemistry · Unit 11 · Q31**
-
-Which isomer, o-nitrophenol or p-nitrophenol, is more volatile? Explain using hydrogen bonding.
+Write the mechanism for the reaction of HI with methoxymethane. State the final products in excess HI.
 
 **Answer**
 
-o-Nitrophenol is more volatile. Its –OH forms intramolecular hydrogen bonding with the ortho –NO2 group, reducing intermolecular association. p-Nitrophenol instead forms intermolecular hydrogen-bonded aggregates, increasing its boiling point and reducing volatility.
+First, ether oxygen is protonated: $\ce{CH3OCH3 + HI -> [CH3-O(H)-CH3]^+ I^-}$. Iodide then attacks a methyl group by $S_N2$ cleavage to give $\ce{CH3I + CH3OH}$. With excess HI and heat, the methanol is also converted: $\ce{CH3OH + HI -> CH3I + H2O}$. Overall: $\ce{CH3OCH3 + 2HI -> 2CH3I + H2O}$.
+
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
+
+### 6 - Acidity order of water, alcohol and ethyne
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q37**
+
+Arrange water, an ordinary alcohol ($\ce{ROH}$) and ethyne ($\ce{HC#CH}$) in decreasing order of acidity. Explain.
+
+**Answer**
+
+The decreasing order is $\ce{H2O > ROH > HC#CH}$. Water and simple alcohols have similar acid strengths, but an alkyl group donates electron density by the $+I$ effect and makes an alcohol slightly less acidic than water. Ethyne is much less acidic in aqueous comparison; its conjugate base is not stabilised as strongly as hydroxide or an alkoxide in this context.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 7 - Why nucleophilic substitution is uncommon in phenol
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q42**
+
+Explain why nucleophilic substitution reactions are not very common in phenols.
+
+**Answer**
+
+The lone pair on phenolic oxygen is conjugated with the aromatic ring. This gives the aryl C–O bond partial double-bond character and makes it shorter and stronger than an ordinary aliphatic C–O bond. In addition, the carbon bonded to oxygen is $sp^2$-hybridised, so ordinary $S_N2$ backside attack is not feasible. Consequently, direct replacement of –OH by a nucleophile is difficult.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 8 - Polarity of carbon dioxide and ethers
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q44**
+
+Explain why $\ce{CO2}$ is non-polar whereas a simple ether $\ce{R-O-R'}$ is polar.
+
+**Answer**
+
+$\ce{CO2}$ is linear and symmetrical. Its two C=O bond dipoles are equal and opposite, so they cancel and the net dipole moment is zero. An ether has a bent $\ce{C-O-C}$ arrangement; the two C–O bond dipoles do not cancel, so the molecule has a net dipole moment.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 9 - Dipole moment of phenol compared with methanol
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q49**
+
+Why is the dipole moment of phenol smaller than that of methanol?
+
+**Answer**
+
+In phenol, an oxygen lone pair is delocalised into the aromatic ring by resonance. This changes the electron distribution and partially opposes the O–H/C–O bond-dipole contribution. Methanol has no aromatic system for this conjugation, so its bond-dipole contributions give a larger net dipole moment.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 10 - Why di-tert-butyl ether is not made by Williamson synthesis
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q50**
+
+Explain why di-tert-butyl ether cannot be prepared by the usual Williamson ether synthesis.
+
+**Answer**
+
+Williamson synthesis proceeds by an $S_N2$ attack of an alkoxide on an alkyl halide. A tertiary alkyl halide such as tert-butyl halide is too sterically hindered for backside attack; the strong alkoxide base instead promotes $E2$ elimination to 2-methylpropene. Therefore, using tert-butyl halide as the electrophile does not give di-tert-butyl ether efficiently.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
 
 
 ## 5 Marks
 
-### 1 - Preparation of ethanol from ethene and its reactions
+### 1 - Electrophilic substitution in aryl alkyl ethers
 
-**CHSE Question Bank 2023 · Unit VII · Long Q6(a),(b)**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q1**
 
-(a) Show the preparation of ethanol from ethene. (b) Write the products when ethanol reacts with sodium, phosphorus pentachloride and ethanoic acid.
-
-**Answer**
-
-(a) Acid-catalysed hydration of ethene gives ethanol: $\ce{CH2=CH2 + H2O ->[H3PO4] CH3CH2OH}$. The reaction is an addition of water across the double bond.
-
-(b) **With sodium:** $\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}$. Sodium ethoxide forms with hydrogen evolution. **With $\ce{PCl5}$:** $\ce{C2H5OH + PCl5 -> C2H5Cl + POCl3 + HCl}$. The –OH group is replaced by chlorine. **With ethanoic acid:** in the presence of an acid catalyst, esterification gives ethyl ethanoate: $\ce{CH3COOH + C2H5OH <=>[conc. H2SO4] CH3COOC2H5 + H2O}$.
-
-### 2 - Ethanol manufacture from starch and ether formation
-
-**CHSE Question Bank 2023 · Unit VII · Long Q4(a),(b)**
-
-(a) Describe the manufacture of ethanol from starch. (b) What happens when excess ethanol is heated with concentrated sulphuric acid at about 413 K?
+Discuss the electrophilic substitution reactions of aryl alkyl ethers, including halogenation, nitration and Friedel–Crafts reaction.
 
 **Answer**
 
-(a) Enzymatic hydrolysis converts starch into fermentable sugars. Maltose is hydrolysed to glucose; yeast fermentation occurs anaerobically: $\ce{C6H12O6 ->[zymase] 2C2H5OH + 2CO2}$. Ethanol is separated by distillation.
+In anisole, the –OCH3 group donates an oxygen lone pair into the aromatic ring by resonance. This increases electron density and activates the ring, directing electrophilic substitution mainly to the ortho and para positions.\n\n**Halogenation:** bromination in a suitable non-polar solvent gives mainly o-bromoanisole and p-bromoanisole (para commonly favoured sterically).\n\n**Nitration:** nitrating mixture gives o-nitroanisole and p-nitroanisole.\n\n**Friedel–Crafts:** under suitable conditions, anisole undergoes alkylation or acylation mainly at ortho/para positions. Ether oxygen can coordinate to Lewis acids such as $\ce{AlCl3}$, so reagent ratio and conditions matter; products must not be predicted as though –OCH3 were an inert substituent.
 
-(b) At about 413 K, intermolecular dehydration of ethanol favours ethoxyethane: $\ce{2C2H5OH ->[conc. H2SO4, 413 K] C2H5OC2H5 + H2O}$. At higher temperature (about 443 K), ethene formation is favoured instead.
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-### 3 - Phenol preparation and electrophilic substitution
+### 2 - Preparation and reactions of alcohols
 
-**CHSE Question Bank 2023 · Unit VII · Long Q5, limited to syllabus-listed preparation and EAS reactions**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q2**
 
-Describe the preparation of phenol from benzene sulphonic acid. Then write equations for nitration and sulphonation of phenol, stating the directing effect of –OH.
-
-**Answer**
-
-Benzene sulphonic acid is converted to its sodium salt and fused with molten $\ce{NaOH}$ to form sodium phenoxide. Acidification yields phenol: $\ce{C6H5SO3Na ->[fused NaOH] C6H5ONa ->[H+] C6H5OH}$.
-
-The –OH group activates the aromatic ring and directs electrophiles mainly to ortho and para positions. Dilute nitric acid produces a mixture of o- and p-nitrophenol. Concentrated sulphuric acid gives o-/p-phenolsulphonic acid depending on temperature. Exact product distribution must be linked to the stated conditions; do not report an unqualified single isomer.
-
-### 4 - Acidity of phenol and substituent effects
-
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q11 expanded to a suggested 5-mark explanation**
-
-Explain the acidic character of phenol with resonance. Discuss the effect of electron-withdrawing and electron-releasing substituents.
+Describe two general methods of preparing alcohols. Write equations for the reactions of an alcohol with sodium, phosphorus pentachloride and ethanoic acid.
 
 **Answer**
 
-Phenol ionises to phenoxide: $\ce{C6H5OH <=> C6H5O^- + H+}$. The phenoxide ion is stabilised by resonance; the negative charge is delocalised from oxygen into the aromatic ring. This stabilisation makes phenol more acidic than ordinary alcohols, whose alkoxide ions lack comparable resonance.
+**Preparation (two methods):**\n\n1. **Hydration of an alkene:** $\ce{CH2=CH2 + H2O ->[H3PO4] CH3CH2OH}$.\n2. **Reduction of an aldehyde:** $\ce{CH3CHO + H2 ->[Ni] CH3CH2OH}$.\n\n**Reactions:**\n\n- With sodium: $\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}$. Sodium ethoxide and hydrogen form.\n- With phosphorus pentachloride: $\ce{C2H5OH + PCl5 -> C2H5Cl + POCl3 + HCl}$. The hydroxyl group is replaced by chlorine.\n- With ethanoic acid: esterification gives ethyl ethanoate: $\ce{CH3COOH + C2H5OH <=>[conc. H2SO4] CH3COOC2H5 + H2O}$.
 
-An electron-withdrawing substituent such as –NO2 stabilises the conjugate base and increases acidity. At ortho/para positions, –NO2 can stabilise phenoxide by both inductive and resonance effects; at meta, the resonance pathway does not transmit the effect to the phenoxide charge, so induction dominates. Electron-releasing groups such as –CH3 destabilise phenoxide relative to phenol and reduce acidity. Substituent position and solvent can affect close comparisons.
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-### 5 - Identification of primary, secondary and tertiary alcohols
+### 3 - Distinguishing primary, secondary and tertiary alcohols by oxidation
 
-**CHSE Question Bank 2023 · Unit VII · Long Q3**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q3**
 
-How can primary, secondary and tertiary alcohols be distinguished? Describe the Lucas test and explain the oxidation behaviour used in the textbook comparison.
-
-**Answer**
-
-**Lucas test:** shake the alcohol with conc. $\ce{HCl}$ and anhydrous $\ce{ZnCl2}$. Tertiary alcohol gives turbidity immediately, secondary alcohol after a short delay, and primary alcohol shows no turbidity at room temperature. The difference follows the ease of forming the corresponding carbocation-like transition state/intermediate.
-
-**Oxidation comparison (broader textbook/entrance treatment):** primary alcohols give aldehydes under controlled mild oxidation and carboxylic acids under strong oxidation; secondary alcohols give ketones; tertiary alcohols resist ordinary oxidation because the carbon bearing –OH has no hydrogen. For CHSE, retain the distinction that identification of all three classes is listed, while detailed chemical properties are specified for primary alcohols.
-
-### 6 - Aryl–alkyl ether electrophilic substitution
-
-**CHSE Question Bank 2023 · Unit VII · Long Q1**
-
-Explain why methoxybenzene (anisole) undergoes electrophilic aromatic substitution mainly at ortho and para positions. Include bromination and nitration examples.
+How can primary, secondary and tertiary alcohols be distinguished by oxidation? Give the expected products.
 
 **Answer**
 
-The oxygen lone pair in the –OCH3 group is delocalised into the aromatic ring by resonance. This increases electron density particularly at the ortho and para positions, so the methoxy group activates the ring and directs electrophiles to those positions.
+With a suitable oxidant such as acidified potassium dichromate, a primary alcohol is oxidised first to an aldehyde and, under stronger/further oxidation, to a carboxylic acid: $\ce{RCH2OH ->[O] RCHO ->[O] RCOOH}$. A secondary alcohol is oxidised to a ketone: $\ce{R2CHOH ->[O] R2C=O}$. A tertiary alcohol resists ordinary oxidation because the carbon bearing –OH has no hydrogen; strong conditions may cause C–C bond cleavage rather than a simple carbonyl product. Thus product identity, not only decolourisation of oxidant, distinguishes the classes.
 
-Bromination in a suitable non-aqueous medium gives mainly o- and p-bromoanisole (with para commonly favoured by steric effects). Nitration gives o- and p-nitroanisole. The exact mixture depends on solvent and conditions. Ether oxygen can coordinate strongly to Lewis acids; avoid assuming that every Friedel–Crafts condition is compatible with anisole or phenol.
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-### 7 - General preparations of alcohols
+### 4 - Manufacture of ethanol from starch and dehydration of ethanol
 
-**CHSE Question Bank 2023 · Unit VII · Long Q2(a) · two methods selected and worked**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q4**
 
-Describe two general methods for preparing primary alcohols, with balanced examples and the controlling conditions.
-
-**Answer**
-
-**(1) Hydration of an alkene:** ethene undergoes acid-catalysed hydration to ethanol: $\ce{CH2=CH2 + H2O ->[H3PO4] CH3CH2OH}$.
-
-**(2) Reduction of an aldehyde:** ethanal is reduced to ethanol using hydrogen with a suitable catalyst or a hydride reagent: $\ce{CH3CHO + H2 ->[Ni] CH3CH2OH}$. A mild selective reagent such as $\ce{NaBH4}$ also reduces aldehydes to alcohols. Reagent choice matters: a strong hydride reagent can also reduce other carbonyl derivatives.
-
-### 8 - Ether preparation methods and limitations
-
-**NCERT textbook · Unit 11.6.1; CHSE Question Bank Unit VII · Long Q4(b) and Q16**
-
-Describe two methods for preparing ethers. State why Williamson synthesis is preferred for an unsymmetrical ether and give its limitation.
+(a) Describe the enzymatic manufacture of ethanol from starch. (b) What happens when excess ethanol is heated with concentrated sulphuric acid?
 
 **Answer**
 
-**Intermolecular dehydration:** two molecules of a primary alcohol form a symmetrical ether with concentrated $\ce{H2SO4}$ near 413 K: $\ce{2C2H5OH -> C2H5OC2H5 + H2O}$. Competing alkene formation increases at higher temperature; mixed alcohols can give mixtures.
+(a) Starch is hydrolysed by diastase/amylolytic enzymes to maltose; maltase converts maltose to glucose. Yeast zymase ferments glucose anaerobically: $\ce{C6H12O6 ->[zymase] 2C2H5OH + 2CO2}$. Ethanol is then separated by distillation.\n\n(b) With concentrated $\ce{H2SO4}$ near 413 K, intermolecular dehydration of ethanol gives ethoxyethane: $\ce{2C2H5OH ->[conc. H2SO4, 413 K] C2H5OC2H5 + H2O}$. At about 443 K, ethene formation is favoured instead. Temperature and conditions determine the major product.
 
-**Williamson synthesis:** $\ce{RONa + R'X -> ROR' + NaX}$. It is preferred for an unsymmetrical ether because the two groups can be selected independently. The halide should be primary or otherwise unhindered; secondary/tertiary halides favour elimination, and aryl halides do not undergo ordinary $S_N2$ substitution.
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-### 9 - Mechanism of ether cleavage by HI
+### 5 - Preparation of ethanol from ethene and its reactions
 
-**CHSE Question Bank 2023 · Unit VII · Two-/Three-Mark Q14; NCERT Exemplar Unit 11 · Long Q71 on methoxybenzene**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q6**
 
-Write the mechanism for cleavage of methoxymethane by HI. Explain the products and the role of excess HI.
-
-**Answer**
-
-First the ether oxygen is protonated: $\ce{CH3OCH3 + HI -> [CH3-O(H)-CH3]+ I^-}$. Iodide attacks a methyl group by $S_N2$, giving $\ce{CH3I + CH3OH}$. With excess HI and heating, methanol is further converted: $\ce{CH3OH + HI -> CH3I + H2O}$. Overall, excess HI gives two equivalents of methyl iodide and water: $\ce{CH3OCH3 + 2HI -> 2CH3I + H2O}$. For anisole, cleavage instead occurs at the methyl side and leaves phenol because aryl C–O cleavage is not an ordinary $S_N2$ process.
-
-### 10 - Ethanol dehydration mechanism and product control
-
-**CHSE Odisha Chemistry syllabus Unit VII; NCERT textbook · Unit 11.4.4 / 11.6.1**
-
-Explain acid-catalysed dehydration of ethanol. Show how changing temperature changes the major product.
+(a) Write the preparation of ethyl alcohol from ethene. (b) Write the reactions of ethanol with iodine/aqueous sodium hydroxide, phosphorus pentachloride and ethanoic acid.
 
 **Answer**
 
-Ethanol is protonated by concentrated sulphuric acid, converting –OH into the better leaving group water. At about 443 K, β-hydrogen removal with water departure gives ethene: $\ce{C2H5OH ->[conc. H2SO4, 443 K] CH2=CH2 + H2O}$. At about 413 K, a second ethanol molecule attacks protonated ethanol; deprotonation gives ethoxyethane: $\ce{2C2H5OH ->[conc. H2SO4, 413 K] C2H5OC2H5 + H2O}$. Thus temperature and the competition between elimination and substitution control the major product.
+(a) Hydration of ethene gives ethanol: $\ce{CH2=CH2 + H2O ->[H3PO4] CH3CH2OH}$.\n\n(b) **Iodoform reaction:** ethanol is oxidised under the reaction conditions to ethanal, which gives yellow iodoform: $\ce{CH3CH2OH + 4I2 + 6NaOH -> CHI3 v + HCOONa + 5NaI + 5H2O}$.\n\n**With $\ce{PCl5}$:** $\ce{C2H5OH + PCl5 -> C2H5Cl + POCl3 + HCl}$.\n\n**With ethanoic acid:** $\ce{CH3COOH + C2H5OH <=>[conc. H2SO4] CH3COOC2H5 + H2O}$ (ethyl ethanoate).
+
+[Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
+
+### 6 - Fermentation of sucrose to ethanol
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q38**
+
+Name the enzymes and write the reactions involved in preparation of ethanol from sucrose by fermentation.
+
+**Answer**
+
+First, invertase hydrolyses sucrose into glucose and fructose: $\ce{C12H22O11 + H2O ->[invertase] C6H12O6 + C6H12O6}$. Then zymase present in yeast ferments each hexose under anaerobic conditions: $\ce{C6H12O6 ->[zymase] 2C2H5OH + 2CO2}$. The net conversion produces ethanol and carbon dioxide. Do not confuse this sucrose route with the starch route, which requires prior enzymatic hydrolysis of starch.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 7 - Electrophilic hydration mechanism of alkenes
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q43**
+
+Explain the mechanism of acid-catalysed preparation of an alcohol from an alkene, using propene as an example.
+
+**Answer**
+
+In acid-catalysed hydration, the alkene is first protonated. For propene, proton addition gives the more stable secondary carbocation: $\ce{CH3CH=CH2 + H+ -> CH3CH+CH3}$. Water attacks the carbocation to form a protonated alcohol, $\ce{CH3CH(OH2+)CH3}$. Loss of a proton regenerates the acid catalyst and forms propan-2-ol: $\ce{CH3CH(OH2+)CH3 -> CH3CH(OH)CH3 + H+}$. The reaction follows Markovnikov addition because the pathway leading to the more stable carbocation is favoured.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 8 - Bond angles in alcohols and ethers
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q51**
+
+Why is the $\ce{C-O-H}$ bond angle in alcohols slightly less than the tetrahedral angle, whereas the $\ce{C-O-C}$ angle in ethers is slightly greater?
+
+**Answer**
+
+Oxygen has two lone pairs. In an alcohol, the repulsion between lone pairs and bond pairs compresses the $\ce{C-O-H}$ angle slightly below the tetrahedral angle. In an ether, the two bulky alkyl groups attached to oxygen repel each other and open the $\ce{C-O-C}$ angle slightly beyond the tetrahedral value. The different substituents change the balance of electron-pair and steric repulsions.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 9 - Boiling points of alcohols and ethers
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Short Answer Q54**
+
+Explain why alcohols and ethers of comparable molecular mass have different boiling points.
+
+**Answer**
+
+Alcohols contain an O–H bond and form intermolecular hydrogen bonds with one another. More energy is required to separate their molecules, so their boiling points are comparatively high. Ethers contain a polar C–O–C group and have dipole–dipole attraction, but they cannot donate O–H hydrogen bonds to one another. Consequently, ethers generally boil at lower temperatures than comparable alcohols.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
+
+### 10 - Bromination of phenol in aqueous and non-aqueous media
+
+**NCERT Class XII Chemistry Exemplar · Unit 11 · Long Answer Q72(b),(c)**
+
+Write the products of bromination of phenol in aqueous and non-aqueous media. Explain why a Lewis-acid catalyst is not required for bromination of phenol.
+
+**Answer**
+
+**In aqueous bromine:** phenol is strongly activated by the –OH group and gives 2,4,6-tribromophenol as a white precipitate: $\ce{C6H5OH + 3Br2 ->[H2O] C6H2Br3OH + 3HBr}$.\n\n**In a non-aqueous, low-polarity solvent such as $\ce{CS2}$:** controlled bromination mainly gives o-bromophenol and p-bromophenol (para often favoured by steric effects).\n\nPhenol does not need a Lewis-acid catalyst because the oxygen lone pair is donated into the aromatic ring by resonance, making the ring highly reactive towards electrophiles. This activation allows bromination without the extra polarisation of $\ce{Br2}$ by $\ce{FeBr3}$.
+
+[Source](<https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf>).
 
 
