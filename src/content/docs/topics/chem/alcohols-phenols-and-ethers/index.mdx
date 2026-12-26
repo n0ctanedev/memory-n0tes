@@ -1,0 +1,342 @@
+---
+title: "Alcohols, Phenols and Ethers"
+description: "CHSE Class XII notes on alcohols, phenols and ethers, with independently mapped JEE Main, NEET and JEE Advanced extensions."
+topic: chem
+tags:
+  - "Alcohols"
+  - "Phenols"
+  - "Ethers"
+  - "Primary alcohols"
+  - "Alcohol nomenclature"
+  - "Phenol acidity"
+  - "Phenoxide ion"
+  - "Hydrogen bonding"
+  - "Alcohol dehydration"
+  - "Lucas test"
+  - "Alcohol oxidation"
+  - "Phenol nitration"
+  - "Phenol bromination"
+  - "Electrophilic substitution"
+  - "Ether cleavage"
+  - "Williamson synthesis"
+  - "Cumene process"
+  - "Ethanol"
+  - "Methanol"
+  - "Organic oxygen compounds"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Alcohols, Phenols and Ethers
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="chem-ape-revision">
+    <TabItem label="Quick Revision"></TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe
+          class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/7yCbbjWrE6A"
+          title="Alcohols, Phenols and Ethers — complete chapter one-shot by Tapur Ma'am, Next Toppers - 12th Science"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Tapur Ma'am · Published: 28 September 2025</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+<Callout tone="note" title="Syllabus checkpoint">
+  **CHSE Odisha Unit VII · 6 marks · 10 teaching periods.** Detailed alcohol preparation and physical/chemical properties are prescribed for **primary alcohols**; identification of primary, secondary and tertiary alcohols and the dehydration mechanism are also included. Phenols cover preparation, physical/chemical properties, acidity and electrophilic substitution. Ethers cover nomenclature, preparation, physical/chemical properties and uses. The scope map is based on the CHSE 2023–24 syllabus document and the official CHSE Chemistry Question Bank; confirm any later Board revision before treating the allocation as current for a future exam year.
+</Callout>
+
+**Focused recall:** [Named-reactions revision by Tapur Ma'am (Next Toppers, Hindi; published 13 January 2026)](https://www.youtube.com/watch?v=5UsGrHc-TH4). This is a focused supplement, not a replacement for the complete chapter lesson.
+
+
+## 1. Functional groups and classification
+
+| Family | Functional group | General representation | Key distinction |
+|---|---|---|---|
+| Alcohol | Hydroxyl | $\ce{R-OH}$ | –OH is attached to an aliphatic $sp^3$ carbon. |
+| Phenol | Hydroxy on aromatic ring | $\ce{Ar-OH}$ | –OH is directly attached to an aromatic ring carbon. |
+| Ether | Ether linkage | $\ce{R-O-R'}$ | Oxygen joins two carbon groups. |
+
+**Do not confuse phenol with benzyl alcohol.** In phenol, oxygen is bonded directly to the ring: $\ce{C6H5OH}$. In benzyl alcohol, the –OH is on the side-chain carbon: $\ce{C6H5CH2OH}$. They have different acidity and reaction behaviour.
+
+### Alcohol classes
+
+Classification depends on the number of carbon groups attached to the **carbon bearing –OH**, not on the number of carbon atoms in the whole molecule.
+
+- **Primary (1°):** $\ce{R-CH2OH}$ — one carbon group on the –OH carbon.
+- **Secondary (2°):** $\ce{R-CH(OH)-R'}$ — two carbon groups.
+- **Tertiary (3°):** $\ce{R-C(OH)(R')-R''}$ — three carbon groups.
+
+A molecule can contain more than one hydroxyl group: ethane-1,2-diol is a diol and propane-1,2,3-triol (glycerol) is a triol.
+
+### Ether classes
+
+- **Simple/symmetrical ether:** both groups are identical, e.g. $\ce{C2H5-O-C2H5}$.
+- **Mixed/unsymmetrical ether:** the groups differ, e.g. $\ce{CH3-O-C2H5}$.
+
+## 2. Nomenclature
+
+### Alcohols
+
+1. Select the longest carbon chain containing the carbon attached to –OH.
+2. Number it to give –OH the lowest possible locant.
+3. Replace the parent alkane ending with the suffix **-ol**.
+4. Name other substituents with their locants.
+
+Examples: $\ce{CH3CH2OH}$ is ethanol; $\ce{CH3CH(OH)CH3}$ is propan-2-ol; $\ce{(CH3)3COH}$ is 2-methylpropan-2-ol.
+
+For two or more –OH groups, use **-diol**, **-triol**, etc., and show every locant: propane-1,2,3-triol.
+
+### Phenols
+
+Phenol is the retained parent name for $\ce{C6H5OH}$; the carbon bearing –OH is position 1. Examples include 2-methylphenol (o-cresol), 3-methylphenol (m-cresol), and 4-methylphenol (p-cresol). For multiple substituents, give the lowest set of locants.
+
+### Ethers
+
+Use the longer carbon chain as the parent alkane and name the smaller group plus oxygen as an **alkoxy** substituent.
+
+- $\ce{CH3OCH3}$ — methoxymethane (common name: dimethyl ether).
+- $\ce{CH3OCH2CH3}$ — methoxyethane (common name: ethyl methyl ether).
+- $\ce{CH3OCH(CH3)2}$ — 2-methoxypropane.
+
+## 3. Preparation of alcohols
+
+### From alkenes
+
+**Acid-catalysed hydration** normally gives the Markovnikov alcohol: –OH goes to the more substituted alkene carbon.
+
+$\ce{CH3CH=CH2 + H2O ->[dil. H2SO4] CH3CH(OH)CH3}$
+
+### By reduction of carbonyl compounds
+
+- Aldehyde $\ce{RCHO}$ gives a primary alcohol $\ce{RCH2OH}$.
+- Ketone $\ce{R2CO}$ gives a secondary alcohol $\ce{R2CHOH}$.
+- Carboxylic acids and esters can be reduced to primary alcohols using a suitable strong hydride reagent such as $\ce{LiAlH4}$.
+
+For selective oxidation of a primary alcohol to an aldehyde, PCC is a useful mild reagent. Strong oxidants commonly continue oxidation to the carboxylic acid.
+
+## 4. Preparation of phenols
+
+### From haloarenes (Dow process)
+
+Chlorobenzene is converted to sodium phenoxide under drastic conditions; acidification gives phenol:
+
+$\ce{C6H5Cl + 2NaOH ->[623 K, 300 atm] C6H5ONa + NaCl + H2O}$
+
+$\ce{C6H5ONa + HCl -> C6H5OH + NaCl}$
+
+Do not confuse these conditions with ordinary aqueous hydrolysis at room temperature.
+
+### From benzene sulphonic acid
+
+Fusion with molten sodium hydroxide forms sodium phenoxide; acidification gives phenol. The sulphonate group is replaced by –OH during alkaline fusion.
+
+### From diazonium salts
+
+Warming an aqueous aryl diazonium salt replaces the diazonium group by –OH, releasing nitrogen:
+
+$\ce{C6H5N2+Cl^- + H2O ->[warm] C6H5OH + N2 + HCl}$
+
+### From cumene
+
+Cumene (propan-2-ylbenzene) is oxidised by air to cumene hydroperoxide. Acid cleavage produces **phenol and propanone (acetone)**. Acetone is a co-product, not a reagent.
+
+## 5. Preparation of ethers
+
+### Intermolecular dehydration of primary alcohols
+
+At about 413 K with concentrated sulphuric acid, a primary alcohol can form a symmetrical ether:
+
+$\ce{2C2H5OH ->[conc. H2SO4, 413 K] C2H5OC2H5 + H2O}$
+
+At about 443 K, elimination to ethene is favoured instead:
+
+$\ce{C2H5OH ->[conc. H2SO4, 443 K] CH2=CH2 + H2O}$
+
+The temperature is a reaction-selectivity condition, not a universal exact boundary for every alcohol.
+
+### Williamson ether synthesis
+
+An alkoxide/aryloxide ion reacts with a suitable primary alkyl halide by $S_N2$ substitution:
+
+$\ce{RONa + R'X -> ROR' + NaX}$
+
+Example:
+
+$\ce{C6H5ONa + CH3I -> C6H5OCH3 + NaI}$
+
+This is useful for unsymmetrical ethers. Choose the **less hindered alkyl halide** as the electrophile. Secondary and especially tertiary halides tend to undergo elimination rather than clean $S_N2$ substitution. Aryl halides are not suitable $S_N2$ partners.
+
+## 6. Physical properties
+
+### Hydrogen bonding and boiling point
+
+Alcohols and phenols form intermolecular hydrogen bonds because they contain an O–H bond. More energy is therefore needed to separate their molecules, so their boiling points are generally higher than those of ethers or hydrocarbons of comparable molar mass.
+
+Ethers have a polar C–O–C linkage and a dipole moment, but they cannot donate an O–H hydrogen bond to one another. Their boiling points are therefore much lower than those of corresponding alcohols.
+
+Within a homologous series, increasing molecular mass generally increases dispersion forces and boiling point. Branching generally lowers boiling point by reducing effective intermolecular contact; compare similar structures rather than applying this as a universal rule across unlike compounds.
+
+### Solubility in water
+
+The oxygen atom can form hydrogen bonds with water. Small alcohols are consequently miscible or highly soluble; solubility decreases as the non-polar alkyl group becomes larger. Ethers can accept hydrogen bonds from water, but their solubility also decreases as the hydrocarbon part grows.
+
+**o-Nitrophenol** forms intramolecular hydrogen bonding. This reduces its intermolecular association with water and makes it more volatile/steam-volatile than the meta and para isomers. In contrast, p-nitrophenol forms stronger intermolecular hydrogen-bonded associations.
+
+## 7. Chemical properties of alcohols
+
+### O–H bond cleavage: reaction with sodium
+
+Alcohols react with active metals such as sodium to form alkoxides and hydrogen:
+
+$\ce{2ROH + 2Na -> 2RONa + H2 ^}$
+
+The general reactivity order with sodium is:
+
+$\ce{1^\circ > 2^\circ > 3^\circ}$
+
+This is a comparative trend for the alcohols in the usual school-level context; do not confuse it with the separate carbocation-stability order used for Lucas substitution.
+
+### Reaction with hydrogen halides
+
+The hydroxyl group is replaced by halogen:
+
+$\ce{ROH + HX -> RX + H2O}$
+
+For hydrogen halides, reactivity generally follows $\ce{HI > HBr > HCl}$ under comparable conditions. The substrate structure and reaction conditions also matter.
+
+### Lucas test — identification of alcohol classes
+
+Lucas reagent is concentrated $\ce{HCl}$ with anhydrous $\ce{ZnCl2}$. The alcohol is converted to an alkyl chloride, which is immiscible with the aqueous reagent and produces turbidity.
+
+| Alcohol class | Typical observation at room temperature |
+|---|---|
+| 3° | Immediate turbidity |
+| 2° | Turbidity after a few minutes |
+| 1° | No turbidity at room temperature; reaction is much slower |
+
+This is an **identification test** for all three classes and is included in the CHSE outline. It does not mean that CHSE prescribes the full chemical-property treatment of secondary and tertiary alcohols.
+
+### Dehydration to alkenes
+
+An alcohol loses water in the presence of an acid catalyst or another suitable dehydrating condition. For ethanol:
+
+$\ce{CH3CH2OH ->[conc. H2SO4, 443 K] CH2=CH2 + H2O}$
+
+**Ethanol dehydration mechanism:**
+
+1. Protonation activates the –OH group, converting it into a better leaving group:
+
+   $\ce{CH3CH2OH + H+ <=> CH3CH2OH2+}$
+
+2. Water leaves. For primary ethanol, the elimination is assisted by base removal of a β-hydrogen; do not draw a free primary carbocation as a stable intermediate.
+
+   $\ce{CH3CH2OH2+ -> CH2=CH2 + H2O + H+}$
+
+The acid is regenerated. More substituted alcohols dehydrate more readily because their corresponding carbocation-like transition states/intermediates are more stable; the textbook ease order is $\ce{3^\circ > 2^\circ > 1^\circ}$. Secondary/tertiary dehydration can involve carbocations and rearrangement, so do not generalise the primary-ethanol mechanism to every alcohol.
+
+### Oxidation of primary alcohols
+
+For the CHSE primary-alcohol property scope:
+
+- Mild/selective oxidant such as PCC: primary alcohol → aldehyde.
+- Strong oxidant such as acidified $\ce{KMnO4}$ or $\ce{K2Cr2O7}$: primary alcohol → carboxylic acid (often through an aldehyde intermediate).
+
+$\ce{RCH2OH ->[PCC] RCHO}$
+
+$\ce{RCH2OH ->[K2Cr2O7/H+] RCOOH}$
+
+## 8. Chemical properties of phenols
+
+### Acidic character
+
+Phenol is a weak acid, but it is much more acidic than a typical alcohol. Loss of $\ce{H+}$ gives phenoxide, whose negative charge is delocalised over oxygen and the aromatic ring by resonance. An alkoxide ion has no comparable aromatic resonance stabilisation.
+
+$\ce{C6H5OH <=> C6H5O^- + H+}$
+
+Phenol reacts with sodium hydroxide:
+
+$\ce{C6H5OH + NaOH -> C6H5ONa + H2O}$
+
+Ordinary alcohols do **not** react appreciably with aqueous $\ce{NaOH}$ because they are weaker acids than water. Phenol is not acidic enough to liberate $\ce{CO2}$ from aqueous sodium hydrogencarbonate.
+
+**Substituent effect:** electron-withdrawing groups such as $\ce{-NO2}$ stabilise phenoxide and increase acidity. Electron-releasing groups such as $\ce{-CH3}$ destabilise phenoxide relative to phenol and reduce acidity. For nitrophenols, ortho/para nitro groups can stabilise the phenoxide by both inductive and resonance effects; a meta nitro group acts mainly through induction. Actual positional pKa values are close and should be compared from data when precision matters.
+
+### Electrophilic aromatic substitution
+
+The –OH group strongly activates the ring and directs incoming electrophiles mainly to **ortho** and **para** positions.
+
+**Bromination in bromine water:**
+
+$\ce{C6H5OH + 3Br2 -> C6H2Br3OH + 3HBr}$
+
+The product is 2,4,6-tribromophenol, a white precipitate. Phenol reacts readily; a Lewis-acid catalyst is not required in this aqueous test.
+
+**Nitration:** dilute nitric acid gives a mixture of o-nitrophenol and p-nitrophenol. Stronger nitrating conditions can give further nitration; conditions determine the product distribution.
+
+**Sulphonation:** concentrated sulphuric acid introduces a sulphonic-acid group. Temperature affects the ortho/para distribution; avoid memorising a single product without its stated conditions.
+
+## 9. Chemical properties of ethers
+
+### Basic character
+
+Ether oxygen has lone pairs and can be protonated by a strong acid to form an oxonium ion:
+
+$\ce{R-O-R' + H+ -> [R-O(H)-R']+}$
+
+### Cleavage with hydrogen iodide
+
+With concentrated HI and heat, ethers undergo cleavage. In an unsymmetrical ether, the site depends on structure and conditions.
+
+For anisole (methoxybenzene):
+
+$\ce{C6H5OCH3 + HI -> C6H5OH + CH3I}$
+
+The aryl–oxygen bond is not cleaved by ordinary $S_N2$ attack at an $sp^2$ aromatic carbon. Iodide attacks the methyl group, so phenol and methyl iodide form.
+
+For a simple dialkyl ether, cleavage can initially give an alcohol and an alkyl iodide; excess HI/heat can convert the alcohol further. State the reagent amount and conditions before deciding the final product.
+
+## 10. Commercially important alcohols
+
+- **Methanol ($\ce{CH3OH}$):** important solvent and chemical feedstock. It is highly toxic; ingestion or exposure can cause severe poisoning, including blindness and death. It must never be treated as a safe drinking alcohol.
+- **Ethanol ($\ce{C2H5OH}$):** solvent, fuel/blending component and chemical feedstock. It can be manufactured by hydration of ethene or fermentation of sugars.
+- **Fermentation:** yeast enzymes convert fermentable sugars to ethanol and carbon dioxide under anaerobic conditions. Starch must first be hydrolysed to fermentable sugars; the enzymes used depend on the feedstock and process.
+
+## CHSE learning checklist
+
+- Correctly distinguish alcohol, phenol and ether structures.
+- Classify 1°, 2° and 3° alcohols from the carbon attached to –OH.
+- Apply IUPAC nomenclature to alcohols, phenols and ethers.
+- Explain the preparation and physical/chemical properties of primary alcohols.
+- Explain Lucas-test observations and the dehydration mechanism.
+- Compare phenol and alcohol acidity using the stability of phenoxide.
+- Predict ortho/para substitution in phenol and the standard bromination/nitration products.
+- Describe the listed ether preparation routes, properties and uses.
+- Explain the preparation and uses of methanol and ethanol.
+
+<Callout tone="warning" title="Entrance-exam extensions — keep separate from the CHSE core">
+  JEE Main 2027 and the JEE Advanced 2026 reference include broader reaction coverage such as detailed secondary/tertiary alcohol transformations, named phenol reactions (including Kolbe–Schmitt and Reimer–Tiemann), and more extensive ether-cleavage and synthesis applications. NEET UG 2026 has its own narrower unit map. Use the separate exam pages and the subject syllabus map; do not count an entrance-only reaction as a CHSE requirement merely because it appears in the NCERT chapter. JEE Advanced 2027 had not published its syllabus at the time of this chapter audit, so the 2026 document remains explicitly provisional.
+
+
+**Entrance-only preparation extensions:**
+
+- **Hydroboration–oxidation (anti-Markovnikov):**
+
+  $\ce{CH3CH2CH=CH2 ->[1. BH3][2. H2O2/OH^-] CH3CH2CH2CH2OH}$
+
+- **Grignard additions:** the magnesium alkoxide formed after carbonyl addition is hydrolysed to an alcohol:
+  - $\ce{RMgX + HCHO ->[ether][H3O^+] RCH2OH}$ (primary).
+  - $\ce{RMgX + R'CHO ->[ether][H3O^+] R'CH(OH)R}$ (secondary).
+  - $\ce{RMgX + R'2CO ->[ether][H3O^+] R'2C(OH)R}$ (tertiary).
+
+  The carbon group supplied by $\ce{RMgX}$ becomes bonded to the carbonyl carbon. Keep the reagent anhydrous before the deliberate acidic work-up; water destroys a Grignard reagent.
+</Callout>
