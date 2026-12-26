@@ -67,30 +67,43 @@ The 30-question Boards Questions page has now been re-audited against the regula
 - The earlier BFC-based trim removed several topic families that the regular subject-specific CHSE syllabus does prescribe. This audit restores qualitative gas solubility, solid solutions, abnormal molecular mass and the van't Hoff factor. Quantitative Henry's-law treatment, detailed solid-solution classifications, positive/negative deviations from Raoult's law and azeotropes remain outside the stated CHSE Unit I theory list.
 - Visual audit: Q17 retains the existing original, theme-aware SVG redraw of an ideal binary pressure/composition graph. It uses illustrative pure-component pressures of 100 and 40 mm Hg; it is not represented as an annual-paper figure.
 
-## General MCQ — question-quality and scope audit
+## General MCQ — exact source-tier audit
 
-**Final bank:** **25 native Starlight Quiz questions exactly**, all independently authored original practice and **0 PYQs**. Each item has four options, one keyed answer and a worked post-submission explanation. The selected set preserves the main CHSE core relationships, selected entrance extensions, and both multi-step synthesis items. Exactly one QuizResults component follows the final item.
+**25 questions exactly: 8 official CHSE Chemistry Question Bank 2023 Unit I MCQs +17 NCERT Exemplar Class XII Chemistry Chapter 2 MCQs · 0 original fillers.**
 
-| Section | Count | Scope / source basis |
+| Source tier | Selected | Result |
 |---|---:|---|
-| A · Components and concentration | 3 | Regular CHSE Class XII core; NCERT concentration definitions and examples. |
-| B · Raoult's law and vapour composition | 3 | CHSE core; Raoult's law, Dalton's law and NCERT vapour-composition concepts. |
-| C · Ideal/non-ideal solutions | 3 | NCERT concept and examples; JEE Main 2027 / NEET UG 2026 extension, not the rationalised CHSE theory list. Azeotrope is NCERT enrichment, not asserted as a separate current Board-syllabus item. |
-| D · Colligative properties | 5 | CHSE core; particle-count basis, boiling/freezing relations, molar-mass calculation and osmotic pressure. |
-| E · Osmosis and osmotic pressure | 2 | CHSE core; osmosis, reverse osmosis, tonicity and macromolecular molar-mass method. |
-| F · Henry's law | 4 | JEE Advanced 2026 Solutions reference. JEE Main 2027 and NEET UG 2026 classify Henry's law under Equilibrium, not Solutions. |
-| G · Abnormal molar masses / van't Hoff factor | 3 | Shared CHSE Board and JEE Main 2027 / NEET UG 2026 Solutions topic; keep the concept/formula in the Board core. |
-| H · Multi-step synthesis | 2 | Q52 combines mole fraction, Raoult's law and Dalton's law (CHSE core); Q53 combines molality, dissociation and boiling-point elevation (entrance extension). |
+| Official CHSE Chemistry Question Bank 2023 · Unit I · Group A | **8** | Q12–Q17, Q19 and Q20; paraphrased and independently answer-checked. |
+| NCERT Exemplar Class XII Chemistry · Chapter 2 · MCQ Type-I | **17** | Q1–Q13, Q15, Q17, Q18 and Q21. |
+| Publisher / other published practice | 0 | The NCERT Exemplar tier completed the quota. |
+| Original practice | **0** | All 25 previous original-only questions were removed. |
+| Annual CHSE/JEE/NEET PYQs | 0 | The source question bank and NCERT Exemplar are practice resources, not annual examination papers. |
 
-**Retained existing Quiz IDs:** chem-solutions-q01, chem-solutions-q06, chem-solutions-q08, chem-solutions-q16, chem-solutions-q19, chem-solutions-q22, chem-solutions-q23, chem-solutions-q25, chem-solutions-q30, chem-solutions-q33, chem-solutions-q34, chem-solutions-q37, chem-solutions-q39, chem-solutions-q40, chem-solutions-q41, chem-solutions-q45, chem-solutions-q10, chem-solutions-q13, chem-solutions-q14, chem-solutions-q20, chem-solutions-q46, chem-solutions-q48, chem-solutions-q50, chem-solutions-q52, chem-solutions-q53.
+### Official CHSE first-tier selection
 
-**New Quiz IDs:** chem-solutions-q52 combines liquid composition, Raoult's law and vapour composition using original numerical values. chem-solutions-q53 compares boiling-point elevations for a non-electrolyte and a completely dissociated electrolyte, with all quantities and assumptions stated.
+The eight retained official question-bank MCQs cover Henry's law, mole fraction, ppm, molality, Raoult's law, ideal-solution enthalpy of mixing, colligative properties and the van't Hoff factor. These are official CHSE question-bank prompts, not annual Board PYQs.
 
-**Coverage decisions:** removed 10 lowest-value/repetitive items to enforce the exact 25-question limit while retaining topic balance: concentration (3), Raoult's law/vapour composition (3), ideal/non-ideal solutions (3), colligative properties (5), osmosis (2), Henry's law (4), van't Hoff factor (3), and multi-step synthesis (2). Both multi-step synthesis items were preserved; question count is not increased for variety.
+- Q12 — Henry's law and gas solubility.
+- Q13 — mole fraction of a solute in a binary solution.
+- Q14 — mass-based parts per million.
+- Q15 — definition of molality.
+- Q16 — ideal solutions and Raoult's law.
+- Q17 — $\Delta H_{\mathrm{mix}}=0$ for an ideal solution.
+- Q19 — elevation of boiling point and depression of freezing point are colligative; viscosity is not.
+- Q20 — observed/calculated colligative-property ratio for the van't Hoff factor.
 
-**Primary concept/syllabus references:** [regular CHSE Chemistry Class XI–XII 2023–24, Class XII Theory](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf#page=6); [NCERT Class XII Chemistry textbook portal](https://ncert.nic.in/textbook.php); [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/); [NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/); [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The official JEE Advanced 2027 syllabus was not yet published during this audit.
+**First-tier exclusions:** Q1–Q11 are either not within the current regular CHSE Class XII Unit I scope or are older, duplicated concentration-definition items; Q18 is a short-answer fill-in rather than an MCQ; Q21 concerns pressure-cooker boiling point, not the Unit I Solutions question scope. The exact quota is not reached until after the next source tier, so the NCERT Exemplar is used only for the remaining 17 places.
 
-## Entrance scope and official references
+### NCERT Exemplar second-tier selection
+
+The 17 selected published practice questions are Type-I MCQs Q1–Q13, Q15, Q17, Q18 and Q21. They cover concentration units, dissolution rate/equilibrium, saturation, solubility and pressure, altitude and gas solubility, positive deviation from Raoult's law, colligative properties, boiling-point elevation, freezing-point depression, osmosis, osmotic pressure, van't Hoff factor, Henry's law and ideal/non-ideal intermolecular interactions.
+
+- [NCERT Exemplar Class XII Chemistry, Chapter 2 — Solutions](https://schools.aglasem.com/ncert-exemplar-class-12-chemistry-chapter-2/) — secondary online locator to the published NCERT Exemplar question set.
+- [Official NCERT Exemplar index](https://www.ncert.nic.in/exemplar-problems.php) — publisher source index.
+- [Official CHSE Chemistry Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — first-tier official practice resource, not an annual paper.
+- [Regular CHSE Class XII Chemistry syllabus, Unit I — Solutions](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf#page=6) — syllabus authority; it controls inclusion and takes priority over the older BFC PCMB vocational document.
+
+**Validation:** 25 unique native Quiz IDs, one keyed answer per single-correct item, worked explanation for every question, one QuizResults component, zero disclosure wrappers and zero independently authored quota fillers.## Entrance scope and official references
 
 - [JEE Main 2027 syllabus — NTA](https://jeemain.nta.nic.in/document/syllabus-2027/) — Chemistry Unit 5, Solutions. It includes ideal/non-ideal solutions and abnormal molar mass/van't Hoff factor; Henry's law is in Unit 6, Equilibrium, not Solutions.
 - [NEET UG 2026 syllabus — NTA](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) — latest published NEET syllabus in this audit. Unit 5 includes ideal/non-ideal solutions and abnormal molar mass/van't Hoff factor; Henry's law is in Equilibrium, not Solutions. Refresh when NEET 2027 is published.
