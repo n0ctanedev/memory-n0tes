@@ -692,13 +692,19 @@ $
 Solving the boundary pairs gives the feasible corner points
 
 $
-(4,18),\quad(6,12),\quad(15,0),\quad(40,0).
+\begin{gathered}
+(4,18),\quad(6,12),\quad(12,14),\\
+(15,0),\quad(40,0).
+\end{gathered}
 $
+
+The intersection $(12,14)$ comes from $x_1+2x_2=40$ and $4x_1+3x_2=60$; it satisfies the remaining inequality $3x_1+x_2\ge30$.
 
 | Vertex | $Z=20x_1+10x_2$ |
 |---|---:|
 | $(4,18)$ | $260$ |
 | $(6,12)$ | $240$ |
+| $(12,14)$ | $380$ |
 | $(15,0)$ | $300$ |
 | $(40,0)$ | $800$ |
 
