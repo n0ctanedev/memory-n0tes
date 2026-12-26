@@ -17,21 +17,30 @@ topic: phys
 
 ## General MCQ research and provenance
 
-The General MCQ page contains **25 distinct native Quiz questions exactly**: **10 NCERT Exemplar adaptations** and **15 independently written practice questions**. None is represented as a CHSE, JEE Main, JEE Advanced or NEET previous-year question.
+**25 questions exactly: 7 official CHSE Physics Question Bank 2023 MCQs +18 Government of Odisha SCSTRTI Class XII Physics Workbook-Cum-Question Bank (2022) MCQs · 0 NCERT Exemplar · 0 original practice.**
 
-### Exemplar source and adaptation notes
+| Source tier | Candidates reviewed | Selected |
+|---|---:|---:|
+| Official CHSE Physics Question Bank 2023 | 8 relevant candidate items (Q35–Q42) | **7** |
+| Government of Odisha SCSTRTI Class XII Physics Workbook (2022), Chapter Two A-II MCQ | 23 | **18** |
+| NCERT Exemplar / other publisher practice | Not used after quota | 0 |
+| Original practice | Not used after quota | 0 |
 
-- [NCERT Exemplar Problems — official Physics index](https://www.ncert.nic.in/exemplar-problems.php?ln=en) lists Physics Unit 2, **Electrostatic Potential and Capacitance**.
-- [Exemplar Problems — Physics, Chapter Two, Electrostatic Potential and Capacitance (PDF mirror)](https://cdn1.byjus.com/wp-content/uploads/2018/11/ncert-exemplar-class-12-physics-chapter-2.pdf) — the mirrored document carries the NCERT Exemplar title and original printed Chapter Two numbering. The relevant pages were inspected: printed pages 11–13 for MCQ I / MCQ II and the short-answer items. The copy is hosted by a third party; it is not represented as a PDF downloaded from the NCERT domain.
-- Exemplar adaptations: Q2.2 (positive particle released in a uniform field; bank Q07), Q2.3 (same endpoint potentials in three equipotential arrangements; Q08), Q2.4 (charged conducting sphere and interior potential; Q09), Q2.5 (far-field equipotential shape; Q10), Q2.7 (uniform z-directed field; Q11), Q2.8 (equipotential spacing; Q12), Q2.9 (work along an equipotential; Q13), Q2.14 (surface charge density of equal-potential spheres; Q15), Q2.15 (electron motion toward higher potential; Q16), and Q2.13 (battery-connected/disconnected capacitor plate movement; Q20). The items are paraphrased and preserve the source concept/response type; they are not called PYQs.
-- The Q2.3 source depends on a diagram comparing equal endpoint potentials. The original figure is not reproduced; its endpoint-potential comparison is stated in words and no official redraw is claimed.
-- An Exemplar question on two dielectric blocks in series (Q2.6) was reviewed but not adapted because the mirrored option denominator appears inconsistent with the physical series-layer derivation under the labels shown. Bank Q19 is original practice and uses the independently derived expression $K_{\rm eff}=(d_1+d_2)/(d_1/K_1+d_2/K_2)$, with the derivation shown in its explanation.
+### Official CHSE question-bank selection
 
-### Syllabus and quality audit
+The seven retained items are Q35–Q39, Q41 and Q42: potential energy of two equal charges; electrostatic response of a conductor; potential from external work per charge; zero work around a closed equipotential path; transient capacitor charging; capacitance of alternating connected plates; and the series/parallel capacitance ratio. Each is paraphrased with an independently checked explanation.
 
-The General MCQ bank contains interactive practice across the chapter, including point-charge/system/dipole potential, equipotentials, conductor reasoning, dielectric polarisation, parallel-plate capacitance, series/parallel combinations and capacitor-energy changes. These are not all entrance-only: the regular CHSE P2 syllabus explicitly includes the potential-system/dipole, equipotential, dielectric/polarisation and parallel-plate topics. The Quiz page is not a Board prediction set; its question format and scope are distinct from the written-response Boards Questions page.
+**CHSE candidates excluded:** Q40 gives 50 pF in air and 105 pF in oil, but the accessible option transcription is ambiguous (2:1 versus the calculated ratio 2.1). It is not silently repaired or counted.
 
-The 25 retained items progress from foundational potential calculations to potential-energy systems, equipotential geometry, conductor reasoning, dielectric/capacitor conditions, network reduction and charge-sharing energy. Three lower-ranked original-practice candidates were removed to keep the exact count. Multi-select questions use native Quiz keys. All 10 Exemplar adaptations are identified within their Quiz blocks; all 15 original questions are labelled “Original practice — not a PYQ”.
+### Government of Odisha workbook selection
+
+The 18 selected MCQs are Chapter Two A-II Q1–Q5, Q7–Q13, Q15, Q18–Q20 and Q22–Q23. They cover point-charge potential, electron acceleration through a potential difference, electric-field units, dielectric insertion, field from potential, equipotential work, concentric spherical shells, particle speeds under potential difference, field from a potential function, parallel-plate geometry, isolated-sphere capacitance, stored energy, charged-sphere potential, capacitor combinations, charge sharing, semicircular charge potential and series dielectric layers.
+
+**Workbook candidates excluded:** Q6 duplicates the official CHSE closed-path work item; Q14, Q17 and Q21 depend on capacitor-network figures that were not independently reconstructed for this selection; Q16 does not have a unique single-best answer because both charge and voltage do not determine the capacitance of an ideal capacitor. The remaining 18 workbook items complete the quota after the seven higher-tier CHSE items, so NCERT Exemplar and original practice are not added.
+
+- [Official CHSE Odisha Physics Question Bank (2023 upload)](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — primary first-tier source.
+- [Government of Odisha SCSTRTI Class XII Physics Workbook-Cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — published Government workbook, second-tier source.
+- [NCERT Exemplar Problems — official Physics index](https://www.ncert.nic.in/exemplar-problems.php?ln=en) — not used in the published MCQ page because the exact quota was reached within the two higher source tiers.
 
 ## CHSE question-bank sources
 
@@ -260,7 +269,7 @@ These are final retained page counts; larger figures above describe candidate ar
 | Bank | Exact count | Retained selection |
 |---|---:|---|
 | Board Questions | 30 | 30 selected written-response practice questions; seven lower-ranked candidates removed. |
-| General MCQ | 25 | 10 NCERT Exemplar adaptations and 15 original practice MCQs. |
+| General MCQ | 25 | 7 official CHSE Physics Question Bank MCQs +18 Government SCSTRTI workbook MCQs; zero NCERT/original fillers. |
 | JEE Main | 20 | 20 adapted paper-record questions; four lower-ranked candidates excluded. |
 | NEET | 20 | 18 third-party paper records and 2 additional paper-record questions; no original filler. |
 
