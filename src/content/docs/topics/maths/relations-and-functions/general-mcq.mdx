@@ -1,7 +1,6 @@
 ---
 title: "Relations and Functions — General MCQ"
-description: "Twenty-five progressive questions on relations, equivalence properties, and one-one and onto functions."
-topic: maths
+description: "25 screened MCQs from the Odisha Government CHSE Mathematics Workbook-cum-Question Bank."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -11,337 +10,340 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Relations and Functions — General MCQ
 
-Twenty-five questions progress from relation notation and property checks to equivalence relations and function classification. The questions test the CHSE core and its prerequisite language; they are original practice, not past-paper questions.
+**25 questions exactly · 25 Odisha Government CHSE Workbook MCQs · 0 NCERT Exemplar fillers · 0 original practice**
 
-## Relations and ordered pairs
+All retained items are from the Odisha Government Class XII CHSE Workbook-cum-Question Bank (2022), Chapter 1, Group A. The 47-item source pool was screened for mathematical validity, answer-key consistency, duplicate concepts and current CHSE scope. The exact quota is reached within this source tier; no lower-tier material is added.
 
-<Quiz id="math-relfunc-general-01" title="Cartesian product">
-Let $A=\{1,2\}$ and $B=\{p,q\}$. Which is $A\times B$?
+## Odisha Government Class XII CHSE Workbook-cum-Question Bank (2022) · Chapter 1
 
-- [ ] $\{(p,1),(p,2),(q,1),(q,2)\}$
-- [x] $\{(1,p),(1,q),(2,p),(2,q)\}$
-- [ ] $\{(1,1),(2,2),(p,p),(q,q)\}$
-- [ ] $\{(1,p),(2,q)\}$
+<Quiz id="relfunc-chse-workbook-q1" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q1**
 
----
+Let $A=\{1,2,3\}$ and $R=\{(1,1),(1,2),(2,1)\}$. Then $R$ is:
 
-The first component must come from $A$ and the second from $B$. Each choice of a first and second component forms one ordered pair.
+- [ ] Reflexive only
+- [x] Symmetric only
+- [ ] Transitive only
+- [ ] Transitive and symmetric
+
+**Explanation:** Every pair has its reverse, but $(2,1)$ and $(1,2)$ would require $(2,2)$ for transitivity; $(3,3)$ is also absent.
 </Quiz>
 
-<Quiz id="math-relfunc-general-02" title="Number of ordered pairs">
-If $|A|=3$ and $|B|=4$, how many ordered pairs are in $A\times B$?
+<Quiz id="relfunc-chse-workbook-q2" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q2**
 
-- [ ] $7$
-- [ ] $9$
-- [x] $12$
-- [ ] $16$
+Let $A=\{1,2,3\}$ and $R=\{(1,1),(2,2),(3,3)\}$. Then $R$ is:
 
----
+- [ ] Reflexive but not symmetric
+- [ ] Reflexive but not transitive
+- [ ] Transitive but not reflexive
+- [x] An equivalence relation
 
-There are $|A|\,|B|=3\times4=12$ independent choices of an ordered pair.
+**Explanation:** The identity relation is reflexive, symmetric and transitive.
 </Quiz>
 
-<Quiz id="math-relfunc-general-03" title="Relation from one set to another">
-A relation from $A$ to $B$ is:
+<Quiz id="relfunc-chse-workbook-q3" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q3**
 
-- [ ] Always equal to $A\times B$
-- [x] Any subset of $A\times B$
-- [ ] Any subset of $A\cup B$
-- [ ] A subset of $B\times A$ only
+Let $A=\{1,2,3\}$ and $R=\{(1,2),(2,3),(1,3)\}$. Then $R$ is:
 
----
-
-A relation selects any collection of the ordered pairs in $A\times B$, including the empty collection.
-</Quiz>
-
-<Quiz id="math-relfunc-general-04" title="Domain of a finite relation">
-Let $A=\{1,2,3\}$ and $R=\{(1,a),(2,b),(2,c)\}$. What is the domain of $R$?
-
-- [ ] $\{a,b,c\}$
-- [ ] $\{1,2,3\}$
-- [x] $\{1,2\}$
-- [ ] $\{1,2,3,a,b,c\}$
-
----
-
-The domain of a relation consists of the first components that actually occur. The element $3$ does not occur as a first component.
-</Quiz>
-
-<Quiz id="math-relfunc-general-05" title="Range of a finite relation">
-For $R=\{(1,2),(2,2),(3,1)\}$, its range is:
-
-- [ ] $\{1,2,3\}$
-- [x] $\{1,2\}$
-- [ ] $\{2,3\}$
-- [ ] $\{1,2,2,3\}$
-
----
-
-The range contains the distinct second components that occur: $2$ and $1$.
-</Quiz>
-
-## Properties of relations
-
-<Quiz id="math-relfunc-general-06" title="Reflexive relation">
-On $A=\{1,2,3\}$, which relation is reflexive?
-
-- [ ] $\{(1,1),(2,2)\}$
-- [x] $\{(1,1),(2,2),(3,3),(1,2)\}$
-- [ ] $\{(1,2),(2,1),(2,3),(3,2)\}$
-- [ ] $\varnothing$
-
----
-
-A reflexive relation must contain $(a,a)$ for every $a\in A$. The second option contains all three required diagonal pairs.
-</Quiz>
-
-<Quiz id="math-relfunc-general-07" title="Symmetric relation">
-Which condition defines a symmetric relation on $A$?
-
-- [ ] $(a,a)\in R$ for every $a\in A$
-- [x] $(a,b)\in R$ implies $(b,a)\in R$
-- [ ] $(a,b),(b,c)\in R$ imply $(a,c)\in R$
-- [ ] Every element has exactly one image
-
----
-
-Symmetry requires every ordered pair to be accompanied by its reversed pair. It does not require all diagonal pairs.
-</Quiz>
-
-<Quiz id="math-relfunc-general-08" title="Transitive relation">
-A relation $R$ on $A$ is transitive when:
-
-- [ ] $(a,b)\in R$ implies $(b,a)\in R$
-- [ ] $(a,a)\in R$ for every $a\in A$
-- [x] $(a,b),(b,c)\in R$ imply $(a,c)\in R$
-- [ ] Every element is related to every other element
-
----
-
-Transitivity joins two consecutive links and requires the direct link from the first element to the last.
-</Quiz>
-
-<Quiz id="math-relfunc-general-09" title="Testing symmetry">
-Let $R=\{(1,1),(2,2),(1,2),(2,1)\}$. Which statement is correct?
-
-- [ ] $R$ is not symmetric because $(1,1)$ is repeated
-- [x] $R$ is symmetric
-- [ ] $R$ is not symmetric because it lacks $(1,2)$
-- [ ] Symmetry cannot be tested without a function rule
-
----
-
-The reverse of $(1,2)$ is $(2,1)$, which is present. Each diagonal pair is its own reverse, so the relation is symmetric.
-</Quiz>
-
-<Quiz id="math-relfunc-general-10" title="Reflexivity check">
-On $A=\{a,b,c\}$, a relation contains $(a,a)$ and $(b,b)$ but not $(c,c)$. It is:
-
-- [ ] Reflexive
-- [x] Not reflexive
-- [ ] Necessarily symmetric
-- [ ] Necessarily transitive
-
----
-
-Reflexivity requires the diagonal pair for every element of the set. The missing pair $(c,c)$ is enough to disprove it.
-</Quiz>
-
-<Quiz id="math-relfunc-general-11" title="Transitivity check">
-Let $R=\{(1,2),(2,3),(1,3)\}$. Which property does this relation fail on $A=\{1,2,3\}$?
-
-- [ ] Transitivity only
-- [ ] Symmetry only
-- [x] Reflexivity and symmetry
+- [ ] Reflexive only
+- [ ] Symmetric only
+- [x] Transitive only
 - [ ] None of these
 
----
-
-The relation is not reflexive because none of the three required diagonal pairs is present. It is not symmetric because $(1,2)$ has no reverse $(2,1)$. The only two-step chain is $(1,2),(2,3)$, and its required pair $(1,3)$ is present, so it is transitive.
+**Explanation:** The only composable pair $(1,2),(2,3)$ has its required pair $(1,3)$; reflexivity and symmetry fail.
 </Quiz>
 
-<Quiz id="math-relfunc-general-12" title="Equivalence relation definition">
-A relation on a set is an equivalence relation if it is:
+<Quiz id="relfunc-chse-workbook-q6" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q6**
 
-- [ ] Reflexive and symmetric only
-- [ ] Symmetric and transitive only
-- [ ] Reflexive and transitive only
-- [x] Reflexive, symmetric and transitive
+Let $A=\{1,2,3,4,5\}$ and
+$R=\{(1,1),(2,2),(3,3),(4,4),(1,2),(2,3)\}$.
+Then $R$ is:
 
----
+- [ ] Reflexive
+- [ ] Symmetric
+- [ ] Transitive
+- [x] None of these
 
-All three properties are necessary. A relation missing even one of them is not an equivalence relation.
+**Explanation:** $(5,5)$ is missing, $(2,1)$ is missing, and $(1,3)$ is required by transitivity but absent.
 </Quiz>
 
-<Quiz id="math-relfunc-general-13" title="Equality relation">
-On any non-empty set $A$, the equality relation $R=\{(a,a):a\in A\}$ is:
+<Quiz id="relfunc-chse-workbook-q7" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q7**
 
-- [ ] Symmetric only
-- [ ] Transitive only
-- [x] An equivalence relation
-- [ ] Not reflexive
+The number of relations on a set containing $n$ elements is:
 
----
+- [ ] $2^n$
+- [x] $2^{n^2}$
+- [ ] $n^2$
+- [ ] $n^n$
 
-Every element is related to itself; each pair is a diagonal pair and reverses to itself; and two equality links imply equality. Thus all three properties hold.
+**Explanation:** A relation is any subset of $A\times A$, which has $n^2$ elements.
 </Quiz>
 
-<Quiz id="math-relfunc-general-14" title="Congruence modulo">
-For integers, the relation $aRb$ defined by $a-b$ being divisible by $5$ is:
+<Quiz id="relfunc-chse-workbook-q8" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q8**
 
-- [ ] Not reflexive
-- [ ] Reflexive but not symmetric
+If $A$ and $B$ contain $m$ and $n$ elements respectively, the number of relations from $A$ to $B$ is:
+
+- [x] $2^{mn}$
+- [ ] $2^{mn}-1$
+- [ ] $2^{m^n}$
+- [ ] $m^n$
+
+**Explanation:** A relation from $A$ to $B$ is any subset of the $mn$-element set $A\times B$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q10" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q10**
+
+Let $A=\{1,2,3\}$ and $R=\{(1,2),(2,3)\}$. The minimum number of ordered pairs that must be added to make $R$ an equivalence relation is:
+
+- [ ] $10$
+- [ ] $8$
+- [x] $7$
+- [ ] $4$
+
+**Explanation:** The two existing links place all three elements in one equivalence class, so the closure is $A\times A$ with nine pairs. Seven are missing.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q12" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q12**
+
+The relation “is a subset of” on the power set $P(A)$ is:
+
+- [ ] Symmetric
+- [x] Antisymmetric
+- [ ] An equivalence relation
+- [ ] None of these
+
+**Explanation:** If $X\subseteq Y$ and $Y\subseteq X$, then $X=Y$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q13" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q13**
+
+On $\mathbb N$, define $aRb$ if and only if $a$ divides $b$. Then $R$ is:
+
+- [x] Reflexive but not symmetric
 - [ ] Symmetric but not transitive
-- [x] An equivalence relation
+- [ ] Symmetric and transitive
+- [ ] None of these
 
----
-
-For every integer $a$, $5$ divides $a-a=0$. If $5$ divides $a-b$, it divides $b-a$; and if it divides both $a-b$ and $b-c$, it divides their sum $a-c$. Hence the relation is reflexive, symmetric and transitive.
+**Explanation:** Every positive integer divides itself, and divisibility is transitive; symmetry fails, for example, $2\mid4$ but $4\nmid2$.
 </Quiz>
 
-## Functions and their properties
+<Quiz id="relfunc-chse-workbook-q15" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q15**
 
-<Quiz id="math-relfunc-general-15" title="Definition of a function">
-A relation from $A$ to $B$ is a function when:
+Let $A=\{1,2,3\}$, $B=\{1,3,5\}$ and $R=\{(1,3),(2,5),(3,3)\}$. The inverse relation $R^{-1}$ is:
 
-- [ ] Every element of $B$ has exactly one preimage
-- [ ] Distinct inputs always have distinct images
-- [x] Every element of $A$ has exactly one image in $B$
-- [ ] Every element of $A$ has at least two images
+- [ ] $\{(1,3),(2,5),(5,3)\}$
+- [x] $\{(3,3),(3,1),(5,2)\}$
+- [ ] $\{(1,5),(2,3),(5,2)\}$
+- [ ] None of these
 
----
-
-A function assigns exactly one output to each permitted input. Different inputs may still share the same output.
+**Explanation:** Reverse the coordinates of every ordered pair in $R$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-16" title="Not a function">
-Let $A=\{1,2\}$ and $B=\{a,b\}$. Which relation is not a function from $A$ to $B$?
+<Quiz id="relfunc-chse-workbook-q17" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q17**
 
-- [ ] $\{(1,a),(2,b)\}$
-- [ ] $\{(1,b),(2,b)\}$
-- [x] $\{(1,a),(1,b),(2,a)\}$
-- [ ] $\{(1,a),(2,a)\}$
+Let $A=\{a,b,c,d\}$ and
+$R=\{(a,a),(a,b),(a,c),(b,c),(b,d),(c,d),(d,a)\}$.
+Then $R$ is:
 
----
+- [ ] Reflexive
+- [ ] Symmetric
+- [ ] Transitive
+- [x] None of these
 
-In the third relation, the input $1$ has two different images. A function cannot assign two outputs to the same input.
+**Explanation:** It is not reflexive, since $(b,b),(c,c),(d,d)$ are absent; it is not symmetric, and $(a,b),(b,d)$ lack the required $(a,d)$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-17" title="Repeated images">
-A relation assigns $1\mapsto a$, $2\mapsto a$ and $3\mapsto b$. Which statement is correct?
+<Quiz id="relfunc-chse-workbook-q19" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q19**
 
-- [ ] It is not a function because two inputs share an image
-- [x] It is a function but is not one-one
-- [ ] It is one-one because every input has an image
-- [ ] It is onto every possible codomain
+If $R$ is the largest equivalence relation on a set $A$ and $S$ is any relation on $A$, then:
 
----
+- [ ] $R\subset S$
+- [x] $S\subseteq R$
+- [ ] $R=S$
+- [ ] None of these
 
-Each input has exactly one output, so the relation is a function. It is not one-one because the distinct inputs $1$ and $2$ have the same image.
+**Explanation:** The largest equivalence relation is $A\times A$, which contains every relation on $A$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-18" title="One-one criterion">
-A function $f:A\to B$ is one-one if:
+<Quiz id="relfunc-chse-workbook-q22" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q22**
 
-- [ ] Every element of $B$ is attained
-- [x] $f(x_1)=f(x_2)$ implies $x_1=x_2$
-- [ ] $f(x_1)=f(x_2)$ for all inputs
-- [ ] Its domain and codomain are equal
+If $R$ is a relation on $\mathbb N$ defined by $x+2y=8$, then the domain of $R$ is:
 
----
+- [ ] $\{2,4,8\}$
+- [ ] $\{2,4,6,8\}$
+- [x] $\{2,4,6\}$
+- [ ] $\{1,3,4,5\}$
 
-Equal outputs must come from equal inputs. Equivalently, distinct inputs have distinct images.
+**Explanation:** For positive integers $x,y$, the possible pairs are $(6,1),(4,2),(2,3)$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-19" title="Disproving one-one">
-For $f:\mathbb R\to\mathbb R$, $f(x)=x^2$, which pair disproves that $f$ is one-one?
+<Quiz id="relfunc-chse-workbook-q26" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q26**
 
-- [ ] $f(0)=0$ and $f(1)=1$
-- [x] $f(2)=4$ and $f(-2)=4$
-- [ ] $f(1)=1$ and $f(2)=4$
-- [ ] $f(0)=0$ and $f(-1)=1$
+On $\mathbb Z\setminus\{0\}$, define $mRn$ if $\frac mn=5^k$ for some integer $k$. Then $R$ is:
 
----
+- [ ] Reflexive but not symmetric
+- [ ] Reflexive and symmetric but not transitive
+- [x] Reflexive, symmetric and transitive
+- [ ] None of these
 
-The inputs $2$ and $-2$ are distinct but have the same image. One counterexample is sufficient to show that a function is not one-one.
+**Explanation:** The ratio is $5^0=1$ for $m=n$; taking reciprocals changes $k$ to $-k$, and multiplying powers adds exponents.
 </Quiz>
 
-<Quiz id="math-relfunc-general-20" title="Onto criterion">
-A function $f:A\to B$ is onto exactly when:
+<Quiz id="relfunc-chse-workbook-q28" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q28**
 
-- [ ] The domain contains only one element
-- [ ] Every input has a different image
-- [x] Its range equals its codomain
-- [ ] Its range is empty
+Let $A=\{1,2,3\}$ and $B=\{2,3,4\}$. Which relation is a function from $A$ to $B$?
 
----
+- [ ] $\{(1,3),(1,4),(2,3),(2,4)\}$
+- [ ] $\{(1,2),(2,3)\}$
+- [x] $\{(1,3),(2,2),(3,4)\}$
+- [ ] $\{(2,3),(2,4),(2,2)\}$
 
-Onto means every element of the declared codomain is attained by at least one input; this is precisely range = codomain.
+**Explanation:** Every element of $A$ has exactly one image in $B$ only in option C.
 </Quiz>
 
-<Quiz id="math-relfunc-general-21" title="Onto linear function">
-Let $f:\mathbb R\to\mathbb R$ be $f(x)=2x+7$. Which statement is true?
+<Quiz id="relfunc-chse-workbook-q30" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q30**
 
-- [ ] It is not onto because $f(x)$ is positive
-- [ ] It is not onto because its range is finite
-- [x] It is onto because for every $y\in\mathbb R$, $x=(y-7)/2$ is real
-- [ ] It is onto only for $x>0$
+For $f(x)=\cos(\log x)$ and $x,y>0$, the value of
+$f(x)f(y)-\frac12\{f(xy)+f(x/y)\}$ is:
 
----
+- [x] $0$
+- [ ] $1$
+- [ ] $-1$
+- [ ] $2$
 
-For any real target value $y$, solving $y=2x+7$ gives the real preimage $x=(y-7)/2$. Every codomain value is therefore attained.
+**Explanation:** Use $\cos A\cos B=\frac12[\cos(A+B)+\cos(A-B)]$ and the logarithm laws.
 </Quiz>
 
-<Quiz id="math-relfunc-general-22" title="Square function and codomain">
-For $f:\mathbb R\to\mathbb R$, $f(x)=x^2$, which statement is correct?
+<Quiz id="relfunc-chse-workbook-q31" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q31**
 
-- [ ] It is both one-one and onto
-- [ ] It is one-one but not onto
-- [x] It is neither one-one nor onto
-- [ ] It is onto but not one-one
+If $\alpha,\beta$ are the roots of $4x+\frac1x=3$ and $f(x)=64x^3+\frac1{x^3}$, then:
 
----
+- [x] $f(\alpha)=f(\beta)=-9$
+- [ ] $f(\alpha)=f(\beta)=63$
+- [ ] $f(\alpha)\ne f(\beta)$
+- [ ] None of these
 
-It is not one-one because $f(1)=f(-1)$. It is not onto $\mathbb R$ because no real input has a negative square.
+**Explanation:** Put $u=4x$ and $v=1/x$. Then $u+v=3$, $uv=4$, so $u^3+v^3=27-36=-9$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-23" title="Effect of restricting the domain">
-For $f:[0,\infty)\to[0,\infty)$ defined by $f(x)=x^2$, the function is:
+<Quiz id="relfunc-chse-workbook-q32" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q32**
 
-- [ ] Neither one-one nor onto
-- [x] Both one-one and onto
-- [ ] One-one but not onto
-- [ ] Onto but not one-one
+If $f(x)=x+\frac1x$, then $f(x^3)+3f(1/x)$ equals:
 
----
+- [ ] $[f(x)]^2$
+- [x] $[f(x)]^3$
+- [ ] $[f(x)]^4$
+- [ ] None of these
 
-On the non-negative domain, $x^2$ is strictly increasing, so it is one-one. For every $y\ge0$, $x=\sqrt y$ belongs to the domain and maps to $y$, so it is onto.
+**Explanation:** Expand $[x+1/x]^3=x^3+3x+3/x+1/x^3$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-24" title="Bijective function">
-A function is bijective when it is:
+<Quiz id="relfunc-chse-workbook-q33" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q33**
 
-- [ ] Only one-one
-- [ ] Only onto
-- [x] Both one-one and onto
-- [ ] Neither one-one nor onto
+If $f(x)=\frac{x-1}{x+1}$, then $f(f(x))$ is:
 
----
+- [ ] $\frac1x$
+- [x] $-\frac1x$
+- [ ] $\frac1{x^2}$
+- [ ] $-\frac1{x^2}$
 
-Bijectivity combines injectivity (no repeated images from distinct inputs) and surjectivity (the whole codomain is attained).
+**Explanation:** Substitute once: $\frac{(x-1)/(x+1)-1}{(x-1)/(x+1)+1}=-1/x$.
 </Quiz>
 
-<Quiz id="math-relfunc-general-25" title="Classifying a finite function">
-Let $A=\{1,2,3\}$, $B=\{a,b,c\}$ and define $f(1)=a$, $f(2)=b$, $f(3)=b$. Which classification is correct?
+<Quiz id="relfunc-chse-workbook-q34" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q34**
 
-- [ ] One-one and onto
-- [ ] One-one but not onto
-- [x] Neither one-one nor onto
-- [ ] Onto but not one-one
+If $f(x+1/x)=x^2+1/x^2$ for all $x\ne0$, then $f(x)$ is:
 
----
+- [ ] $x^2-1$
+- [x] $x^2-2$
+- [ ] $x^2-3$
+- [ ] $x^2-4$
 
-The function is not one-one because $2$ and $3$ share image $b$. Its range is $\{a,b\}$, which does not equal the codomain $\{a,b,c\}$, so it is not onto.
+**Explanation:** Let $t=x+1/x$. Then $t^2=x^2+2+1/x^2$, so $f(t)=t^2-2$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q35" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q35**
+
+The range of $f(x)=\frac{x}{|x|}$, $x\ne0$, is:
+
+- [ ] $\mathbb R\setminus\{0\}$
+- [ ] $\mathbb R\setminus\{-1,1\}$
+- [x] $\{-1,1\}$
+- [ ] None of these
+
+**Explanation:** The function is $-1$ for $x<0$ and $1$ for $x>0$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q37" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q37**
+
+Let $A=\{x,y,z\}$, $B=\{u,v,w\}$ and $f:A\to B$ be defined by $f(x)=u$, $f(y)=v$, $f(z)=w$. Then $f$ is:
+
+- [ ] Surjective but not injective
+- [ ] Injective but not surjective
+- [x] Bijective
+- [ ] None of these
+
+**Explanation:** Every element of $B$ is the image of exactly one element of $A$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q39" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q39**
+
+If $f(x)=\sqrt[7]{3-x^7}$, then $f(f(x))$ is:
+
+- [x] $x$
+- [ ] $2x$
+- [ ] $3x$
+- [ ] $4x$
+
+**Explanation:** $f(f(x))=\sqrt[7]{3-(3-x^7)}=\sqrt[7]{x^7}=x$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q40" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q40**
+
+The domain of $f(x)=\sqrt{2x-1}+\sqrt{3-2x}$ is:
+
+- [ ] $(\frac12,\frac32)$
+- [x] $[\frac12,\frac32]$
+- [ ] $x\ge\frac12$
+- [ ] None of these
+
+**Explanation:** Both radicands must be non-negative: $x\ge\frac12$ and $x\le\frac32$.
+</Quiz>
+
+<Quiz id="relfunc-chse-workbook-q42" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Relations and Functions · MCQ Q42**
+
+The number of one-one functions from an $m$-element set to an $n$-element set, where $m\le n$, is:
+
+- [ ] $m^n$
+- [ ] $n^m$
+- [x] $\frac{n!}{(n-m)!}$
+- [ ] None of these
+
+**Explanation:** Choose distinct images in order for the $m$ domain elements: $n(n-1)\cdots(n-m+1)$.
 </Quiz>
 
 <QuizResults />
