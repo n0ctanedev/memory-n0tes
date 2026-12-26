@@ -48,8 +48,8 @@ The quota stops at 25. Original practice is labelled at question level. No quest
 | Source tier | Selected | Notes |
 |---|---:|---|
 | Elements textbook | 6 | Exercise 13(a), written-response tasks restated with their original data and exercise locators. |
-| Official CHSE Question Bank | 8 | Three-dimensional Geometry section, selected line/direction/collinearity/perpendicularity questions; not annual PYQs. |
-| Original CHSE-pattern practice | 16 | Independently written only after the selected Elements and official CHSE question-bank items; fills remaining skills and multi-step worked-answer coverage. |
+| Official CHSE Question Bank | 4 | Three-dimensional Geometry Q2, Q8, Q9 and Q10; each selected stem and original data are retained in the Board bank. These are question-bank exercises, not annual PYQs. |
+| Original CHSE-pattern practice | 20 | Independently written only after selected Elements and official CHSE question-bank items; fills remaining skills and multi-step worked-answer coverage. Items are labelled as practice, not attributed to CHSE. |
 | Verified annual CHSE PYQ | 0 | No actual annual paper question was upgraded to PYQ without an inspected official paper. |
 
 ## JEE Main 2027 — exact source allocation
