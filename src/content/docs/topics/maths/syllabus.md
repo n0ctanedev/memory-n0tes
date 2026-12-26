@@ -24,7 +24,7 @@ sidebar:
 | Differential Equations | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 9, Differential Equations. | Not included. |
 | [Vectors](/topics/maths/vector-algebra/) | Included; Unit IV (14 marks shared with Three-Dimensional Geometry) | Included — Unit 12, Vector Algebra. | Not included. |
 | Three-Dimensional Geometry | Included; Unit IV (14 marks shared) | Partial — included in Unit 11; JEE additionally specifies space-coordinate distance/section tools and broader line methods. Skew lines and shortest distance are also CHSE-prescribed. | Not included. |
-| Linear Programming | Included; Unit V (5 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
+| [Linear Programming](/topics/maths/linear-programming/) | Included; Unit V (5 marks) | Not included in the JEE Main 2027 Paper 1 syllabus. | Not included. |
 | [Probability](/topics/maths/probability/) | Included; Unit VI (8 marks) | Partial — probability is included in Unit 13, which also includes Statistics and probability distributions. | Not included. |
 
 Chapter names without links have no overview file in this repository snapshot. Link a name only when its matching `index.mdx` actually exists; add the new link to this same table in the chapter-creation change.
