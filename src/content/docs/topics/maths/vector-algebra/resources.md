@@ -35,25 +35,36 @@ The Boards Questions page contains 30 direct written-response subquestions from 
 
 ## General MCQ — exact source-tier audit
 
-**25 distinct MCQs exactly · 0 original fillers.**
+**25 distinct MCQs exactly · 2 CHSE Mathematics 2025 Set A paper questions +23 Odisha Government CHSE workbook MCQs · 0 Elements/NCERT/original fillers.**
 
 | Source tier | Selected | Exact retained source IDs |
 |---|---:|---|
-| Elements of Mathematics, Part II, Chapter 12, Exercise 12(a), Q1 | 3 | Subparts (i), (iii), and (v). |
-| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 11: Vectors | 22 | MCQ Q6–Q10, Q17, Q19–Q21, Q23–Q29, Q31–Q32, Q34–Q36 and Q40. |
-| NCERT Exemplar / other published material | 0 | Not searched further after the exact quota was filled. |
-| Original practice | 0 | Not needed. |
+| CHSE Mathematics 2025 · Set A · Group A | **2** | Q1(s) and Q1(t), both separately worded objective questions from the same Group A objective section. |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 11: Vectors | **23** | MCQ Q6–Q10, Q17–Q21, Q23–Q29, Q31–Q32, Q34–Q36 and Q40. |
+| Elements of Mathematics / NCERT Exemplar / other published practice | 0 | The official paper plus the next published Government source tier already fill the quota. |
+| Original practice | **0** | No original filler is needed or included. |
 
-**Elements source screening**
-- Q1(i), Q1(iii) and Q1(v) are retained with the printed values/options.
-- Q1(ii) is excluded: the printed stem uses $-\alpha\hat i-\hat j+2\hat k$, for which parallelism gives $\alpha=+2/3$, while the printed key says $-2/3$.
-- Q1(iv) is excluded: from $|k\vec a|=1$, the scalar can be $k=\pm1/|\vec a|$; the printed key gives only the positive value.
+### CHSE annual-paper selection
 
-The 22 workbook questions were independently recalculated. The workbook is a 2022 CHSE-pattern resource from SCSTRTI, Government of Odisha; it is not represented as an annual Board examination paper. The quota is filled at this source tier, so no NCERT Exemplar or original-practice question is added.
+The two selected stems are independent MCQs, not subparts sharing one stem:
+
+- **Q1(s):** unit vector in the direction of $\vec a-\vec b$ for $\vec a=\hat i+7\hat j+4\hat k$ and $\vec b=3\hat i+\hat j+\hat k$.
+- **Q1(t):** a vector normal to both $\hat i+\hat k$ and $\hat i+\hat j$.
+
+They are transcribed from the 2025 Set A paper scan linked below. The host is a third-party document viewer; the scan is identified as the CHSE paper, not represented as an official Council-hosted file.
+
+### Odisha Government workbook selection
+
+The 23 selected objective items are Q6–Q10, Q17–Q21, Q23–Q29, Q31–Q32, Q34–Q36 and Q40 from Group A in Chapter 11, printed pages 163–166. All selected stems preserve the workbook's objective response format. The printed answer table was used as a locator, but each answer was independently recomputed.
+
+**Candidates not selected:** the textbook's Elements Exercise 12(a), Q1 subparts (i), (iii) and (v) were previously counted as three questions. Those subparts share one parent stem, so they count as one grouped question under the project rule, not three. They are not used in this final bank because the two CHSE annual-paper questions plus 23 distinct Government-workbook MCQs already fill the exact quota. No later source tier is searched or added.
+
+The Government workbook is a CHSE-pattern practice resource from SCSTRTI, Government of Odisha, published in 2022 for the then-current examination-pattern transition. It is not an annual Board paper and its items are labelled workbook practice, not PYQs.
 
 Sources:
-- [Elements of Mathematics II · Exercise 12(a), Q1](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-ex-12a/) — readable locator for the five textbook MCQ subparts; the prescribed textbook scan is linked in the primary textbook section above.
-- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 11, printed pages 163–166; Vector MCQ Group A and printed answer key.
+- [CHSE Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — Group A Q1(s) and Q1(t); the paper scan page shows both source stems and their four options.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 11, printed pages 163–166; Vector MCQ Group A and printed answer table.
+- [Elements of Mathematics II · Exercise 12(a)](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-ex-12a/) — retained as a textbook locator, but no Elements question is needed in the final 25-question MCQ allocation.
 
 ## CHSE syllabus
 
@@ -92,6 +103,7 @@ The former PW JEE English session is approximately 282 minutes and is not a chap
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
+| General MCQ | 25 | 2 CHSE Mathematics 2025 Set A MCQs +23 Odisha Government CHSE workbook MCQs; zero original fillers. |
 | General MCQ | 25 | 3 Elements of Mathematics Exercise 12(a) Q1 subparts +22 Odisha Government CHSE Workbook MCQs; 0 original fillers. |
 | JEE Main | 20 | 20 third-party paper records selected from the larger archive; lower-ranked excess records removed. |
 | JEE Advanced | 20 | 20 source-recorded questions: 12 third-party paper records and 8 year-labelled JEE Advanced records. |
