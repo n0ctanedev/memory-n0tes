@@ -53,6 +53,24 @@ These archives are used to discover question identities, locate paper scans and 
 - **Turron — Current Electricity question archive** — secondary NEET/AIPMT paper-copy records and stated final-answer-key availability; Current Electricity chapter use is labelled third-party paper records unless independently matched to an official NTA paper: https://www.turron.in/neet/pyq/physics/current-electricity.
 - **NEET Coaching** — secondary chapter-wise NEET/AIPMT Evolution archive consulted for cross-checking topic coverage and question-family discovery: https://neetcoaching.com/neet/pyq/biology/evolution/
 
+## Chemistry — Alcohols, Phenols and Ethers (C7)
+
+- **CHSE Odisha regular +2 Chemistry syllabus, Unit VII:** official PDF, the scope and allocation reference for the chapter: https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf.
+- **CHSE Odisha Chemistry Question Bank 2023, Unit VII:** official question-bank source for Board/General items; it is not an annual CHSE Board paper: https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf.
+- **NCERT Class XII Chemistry Exemplar, Unit 11:** official PDF used for source-located MCQ and written-response practice, not as an annual examination PYQ: https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf.
+- **NTA JEE Main 2027 Paper 1 Chemistry syllabus, Unit 17:** official syllabus reference for the Main bank: https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
+- **NTA/NMC NEET UG 2026 Chemistry syllabus, Unit 17:** official syllabus reference for the NEET bank: https://examination.nta.gov.in/cms/uploads/neet_Syllabus_2026_912b9af443.pdf.
+- **JEE Advanced 2026 official Chemistry syllabus:** provisional Advanced reference until the official 2027 syllabus is published: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
+- **JEE Advanced official past-paper archive:** https://jeeadv.ac.in/archive.html. C7 paper claims checked directly against IIT-hosted papers: 2024 Paper 1 Q6 (https://jeeadv.ac.in/past_qps/2024_1_English.pdf), 2023 Paper 1 Q7 (https://jeeadv.ac.in/past_qps/2023_1_English.pdf), 2023 Paper 2 Q16 (https://jeeadv.ac.in/past_qps/2023_2_English.pdf), 2016 Paper 1 Q31 (https://jeeadv.ac.in/past_qps/2016_1.pdf), 2014 Paper 1 Q21 (https://jeeadv.ac.in/past_qps/2014_1.pdf) and 2007 Paper 2 Q40 (https://jeeadv.ac.in/past_qps/2007_2.pdf). Paper page locators and question-level limits are in the C7 resources ledger.
+- **MolSynapse — JEE Main chapter-wise paper records:** third-party question discovery only; each retained record is labelled not official-paper-verified: https://www.molsynapse.com/pyq/jee-main/alcohols-phenols-ethers/.
+- **MolSynapse — JEE Advanced chapter-wise paper records:** third-party question discovery; paper identities were upgraded to official-paper-verified only where the IIT-hosted paper was independently inspected: https://www.molsynapse.com/pyq/jee-advanced/alcohols-phenols-ethers/.
+- **NEETPrep — Alcohols, Phenols and Ethers question bank:** secondary question-paper locators: https://www.neetprep.com/questions/4058-Chemistry-Question-Bank/7950-AlcoholsPhenols-Ethers?testId=8994005-Past-Year-onward-NTA-Papers-MCQs.
+- **Parth Goyal — NEET chapter-wise PYQ locator:** secondary question-paper locators: https://parthgoyal.in/neet/pyq/chemistry/alcohols-phenols-and-ethers/.
+- **PrepWiser — NEET 2024 Re-Test Q86:** secondary question locator: https://prepwiser.in/neet/questions/neet-2024-retest-q086.
+- **NTA NEET UG 2025 final answer key, booklet Code 48:** official key used to confirm the selected option for C7 question 66; the chapter's question wording remains transcribed from secondary paper copies: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/06/2025061450.pdf.
+- **Next Toppers - 12th Science — Tapur Ma'am, complete C7 one-shot:** public Hindi video, 28 September 2025: https://www.youtube.com/watch?v=7yCbbjWrE6A.
+- **Next Toppers - 12th Science — Tapur Ma'am, C7 named-reactions recap:** public Hindi supplementary video, 13 January 2026: https://www.youtube.com/watch?v=5UsGrHc-TH4.
+
 ## Educators and revision-video references
 
 Hindi revision videos may be selected from established educators/channels after checking the actual video's language, teacher, chapter coverage and relevance.
