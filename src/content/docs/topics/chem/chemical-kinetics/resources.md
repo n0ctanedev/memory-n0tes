@@ -46,7 +46,7 @@ Both existing SVG assets were retained after checking the axes/curves, scientifi
 
 - The concentration-time figure is an original schematic comparing zero- and first-order profiles; it is explanatory, not an official paper image.
 - The activation-energy figure is an original schematic comparing catalysed and uncatalysed energy pathways; it is not a reproduced publisher diagram.
-- JEE Main contains 20 selected third-party paper records (from a 24-record candidate pool); the exact quota was reached before published or original practice, so no lower-tier items are included. JEE Advanced remains a separate 40-item page pending source-ranked curation. NEET contains 20 selected third-party paper records from a 68-stem candidate audit; no official-paper-verified, publisher or original-practice questions are counted.
+- JEE Main contains 20 selected third-party paper records (from a 24-record candidate pool); the exact quota was reached before published or original practice, so no lower-tier items are included. JEE Advanced contains 20 paper questions exactly: 5 official-paper-verified PYQs and 15 third-party paper records, with no publisher or original-practice fillers. NEET contains 20 selected third-party paper records from a 68-stem candidate audit; no official-paper-verified, publisher or original-practice questions are counted.
 
 
 ## NEET question-bank research and provenance audit
