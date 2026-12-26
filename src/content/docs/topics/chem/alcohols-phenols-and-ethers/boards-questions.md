@@ -289,15 +289,23 @@ Describe two general methods of preparing alcohols. Write equations for the reac
 
 [Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-### 3 - Distinguishing primary, secondary and tertiary alcohols by oxidation
+### 3 - Lucas test for identifying alcohol classes
 
-**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q3**
+**CHSE Odisha Chemistry syllabus Unit VII · identification of primary, secondary and tertiary alcohols; CHSE Chemistry Question Bank 2023 · Unit VII · Group A Q3 (Lucas reactivity order)**
 
-How can primary, secondary and tertiary alcohols be distinguished by oxidation? Give the expected products.
+Describe the Lucas test used to distinguish primary, secondary and tertiary alcohols. Give the reagent, the observation for each class and the chemical basis of the test.
 
 **Answer**
 
-With a suitable oxidant such as acidified potassium dichromate, a primary alcohol is oxidised first to an aldehyde and, under stronger/further oxidation, to a carboxylic acid: $\ce{RCH2OH ->[O] RCHO ->[O] RCOOH}$. A secondary alcohol is oxidised to a ketone: $\ce{R2CHOH ->[O] R2C=O}$. A tertiary alcohol resists ordinary oxidation because the carbon bearing –OH has no hydrogen; strong conditions may cause C–C bond cleavage rather than a simple carbonyl product. Thus product identity, not only decolourisation of oxidant, distinguishes the classes.
+Lucas reagent is concentrated hydrochloric acid containing anhydrous zinc chloride. The alcohol is converted to the corresponding alkyl chloride, which is poorly soluble in the aqueous reagent and produces turbidity.
+
+| Alcohol class | Observation at room temperature |
+|---|---|
+| 3° | Immediate turbidity |
+| 2° | Turbidity after a short delay |
+| 1° | No turbidity at room temperature; reaction is much slower |
+
+The usual reactivity order is $\ce{3^\circ > 2^\circ > 1^\circ}$. Tertiary substrates react fastest because the transition state/intermediate leading to substitution is best stabilised. This is an identification test; it does not require treating secondary and tertiary alcohols as part of CHSE's detailed primary-alcohol property syllabus.
 
 [Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
@@ -313,15 +321,19 @@ With a suitable oxidant such as acidified potassium dichromate, a primary alcoho
 
 [Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
-### 5 - Preparation of ethanol from ethene and its reactions
+### 5 - Iodoform reaction of ethanol
 
-**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q6**
+**Official CHSE Chemistry Question Bank 2023 · Unit VII · Long Q6(b), iodoform sub-question**
 
-(a) Write the preparation of ethyl alcohol from ethene. (b) Write the reactions of ethanol with iodine/aqueous sodium hydroxide, phosphorus pentachloride and ethanoic acid.
+Write the reaction of ethanol with iodine and aqueous sodium hydroxide. State the observation and identify the organic products.
 
 **Answer**
 
-(a) Hydration of ethene gives ethanol: $\ce{CH2=CH2 + H2O ->[H3PO4] CH3CH2OH}$.\n\n(b) **Iodoform reaction:** ethanol is oxidised under the reaction conditions to ethanal, which gives yellow iodoform: $\ce{CH3CH2OH + 4I2 + 6NaOH -> CHI3 v + HCOONa + 5NaI + 5H2O}$.\n\n**With $\ce{PCl5}$:** $\ce{C2H5OH + PCl5 -> C2H5Cl + POCl3 + HCl}$.\n\n**With ethanoic acid:** $\ce{CH3COOH + C2H5OH <=>[conc. H2SO4] CH3COOC2H5 + H2O}$ (ethyl ethanoate).
+Under the reaction conditions, ethanol is first oxidised to ethanal. Ethanal undergoes the haloform reaction with iodine and alkali to give yellow iodoform (triiodomethane) and sodium formate:
+
+$\ce{CH3CH2OH + 4I2 + 6NaOH -> CHI3 v + HCOONa + 5NaI + 5H2O}$
+
+The yellow precipitate of $\ce{CHI3}$ is the characteristic positive iodoform test. Methanol does not give this test because it cannot be oxidised to a methyl carbonyl compound.
 
 [Source](<https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf#page=25>).
 
