@@ -227,12 +227,20 @@ Work one module at a time. Each Class XII chapter gets a focused PR. Do not mix 
 
 Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shallow prerequisite section only.
 
-### Current workstream status — 20 December 2026
+### Current workstream status — 26 December 2026
 
-- **C6 — Haloalkanes and Haloarenes:** chapter content, all required question banks, Rule Sheet, source ledger, Named Reactions Sheet contribution and navigation are drafted in [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74). The PR remains draft/unmerged until its post-sync repository checks and build pass.
-- **Next:** C7 — Alcohols, Phenols and Ethers. Begin only after C6 has passed validation and the maintainer has reviewed/merged its PR.
-- No announcement or PWA Chapter Updates notification is implied by the PR or navigation registration.
-
+- **C6 — Haloalkanes and Haloarenes:** merged in PR #74 after the preceding branch completed its validation cycle. C6 is the completed prerequisite for the current workstream.
+- **C7 — Alcohols, Phenols and Ethers:** content generation and source audit completed on `chapter/chem-alcohols-phenols-and-ethers`. The PR is being opened for review; this status will be updated with its URL and CI result after creation.
+- C7 deliverables on the branch:
+  - Chapter notes and a compact rule sheet, with the CHSE primary-alcohol boundary kept explicit; Grignard and hydroboration–oxidation are isolated in the entrance-only extension.
+  - General MCQ: exactly 25; Board written-response bank: exactly 30, with 10 each under suggested 2-, 3- and 5-mark sections.
+  - JEE Main: exactly 20 (19 secondary paper records plus one original visual practice item).
+  - JEE Advanced: exactly 20 (six official IIT-paper-verified items, one secondary archive record, and 13 original advanced practice items; 2026 syllabus remains provisional until the 2027 syllabus is published).
+  - NEET: exactly 20 (nine secondary paper transcriptions, five NCERT Exemplar questions, and six original NEET-focused practice items).
+  - Syllabus/source resource ledger, two original theme-aware structure SVGs, three C7 named-reaction entries, cumulative Organic Cheatsheet updates, and Chemistry sidebar/index/syllabus registration.
+- Source provenance is explicit: official CHSE Question Bank is not labelled as an annual Board paper; secondary Main/NEET records are not claimed as official-paper-verified; six JEE Advanced items link to the IIT-hosted paper; original practice is labelled as original.
+- **Release gate:** static source/count checks are being completed. Do not mark C7 merged or published, do not publish an announcement/blog, and do not update the public deployment until review and the required repository CI/build checks are successful.
+- The C7 pull request must remain open for maintainer review and must not be merged as part of this work.
 ## 9. Per-task workflow
 
 1. Read this plan, \`guidelines/08-organic-chemistry.md\`, root/agent guidelines and relevant generic guidelines.
