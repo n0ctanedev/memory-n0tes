@@ -538,7 +538,7 @@ $
 (0,0),\quad\left(0,\frac{15}{4}\right),\\
 \left(\frac23,\frac{10}{3}\right),\quad
 \left(\frac73,\frac53\right),\\
-\left(\frac72,0).
+\left(\frac72,0\right).
 \end{gathered}
 $
 
