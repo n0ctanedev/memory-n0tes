@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-labelledby="title desc">
   <title id="title">JEE Advanced 2023 Paper 1 Question 10 — Arrhenius plot</title>
   <desc id="desc">A straight decreasing line on a plot of log kf against reciprocal temperature. Dashed guide lines identify the point at reciprocal temperature 0.002 per kelvin and log kf equal to 9.</desc>
-  <rect width="900" height="540" fill="var(--n0ct-base)"/>
   <text x="450" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="var(--n0ct-text-primary)">Arrhenius plot · log kf against 1/T</text>
   <path d="M150 102V405H760" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="3"/>
   <path d="M150 205L735 345" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>

@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
   <title id="title">JEE Advanced 2020 Paper 2 Question 8 — kinetic graph options</title>
   <desc id="desc">Four plots from a reaction of tert-butyl bromide P with aqueous sodium hydroxide to form tert-butyl alcohol Q. A is a horizontal half-life versus initial P concentration plot. B is a horizontal initial-rate versus initial concentration plot. C is a concave-up product fraction versus time plot. D is an increasing straight line for the logarithm of reactant concentration ratio versus time.</desc>
-  <rect width="1200" height="760" fill="var(--n0ct-base)"/>
   <text x="600" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="var(--n0ct-text-primary)">Tert-butyl bromide hydrolysis · graph options</text>
   <text x="600" y="76" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="var(--n0ct-text-primary)">P + aqueous NaOH → Q + NaBr  ·  P = tert-butyl bromide  ·  Q = tert-butyl alcohol</text>
 
