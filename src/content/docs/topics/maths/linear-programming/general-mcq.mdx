@@ -1,0 +1,413 @@
+---
+title: "Linear Programming — General MCQ"
+description: "Exactly 25 source-led objective questions with checked answers and worked explanations."
+sidebar:
+  label: "General MCQ"
+  order: 2
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import lppExemplarFigureSvg from './assets/ncert-exemplar-fig-12-12.svg?raw';
+
+# Linear Programming — General MCQ
+
+**25 questions exactly · 7 Government workbook MCQs + 8 NCERT Exemplar distinct questions + 10 original practice questions**
+
+The objective-question source sequence is explicit. The official CHSE Question Bank's Linear Programming section was inspected first; its relevant one-mark items are short-response or fill-in forms rather than choice questions, so they are not converted into MCQs. The next source tier contributes seven answer-consistent MCQs from the Government of Odisha Class XII workbook. Eight distinct NCERT Exemplar questions then complete the published-source tier; its two questions that refer to the same feasible-region stem are grouped and count once. The final ten questions are clearly marked as original practice to cover the remaining useful graphical and formulation skills.
+
+## A · Government of Odisha Class XII Mathematics Workbook-cum-Question Bank (2022)
+
+**Chapter 3 — Linear Programming · Group A, MCQ Q1–Q5, Q9–Q10**
+
+<Quiz id="lpp-workbook-mcq-01" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q1**
+
+The maximum value of $x+y$ subject to $3x+4y\le12$, $x\ge0$, $y\ge0$ is:
+
+- [ ] $3$
+- [x] $4$
+- [ ] $5$
+- [ ] $6$
+
+**Explanation:** The feasible triangle has corner points $(0,0)$, $(4,0)$ and $(0,3)$. The values of $x+y$ are $0$, $4$ and $3$. The maximum is $4$ at $(4,0)$.
+</Quiz>
+
+<Quiz id="lpp-workbook-mcq-02" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q2**
+
+The maximum value of $Z=2x+3y$ subject to $x+y\le2$, $x,y\ge0$ is:
+
+- [x] $6$
+- [ ] $3$
+- [ ] $4$
+- [ ] $5$
+
+**Explanation:** The corner points are $(0,0)$, $(2,0)$ and $(0,2)$. The corresponding values are $0$, $4$ and $6$. Hence $Z_{\max}=6$ at $(0,2)$.
+</Quiz>
+
+<Quiz id="lpp-workbook-mcq-03" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q3**
+
+The maximum value of $Z=3x+2y$ subject to $2x+3y\le6$, $x,y\ge0$ is:
+
+- [x] $9$
+- [ ] $4$
+- [ ] $3$
+- [ ] $2$
+
+**Explanation:** The feasible corner points are $(0,0)$, $(3,0)$ and $(0,2)$. The objective values are $0$, $9$ and $4$. Therefore the maximum is $9$ at $(3,0)$.
+</Quiz>
+
+<Quiz id="lpp-workbook-mcq-04" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q4**
+
+The maximum value of $Z=5x+6y$ subject to $2x+3y\le12$, $x,y\ge0$ is:
+
+- [ ] $25$
+- [x] $30$
+- [ ] $24$
+- [ ] $34$
+
+**Explanation:** The intercept vertices are $(6,0)$ and $(0,4)$, together with $(0,0)$. The objective values are $30$, $24$ and $0$. The maximum is $30$.
+</Quiz>
+
+<Quiz id="lpp-workbook-mcq-05" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q5**
+
+The minimum value of $Z=2x+3y$ subject to $3x+2y\ge6$, $x,y\ge0$ is:
+
+- [x] $4$
+- [ ] $5$
+- [ ] $6$
+- [ ] $7$
+
+**Explanation:** The boundary line meets the axes at $(2,0)$ and $(0,3)$. The objective values are $4$ and $9$. Since the feasible region lies on or above the boundary in the first quadrant, the minimum is $4$ at $(2,0)$.
+</Quiz>
+
+
+
+
+
+<Quiz id="lpp-workbook-mcq-08" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q9**
+
+The maximum value of $Z=x+y$ subject to $2x+y\le50$, $x+2y\le40$, $x,y\ge0$ is:
+
+- [ ] $20$
+- [x] $30$
+- [ ] $40$
+- [ ] $50$
+
+**Explanation:** The intersection of the two boundary lines is found from
+$2x+y=50$ and $x+2y=40$, giving $(x,y)=(20,10)$. Its objective value is $30$. The axis corner values are $25$ and $20$, so the maximum is $30$.
+</Quiz>
+
+<Quiz id="lpp-workbook-mcq-09" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · LPP · MCQ Q10**
+
+The maximum value of $Z=2.5x+y$ subject to $x+3y\le12$, $3x+y\le12$, $x,y\ge0$ is:
+
+- [ ] $10$
+- [x] $10.5$
+- [ ] $9$
+- [ ] $9.5$
+
+**Explanation:** Solving $x+3y=12$ and $3x+y=12$ gives $(3,3)$ and $Z=7.5+3=10.5$. The axis vertices give $10$ and $4$, so the maximum is $10.5$.
+</Quiz>
+
+## B · NCERT Exemplar Problems — Class XII Mathematics, Chapter 12
+
+**Selected objective material · Example 7; Objective Type Q26, Q27–Q29 and Q32–Q34; True/False Q42–Q44**
+
+<Quiz id="lpp-exemplar-example-07" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Example 7**
+
+The corner points of a feasible region are $(0,10)$, $(5,5)$, $(15,15)$ and $(0,20)$. Let $Z=px+qy$, where $p,q>0$. For the maximum to occur at both $(15,15)$ and $(0,20)$, the required condition is:
+
+- [ ] $p=q$
+- [ ] $p=2q$
+- [ ] $q=2p$
+- [x] $q=3p$
+
+**Explanation:** Equal objective values at the two stated optimal corners give
+$15p+15q=20q$. Thus $15p=5q$, or $q=3p$.
+</Quiz>
+
+<Quiz id="lpp-exemplar-q26" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q26**
+
+The corner points of a feasible region are $(0,0)$, $(0,40)$, $(20,40)$, $(60,20)$ and $(60,0)$. For $Z=4x+3y$, compare the maximum value of $Z$ with $325$.
+
+- [ ] The maximum value of $Z$ is greater than $325$.
+- [x] $325$ is greater than the maximum value of $Z$.
+- [ ] The two quantities are equal.
+- [ ] The relationship cannot be determined.
+
+**Explanation:** At the listed corners, $Z$ takes the values $0$, $120$, $200$, $300$ and $240$. Hence $Z_{\max}=300$, which is less than $325$.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q27-q29 */}
+<Quiz id="lpp-exemplar-q27" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q27**
+
+The feasible region shown below is Fig. 12.12 from the Exemplar. Let $Z=3x-4y$. At which corner does the minimum of $Z$ occur?
+
+<ThemeSvg svg={lppExemplarFigureSvg} label="NCERT Exemplar Figure 12.12, bounded feasible polygon with vertices from zero zero to five zero." />
+
+- [ ] $(0,0)$
+- [x] $(0,8)$
+- [ ] $(5,0)$
+- [ ] $(4,10)$
+
+**Explanation:** At the six vertices, $Z$ is respectively $0,-32,-28,-14,-2$ and $15$. The minimum is $-32$ at $(0,8)$.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q27-q29 */}
+<Quiz id="lpp-exemplar-q28" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q28**
+
+Refer to Fig. 12.12. For $Z=3x-4y$, the maximum of $Z$ occurs at:
+
+- [x] $(5,0)$
+- [ ] $(6,5)$
+- [ ] $(6,8)$
+- [ ] $(4,10)$
+
+**Explanation:** Evaluate $Z$ at the vertices: $0,-32,-28,-14,-2,15$. The maximum is $15$ at $(5,0)$.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q27-q29 */}
+<Quiz id="lpp-exemplar-q29" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q29**
+
+Refer to Fig. 12.12. The sum of the maximum and minimum values of $Z=3x-4y$ is:
+
+- [ ] $13$
+- [ ] $1$
+- [ ] $-13$
+- [x] $-17$
+
+**Explanation:** The maximum value is $15$ and the minimum is $-32$. Their sum is $15+(-32)=-17$.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q32-q33 */}
+<Quiz id="lpp-exemplar-q32" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q32**
+
+The corner points of a feasible region are $(0,2)$, $(3,0)$, $(6,0)$, $(6,8)$ and $(0,5)$. Let $F=4x+6y$. The minimum value of $F$ occurs at:
+
+- [ ] $(0,2)$ only.
+- [ ] $(3,0)$ only.
+- [ ] The midpoint of the segment joining $(0,2)$ and $(3,0)$ only.
+- [x] Every point on the segment joining $(0,2)$ and $(3,0)$.
+
+**Explanation:** The values at the listed corners are $12$, $12$, $24$, $72$ and $30$. The minimum value $12$ is attained at both adjacent corners $(0,2)$ and $(3,0)$. Since the objective is linear, every point on the joining edge has the same value.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q32-q33 */}
+<Quiz id="lpp-exemplar-q33" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q33**
+
+Refer to the feasible-region corner points in Objective Type Q32:
+$(0,2)$, $(3,0)$, $(6,0)$, $(6,8)$ and $(0,5)$.
+For $F=4x+6y$, the value of maximum $F$ minus minimum $F$ is:
+
+- [x] $60$
+- [ ] $48$
+- [ ] $42$
+- [ ] $18$
+
+**Explanation:** At the five listed corners, $F$ is $12$, $12$, $24$, $72$ and $30$. Hence $F_{\max}=72$, $F_{\min}=12$, and their difference is $72-12=60$.
+</Quiz>
+
+<Quiz id="lpp-exemplar-q34" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q34**
+
+The corner points of a feasible region are $(0,3)$, $(1,1)$ and $(3,0)$. Let $Z=px+qy$, where $p,q>0$. For the minimum to occur at both $(3,0)$ and $(1,1)$, the condition is:
+
+- [ ] $p=2q$
+- [x] $p=\frac{q}{2}$
+- [ ] $p=3q$
+- [ ] $p=q$
+
+**Explanation:** Equal values at $(3,0)$ and $(1,1)$ require $3p=p+q$. Therefore $2p=q$, i.e. $p=q/2$. The value at $(0,3)$ is then larger, so the stated points are the minima.
+</Quiz>
+
+<Quiz id="lpp-exemplar-q42" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · True/False Q42**
+
+If the feasible region for an LPP is unbounded, a maximum or minimum of the objective function $Z=ax+by$ may or may not exist.
+
+- [x] True
+- [ ] False
+
+**Explanation:** An unbounded feasible region does not decide the objective's behaviour by itself. The objective may still have a finite optimum, or it may improve indefinitely.
+</Quiz>
+
+<Quiz id="lpp-exemplar-q43" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · True/False Q43**
+
+The maximum value of $Z=ax+by$ in an LPP always occurs at only one corner point of the feasible region.
+
+- [ ] True
+- [x] False
+
+**Explanation:** If two adjacent corner points have the same optimal value, every point on the segment joining them also gives that value. The optimum need not be unique.
+</Quiz>
+
+<Quiz id="lpp-exemplar-q44" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · True/False Q44**
+
+In an LPP, the minimum value of $Z=ax+by$ is always $0$ if the origin is one of the corner points of the feasible region.
+
+- [ ] True
+- [x] False
+
+**Explanation:** The origin gives $Z=0$, but another feasible corner may give a smaller value. For example, with $Z=-x+y$, a feasible point with sufficiently positive $x$ may have a negative objective value.
+</Quiz>
+
+## C · Original practice — not a PYQ
+
+**Nine original questions fill the remaining exact-count gap after the official and published objective sources above.**
+
+<Quiz id="lpp-original-01" autoNumber={true} autoSubmit={true}>
+**Original practice · Feasibility check**
+
+Which point satisfies all the constraints $2x+y\le10$, $x+2y\le8$, $x\ge0$, $y\ge0$?
+
+- [x] $(2,3)$
+- [ ] $(2,4)$
+- [ ] $(4,3)$
+- [ ] $(0,5)$
+
+**Explanation:** At $(2,3)$, the left sides are $7$ and $8$, so both inequalities hold. Each other option violates at least one inequality.
+</Quiz>
+
+<Quiz id="lpp-original-02" autoNumber={true} autoSubmit={true}>
+**Original practice · Bounded feasible region**
+
+The constraints are $x+y\le6$, $x\le4$, $y\le5$, $x,y\ge0$. The feasible region is:
+
+- [x] Bounded.
+- [ ] Unbounded.
+- [ ] Empty.
+- [ ] A single point.
+
+**Explanation:** The restrictions keep $x$ between $0$ and $4$ and $y$ between $0$ and $5$. The feasible region is a closed polygon inside this finite rectangle.
+</Quiz>
+
+<Quiz id="lpp-original-03" autoNumber={true} autoSubmit={true}>
+**Original practice · Infeasible constraints**
+
+Which statement is correct for the system $x+y\le2$, $x+y\ge5$, $x,y\ge0$?
+
+- [ ] The feasible region is a bounded triangle.
+- [ ] The feasible region is unbounded.
+- [x] The system has no feasible point.
+- [ ] The only feasible point is $(0,0)$.
+
+**Explanation:** A point cannot satisfy $x+y\le2$ and $x+y\ge5$ simultaneously. The intersection is empty.
+</Quiz>
+
+<Quiz id="lpp-original-04" autoNumber={true} autoSubmit={true}>
+**Original practice · Evaluate the objective at every corner**
+
+Maximize $Z=4x+5y$ subject to $x+y\le6$, $x\le4$, $y\le5$, $x,y\ge0$. The maximum value is:
+
+- [ ] $26$
+- [ ] $28$
+- [x] $29$
+- [ ] $30$
+
+**Explanation:** The feasible vertices are $(0,0)$, $(4,0)$, $(4,2)$, $(1,5)$ and $(0,5)$. The objective values are $0$, $16$, $26$, $29$ and $25$. Thus the maximum is $29$ at $(1,5)$.
+</Quiz>
+
+<Quiz id="lpp-original-05" autoNumber={true} autoSubmit={true}>
+**Original practice · Multiple optimal solutions**
+
+Maximize $Z=2x+4y$ subject to $x+2y\le8$, $x+y\le6$, $x,y\ge0$. The set of optimal solutions is:
+
+- [ ] Only $(0,4)$.
+- [ ] Only $(4,2)$.
+- [x] Every point on the segment joining $(0,4)$ and $(4,2)$.
+- [ ] Every point in the feasible region.
+
+**Explanation:** On the boundary $x+2y=8$, the objective is $Z=2(x+2y)=16$. The portion of that boundary satisfying the other constraints runs from $(0,4)$ to $(4,2)$. Every point on this edge is optimal.
+</Quiz>
+
+<Quiz id="lpp-original-06" autoNumber={true} autoSubmit={true}>
+**Original practice · Unbounded feasible region**
+
+The system $x-y\ge0$, $x\ge0$, $y\ge0$ has a feasible region that is:
+
+- [ ] Empty.
+- [ ] Bounded.
+- [x] Unbounded.
+- [ ] Restricted to the origin.
+
+**Explanation:** The constraints mean $x\ge y\ge0$. The ray $y=0$, $x\ge0$ is entirely feasible and extends indefinitely.
+</Quiz>
+
+<Quiz id="lpp-original-07" autoNumber={true} autoSubmit={true}>
+**Original practice · Form resource constraints**
+
+Product P uses 2 hours of machine A and 1 hour of machine B. Product Q uses 1 hour of A and 2 hours of B. At most 80 hours of A and 70 hours of B are available. If $x,y$ are the quantities of P and Q, the resource constraints are:
+
+- [x] $2x+y\le80$ and $x+2y\le70$.
+- [ ] $2x+y\ge80$ and $x+2y\ge70$.
+- [ ] $x+2y\le80$ and $2x+y\le70$.
+- [ ] $2x+2y\le80$ and $x+y\le70$.
+
+**Explanation:** Multiply each product quantity by the number of hours of the relevant machine. “At most” means the total use cannot exceed availability.
+</Quiz>
+
+
+
+<Quiz id="lpp-original-09" autoNumber={true} autoSubmit={true}>
+**Original practice · Corner-point principle**
+
+Which statement correctly describes the corner-point principle for a two-variable graphical LPP?
+
+- [ ] Every point in the feasible region gives the same objective value.
+- [x] If a finite optimum exists, at least one corner point attains it.
+- [ ] The optimum must occur at the origin.
+- [ ] An unbounded feasible region can never have an optimum.
+
+**Explanation:** For a linear objective over a polygonal feasible region, a finite optimal value is attained at a corner point. If adjacent corners tie, the joining edge is optimal too.
+</Quiz>
+
+
+<Quiz id="lpp-original-10" autoNumber={true} autoSubmit={true}>
+**Original practice · Minimum on an unbounded feasible region**
+
+Minimize $Z=7x+5y$ subject to
+
+$
+2x+y\ge8,\qquad x+2y\ge10,\qquad x,y\ge0.
+$
+
+The minimum value is:
+
+- [ ] $30$
+- [x] $34$
+- [ ] $40$
+- [ ] $56$
+
+**Explanation:** The intersection of the two boundary lines is $(2,4)$, where $Z=14+20=34$. The feasible axis corners are $(8,0)$ and $(0,8)$, giving $56$ and $40$. The feasible region is unbounded away from the origin, but the least objective value is finite at $(2,4)$.
+</Quiz>
+
+<Quiz id="lpp-original-11" autoNumber={true} autoSubmit={true}>
+**Original practice · Form a mixed-bound resource model**
+
+A factory makes products A and B. One unit of A and B uses respectively $(2,1)$ and $(1,3)$ hours of machining and assembly. The factory has at most 40 machining hours and 45 assembly hours, and must make at least 10 products. Profit is ₹50 per A and ₹60 per B. Which model is correct?
+
+- [x] Maximize $Z=50x+60y$ subject to $2x+y\le40$, $x+3y\le45$, $x+y\ge10$, $x,y\ge0$.
+- [ ] Minimize $Z=50x+60y$ subject to $2x+y\ge40$, $x+3y\ge45$, $x+y\le10$, $x,y\ge0$.
+- [ ] Maximize $Z=60x+50y$ subject to $x+2y\le40$, $3x+y\le45$, $x+y\le10$, $x,y\ge0$.
+- [ ] Minimize $Z=50x+60y$ subject to $2x+y\le40$, $x+3y\le45$, $x+y\ge10$, $x,y\ge0$.
+
+**Explanation:** Profit is maximized, so the objective is $50x+60y$. Each resource-use total cannot exceed its availability, giving the two $\le$ constraints. The production requirement is at least 10 units, giving $x+y\ge10$.
+</Quiz>
+
+<QuizResults />

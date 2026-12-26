@@ -101,6 +101,7 @@ const maths = [
   ["integrals","Integrals"],
   ["applications-of-integrals","Applications of the Integrals"],
   ["vector-algebra","Vector Algebra"],
+  ["linear-programming","Linear Programming"],
   ["probability","Probability"]
 ];
 /** @type {Array<[string, string]>} */
