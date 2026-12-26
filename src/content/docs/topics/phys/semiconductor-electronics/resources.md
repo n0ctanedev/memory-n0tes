@@ -27,7 +27,26 @@ topic: phys
 
 ## CHSE question-bank audit
 
-- **CHSE Odisha — Physics Question Bank.** [Official PDF](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf). Its semiconductor section contains objective questions on carrier concentration and mobility, energy-gap properties, p/n doping, majority/minority carriers, p–n junction diffusion and drift currents, forward/reverse bias, diode leakage and half-wave rectification. The inspected semiconductor block is around PDF pages 24–26 (question numbers approximately 30–56). This is a question bank, not an annual examination paper. Its objective items are not relabelled as CHSE written-response PYQs in the Board page.
+**CHSE Odisha — Physics Question Bank.** [Official PDF](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf). Its semiconductor section contains Group A objective items Q30–Q56 on carrier concentration, band gaps, doping, carrier mobility, p–n junctions and rectifiers. This is a question bank, not an annual examination paper; the selected MCQs are not labelled as annual CHSE PYQs.
+
+## General MCQ source-tier ledger
+
+**25 questions exactly · 25 official CHSE Physics Question Bank 2023 semiconductor MCQs · 0 third-party, 0 publisher/NCERT Exemplar and 0 original fillers.**
+
+| Source tier | Eligible candidates | Selected |
+|---|---:|---:|
+| Official CHSE Physics Question Bank 2023 · Semiconductor set | 27 (Q30–Q56) | **25** |
+| NCERT Exemplar / publisher practice | Not searched after quota | 0 |
+| Original practice | Not used | 0 |
+
+The page selects Q30, Q32–Q35 and Q37–Q56. Every retained stem has a source locator, one keyed answer and a worked explanation; the question wording is cleaned up where the source transcription contains grammatical/OCR errors without changing the underlying task.
+
+**Two first-tier exclusions**
+
+- **Q31:** the source asks for the relation between hole and electron concentrations in an *extrinsic* semiconductor but does not specify whether it is p-type or n-type. The result depends on the doping type, so the item has no unique answer as printed.
+- **Q36:** the printed resistivity-range notation is not reliably recoverable from the accessible PDF text extraction; the range and exponent are ambiguous. It is excluded rather than silently repairing the source data.
+
+The remaining 25 eligible items fill the quota inside the official CHSE question-bank tier. No later source tier is used.
 
 ## Entrance-paper research and question provenance
 
@@ -84,11 +103,12 @@ The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi M
 - No standalone formula sheet: the CHSE core does not contain a substantial set of formulas that warrants a separate chapter sheet.
 - A separate Advanced page holds 18 historical IIT-JEE records, one MP PET 1993 paper record and one clearly labelled publisher-practice item; it is not a current-syllabus bank.
 - The Board Questions page contains 30 independently written, clearly labelled **Original practice — not a PYQ** questions. No unverified question has been attributed to a CHSE annual examination year.
-- Practice counts: 25 General MCQ; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 20 exact entries (18 historical IIT-JEE + 1 MP PET paper record + 1 publisher practice; not current JEE Advanced coverage); 20 third-party NEET/AIPMT paper records (12 retained from the 2019–2026 source pool plus eight additional 2005–2018 records from the RankUp archive); zero original-practice fillers.
+- Practice counts: **25 General MCQs from the official CHSE Physics Question Bank only**; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 20 exact entries (18 historical IIT-JEE + 1 MP PET paper record + 1 publisher practice; not current JEE Advanced coverage); 20 third-party NEET/AIPMT paper records (12 retained from the 2019–2026 source pool plus eight additional 2005–2018 records from the RankUp archive); zero General MCQ original-practice fillers.
 
 ## Final exact question-bank selection
 
 | Bank | Exact count | Retained selection |
 |---|---:|---|
+| General MCQ | 25 | 25 official CHSE Physics Question Bank semiconductor MCQs; two poor/ambiguous first-tier candidates excluded; zero lower-tier fillers. |
 | JEE Advanced historical/enrichment page | 20 | 18 third-party historical IIT-JEE paper records, 1 third-party MP PET 1993 paper record and 1 Studyadda published-practice question; zero original practice fillers. |
 
