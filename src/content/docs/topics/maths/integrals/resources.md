@@ -18,6 +18,24 @@ sidebar:
 
 The CHSE Board bank uses independently worded, syllabus-mapped questions and does not claim the workbook variants as PYQs or future-paper predictions.
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly: 20 NCERT Exemplar Class XII Mathematics Chapter 7 objective MCQs +5 original syllabus-gap MCQs.**
+
+| Source tier | Available | Selected |
+|---|---:|---:|
+| NCERT Exemplar solved-example MCQs, Chapter 7 | 9 (Q20–Q28) | **9** |
+| NCERT Exemplar exercise MCQs, Chapter 7 | 11 (Q48–Q58) | **11** |
+| Original gap-filling practice | Added only after the published objective pool is exhausted | **5** |
+
+The Exemplar contains additional short-response/fill-in items (solved examples Q29–Q32 and exercise Q59–Q63). These are not converted into MCQs, because doing so would invent distractors and alter the source response type. All 20 actual Exemplar MCQs are retained. Five original, clearly labelled questions fill only the remaining syllabus gaps: integration by parts, a logarithmic substitution, the Fundamental Theorem with a variable upper limit, and two non-duplicate partial-fraction/substitution patterns.
+
+**Original practice is not a PYQ.** The five extra questions are independently authored, answer-checked and labelled as original; they appear only after the Exemplar tier contributes all 20 of its MCQs. The other 24 previous original-only questions have been purged.
+
+- [Official NCERT Exemplar Problems index](https://www.ncert.nic.in/exemplar-problems.php) — publisher source-series index.
+- [NCERT Exemplar Class XII Mathematics · Chapter 7 — Integrals](https://www.shaalaa.com/textbook-solutions/ncert-exemplar-problems-mathematics-class-12_148) — secondary online locator for the printed Chapter 7 question sequence; the question numbers in the bank retain the Exemplar numbering.
+- [CHSE Odisha Class XII Mathematics syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — confirms substitution, partial fractions, integration by parts, standard forms, FTC and definite-integral properties as chapter scope.
+
 ## JEE Main — 20 selected entries (23 candidates audited)
 
 The published Main bank contains **20 distinct paper questions exactly**, all represented by native Quiz blocks. The audit identified 23 candidate stems; the 20 strongest eligible, syllabus-matched and answer-checked records are retained, while three lower-ranked candidates are excluded. The final allocation is 15 verified paper questions and 5 additional sourced paper records. No publisher-sample or original-practice fillers are used.
@@ -113,7 +131,7 @@ The question-by-question [Integral Calculus index](https://test.shiwamsclass.com
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
-| General MCQ | 25 | 24 original practice questions and 1 Elements extension; five lower-ranked original questions removed. |
+| General MCQ | 25 | 20 NCERT Exemplar objective MCQs +5 clearly labelled original syllabus-gap questions; 0 converted fill-ins. |
 | JEE Main | 20 | 15 verified PYQs and 5 additional sourced PYQs; the page stops at the exact limit. |
 | JEE Advanced | 20 | 20 verified PYQs; no publisher or original fillers. |
 
