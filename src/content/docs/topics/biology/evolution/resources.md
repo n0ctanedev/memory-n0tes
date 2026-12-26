@@ -68,12 +68,12 @@ The Board bank is an official workbook/question-bank resource, not an annual CHS
 
 | CHSE question-bank locator | Evolution source family used |
 |---|---|
-| Group A · Evolution MCQs · PDF around pages 4–5 | Darwin, convergent/divergent evolution, adaptive radiation, finches and phylogeny topic discovery. These MCQs are not copied into the Boards Questions page. |
+| Group A · Evolution MCQs · PDF pages 3–4 | Hardy–Weinberg disturbance, convergent evolution, adaptive radiation, Weismann, Darwin’s finches, phylogeny, human/chimpanzee genomic evidence, Darwinian variation, geological eras, human evolution, homology and chromosomal aberrations. Twelve eligible Group A items are selected for the General MCQ bank; they are paraphrased and remain CHSE question-bank practice, not annual PYQs. |
 | Group B · Short notes · printed page 13 | Genetic drift, bottleneck effect, adaptive radiation, founder effect, gene flow, Hardy–Weinberg principle, speciation, recapitulation, criticisms of Darwinism, vestigial organs, homology, analogy, atavism, coacervates, fossils, Miller–Urey experiment and chemical evolution. |
 | Group B · Differentiate questions · printed page 14 | Convergent/divergent evolution, somatic/germinal variation, abiogenesis/biogenesis, homologous/analogous organs, fossils/living fossils, natural selection/genetic drift and chromosomal aberration/gene mutation. |
 | Group C · Long answers · printed page 15 | Evidence from comparative anatomy/morphology, embryology and palaeontology; Darwin's natural selection and criticisms. |
 
-The CHSE question bank prompts were used as topic-family provenance. Board question stems and answers are independently written for this chapter; they are not presented as verbatim copies or annual past-paper questions.
+The Board question stems and answers are independently worded practice based on CHSE topic families; they are not annual past-paper questions. The separate General MCQ page uses the selected Group A source items and NCERT Exemplar items in explicit source-tier order.
 
 ### Board question count and coverage
 
@@ -153,7 +153,7 @@ The mind-map is a quick-revision aid rather than an exhaustive course. The NEET 
 | CHSE main notes | Covers every topic in the Evolution subject-syllabus entry. |
 | NEET extension section | None needed; no Evolution-only NEET additions were identified by the syllabus map. |
 | JEE Biology page | Not created; not applicable. |
-| General MCQ | 25 original native Quiz questions with keyed answers, explanations and one QuizResults. |
+| General MCQ | **25 sourced native Quiz questions exactly:** 12 from official CHSE Zoology Question Bank 2023 Group A, followed by 13 from NCERT Exemplar Class XII Biology Chapter 7; 0 original fillers. |
 | Boards Questions | 30 written-response questions exactly, with worked answers and 2/3/5-mark sections; no MCQ or Quiz block. |
 | NEET | 20 native Quiz questions exactly; one third-party paper-record tier; one QuizResults; all paper records explicitly secondary. |
 | Diagrams & Processes | Two sourced, attributed scientific figures plus original process maps. |
@@ -162,10 +162,20 @@ The mind-map is a quick-revision aid rather than an exhaustive course. The NEET 
 
 Evolution is registered in the Biology subject overview, subject sidebar and Biology syllabus overview link. This pull request itself remains a draft; no chapter announcement or PWA Chapter Updates entry has been created or modified.
 
+## General MCQ source-tier audit
+
+**25 questions exactly · 12 official CHSE Zoology Question Bank 2023 Group A items + 13 NCERT Exemplar Class XII Biology Chapter 7 items · 0 original practice.**
+
+- The official CHSE Group A candidates selected are Q25, Q27–Q30, Q32–Q37 and Q39 (12 items). Q26 is too imprecisely worded to preserve; Q31 duplicates Q27; Q38 uses an approximate geological-age option set; Q40 has no defensible keyed answer in the source.
+- The next tier supplies NCERT Exemplar MCQs Q2–Q4, Q6–Q9, Q11–Q13 and Q16–Q18 (13 items). Together they complete the exact quota, so no independently authored practice is added.
+- NCERT Exemplar Q1, Q5, Q10, Q14 and Q15 were not selected: ambiguous/unclear wording, a close duplicate of the selected CHSE homology item, teleological wording, or lower-value/outdated lineage content. Research candidates not selected do not appear as Quiz entries.
+- The questions are paraphrased and re-solved; the official CHSE question bank and NCERT Exemplar are practice sources, not annual CHSE or NEET paper claims.
+
 ## Final exact question-bank selection
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
+| General MCQ | 25 | 12 official CHSE Zoology Question Bank MCQs + 13 NCERT Exemplar MCQs; zero original fillers. |
 | Board Questions | 30 | 30 CHSE-pattern probable/practice written-response questions; no annual CHSE PYQ claims. |
 | NEET | 20 | 20 adapted third-party NEET/AIPMT paper records; six lower-ranked records excluded at the quota. |
 
