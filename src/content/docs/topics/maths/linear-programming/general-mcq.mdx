@@ -10,13 +10,13 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Linear Programming — General MCQ
 
-**25 questions exactly · 8 Government workbook MCQs + 8 NCERT Exemplar objective questions + 9 original practice questions**
+**25 questions exactly · 7 Government workbook MCQs + 7 NCERT Exemplar questions + 11 original practice questions**
 
-The objective-question source sequence is explicit. The official CHSE Question Bank's Linear Programming section was inspected first; its relevant one-mark items are short-response or fill-in forms rather than choice questions, so they are not converted into MCQs. The next source tier contributes eight answer-consistent MCQs from the Government of Odisha Class XII workbook. Eight distinct objective questions from NCERT Exemplar then complete the published-source tier. The final nine questions are clearly marked as original practice to cover the remaining useful graphical and formulation skills.
+The objective-question source sequence is explicit. The official CHSE Question Bank's Linear Programming section was inspected first; its relevant one-mark items are short-response or fill-in forms rather than choice questions, so they are not converted into MCQs. The next source tier contributes seven answer-consistent MCQs from the Government of Odisha Class XII workbook. Seven distinct NCERT Exemplar questions then complete the published-source tier; its two questions that refer to the same feasible-region stem are grouped and count once. The final nine questions are clearly marked as original practice to cover the remaining useful graphical and formulation skills.
 
 ## A · Government of Odisha Class XII Mathematics Workbook-cum-Question Bank (2022)
 
-**Chapter 3 — Linear Programming · Group A, MCQ Q1–Q5, Q7, Q9–Q10**
+**Chapter 3 — Linear Programming · Group A, MCQ Q1–Q5, Q9–Q10**
 
 <Quiz id="lpp-workbook-mcq-01" autoNumber={true} autoSubmit={true}>
 **Government of Odisha Workbook · LPP · MCQ Q1**
@@ -85,18 +85,7 @@ The minimum value of $Z=2x+3y$ subject to $3x+2y\ge6$, $x,y\ge0$ is:
 
 
 
-<Quiz id="lpp-workbook-mcq-07" autoNumber={true} autoSubmit={true}>
-**Government of Odisha Workbook · LPP · MCQ Q7**
 
-The minimum value of $Z=6x_1+7x_2$ subject to $x_1+2x_2\ge2$, $x_1,x_2\ge0$ is:
-
-- [ ] $5$
-- [ ] $6$
-- [x] $7$
-- [ ] $8$
-
-**Explanation:** The intercepts of the boundary are $(2,0)$ and $(0,1)$. The objective values are $12$ and $7$. The minimum is $7$ at $(0,1)$.
-</Quiz>
 
 <Quiz id="lpp-workbook-mcq-08" autoNumber={true} autoSubmit={true}>
 **Government of Odisha Workbook · LPP · MCQ Q9**
@@ -156,6 +145,7 @@ The corner points of a feasible region are $(0,0)$, $(0,40)$, $(20,40)$, $(60,20
 **Explanation:** At the listed corners, $Z$ takes the values $0$, $120$, $200$, $300$ and $240$. Hence $Z_{\max}=300$, which is less than $325$.
 </Quiz>
 
+{/* question-group: lpp-exemplar-q32-q33 */}
 <Quiz id="lpp-exemplar-q32" autoNumber={true} autoSubmit={true}>
 **NCERT Exemplar · Linear Programming · Objective Type Q32**
 
@@ -169,6 +159,7 @@ The corner points of a feasible region are $(0,2)$, $(3,0)$, $(6,0)$, $(6,8)$ an
 **Explanation:** The values at the listed corners are $12$, $12$, $24$, $72$ and $30$. The minimum value $12$ is attained at both adjacent corners $(0,2)$ and $(3,0)$. Since the objective is linear, every point on the joining edge has the same value.
 </Quiz>
 
+{/* question-group: lpp-exemplar-q32-q33 */}
 <Quiz id="lpp-exemplar-q33" autoNumber={true} autoSubmit={true}>
 **NCERT Exemplar · Linear Programming · Objective Type Q33**
 
@@ -349,6 +340,39 @@ Which statement correctly describes the corner-point principle for a two-variabl
 - [ ] An unbounded feasible region can never have an optimum.
 
 **Explanation:** For a linear objective over a polygonal feasible region, a finite optimal value is attained at a corner point. If adjacent corners tie, the joining edge is optimal too.
+</Quiz>
+
+
+<Quiz id="lpp-original-10" autoNumber={true} autoSubmit={true}>
+**Original practice · Minimum on an unbounded feasible region**
+
+Minimize $Z=7x+5y$ subject to
+
+$
+2x+y\ge8,\qquad x+2y\ge10,\qquad x,y\ge0.
+$
+
+The minimum value is:
+
+- [ ] $30$
+- [x] $34$
+- [ ] $40$
+- [ ] $56$
+
+**Explanation:** The intersection of the two boundary lines is $(2,4)$, where $Z=14+20=34$. The feasible axis corners are $(8,0)$ and $(0,8)$, giving $56$ and $40$. The feasible region is unbounded away from the origin, but the least objective value is finite at $(2,4)$.
+</Quiz>
+
+<Quiz id="lpp-original-11" autoNumber={true} autoSubmit={true}>
+**Original practice · Form a mixed-bound resource model**
+
+A factory makes products A and B. One unit of A and B uses respectively $(2,1)$ and $(1,3)$ hours of machining and assembly. The factory has at most 40 machining hours and 45 assembly hours, and must make at least 10 products. Profit is ₹50 per A and ₹60 per B. Which model is correct?
+
+- [x] Maximize $Z=50x+60y$ subject to $2x+y\le40$, $x+3y\le45$, $x+y\ge10$, $x,y\ge0$.
+- [ ] Minimize $Z=50x+60y$ subject to $2x+y\ge40$, $x+3y\ge45$, $x+y\le10$, $x,y\ge0$.
+- [ ] Maximize $Z=60x+50y$ subject to $x+2y\le40$, $3x+y\le45$, $x+y\le10$, $x,y\ge0$.
+- [ ] Minimize $Z=50x+60y$ subject to $2x+y\le40$, $x+3y\le45$, $x+y\ge10$, $x,y\ge0$.
+
+**Explanation:** Profit is maximized, so the objective is $50x+60y$. Each resource-use total cannot exceed its availability, giving the two $\le$ constraints. The production requirement is at least 10 units, giving $x+y\ge10$.
 </Quiz>
 
 <QuizResults />
