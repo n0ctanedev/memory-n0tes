@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="fig-title fig-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="fig-title fig-desc">
   <title id="fig-title">NCERT Exemplar Linear Programming Figure 12.12</title>
   <desc id="fig-desc">A bounded feasible polygon with vertices (0,0), (0,8), (4,10), (6,8), (6,5) and (5,0), matching the NCERT Exemplar graph used in objective questions 27 to 29.</desc>
-  <defs>
-    <marker id="ex12-x-arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--n0ct-text-muted)"/></marker>
-    <marker id="ex12-y-arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--n0ct-text-muted)"/></marker>
-  </defs>
   <g stroke="var(--n0ct-border)" stroke-width="1" opacity=".65">
     <path d="M120 110V430 M180 110V430 M240 110V430 M300 110V430 M360 110V430 M420 110V430 M480 110V430"/>
     <path d="M120 430H600 M120 350H600 M120 270H600 M120 190H600 M120 110H600 M120 50H600"/>
   </g>
-  <g stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none">
-    <path d="M100 430H625" marker-end="url(#ex12-x-arrow)"/>
-    <path d="M120 455V28" marker-end="url(#ex12-y-arrow)"/>
+  <g stroke="var(--n0ct-text-muted)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 430H625"/>
+    <path d="M120 455V28"/>
+    <path d="M619 424L627 430L619 436"/>
+    <path d="M114 34L120 26L126 34"/>
   </g>
   <g font-family="Inter, Arial, sans-serif" font-size="14" fill="var(--n0ct-text-muted)">
     <text x="120" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">0</text>
@@ -30,7 +28,7 @@
     <text x="642" y="434" font-size="18" font-weight="600" fill="var(--n0ct-text-primary)">x</text>
     <text x="108" y="22" font-size="18" font-weight="600" fill="var(--n0ct-text-primary)">y</text>
   </g>
-  <path d="M120 430L120 110L360 50L480 110L480 230L420 430Z" fill="var(--n0ct-primary)" opacity=".14" stroke="var(--n0ct-primary)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 430L120 110L360 50L480 110L480 230L420 430Z" fill="var(--n0ct-primary)" opacity=".2" stroke="var(--n0ct-primary)" stroke-width="4" stroke-linejoin="round"/>
   <g stroke="var(--n0ct-primary)" stroke-width="3" fill="none" stroke-linejoin="round">
     <path d="M120 430L120 110L360 50L480 110L480 230L420 430Z"/>
   </g>
