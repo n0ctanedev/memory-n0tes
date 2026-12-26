@@ -80,7 +80,7 @@ Let $L_1$ be the intersection of $2x+3y+z=4$ and $x+2y+z=5$. Let $L_2$ pass thro
 
 - [x] **A.** $PQ=9\sqrt3$.
 - [ ] **B.** $QR=15$.
-- [x] **C.** Area of $\triangle PQR$ is $\frac32\sqrt{234}$.
+- [x] **C.** Area of $\triangle PQR$ is $\frac32\sqrt{26}$.
 - [ ] **D.** The acute angle between $PQ$ and $PR$ is $\cos^{-1}\!\left(\frac1{2\sqrt3}\right)$.
 
 **Explanation:** The direction of $L_1$ is $(1,-1,1)$. Substituting $P+t(1,-1,1)$ in $M$ gives $t=-9$, so $PQ=9\sqrt3$. The plane normal is $(2,1,-2)$; the foot is $R=(4,0,1)$, so $PR=3$. The cross product of $PQ=(-9,9,-9)$ and $PR=(2,1,-2)$ has magnitude $3\sqrt{234}$, giving area $\frac32\sqrt{234}$. The acute angle has cosine $1/(3\sqrt3)$, not the value in D.
@@ -97,9 +97,9 @@ Which statements are true?
 - [x] **A.** A triangle of area $1$ can have all three vertices in $S$.
 - [x] **B.** There are distinct $L,M\in T$ such that the whole segment $LM$ lies in $T$.
 - [x] **C.** Infinitely many rectangles of perimeter $48$ can have two vertices in $S$ and two in $T$.
-- [ ] **D.** A square of perimeter $48$ can have two vertices in $S$ and two in $T$.
+- [x] **D.** A square of perimeter $48$ can have two vertices in $S$ and two in $T$.
 
-**Explanation:** Expanding the squared-distance difference reduces $S$ and $T$ to the parallel planes $6x+8z=105$ and $6x+8z=5$. Their perpendicular separation is $100/10=10$. Each plane contains triangles and line segments, proving A and B. Rectangles with height 10 and width 14 have perimeter 48 and can be translated/rotated in infinitely many ways, proving C. A square of perimeter 48 has side 12, incompatible with the plane separation 10.
+**Explanation:** Expanding the squared-distance differences gives the parallel planes $6x+8z=105$ and $6x+8z=5$, separated by $100/10=10$. (A) is true because a plane contains triangles of any positive area. (B) is true because a plane contains the segment joining any two of its points. For (C), choose rectangles whose two opposite sides lie in the planes; their crossing side can have any length at least 10, giving infinitely many perimeter-48 choices. (D) is also true: a square of side 12 can be tilted so the normal projection of its between-plane side is 10. Hence A, B, C and D are all correct.
 </Quiz>
 
 <Quiz id="math-3d-adv-2024-p2-q6" autoNumber={true} autoSubmit={true}>
