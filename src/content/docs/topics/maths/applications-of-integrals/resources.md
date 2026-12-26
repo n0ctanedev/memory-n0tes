@@ -32,19 +32,32 @@ sidebar:
 
 ## JEE Main
 
-The [official JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) includes Integral Calculus and applications/areas of bounded regions.
+**Syllabus boundary:** the [official JEE Main 2027 Mathematics syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) includes Integral Calculus and applications/areas of bounded regions.
+
+The published bank contains **20 third-party paper records exactly**. The two retained LumiPrep records are JEE Main 2026 · 2 April · Shift 2 · Maths Q24 and 4 April · Shift 2 · Maths Q18. The remaining 18 are selected from MolSynapse's chapterwise [Regions given by inequalities index](https://www.molsynapse.com/maths/jee-main/area-under-curves/regions-given-by-inequalities/), which lists 42 questions in that topic family. Every new question is labelled third-party: the original NTA question booklet was not independently inspected for each record.
 
 | Source tier | Count | Notes |
 |---|---:|---|
-| Official-paper-verified PYQ | 0 | No paper was independently matched against its original NTA PDF in this authoring pass. |
-| Third-party paper record | 2 | 2026 · 2 Apr · Shift 2 · Maths Q24; 2026 · 4 Apr · Shift 2 · Maths Q18. Each record states NTA-paper wording and NTA-final-key answer. |
-| Published sample / publisher | 0 | No item used. |
-| Original practice — not PYQ | 18 | Independently authored entrance questions, not presented as past-paper questions. |
+| Official-paper-verified PYQ | 0 | No original NTA paper/key pair was independently matched in this audit. |
+| Third-party paper record | 20 | Two LumiPrep records and 18 MolSynapse records, each with a direct question locator. |
+| Published sample / publisher practice | 0 | Not needed after the paper-record pool filled the quota. |
+| Original practice — not a PYQ | 0 | All 18 original questions in the prior draft were removed. |
 
-- [JEE Main 2026 · 2 Apr · Shift 2 · Maths Q24](https://www.lumiprep.com/past-papers/jee-main/2026/apr-02-shift-2/q24) — hyperbola/line area; final-key record answer 24.
-- [JEE Main 2026 · 4 Apr · Shift 2 · Maths Q18](https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q18) — area between standard parabolas; final-key option 3 ($4/3$).
-- [LumiPrep Area Under Curves index](https://www.lumiprep.com/past-papers/jee-main/topics/area-under-curves) — discovery index containing recent and historical question records; it does not substitute for individual official-paper inspection.
-- [NTA JEE Main question papers](https://jeemain.nta.nic.in/2026/) — original paper source for verification.
+**MolSynapse selections**
+
+- JEE Main 2026: 6 April Shift 1 (record 177); 5 April Shift 1 (175); 28 January Shift 1 (170); 21 January Shift 2 (163).
+- JEE Main 2025: 8 April Shift 2 (161); 7 April Shift 2 (160); 3 April Shift 2 (157); 29 January Shift 1 (153); 28 January Shift 1 (151).
+- JEE Main 2024: 4 April Shift 2 (134); 31 January Shift 1 (128); 29 January Shift 2 (125); 27 January Shift 2 (123); 27 January Shift 1 (122).
+- JEE Main 2023: 8 April Shift 1 (112); 6 April Shift 1 (110); 30 January Shift 2 (103).
+- JEE Main 2022: 25 July Shift 1 (87).
+
+The 2024 4 April Shift 2 record 134 is a different stem from the retained 2026 LumiPrep record and is not a duplicate. Another 2023 record (MolSynapse 109) has the same inequality-defined region as 2026 record 170 with different exam metadata, so it was excluded as a duplicate rather than counted twice. Candidates outside this selected set remain source-audit material and do not appear in the published bank.
+
+All response types are preserved: the source archive's single-correct items remain multiple choice; its numerical-response questions use native exact-response blanks. Each answer has been recalculated independently. Source identity and answer-check status are distinct: third-party archive attribution does not become official-paper verification.
+
+- [MolSynapse — JEE Main Area Under Curves, Regions given by inequalities](https://www.molsynapse.com/maths/jee-main/area-under-curves/regions-given-by-inequalities/) — discovery index for the 18 selected records.
+- [LumiPrep — JEE Main Area Under Curves](https://www.lumineet.com/past-papers/jee-main/topics/area-under-curves) — source index for the two retained 2026 shift records.
+- [NTA JEE Main official documents](https://jeemain.nta.nic.in/documents/) — primary papers and final keys for any future official-paper verification.
 
 ## JEE Advanced
 

@@ -8,6 +8,9 @@ sidebar:
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Applications of the Integrals — JEE Main
+**20 sourced paper records exactly.** This bank contains the two existing LumiPrep question records and 18 additional JEE Main records from the MolSynapse chapterwise archive. The archive records are secondary transcriptions, not independently verified against the original NTA question booklets in this audit. Each retained question carries its year/session/date, source locator and worked solution. No publisher-practice or original-practice fillers are used.
+
+## Third-party paper records
 
 <Quiz id="aoi-main-m01" title="JEE Main 2026 · 2 Apr · Shift 2 · Q24">
 **Third-party paper record · NTA final-key locator**
@@ -39,274 +42,412 @@ The area bounded by $x+3y^2=0$ and $x+4y^2=1$ is:
 Horizontal strips meet at $y=\pm1$. Their width is $(1-4y^2)-(-3y^2)=1-y^2$. Thus $A=\int_{-1}^1(1-y^2)dy=4/3$. Source: https://www.lumiprep.com/past-papers/jee-main/2026/apr-04-shift-2/q18
 </Quiz>
 
-<Quiz id="aoi-main-m03" title="Area between parabolas">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2026-apr06-s1" title="JEE Main 2026 · 6 April · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-177/)
 
-Find the area enclosed by $y=x^2$ and $y=4x-x^2$.
+The area of the region
+\[
+\{(x,y):0\le y\le6-x,\quad y^2\ge4x-3,\quad x\ge0\}
+\]
+is:
 
-- [ ] $4/3$
-- [x] $8/3$
-- [ ] $16/3$
-- [ ] $32/3$
+- [ ] (A) 8
+- [x] (B) 9
+- [ ] (C) 12
+- [ ] (D) 15
 
----
-
-Intersections are 0 and 2. Integrate $4x-2x^2$ to obtain $8/3$.
+For horizontal strips, the right boundary is the smaller of $6-y$ and $(y^2+3)/4$. They cross at $y=3$. Hence
+\[
+\begin{aligned}
+A&=\int_0^3\frac{y^2+3}{4}\,dy+\int_3^6(6-y)\,dy\\
+&=\frac{9}{2}+\frac{9}{2}=9.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="aoi-main-m04" title="Area of a parabolic cap">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2026-apr05-s1" title="JEE Main 2026 · 5 April · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-175/)
 
-Find the area bounded by $y^2=4x$ and $x=4$.
+The area of
+\[
+R=\{(x,y):xy\le27,\quad1\le y\le x^2\}
+\]
+is:
 
-- [ ] $8/3$
-- [ ] $16/3$
-- [x] $32/3$
-- [ ] $64/3$
+- [ ] (A) $78\ln3-52/3$
+- [x] (B) $54\ln3-52/3$
+- [ ] (C) $54\ln3-26/3$
+- [ ] (D) $54\ln3+26/3$
 
----
-
-Use $x= y^2/4$ and horizontal strips: $\int_{-4}^{4}(4-y^2/4)dy=32/3$.
+The bounded part has $x>0$. The curves meet at $(3,9)$. Using horizontal strips, $\sqrt y\le x\le27/y$ for $1\le y\le9$:
+\[
+\begin{aligned}
+A&=\int_1^9\left(\frac{27}{y}-\sqrt y\right)dy\\
+&=27\ln9-\frac23(9^{3/2}-1)\\
+&=54\ln3-\frac{52}{3}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="aoi-main-m05" title="Minor circle segment">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2026-jan28-s1" title="JEE Main 2026 · 28 January · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-170/)
 
-A circle $x^2+y^2=4$ is cut by $x=1$. Find the smaller segment area.
+The area of
+\[
+R=\{(x,y):xy\le8,\quad1\le y\le x^2,\quad x\ge0\}
+\]
+is:
 
-- [x] $4\pi/3-\sqrt3$
-- [ ] $2\pi/3-\sqrt3$
-- [ ] $\pi-\sqrt3$
-- [ ] $4\pi/3+\sqrt3$
+- [x] (A) $\frac32(24\ln2-7)$
+- [ ] (B) $\frac13(40\ln2+27)$
+- [ ] (C) $\frac32(20\ln2+9)$
+- [ ] (D) $\frac13(49\ln2-15)$
 
----
-
-The chord is at distance 1 from centre, radius 2. Sector angle is $2\pi/3$: sector minus triangle gives $4\pi/3-\sqrt3$.
+The parabolas meet $y=1$ at $x=1$, and the parabola and hyperbola meet at $(2,4)$. The hyperbola meets $y=1$ at $x=8$. Thus
+\[
+\begin{aligned}
+A&=\int_1^2(x^2-1)dx+\int_2^8\left(\frac8x-1\right)dx\\
+&=\frac43+16\ln2-6\\
+&=16\ln2-\frac{14}{3}.
+\end{aligned}
+\]
+This is option A.
 </Quiz>
 
-<Quiz id="aoi-main-m06" title="Common region">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2026-jan21-s2" title="JEE Main 2026 · 21 January · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-163/)
 
-Find the area common to $y^2=x$ and $x^2+y^2=2x$.
+If the area of
+\[
+\{(x,y):1-2x\le y\le4-x^2,\quad x\ge0,\ y\ge0\}
+\]
+is $\alpha/\beta$, where $\alpha,\beta$ are coprime natural numbers, find $\alpha+\beta$.
 
-- [x] $\pi/2+4/3$
-- [ ] $\pi+4/3$
-- [ ] $\pi/2+2/3$
-- [ ] $\pi-4/3$
+- [ ] (A) 67
+- [ ] (B) 91
+- [x] (C) 73
+- [ ] (D) 85
 
----
-
-Use horizontal strips from $y=-1$ to 1; width $1+\sqrt{1-y^2}-y^2$. Its integral is $\pi/2+4/3$.
+The area under the parabola in the first quadrant is
+\[
+\int_0^2(4-x^2)dx=\frac{16}{3}.
+\]
+The part below $y=1-2x$ is a triangle of area $1/4$. Therefore $A=16/3-1/4=61/12$, and $\alpha+\beta=61+12=73$.
 </Quiz>
 
-<Quiz id="aoi-main-m07" title="Ellipse quadrant">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2025-ap08-s2" title="JEE Main 2025 · 8 April · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-161/)
 
-Find the first-quadrant area of $x^2/16+y^2/9=1$.
+Let $A$ be the area of the bounded region
+\[
+\{(x,y):0\le9x\le y^2,\quad y\ge3x-6\}.
+\]
+Find $6A$.
 
-- [x] $3\pi$
-- [ ] $6\pi$
-- [ ] $12\pi$
-- [ ] $9\pi$
+[[15]]
 
----
-
-The complete ellipse area is $12\pi$; a quadrant has area $3\pi$.
+The bounded portion lies below the x-axis, between the line $y=3x-6$ and the lower branch $y=-3\sqrt x$. They meet at $x=1$. Hence
+\[
+\begin{aligned}
+A&=\int_0^1[-3\sqrt x-(3x-6)]dx\\
+&=-2-\frac32+6=\frac52,
+\end{aligned}
+\]
+so $6A=15$.
 </Quiz>
 
-<Quiz id="aoi-main-m08" title="Parabola and line">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2025-ap07-s2" title="JEE Main 2025 · 7 April · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-160/)
 
-Find the area enclosed by $y=x^2$ and $y=2x$.
+Let $A$ be the area of
+\[
+\{(x,y):1+x^2\le y\le\min(x+7,11-3x)\}.
+\]
+Find $3A$.
 
-- [ ] $2/3$
-- [x] $4/3$
-- [ ] $8/3$
-- [ ] 1
+- [x] (A) 50
+- [ ] (B) 49
+- [ ] (C) 46
+- [ ] (D) 47
 
----
-
-The intersections are $0,2$. The area is $\int_0^2(2x-x^2)dx=4/3$.
+The two upper lines meet at $x=1$. The lower parabola meets the left line at $x=-2$ and the right line at $x=2$. Therefore
+\[
+\begin{aligned}
+A&=\int_{-2}^{1}(x+6-x^2)dx+\int_1^2(10-3x-x^2)dx\\
+&=\frac{27}{2}+\frac{19}{6}=\frac{50}{3}.
+\end{aligned}
+\]
+Thus $3A=50$.
 </Quiz>
 
-<Quiz id="aoi-main-m09" title="Parabolas in y">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2025-ap03-s2" title="JEE Main 2025 · 3 April · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-157/)
 
-Find the area enclosed by $x=y^2$ and $x=4-y^2$.
+The area of
+\[
+\{(x,y):|x-y|\le y\le4\sqrt x\}
+\]
+is:
 
-- [ ] $8\sqrt2/3$
-- [x] $16\sqrt2/3$
-- [ ] $4\sqrt2$
-- [ ] $8$
+- [ ] (A) 512
+- [x] (B) $1024/3$
+- [ ] (C) $512/3$
+- [ ] (D) $2048/3$
 
----
-
-Intersections are $y=\pm\sqrt2$. Area is $\int_{-\sqrt2}^{\sqrt2}(4-2y^2)dy=16\sqrt2/3$; choose the corresponding simplified expression.
+The condition $|x-y|\le y$ gives $x\ge0$ and $y\ge x/2$. The two bounds meet at $x=64$. Thus
+\[
+\begin{aligned}
+A&=\int_0^{64}\left(4\sqrt x-\frac{x}{2}\right)dx\\
+&=\left[\frac83x^{3/2}-\frac{x^2}{4}\right]_0^{64}\\
+&=\frac{1024}{3}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="aoi-main-m10" title="Region under an ellipse">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2025-jan29-s1" title="JEE Main 2025 · 29 January · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-153/)
 
-Evaluate $\int_0^{a/2}b\sqrt{1-x^2/a^2}dx$.
+Let $A$ be the area of
+\[
+\{(x,y):2y\le x^2+3,\quad y+|x|\le3,\quad y\ge|x-1|\}.
+\]
+Find $6A$.
 
-- [x] $ab(\pi/12+\sqrt3/8)$
-- [ ] $ab(\pi/6+\sqrt3/4)$
-- [ ] $\pi ab/4$
-- [ ] $ab/2$
+- [ ] (A) 16
+- [ ] (B) 12
+- [x] (C) 14
+- [ ] (D) 18
 
----
-
-Set $u=x/a$ and integrate $ab\int_0^{1/2}\sqrt{1-u^2}du=ab(\pi/12+\sqrt3/8)$.
+The last two inequalities enclose a diamond of area $4$. The parabola $y=(x^2+3)/2$ removes the top cap over $-1\le x\le1$:
+\[
+\begin{aligned}
+A&=4-2\int_0^1\left(\frac32-x-\frac{x^2}{2}\right)dx\\
+&=4-\frac53=\frac73.
+\end{aligned}
+\]
+Therefore $6A=14$.
 </Quiz>
 
-<Quiz id="aoi-main-m11" title="Line and circle">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2025-jan28-s1" title="JEE Main 2025 · 28 January · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-151/)
 
-Find the area of the region inside $x^2+y^2=9$ and to the right of the $y$-axis.
+The area of
+\[
+\{(x,y):0\le y\le2|x|+1,\quad y\le x^2+1,\quad |x|\le3\}
+\]
+is:
 
-- [ ] $9\pi/4$
-- [x] $9\pi/2$
-- [ ] $9\pi$
-- [ ] $3\pi$
+- [ ] (A) $80/3$
+- [x] (B) $64/3$
+- [ ] (C) $32/3$
+- [ ] (D) $17/3$
 
----
-
-This is a semicircle of radius 3: area $9\pi/2$.
+By symmetry, double the area for $x\ge0$. The upper boundary changes from $x^2+1$ to $2x+1$ at $x=2$:
+\[
+\begin{aligned}
+A&=2\left[\int_0^2(x^2+1)dx+\int_2^3(2x+1)dx\right]\\
+&=2\left(\frac{14}{3}+6\right)=\frac{64}{3}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="aoi-main-m12" title="Two standard curves">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2024-ap04-s2" title="JEE Main 2024 · 4 April · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-134/)
 
-Find the area enclosed by $y^2=4x$ and $x^2=4y$.
+The area of the region
+\[
+\{(x,y):y^2\le2x,\quad y\ge4x-1\}
+\]
+is:
 
-- [ ] $8/3$
-- [x] $16/3$
-- [ ] $32/3$
-- [ ] $4$
+- [ ] (A) $32/11$
+- [ ] (B) $9/8$
+- [ ] (C) $12/11$
+- [x] (D) $32/9$
 
----
-
-Intersections are $(0,0)$ and $(4,4)$. Integrate $2\sqrt{x}-x^2/4$ from 0 to 4 to obtain $16/3$.
+Rewrite the boundaries as $x\ge y^2/2$ and $x\le(y+1)/4$. They intersect at $y=-1/2$ and $y=1$. Therefore
+\[
+\begin{aligned}
+A&=\int_{-1/2}^{1}\left(\frac{y+1}{4}-\frac{y^2}{2}\right)dy\\
+&=\frac{32}{9}.
+\end{aligned}
+\]
 </Quiz>
 
-<Quiz id="aoi-main-m13" title="Circle sector difference">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2024-jan31-s1" title="JEE Main 2024 · 31 January · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-128/)
 
-In a circle of radius 5, a chord at distance 3 from the centre cuts off the minor segment. Let $\theta=\cos^{-1}(3/5)$. Its area is:
+The area of
+\[
+\left\{(x,y):y^2\le4x,\ x<4,\ 
+\frac{xy(x-1)(x-2)}{(x-3)(x-4)}>0,\ x\ne3\right\}
+\]
+is:
 
-- [x] $25\theta-12$
-- [ ] $25\theta-24$
-- [ ] $50\theta-12$
-- [ ] $25\theta$
+- [ ] (A) $16/3$
+- [ ] (B) $64/3$
+- [ ] (C) $8/3$
+- [x] (D) $32/3$
 
----
-
-The central angle is $2\theta$. Sector area is $25\theta$; the isosceles triangle area is $3\sqrt{25-9}=12$.
+For each $0<x<4$, the sign condition selects exactly one half of the vertical strip inside $y^2\le4x$. The retained strip length is $2\sqrt x$. Hence
+\[
+A=\int_0^4 2\sqrt x\,dx=\frac{32}{3}.
+\]
 </Quiz>
 
-<Quiz id="aoi-main-m14" title="Parabolic area ratio">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2024-jan29-s2" title="JEE Main 2024 · 29 January · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-125/)
 
-For $y^2=4ax$, compare the cap cut by $x=a$ with rectangle $0\le x\le a$, $-2a\le y\le2a$.
+Let $A$ be the area of
+\[
+\{(x,y):0\le x\le3,\quad0\le y\le\min(x^2+2,2x+2)\}.
+\]
+Find $12A$.
 
-- [ ] $1/3$
-- [ ] $1/2$
-- [x] $2/3$
-- [ ] $3/4$
+[[164]]
 
----
-
-Cap area is $8a^2/3$; rectangle area is $4a^2$. Ratio is $2/3$.
+The two upper curves meet at $x=0$ and $x=2$. On $[0,2]$ the parabola is lower; on $[2,3]$ the line is lower:
+\[
+\begin{aligned}
+A&=\int_0^2(x^2+2)dx+\int_2^3(2x+2)dx\\
+&=\frac{20}{3}+7=\frac{41}{3}.
+\end{aligned}
+\]
+Thus $12A=164$.
 </Quiz>
 
-<Quiz id="aoi-main-m15" title="Max-area bounded by parabola">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2024-jan27-s2" title="JEE Main 2024 · 27 January · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-123/)
 
-For $y=4-x^2$ above the $x$-axis, compute the enclosed area.
+Let $A$ be the area of
+\[
+\{(x,y):0\le y\le\min(2x,6x-x^2)\}.
+\]
+Find $12A$.
 
-- [x] $16/3$
-- [ ] $32/3$
-- [ ] $8$
-- [ ] $4$
+[[304]]
 
----
-
-The zeros are $\pm2$. Area $=\int_{-2}^2(4-x^2)dx=16/3$.
+The curves meet at $x=0$ and $x=4$. The lower upper-bound is $2x$ up to $4$, then $6x-x^2$ until $6$:
+\[
+\begin{aligned}
+A&=\int_0^4 2x\,dx+\int_4^6(6x-x^2)dx\\
+&=16+\frac{28}{3}=\frac{76}{3}.
+\end{aligned}
+\]
+Thus $12A=304$.
 </Quiz>
 
-<Quiz id="aoi-main-m16" title="Area between a line and parabola">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2024-jan27-s1" title="JEE Main 2024 · 27 January · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-122/)
 
-Find area enclosed by $y=4-x$ and $y=x^2$.
+Let the area of
+\[
+\{(x,y):x-2y+4\ge0,\ x+2y^2\ge0,\ x+4y^2\le8,\ y\ge0\}
+\]
+be $m/n$ in lowest terms. Find $m+n$.
 
-- [x] $17\sqrt{17}/6$
-- [ ] $17\sqrt{17}/3$
-- [ ] $17/6$
-- [ ] $17\sqrt{17}/12$
+[[119]]
 
----
-
-The intersections solve $x^2=4-x$, giving $x=(-1\pm\sqrt{17})/2$. Put $u=x+1/2$; the vertical gap is $17/4-u^2$ on $[-\sqrt{17}/2,\sqrt{17}/2]$. Integrating gives $17\sqrt{17}/6$.
+For fixed $y$, the right boundary is $x=8-4y^2$. The left boundary is $x=-2y^2$ for $0\le y\le1$, then $x=2y-4$ for $1\le y\le3/2$:
+\[
+\begin{aligned}
+A&=\int_0^1(8-2y^2)dy+\int_1^{3/2}(12-2y-4y^2)dy\\
+&=\frac{22}{3}+\frac{19}{12}=\frac{107}{12}.
+\end{aligned}
+\]
+Hence $m+n=107+12=119$.
 </Quiz>
 
-<Quiz id="aoi-main-m17" title="First-quadrant circle-parabola">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2023-ap08-s1" title="JEE Main 2023 · 8 April · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-112/)
 
-The region inside $x^2+y^2=8$ and outside $y^2=2x$ in quadrant I has area:
+The area of
+\[
+\{(x,y):x^2\le y\le8-x^2,\quad y\le7\}
+\]
+is:
 
-- [x] $\pi-2/3$
-- [ ] $2\pi/3-2$
-- [ ] $\pi-4/3$
-- [ ] $\pi-1$
+- [ ] (A) 27
+- [ ] (B) 18
+- [x] (C) 20
+- [ ] (D) 21
 
----
-
-The curves intersect at $(2,2)$. For $0\le x\le2$, the circle is above the parabola. Thus $A=\int_0^2(\sqrt{8-x^2}-\sqrt{2x})dx=(2+\pi)-8/3=\pi-2/3$.
+The two parabolas meet at $x=\pm2$. Their enclosed area is $64/3$. The line $y=7$ removes the cap
+\[
+\int_{-1}^{1}(1-x^2)dx=\frac43.
+\]
+Therefore $A=64/3-4/3=20$.
 </Quiz>
 
-<Quiz id="aoi-main-m18" title="Double-ordinate strip">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2023-ap06-s1" title="JEE Main 2023 · 6 April · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-110/)
 
-For $y^2=12x$, find the area between the curve and chord $x=3$.
+The area of
+\[
+S=\{(x,y):2y-y^2\le x^2\le2y,\quad x\ge y\}
+\]
+is
+\[
+\frac{n+2}{n+1}-\frac{\pi}{n-1},
+\]
+where $n$ is a natural number. Find $n$.
 
-- [ ] $8\sqrt3$
-- [ ] $12$
-- [x] $24$
-- [ ] $36$
+[[5]]
 
----
-
-At $x=3$, the chord endpoints are $y=\pm6$. Horizontal strip width is $3-y^2/12$, so $A=\int_{-6}^{6}(3-y^2/12)dy=36-12=24$.
+For $0\le x\le1$, the upper boundary is the lower arc of the circle $x^2+(y-1)^2=1$ and the lower boundary is $x^2/2$. For $1\le x\le2$, the circle constraint is automatic and the upper boundary is $y=x$:
+\[
+\begin{aligned}
+A&=\int_0^1\left(1-\sqrt{1-x^2}-\frac{x^2}{2}\right)dx\\
+&\quad+\int_1^2\left(x-\frac{x^2}{2}\right)dx\\
+&=\frac56-\frac\pi4+\frac13=\frac76-\frac\pi4.
+\end{aligned}
+\]
+Thus $n=5$.
 </Quiz>
 
-<Quiz id="aoi-main-m19" title="Ellipse scaling">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2023-jan30-s2" title="JEE Main 2023 · 30 January · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-103/)
 
-An ellipse is the image of the unit disk under $x=3u,y=2v$. Its area is:
+Let $A$ be the area of
+\[
+\{(x,y):y\ge x^2,\ y\ge(1-x)^2,\ y\le2x(1-x)\}.
+\]
+Find $540A$.
 
-- [ ] $2\pi$
-- [ ] $3\pi$
-- [x] $6\pi$
-- [ ] $12\pi$
+[[25]]
 
----
-
-The area scale factor is $3\cdot2=6$.
+The upper parabola meets the lower curves at $x=1/3$ and $x=2/3$. The two lower parabolas meet at $x=1/2$:
+\[
+\begin{aligned}
+A&=\int_{1/3}^{2/3}(2x-2x^2)dx\\
+&\quad-\int_{1/3}^{1/2}(1-x)^2dx-\int_{1/2}^{2/3}x^2dx\\
+&=\frac{5}{108}.
+\end{aligned}
+\]
+Hence $540A=25$.
 </Quiz>
 
-<Quiz id="aoi-main-m20" title="Area via horizontal strips">
-**Original practice — not a PYQ**
+<Quiz id="aoi-main-pyq-2022-jul25-s1" title="JEE Main 2022 · 25 July · Shift 1">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-087/)
 
-For $x=y$ and $x=y^2/2$ from $y=0$ to $2$, find the area.
+The area of
+\[
+\{(x,y):x^2\le y\le\min(x+2,4-3x)\}
+\]
+is:
 
-- [ ] $1/3$
-- [x] $2/3$
-- [ ] 1
-- [ ] $4/3$
+- [ ] (A) $31/8$
+- [x] (B) $17/6$
+- [ ] (C) $19/6$
+- [ ] (D) $27/8$
 
----
-
-$A=\int_0^2(y-y^2/2)dy=2/3$.
+The two lines meet at $x=1/2$. The parabola meets the active left line at $x=-1$ and the active right line at $x=1$. Therefore
+\[
+\begin{aligned}
+A&=\int_{-1}^{1/2}(x+2-x^2)dx+\int_{1/2}^{1}(4-3x-x^2)dx\\
+&=\frac{17}{6}.
+\end{aligned}
+\]
 </Quiz>
 
 <QuizResults />
