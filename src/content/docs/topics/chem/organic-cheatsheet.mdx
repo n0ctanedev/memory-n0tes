@@ -16,16 +16,16 @@ tags:
   - "Finkelstein reaction"
   - "Swarts reaction"
   - "Sandmeyer reaction"
-  - "Wurtz reaction"
-  - "Fittig reaction"
   - "Wurtz-Fittig reaction"
   - "C-X bond"
   - "Leaving-group ability"
   - "Carbocation stability"
-  - "Reaction conditions"
-  - "Organic conversions"
-  - "Haloalkanes"
-  - "Haloarenes"
+  - "Alcohol oxidation"
+  - "Phenol acidity"
+  - "Lucas test"
+  - "Williamson synthesis"
+  - "Kolbe-Schmitt reaction"
+  - "Reimer-Tiemann reaction"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
@@ -41,7 +41,9 @@ import organicReactionBridgeSvg from './organic-reaction-bridge.svg?raw';
 Use the scope labels carefully:
 
 - **CHSE core (C6):** the nature of the C–X bond, prescribed substitution-reaction mechanisms and the directive influence of halogens on an aromatic ring.
+- **CHSE core (C7):** primary-alcohol preparation and properties; identification of 1°, 2° and 3° alcohols; ethanol dehydration; phenol acidity and electrophilic substitution; ether preparation, properties and uses.
 - **Entrance extension (C6):** Grignard preparation/applications; Finkelstein, Swarts and Sandmeyer reactions; Wurtz/Fittig/Wurtz–Fittig coupling; cyanide vs isocyanide selection; alcoholic-KOH elimination; and expanded substrate/leaving-group orders. These are not CHSE Unit VI Board requirements.
+- **Entrance extension (C7):** detailed secondary/tertiary alcohol transformations, Grignard additions, hydroboration–oxidation and expanded named-reaction coverage where the applicable exam syllabus includes them. Do not describe these as CHSE core unless the Board syllabus expressly lists them.
 - **Cross-chapter:** a reagent or conversion that is useful in more than one Organic Chemistry chapter.
 
 ## 1. Reagents — what they do
@@ -50,8 +52,27 @@ Use the scope labels carefully:
 |---|---|---|
 | $\ce{Mg}$, **strictly dry ether** | $\ce{R-X -> R-MgX}$ | **Entrance extension.** Forms a Grignard reagent. Water, alcohols and other acidic proton sources destroy it. |
 | $\ce{NaI}$ in dry acetone | $\ce{R-Cl/R-Br -> R-I}$ | **Entrance extension — Finkelstein.** Precipitation of $\ce{NaCl/NaBr}$ drives the reaction. |
+| PCC under controlled conditions | Primary alcohol $\to$ aldehyde | **C7 core/revision:** use a mild selective oxidant and avoid prolonged aqueous oxidation. |
+| Acidified $\ce{K2Cr2O7}$ or $\ce{KMnO4}$ | Primary alcohol $\to$ carboxylic acid | **C7 core:** strong oxidation usually continues beyond the aldehyde. |
+| Lucas reagent: conc. $\ce{HCl}$ + anhydrous $\ce{ZnCl2}$ | Alcohol $\to$ alkyl chloride | **C7 identification test:** 3° immediate turbidity, 2° delayed, 1° slow/no room-temperature turbidity. |
+| Conc. $\ce{H2SO4}$, ethanol near 413 K | Ethoxyethane | **C7 core:** intermolecular dehydration of two ethanol molecules. |
+| Conc. $\ce{H2SO4}$, ethanol near 443 K | Ethene | **C7 core:** elimination; temperature changes the major product. |
+| $\ce{Br2/H2O}$ | Phenol $\to$ 2,4,6-tribromophenol | **C7 core:** decolourisation and a white precipitate. |
+| Dilute $\ce{HNO3}$ | Phenol $\to$ o-/p-nitrophenol | **C7 core:** –OH is activating and ortho/para-directing. |
+| $\ce{CHCl3/NaOH}$, heat; acid work-up | Phenol $\to$ salicylaldehyde | **Entrance extension:** Reimer–Tiemann formylation via $\ce{:CCl2}$. |
+| $\ce{CO2}$, pressure/heat; acid work-up | Sodium phenoxide $\to$ salicylic acid | **Entrance extension:** Kolbe–Schmitt carboxylation, usually ortho. |
+| Alkoxide/phenoxide + primary alkyl halide | Ether | **C7 preparation:** Williamson synthesis by $S_N2$; use the less hindered halide. |
+| Concentrated HI, heat | Ether cleavage | **C7 core:** iodide attacks the less hindered alkyl side; anisole gives phenol + $\ce{CH3I}$.
 | Metallic fluoride (for example, $\ce{AgF}$ or $\ce{SbF3}$) | $\ce{R-Cl/R-Br -> R-F}$ | **Entrance extension — Swarts.** The exact fluoride depends on the method. |
 | $\ce{CuCl/HCl}$ or $\ce{CuBr/HBr}$ | $\ce{ArN2+ -> ArCl/ArBr}$ | **Entrance extension — Sandmeyer:** replacement of diazonium by halogen; $\ce{N2}$ is released. |
+| $\ce{RCH2OH}$ | PCC | $\ce{RCHO}$ | Primary alcohol to aldehyde under controlled oxidation. |
+| $\ce{RCH2OH}$ | Strong aqueous oxidant | $\ce{RCOOH}$ | Primary alcohol to carboxylic acid; aldehyde is further oxidised. |
+| $\ce{C6H5OH}$ | $\ce{Br2/H2O}$ | 2,4,6-Tribromophenol | Water gives polybromination of the strongly activated phenol ring. |
+| $\ce{C6H5OH}$ | Dilute $\ce{HNO3}$ | o-/p-Nitrophenol | Phenolic –OH directs electrophilic substitution ortho/para. |
+| $\ce{C6H5ONa}$ | $\ce{CO2}$, pressure/heat; $\ce{H+}$ | Salicylic acid | Kolbe–Schmitt carboxylation. |
+| $\ce{C6H5OH}$ | $\ce{CHCl3/NaOH}$; $\ce{H+}$ | Salicylaldehyde | Reimer–Tiemann formylation. |
+| $\ce{RONa}$ | Primary $\ce{R'X}$ | $\ce{ROR'}$ | Williamson ether synthesis; tertiary halides are unsuitable $S_N2$ partners. |
+| $\ce{C6H5OCH3}$ | HI, heat | $\ce{C6H5OH + CH3I}$ | Cleavage occurs at methyl, not the aryl $sp^2$ carbon.
 | Aqueous $\ce{KOH}$ / $\ce{NaOH}$ | Haloalkane $	o$ alcohol | **CHSE-core context.** Hydroxide acts mainly as a nucleophile under aqueous substitution conditions. |
 | Alcoholic $\ce{KOH}$, heat | Haloalkane $	o$ alkene | **Entrance extension.** Favours $\beta$-elimination (dehydrohalogenation); identify the available $\beta$-hydrogen. |
 | $\ce{Na}$, dry ether | Coupling of organic halides | **Entrance extension — Wurtz/Fittig/Wurtz–Fittig:** choose the substrate combination before predicting the product. |
@@ -112,6 +133,10 @@ The carbon bonded to magnesium behaves as a strongly nucleophilic/basic carbon c
 | Leaving-group ability | $\ce{I^-} > \ce{Br^-} > \ce{Cl^-} \gg \ce{F^-}$ (**entrance extension**) |
 | Simple alkyl $S_N2$ reactivity | $\ce{CH3X} > 1^\circ > 2^\circ \gg 3^\circ$ (**entrance extension**) |
 | Simple alkyl carbocation stability / $S_N1$ tendency | $3^\circ > 2^\circ \gg 1^\circ > \ce{CH3+}$ (**entrance extension**) |
+| Lucas-test reactivity | $3^\circ > 2^\circ > 1^\circ$ |
+| Ease of dehydration (usual textbook trend) | $3^\circ > 2^\circ > 1^\circ$ |
+| Reactivity towards sodium in the usual alcohol comparison | $1^\circ > 2^\circ > 3^\circ$ |
+| Phenol acidity | Phenol $>$ ordinary alcohol; EWG such as $\ce{-NO2}$ raises acidity, EDG such as $\ce{-CH3}$ lowers it. |
 
 ## 5. Aromatic-ring direction — halogen exception
 
@@ -120,23 +145,40 @@ Halogens on an aromatic ring are **deactivating but ortho/para-directing**:
 - Strong $-I$ effect withdraws electron density and reduces the overall rate of electrophilic substitution.
 - Lone-pair resonance donation increases electron density at the ortho and para positions.
 - The para product is often less sterically crowded than the ortho product.
+- In **phenol**, –OH strongly activates and directs ortho/para because oxygen donates a lone pair into the ring by resonance.
+- In **anisole**, –OCH3 also activates and directs ortho/para. Conditions matter: phenol in bromine water gives 2,4,6-tribromophenol, while low-polarity bromination commonly favours monobromination.
 
-## 6. Conversion map
+## 6. Oxygen-functional-group patterns — alcohols, phenols and ethers
+
+| Topic | Fast rule | Common trap |
+|---|---|---|
+| Alcohol classification | Count carbon groups attached to the carbon bearing –OH: 1°, 2°, 3°. | Do not count the molecule's total carbon atoms. |
+| Phenol vs aromatic alcohol | $\ce{ArOH}$ has –OH directly on the ring; $\ce{ArCH2OH}$ is a side-chain alcohol. | Benzyl alcohol is not phenol. |
+| Self hydrogen bonding | Alcohols/phenols donate and accept H-bonds; ethers can accept but cannot donate O–H bonds. | Explains higher boiling points of comparable alcohols. |
+| Water solubility | Small alcohols are more soluble; increasing hydrocarbon size lowers solubility. | The –OH group does not make long-chain alcohols miscible. |
+| o-/p-Nitrophenol | o-Isomer forms intramolecular H-bonding and is more steam-volatile; p-isomer associates intermolecularly. | Do not reverse the volatility trend. |
+| Phenol acidity | Phenoxide is resonance-stabilised; an ordinary alkoxide is not. | Phenol reacts with aq. $\ce{NaOH}$ but not ordinarily with $\ce{NaHCO3}$. |
+| Lucas identification | Conc. $\ce{HCl}$ + anhydrous $\ce{ZnCl2}$; 3° fast, 2° delayed, 1° slow. | This identifies all classes; CHSE's detailed alcohol properties remain primary-alcohol focused. |
+| Ethanol dehydration | Near 413 K: ethoxyethane; near 443 K: ethene. | Conditions distinguish intermolecular ether formation from elimination. |
+| Ether cleavage | Protonate oxygen; iodide attacks the less hindered alkyl group. | Anisole gives phenol + $\ce{CH3I}$; ordinary $S_N2$ does not break aryl–O. |
+
+## 7. Conversion map
 
 The same starting functional group can lead to different products depending on the reagent and work-up. This **entrance-extension** map joins C6 halo-compound chemistry to the alcohol chemistry developed in C7; it is not a CHSE Unit VI requirement.
 
 <ThemeSvg svg={organicReactionBridgeSvg} />
 
-## 7. Named transformations
+## 8. Named transformations
 
 Do not learn these as isolated names only. Learn the substrate, the reagent, the product bond and the condition together.
 
 See the separate [Named Reactions Sheet](/topics/chem/named-reactions/) for the full reaction skeleton, defining description and source provenance of each named transformation.
 
-## 8. Cumulative coverage log
+## 9. Cumulative coverage log
 
 | Source chapter | Added reference families |
 |---|---|
 | C6 — Haloalkanes and Haloarenes | Grignard formation; halogen exchange; Sandmeyer; sodium coupling; substitution/elimination choice; C–X and substrate orders |
+| C7 — Alcohols, Phenols and Ethers | Alcohol oxidation/dehydration; Lucas identification; phenol acidity and EAS; Kolbe–Schmitt/Reimer–Tiemann; Williamson synthesis; ether cleavage; hydrogen bonding |
 
-**Source and scope basis:** NCERT Class XII Chemistry Part II, “Haloalkanes and Haloarenes”; regular CHSE Odisha Chemistry syllabus, Unit VI; JEE Main 2027 Chemistry Unit 16; NEET UG 2026 Chemistry Unit 16. Exact chapter-specific boundaries remain in the [Chemistry syllabus](/topics/chem/syllabus/).
+**Source and scope basis:** NCERT Class XII Chemistry Part II, “Haloalkanes and Haloarenes” and “Alcohols, Phenols and Ethers”; official CHSE Odisha Chemistry syllabus Units VI–VII; JEE Main 2027 Chemistry Units 16–17; NEET UG 2026 Chemistry Units 16–17; JEE Advanced 2026 Chemistry syllabus (provisional until the 2027 syllabus is released). Exact chapter boundaries remain in the [Chemistry syllabus](/topics/chem/syllabus/) and each chapter's resources ledger.
