@@ -4,7 +4,7 @@ description: "Textbook, CHSE, JEE syllabus and question-source audit for Three-D
 topic: maths
 sidebar:
   label: "Resources"
-  order: 7
+  order: 8
 ---
 
 # Three-Dimensional Geometry — Resources
