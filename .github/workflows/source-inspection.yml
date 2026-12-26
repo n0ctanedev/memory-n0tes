@@ -1,0 +1,63 @@
+name: Temporary Elements textbook source inspection
+
+on:
+  push:
+    branches:
+      - chapter/maths-3d-geometry
+    paths:
+      - .github/workflows/source-inspection.yml
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-elements-part-two:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+      - name: Download the maintainer-specified Elements Part II PDF
+        run: |
+          mkdir -p source-output/rendered
+          curl --fail --location --retry 4 --retry-all-errors \
+            'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf' \
+            --output source-output/elements-math-part-2.pdf
+          test -s source-output/elements-math-part-2.pdf
+          file source-output/elements-math-part-2.pdf | tee source-output/file.txt
+          pdfinfo source-output/elements-math-part-2.pdf | tee source-output/pdfinfo.txt
+          sha256sum source-output/elements-math-part-2.pdf | tee source-output/sha256.txt
+      - name: Extract text and locate Three-Dimensional Geometry
+        run: |
+          pdftotext -layout -enc UTF-8 source-output/elements-math-part-2.pdf source-output/elements-math-part-2.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          text = Path("source-output/elements-math-part-2.txt").read_text(errors="replace")
+          pages = text.split("\f")
+          patterns = re.compile(r"three[ -]?dimensional|3.?d geometry|exercise\s*13\s*\(", re.I)
+          matches = [i + 1 for i, page in enumerate(pages) if patterns.search(page)]
+          Path("source-output/matching-pages.txt").write_text(
+              "Matched PDF page numbers (1-based): " + ", ".join(map(str, matches)) + "\n"
+          )
+          if not matches:
+              raise SystemExit("No Three-Dimensional Geometry heading/exercise locator was found in extracted text.")
+          selected = sorted({p for m in matches for p in range(max(1, m - 2), min(len(pages), m + 2) + 1)})
+          Path("source-output/render-page-list.txt").write_text("\n".join(map(str, selected)) + "\n")
+          print("Pages:", len(pages), "Matched:", matches, "Selected:", selected)
+          PY
+      - name: Render relevant textbook pages
+        run: |
+          while IFS= read -r page; do
+            pdftoppm -f "$page" -l "$page" -png -r 130 \
+              source-output/elements-math-part-2.pdf "source-output/rendered/page-$page" >/dev/null 2>&1
+          done < source-output/render-page-list.txt
+      - name: Upload inspection bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: elements-math-part-2-source-inspection
+          path: source-output/
+          if-no-files-found: error
+          retention-days: 2
