@@ -11,7 +11,9 @@ sidebar:
 
 **30 distinct written-response questions exactly · 10 each in the suggested 2-, 3- and 5-mark sections.**
 
-**Quick navigation:** [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
+## Quick navigation
+
+**Sections:** [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
 Mark groups indicate suggested answer depth. CHSE Question Bank Group C labels its prompts as 2-/3-mark questions and Group D as long-answer questions; this page organises 10 prompts per suggested style and does not claim the grouping below is an official annual Board-paper allocation. The official 2023 CHSE Chemistry Question Bank is a practice bank, not an annual Board examination paper.
 
