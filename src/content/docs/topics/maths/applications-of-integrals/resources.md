@@ -61,7 +61,41 @@ All response types are preserved: the source archive's single-correct items rema
 
 ## JEE Advanced
 
-The bank has 20 independently authored higher-difficulty questions, all labelled **Original practice — not a PYQ**. No Advanced item is represented as a verified PYQ in this release. Use the [official JEE Advanced archive](https://jeeadv.ac.in/archive.html) for original papers and recheck the official 2027 syllabus when it is published.
+**20 official-paper questions exactly · 0 third-party-selected records · 0 publisher samples · 0 original practice.**
+
+The prior 20-item all-original set was removed. The replacement bank selects the complete **20-question** chapter index from the [Aktira Area under Curves JEE Advanced archive](https://jee.aktira.app/advanced/questions/maths/area-under-curves), then uses the corresponding original papers in the [official JEE Advanced archive](https://jeeadv.ac.in/archive.html) as the source of record. Each quiz links directly to its official paper PDF. Aktira was used as a chapter-discovery index, not as the source text for the selected questions. Original practice and lower tiers were not added after the official-paper quota was met.
+
+| Source tier | Selected | Allocation |
+|---|---:|---|
+| Official archived JEE Advanced / IIT-JEE paper questions | **20** | All selected questions below are traceable to the linked original paper and question number. |
+| Third-party paper records | 0 | No third-party transcription was needed in the published selection. |
+| Published publisher/sample practice | 0 | Stop condition reached at 20. |
+| Original practice — not a PYQ | 0 | All 20 authored fillers from the previous draft were purged. |
+
+**Exact paper allocation (20 questions)**
+
+| Paper | Selected question(s) | Count |
+|---|---|---:|
+| JEE Advanced 2026 · Paper 2 | Q16, Q18 | 2 |
+| JEE Advanced 2025 · Paper 2 | Q2 | 1 |
+| JEE Advanced 2024 · Paper 2 | Q2 | 1 |
+| JEE Advanced 2023 · Paper 1 | Q3, Q9 | 2 |
+| JEE Advanced 2022 · Paper 2 | Q8 | 1 |
+| JEE Advanced 2021 · Paper 1 | Q2 | 1 |
+| JEE Advanced 2020 · Paper 1 | Q3 | 1 |
+| JEE Advanced 2019 · Paper 1 | Q4 | 1 |
+| JEE Advanced 2018 · Paper 1 | Q14 | 1 |
+| JEE Advanced 2017 · Paper 2 | Q13 | 1 |
+| JEE Advanced 2016 · Paper 2 | Q5 | 1 |
+| JEE Advanced 2013 · Paper 1 | Q5 | 1 |
+| IIT-JEE 2012 · Paper 1 | Q12 | 1 |
+| IIT-JEE 2011 · Paper 1 | Q5 | 1 |
+| IIT-JEE 2010 · Paper 2 | Q13 | 1 |
+| IIT-JEE 2009 · Paper 1 | Q9 | 1 |
+| IIT-JEE 2008 · Papers 1 and 2 | Paper 1 Q19; Paper 2 Q4 | 2 |
+| **Total** | | **20** |
+
+Legacy papers retain their contemporaneous IIT-JEE identity; they are not relabelled as modern JEE Advanced sessions. Original response formats are preserved: single-correct, multiple-correct and numerical-entry. Worked answers were independently derived; where an official numerical key was available it was cross-checked. No question beyond this selected 20 was added from lower source tiers.
 
 ## Revision-video audit
 
