@@ -42,7 +42,7 @@ The overview retains the two required tabs, **Quick Revision** and **Chapter One
 |---|---:|---|---|
 | General MCQ | **25** | 7 official CHSE Question Bank Unit VII items + 18 NCERT Exemplar Unit 11 items | CHSE QBank and NCERT Exemplar are practice sources, not annual Board/JEE/NEET PYQs. No original fillers. |
 | Boards Questions | **30** | 15 official CHSE Question Bank prompts + 15 NCERT Exemplar prompts; 10 each in the suggested 2-, 3- and 5-mark groups | Suggested answer-depth groups do not claim official mark allocation. No annual CHSE Board PYQ is claimed. |
-| JEE Main | **20** | 20 third-party paper records from the MolSynapse chapter archives | **0 official-paper-verified.** Paper/session labels and answers are secondary archive records; each is explicitly marked not official-paper-verified. No original fillers. |
+| JEE Main | **20** | 19 third-party paper records from the MolSynapse chapter archives + 1 original graphical practice question | **0 official-paper-verified.** The archive records are explicitly marked not official-paper-verified; the final structural practice is explicitly original and not a PYQ. |
 | JEE Advanced | **20** | 6 official IIT-hosted paper-verified records + 1 third-party paper record + 13 original advanced practice items | The 6 official records are identified below. The 2006 archive item remains unverified. Original practice is not labelled PYQ. |
 | NEET | **20** | 9 third-party paper transcriptions + 5 NCERT Exemplar items + 6 original NEET-focused practice questions | **0 official-paper-verified NEET PYQs.** The annual-paper entries are secondary transcriptions; NCERT and original items are separately labelled. |
 
@@ -67,11 +67,11 @@ The overview retains the two required tabs, **Quick Revision** and **Chapter One
 
 ### JEE Main — exact source-tier audit
 
-- **20 selected third-party paper records; 0 official-paper-verified; 0 published-publisher practice; 0 original fillers.**
+- **20 questions exactly: 19 selected third-party paper records + 1 original graphical practice item; 0 official-paper-verified.**
 - Discovery archive: [MolSynapse — JEE Main, Alcohols, Phenols and Ethers](https://www.molsynapse.com/pyq/jee-main/alcohols-phenols-ethers/phenols-acidity-and-reactions/), [preparation of alcohols](https://www.molsynapse.com/pyq/jee-main/alcohols-phenols-ethers/preparation-of-alcohols/), [reactions of alcohols](https://www.molsynapse.com/pyq/jee-main/alcohols-phenols-ethers/reactions-of-alcohols/) and [dehydration/rearrangement](https://www.molsynapse.com/pyq/jee-main/alcohols-phenols-ethers/dehydration-and-rearrangement/).
 - The archive supplies paper/session identifiers and source text, but the original NTA paper booklet and official key were not independently matched for every retained item. Each question is therefore labelled **third-party paper record — not official-paper-verified**.
 - The bank retains its reported response format, including a numerical-answer item. Source items needing missing diagrams or unshown option structures were excluded rather than reconstructed.
-- The first 20 eligible records were retained; the bank does not add original items after reaching the exact quota.
+- Nineteen eligible text-complete records were retained from the paper archive. The twentieth item is a clearly labelled original graphical practice question using the C7 phenol/alcohol structure figure; it fills a documented visual-practice gap and is not represented as a PYQ.
 
 ### JEE Advanced — exact source-tier audit
 
@@ -83,7 +83,7 @@ The overview retains the two required tabs, **Quick Revision** and **Chapter One
   - [2014 Paper 1, Q21](https://jeeadv.ac.in/past_qps/2014_1.pdf#page=11) — common-name and IUPAC-name matching for alcohols.  
   - [2007 Paper 2, Q40](https://jeeadv.ac.in/past_qps/2007_2.pdf#page=17) — dichlorocarbene electrophile in Reimer–Tiemann formylation.
 - **1 third-party paper record (not official-paper-verified):** JEE Advanced 2006 dihydroxybenzene/phenol boiling-point comparison from a secondary archive. The original question booklet was not isolated and matched in this audit.
-- **13 original advanced practice questions:** independently authored to cover carbonyl additions, Williamson limitations, Kolbe–Schmitt, Reimer–Tiemann, phenol acidity, oxidation, ether cleavage, dehydration and phenol bromination. These are not PYQs.
+- **13 original advanced practice questions:** independently authored to cover carbonyl additions, Williamson limitations, Kolbe–Schmitt, Reimer–Tiemann, phenol acidity, oxidation, ether cleavage, dehydration and phenol bromination. One uses the original alcohol-oxidation structure figure; these are not PYQs.
 - The official past-paper archive is [JEE Advanced archive](https://jeeadv.ac.in/archive.html). All six claimed official records link directly to the IIT-hosted PDFs above.
 
 ### NEET — exact source-tier audit
@@ -103,6 +103,13 @@ The overview retains the two required tabs, **Quick Revision** and **Chapter One
 - Approved-source preference was applied: Next Toppers - 12th Science first; main PW or Science and Fun only as fallback. Spoken Hindi, chapter relevance, public listing and whether the candidate was a full chapter or a short recap were checked.
 - A suitable public Hindi complete chapter one-shot was found on Next Toppers. A shorter approved-source Quick Revision candidate meeting the slot purpose was not verified; the required tab remains empty instead of being filled with a long lesson or an ineligible channel.
 - A separate focused named-reaction recap was recorded as a supplementary link; it is not represented as the complete chapter lesson or as an additional required tab.
+
+## Visual and diagram audit
+
+- The secondary-paper audit excluded items whose required structures or reaction diagrams were missing from the accessible text source; no structure was reconstructed and then attributed to an external paper.
+- JEE Main includes one clearly labelled original structure-based question comparing phenol, benzyl alcohol, ethanol and tert-butanol. The accompanying authored SVG uses a white background and labels every structure.
+- JEE Advanced includes one clearly labelled original structure-based oxidation question comparing primary, secondary and tertiary alcohols. Its authored SVG is separate from the paper-source records.
+- The SVGs are original instructional artwork, not extracted or altered copies of third-party paper figures.
 
 ## Validation record
 
