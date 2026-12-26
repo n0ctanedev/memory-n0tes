@@ -39,6 +39,7 @@ The NCERT Exemplar selection includes Q57 (maximum slope) as a clearly labelled 
 
 **Source screening notes**
 - CHSE 2025 Q1(o) is transcribed from the third-party-hosted Set A paper scan linked above; the paper identity and Group A locator are recorded, and the hosting site is not represented as the Council.
+- CHSE 2026 Set A Q1(h) was located as a candidate, but the accessible scan did not expose its complete answer choices for a source-faithful native Quiz. It is not selected; no distractors are reconstructed or counted.
 - NCERT Exemplar Q53 and Q55 were retained only after independently correcting the printed-key/transcription slips: Q53's minimum is $0$ (option B); Q55's maximum is $1/2$ (option B).
 - The CHSE workbook's Q13 omits the boundary case $p=1/2$ in its options; Q15 repeats the no-increasing-interval trig skill; Q16's printed option/key is inconsistent; Q18's stated minimum for $(1/x)^x$ is mathematically false. These candidates are not selected.
 - The CBSE workbook Q3, Q4 and Q8 are the only selected MCQs from that tier; tangent/normal-only items and the questionable balloon item are not selected.
