@@ -14,19 +14,19 @@
     <path d="M120 455V28" marker-end="url(#ex12-y-arrow)"/>
   </g>
   <g font-family="Inter, Arial, sans-serif" font-size="14" fill="var(--n0ct-text-muted)">
-    <text x="120" y="454" text-anchor="middle">0</text>
-    <text x="180" y="454" text-anchor="middle">1</text>
-    <text x="240" y="454" text-anchor="middle">2</text>
-    <text x="300" y="454" text-anchor="middle">3</text>
-    <text x="360" y="454" text-anchor="middle">4</text>
-    <text x="420" y="454" text-anchor="middle">5</text>
-    <text x="480" y="454" text-anchor="middle">6</text>
-    <text x="105" y="434" text-anchor="end">0</text>
-    <text x="105" y="354" text-anchor="end">2</text>
-    <text x="105" y="274" text-anchor="end">4</text>
-    <text x="105" y="194" text-anchor="end">6</text>
-    <text x="105" y="114" text-anchor="end">8</text>
-    <text x="105" y="54" text-anchor="end">10</text>
+    <text x="120" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">0</text>
+    <text x="180" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">1</text>
+    <text x="240" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">2</text>
+    <text x="300" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">3</text>
+    <text x="360" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">4</text>
+    <text x="420" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">5</text>
+    <text x="480" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">6</text>
+    <text x="105" y="434" text-anchor="end" fill="var(--n0ct-text-primary)">0</text>
+    <text x="105" y="354" text-anchor="end" fill="var(--n0ct-text-primary)">2</text>
+    <text x="105" y="274" text-anchor="end" fill="var(--n0ct-text-primary)">4</text>
+    <text x="105" y="194" text-anchor="end" fill="var(--n0ct-text-primary)">6</text>
+    <text x="105" y="114" text-anchor="end" fill="var(--n0ct-text-primary)">8</text>
+    <text x="105" y="54" text-anchor="end" fill="var(--n0ct-text-primary)">10</text>
     <text x="642" y="434" font-size="18" font-weight="600" fill="var(--n0ct-text-primary)">x</text>
     <text x="108" y="22" font-size="18" font-weight="600" fill="var(--n0ct-text-primary)">y</text>
   </g>
@@ -38,11 +38,11 @@
     <circle cx="120" cy="430" r="4"/><circle cx="120" cy="110" r="4"/><circle cx="360" cy="50" r="4"/><circle cx="480" cy="110" r="4"/><circle cx="480" cy="230" r="4"/><circle cx="420" cy="430" r="4"/>
   </g>
   <g font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="var(--n0ct-text-primary)">
-    <text x="135" y="418">(0, 0)</text>
-    <text x="132" y="100">(0, 8)</text>
-    <text x="368" y="42">(4, 10)</text>
-    <text x="490" y="104">(6, 8)</text>
-    <text x="492" y="235">(6, 5)</text>
-    <text x="425" y="420">(5, 0)</text>
+    <text x="135" y="418" fill="var(--n0ct-text-primary)">(0, 0)</text>
+    <text x="132" y="100" fill="var(--n0ct-text-primary)">(0, 8)</text>
+    <text x="368" y="42" fill="var(--n0ct-text-primary)">(4, 10)</text>
+    <text x="490" y="104" fill="var(--n0ct-text-primary)">(6, 8)</text>
+    <text x="492" y="235" fill="var(--n0ct-text-primary)">(6, 5)</text>
+    <text x="425" y="420" fill="var(--n0ct-text-primary)">(5, 0)</text>
   </g>
 </svg>
