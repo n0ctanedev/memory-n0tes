@@ -43,8 +43,18 @@ topic: phys
 
 ### General MCQ
 
-- **25 original single-best-answer concept checks exactly**, with explanations. Five lower-ranked concept checks were removed after the syllabus/coverage and source review.
-- Not presented as Board or entrance PYQs.
+**25 official CHSE Physics Question Bank 2023 Modern Physics MCQs exactly · 0 third-party · 0 publisher/NCERT · 0 original fillers.**
+
+The retained questions are Modern Physics Q1, Q3–Q5, Q7–Q14 and Q16–Q28. The question bank supplies the first-tier pool; no lower source tier is used once the exact 25 are selected. All stems are paraphrased and their answers independently checked. They are official question-bank practice, not annual CHSE examination PYQs.
+
+**Four first-tier candidates excluded**
+
+- **Q2 — hydrogen-orbit invariant:** both $v_n n$ and $E_n r_n$ are independent of principal quantum number under Bohr scaling, so the single-choice stem has two correct options.
+- **Q6 — Rutherford experiment support:** the source combines Coulomb-scattering and alpha-particle-identity statements in a way that does not give a defensible unique single-best answer.
+- **Q15 — uranium radioactive series:** alpha/beta decay counting is excluded from the current CHSE P12/P13, JEE Main 2027 Unit 18 and NEET UG 2026 Unit 18 core.
+- **Q29 — free-neutron decay:** beta-decay/neutrino content is also outside those current CHSE/Main/NEET chapter scopes.
+
+Source: [Official CHSE Odisha Physics Question Bank 2023, Modern Physics section](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf). The accessible source's answer-key numbering was not used as the sole authority; every retained answer is independently checked against the underlying physics.
 
 ### JEE Main 2027
 
@@ -93,6 +103,6 @@ The counts below are the published page contents after the source-priority cutof
 | Bank | Exact count | Retained selection |
 |---|---:|---|
 | Board Questions | 30 | 30 CHSE-pattern practice questions; six lower-ranked candidates removed. |
-| General MCQ | 25 | 25 selected practice MCQs; five lower-ranked candidates removed. |
+| General MCQ | 25 | 25 official CHSE Physics Question Bank Modern Physics MCQs; four ambiguous/out-of-scope candidates excluded; zero lower-tier fillers. |
 | JEE Advanced | 20 | 2 official-paper-verified PYQs and 18 third-party paper records; zero published-sample or original-practice fillers. |
 
