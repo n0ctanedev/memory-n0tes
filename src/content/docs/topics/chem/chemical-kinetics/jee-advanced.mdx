@@ -1,6 +1,6 @@
 ---
 title: "Chemical Kinetics — JEE Advanced"
-description: "40-question JEE Advanced Chemical Kinetics bank: 20 paper-record PYQs and 20 advanced practice questions."
+description: "20 selected JEE Advanced Chemical Kinetics paper questions with worked explanations."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -13,9 +13,9 @@ import kineticsFirstOrderGraphsSvg from './assets/jee-advanced-2026-p2-q5-first-
 
 # Chemical Kinetics — JEE Advanced
 
-40 distinct questions · 20 paper-record PYQs and 20 original higher-level practice questions. The 2027 syllabus is not yet published; scope uses the latest complete official 2026 syllabus provisionally.
+**20 distinct paper questions exactly · 5 official-paper-verified PYQs + 15 third-party paper records · 0 original-practice fillers.** The 2027 syllabus is not yet published; scope uses the latest complete official 2026 syllabus provisionally.
 
-## Paper-record PYQs · 2009–2026
+## Official-paper-verified PYQs · 2020–2026
 
 <Quiz id="chem-kinetics-advanced-pyq-2026-p1-q2" title="JEE Advanced 2026 · Paper 1 · Q2" autoNumber={true} autoSubmit={true}>
 **PYQ · official paper-record cross-check; graph redrawn schematically.**
@@ -49,7 +49,67 @@ For a first-order reaction $R\rightarrow P$ at fixed temperature, select the cor
 ---
 
 $[P]=[R]_0(1-e^{-kt})$ rises with decreasing slope, not with the concave-up shape in A. Also $d[R]/dt=-k[R]$, so its graph against $[R]$ has negative, not positive, slope. The product-formation rate $d[P]/dt=k[R]_0e^{-kt}$ decays exponentially, and $k$ is constant at fixed temperature. Therefore C and D are correct. [Official paper](https://jeeadv.ac.in/past_qps/2026_2_English.pdf).
+
 </Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2023-p1-q10" title="JEE Advanced 2023 · Paper 1 · Q10" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper directly inspected; answer independently derived; Arrhenius plot redrawn schematically.**
+
+The plot of $\log k_f$ against $1/T$ for the reversible reaction $A(g)\rightleftharpoons P(g)$ is shown.
+
+<figure><ThemeSvg svg={kineticsArrheniusPlotSvg} /><figcaption>The original paper gives $\log k_f=9$ at $1/T=0.002\ \mathrm{K}^{-1}$ (500 K).</figcaption></figure>
+
+The pre-exponential factors for the forward and backward reactions are $10^{15}\ \mathrm{s}^{-1}$ and $10^{11}\ \mathrm{s}^{-1}$, respectively. If $\log K=6$ at 500 K, find $|\log k_b|$ at 250 K.
+
+[[5]]
+
+---
+
+At 500 K, $\log K=\log k_f-\log k_b=6$. Since the graph gives $\log k_f=9$, $\log k_b=3$. From the Arrhenius equation, $\log k_b=\log A_b-E_{a,b}/(2.303RT)$, so the activation term is $11-3=8$ at 500 K. At 250 K it doubles to 16; hence $\log k_b=11-16=-5$ and $|\log k_b|=5$. [Official paper](https://jeeadv.ac.in/past_qps/2023_1_English.pdf).
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2022-p1-q15" title="JEE Advanced 2022 · Paper 1 · Q15" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper directly inspected; answer independently derived; rate profiles redrawn schematically.**
+
+Match the rate expressions in List I with the corresponding kinetic profiles in List II. Here $X_s$ and $k$ are positive constants with appropriate units.
+
+| List I | Condition |
+|---|---|
+| (I) $\displaystyle r=\frac{k[X]}{X_s+[X]}$ | All possible initial concentrations of X |
+| (II) $\displaystyle r=\frac{k[X]}{X_s+[X]}$ | Initial $[X]_0\ll X_s$ |
+| (III) $\displaystyle r=\frac{k[X]}{X_s+[X]}$ | Initial $[X]_0\gg X_s$ |
+| (IV) $\displaystyle r=\frac{k[X]^2}{X_s+[X]}$ | Initial $[X]_0\gg X_s$ |
+
+<figure><ThemeSvg svg={kineticsRateProfilesSvg} /><figcaption>List II: P–T are the five profiles exactly as represented in the official question paper.</figcaption></figure>
+
+- [x] (A) I → P; II → Q; III → S; IV → T
+- [ ] (B) I → R; II → S; III → S; IV → T
+- [ ] (C) I → P; II → Q; III → Q; IV → R
+- [ ] (D) I → R; II → S; III → Q; IV → R
+
+---
+
+For (II), the low-concentration limit is first order, so $t_{1/2}$ is independent of $[X]_0$: Q. For (III), the rate approaches a constant, giving zero-order linear decrease of $[X]$ with time: S. For (IV), the high-concentration limit is first order, so $\ln[X]$ decreases linearly with time: T. For (I), integration gives $t_{1/2}=\frac{X_s\ln2}{k}+\frac{[X]_0}{2k}$, a straight increasing half-life plot with a positive intercept: P. Therefore A is the only correct mapping. [Official paper](https://jeeadv.ac.in/past_qps/2022_1_English.pdf).
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2020-p2-q8" title="JEE Advanced 2020 · Paper 2 · Q8" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper directly inspected; answer independently derived; original graph alternatives redrawn schematically.**
+
+In the reaction, tert-butyl bromide $P$ reacts with aqueous NaOH to form tert-butyl alcohol $Q$ and NaBr. Which of the following plots is correct? Here $[P]_0$ is the initial concentration of P.
+
+<figure><ThemeSvg svg={kinetics2020PlotsSvg} /><figcaption>The four candidate plots reproduce the axes, curve directions and qualitative shapes in the official paper.</figcaption></figure>
+
+- [x] (A)
+- [ ] (B)
+- [ ] (C)
+- [ ] (D)
+
+---
+
+A tertiary alkyl halide undergoes hydrolysis by an $S_N1$ pathway, so the rate is $r=k[P]$. Thus $t_{1/2}=0.693/k$ is independent of $[P]_0$, making A correct. The initial rate is $k[P]_0$ and must increase linearly, so B is wrong. The product fraction $[Q]/[P]_0=1-e^{-kt}$ is concave down, not concave up, so C is wrong. Finally, $\ln([P]/[P]_0)=-kt$ is a decreasing straight line, not an increasing one, so D is wrong. [Official paper](https://jeeadv.ac.in/past_qps/2020_2_English.pdf).
+</Quiz>
+
+## Third-party paper records
 
 <Quiz id="chem-electrochem-advanced-pyq-2025-p2-pseudo-first-order" title="JEE Advanced 2025 · Paper 2 · pseudo-first-order relative-error numerical response" autoNumber={true} autoSubmit={true}>
 **PYQ · third-party paper record; paraphrased; answer independently recomputed.**
@@ -253,55 +313,6 @@ For a first-order reaction, log10 k = -2000/T + 6.0. Find the pre-exponential fa
 ---
 
 log A=6, so A=10^6 s^-1. Comparing the slope with log10 k=log10 A-Ea/(2.303RT), Ea=2000(2.303R)=38.3 kJ mol^-1. [Question record](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/arrhenius-equation-and-activation-energy/).
-</Quiz>
-
-## D · Arrhenius and reaction pathways
-
-<Quiz id="chem-kinetics-advanced-16" title="Catalyst properties" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which pair of terms describes how fast and how selectively a solid catalyst works?
-
-- [ ] Activation and molecularity
-- [x] Activity and selectivity
-- [ ] Order and half-life
-- [ ] Frequency and stoichiometry
-
----
-
-Activity describes rate enhancement. Selectivity describes preference for a desired product or reaction pathway.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-17" title="Enzyme mechanism" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which sequence represents the simplified enzyme-catalysed pathway?
-
-- [ ] $E+P\rightarrow ES\rightarrow S$
-- [x] $E+S\rightleftharpoons ES\rightarrow E+P$
-- [ ] $S\rightarrow E+P$
-- [ ] $E\rightarrow E+S+P$
-
----
-
-The enzyme binds substrate reversibly to form ES, then product is released and enzyme is regenerated.
-</Quiz>
-
-## E · Collision theory and mechanisms
-
-<Quiz id="chem-kinetics-advanced-18" title="Effective collision requirement" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which statement is necessary for a collision to be effective in the elementary collision model?
-
-- [ ] Only high frequency is sufficient
-- [x] Energy at least Ea and suitable orientation
-- [ ] Only a catalyst must be present
-- [ ] Reactants must have identical molecular masses
-
----
-
-Both sufficient collision energy and an appropriate orientation are required to produce products.
 </Quiz>
 
 <QuizResults />
