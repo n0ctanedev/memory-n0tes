@@ -1,0 +1,302 @@
+---
+title: "Linear Programming"
+description: "CHSE Odisha Class XII notes on formulating and solving two-variable linear programming problems graphically."
+topic: maths
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Linear programming"
+  - "LPP"
+  - "Decision variables"
+  - "Objective function"
+  - "Constraints"
+  - "Non-negative restrictions"
+  - "Mathematical formulation"
+  - "Feasible solution"
+  - "Infeasible solution"
+  - "Feasible region"
+  - "Bounded region"
+  - "Unbounded region"
+  - "Corner point method"
+  - "Optimal solution"
+  - "Multiple optimal solutions"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import lppGraphSvg from './assets/lpp-feasible-region.svg?raw';
+
+# Linear Programming
+
+<small>Elements of Mathematics · Class XII · Chapter 3 · CHSE Odisha</small>
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="linear-programming-revision">
+    <TabItem label="Quick Revision">
+      <div class="not-content">
+        <iframe
+          class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/3C9k-tJRlzs"
+          title="Linear Programming Problem Class 12 Rapid Revision — Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 9 February 2026</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe
+          class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/m4IkfMiAhKM"
+          title="Linear Programming Problem Class 12 One Shot — Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 16 October 2025</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+## CHSE syllabus scope
+
+The CHSE Odisha Class XII Mathematics syllabus places Linear Programming in **Unit V (5 marks)**. The prescribed treatment is the formulation of an LPP and its graphical solution for two variables, including feasible and infeasible regions, bounded and unbounded regions, feasible and infeasible solutions, and optimal feasible solutions. The model may have up to three non-trivial constraints in addition to the non-negativity restrictions.
+
+<Callout tone="note" title="Scope boundary">
+  This chapter stays within the CHSE two-variable graphical treatment. Linear Programming is not in the JEE Main 2027 Paper 1 Mathematics syllabus. NEET has no Mathematics paper, and no NEET bank is applicable.
+</Callout>
+
+## Chapter map
+
+- [What an LPP models](#what-an-lpp-models)
+- [Terminology](#terminology)
+- [Formulating an LPP](#formulating-an-lpp)
+- [Graphical solution method](#graphical-solution-method)
+- [Types of feasible regions and solutions](#types-of-feasible-regions-and-solutions)
+- [Corner-point method](#corner-point-method)
+- [Worked graphical example](#worked-graphical-example)
+- [Exam checks](#exam-checks)
+
+## What an LPP models
+
+A **linear programming problem (LPP)** is an optimization problem in which a linear objective function is maximized or minimized subject to a set of linear constraints. In the CHSE chapter, the graphical method uses two decision variables, so each solution is represented by a point $(x,y)$ on the coordinate plane.
+
+The method has two distinct jobs:
+
+1. Translate the words of a situation into variables, a linear objective function and linear constraints.
+2. Find the common region satisfying every constraint, then determine the maximum or minimum objective value on that region.
+
+An LPP does not mean “solve every inequality separately”. All constraints must hold **at the same time**.
+
+## Terminology
+
+| Term | Meaning |
+|---|---|
+| **Decision variables** | The unknown quantities being chosen, usually $x$ and $y$. State what each variable measures and its unit. |
+| **Objective function** | The linear expression to maximize or minimize, such as $Z=5x+3y$. |
+| **Constraints** | Linear equalities or inequalities representing limited resources, minimum requirements, capacity or other restrictions. |
+| **Non-negativity restrictions** | $x\ge0$ and $y\ge0$ when negative production, time, area or quantities are not meaningful. |
+| **Feasible solution** | Any pair $(x,y)$ satisfying every constraint, including non-negativity. |
+| **Infeasible solution** | A proposed pair that violates at least one constraint. |
+| **Feasible region** | The intersection of all half-planes satisfying the constraints and non-negativity restrictions. |
+| **Infeasible region / no feasible region** | A system of constraints with no common point; the LPP has no feasible solution. |
+| **Bounded feasible region** | A feasible region that can be enclosed in a sufficiently large circle. |
+| **Unbounded feasible region** | A feasible region that extends indefinitely in at least one direction. |
+| **Optimal feasible solution** | A feasible point at which the objective function attains its required maximum or minimum. |
+| **Optimal value** | The maximum or minimum value of the objective function. |
+
+A feasible region for a two-variable LPP is convex: the line segment joining any two feasible points also lies in the feasible region. For ordinary graphical LPPs with non-strict linear inequalities, the feasible region is a closed convex polygonal region, which may be unbounded.
+
+## Formulating an LPP
+
+Use a fixed order. This prevents the most common errors: mixing up variables, reversing an inequality, omitting a resource constraint or forgetting non-negativity.
+
+1. **Define the variables.** Let $x$ and $y$ represent the two unknown quantities. Include units.
+2. **Write the objective.** Convert the stated profit, cost, output or distance into a linear expression $Z=ax+by$.
+3. **Translate each restriction.** Use “at most” for $\le$, “at least” for $\ge$, and “exactly” for $=$.
+4. **Add non-negativity.** Use $x\ge0,\ y\ge0$ when the variables represent non-negative quantities.
+5. **Check the model.** Re-read every sentence and ensure that every limit appears once, with the correct coefficient and direction.
+
+### General two-variable form
+
+For two decision variables, the objective has the form
+
+$
+\boxed{\text{Maximize or minimize }Z=c_1x+c_2y}
+$
+
+subject to linear constraints such as
+
+$
+\begin{aligned}
+a_1x+b_1y&\le d_1,\\
+a_2x+b_2y&\ge d_2,\\
+a_3x+b_3y&=d_3,\\
+x&\ge0,\quad y\ge0.
+\end{aligned}
+$
+
+The coefficients and inequality directions depend on the problem. Do not assume that every constraint is a “less than” inequality.
+
+### Choosing the inequality direction
+
+| Wording in the problem | Mathematical translation |
+|---|---|
+| At most 80 hours | Used hours $\le80$ |
+| No more than 60 items | $x+y\le60$ |
+| At least 400 units | Supplied amount $\ge400$ |
+| Not less than 12 kg | Quantity $\ge12$ |
+| Exactly 100 units | Quantity $=100$ |
+| A total budget of ₹50,000 or less | Total cost $\le50{,}000$ |
+
+### Two quick formulation patterns
+
+**Production with limited resources.** If one unit of product A uses $a_1$ hours of resource 1 and $a_2$ hours of resource 2, and product B uses $b_1$ and $b_2$, then for available capacities $H_1,H_2$:
+
+$
+a_1x+b_1y\le H_1,\qquad a_2x+b_2y\le H_2.
+$
+
+If the respective per-unit profits are $p$ and $q$, maximize $Z=px+qy$.
+
+**Diet or blending requirements.** If one unit of foods A and B supplies $a_1,b_1$ units of vitamin A, and the minimum requirement is $R_1$, then:
+
+$
+a_1x+b_1y\ge R_1.
+$
+
+A minimum requirement normally produces a $\ge$ inequality; the objective may be to minimize total cost.
+
+## Graphical solution method
+
+Each linear inequality describes a half-plane. Its equality boundary is a straight line. The feasible region is the common part of all required half-planes and the first quadrant.
+
+### Draw one constraint at a time
+
+1. Replace the inequality sign by equality to obtain its boundary line.
+2. Find two points on the line. The intercepts are usually the fastest: set $x=0$ to find the $y$-intercept and $y=0$ to find the $x$-intercept.
+3. Draw a **solid** boundary line for $\le$ or $\ge$, because equality is included.
+4. Test a point not on the line—usually $(0,0)$—to identify the correct side. If the test point satisfies the inequality, shade that side; otherwise shade the opposite side.
+5. Repeat for every constraint, then keep only the common shaded region. Include the first quadrant when $x,y\ge0$.
+
+<Callout tone="tip" title="Origin test">
+  Test $(0,0)$ only when it is not on the boundary line. If it lies on the line, use another convenient point such as $(1,0)$ or $(0,1)$.
+</Callout>
+
+### Corner points
+
+A **corner point** (vertex) is a point where two boundary edges of the feasible region meet. Find it by solving the corresponding pair of boundary equations simultaneously. Also check intercepts on the coordinate axes and any endpoints created by other constraints.
+
+For a bounded polygon, do not assume that every intersection of two boundary lines is feasible. Substitute each candidate into **all** constraints and discard any point that violates one.
+
+## Types of feasible regions and solutions
+
+### Feasible versus infeasible
+
+- A point is feasible only when it satisfies every restriction.
+- A point outside even one required half-plane is infeasible.
+- If the common intersection of all half-planes is empty, the LPP is infeasible and has no optimal feasible solution.
+
+### Bounded versus unbounded
+
+A bounded feasible region has finite extent in every direction. An unbounded feasible region extends indefinitely. An unbounded region does **not** automatically mean that an optimum is impossible: a maximum or minimum may exist, or it may fail to exist, depending on the objective-function direction.
+
+### Unique and multiple optima
+
+A linear objective may have:
+- one optimal corner point;
+- more than one optimal corner point, in which case every point on the joining edge segment is also optimal; or
+- no finite optimum in the requested direction.
+
+Do not report only one endpoint when the objective has the same optimal value along a whole feasible edge.
+
+## Corner-point method
+
+For a two-variable LPP, when a finite optimum exists, it occurs at a corner point of the feasible region. This is the **corner-point principle** used by the graphical method.
+
+1. Determine all feasible corner points.
+2. Substitute each corner into the objective function.
+3. Make a value table.
+4. Select the largest value for a maximization problem or the smallest for a minimization problem.
+5. If two or more adjacent corners give the same optimal value, the entire segment joining them is optimal.
+
+For a **bounded** non-empty feasible region, a linear objective has both a finite maximum and a finite minimum. For an **unbounded** region, test whether the objective can improve indefinitely; do not assume either existence or non-existence from the shape alone.
+
+## Worked graphical example
+
+**Problem.** Maximize
+
+$
+Z=3x+2y
+$
+
+subject to
+
+$
+x+y\le4,\qquad x\le3,\qquad y\le2,\qquad x,y\ge0.
+$
+
+**Step 1 — Draw the boundaries.**
+
+- $x+y=4$ passes through $(0,4)$ and $(4,0)$.
+- $x=3$ is a vertical line.
+- $y=2$ is a horizontal line.
+- $x\ge0$ and $y\ge0$ keep the solution in the first quadrant.
+
+**Step 2 — Identify the common feasible region.**
+
+The common region has the vertices
+
+$
+(0,0),\ (3,0),\ (3,1),\ (2,2),\ (0,2).
+$
+
+<figure>
+  <ThemeSvg svg={lppGraphSvg} label="Feasible polygon for x plus y at most 4, x at most 3, and y at most 2, with the optimal corner (3,1) highlighted." />
+  <figcaption>Feasible region shaded; the three active boundaries and optimal corner are labelled.</figcaption>
+</figure>
+
+**Step 3 — Evaluate the objective at every corner.**
+
+| Corner $(x,y)$ | $Z=3x+2y$ |
+|---|---:|
+| $(0,0)$ | $0$ |
+| $(3,0)$ | $9$ |
+| $(3,1)$ | $11$ |
+| $(2,2)$ | $10$ |
+| $(0,2)$ | $4$ |
+
+The largest value is $11$ at $(3,1)$.
+
+$
+\boxed{Z_{\max}=11\text{ at }(x,y)=(3,1)}
+$
+
+**Answer:** Choose $x=3$ units of the first quantity and $y=1$ unit of the second. The maximum value of the objective function is $11$ units of profit (in the units specified by the problem).
+
+## Exam checks
+
+- Define the variables before writing inequalities.
+- Use the correct coefficient for each resource or requirement.
+- Keep the inequality direction tied to “at most”, “at least” or “exactly”.
+- Include all non-negativity restrictions.
+- Shade the common intersection, not the union of half-planes.
+- Verify every corner against every constraint.
+- Evaluate the objective at **all** feasible corner points.
+- For an unbounded region, check whether the objective is bounded in the requested direction.
+- Check for a whole optimal edge when two neighbouring vertices have the same optimum.
+
+## Connected practice
+
+- [General MCQ — exactly 25 questions](/topics/maths/linear-programming/general-mcq/)
+- [Boards Questions — exactly 30 worked responses](/topics/maths/linear-programming/boards-questions/)
+- [Sources and verification record](/topics/maths/linear-programming/resources/)
