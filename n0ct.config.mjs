@@ -122,7 +122,8 @@ const chemistry = [
   ["chemical-kinetics","Chemical Kinetics"],
   ["electrochemistry","Electrochemistry"],
   ["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],
-  ["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"]
+  ["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],
+  ["aldehydes-ketones-and-carboxylic-acids","Aldehydes, Ketones and Carboxylic Acids"]
 ];
 /** @type {Array<[string, string]>} */
 const biology = [

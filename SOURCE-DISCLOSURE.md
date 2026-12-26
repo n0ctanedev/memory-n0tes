@@ -74,6 +74,22 @@ These archives are used to discover question identities, locate paper scans and 
 - **Next Toppers - 12th Science — Tapur Ma'am, complete C7 one-shot:** public Hindi video, 28 September 2025: https://www.youtube.com/watch?v=7yCbbjWrE6A.
 - **Next Toppers - 12th Science — Tapur Ma'am, C7 named-reactions recap:** public Hindi supplementary video, 13 January 2026: https://www.youtube.com/watch?v=5UsGrHc-TH4.
 
+## Chemistry — Aldehydes, Ketones and Carboxylic Acids (C8)
+
+- **CHSE Odisha regular +2 Science Chemistry Unit VIII:** official syllabus and weightage reference (8 theory marks, 10 teaching periods): https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf.
+- **CHSE Odisha Chemistry Question Bank 2023, Unit VIII:** official practice-bank source for selected C8 MCQs and written-response prompts. It is not an annual Board paper: https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf.
+- **NCERT Class XII Chemistry Part II, Chapter 12:** textbook baseline for aldehydes, ketones and carboxylic acids: https://ncert.nic.in/textbook.php.
+- **NCERT Class XII Chemistry Exemplar, Unit 12:** published sample questions, not annual exam PYQs: https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep512.pdf.
+- **NTA JEE Main 2027 Paper 1 Chemistry syllabus, Unit 17:** official exam-session reference: https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
+- **NTA/NMC NEET UG 2026 Chemistry syllabus, Unit 17:** official exam-session reference: https://examination.nta.gov.in/cms/uploads/neet_Syllabus_2026_912b9af443.pdf.
+- **JEE Advanced 2026 official Chemistry syllabus:** provisional reference pending official 2027 publication: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf. The official 2027 syllabus page displayed “Coming soon” on 26 December 2026: https://jeeadv.ac.in/syllabus.html.
+- **JEE Advanced official past-paper archive:** 2019 Paper 1 Q4 was checked against the IIT-hosted original and its question image was inspected: https://jeeadv.ac.in/past_qps/2019_1_English.pdf.
+- **JEE Advanced 2023 Paper 2 C8 question record:** secondary paper archive and original reaction-scheme images; retained as third-party, not official-paper-verified. The archive's prose solution contains a product misdescription, so the scheme was independently analysed: https://hive.pracbee.com/jee-advanced/questions/2023/chemistry/aldehydes-ketones-and-carboxylic-acids/liirltky.
+- **RJ Vision:** third-party AIEEE/JEE Main chapter-wise question compilation; not an official paper: https://www.rjvision.org/files/catalog/PYQ-12/Ch-8-Aldehydes%2C%20Ketones%20%26%20Carboxylic%20Acids%28Ques%29.pdf.
+- **Gyan2U:** third-party JEE Main chapter archive, used as a question locator: https://gyan2u.com/answer-keys/jee-main/chapters/chemistry/aldehydes-ketones-and-carboxylic-acids.
+- **NEET Master Academy:** third-party NEET question transcription archive; the reported NTA-final-key status does not make the question wording an official NTA paper: https://www.neetmaster.academy/neet-previous-year-papers.
+- **Next Toppers - 12th Science — Tapur Ma'am, C8 complete chapter one-shot:** public Hindi lesson: https://www.youtube.com/watch?v=tfM6-iEd6Ac.
+
 ## Educators and revision-video references
 
 Hindi revision videos may be selected from established educators/channels after checking the actual video's language, teacher, chapter coverage and relevance.
