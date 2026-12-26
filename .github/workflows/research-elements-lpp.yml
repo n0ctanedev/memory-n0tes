@@ -12,7 +12,6 @@ jobs:
   inspect:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - name: Install PDF tools
         run: |
           sudo apt-get update
@@ -26,7 +25,7 @@ jobs:
           sha256sum /tmp/elements/elements-math-part-1.pdf | tee /tmp/elements/sha256.txt
           pdftotext -layout -enc UTF-8 /tmp/elements/elements-math-part-1.pdf /tmp/elements/elements-math-part-1.txt
           grep -in -E 'linear programming|exercise 3|feasible region|objective function' /tmp/elements/elements-math-part-1.txt | head -100 | tee /tmp/elements/lpp-hits.txt
-          pdftoppm -f 1 -l 80 -jpeg -r 110 /tmp/elements/elements-math-part-1.pdf /tmp/elements/page
+          pdftoppm -f 1 -l 90 -jpeg -r 110 /tmp/elements/elements-math-part-1.pdf /tmp/elements/page
       - uses: actions/upload-artifact@v4
         with:
           name: elements-lpp-source-inspection
