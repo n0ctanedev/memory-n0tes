@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Phenol and alcohol structural comparison</title>
+  <desc id="desc">Four structural formulae labelled A to D: phenol with hydroxyl directly attached to benzene, benzyl alcohol with a CH2OH side chain, ethanol, and tert-butanol.</desc>
+  <rect width="1200" height="390" fill="#ffffff"/>
+  <defs>
+    <style>
+      .card{fill:#fff;stroke:#d7deea;stroke-width:2}
+      .bond{fill:none;stroke:#172033;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .double{fill:none;stroke:#172033;stroke-width:2.5;stroke-linecap:round}
+      .atom{font:600 25px system-ui,sans-serif;fill:#172033}
+      .label{font:700 22px system-ui,sans-serif;fill:#42526b}
+      .tag{font:800 20px system-ui,sans-serif;fill:#fff}
+      .name{font:600 18px system-ui,sans-serif;fill:#607089}
+    </style>
+  </defs>
+  <g transform="translate(28 24)">
+    <rect class="card" x="0" y="0" width="270" height="330" rx="18"/>
+    <rect x="20" y="18" width="42" height="34" rx="9" fill="#3157b7"/>
+    <text class="tag" x="41" y="42" text-anchor="middle">A</text>
+    <g transform="translate(135 170)">
+      <path class="bond" d="M0 -76 L66 -38 L66 38 L0 76 L-66 38 L-66 -38 Z"/>
+      <path class="double" d="M9 -62 L53 -36 M53 28 L9 53 M-53 28 L-53 -26"/>
+      <path class="bond" d="M0 -76 L0 -112"/>
+      <text class="atom" x="0" y="-128" text-anchor="middle">OH</text>
+    </g>
+    <text class="label" x="135" y="294" text-anchor="middle">Phenol</text>
+    <text class="name" x="135" y="320" text-anchor="middle">Ar–OH</text>
+  </g>
+  <g transform="translate(322 24)">
+    <rect class="card" x="0" y="0" width="270" height="330" rx="18"/>
+    <rect x="20" y="18" width="42" height="34" rx="9" fill="#3157b7"/>
+    <text class="tag" x="41" y="42" text-anchor="middle">B</text>
+    <g transform="translate(135 170)">
+      <path class="bond" d="M0 -76 L66 -38 L66 38 L0 76 L-66 38 L-66 -38 Z"/>
+      <path class="double" d="M9 -62 L53 -36 M53 28 L9 53 M-53 28 L-53 -26"/>
+      <path class="bond" d="M0 -76 L0 -112 L0 -126"/>
+      <text class="atom" x="0" y="-144" text-anchor="middle">CH₂OH</text>
+    </g>
+    <text class="label" x="135" y="294" text-anchor="middle">Benzyl alcohol</text>
+    <text class="name" x="135" y="320" text-anchor="middle">Ar–CH₂OH</text>
+  </g>
+  <g transform="translate(616 24)">
+    <rect class="card" x="0" y="0" width="270" height="330" rx="18"/>
+    <rect x="20" y="18" width="42" height="34" rx="9" fill="#3157b7"/>
+    <text class="tag" x="41" y="42" text-anchor="middle">C</text>
+    <g transform="translate(135 172)">
+      <text class="atom" x="-68" y="8" text-anchor="middle">CH₃</text>
+      <path class="bond" d="M-34 0 L-6 0"/>
+      <text class="atom" x="24" y="8" text-anchor="middle">CH₂</text>
+      <path class="bond" d="M51 0 L76 0"/>
+      <text class="atom" x="110" y="8" text-anchor="middle">OH</text>
+    </g>
+    <text class="label" x="135" y="294" text-anchor="middle">Ethanol</text>
+    <text class="name" x="135" y="320" text-anchor="middle">CH₃–CH₂–OH</text>
+  </g>
+  <g transform="translate(910 24)">
+    <rect class="card" x="0" y="0" width="270" height="330" rx="18"/>
+    <rect x="20" y="18" width="42" height="34" rx="9" fill="#3157b7"/>
+    <text class="tag" x="41" y="42" text-anchor="middle">D</text>
+    <g transform="translate(135 169)">
+      <text class="atom" x="0" y="9" text-anchor="middle">C</text>
+      <path class="bond" d="M0 -12 L0 -62"/>
+      <text class="atom" x="0" y="-77" text-anchor="middle">OH</text>
+      <path class="bond" d="M-14 10 L-62 36"/>
+      <text class="atom" x="-87" y="51" text-anchor="middle">CH₃</text>
+      <path class="bond" d="M14 10 L62 36"/>
+      <text class="atom" x="87" y="51" text-anchor="middle">CH₃</text>
+      <path class="bond" d="M0 18 L0 70"/>
+      <text class="atom" x="0" y="99" text-anchor="middle">CH₃</text>
+    </g>
+    <text class="label" x="135" y="294" text-anchor="middle">tert-Butanol</text>
+    <text class="name" x="135" y="320" text-anchor="middle">(CH₃)₃C–OH</text>
+  </g>
+</svg>
