@@ -13,15 +13,15 @@ permissions:
 jobs:
   inspect-elements-part-two:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Install PDF tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes poppler-utils
+          sudo apt-get install --yes poppler-utils python3-pil
       - name: Download the maintainer-specified Elements Part II PDF
         run: |
-          mkdir -p source-output/rendered
+          mkdir -p source-output/rendered source-output/contact-sheets
           curl --fail --location --retry 4 --retry-all-errors \
             'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf' \
             --output source-output/elements-math-part-2.pdf
@@ -29,35 +29,62 @@ jobs:
           file source-output/elements-math-part-2.pdf | tee source-output/file.txt
           pdfinfo source-output/elements-math-part-2.pdf | tee source-output/pdfinfo.txt
           sha256sum source-output/elements-math-part-2.pdf | tee source-output/sha256.txt
-      - name: Extract text and locate Three-Dimensional Geometry
+      - name: Extract text and build visual page index
         run: |
           pdftotext -layout -enc UTF-8 source-output/elements-math-part-2.pdf source-output/elements-math-part-2.txt
+          pdftoppm -jpeg -jpegopt quality=60 -scale-to 420 \
+            source-output/elements-math-part-2.pdf source-output/rendered/page >/dev/null 2>&1
           python3 - <<'PY'
           from pathlib import Path
+          from PIL import Image, ImageDraw, ImageFont
           import re
-          text = Path("source-output/elements-math-part-2.txt").read_text(errors="replace")
+          root = Path("source-output")
+          text = (root / "elements-math-part-2.txt").read_text(errors="replace")
           pages = text.split("\f")
-          patterns = re.compile(r"three[ -]?dimensional|3.?d geometry|exercise\s*13\s*\(", re.I)
-          matches = [i + 1 for i, page in enumerate(pages) if patterns.search(page)]
-          Path("source-output/matching-pages.txt").write_text(
-              "Matched PDF page numbers (1-based): " + ", ".join(map(str, matches)) + "\n"
+          patterns = re.compile(
+              r"three[\s-]?dimensional|3\s*[- ]?d\s+geometry|exercise\s*13|"
+              r"shortest\s+distance|skew\s+lines|direction\s+cosines|"
+              r"direction\s+ratios|equation\s+of\s+(?:a\s+)?line",
+              re.I,
           )
-          if not matches:
-              raise SystemExit("No Three-Dimensional Geometry heading/exercise locator was found in extracted text.")
-          selected = sorted({p for m in matches for p in range(max(1, m - 2), min(len(pages), m + 2) + 1)})
-          Path("source-output/render-page-list.txt").write_text("\n".join(map(str, selected)) + "\n")
-          print("Pages:", len(pages), "Matched:", matches, "Selected:", selected)
+          matches = [i + 1 for i, page in enumerate(pages) if patterns.search(page)]
+          (root / "matching-pages.txt").write_text(
+              "Text-layer candidate PDF pages (1-based): " + ", ".join(map(str, matches)) +
+              "\nText-layer pages: " + str(len(pages)) + "\n"
+          )
+          selected = sorted({p for m in matches for p in range(max(1, m - 1), min(len(pages), m + 1) + 1)})
+          (root / "candidate-pages.txt").write_text("\n".join(map(str, selected)) + "\n")
+          images = sorted((root / "rendered").glob("page-*.jpg"), key=lambda p: int(re.search(r"page-(\d+)", p.name).group(1)))
+          font = ImageFont.load_default()
+          per_sheet = 20
+          for start in range(0, len(images), per_sheet):
+              batch = images[start:start + per_sheet]
+              cols, cell_w, cell_h, label_h = 4, 240, 300, 24
+              rows = (len(batch) + cols - 1) // cols
+              sheet = Image.new("RGB", (cols * cell_w, rows * (cell_h + label_h)), "white")
+              draw = ImageDraw.Draw(sheet)
+              for j, path in enumerate(batch):
+                  im = Image.open(path).convert("RGB")
+                  im.thumbnail((cell_w - 8, cell_h - 8))
+                  x = (j % cols) * cell_w + (cell_w - im.width) // 2
+                  y = (j // cols) * (cell_h + label_h) + (cell_h - im.height) // 2
+                  sheet.paste(im, (x, y))
+                  page_no = int(re.search(r"page-(\d+)", path.name).group(1))
+                  draw.text(((j % cols) * cell_w + 8, (j // cols) * (cell_h + label_h) + cell_h), f"PDF page {page_no}", fill="black", font=font)
+              sheet.save(root / "contact-sheets" / f"pages-{start + 1:03d}-{start + len(batch):03d}.jpg", quality=88)
+          print(f"Extracted {len(pages)} text pages; text candidates {matches}; rendered {len(images)} pages into {(len(images)+per_sheet-1)//per_sheet} contact sheets.")
           PY
-      - name: Render relevant textbook pages
-        run: |
-          while IFS= read -r page; do
-            pdftoppm -f "$page" -l "$page" -png -r 130 \
-              source-output/elements-math-part-2.pdf "source-output/rendered/page-$page" >/dev/null 2>&1
-          done < source-output/render-page-list.txt
       - name: Upload inspection bundle
         uses: actions/upload-artifact@v4
         with:
           name: elements-math-part-2-source-inspection
-          path: source-output/
+          path: |
+            source-output/elements-math-part-2.pdf
+            source-output/elements-math-part-2.txt
+            source-output/pdfinfo.txt
+            source-output/sha256.txt
+            source-output/matching-pages.txt
+            source-output/candidate-pages.txt
+            source-output/contact-sheets/
           if-no-files-found: error
           retention-days: 2
