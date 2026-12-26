@@ -40,7 +40,7 @@ The Boards Questions page contains 30 direct written-response subquestions from 
 | Source tier | Selected | Exact retained source IDs |
 |---|---:|---|
 | Elements of Mathematics, Part II, Chapter 12, Exercise 12(a), Q1 | 3 | Subparts (i), (iii), and (v). |
-| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 11: Vectors | 22 | MCQ Q6–Q10, Q16–Q17, Q19–Q21, Q23–Q29, Q31–Q32, Q34–Q35 and Q40. |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 11: Vectors | 22 | MCQ Q6–Q10, Q17, Q19–Q21, Q23–Q29, Q31–Q32, Q34–Q36 and Q40. |
 | NCERT Exemplar / other published material | 0 | Not searched further after the exact quota was filled. |
 | Original practice | 0 | Not needed. |
 
