@@ -149,7 +149,7 @@ The CHSE Question Bank is a practice resource, not an annual examination paper. 
 
 ## Human Reproduction General MCQ — content and answer audit
 
-- **25 independently authored original practice MCQs exactly; 0 PYQs; 0 publisher-sample items.** No question is claimed to be copied from the CHSE Zoology Question Bank, an annual CHSE paper or a NEET/AIPMT paper. The five multi-step synthesis items are also independently authored and remain labelled as original synthesis practice in their Quiz blocks.
+**25 questions exactly: 8 official CHSE Zoology Question Bank 2023 Group A MCQs + 15 NCERT Exemplar Class XII Biology Chapter 3 MCQs + 2 original synthesis gap-fillers.** The CHSE items are Group A Q1, Q2, Q4–Q7, Q9 and Q12; the NCERT Exemplar items are Q3–Q10 and Q12–Q18. The two original items integrate FSH/Sertoli-cell support and the oxytocin/prolactin reflexes in parturition and lactation. The CHSE question bank and NCERT Exemplar are practice sources, not annual-paper PYQs.
 - **Authority and scope:** NCERT Class XII Biology, Chapter 2, Human Reproduction (Reprint 2026–27), cross-checked against CHSE Class XII Unit VI, Reproduction. The CHSE scope includes male/female reproductive systems, testis/ovary anatomy, spermatogenesis/oogenesis, menstrual cycle, fertilisation, development to blastocyst, implantation, pregnancy/placenta, parturition and lactation. The questions remain within these chapter topics.
 - **Question-level scope map:**
 
@@ -164,7 +164,9 @@ The CHSE Question Bank is a practice resource, not an annual examination paper. 
 
 - **Scope correction:** synthesis Q26 now tests only the NCERT-level FSH → Sertoli-cell support and LH → Leydig-cell androgen roles. The androgen-binding-protein detail was removed because it is not needed for the stated NCERT/CHSE scope. Q28 now states only that trophoblast-derived hCG supports the corpus luteum; the receptor-level comparison to LH was removed.
 - The five synthesis items (stable IDs 26–30) are interleaved into their relevant topic sections; they are not a separate copied or PYQ block. All 25 selected stable Quiz IDs and their payloads remain intact apart from the two documented scope simplifications.
-- **Validation:** 25 unique Quiz IDs; four options and exactly one keyed answer per item; a worked explanation for every item; one QuizResults; zero disclosure wrappers; 0 PYQ claims.
+- **Validation:** 25 unique Quiz IDs; four options and exactly one keyed answer per item; a worked explanation for every item; one QuizResults; zero disclosure wrappers; 0 annual-paper PYQ claims.
+- **Source-tier exclusions:** CHSE Group A Q3 is not selected because the correct seminal-vesicle source of most semen is absent from the options; Q8 uses a non-mammalian “vitelline membrane” label; Q10 is too imprecise; Q11 duplicates Q5. NCERT Exemplar Q1 and Q2 are excluded because the consulted transcription/key does not produce an unambiguous single-best-answer question; Q11 duplicates the CHSE haploid-secondary-oocyte item. The other lower-tier original candidates were not retained after the two documented synthesis gaps were filled.
+- **Question-source links:** [official CHSE Zoology Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Zoology%20Qn%20Bank.pdf) · [NCERT Exemplar Chapter 3 question locator](https://schools.aglasem.com/ncert-exemplar-class-12-biology-chapter-3/) · [NCERT official Exemplar index](https://www.ncert.nic.in/exemplar-problems.php). The Exemplar page is a secondary online locator for the published NCERT question set, not an exam paper.
 
 ## NEET difficulty-order audit
 
@@ -175,6 +177,6 @@ The 20 selected adapted paper records are ordered by a non-linear difficulty pro
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
 | Board Questions | 30 | 30 CHSE-pattern probable/practice written-response questions; no annual CHSE PYQ claims. |
-| General MCQ | 25 | 25 independently authored original practice MCQs, including five synthesis/application items; five lower-ranked items removed. |
+| General MCQ | 25 | 8 official CHSE Zoology Question Bank MCQs + 15 NCERT Exemplar MCQs + 2 original synthesis gap-fillers. |
 | NEET | 20 | 20 selected third-party NEET/AIPMT paper-record adaptations; ten lower-ranked older/overlapping records excluded. |
 
