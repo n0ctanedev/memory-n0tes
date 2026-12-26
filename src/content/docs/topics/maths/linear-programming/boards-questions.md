@@ -8,6 +8,8 @@ sidebar:
 
 # Linear Programming — Boards Questions
 
+## Quick navigation
+
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
 **30 questions exactly · 17 Elements of Mathematics textbook questions + 8 official CHSE Question Bank questions + 5 Government of Odisha workbook questions.**
