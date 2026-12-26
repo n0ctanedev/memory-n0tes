@@ -80,7 +80,7 @@ The stated ₹300 is the target to be exceeded by the resulting weekly profit; i
 
 ### 3 - Find the feasible region between two parallel boundaries
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q2 · suggested 2-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q2 (PDF p.19) · suggested 2-mark depth**
 
 Find the feasible region for
 
@@ -112,7 +112,7 @@ The region lies in the first quadrant between the parallel lines $y=x/2$ and $y=
 
 ### 4 - Find the feasible region under three restrictions
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q7 · suggested 2-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q7 (PDF p.20) · suggested 2-mark depth**
 
 Find the feasible region satisfying
 
@@ -136,7 +136,7 @@ The region is non-empty and bounded.
 
 ### 5 - State the general form and components of an LPP
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group C, Q9 · suggested 2-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q9 (PDF p.20) · suggested 2-mark depth**
 
 Write the general form of a linear programming problem and name its components.
 
@@ -318,7 +318,7 @@ $
 
 ### 6 - Formulate the two-food minimum-cost vitamin diet
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q5 · suggested 3-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q5 (PDF p.19) · suggested 3-mark depth**
 
 A diet must contain at least 4,000 units of vitamins, 50 units of minerals and 1,400 calories. Foods A and B cost ₹4 and ₹3 per unit. One unit of A supplies 200 vitamin units, 1 mineral unit and 40 calories; one unit of B supplies 100 vitamin units, 2 mineral units and 40 calories. Formulate the minimum-cost LPP.
 
@@ -762,7 +762,7 @@ $
 
 ### 12 - Solve the one-resource official CHSE maximization problem
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q1 · suggested 5-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q1 (PDF p.19) · suggested 5-mark depth**
 
 Maximize $Z=20x+30y$ subject to
 
@@ -788,7 +788,7 @@ $
 
 ### 13 - Check feasibility and solve the official three-constraint model
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q4 · suggested 5-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q4 (PDF p.19) · suggested 5-mark depth**
 
 Consider the LPP
 
@@ -831,49 +831,9 @@ $
 \boxed{(2,3)\text{ is feasible; }(-3,4)\text{ is infeasible.}}
 $
 
-### 14 - Formulate the official CHSE vitamin-diet cost problem
+### 14 - Solve the official CHSE minimum-cost problem
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q5 · suggested 5-mark depth**
-
-A diet must contain at least 4,000 vitamin units, 50 mineral units and 1,400 calories. Foods A and B cost ₹4 and ₹3 per unit. One unit of A supplies 200 vitamin units, 1 mineral unit and 40 calories; one unit of B supplies 100 vitamin units, 2 mineral units and 40 calories. Formulate the minimum-cost LPP.
-
-**Solution**
-
-Let $x$ and $y$ be the quantities of foods A and B.
-
-The vitamin requirement gives
-
-$
-200x+100y\ge4000\Rightarrow2x+y\ge40.
-$
-
-The mineral requirement gives
-
-$
-x+2y\ge50.
-$
-
-The calorie requirement gives
-
-$
-40x+40y\ge1400\Rightarrow x+y\ge35.
-$
-
-The cost is $Z=4x+3y$. Therefore,
-
-$
-\boxed{\begin{aligned}
-\text{Minimize }&Z=4x+3y\\
-\text{subject to }&2x+y\ge40,\\
-&x+2y\ge50,\\
-&x+y\ge35,\\
-&x,y\ge0.
-\end{aligned}}
-$
-
-### 15 - Solve the official CHSE minimum-cost problem
-
-**Official CHSE Odisha Question Bank · Linear Programming, Group B, Q6 · suggested 5-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q6 (PDF p.19) · suggested 5-mark depth**
 
 Minimize $Z=4x+3y$ subject to
 
@@ -896,9 +856,9 @@ $
 \boxed{Z_{\min}=6\text{ at }(0,2)}
 $
 
-### 16 - Solve the official CHSE multiple-optimum problem
+### 14 - Solve the official CHSE multiple-optimum problem
 
-**Official CHSE Odisha Question Bank · Linear Programming, Group C, Q3 · suggested 5-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Q3 (PDF p.26) · suggested 5-mark depth**
 
 Maximize $Z=14x-4y$ subject to
 
@@ -932,7 +892,7 @@ $
 \left(\frac{19}{5},\frac45\right)\text{ and }(5,5)}
 $
 
-### 17 - Formulate and solve the furniture dealer's profit problem
+### 14 - Formulate and solve the furniture dealer's profit problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q1 · suggested 5-mark depth**
 
@@ -973,7 +933,7 @@ $
 
 The dealer should buy 10 tables and 50 chairs.
 
-### 18 - Formulate and solve the two-cake production problem
+### 14 - Formulate and solve the two-cake production problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q2 · suggested 5-mark depth**
 
@@ -1016,7 +976,7 @@ $
 
 The maximum production is 20 cakes of the first kind and 10 of the second kind.
 
-### 19 - Solve the Government workbook two-constraint maximization problem
+### 14 - Solve the Government workbook two-constraint maximization problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q3 · suggested 5-mark depth**
 
@@ -1052,7 +1012,7 @@ $
 \boxed{Z_{\max}=392\text{ at }(x,y)=(8,12)}
 $
 
-### 20 - Solve the Government workbook three-constraint minimization problem
+### 14 - Solve the Government workbook three-constraint minimization problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q4 · suggested 5-mark depth**
 
