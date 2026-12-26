@@ -26,35 +26,37 @@ tags:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
-import { Callout } from '@n0ctanedev/starlight-n0ct/components/Callout.astro';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
 # Alcohols, Phenols and Ethers
 
-<Tabs syncKey="chem-ape-revision">
-  <TabItem label="Quick Revision">
-
-  </TabItem>
-  <TabItem label="Chapter One-Shot">
-
-    <div class="revision-video-embed" style="width:100%;aspect-ratio:16 / 9;">
-      <iframe src="https://www.youtube-nocookie.com/embed/7yCbbjWrE6A" title="Alcohols, Phenols and Ethers — complete chapter one-shot by Tapur Ma'am, Next Toppers - 12th Science" width="100%" height="100%" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-    <small>Tapur Ma'am · Next Toppers - 12th Science · Hindi · Complete chapter one-shot · Published 28 September 2025.</small>
-
-  </TabItem>
-  <TabItem label="Focused Revision">
-
-    <div class="revision-video-embed" style="width:100%;aspect-ratio:16 / 9;">
-      <iframe src="https://www.youtube-nocookie.com/embed/5UsGrHc-TH4" title="Named reactions — Alcohols, Phenols and Ethers by Tapur Ma'am, Next Toppers - 12th Science" width="100%" height="100%" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-    <small>Tapur Ma'am · Next Toppers - 12th Science · Hindi · Focused named-reaction recall · Published 13 January 2026. This is a focused supplement, not a substitute for the full chapter lesson.</small>
-
-  </TabItem>
-</Tabs>
+<div class="revision-video-tabs">
+  <Tabs syncKey="chem-ape-revision">
+    <TabItem label="Quick Revision"></TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe
+          class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/7yCbbjWrE6A"
+          title="Alcohols, Phenols and Ethers — complete chapter one-shot by Tapur Ma'am, Next Toppers - 12th Science"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Tapur Ma'am · Published: 28 September 2025</small>
+    </TabItem>
+  </Tabs>
+</div>
 
 <Callout tone="note" title="Syllabus checkpoint">
   **CHSE Odisha Unit VII · 6 marks · 10 teaching periods.** Detailed alcohol preparation and physical/chemical properties are prescribed for **primary alcohols**; identification of primary, secondary and tertiary alcohols and the dehydration mechanism are also included. Phenols cover preparation, physical/chemical properties, acidity and electrophilic substitution. Ethers cover nomenclature, preparation, physical/chemical properties and uses. The scope map is based on the CHSE 2023–24 syllabus document and the official CHSE Chemistry Question Bank; confirm any later Board revision before treating the allocation as current for a future exam year.
 </Callout>
+
+**Focused recall:** [Named-reactions revision by Tapur Ma'am (Next Toppers, Hindi; published 13 January 2026)](https://www.youtube.com/watch?v=5UsGrHc-TH4). This is a focused supplement, not a replacement for the complete chapter lesson.
+
 
 ## 1. Functional groups and classification
 
