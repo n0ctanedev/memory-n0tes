@@ -20,7 +20,9 @@ tags:
 
 The source sequence follows the Mathematics rule: Elements of Mathematics, then the official CHSE Question Bank, then the Government of Odisha CHSE Workbook. No original filler questions are used. Question numbers below point to the source's own exercise/group and subpart. The workbook's objective and fill-in items are restated as written responses, with their original mathematical task unchanged.
 
-**Quick navigation:** [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks) · [Source ledger](/topics/maths/3d-geometry/resources/)
+## Quick navigation
+
+[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks) · [Source ledger](/topics/maths/3d-geometry/resources/)
 
 ## 2 Marks
 
