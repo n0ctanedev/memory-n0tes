@@ -58,14 +58,14 @@ Let
 $f(x)=\dfrac{x^3}{3}-x^2+\dfrac{5x}{9}+\dfrac{17}{36}$ on $[0,1]$.
 Inside the unit square, define the green region $G$ by $y>f(x)$ and the red region $R$ by $y<f(x)$. For $h\in[1/4,2/3]$, draw the horizontal line $L_h:y=h$. Which statements are true?
 
-- [ ] (A) The area of the part of $G$ above $L_h$ equals the area of the part of $G$ below $L_h$.
-- [x] (B) The area of the part of $R$ above $L_h$ equals the area of the part of $R$ below $L_h$.
-- [x] (C) The area of the part of $G$ above $L_h$ equals the area of the part of $R$ below $L_h$.
-- [x] (D) The area of the part of $R$ above $L_h$ equals the area of the part of $G$ below $L_h$.
+- [ ] (A) There exists an $h\in[1/4,2/3]$ for which the green area above $L_h$ equals the green area below $L_h$.
+- [x] (B) There exists an $h\in[1/4,2/3]$ for which the red area above $L_h$ equals the red area below $L_h$.
+- [x] (C) There exists an $h\in[1/4,2/3]$ for which the green area above $L_h$ equals the red area below $L_h$.
+- [x] (D) There exists an $h\in[1/4,2/3]$ for which the red area above $L_h$ equals the green area below $L_h$.
 
 ---
 
-The symmetry relations follow by integrating the cubic boundary and its complementary regions across the square for the stated interval of $h$. The correct set is B, C and D.
+The mean area under the graph is $\int_0^1 f(x)\,dx=1/2$. For $h=1/4$, the graph lies entirely above the line, so the red area is split into equal halves; this proves B. At $h=1/2$, the square is split into equal upper and lower halves, and the total red and green areas are each $1/2$, giving C and D. The green region is not bisected by any allowed $h$ (its upper-minus-lower area remains positive throughout $[1/4,2/3]$), so A is false.
 
 [Official question paper](https://jeeadv.ac.in/past_qps/2023_1_English.pdf)
 </Quiz>
