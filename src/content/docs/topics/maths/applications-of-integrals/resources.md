@@ -67,7 +67,7 @@ All response types are preserved: the source archive's single-correct items rema
 
 ## JEE Advanced
 
-**20 official-paper questions exactly · 0 third-party-selected records · 0 publisher samples · 0 original practice.**
+**20 source-backed paper questions exactly · 19 official-paper-verified PYQs + 1 disclosed adapted PYQ · 0 third-party-only selections · 0 publisher samples · 0 original practice.**
 
 The prior 20-item all-original set was removed. The replacement bank selects the complete **20-question** chapter index from the [Aktira Area under Curves JEE Advanced archive](https://jee.aktira.app/advanced/questions/maths/area-under-curves), then uses the corresponding original papers in the [official JEE Advanced archive](https://jeeadv.ac.in/archive.html) as the source of record. Each quiz links directly to its official paper PDF. Aktira was used as a chapter-discovery index, not as the source text for the selected questions. Original practice and lower tiers were not added after the official-paper quota was met.
 
