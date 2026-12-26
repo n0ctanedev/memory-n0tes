@@ -1,6 +1,6 @@
 ---
 title: "Three-Dimensional Geometry — Boards Questions"
-description: "Thirty worked Class XII CHSE line-geometry questions, separated by suggested answer depth."
+description: "Thirty fully worked, source-traced CHSE line-geometry questions from Elements, the official CHSE question bank and the Odisha government workbook."
 topic: maths
 sidebar:
   label: "Boards Questions"
@@ -16,518 +16,543 @@ tags:
 
 # Three-Dimensional Geometry — Boards Questions
 
-**30 distinct written-response questions exactly · fully worked answers · no native Quiz blocks**
+**30 distinct written-response questions exactly · fully worked answers · 10 each at suggested 2-, 3- and 5-mark depth**
 
-**Quick navigation:** [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
+The source sequence follows the Mathematics rule: Elements of Mathematics first, then the official CHSE Question Bank, then the Government of Odisha CHSE Workbook. No original filler questions are used. Question numbers below point to the source's own exercise/group and subpart. The workbook's objective and fill-in items are restated as written responses, with their original mathematical task unchanged.
 
-The Board page stays within the CHSE line-geometry scope. The plane-only section in the Elements textbook is excluded. A mark label below indicates a **suggested answer depth**, not an official Council allocation, unless a specific annual paper and marks are cited. No annual CHSE paper question is claimed in this bank.
+[Source ledger and full links](/topics/maths/3d-geometry/resources/)
 
 ## 2 Marks
 
-### 1 - Direction ratios of a joining line
+### 1 - Test collinearity using direction ratios
 
-**Elements · Exercise 13(a), direction-ratio exercise; restated.**
-
-Find one set of direction ratios of the line joining $A(2,-1,3)$ and $B(5,3,-1)$.
-
-**Answer.**
-
-A direction vector is $\overrightarrow{AB}=B-A$:
-
-$\overrightarrow{AB}=(5-2,3-(-1),-1-3)=(3,4,-4)$.
-
-Therefore one set of DRs is $\boxed{(3,4,-4)}$. Any non-zero common multiple is also valid.
-
-### 2 - Verify direction cosines
-
-**Elements · Exercise 13(a), direction-cosine identity; restated.**
-
-Verify that $(2/3,-1/3,2/3)$ can be the direction cosines of a line.
-
-**Answer.**
-
-The necessary identity is
-
-$l^2+m^2+n^2=1$.
-
-Here,
-
-$\left(\frac23\right)^2+\left(-\frac13\right)^2+\left(\frac23\right)^2=\frac49+\frac19+\frac49=1$.
-
-Hence the given triple satisfies the direction-cosine condition.
-
-### 3 - Direction cosines from direction ratios
-
-**Practice · suggested 2 marks.**
-
-Find the direction cosines of a line whose direction ratios are $3,-4,12$.
-
-**Answer.**
-
-$D=\sqrt{3^2+(-4)^2+12^2}=\sqrt{169}=13$.
-
-Therefore $\boxed{(l,m,n)=(3/13,-4/13,12/13)}$.
-
-### 4 - Equal inclination to the axes
-
-**Elements · Exercise 13(a), Q1(a); objective source restated as a short response.**
-
-A line is equally inclined to the three positive coordinate axes. Find its direction cosines.
-
-**Answer.**
-
-Equal inclination gives $l=m=n$. Using $l^2+m^2+n^2=1$:
-
-$3l^2=1\Rightarrow l=1/\sqrt3$ for the positive-octant direction.
-
-Thus $\boxed{l=m=n=1/\sqrt3}$.
-
-### 5 - Distance between two points
-
-**Practice · suggested 2 marks.**
-
-Find the distance between $P(1,2,-1)$ and $Q(4,-2,3)$.
-
-**Answer.**
-
-$PQ=\sqrt{(4-1)^2+(-2-2)^2+(3+1)^2}$
-
-$=\sqrt{9+16+16}=\boxed{\sqrt{41}}$.
-
-### 6 - Projection on the z-axis
-
-**Elements · Exercise 13(a), Q1(b); restated.**
-
-Find the length of the projection of the segment joining $(1,3,-1)$ and $(3,2,4)$ on the positive $z$-axis.
-
-**Answer.**
-
-The displacement vector is $(2,-1,5)$. The unit vector along positive $z$ is $\hat k=(0,0,1)$.
-
-The signed scalar projection is $(2,-1,5)\cdot(0,0,1)=5$. Its length is $\boxed5$.
-
-### 7 - Angle between two line directions
-
-**Practice · suggested 2 marks.**
-
-Determine whether directions $(1,2,-1)$ and $(2,-1,0)$ are perpendicular.
-
-**Answer.**
-
-Their dot product is $1(2)+2(-1)+(-1)(0)=0$. Since both vectors are non-zero, the lines are perpendicular.
-
-### 8 - Symmetric line form
-
-**Practice · suggested 2 marks.**
-
-Write the symmetric equation of the line through $(2,-1,4)$ with DRs $(3,2,-5)$.
-
-**Answer.**
-
-Substitute the point and DRs into the symmetric form:
-
-$\boxed{\frac{x-2}{3}=\frac{y+1}{2}=\frac{z-4}{-5}}$.
-
-### 9 - Identify a line's direction ratios
-
-**Original practice · Three-dimensional Geometry section, symmetric-equation item; restated with the source line represented in equivalent form.**
-
-The line is the intersection of $x+2y+z-3=0$ and $6x+8y+3z-10=0$. Find a set of direction ratios.
-
-**Answer.**
-
-The plane normals are $\vec n_1=(1,2,1)$ and $\vec n_2=(6,8,3)$.
-
-The intersection direction is their cross product:
-
-$\vec n_1\times\vec n_2=
-\begin{vmatrix}
-\hat i&\hat j&\hat k\\
-1&2&1\\
-6&8&3
-\end{vmatrix}
-=(-2,3,-4)$.
-
-A valid set of DRs is $\boxed{(-2,3,-4)}$.
-
-### 10 - Collinearity of three points
-
-**Original practice · Three-dimensional Geometry section, collinearity item; exact point data retained.**
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q4(c) · restated.**
 
 Show that $P(3,2,-4)$, $Q(5,4,-6)$ and $R(9,8,-10)$ are collinear.
 
 **Answer.**
 
-$\overrightarrow{PQ}=(2,2,-2)$ and $\overrightarrow{PR}=(6,6,-6)=3\overrightarrow{PQ}$.
+$\overrightarrow{PQ}=(5-3,4-2,-6+4)=(2,2,-2)$.
 
-The two displacement vectors are proportional, so the three points lie on one straight line.
+$\overrightarrow{PR}=(9-3,8-2,-10+4)=(6,6,-6)=3\overrightarrow{PQ}$.
+
+The two vectors from $P$ are proportional, so $P,Q,R$ lie on one straight line.
+
+### 2 - Find coordinates on a line
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q4(d) · restated.**
+
+If $C(1,y,z)$ lies on the line joining $A(3,2,-1)$ and $B(-4,6,3)$, find $y$ and $z$.
+
+**Answer.**
+
+A direction vector is $\overrightarrow{AB}=(-7,4,4)$. A general point is
+
+$(x,y,z)=(3,2,-1)+t(-7,4,4)$.
+
+Using $x=1$ gives $3-7t=1$, so $t=2/7$.
+
+Hence $y=2+4(2/7)=22/7$ and $z=-1+4(2/7)=1/7$.
+
+$\boxed{C=(1,22/7,1/7)}$.
+
+### 3 - Find length and direction cosines from projections
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q5(b) · restated.**
+
+The projections of $\overrightarrow{OP}$ on the positive coordinate axes are $6,2,3$. Find its length and direction cosines.
+
+**Answer.**
+
+$\overrightarrow{OP}=6\hat i+2\hat j+3\hat k$.
+
+$|OP|=\sqrt{6^2+2^2+3^2}=\sqrt{49}=7$.
+
+Therefore $\boxed{(l,m,n)=(6/7,2/7,3/7)}$.
+
+### 4 - Find length and direction cosines
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q5(c) · restated.**
+
+The projections of a line segment from the origin on the coordinate axes are $12,4,3$. Find its length and direction cosines.
+
+**Answer.**
+
+The position vector is $(12,4,3)$, with magnitude
+
+$\sqrt{12^2+4^2+3^2}=\sqrt{169}=13$.
+
+Thus $\boxed{(l,m,n)=(12/13,4/13,3/13)}$.
+
+### 5 - Angle between body diagonals of a cube
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q6(c) · restated.**
+
+Find the acute angle between two body diagonals of a cube.
+
+**Answer.**
+
+Take direction vectors $(1,1,1)$ and $(1,1,-1)$. Their dot product is $1$ and both magnitudes are $\sqrt3$.
+
+$\cos\theta=1/3$, hence $\boxed{\theta=\cos^{-1}(1/3)}$.
+
+### 6 - Angle between a face diagonal and a body diagonal
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q6(d) · restated.**
+
+Find the acute angle between a face diagonal and a body diagonal of a cube.
+
+**Answer.**
+
+Use directions $(1,1,0)$ and $(1,1,1)$. Their dot product is $2$ and their magnitudes are $\sqrt2$ and $\sqrt3$.
+
+$\cos\theta=\frac{2}{\sqrt6}=\sqrt{2/3}$.
+
+Therefore $\boxed{\theta=\cos^{-1}\sqrt{2/3}}$.
+
+### 7 - Angle between a body diagonal and an edge
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q6(e) · restated.**
+
+Find the acute angle between a body diagonal and an edge of a cube.
+
+**Answer.**
+
+Take directions $(1,1,1)$ and $(1,0,0)$. Their dot product is $1$ and magnitudes are $\sqrt3$ and $1$.
+
+$\boxed{\cos\theta=1/\sqrt3}$, so $\theta=\cos^{-1}(1/\sqrt3)$.
+
+### 8 - Determine a direction-cosine parameter
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group A (MCQ), Q2 · restated.**
+
+A line has direction cosines $2/7$, $3/7$ and $k/7$. Find all possible values of $k$.
+
+**Answer.**
+
+Apply $l^2+m^2+n^2=1$:
+
+$\frac4{49}+\frac9{49}+\frac{k^2}{49}=1$.
+
+Thus $k^2=36$, giving $\boxed{k=\pm6}$.
+
+### 9 - Direction cosines of a line through the origin
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group A (MCQ), Q13 · restated.**
+
+Find the direction cosines of the line joining $(0,0,0)$ and $(1,2,3)$.
+
+**Answer.**
+
+The direction ratios are $(1,2,3)$ and their magnitude is $\sqrt{1+4+9}=\sqrt{14}$.
+
+Hence $\boxed{(l,m,n)=(1/\sqrt{14},2/\sqrt{14},3/\sqrt{14})}$.
+
+### 10 - Sum of squared sines of direction angles
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group A (MCQ), Q16 · restated.**
+
+If $\alpha,\beta,\gamma$ are the direction angles of a line, find $\sin^2\alpha+\sin^2\beta+\sin^2\gamma$.
+
+**Answer.**
+
+Since $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$,
+
+$\sin^2\alpha+\sin^2\beta+\sin^2\gamma=3-1=\boxed2$.
 
 ## 3 Marks
 
-### 1 - Find a line through two points
+### 1 - Verify a parallelogram in space
 
-**Practice · suggested 3 marks.**
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q3(b) · restated.**
 
-Find the vector and symmetric equations of the line through $A(1,2,3)$ and $B(3,-1,5)$.
-
-**Answer.**
-
-A direction vector is $\overrightarrow{AB}=(2,-3,2)$.
-
-Vector form:
-
-$\boxed{\vec r=(\hat i+2\hat j+3\hat k)+\lambda(2\hat i-3\hat j+2\hat k)}$.
-
-Symmetric form:
-
-$\boxed{\frac{x-1}{2}=\frac{y-2}{-3}=\frac{z-3}{2}}$.
-
-### 2 - Convert direction ratios to direction cosines
-
-**Practice · suggested 3 marks.**
-
-Find all direction-cosine values for a line whose DRs are proportional to $-2,3,6$.
+Show that the points $A(0,1,2)$, $B(2,5,8)$, $C(5,6,6)$ and $D(3,2,0)$ form a parallelogram in the given order.
 
 **Answer.**
 
-The magnitude is $\sqrt{4+9+36}=7$. One orientation gives $(-2/7,3/7,6/7)$. Reversing the direction gives $(2/7,-3/7,-6/7)$.
+The midpoint of diagonal $AC$ is
 
-Hence the two directed triples are $\boxed{\pm(-2/7,3/7,6/7)}$.
+$\left(\frac{0+5}{2},\frac{1+6}{2},\frac{2+6}{2}\right)=(5/2,7/2,4)$.
 
-### 3 - Internal section point
+The midpoint of diagonal $BD$ is
 
-**Practice · suggested 3 marks.**
+$\left(\frac{2+3}{2},\frac{5+2}{2},\frac{8+0}{2}\right)=(5/2,7/2,4)$.
 
-Find the point dividing $A(1,-2,4)$ and $B(7,4,-2)$ internally in the ratio $2:1$.
+The diagonals bisect each other, so $ABCD$ is a parallelogram.
 
-**Answer.**
+### 2 - Find the foot of a perpendicular to a line
 
-For $AP:PB=2:1$, use
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q4(a) · restated.**
 
-$P=\left(\frac{x_A+2x_B}{3},\frac{y_A+2y_B}{3},\frac{z_A+2z_B}{3}\right)$.
-
-Thus $P=(15/3,6/3,0/3)=\boxed{(5,2,0)}$.
-
-### 4 - External section point
-
-**Practice · suggested 3 marks.**
-
-Find the point dividing $A(2,1,-1)$ and $B(5,-2,3)$ externally in the ratio $2:1$.
+Find the foot of the perpendicular from $P(1,1,1)$ to the line joining $A(1,4,6)$ and $B(5,4,4)$.
 
 **Answer.**
 
-$P=\left(\frac{2x_B-x_A}{2-1},\frac{2y_B-y_A}{2-1},\frac{2z_B-z_A}{2-1}\right)$.
+A direction vector is $\vec d=B-A=(4,0,-2)$. Write the foot as $H=A+t\vec d$.
 
-Hence $P=(10-2,-4-1,6+1)=\boxed{(8,-5,7)}$.
+Perpendicularity requires $(P-H)\cdot\vec d=0$, hence
 
-### 5 - Angle between two lines
+$t=\frac{(P-A)\cdot\vec d}{|\vec d|^2}
+=\frac{(0,-3,-5)\cdot(4,0,-2)}{20}
+=\frac{10}{20}=\frac12$.
 
-**Practice · suggested 3 marks.**
+So $H=(1,4,6)+\frac12(4,0,-2)=\boxed{(3,4,5)}$.
 
-Find the acute angle between lines with DRs $(1,2,2)$ and $(2,1,-2)$.
+### 3 - Find scalar and vector projections
 
-**Answer.**
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q5(a) · restated.**
 
-Their dot product is $2+2-4=0$. Both magnitudes are $3$.
-
-$\cos\theta=0$, so $\boxed{\theta=90^\circ}$.
-
-### 6 - Perpendicular foot on a line
-
-**Original practice · Three-dimensional Geometry section, foot-of-perpendicular item; exact point data retained.**
-
-Find the foot of the perpendicular from $A(1,3,4)$ to the line through $B(3,0,-1)$ and $C(0,1,-2)$.
-
-**Answer.**
-
-Let $H=B+t(C-B)=(3-3t,t,-1-t)$. Then $\overrightarrow{BH}=t(-3,1,-1)$.
-
-Perpendicularity gives $(A-H)\cdot(C-B)=0$, or equivalently
-
-$(A-B-t(C-B))\cdot(C-B)=0$.
-
-$A-B=(-2,3,5)$ and $C-B=(-3,1,-1)$.
-
-$(-2,3,5)\cdot(-3,1,-1)-11t=0$.
-
-$6+3-5-11t=0\Rightarrow t=4/11$.
-
-Therefore $\boxed{H=(21/11,4/11,-15/11)}$.
-
-### 7 - Scalar projection of one segment on another
-
-**Original practice · Three-dimensional Geometry section, projection item; point data retained.**
-
-For $A(6,3,2)$, $B(3,5,7)$, $C(2,3,-1)$ and $D(3,5,-3)$, find the scalar projection of $\overrightarrow{AB}$ on $\overrightarrow{CD}$.
+For $A(6,3,2)$, $B(3,5,7)$, $C(2,3,-1)$ and $D(3,5,-3)$, find the scalar and vector projection of $\overrightarrow{AB}$ on $\overrightarrow{CD}$.
 
 **Answer.**
 
 $\overrightarrow{AB}=(-3,2,5)$ and $\overrightarrow{CD}=(1,2,-2)$.
 
-Their dot product is $-3+4-10=-9$, while $|CD|=\sqrt{1+4+4}=3$.
+Their dot product is $-3+4-10=-9$ and $|CD|=3$.
 
-The scalar projection is $\dfrac{\overrightarrow{AB}\cdot\overrightarrow{CD}}{|CD|}=-9/3=\boxed{-3}$.
+Scalar projection:
 
-### 8 - Intersection point of two lines
+$\boxed{\operatorname{comp}_{CD}(AB)=-3}$.
 
-**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q9; restated.**
+Vector projection:
 
-Verify that the line through $(1,2,3)$ and $(2,1,-1)$ meets the line through $(-1,3,1)$ and $(3,1,5)$.
+$\operatorname{proj}_{CD}(AB)
+=\frac{\overrightarrow{AB}\cdot\overrightarrow{CD}}{|CD|^2}\overrightarrow{CD}
+=-\overrightarrow{CD}
+=\boxed{(-1,-2,2)}$.
 
-**Answer.**
+### 4 - Find all angles of a triangle in space
 
-First line: $(1,2,3)+t(1,-1,-4)$.
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q6(a) · restated.**
 
-Second line: $(-1,3,1)+s(4,-2,4)$.
-
-Equating coordinates gives
-
-$1+t=-1+4s$, $2-t=3-2s$ and $3-4t=1+4s$.
-
-The first two equations give $t=0,s=1/2$; these also satisfy the third equation.
-
-The common point is $\boxed{(1,2,3)}$.
-
-### 9 - Find the angle from direction cosines
-
-**Elements · Exercise 13(a), direction-cosine relation; restated.**
-
-A line is perpendicular to the $z$-axis and makes an angle $60^\circ$ with the positive $x$-axis. Find its possible angle(s) with the positive $y$-axis.
+Find the three angles of the triangle with vertices $A(1,4,2)$, $B(-2,1,2)$ and $C(2,-3,4)$.
 
 **Answer.**
 
-Since the line is perpendicular to $z$, $n=0$. Since it makes $60^\circ$ with positive $x$, $l=1/2$.
+At $A$, $\overrightarrow{AB}=(-3,-3,0)$ and $\overrightarrow{AC}=(1,-7,2)$.
+Their dot product is $18$ and magnitudes are $3\sqrt2$ and $3\sqrt6$.
+Thus $\cos A=1/\sqrt3$.
 
-Using $l^2+m^2+n^2=1$ gives $m^2=3/4$, so $m=\pm\sqrt3/2$.
+At $B$, $\overrightarrow{BA}=(3,3,0)$ and $\overrightarrow{BC}=(4,-4,2)$.
+Their dot product is $0$, so $B=90^\circ$.
 
-Therefore the directed angle with positive $y$ is $\boxed{30^\circ\text{ or }150^\circ}$. The acute angle between the unoriented line and the $y$-axis is $30^\circ$.
+At $C$, $\overrightarrow{CA}=(-1,7,-2)$ and $\overrightarrow{CB}=(-4,4,-2)$.
+Their dot product is $36$ and magnitudes are $3\sqrt6$ and $6$.
+Thus $\cos C=\sqrt{2/3}$.
 
-### 10 - Determine whether two lines intersect
+Therefore
+$\boxed{A=\cos^{-1}(1/\sqrt3),\quad B=90^\circ,\quad C=\cos^{-1}\sqrt{2/3}}$.
 
-**Practice · suggested 3 marks.**
+### 5 - Find the angle between two lines through two pairs of points
 
-Test whether $L_1:\vec r=(1,0,2)+t(1,1,0)$ and $L_2:\vec r=(2,1,2)+s(0,1,1)$ intersect.
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q6(b) · restated.**
 
-**Answer.**
-
-Equating coordinates gives $1+t=2$, $t=1+s$ and $2=2+s$.
-
-The first equation gives $t=1$; the third gives $s=0$. The second is satisfied.
-
-Hence they intersect at $\boxed{(2,1,2)}$.
-
-## 5 Marks
-
-### 1 - Equation of a line through two points
-
-**Practice · suggested 5 marks.**
-
-Find the vector, parametric and symmetric equations of the line joining $A(2,-1,3)$ and $B(5,3,-1)$. Also find the point on it corresponding to parameter $\lambda=2$ when the line is written from $A$.
+Find the acute angle between the lines joining $(-3,-1,0)$ to $(2,-3,1)$ and $(1,2,3)$ to $(-1,4,-2)$.
 
 **Answer.**
 
-$\overrightarrow{AB}=(3,4,-4)$.
+Direction vectors are $\vec a=(5,-2,1)$ and $\vec b=(-2,2,-5)$.
 
-Vector equation:
+$\vec a\cdot\vec b=-10-4-5=-19$.
 
-$\boxed{\vec r=(2\hat i-\hat j+3\hat k)+\lambda(3\hat i+4\hat j-4\hat k)}$.
+Their magnitudes are $\sqrt{30}$ and $\sqrt{33}$. For the acute angle between unoriented lines,
 
-Parametric form:
+$\boxed{\cos\theta=\frac{19}{\sqrt{990}}}$.
 
-$x=2+3\lambda,\ y=-1+4\lambda,\ z=3-4\lambda$.
+### 6 - Find the angle from direction-cosine relations
 
-Symmetric form:
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q6(f) · restated.**
 
-$\boxed{\frac{x-2}{3}=\frac{y+1}{4}=\frac{z-3}{-4}}$.
-
-At $\lambda=2$, $P=(8,7,-5)$.
-
-### 2 - Prove the direction-cosine identity and compute DCs
-
-**Elements · Exercise 13(a), DC definition; restated.**
-
-For the line joining $(1,2,3)$ and $(4,6,15)$, find its DRs and DCs and verify the identity.
+The direction cosines $(l,m,n)$ of a line satisfy $3l+m+5n=0$ and $6mn-2nl+5lm=0$. Find the acute angle between the two possible line directions.
 
 **Answer.**
 
-The direction vector is $(3,4,12)$, whose magnitude is
+Put $n=1$ for direction ratios. From the first relation, $l=-(m+5)/3$.
 
-$D=\sqrt{9+16+144}=13$.
+Substitute into the second:
 
-So the direction cosines are
+$6m-2l+5lm=0$.
 
-$\boxed{l=3/13,\quad m=4/13,\quad n=12/13}$.
+After simplification, $(m-1)(m+2)=0$.
 
-Verification:
+The two direction-ratio triples are proportional to $(-2,1,1)$ and $(-1,-2,1)$.
 
-$l^2+m^2+n^2=9/169+16/169+144/169=169/169=1$.
+Their dot product is $2-2+1=1$ and both magnitudes are $\sqrt6$.
 
-### 3 - Find the equation of a line from two plane equations
+Thus $\boxed{\cos\theta=1/6}$ and $\theta=\cos^{-1}(1/6)$.
 
-**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q8; restated.**
+### 7 - Prove perpendicularity from direction-cosine relations
+
+**CHSE Odisha Mathematics Question Bank (2023) · Three-dimensional Geometry, Q2 · restated.**
+
+The direction cosines of two lines satisfy $l+2m+3n=0$ and $3lm-4ln+mn=0$. Prove that the two line directions are perpendicular.
+
+**Answer.**
+
+For a direction triple, the first relation gives $l=-2m-3n$. Substitute this into the second:
+
+$3(-2m-3n)m-4(-2m-3n)n+m n=0$,
+
+which simplifies to $-6m^2+12n^2=0$. Hence $m^2=2n^2$.
+
+Taking $n=1$, the two possible ratios are
+
+$\vec d_1=(-3-2\sqrt2,\sqrt2,1)$ and
+$\vec d_2=(-3+2\sqrt2,-\sqrt2,1)$.
+
+Their dot product is $(9-8)-2+1=0$.
+
+Therefore the two line directions are perpendicular.
+
+### 8 - Find the line common to two plane equations
+
+**CHSE Odisha Mathematics Question Bank (2023) · Three-dimensional Geometry, Q8 · restated.**
 
 Find the symmetric equation of the line common to $x-y+z+1=0$ and $x-2y+z+1=0$.
 
 **Answer.**
 
-Subtract the second equation from the first: $y=0$.
+Subtracting the equations gives $y=0$. Substituting in either equation gives $x+z+1=0$.
 
-Substitute into either plane: $x+z+1=0$, hence $z=-1-x$.
+Let $x=t$. Then $(x,y,z)=(t,0,-t-1)$, with direction ratios $(1,0,-1)$ and point $(0,0,-1)$.
 
-Put $x=t$. Then $(x,y,z)=(0,0,-1)+t(1,0,-1)$.
+Therefore
 
-The vector form is $\boxed{\vec r=(0,0,-1)+t(1,0,-1)}$. Since the $y$-direction ratio is zero, the symmetric representation is
+$\boxed{y=0,\qquad \frac{x}{1}=\frac{z+1}{-1}}$.
 
-$\boxed{y=0,\quad \frac{x}{1}=\frac{z+1}{-1}}$.
+### 9 - Verify that two given lines intersect
 
-### 4 - Shortest distance between two skew lines
+**CHSE Odisha Mathematics Question Bank (2023) · Three-dimensional Geometry, Q9 · restated.**
 
-**Practice · suggested 5 marks.**
-
-Find the shortest distance between $\vec r=(1,0,0)+\lambda(1,0,1)$ and $\vec r=(0,2,1)+\mu(0,1,0)$. Verify that the lines are skew.
+Show that the line through $(1,2,3)$ and $(2,1,-1)$ intersects the line through $(-1,3,1)$ and $(3,1,5)$.
 
 **Answer.**
 
-$\vec b_1=(1,0,1)$ and $\vec b_2=(0,1,0)$.
+The first line is $(1,2,3)+t(1,-1,-4)$.
 
-$\vec b_1\times\vec b_2=(-1,0,1)$, of magnitude $\sqrt2$.
+The second is $(-1,3,1)+s(4,-2,4)$.
 
-The displacement between the chosen points is $\vec a_2-\vec a_1=(-1,2,1)$.
+At $t=0$ and $s=1/2$, both lines give $(1,2,3)$.
 
-Its scalar triple product with the direction cross product is $(-1,2,1)\cdot(-1,0,1)=2\ne0$. Thus the lines are non-coplanar and are skew.
+Hence they intersect at $\boxed{(1,2,3)}$.
 
-The shortest distance is
+### 10 - Find a line through a point intersecting two given lines
 
-$d=\dfrac{2}{\sqrt2}=\boxed{\sqrt2}$.
+**CHSE Odisha Mathematics Question Bank (2023) · Three-dimensional Geometry, Q10 · restated.**
 
-### 5 - Shortest distance between two parallel lines
-
-**Practice · suggested 5 marks.**
-
-Find the distance between $L_1:\vec r=(1,0,2)+t(2,-1,2)$ and $L_2:\vec r=(3,2,1)+s(4,-2,4)$.
+Find the line through $P(1,0,-1)$ that intersects both $L_1:x=2y=2z$ and $L_2:3x+4y-1=0=4y+5z-2$.
 
 **Answer.**
 
-The direction vectors are proportional: $(4,-2,4)=2(2,-1,2)$, so the lines are parallel or coincident.
+Parameterise $L_1$ as $A(t)=(2t,t,t)$.
 
-Take $\vec a_2-\vec a_1=(2,2,-1)$ and common direction $\vec b=(2,-1,2)$.
-
-$(\vec a_2-\vec a_1)\times\vec b=(2,2,-1)\times(2,-1,2)=(3,-6,-6)$.
-
-Its magnitude is $\sqrt{9+36+36}=9$, and $|\vec b|=3$.
-
-Therefore $\boxed{d=9/3=3}$.
-
-### 6 - Coplanarity test and intersection
-
-**Practice · suggested 5 marks.**
-
-Determine whether $L_1:(1,0,1)+t(1,1,0)$ and $L_2:(2,1,1)+s(0,1,1)$ are coplanar. If so, find their intersection.
-
-**Answer.**
-
-$\vec b_1\times\vec b_2=(1,-1,1)$ and $\vec a_2-\vec a_1=(1,1,0)$.
-
-Their scalar triple product is $(1,1,0)\cdot(1,-1,1)=0$, so the lines are coplanar. Their directions are not parallel.
-
-Equating coordinates:
-
-$1+t=2$, $t=1+s$, $1=1+s$.
-
-Thus $t=1,s=0$, satisfying all three equations. The lines intersect at $\boxed{(2,1,1)}$.
-
-### 7 - Common perpendicular and shortest distance
-
-**Practice · suggested 5 marks.**
-
-For $L_1:\vec r=(0,0,0)+\lambda(1,1,0)$ and $L_2:\vec r=(0,0,2)+\mu(1,-1,0)$, find the common perpendicular segment and its length.
-
-**Answer.**
-
-Let $P=(\lambda,\lambda,0)$ and $Q=(\mu,-\mu,2)$.
-
-For $PQ$ to be perpendicular to both line directions:
-
-$(Q-P)\cdot(1,1,0)=0$ gives $\mu-\lambda-\mu-\lambda=-2\lambda=0$, so $\lambda=0$.
-
-$(Q-P)\\cdot(1,-1,0)=0$ gives $(\\mu-\\lambda)-(-\\mu-\\lambda)=2\\mu=0$, so $\\mu=0$ and $Q=(0,0,2)$.
-
-Therefore $P=(0,0,0)$ and $Q=(0,0,2)$, and $\overrightarrow{PQ}=(0,0,2)$ is perpendicular to both directions. The common perpendicular segment has length $\boxed2$.
-
-### 8 - Line through a point with prescribed perpendicular direction
-
-**Practice · suggested 5 marks.**
-
-Find the line through $(1,2,-1)$ perpendicular to both $(1,1,0)$ and $(0,1,1)$.
-
-**Answer.**
-
-A vector perpendicular to both is their cross product:
-
-$(1,1,0)\times(0,1,1)=(1,-1,1)$.
-
-Thus the required line is
-
-$\boxed{\vec r=(1,2,-1)+t(1,-1,1)}$,
-
-or
-
-$\boxed{\frac{x-1}{1}=\frac{y-2}{-1}=\frac{z+1}{1}}$.
-
-### 9 - Direction cosines and perpendicular lines
-
-**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q2; restated.**
-
-The direction cosines of two lines are represented by $(l,m,n)$ satisfying
-$l+2m+3n=0$ and $3lm-4ln+mn=0$. Prove that the two possible line directions are perpendicular.
-
-**Answer.**
-
-From the first equation, $l=-2m-3n$. Substitute into the second:
-
-$3(-2m-3n)m-4(-2m-3n)n+mn=0$.
-
-Simplifying gives $-6m^2+12n^2=0$, so $m^2=2n^2$. Since $n\ne0$ for a non-zero direction triple, the two possible ratios are $m=\pm\sqrt2n$.
-
-Taking $n=1$ gives direction vectors proportional to
-
-$\vec d_1=(-3-2\sqrt2,\sqrt2,1)$ and
-$\vec d_2=(-3+2\sqrt2,-\sqrt2,1)$.
-
-Their dot product is
-
-$\vec d_1\cdot\vec d_2=(-3-2\sqrt2)(-3+2\sqrt2)-2+1=(9-8)-2+1=0$.
-
-Therefore the two line directions are perpendicular. 
-
-### 10 - Line through a point intersecting two given lines
-
-**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q10; restated.**
-
-Find the equation of the line through $P(1,0,-1)$ that intersects both
-$L_1:x=2y=2z$ and
-$L_2:3x+4y-1=0=4y+5z-2$.
-
-**Answer.**
-
-Parameterise the first line as
-$A(t)=(t,t/2,t/2)$.
-
-For the second line, put $y=s$. Its two plane equations give
+For $L_2$, put $y=s$. Its two plane equations give
 $B(s)=((1-4s)/3,s,(2-4s)/5)$.
 
-The required line passes through $P$, $A$ and $B$. Hence
-$(A-P)\times(B-P)=\vec0$.
-Equating the independent components and checking the third gives the unique solution
-$t=1/4$, $s=1/7$.
+Since $P,A,B$ lie on one line, $(A-P)\times(B-P)=\vec0$. Solving the component equations gives $t=1/8$ and $s=1/7$.
+
+Thus $A=(1/4,1/8,1/8)$ and $B=(1/7,1/7,2/7)$.
+
+$\overrightarrow{PA}=(-3/4,1/8,9/8)=\frac18(-6,1,9)$.
+
+The required line is
+
+$\boxed{\vec r=(1,0,-1)+\lambda(-6,1,9)}$.
+
+## 5 Marks
+
+### 1 - Find the perpendicular foot from the origin to a line
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q4(b) · restated.**
+
+Find the foot of the perpendicular from the origin to the line joining $A(-9,4,5)$ and $B(11,0,-1)$.
+
+**Answer.**
+
+The line is $H=A+t(B-A)$ with direction $d=(20,-4,-6)$.
+
+At the foot, $H\cdot d=0$:
+
+$(-9,4,5)\cdot(20,-4,-6)+t(20^2+(-4)^2+(-6)^2)=0$.
+
+$-226+452t=0$, so $t=1/2$.
+
+Therefore $H=(-9,4,5)+\frac12(20,-4,-6)=\boxed{(1,2,2)}$.
+
+### 2 - Derive the angles between the body diagonals of a rectangular parallelepiped
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q7 · restated.**
+
+If the edges of a rectangular parallelepiped have lengths $a,b,c$, obtain the cosine of the acute angles between its four body-diagonal lines.
+
+**Answer.**
+
+Represent the four diagonal directions by
+
+$\vec d_1=(a,b,c)$, $\vec d_2=(a,b,-c)$,
+$\vec d_3=(a,-b,c)$ and $\vec d_4=(-a,b,c)$.
+
+Each has magnitude $\sqrt{a^2+b^2+c^2}$.
+
+The pairwise dot products, up to repetition and sign, are
+$a^2+b^2-c^2$, $a^2-b^2+c^2$ and $-a^2+b^2+c^2$.
+
+Hence the possible acute-angle cosines are
+
+$\boxed{
+\frac{|a^2+b^2-c^2|}{a^2+b^2+c^2},\quad
+\frac{|a^2-b^2+c^2|}{a^2+b^2+c^2},\quad
+\frac{|-a^2+b^2+c^2|}{a^2+b^2+c^2}
+}$.
+
+### 3 - Derive direction cosines of a line perpendicular to two perpendicular lines
+
+**Elements of Mathematics · Part II · Chapter 13 · Exercise 13(a), Q8 · restated.**
+
+If $(l_1,m_1,n_1)$ and $(l_2,m_2,n_2)$ are the direction cosines of two mutually perpendicular lines, show that the line perpendicular to both has direction cosines proportional to
+
+$(m_1n_2-n_1m_2, n_1l_2-l_1n_2, l_1m_2-m_1l_2)$.
+
+**Answer.**
+
+Let $\vec u=(l_1,m_1,n_1)$ and $\vec v=(l_2,m_2,n_2)$.
+
+The cross product $\vec u\times\vec v$ is perpendicular to both vectors and equals
+
+$(m_1n_2-n_1m_2,\ n_1l_2-l_1n_2,\ l_1m_2-m_1l_2)$.
+
+Since $\vec u$ and $\vec v$ are unit vectors and mutually perpendicular,
+
+$|\vec u\times\vec v|=|\vec u||\vec v|\sin90^\circ=1$.
+
+Thus the components of the cross product already form a unit direction triple, proving the required direction cosines.
+
+### 4 - Find the symmetric equation of a line from two plane equations
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group A (MCQ), Q10 · restated.**
+
+Find the symmetric equation of the line common to $2x+z-4=0$ and $2y+z=0$.
+
+**Answer.**
+
+Let $z=t$. Then $x=2-t/2$ and $y=-t/2$.
+
+A point on the line is $(2,0,0)$ and a direction vector is proportional to $(-1,-1,2)$.
+
+Therefore
+
+$\boxed{\frac{x-2}{-1}=\frac{y}{-1}=\frac{z}{2}}$.
+
+### 5 - Find a line through a point parallel to a given line
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group A (MCQ), Q17 · restated.**
+
+Find the line through $(4,-6,1)$ parallel to
+$\frac{x-1}{1}=\frac{y+2}{3}=\frac{z-1}{-1}$.
+
+**Answer.**
+
+The given line has direction ratios $(1,3,-1)$. Using the required point gives
+
+$\boxed{\frac{x-4}{1}=\frac{y+6}{3}=\frac{z-1}{-1}}$.
+
+### 6 - Find direction cosines from two points
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group B (Fill in the blanks), Q7 · restated.**
+
+Find the direction cosines of the line through $(1,-1,1)$ and $(2,-5,-3)$.
+
+**Answer.**
+
+A direction vector is $(1,-4,-4)$, whose magnitude is $\sqrt{1+16+16}=\sqrt{33}$.
 
 Thus
-$A=(1/4,1/8,1/8)$ and $B=(1/7,1/7,2/7)$.
 
-Now
-$\overrightarrow{PA}=(-3/4,1/8,9/8)=\frac18(-6,1,9)$.
-The required line therefore has direction ratios $(-6,1,9)$ and equation
+$\boxed{(l,m,n)=(1/\sqrt{33},-4/\sqrt{33},-4/\sqrt{33})}$.
 
-$\boxed{\vec r=(1,0,-1)+\lambda(-6,1,9),\quad\lambda\in\mathbb R}$.
+### 7 - Find a vector equation of a line parallel to a given line
 
-Check: at $\lambda=1/8$ it reaches $A$; at $\lambda=1/7$ it reaches $B$.
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group B (Fill in the blanks), Q10 · restated.**
+
+Find the vector equation of the line through $(2,3,5)$ parallel to
+$\frac{x-3}{2}=\frac{y+1}{1}=\frac{z+7}{4}$.
+
+**Answer.**
+
+The direction vector is $(2,1,4)$. The line through $(2,3,5)$ is
+
+$\boxed{\vec r=(2\hat i+3\hat j+5\hat k)+t(2\hat i+\hat j+4\hat k)}$.
+
+### 8 - Find the condition for two lines to be perpendicular
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group B (Fill in the blanks), Q12 · restated.**
+
+The lines $x=ay+b$, $z=cy+d$ and $x=a'y+b'$, $z=c'y+d'$ are perpendicular. Find $aa'+cc'$.
+
+**Answer.**
+
+Taking $y$ as parameter, their direction vectors are $(a,1,c)$ and $(a',1,c')$.
+
+Perpendicularity gives
+
+$aa'+1+cc'=0$.
+
+Therefore $\boxed{aa'+cc'=-1}$.
+
+### 9 - Find the equation of a line through two points
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Group B (Fill in the blanks), Q14 · restated.**
+
+Find the equation of the line through $(2,-1,3)$ and $(4,2,1)$.
+
+**Answer.**
+
+The direction vector is $(4-2,2+1,1-3)=(2,3,-2)$.
+
+The vector equation is
+
+$\boxed{\vec r=(2\hat i-\hat j+3\hat k)+t(2\hat i+3\hat j-2\hat k)}$.
+
+The symmetric equation is
+
+$\boxed{\frac{x-2}{2}=\frac{y+1}{3}=\frac{z-3}{-2}}$.
+
+### 10 - Find shortest distance and the common perpendicular of two lines
+
+**Government of Odisha · Class XII Mathematics CHSE Workbook (2022) · Chapter 12 · Long Type, Q1 · restated.**
+
+Find the shortest distance between
+
+$L_1:\frac{x-1}{2}=\frac{y-2}{3}=\frac{z-3}{4}$
+
+and
+
+$L_2:\frac{x-2}{3}=\frac{y-4}{4}=\frac{z-5}{5}$,
+
+and find the equation of the common perpendicular.
+
+**Answer.**
+
+Take $\vec a_1=(1,2,3)$, $\vec b_1=(2,3,4)$,
+$\vec a_2=(2,4,5)$ and $\vec b_2=(3,4,5)$.
+
+$\vec b_1\times\vec b_2=(-1,2,-1)$ and its magnitude is $\sqrt6$.
+
+The displacement is $\vec a_2-\vec a_1=(1,2,2)$, so
+
+$d=\frac{|(1,2,2)\cdot(-1,2,-1)|}{\sqrt6}
+=\frac{|-1+4-2|}{\sqrt6}
+=\boxed{1/\sqrt6}$.
+
+For the feet $P=\vec a_1+t\vec b_1$ and $Q=\vec a_2+s\vec b_2$, impose
+
+$(Q-P)\cdot\vec b_1=0,\qquad (Q-P)\cdot\vec b_2=0$.
+
+Solving gives $t=1/3$ and $s=-1/6$.
+
+Hence $P=(5/3,3,13/3)$ and $Q=(3/2,10/3,25/6)$.
+The common-perpendicular direction is $Q-P=(-1/6,1/3,-1/6)$, proportional to $(-1,2,-1)$.
+
+Therefore its equation is
+
+$\boxed{\frac{x-5/3}{-1}=\frac{y-3}{2}=\frac{z-13/3}{-1}}$.
