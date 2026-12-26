@@ -83,7 +83,7 @@ The CHSE workbook's 16 chapter-specific MCQs fill the first tier. Nine NCERT Exe
 The workbook's hemispherical-surface item is explicitly described as flux through the *curved surface*, matching its printed answer key. All retained numerical and vector answers were independently recalculated.
 
 Sources:
-- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter 1, Group A MCQ Q1–Q16 and printed answer key.
+- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter 1, Group A MCQ Q1–Q16 and printed answer key.
 - [NCERT Exemplar Class XII Physics · Chapter 1 — Electric Charges and Fields](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep101.pdf) — MCQ I and MCQ II objective questions.
 
 ## JEE Main / JEE Advanced PYQ research and provenance
