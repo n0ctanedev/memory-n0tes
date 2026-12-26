@@ -26,6 +26,22 @@ sidebar:
 
 The Boards Questions bank contains **30 direct Elements of Mathematics Class XII Chapter 6 questions exactly**. The selected items retain their printed exercise locators from the eligible Chapter 6 exercise pool; three lower-ranked candidate subparts from Exercise 6(d) were not selected after the exact quota was reached. These are textbook exercise selections, not annual-paper PYQs.
 
+## General MCQ — exact source-tier audit
+
+**25 distinct published questions exactly · NCERT Exemplar Class XII Mathematics, Chapter 13, objective set · 0 original fillers.**
+
+The NCERT Exemplar objective question pool contains 27 numbered candidates, Q56–Q82. The published page retains 25 distinct, answerable MCQs: Q56–Q61, Q63–Q74 and Q76–Q82. No independently authored question is included.
+
+**Source-only exclusions**
+- **Q62:** a simple formula-definition question with lower value than the retained application/calculation set.
+- **Q75:** a follow-up sub-question using the same shared bag-drawing stem as Q74. A shared stem counts once, so Q74 is retained and Q75 is not counted as a separate question.
+
+All retained items have an independently checked answer and worked explanation. The source is a published practice resource, not an annual CHSE Board or JEE Main PYQ archive. The official CHSE question bank is used for Board written-response provenance only; its short-answer prompts are not converted into MCQs.
+
+- [NCERT Exemplar Class XII Mathematics · Probability, Chapter 13](https://www.ncert.nic.in/exemplar-problems.php) — official NCERT Exemplar index.
+- [Probability Chapter 13 objective-question locator](https://www.shaalaa.com/textbook-solutions/ncert-exemplar-problems-mathematics-class-12_148) — secondary online locator used to inspect the published Q56–Q82 objective set; numbering is retained from the Exemplar.
+- [Official CHSE Mathematics Question Bank](https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf) — used for Board-pattern question coverage, not as the MCQ page's selected source.
+
 ## JEE Main
 
 - [Official NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — Probability under Unit 13 includes event probability, addition and multiplication theorems, Bayes' theorem and probability distribution of a random variable.
@@ -83,6 +99,7 @@ The CBSE/NCERT videos are supplementary resources, not evidence that the lesson 
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
+| General MCQ | 25 | 25 NCERT Exemplar objective questions; Q62 and shared-stem Q75 excluded; zero original fillers. |
 | Board Questions | 30 | 30 retained written-response questions; three lower-ranked appended questions removed. |
 | JEE Main | 20 | 20 third-party paper records selected in source-priority order from the larger archive. |
 | JEE Advanced | 20 | 20 source-recorded paper questions: 10 third-party paper records and 10 year-labelled JEE Advanced records. |
