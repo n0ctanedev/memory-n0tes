@@ -34,16 +34,21 @@ sidebar:
 
 **Syllabus boundary:** the [official JEE Main 2027 Mathematics syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) includes Integral Calculus and applications/areas of bounded regions.
 
-The published bank contains **20 third-party paper records exactly**. The two retained LumiPrep records are JEE Main 2026 · 2 April · Shift 2 · Maths Q24 and 4 April · Shift 2 · Maths Q18. The remaining 18 are selected from MolSynapse's chapterwise [Regions given by inequalities index](https://www.molsynapse.com/maths/jee-main/area-under-curves/regions-given-by-inequalities/), which lists 42 questions in that topic family. Every new question is labelled third-party: the original NTA question booklet was not independently inspected for each record.
+The published bank contains **20 questions exactly**: **2 official-paper-verified PYQs** (JEE Main 2026 · 2 April · Shift 2 · Maths Q24 and 4 April · Shift 2 · Maths Q18), followed by **18 third-party paper records** selected from MolSynapse's chapterwise [Regions given by inequalities index](https://www.molsynapse.com/maths/jee-main/area-under-curves/regions-given-by-inequalities/). The two 2026 stems were visually matched against their original NTA paper PDFs; the remaining 18 are not independently paper-verified in this audit. No lower-tier publisher or original-practice item was needed.
 
 | Source tier | Count | Notes |
 |---|---:|---|
-| Official-paper-verified PYQ | 0 | No original NTA paper/key pair was independently matched in this audit. |
-| Third-party paper record | 20 | Two LumiPrep records and 18 MolSynapse records, each with a direct question locator. |
+| Official-paper-verified PYQ | **2** | NTA 2026 · 2 April · Shift 2 · Maths Q24; 4 April · Shift 2 · Maths Q18. Original question papers visually inspected. |
+| Third-party paper record | **18** | Eighteen selected MolSynapse records with date/session metadata and direct question locators. |
 | Published sample / publisher practice | 0 | Not needed after the paper-record pool filled the quota. |
 | Original practice — not a PYQ | 0 | All 18 original questions in the prior draft were removed. |
 
-**MolSynapse selections**
+**Official paper verification**
+
+- [NTA JEE Main 2026 · 2 April · Shift 2 original question paper](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf) — Maths Section B Q24, matched directly to the first bank item.
+- [NTA JEE Main 2026 · 4 April · Shift 2 original question paper](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409432593766.pdf) — Maths Section A Q18, matched directly to the second bank item.
+
+**MolSynapse selections (18 third-party records)**
 
 - JEE Main 2026: 6 April Shift 1 (record 177); 5 April Shift 1 (175); 28 January Shift 1 (170); 21 January Shift 2 (163).
 - JEE Main 2025: 8 April Shift 2 (161); 7 April Shift 2 (160); 3 April Shift 2 (157); 29 January Shift 1 (153); 28 January Shift 1 (151).
@@ -56,7 +61,7 @@ The 2024 4 April Shift 2 record 134 is a different stem from the retained 2026 L
 All response types are preserved: the source archive's single-correct items remain multiple choice; its numerical-response questions use native exact-response blanks. Each answer has been recalculated independently. Source identity and answer-check status are distinct: third-party archive attribution does not become official-paper verification.
 
 - [MolSynapse — JEE Main Area Under Curves, Regions given by inequalities](https://www.molsynapse.com/maths/jee-main/area-under-curves/regions-given-by-inequalities/) — discovery index for the 18 selected records.
-- [LumiPrep — JEE Main Area Under Curves](https://www.lumineet.com/past-papers/jee-main/topics/area-under-curves) — source index for the two retained 2026 shift records.
+- [LumiPrep — JEE Main Area Under Curves](https://www.lumineet.com/past-papers/jee-main/topics/area-under-curves) — secondary discovery/cross-check index for the two 2026 shifts; it is not the provenance authority for those two now paper-verified entries.
 - [NTA JEE Main official documents](https://jeemain.nta.nic.in/documents/) — primary papers and final keys for any future official-paper verification.
 
 ## JEE Advanced
