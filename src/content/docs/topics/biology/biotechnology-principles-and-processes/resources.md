@@ -33,6 +33,27 @@ No non-PW channel is embedded. The one-shot is an entrance-oriented lesson; keep
 - The diagrams page uses original Mermaid flowcharts and text schematics for sequences and mechanisms. No static external scientific image is embedded; therefore no raster/SVG background or source-licence dependency is introduced.
 - Verify labels and process order against NCERT Chapter 9 before relying on the diagrams in revision.
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly: 19 NCERT Exemplar Class XII Biology Chapter 11 MCQs +6 original syllabus-gap questions · 0 CHSE MCQ conversions.**
+
+| Source tier | Available / selected | Allocation |
+|---|---:|---|
+| Official CHSE Zoology Question Bank 2023 | 0 MCQs in this chapter's listed section | The section contains written-response prompts only; these are not converted into interactive choices. |
+| NCERT Exemplar Class XII Biology · Chapter 11 | **19 / 19** | All 19 published multiple-choice questions, with source stems cleaned only for clarity and independently checked answers. |
+| Original practice | **6 / 6** | Six documented gaps not covered by the 19 Exemplar MCQs. |
+| Total | **25 exactly** | The source sequence stops after six original gap-fillers. |
+
+**NCERT Exemplar items retained:** Chapter 11 MCQs 1–19: yeast fermentation; exonuclease; transduction; ethidium-bromide/UV DNA visualisation; restriction-enzyme terminology; in-vitro recombinant DNA construction; agarose-gel separation; plasmid origin of replication; DNA isolation enzymes; Taq polymerase and PCR; antibiotic-marker selection; heat-shock transformation; DNA ligase; restriction-enzyme source organisms; PCR extension; eukaryotic introns in bacterial expression; bioreactor culture; Kary Mullis; and restriction-enzyme provenance.
+
+**Original gap-fillers:** recombinant-DNA definition; EcoRI recognition site; pBR322 ampR/tetR markers; blue–white screening; elution of a DNA band; and the rop region’s role in plasmid copy-number regulation. These six are explicitly labelled Original practice and are not claimed as PYQs. Concepts already covered by the Exemplar MCQs (ori, selectable markers, PCR denaturation/annealing/extension, charge/size separation, ligase function, etc.) were not repeated as filler questions.
+
+**Why CHSE contributes no MCQ here:** the official CHSE Zoology Question Bank 2023 biotechnology section contains short-answer prompts on vector features, gene cloning, recombinant DNA, plasmids, genetic engineering, PCR and gel electrophoresis, comparison prompts and a long-answer workflow prompt. It does not provide a Group A MCQ section for this chapter. Those prompts remain in the written-response Board bank and are not transformed into multiple-choice items.
+
+- [Official CHSE Odisha Zoology Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/Zoology%20Qn%20Bank.pdf) — confirms the written-response-only chapter section.
+- [NCERT Exemplar Class XII Biology, Chapter 11 — Biotechnology: Principles and Processes](https://schools.aglasem.com/ncert-exemplar-class-12-biology-chapter-11/) — online locator for the 19 published MCQs and answer key.
+- [Official NCERT Exemplar index](https://www.ncert.nic.in/exemplar-problems.php) — publisher/source-series reference.
+
 ## Boards Questions provenance
 
 - **30 written-response questions** in Q01–Q30 format; 2-, 3- and 5-mark styles.
@@ -71,7 +92,7 @@ The question-level paper locators below are reported by the [NEET JEE Master Aca
 ## Validation record
 
 - Scope used: CHSE Biology 2023–24 and NMC/NEET UG 2026 Unit 9; no JEE Biology page is created because JEE has no Biology paper.
-- Question quotas: General MCQ 25; Boards Questions 30; NEET 20.
+- Question quotas: General MCQ **25 exactly (19 NCERT Exemplar +6 original gap-fillers)**; Boards Questions 30; NEET 20.
 - All NEET records are visibly Tier 2 and linked to the chapter-wise archive. No selected record is represented as independently paper/key verified.
 - Diagrams use Mermaid flowcharts; no static image assets are embedded.
 - Repository validation commands npm run check and npm run build should be run after the chapter files and navigation are in place; actual results are reported in the PR.
