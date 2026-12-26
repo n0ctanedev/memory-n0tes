@@ -450,7 +450,7 @@ For $PQ$ to be perpendicular to both line directions:
 
 $(Q-P)\cdot(1,1,0)=0$ gives $\mu-\lambda-\mu-\lambda=-2\lambda=0$, so $\lambda=0$.
 
-$(Q-P)\cdot(1,-1,0)=0$ gives $\mu-\mu=0$, which is satisfied for all $\mu$; choose $\mu=0$ to obtain $Q=(0,0,2)$.
+$(Q-P)\\cdot(1,-1,0)=0$ gives $(\\mu-\\lambda)-(-\\mu-\\lambda)=2\\mu=0$, so $\\mu=0$ and $Q=(0,0,2)$.
 
 Therefore $P=(0,0,0)$ and $Q=(0,0,2)$, and $\overrightarrow{PQ}=(0,0,2)$ is perpendicular to both directions. The common perpendicular segment has length $\boxed2$.
 
