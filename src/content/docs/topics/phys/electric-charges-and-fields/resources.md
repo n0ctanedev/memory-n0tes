@@ -66,6 +66,26 @@ The page uses marks-wise numbering, reset within each section. Practice question
 | JEE Advanced 2020 · Paper 1 · Q18 | Non-uniformly charged disc and enclosed flux ratio; numerical answer 32/5. [Official Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf). |
 | JEE Advanced 2024 · Paper 2 · Q10 | Flux through a cylindrical curved surface; numerical answer 3. Third-party record, not official-paper-verified. [Question record](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point). |
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly · 16 Odisha Government CHSE Workbook MCQs +9 NCERT Exemplar MCQs · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| Odisha Government CHSE Physics Workbook-cum-Question Bank (2022), Chapter 1 | 16 | Group A MCQ Q1–Q16. |
+| NCERT Exemplar Class XII Physics, Chapter 1 | 9 | MCQ I Q1.1, Q1.3–Q1.7; MCQ II Q1.8, Q1.10 and Q1.12. |
+| Original practice | 0 | Not needed. |
+
+The CHSE workbook's 16 chapter-specific MCQs fill the first tier. Nine NCERT Exemplar questions then complete the quota. NCERT MCQ-II items with multiple correct answers are retained as multiple-answer questions.
+
+**NCERT exclusions:** Q1.2 was not used because the source diagram could not be transcribed unambiguously; Q1.9 has overlapping statements that make its answer set unclear; Q1.11 depends on an unstated non-zero dipole-moment assumption; Q1.13 uses ring-charge equilibrium beyond this CHSE chapter's scope.
+
+The workbook's hemispherical-surface item is explicitly described as flux through the *curved surface*, matching its printed answer key. All retained numerical and vector answers were independently recalculated.
+
+Sources:
+- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/2_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter 1, Group A MCQ Q1–Q16 and printed answer key.
+- [NCERT Exemplar Class XII Physics · Chapter 1 — Electric Charges and Fields](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep101.pdf) — MCQ I and MCQ II objective questions.
+
 ## JEE Main / JEE Advanced PYQ research and provenance
 
 - [Accelerate Physics — Electric Charges and Fields JEE Main PYQs](https://acceleratephysics.in/electrostatics-jee-main-physics-pyq/) — chapter-wise locator for 2021–2026 with dates, shifts, question numbers and answer cross-checks. Only the 2026, 2 April, Shift 1, Physics Q36 item is counted as official-paper-verified on this page, with the NTA paper and final key checked. All other dated items are identified as secondary paper records unless independently verified against the original official paper.
