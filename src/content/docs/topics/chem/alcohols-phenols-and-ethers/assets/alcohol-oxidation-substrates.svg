@@ -3,10 +3,10 @@
   <desc id="desc">Three structural formulae labelled A, B and C: butan-1-ol, butan-2-ol and 2-methylbutan-2-ol.</desc>
   <defs>
     <style>
-      .card{fill:#fff;stroke:#d7deea;stroke-width:2}
-      .bond{fill:none;stroke:#172033;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
-      .atom{font:600 25px system-ui,sans-serif;fill:#172033}
-      .small{font:600 19px system-ui,sans-serif;fill:#53627a}
+      .card{fill:var(--n0ct-surface);stroke:var(--n0ct-border);stroke-width:2}
+      .bond{fill:none;stroke:var(--n0ct-text-primary);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .atom{font:600 25px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
+      .small{font:600 19px system-ui,sans-serif;fill:var(--n0ct-text-muted)}
       .tag{font:800 20px system-ui,sans-serif;fill:var(--n0ct-text-primary)}
     </style>
   </defs>
