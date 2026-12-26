@@ -46,7 +46,7 @@ Chapter 3, “Linear Programming”, begins at PDF page 74 (printed page 66). Ex
 
 - [Official CHSE Mathematics Question Bank (PDF)](https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf)
 
-Eight distinct LPP items are retained: the two-variable feasible-region questions in the LPP section (Q2 and Q7), the feasibility-check and objective formulation questions (Q4, Q5, Q6), the maximum/minimum models (Q1 and the multiple-optimum Q3), and the general-form question (Q9). The individual question source labels in Boards Questions identify the group and PDF page.
+Eight distinct LPP items are retained: the two-variable feasible-region questions in the LPP section (Q2 and Q7), the feasibility-check and objective formulation questions (Q4, Q5, Q6), the maximum/minimum models (Q1 and Group C Q2), and the general-form question (Q9). The individual question source labels in Boards Questions identify the group and PDF page. Group C Q3 is not retained because it duplicates Elements Exercise 3(b), Q8 exactly; LPP Q8 is not retained because it duplicates Elements Exercise 3(a), Q6.
 
 These are official CHSE Question Bank items, **not** annual CHSE Board-paper PYQs. No annual Board paper containing an LPP item was independently matched during this audit, so no year, paper code, examination mark allocation or PYQ label is claimed.
 
@@ -72,7 +72,7 @@ The workbook's Group A objective section is also used in the General MCQ bank, s
 
 The LPP one-mark items in the official CHSE Question Bank are short-response or fill-in forms, not choice questions. They are not converted into MCQs. The workbook MCQs are selected only where their source answer and all objective-function calculations check out. NCERT Exemplar fill-in items and source questions requiring an uninspected graph are not changed into choice questions.
 
-**Workbook Q6 and Q8 exclusions:** Q6 is the same LPP as the official CHSE Question Bank Board item retained in Boards Questions, so it is omitted from General MCQ. **Q8 exclusion:** the question gives (Z=5x+3y), (3x+5y\le15), (5x+2y\le10), and non-negative variables. Solving the two active boundaries gives ((x,y)=(20/19,45/19)), hence (Z=235/19) for the version in the workbook's printed answer section; the option list shown on the page does not match its supplied worked value and was not accepted as a keyed MCQ. [The workbook's official PDF](https://scstrti.in/images/phocagallery/books/workbook/xii/xii_sc_math_q.pdf) is the source record.
+**Workbook Q6 and Q8 exclusions:** Q6 duplicates the official CHSE Question Bank's Board problem on the same objective function and constraint, so the official item is retained in Boards Questions and the workbook version is omitted from General MCQ. Q8 is also excluded because its printed answer options do not agree with the stated objective and constraints: it gives $Z=5x+3y$, $3x+5y\le15$, $5x+2y\le10$, and non-negative variables. Solving the two active boundaries gives $(x,y)=(20/19,45/19)$, hence $Z=235/19$; the choices do not include that result. [The workbook's official PDF](https://scstrti.in/images/phocagallery/books/workbook/xii/xii_sc_math_q.pdf) is the source record.
 
 **NCERT Exemplar Q45 exclusion:** the available answer-key transcriptions consulted were inconsistent with the statement's unbounded-region case. It is not used. Exemplar Q28 and Q29 depend on a separate graphical figure; they were not used without reproducing that source figure. Fill-in and written-response exercises are not converted to MCQs.
 
