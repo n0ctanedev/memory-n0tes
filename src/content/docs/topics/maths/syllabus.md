@@ -62,6 +62,8 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Unit 14: trigonometric identities and functions; inverse trigonometric functions and their properties.
 - **Entrance extension:** broader trigonometric-function/identity scope beyond the CHSE chapter's stated inverse-trigonometric focus.
 
+**JEE Advanced 2026 (latest published on 26 December 2026):** includes broader three-dimensional line and plane geometry, including plane equations, point-to-plane distance and angles involving planes. These topics are kept in a separate Advanced extension. The official 2027 syllabus page was still marked “Coming soon” at the audit date; recheck before the next exam cycle.
+
 **NEET UG 2026:** Not applicable.
 
 ### M3. Matrices
@@ -184,6 +186,8 @@ Chapter names without links have no overview file in this repository snapshot. L
 **NEET UG 2026:** Not applicable.
 
 ### M11. Three-Dimensional Geometry
+
+[Open 3D Geometry notes, formula sheet and exam-specific question banks](/topics/maths/3d-geometry/)
 
 **CHSE Odisha**
 - Direction cosines and direction ratios of a line joining two points.

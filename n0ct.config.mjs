@@ -101,6 +101,7 @@ const maths = [
   ["integrals","Integrals"],
   ["applications-of-integrals","Applications of the Integrals"],
   ["vector-algebra","Vector Algebra"],
+  ["3d-geometry","Three-Dimensional Geometry"],
   ["linear-programming","Linear Programming"],
   ["probability","Probability"]
 ];

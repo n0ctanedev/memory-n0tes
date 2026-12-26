@@ -1,0 +1,447 @@
+---
+title: "Three-Dimensional Geometry"
+description: "Class XII space coordinates, direction ratios and cosines, equations of lines, skew lines and shortest distance."
+topic: maths
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Three-dimensional geometry"
+  - "3D coordinates"
+  - "Coordinates in space"
+  - "Distance formula in 3D"
+  - "Section formula in 3D"
+  - "Direction ratios"
+  - "Direction cosines"
+  - "Angle between lines"
+  - "Vector equation of a line"
+  - "Cartesian equation of a line"
+  - "Symmetric equation of a line"
+  - "Intersecting lines"
+  - "Parallel lines"
+  - "Skew lines"
+  - "Coplanarity of lines"
+  - "Shortest distance"
+  - "Common perpendicular"
+  - "Plane equation"
+  - "Point-to-plane distance"
+  - "JEE Advanced extension"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import spaceFrameSvg from './assets/space-coordinate-frame.svg?raw';
+import skewDistanceSvg from './assets/skew-lines-shortest-distance.svg?raw';
+
+# Three-Dimensional Geometry
+
+<small>Elements of Mathematics · Class XII · Part II · Chapter 13 · Odisha CHSE</small>
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="maths-3d-geometry-revision">
+    <TabItem label="Quick Revision · Next Toppers">
+      <div class="not-content">
+        <iframe class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/ygupz2DoNHY"
+          title="Three Dimensional Geometry Class 12 Rapid Revision — Next Toppers 12th Science"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Hindi · Published 8 February 2026 · approximately 18 minutes. The video also teaches planes; those are outside CHSE and JEE Main 2027 scope.</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot · Next Toppers">
+      <div class="not-content">
+        <iframe class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/AxcLk3RA3-4"
+          title="Three Dimensional Geometry Class 12 One Shot — Next Toppers 12th Science"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Hindi · Published 16 November 2025. Plane material in the video is an entrance extension only.</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+<Callout tone="note" title="Syllabus boundary — read before revising">
+  **CHSE Odisha and JEE Main 2027:** work with points in space, direction ratios/cosines, line equations, angles between lines, skew lines and shortest distance. **Do not treat plane equations or point-to-plane distance as Board or JEE Main 2027 core.** The plane section is isolated at the end for JEE Advanced, using the latest published 2026 syllabus as a provisional reference; the official 2027 Advanced syllabus was not yet published at the audit date.
+</Callout>
+
+## Study pages
+
+- [Formula Sheet](/topics/maths/3d-geometry/formula-sheet/)
+- [Derivations](/topics/maths/3d-geometry/derivations/)
+- [General MCQ · 25 questions](/topics/maths/3d-geometry/general-mcq/)
+- [Board Questions · 30 worked questions](/topics/maths/3d-geometry/boards-questions/)
+- [JEE Main · 20 questions](/topics/maths/3d-geometry/jee-mains/)
+- [JEE Advanced · 20 questions](/topics/maths/3d-geometry/jee-advanced/)
+- [Research and Resources](/topics/maths/3d-geometry/resources/)
+
+## Chapter map
+
+- [Coordinates and distances](#coordinates-and-distances)
+- [Direction ratios and direction cosines](#direction-ratios-and-direction-cosines)
+- [Angle between two lines](#angle-between-two-lines)
+- [Equations of a straight line](#equations-of-a-straight-line)
+- [Relations between two lines](#relations-between-two-lines)
+- [Shortest distance between skew lines](#shortest-distance-between-skew-lines)
+- [Solved examples](#solved-examples)
+- [JEE Advanced extension — planes](#jee-advanced-extension--planes)
+- [Final checks](#final-checks)
+
+## Syllabus scope
+
+**CHSE Odisha Class XII (M11):** direction ratios and direction cosines of a line joining two points; Cartesian and vector equations of a line; skew lines and shortest distance between two lines; and angle between two lines.
+
+**JEE Main 2027 (Unit 11):** coordinates of points in space; distance and section formula; direction ratios and direction cosines; angle between intersecting lines; equation of a line; skew lines and shortest distance. The official Main syllabus does not include planes in this unit.
+
+**JEE Advanced:** the latest published syllabus at this audit is 2026. It includes the broader 3D line-and-plane treatment. The 2027 syllabus page was still marked “Coming soon” on 26 December 2026.
+
+## Coordinates and distances
+
+A point in three-dimensional Cartesian space is written $P(x,y,z)$. The three coordinates measure signed displacement along mutually perpendicular axes.
+
+<ThemeSvg svg={spaceFrameSvg} label="Three mutually perpendicular coordinate axes with a point P(x,y,z) and its coordinate projections." />
+
+### Distance between two points
+
+For $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$, the displacement components are the coordinate differences. Applying the three-dimensional Pythagorean theorem gives:
+
+{/* reference-formula */}
+$\boxed{AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}}$
+
+**Example.** If $A(1,-2,3)$ and $B(4,2,-1)$, then
+
+$AB=\sqrt{3^2+4^2+(-4)^2}=\sqrt{41}$.
+
+### Section formula
+
+Let $P$ divide $AB$ internally in the ratio $AP:PB=m:n$, where $m,n>0$. The position vector of $P$ is the weighted average of the endpoints, with the opposite segment as each coefficient:
+
+{/* reference-formula */}
+$\boxed{P\left(\frac{nx_1+mx_2}{m+n},\frac{ny_1+my_2}{m+n},\frac{nz_1+mz_2}{m+n}\right)}$
+
+For external division in directed ratio $m:n$:
+
+{/* reference-formula */}
+$\boxed{P\left(\frac{mx_2-nx_1}{m-n},\frac{my_2-ny_1}{m-n},\frac{mz_2-nz_1}{m-n}\right),\quad m\ne n}$
+
+The midpoint is the special internal case $m=n=1$:
+
+$\boxed{M\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2},\frac{z_1+z_2}{2}\right)}$.
+
+**Check:** an internal division point must lie on the segment; an external division point lies on its extension. Substituting the ratio into the formula is safer than memorising the order of coefficients.
+
+## Direction ratios and direction cosines
+
+A non-zero direction vector $\vec d=a\hat i+b\hat j+c\hat k$ gives a direction for a line. Any non-zero scalar multiple describes the same line direction.
+
+### Direction ratios (DRs)
+
+The numbers $a,b,c$ are direction ratios. They are not unique: $(a,b,c)$ and $(ka,kb,kc)$ give the same direction for every $k\ne0$.
+
+If two distinct points $A(x_1,y_1,z_1)$ and $B(x_2,y_2,z_2)$ lie on a line, one set of DRs is:
+
+{/* reference-formula */}
+$\boxed{(a,b,c)=(x_2-x_1,\ y_2-y_1,\ z_2-z_1)}$
+
+### Direction cosines (DCs)
+
+If a directed line makes angles $\alpha,\beta,\gamma$ with the positive $x,y,z$ axes, respectively, its direction cosines are $l=\cos\alpha$, $m=\cos\beta$, $n=\cos\gamma$.
+
+For a direction vector $(a,b,c)$, set $D=\sqrt{a^2+b^2+c^2}$. Then:
+
+{/* reference-formula */}
+$\boxed{l=\frac aD,\qquad m=\frac bD,\qquad n=\frac cD}$
+
+The fundamental identity is:
+
+{/* reference-formula */}
+$\boxed{l^2+m^2+n^2=1}$
+
+A direction is determined by its DCs; the sign matters because the line is directed. Reversing direction changes $(l,m,n)$ to $(-l,-m,-n)$.
+
+**Example.** For DRs $(2,-1,2)$, $D=3$, so the DCs are $(2/3,-1/3,2/3)$.
+
+### Common angle traps
+
+- A line parallel to the $x$-axis has DCs $(\pm1,0,0)$, depending on orientation.
+- A line equally inclined to the three positive axes has $l=m=n=1/\sqrt3$.
+- A line equally inclined to all three coordinate axes in the unoriented sense can have sign variants; do not assume all DCs are positive.
+- If a non-zero direction vector is perpendicular to another, their dot product is zero.
+
+## Angle between two lines
+
+For direction vectors $\vec a=(a_1,a_2,a_3)$ and $\vec b=(b_1,b_2,b_3)$, the cosine of the acute angle between the two *unoriented lines* is:
+
+{/* reference-formula */}
+$\boxed{\cos\theta=\frac{|\vec a\cdot\vec b|}{|\vec a|\,|\vec b|}}$
+
+with $0\le\theta\le\pi/2$. If a directed angle between the direction vectors is required, remove the absolute value and state the angle convention.
+
+For DR triples $(a,b,c)$ and $(p,q,r)$:
+
+$cos\theta=\dfrac{|ap+bq+cr|}{\sqrt{a^2+b^2+c^2}\sqrt{p^2+q^2+r^2}}$.
+
+**Example.** Direction vectors $(1,2,2)$ and $(2,1,-2)$ have dot product $2+2-4=0$ and magnitudes $3,3$. Thus the lines are perpendicular: $\theta=90^\circ$.
+
+## Equations of a straight line
+
+A line is fixed by one point on it and one non-zero direction vector.
+
+### Vector equation
+
+If the line passes through $A$ with position vector $\vec a$ and has direction vector $\vec d\ne\vec0$, every point $P$ on it has:
+
+{/* reference-formula */}
+$\boxed{\vec r=\vec a+\lambda\vec d,\qquad \lambda\in\mathbb R}$
+
+Here $\lambda=0$ gives $A$; changing $\lambda$ moves forward or backward along the line.
+
+### Cartesian parametric equations
+
+For $A(x_1,y_1,z_1)$ and DRs $(a,b,c)$:
+
+{/* reference-formula */}
+$\boxed{x=x_1+a\lambda,\quad y=y_1+b\lambda,\quad z=z_1+c\lambda}$
+
+### Symmetric form
+
+If all of $a,b,c$ are non-zero, eliminating $\lambda$ gives:
+
+{/* reference-formula */}
+$\boxed{\frac{x-x_1}{a}=\frac{y-y_1}{b}=\frac{z-z_1}{c}}$
+
+**Zero DR warning:** if a denominator is zero, do not write a division by zero. For example, if $a=0$, write $x=x_1$ and retain the other two ratios.
+
+### Line through two points
+
+The direction vector is $\overrightarrow{AB}=\vec b-\vec a$. Thus:
+
+$\boxed{\vec r=\vec a+\lambda(\vec b-\vec a)}$.
+
+This is the standard setup when a question gives two points rather than a direction vector.
+
+### Line as intersection of two planes
+
+A line may also be specified as the common intersection of two non-parallel planes:
+
+$\begin{cases}
+a_1x+b_1y+c_1z+d_1=0,\\
+a_2x+b_2y+c_2z+d_2=0.
+\end{cases}$
+
+Its direction vector is parallel to the cross product of the plane normals:
+
+$\vec d=(a_1,b_1,c_1)\times(a_2,b_2,c_2)$.
+
+This representation occurs in Elements exercises and entrance papers. Check that the normals are not parallel, or the intersection may not be a unique line.
+
+## Relations between two lines
+
+Write two lines as
+
+$
+\begin{aligned}
+L_1&:\vec r=\vec a_1+\lambda\vec b_1,\\
+L_2&:\vec r=\vec a_2+\mu\vec b_2.
+\end{aligned}
+$
+
+### Intersecting lines
+
+Solve the three coordinate equations simultaneously. A consistent solution $(\lambda,\mu)$ gives the common point. A single matching coordinate is not enough: all three must agree.
+
+### Parallel lines
+
+Their directions are parallel:
+
+{/* reference-formula */}
+$\boxed{\vec b_1\times\vec b_2=\vec0}$
+
+If they also share a point, they are coincident; otherwise they are distinct parallel lines.
+
+### Skew lines
+
+Two lines are skew if they are neither parallel nor intersecting. They are necessarily non-coplanar.
+
+For non-parallel directions, the coplanarity test is:
+
+{/* reference-formula */}
+$\boxed{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0}$
+
+- Zero scalar triple product: the two lines are coplanar; then test whether they intersect or are parallel.
+- Non-zero scalar triple product: the lines are skew.
+
+**Do not use “they do not intersect” alone to conclude skew:** distinct parallel lines also do not intersect.
+
+## Shortest distance between skew lines
+
+The common perpendicular is perpendicular to both line directions. Its direction is therefore parallel to $\vec b_1\times\vec b_2$.
+
+<ThemeSvg svg={skewDistanceSvg} label="Two non-parallel skew lines and their common perpendicular segment representing the shortest distance." />
+
+For non-parallel lines:
+
+{/* reference-formula */}
+$\boxed{d=\frac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}}$
+
+The numerator is the absolute scalar triple product; the denominator is the area of the parallelogram generated by the direction vectors. The quotient is the perpendicular separation.
+
+### Parallel-line case
+
+The skew-line formula has zero denominator when directions are parallel. Use the point-to-line distance instead:
+
+{/* reference-formula */}
+$\boxed{d=\frac{|(\vec a_2-\vec a_1)\times\vec b|}{|\vec b|}}$
+
+where $\vec b$ is any non-zero common direction vector.
+
+### Finding the actual common perpendicular
+
+If the question asks for its equation or endpoints, not merely its length:
+
+1. Let $P=\vec a_1+\lambda\vec b_1$ and $Q=\vec a_2+\mu\vec b_2$.
+2. The segment $\overrightarrow{PQ}$ must be perpendicular to both directions:
+   $ (Q-P)\cdot\vec b_1=0$ and $(Q-P)\cdot\vec b_2=0$.
+3. Solve the two linear equations for $\lambda$ and $\mu$.
+4. The common perpendicular line is $\vec r=P+t(Q-P)$.
+
+Use the scalar triple product formula when only the length is required. Solving for the feet is unnecessary work unless the feet or common perpendicular itself is requested.
+
+## Solved examples
+
+### 1. DRs and DCs from two points
+
+Find the DRs and DCs of the line joining $A(2,-1,3)$ and $B(5,3,-1)$.
+
+**Solution.**
+
+$\overrightarrow{AB}=(5-2,3+1,-1-3)=(3,4,-4)$.
+
+Its magnitude is $\sqrt{9+16+16}=\sqrt{41}$.
+
+Hence DRs are $(3,4,-4)$ and DCs are
+
+$(3/\sqrt{41},4/\sqrt{41},-4/\sqrt{41})$.
+
+### 2. Symmetric equation
+
+Find the line through $(1,2,-1)$ parallel to $(2,-1,3)$.
+
+**Solution.**
+
+Vector form: $\vec r=(\hat i+2\hat j-\hat k)+\lambda(2\hat i-\hat j+3\hat k)$.
+
+Symmetric form:
+
+$\frac{x-1}{2}=\frac{y-2}{-1}=\frac{z+1}{3}$.
+
+### 3. Coplanarity and skew test
+
+Test the lines $\vec r=(1,0,0)+\lambda(1,1,0)$ and $\vec r=(0,1,1)+\mu(0,1,1)$.
+
+**Solution.**
+
+$\vec b_1\times\vec b_2=(1,1,0)\times(0,1,1)=(1,-1,1)$.
+
+$\vec a_2-\vec a_1=(-1,1,1)$.
+
+The scalar triple product is $(-1,1,1)\cdot(1,-1,1)=-1-1+1=-1\ne0$.
+
+Therefore the lines are **skew**.
+
+### 4. Shortest distance
+
+Find the shortest distance between
+
+$L_1:\vec r=(1,0,0)+\lambda(1,0,1)$ and
+
+$L_2:\vec r=(0,2,1)+\mu(0,1,0)$.
+
+**Solution.**
+
+$\vec b_1\times\vec b_2=(1,0,1)\times(0,1,0)=(-1,0,1)$, with magnitude $\sqrt2$.
+
+$\vec a_2-\vec a_1=(-1,2,1)$.
+
+The numerator is $|(-1,2,1)\cdot(-1,0,1)|=|1+0+1|=2$.
+
+Thus $d=2/\sqrt2=\sqrt2$.
+
+### 5. Angle between lines
+
+Find the acute angle between directions $(1,2,2)$ and $(2,1,-2)$.
+
+**Solution.**
+
+$\vec a\cdot\vec b=1(2)+2(1)+2(-2)=0$.
+
+Hence $\theta=90^\circ$. (The arithmetic in the previous example is the same dot-product check; a zero dot product means perpendicular directions.)
+
+## JEE Advanced extension — planes
+
+<Callout tone="warning" title="Not CHSE / JEE Main 2027 core">
+  This section is an entrance extension based on the **latest published JEE Advanced 2026 syllabus**. It is not a Board requirement and must not be included in the JEE Main 2027 core. Recheck the JEE Advanced syllabus when its 2027 document is published.
+</Callout>
+
+A plane is fixed by a point and a non-zero normal vector. If it passes through $A(\vec a)$ and has normal $\vec n=(A,B,C)$:
+
+{/* reference-formula */}
+$\boxed{\vec n\cdot(\vec r-\vec a)=0}$
+
+The general Cartesian form is $Ax+By+Cz+D=0$.
+
+### Plane through three non-collinear points
+
+For position vectors $\vec a,\vec b,\vec c$, a normal is
+
+$\vec n=(\vec b-\vec a)\times(\vec c-\vec a)$.
+
+Then use the point-normal equation. If the cross product is zero, the three points are collinear and do not determine a unique plane.
+
+### Distance from a point to a plane
+
+For $P(x_1,y_1,z_1)$ and plane $Ax+By+Cz+D=0$:
+
+{/* reference-formula */}
+$\boxed{d=\frac{|Ax_1+By_1+Cz_1+D|}{\sqrt{A^2+B^2+C^2}}}$.
+
+### Angle between a line and a plane
+
+If a line has direction $\vec d$ and the plane has normal $\vec n$, the acute angle $\theta$ between the line and the plane obeys:
+
+{/* reference-formula */}
+$\boxed{\sin\theta=\frac{|\vec d\cdot\vec n|}{|\vec d|\,|\vec n|}}$.
+
+A line parallel to a plane has $\vec d\cdot\vec n=0$; a line perpendicular to a plane has $\vec d$ parallel to $\vec n$.
+
+### Angle between two planes
+
+For normal vectors $\vec n_1,\vec n_2$:
+
+{/* reference-formula */}
+$\boxed{\cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1|\,|\vec n_2|}}$.
+
+### Plane through a point and containing a line
+
+If a plane contains a line of direction $\vec d$ and passes through point $P$, another independent in-plane vector $\vec v$ gives a normal $\vec n=\vec d\times\vec v$. The plane is then $\vec n\cdot(\vec r-\vec p)=0$.
+
+## Final checks
+
+- **DRs:** can be any non-zero common multiple; never normalise unless DCs are asked.
+- **DCs:** divide all three DRs by the same positive magnitude; verify $l^2+m^2+n^2=1$.
+- **Line equation:** identify a point and a non-zero direction; zero DRs need separate fixed-coordinate equations.
+- **Angle between lines:** use the absolute dot product for the acute angle between unoriented lines.
+- **Skew lines:** confirm non-parallel and non-coplanar; non-intersection alone is insufficient.
+- **Shortest distance:** verify the direction cross product is non-zero before using the skew-line formula.
+- **Board scope:** stop before planes. Keep plane results in the labelled Advanced extension only.
+

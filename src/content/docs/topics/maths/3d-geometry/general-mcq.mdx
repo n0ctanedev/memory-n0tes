@@ -1,0 +1,340 @@
+---
+title: "Three-Dimensional Geometry — General MCQ"
+description: "Exactly 25 source-traced objective questions from Elements of Mathematics, the Government of Odisha CHSE workbook and two labelled practice items."
+topic: maths
+sidebar:
+  label: "General MCQ"
+  order: 3
+tags:
+  - "3D geometry MCQ"
+  - "Direction cosine MCQ"
+  - "Direction ratio MCQ"
+  - "Line equation MCQ"
+  - "Shortest distance MCQ"
+  - "Skew lines MCQ"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Three-Dimensional Geometry — General MCQ
+
+**25 distinct native Quiz questions exactly · 9 Elements items + 14 Government of Odisha workbook items + 2 original gap-filling practice items.**
+
+The sequence follows the source tiers. Elements Exercise 13(a) supplies four objective subparts and five true/false statements. The Government of Odisha Class XII Mathematics CHSE Workbook (2022), Chapter 12, supplies six multiple-choice and eight fill-in-the-blank items. No annual CHSE Board paper question is claimed here. The final two questions are explicitly labelled original practice.
+
+[Research, source locators and allocation](/topics/maths/3d-geometry/resources/)
+
+## A · Elements of Mathematics — Chapter 13, Exercise 13(a)
+
+<Quiz id="math-3d-elements-13a-01" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q1(a) · restated**
+
+How many distinct unoriented lines through the origin make equal angles with all three coordinate axes?
+
+- [ ] 1
+- [ ] 2
+- [x] 4
+- [ ] 8
+
+**Explanation:** Equal inclination in magnitude gives $|l|=|m|=|n|$. Since $l^2+m^2+n^2=1$, each magnitude is $1/\sqrt3$. There are eight sign choices for directed vectors, but opposite triples describe the same unoriented line. Thus there are $8/2=4$ lines.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-02" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q1(b) · restated**
+
+Find the length of the projection of the segment from $(1,3,-1)$ to $(3,2,4)$ on the positive $z$-axis.
+
+- [ ] 1
+- [ ] 3
+- [ ] 4
+- [x] 5
+
+**Explanation:** The displacement vector is $(2,-1,5)$. Its scalar projection on the positive $z$-axis unit vector $(0,0,1)$ is $5$.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-03" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q1(c) · restated**
+
+A line is perpendicular to the $z$-axis and makes an acute angle $60^\circ$ with the positive $x$-axis. What is its acute angle with the $y$-axis?
+
+- [x] $30^\circ$
+- [ ] $60^\circ$
+- [ ] $90^\circ$
+- [ ] $120^\circ$
+
+**Explanation:** $n=0$ and $l=\cos60^\circ=1/2$. From $l^2+m^2+n^2=1$, $m^2=3/4$. The acute inclination to the $y$-axis is $30^\circ$.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-04" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q1(d) · restated**
+
+The distance between $(-1,-1,z)$ and $(1,-1,1)$ is $2$. Find $z$.
+
+- [x] 1
+- [ ] $\sqrt2$
+- [ ] 2
+- [ ] 0
+
+**Explanation:** $2^2=(1+1)^2+(z-1)^2$, so $4=4+(z-1)^2$. Therefore $z=1$.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-05" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q2(a) · True / False**
+
+The line through $(1,-1,2)$ and $(-2,-1,2)$ is perpendicular to the $z$-axis.
+
+- [x] True
+- [ ] False
+
+**Explanation:** The direction vector is $(-3,0,0)$. Its dot product with the $z$-axis direction $(0,0,1)$ is zero.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-06" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q2(b) · True / False**
+
+The line through the origin and $(1,2,3)$ has direction cosines $(-1,2,-3)$.
+
+- [ ] True
+- [x] False
+
+**Explanation:** The direction ratios are $(1,2,3)$ and the positive-direction DCs are $(1,2,3)/\sqrt{14}$. The triple $(-1,2,-3)$ is neither the same direction nor a unit triple.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-07" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q2(c) · True / False**
+
+If $l,m,n$ are proportional to the direction cosines of a line, then $l^2+m^2+n^2=1$.
+
+- [ ] True
+- [x] False
+
+**Explanation:** Only the normalised direction cosines themselves satisfy the identity. An arbitrary common multiple changes the sum of squares.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-08" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q2(d) · True / False**
+
+For any three arbitrary angles $\alpha,\beta,\gamma$, the values $\cos\alpha,\cos\beta,\cos\gamma$ can be the direction cosines of a line.
+
+- [ ] True
+- [x] False
+
+**Explanation:** Direction cosines must satisfy $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$. Arbitrary angles need not satisfy this identity.
+</Quiz>
+
+<Quiz id="math-3d-elements-13a-09" autoNumber={true} autoSubmit={true}>
+**Elements · Exercise 13(a), Q2(e) · True / False**
+
+If two lines are each perpendicular to a third line, then their direction ratios are proportional.
+
+- [ ] True
+- [x] False
+
+**Explanation:** Both directions can lie in the plane perpendicular to the third direction and still be different, non-parallel directions. Perpendicularity to the same line does not force them to be parallel.
+</Quiz>
+
+## B · Government of Odisha — Class XII Mathematics CHSE Workbook (2022), Chapter 12
+
+<Quiz id="math-3d-workbook-a-q2" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group A (MCQ), Q2**
+
+The direction cosines of a line are $\left(2/7,3/7,k/7\right)$. Find $k$.
+
+- [ ] $\pm4$
+- [x] $\pm6$
+- [ ] $\pm8$
+- [ ] $\pm10$
+
+**Explanation:** $(2/7)^2+(3/7)^2+(k/7)^2=1$, so $4+9+k^2=49$. Thus $k^2=36$ and $k=\pm6$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-a-q3" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group A (MCQ), Q3**
+
+A line makes angles $90^\circ$ and $60^\circ$ with the positive $x$- and $y$-axes, respectively. What is its acute inclination to the $z$-axis?
+
+- [x] $30^\circ$
+- [ ] $45^\circ$
+- [ ] $60^\circ$
+- [ ] $90^\circ$
+
+**Explanation:** $l=\cos90^\circ=0$ and $m=\cos60^\circ=1/2$. Hence $n^2=1-l^2-m^2=3/4$. The acute inclination is $30^\circ$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-a-q10" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group A (MCQ), Q10**
+
+The symmetric form of the line common to $2x+z-4=0$ and $2y+z=0$ is:
+
+- [x] $\dfrac{x-2}{1}=\dfrac{y}{1}=\dfrac{z}{-2}$
+- [ ] $\dfrac{x-2}{2}=\dfrac{y}{3}=\dfrac{z}{2}$
+- [ ] $\dfrac{x-2}{-3}=\dfrac{y}{2}=\dfrac{z}{5}$
+- [ ] None of these
+
+**Explanation:** Put $z=t$. Then $x=2-t/2$ and $y=-t/2$. A point on the line is $(2,0,0)$ and a direction vector is proportional to $(1,1,-2)$, yielding option A.
+</Quiz>
+
+<Quiz id="math-3d-workbook-a-q13" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group A (MCQ), Q13**
+
+Find the direction cosines of the line passing through $(0,0,0)$ and $(1,2,3)$.
+
+- [ ] $\left(2/\sqrt{14},3/\sqrt{14},1/\sqrt{14}\right)$
+- [ ] $\left(3/\sqrt{14},2/\sqrt{14},1/\sqrt{14}\right)$
+- [x] $\left(1/\sqrt{14},2/\sqrt{14},3/\sqrt{14}\right)$
+- [ ] None of these
+
+**Explanation:** The direction ratios are $(1,2,3)$ and their magnitude is $\sqrt{1+4+9}=\sqrt{14}$. Divide each component by $\sqrt{14}$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-a-q16" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group A (MCQ), Q16**
+
+If $\alpha,\beta,\gamma$ are the angles a directed line makes with the positive coordinate axes, find $\sin^2\alpha+\sin^2\beta+\sin^2\gamma$.
+
+- [ ] 1
+- [x] 2
+- [ ] 3
+- [ ] 4
+
+**Explanation:** Since $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$, the required sum is $3-1=2$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-a-q17" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group A (MCQ), Q17**
+
+The equation of the line passing through $(4,-6,1)$ and parallel to $\dfrac{x-1}{1}=\dfrac{y+2}{3}=\dfrac{z-1}{-1}$ is:
+
+- [ ] $\dfrac{x-4}{2}=\dfrac{y+6}{-1}=\dfrac{z-1}{-1}$
+- [ ] $\dfrac{x-4}{3}=\dfrac{y+6}{-1}=\dfrac{z-1}{2}$
+- [x] $\dfrac{x-4}{1}=\dfrac{y+6}{3}=\dfrac{z-1}{-1}$
+- [ ] None of these
+
+**Explanation:** The given line has direction ratios $(1,3,-1)$. Keep that direction and use the required point $(4,-6,1)$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q2" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q2**
+
+Enter the direction cosines of the positive $z$-axis in the exact tuple format $(l,m,n)$.
+
+Enter: [[(0,0,1)]]
+
+---
+
+**Explanation:** A unit direction vector along the positive $z$-axis is $(0,0,1)$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q3" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q3**
+
+Find the distance of $(4,5,-3)$ from the $y$-axis. Enter the non-negative distance.
+
+Enter: [[5]]
+
+---
+
+**Explanation:** The perpendicular distance to the $y$-axis is $\sqrt{x^2+z^2}=\sqrt{4^2+(-3)^2}=5$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q7" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q7**
+
+Enter the direction cosines of the line through $(1,-1,1)$ and $(2,-5,-3)$ in the exact tuple format $(l,m,n)$.
+
+Enter: [[(1/sqrt(33),-4/sqrt(33),-4/sqrt(33))]]
+
+---
+
+**Explanation:** A direction vector is $(1,-4,-4)$ with magnitude $\sqrt{1+16+16}=\sqrt{33}$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q8" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q8**
+
+Enter the direction cosines of the line $x=y=z$ in the exact tuple format $(l,m,n)$.
+
+Enter: [[(1/sqrt(3),1/sqrt(3),1/sqrt(3))]]
+
+---
+
+**Explanation:** A direction vector is $(1,1,1)$ with magnitude $\sqrt3$. Divide all three components by $\sqrt3$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q10" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q10**
+
+Find the vector equation of the line through $(2,3,5)$ parallel to $\dfrac{x-3}{2}=\dfrac{y+1}{1}=\dfrac{z+7}{4}$. Enter the direction vector in the exact format $(2,3,5)+t(a,b,c)$.
+
+Enter: [[(2,3,5)+t(2,1,4)]]
+
+---
+
+**Explanation:** The given line has direction ratios $(2,1,4)$. Use those with the required point as the position-vector constant.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q12" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q12**
+
+The lines $x=ay+b,\ z=cy+d$ and $x=a'y+b',\ z=c'y+d'$ are perpendicular. Find $aa'+cc'$.
+
+Enter: [[-1]]
+
+---
+
+**Explanation:** Taking $y$ as parameter gives direction vectors $(a,1,c)$ and $(a',1,c')$. Their dot product is $aa'+1+cc'=0$, so $aa'+cc'=-1$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q14" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q14**
+
+Find the symmetric equation of the line through $(2,-1,3)$ and $(4,2,1)$. Enter the equation in the exact format $\dfrac{x-2}{a}=\dfrac{y+1}{b}=\dfrac{z-3}{c}$ by giving the tuple $(a,b,c)$.
+
+Enter: [[(2,3,-2)]]
+
+---
+
+**Explanation:** Subtract the initial point from the terminal point: $(4-2,2-(-1),1-3)=(2,3,-2)$.
+</Quiz>
+
+<Quiz id="math-3d-workbook-b-q15" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Group B (Fill in the blanks), Q15**
+
+Find the acute angle between two body diagonals of a cube. Enter the exact value in the format $\cos^{-1}(q)$ by giving $q$.
+
+Enter: [[1/3]]
+
+---
+
+**Explanation:** Use direction vectors $(1,1,1)$ and $(1,1,-1)$. Their dot product is $1$, and their magnitudes are both $\sqrt3$. Hence $\cos\theta=1/3$.
+</Quiz>
+
+## C · Original practice — not a PYQ
+
+<Quiz id="math-3d-original-24" autoNumber={true} autoSubmit={true}>
+**Original practice — classify two lines**
+
+Consider $L_1:(0,0,0)+t(1,0,0)$ and $L_2:(0,1,1)+s(0,1,0)$. Which statement is correct?
+
+- [ ] They intersect.
+- [ ] They are parallel.
+- [x] They are skew.
+- [ ] They are coincident.
+
+**Explanation:** The directions are not proportional. The scalar triple product of $(0,1,1)$, $(1,0,0)$ and $(0,1,0)$ is non-zero, so the lines are non-coplanar; hence they are skew.
+</Quiz>
+
+<Quiz id="math-3d-original-25" autoNumber={true} autoSubmit={true}>
+**Original practice — shortest distance between skew lines**
+
+The lines are $L_1:(1,0,0)+t(1,0,1)$ and $L_2:(0,2,1)+s(0,1,0)$. Their shortest distance is:
+
+- [ ] 1
+- [x] $\sqrt2$
+- [ ] 2
+- [ ] $2\sqrt2$
+
+**Explanation:** $b_1\times b_2=(-1,0,1)$, with magnitude $\sqrt2$. The base-point displacement is $(-1,2,1)$ and its dot product with the cross product is $2$. Therefore $d=2/\sqrt2=\sqrt2$.
+</Quiz>
+
+<QuizResults />

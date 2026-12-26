@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" role="img" aria-labelledby="title desc">
+  <title id="title">Point in a three-dimensional coordinate system</title>
+  <desc id="desc">The origin, three perpendicular axes, point P with coordinates x y z, and its projected components.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6" fill="none" stroke="var(--n0ct-accent-primary)" stroke-width="1.2"/>
+    </marker>
+    <marker id="axisArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-linecap="round" marker-end="url(#axisArrow)">
+    <path d="M120 300 L525 300"/>
+    <path d="M120 300 L45 170"/>
+    <path d="M120 300 L120 38"/>
+  </g>
+  <g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="17">
+    <text fill="var(--n0ct-text-primary)" x="535" y="306">x</text><text fill="var(--n0ct-text-primary)" x="27" y="161">y</text><text fill="var(--n0ct-text-primary)" x="130" y="35">z</text>
+    <text fill="var(--n0ct-text-primary)" x="98" y="322">O</text>
+  </g>
+  <g fill="none" stroke="var(--n0ct-accent-secondary)" stroke-width="2.2" stroke-dasharray="6 5">
+    <path d="M120 300 L355 300 L355 155"/>
+    <path d="M355 155 L280 25"/>
+    <path d="M120 300 L280 170"/>
+    <path d="M280 170 L355 155"/>
+    <path d="M280 170 L280 25"/>
+  </g>
+  <path d="M120 300 L280 170" fill="none" stroke="var(--n0ct-accent-primary)" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M280 170 L355 155 L355 300" fill="none" stroke="var(--n0ct-accent-primary)" stroke-width="2"/>
+  <circle cx="280" cy="170" r="5.5" fill="var(--n0ct-accent-primary)"/>
+  <circle cx="120" cy="300" r="4" fill="var(--n0ct-text-primary)"/>
+  <g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="17">
+    <text fill="var(--n0ct-text-primary)" x="292" y="164">P(x, y, z)</text>
+    <text fill="var(--n0ct-text-primary)" x="225" y="250">position vector OP</text>
+    <text fill="var(--n0ct-text-primary)" x="228" y="323">x</text><text fill="var(--n0ct-text-primary)" x="368" y="234">z</text>
+    <text fill="var(--n0ct-text-primary)" x="302" y="82">y</text>
+  </g>
+</svg>

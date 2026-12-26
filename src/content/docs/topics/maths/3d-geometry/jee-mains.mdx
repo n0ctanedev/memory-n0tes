@@ -1,0 +1,401 @@
+---
+title: "Three-Dimensional Geometry — JEE Main"
+description: "Exactly 20 current line-geometry PYQ records from JEE Main 2025–2026 with worked solutions; planes excluded."
+topic: maths
+sidebar:
+  label: "JEE Main"
+  order: 6
+tags:
+  - "JEE Main 3D geometry PYQ"
+  - "JEE Main shortest distance"
+  - "JEE Main skew lines"
+  - "JEE Main line equations"
+  - "JEE Main direction cosines"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Three-Dimensional Geometry — JEE Main
+
+**20 questions exactly · all selected from 2025–2026 paper-labelled third-party PYQ records · 0 original fillers.**
+
+<Callout tone="warning" title="Current syllabus filter">
+  This bank follows JEE Main 2027 Unit 11. It includes points, directions, line equations, intersecting/parallel/skew lines and shortest distance. Plane equations and point-to-plane distance are excluded, even when older books or videos include them.
+</Callout>
+
+**Provenance:** the question records below come from the Parth Goyal chapterwise archive, which reports 39 items from JEE Main 2025 and 2026 and says its answers were checked against NTA final keys. In this project those remain **third-party paper records, not independently official-paper-verified**. Question stems are concise restatements; the calculations below are independently written. See [source ledger](/topics/maths/3d-geometry/resources/).
+
+## A · JEE Main 2026 paper records
+
+<Quiz id="math-3d-main-2026-08apr-s2-q23" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 8 April · Shift 2 · Q23 · Numerical**
+
+Through the origin, $L_1$ is perpendicular to $L_2:\vec r=(3+t,2t-1,2t+4)$ and $L_3:\vec r=(3+2s,3+2s,2+s)$. A point $(a,b,c)$ on $L_3$ is at distance $\sqrt{17}$ from $L_1\cap L_2$, with $a\in\mathbb Z$. Find $(a+b+c)^2$.
+
+Enter: [[4]]
+
+---
+
+**Explanation:** $L_1$ has direction $(1,2,2)\times(2,2,1)=(-2,3,-2)$. Its intersection with $L_2$ is $(2,-3,2)$. For $Q=(3+2s,3+2s,2+s)$, the distance condition gives $9s^2+28s+20=0$, so $s=-2$ or $-10/9$. The integer first coordinate selects $s=-2$, hence $Q=(-1,-1,0)$ and $(a+b+c)^2=4$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-08apr-s2-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 8 April · Shift 2 · Q15 · MCQ**
+
+Let the foot of perpendicular from $P(\lambda,2,3)$ to
+$\frac{x-4}{1}=\frac{y-9}{2}=\frac{z-5}{1}$ be $F(1,\mu,2)$. The distance between
+$\frac{x-1}{2}=\frac{y-2}{3}=\frac{z+4}{6}$ and
+$\frac{x-\lambda}{2}=\frac{y-\mu}{3}=\frac{z+5}{6}$ is:
+
+- [ ] $\frac{12}{7}$
+- [ ] $\frac{\sqrt{145}}{7}$
+- [x] $\frac{\sqrt{146}}{7}$
+- [ ] $\frac{\sqrt{143}}{7}$
+
+**Explanation:** Since $F$ lies on the first line, its parameter is $-3$, so $\mu=3$. Perpendicularity gives $(F-P)\cdot(1,2,1)=0$, hence $\lambda=2$. The two required lines are parallel with direction $(2,3,6)$ and base points $(1,2,-4)$, $(2,3,-5)$. Therefore $d=\frac{|(1,1,-1)\times(2,3,6)|}{7}=\frac{\sqrt{146}}7$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-06apr-s2-q24" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 2 · Q24 · Numerical**
+
+Reflect $P(0,-5,0)$ in the line $\frac{x-1}{2}=y=\frac{z+1}{-2}$ to obtain $R$. Reflect $Q(0,-\frac12,0)$ in $\frac{x-1}{-1}=\frac{y+9}{4}=z+1$ to obtain $S$. The square of the area of parallelogram $PQRS$ is:
+
+Enter: [[162]]
+
+---
+
+**Explanation:** For the first line take $A_1=(1,0,-1)$, $d_1=(2,1,-2)$. Projection of $P=(0,-5,0)$ gives
+$t_1=\frac{(P-A_1)\cdot d_1}{|d_1|^2}
+=\frac{(-1,-5,1)\cdot(2,1,-2)}9=-1$,
+so its foot is $F_1=(-1,-1,1)$ and the reflected point is $R=2F_1-P=(-2,3,2)$.
+For the second line take $A_2=(1,-9,-1)$, $d_2=(-1,4,1)$. With $Q=(0,-1/2,0)$,
+$t_2=\frac{(Q-A_2)\cdot d_2}{|d_2|^2}
+=\frac{(-1,17/2,1)\cdot(-1,4,1)}{18}=2$.
+Its foot is also $F_2=(-1,-1,1)$, so the reflected point is $S=2F_2-Q=(-2,-3/2,2)$.
+The parallelogram diagonals are $PR=(-2,8,2)$ and $QS=(-2,-1,2)$. Its area is half the magnitude of their cross product:
+$\frac12|PR\times QS|=\frac12|(18,0,18)|=9\sqrt2$.
+Therefore its squared area is $\boxed{162}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-06apr-s2-q14" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 2 · Q14 · MCQ**
+
+Find the shortest distance between
+$\frac{x-4}{1}=\frac{y-3}{2}=\frac{z-2}{-3}$ and
+$\frac{x+2}{2}=\frac{y-6}{4}=\frac{z-5}{-5}$.
+
+- [ ] $\frac{5\sqrt6}{6}$
+- [ ] $2\sqrt5$
+- [x] $3\sqrt5$
+- [ ] $4\sqrt5$
+
+**Explanation:** Let $b_1=(1,2,-3)$, $b_2=(2,4,-5)$ and $a_2-a_1=(-6,3,3)$. Then $b_1\times b_2=(2,-1,0)$. Thus $d=|(-6,3,3)\cdot(2,-1,0)|/\sqrt5=15/\sqrt5=3\sqrt5$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-06apr-s1-q16" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 1 · Q16 · MCQ**
+
+Let $L$ be perpendicular to both
+$L_1:\frac{x+1}{3}=\frac{y+3}{5}=\frac{z+5}{7}$ and
+$L_2:\frac{x-2}{1}=\frac{y-4}{4}=\frac{z-6}{7}$.
+If $\theta$ is the acute angle between $L$ and
+$L_3:\frac{x-8/7}{2}=\frac{y-4/7}{1}=\frac z2$, then $\tan\theta$ is:
+
+- [ ] $\frac32\sqrt2$
+- [x] $\frac52\sqrt2$
+- [ ] $\frac53\sqrt2$
+- [ ] $\frac43\sqrt2$
+
+**Explanation:** The direction vectors of $L_1$ and $L_2$ are $u_1=(3,5,7)$ and $u_2=(1,4,7)$. A direction for $L$ is their cross product:
+$u_1\times u_2=(7,-14,7)=7(1,-2,1)$.
+The direction of $L_3$ is $v=(2,1,2)$. Therefore
+$\cos\theta=\frac{|(1,-2,1)\cdot(2,1,2)|}{\sqrt6\cdot3}
+=\frac{2}{3\sqrt6}$.
+Hence
+$\tan^2\theta=\frac{1-\cos^2\theta}{\cos^2\theta}
+=\frac{1-2/27}{2/27}=\frac{25}{2}$,
+so $\boxed{\tan\theta=\frac{5\sqrt2}{2}}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-05apr-s2-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 5 April · Shift 2 · Q15 · MCQ**
+
+If the distance from $(a,2,5)$ to the reflection of $(1,2,7)$ in the line $\frac{x}{1}=\frac{y-1}{1}=\frac{z-2}{2}$ is $4$, find the sum of all possible $a$.
+
+- [ ] 11
+- [ ] 9
+- [x] 6
+- [ ] 4
+
+**Explanation:** The line is $A+t d$, where $A=(0,1,2)$ and $d=(1,1,2)$. For $P=(1,2,7)$, the perpendicular-foot parameter is
+$t=\frac{(P-A)\cdot d}{|d|^2}
+=\frac{(1,1,5)\cdot(1,1,2)}6=2$.
+Thus $F=(2,3,6)$. Reflection in the line gives $R=2F-P=(3,4,5)$. The distance condition is
+$(a-3)^2+(2-4)^2+(5-5)^2=16$,
+so $(a-3)^2=12$ and $a=3\pm2\sqrt3$. The required sum is $\boxed6$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-05apr-s1-q13" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 5 April · Shift 1 · Q13 · MCQ**
+
+The square of the distance from $P(5,6,7)$ to the line $\frac{x-2}{2}=\frac{y-5}{3}=\frac{z-2}{4}$ is:
+
+- [ ] 3
+- [ ] 5
+- [x] 6
+- [ ] 8
+
+**Explanation:** Put $Q=(2+2t,5+3t,2+4t)$. The perpendicular condition $(Q-P)\cdot(2,3,4)=0$ gives $t=1$, so $Q-P=(-1,2,-1)$ and $PQ^2=6$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-04apr-s2-q14" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 2 · Q14 · MCQ**
+
+If $(2\alpha+1,\alpha^2-3\alpha,(\alpha-1)/2)$ is the reflection of $(\alpha,2\alpha,1)$ in the line $\frac{x-2}{3}=\frac{y-1}{2}=z$, the possible value(s) of $\alpha$ are:
+
+- [x] Only $3$
+- [ ] Only $3$ and $-1$
+- [ ] Only $3,\frac14$ and $-1$
+- [ ] Only $3$ and $\frac14$
+
+**Explanation:** Let $X=(\alpha,2\alpha,1)$ and let $X'$ be its reflection. Their midpoint is
+$M=\left(\frac{3\alpha+1}{2},\frac{\alpha^2-\alpha}{2},\frac{\alpha+1}{4}\right)$,
+and their difference is
+$X'-X=\left(\alpha+1,\alpha^2-5\alpha,\frac{\alpha-3}{2}\right)$.
+The reflecting line has point $(2,1,0)$ and direction $d=(3,2,1)$. Reflection requires $M$ to lie on the line and $(X'-X)\cdot d=0$.
+The perpendicularity condition gives
+$3(\alpha+1)+2(\alpha^2-5\alpha)+\frac{\alpha-3}{2}=0$,
+or $(4\alpha-1)(\alpha-3)=0$.
+The midpoint's $z$-coordinate fixes its line parameter $t=(\alpha+1)/4$. The $x$-coordinate condition
+$\frac{3\alpha+1}{2}=2+3\frac{\alpha+1}{4}$
+gives $\alpha=3$. Hence only $\boxed{\alpha=3}$ satisfies both reflection conditions.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-04apr-s2-q13" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 2 · Q13 · MCQ**
+
+Find the shortest distance between
+$\vec r=(\frac13,2,\frac83)+\lambda(2,-5,6)$ and
+$\vec r=(-\frac23,0,-\frac13)+\mu(0,1,-1)$.
+
+- [ ] $\sqrt5$
+- [x] 3
+- [ ] $2\sqrt3$
+- [ ] $\sqrt{15}$
+
+**Explanation:** $b_1\times b_2=(-1,2,2)$ and $|b_1\times b_2|=3$. The displacement between base points is $(-1,-2,-3)$; its dot product with the cross product has magnitude $9$. Therefore $d=9/3=3$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-04apr-s1-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 1 · Q15 · MCQ**
+
+From $A(-2,-8,6)$, move along direction $(1,-1,2)$ until reaching the line $\frac{x-1}{1}=\frac{y-1}{2}=\frac z{-1}$. The square of the distance travelled is:
+
+- [ ] 3
+- [x] 6
+- [ ] 8
+- [ ] 12
+
+**Explanation:** A point on the travel ray is $R=(-2+t,-8-t,6+2t)$. Substitution into the line equations gives $t=-1$. Hence the squared travel distance is $(-1)^2(1^2+(-1)^2+2^2)=6$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-04apr-s1-q14" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 1 · Q14 · MCQ**
+
+A line with DRs $(1,-1,2)$ intersects
+$\frac{x}{2}=\frac y3=\frac{z+1}{3}$ and
+$\frac{x+1}{-1}=\frac{y-2}{1}=\frac z4$
+at $P,Q$. If $PQ=\alpha$, then $225\alpha^2$ is:
+
+- [ ] 1024
+- [x] 1014
+- [ ] 1104
+- [ ] 1204
+
+**Explanation:** Parameterise the first line by $A(t)=(2t,3t,3t-1)$ and the second by $B(s)=(-1-s,2+s,4s)$. Since $PQ$ is parallel to $(1,-1,2)$, write
+$B(s)-A(t)=\lambda(1,-1,2)$.
+Adding the first two coordinate equations gives $1-5t=0$, so $t=1/5$. The third coordinate equation then gives $s=-8/15$; substituting in the first gives $\lambda=-13/15$.
+Thus $|PQ|=|\lambda|\sqrt{1^2+(-1)^2+2^2}=\frac{13\sqrt6}{15}$.
+Therefore $225\alpha^2=225\cdot\frac{169\cdot6}{225}=\boxed{1014}$.
+</Quiz>
+
+## B · Additional 2026 paper-labelled records in the chapter archive
+
+<Quiz id="math-3d-main-2026-foot-midpoint" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 2 · Q15 · MCQ**
+
+$A$ is the foot from $P(a,b,0)$ to $\frac{x-1}{2}=\frac{y-2}{1}=\frac{z-\alpha}{3}$. If midpoint $PA=(0,3/4,-1/4)$, find $a^2+b^2+\alpha^2$.
+
+- [x] 1
+- [ ] 2
+- [ ] 6
+- [ ] 9
+
+**Explanation:** Write the foot as $A=(1+2t,2+t,\alpha+3t)$. Because $M=(0,3/4,-1/4)$ is the midpoint of $P=(a,b,0)$ and $A$, we have
+$P=2M-A=(-1-2t,-1/2-t,-1/2-\alpha-3t)$.
+The last coordinate must be zero, so $\alpha+3t=-1/2$.
+Also $M-A$ is perpendicular to the line direction $(2,1,3)$:
+$(-1-2t,-5/4-t,-1/4-\alpha-3t)\cdot(2,1,3)=0$,
+which simplifies to $3\alpha+14t+4=0$.
+Solving with $\alpha+3t=-1/2$ gives $t=-1/2$, $\alpha=1$, $a=0$ and $b=0$.
+Therefore $\boxed{a^2+b^2+\alpha^2=1}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-foot-origin" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Q15 · MCQ**
+
+A line through $(1,1,1)$ is perpendicular to both $(2,2,1)$ and $(1,2,2)$. If $P(a,b,c)$ is the foot from the origin to the line, find $34(a+b+c)$.
+
+- [ ] 50
+- [ ] 80
+- [x] 100
+- [ ] 120
+
+**Explanation:** The line direction is
+$(2,2,1)\times(1,2,2)=(2,-3,2)$.
+Write a general point on the line as $X=(1,1,1)+t(2,-3,2)$. The foot from the origin satisfies $X\cdot(2,-3,2)=0$, so
+$1+17t=0$ and $t=-1/17$.
+Hence $P=(15/17,20/17,15/17)$ and $a+b+c=50/17$.
+Thus $34(a+b+c)=\boxed{100}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2026-intersection-xy" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Q13 · MCQ**
+
+If the intersection of
+$\frac{x+1}{3}=\frac{y+a}{5}=\frac{z+b+1}{7}$ and
+$\frac{x-2}{1}=\frac{y-b}{4}=\frac{z-2a}{7}$
+lies in the $xy$-plane, find $a+b$.
+
+- [ ] 2
+- [ ] 5
+- [x] 7
+- [ ] 9
+
+**Explanation:** Equate the coordinates of the two general points and use $z=0$. Solving gives $a=3,b=4$, so $a+b=7$.
+</Quiz>
+
+## C · JEE Main 2025 paper records
+
+<Quiz id="math-3d-main-2025-08apr-s2-q24" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 8 April · Shift 2 · Q24 · Numerical**
+
+Find the area $A$ of the triangle formed by the lines
+$x+2=y-1=z$,
+$\frac{x-3}{5}=\frac{y}{-1}=\frac{z-1}{1}$ and
+$\frac{x}{-3}=\frac{y-3}{3}=\frac{z-2}{1}$.
+Enter $A^2$:
+
+Enter: [[56]]
+
+---
+
+**Explanation:** Parameterise the three lines as
+$L_1=(-2,1,0)+t(1,1,1)$,
+$L_2=(3,0,1)+s(5,-1,1)$ and
+$L_3=(0,3,2)+u(-3,3,1)$.
+Solving pairwise gives the vertices
+$P=(-2,1,0)$, $Q=(3,0,1)$ and $R=(0,3,2)$.
+Then $PQ=(5,-1,1)$ and $PR=(2,2,2)$, so
+$PQ\times PR=(-4,-8,12)$ and $|PQ\times PR|=\sqrt{16+64+144}=4\sqrt{14}$.
+The triangle area is $A=\frac12(4\sqrt{14})=2\sqrt{14}$.
+Hence $\boxed{A^2=56}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2025-07apr-s2-q16" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 7 April · Shift 2 · Q16 · MCQ**
+
+A line through $(0,-1/2,0)$ is perpendicular to both $\vec r=\lambda(1,a,b)$ and $\vec r=(1,-1,-6)+\mu(-b,a,5)$. Its equation is $\frac{x-1}{-2}=\frac{y+4}{d}=\frac{z-c}{-4}$. Find $a+b+c+d$.
+
+- [ ] 10
+- [ ] 12
+- [ ] 13
+- [x] 14
+
+**Explanation:** The stated line has point $(1,-4,c)$ and direction $(-2,d,-4)$. Since it passes through $(0,-1/2,0)$, its parameter there is $t=1/2$ (from $1-2t=0$). The other coordinates then give
+$-4+d/2=-1/2\Rightarrow d=7$ and $c-4(1/2)=0\Rightarrow c=2$.
+Perpendicularity to $(1,a,b)$ and $(-b,a,5)$ gives
+$-2+7a-4b=0$, $2b+7a-20=0$.
+Subtracting yields $18-6b=0$, so $b=3$; then $a=2$.
+Therefore $a+b+c+d=2+3+2+7=\boxed{14}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2025-04apr-s1-q14" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 4 April · Shift 1 · Q14 · MCQ**
+
+The shortest distance between
+$\frac{x-3}{3}=\frac{y-\alpha}{-1}=\frac{z-3}{1}$ and
+$\frac{x+3}{-3}=\frac{y+7}{2}=\frac{z-\beta}{4}$
+is $3\sqrt{30}$. Find the positive value of $5\alpha+\beta$.
+
+- [ ] 40
+- [ ] 42
+- [x] 46
+- [ ] 48
+
+**Explanation:** The direction vectors are $b_1=(3,-1,1)$ and $b_2=(-3,2,4)$, so
+$b_1\times b_2=(-6,-15,3)$ and $|b_1\times b_2|=3\sqrt{30}$.
+Choose base points $A=(3,\alpha,3)$ and $B=(-3,-7,\beta)$. Then
+$B-A=(-6,-7-\alpha,\beta-3)$ and
+$(B-A)\cdot(b_1\times b_2)=132+15\alpha+3\beta$.
+The shortest-distance formula gives
+$\frac{|132+15\alpha+3\beta|}{3\sqrt{30}}=3\sqrt{30}$,
+hence $|132+15\alpha+3\beta|=270$.
+Therefore $5\alpha+\beta=46$ or $-134$; the positive value is $\boxed{46}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2025-03apr-s2-q14" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 3 April · Shift 2 · Q14 · MCQ**
+
+For a line, the angles $\beta$ and $\gamma$ with positive $y$- and $z$-axes are each half the angle made with the positive $x$-axis. The sum of all possible $\beta$ values is:
+
+- [ ] $\pi$
+- [ ] $\frac{3\pi}{2}$
+- [x] $\frac{3\pi}{4}$
+- [ ] $\frac{\pi}{2}$
+
+**Explanation:** Put $\alpha=2\beta=2\gamma$. The DC identity becomes $\cos^2(2\beta)+2\cos^2\beta=1$. Solve within the direction-cosine angle ranges and add the admissible $\beta$ values; the sum is $3\pi/4$.
+</Quiz>
+
+<Quiz id="math-3d-main-2025-04apr-s1-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 4 April · Shift 1 · Q15 · MCQ**
+
+Let $A$ and $B$ be two distinct points on
+$L:\dfrac{x-6}{3}=\dfrac{y-7}{2}=\dfrac{z-7}{-2}$.
+Both points are at distance $2\sqrt{17}$ from the foot of the perpendicular from $(1,2,3)$ to $L$. Find $\overrightarrow{OA}\cdot\overrightarrow{OB}$.
+
+- [ ] 21
+- [x] 47
+- [ ] 49
+- [ ] 62
+
+**Explanation:** The line through $A=(6,7,7)$ has direction $d=(3,2,-2)$. For $P=(1,2,3)$, the perpendicular-foot parameter is
+$t=\frac{(P-A)\cdot d}{|d|^2}
+=\frac{(-5,-5,-4)\cdot(3,2,-2)}{17}
+=\frac{-15-10+8}{17}=-1$.
+So the foot is $F=A-d=(3,5,9)$. Since $|d|=\sqrt{17}$, the two points at distance $2\sqrt{17}$ from $F$ are
+$A_1=F+2d=(9,9,5)$ and $B_1=F-2d=(-3,1,13)$.
+Their position-vector dot product is $9(-3)+9(1)+5(13)=\boxed{47}$.
+</Quiz>
+
+<Quiz id="math-3d-main-2025-02apr-s1-q13" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 2 April · Shift 1 · Q13 · MCQ**
+
+The image $Q(\alpha,\beta,\gamma)$ of $P(1,0,3)$ in the line through $A(4,7,1)$ and $B(3,5,3)$ has coordinate sum:
+
+- [ ] 13
+- [ ] $47/3$
+- [ ] 18
+- [x] $46/3$
+
+**Explanation:** The line direction is $d=(-1,-2,2)$. Its perpendicular foot is $F=(5/3,7/3,17/3)$. The image is $Q=2F-P=(7/3,14/3,25/3)$; the coordinate sum is $46/3$.
+</Quiz>
+
+
+
+
+
+
+
+<QuizResults />
