@@ -7,12 +7,16 @@ This file acknowledges organisations, educators and publishers referenced or con
 ## Official academic and examination sources
 
 - **Council of Higher Secondary Education, Odisha (CHSE Odisha)** — syllabus, notifications and examination scope: https://chseodisha.nic.in/
-- **CHSE Odisha — Mathematics Question Bank** — official LPP question-bank material used for the Linear Programming Boards Questions page; selected locators are recorded in chapter resources: https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf
+- **CHSE Odisha — Mathematics Question Bank (2023)** — official LPP and Three-Dimensional Geometry question-bank material used for separate Board-style practice; the 3D questions are not annual Board PYQs. Selected locators are recorded in each chapter resources page: https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf
 - **Sikhya Jyoti / Government of Odisha** — CHSE question-paper portal: https://sikhyajyoti.odisha.gov.in/menuInternalPage/question-paper
 - **Government of Odisha, ST & SC Development Department / SCSTRTI** — Class XII CHSE-pattern Workbook-cum-Question Bank for Physics, Chemistry, Mathematics, Botany and Zoology: https://stsc.odisha.gov.in/en/scst-department-workbook-cum-question-bank
 - **SCSTRTI, Government of Odisha — Class XII Mathematics Workbook-cum-Question Bank (2022)** — Chapter 3 “Linear Programming”, used for verified source-located workbook questions and MCQs: https://scstrti.in/images/phocagallery/books/workbook/xii/xii_sc_math_q.pdf
 - **Odisha State Bureau of Text Book Preparation and Production** — Elements of Mathematics and state textbook references: https://textbookbureau.odisha.gov.in/
 - **Itzzakb / Books-pdf** — maintainer-supplied mirror containing the +2 Science 2nd Year textbook PDFs: [Mathematics Part 1](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf) and [Mathematics Part 2](https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf).
+- **Elements of Mathematics, Class XII (accepted 2017 edition), Part II, Chapter 13 — Three Dimensional Geometry** — maintainer-specified PDF mirror, ISBN 978-81-8005-397-9; printed pp. 372–379 and Exercise 13(a), with the separate Plane section beginning at printed p. 380: https://github.com/Itzzakb/Books-pdf/blob/main/%2B2%202nd%20yr%20science/2nd%20Year_Math_Part-2_Sc2_Math2.pdf.
+- **CHSE Odisha Mathematics Question Bank (2023), Three-dimensional Geometry section** — official source for Board-style line, direction, projection, skew-line and shortest-distance practice; not an annual examination paper: https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf.
+- **NTA — JEE Main 2027 Paper 1 Mathematics syllabus, Unit 11 (Three Dimensional Geometry)** — official current syllabus boundary for coordinates, distance/section, directions, line equations, skew lines and shortest distance: https://jeemain.nta.nic.in/document/syllabus-2027/.
+- **JEE Advanced organising institute — official syllabus and past-paper archive** — the 2026 syllabus is the latest published 3D line/plane reference as at 26 December 2026; the 2027 syllabus was still pending: https://jeeadv.ac.in/syllabus.html and https://jeeadv.ac.in/archive.html.
 - **National Council of Educational Research and Training (NCERT)** — official textbooks: https://ncert.nic.in/textbook.php
 - **NCERT Exemplar Problems — Mathematics, Class XII, Chapter 12 (Linear Programming)** — source for selected objective questions and conceptual statements in the Linear Programming chapter: https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep212.pdf and https://ncert.nic.in/exemplar-problems.php?ln=en
 - **NCERT Exemplar Problems — Physics, Class XII, Chapter 3 (Current Electricity)** — source for written-response problems and selected MCQ adaptations in the Current Electricity chapter; see the [official NCERT Exemplar portal](https://www.ncert.nic.in/exemplar-problems.php?ln=en) and the [Class XII Physics Exemplar PDF](https://avanti.in/wp-content/uploads/2018/02/Exemplar-Problems-Physics-Class-12.pdf) (PDF mirror).
@@ -42,6 +46,8 @@ These publishers/material collections may be evaluated for chapter-wise practice
 
 These archives are used to discover question identities, locate paper scans and cross-check topic/answer details. They are not treated as official exam authorities; authenticate a PYQ against the original paper and NTA/JEE Advanced final key wherever available.
 
+- **Parth Goyal — JEE Main 3D Geometry chapter archive** — 2025–2026 question discovery and secondary answer-key cross-checks. The selected chapter bank keeps these as third-party paper records unless independently matched to the original NTA paper: https://jee.parthgoyal.in/jee-main-pyq/mathematics/three-dimensional-geometry/.
+- **PYQBox — JEE Advanced Three-Dimensional Geometry archive** — secondary paper/question locators used for the supported-format historical set. Five matching-format records were excluded because the project quiz does not support that response type: https://pyqbox.com/jee/advanced/maths/three-dimensional-geometry/.
 - **Lumineet / LumiPrep** — chapter-wise JEE Main question locators with paper/session/shift identifiers and NTA final-key references: https://www.lumineet.com/past-papers/jee-main/ and https://www.lumiprep.com/past-papers/jee-main/
 - **FIITJEE** — archived JEE Main paper/solution PDFs used as discovery and working references: https://cms.fiitjee.com/Resources/DownloadCentre/
 - **PrepWiser** — JEE Main session-wise question-paper PDFs and question numbering cross-checks: https://prepwiser.in/pyq-pdfs/jee-main/
@@ -80,6 +86,8 @@ Hindi revision videos may be selected from established educators/channels after 
 
 - **Physics Wallah (PW)** — https://www.pw.live/
 - **PW Hindi Medium — Current Electricity Focused Revision** — Bitu Kumar Sir, public video listing explicitly described as “Pure Hindi”: https://www.youtube.com/watch?v=XdTp0_KrNYc.
+- **NextToppers - 12th Science — Three-Dimensional Geometry rapid revision** — Hindi video used in the chapter overview: https://www.youtube.com/watch?v=ygupz2DoNHY.
+- **NextToppers - 12th Science — Three-Dimensional Geometry one-shot** — Hindi video used in the chapter overview: https://www.youtube.com/watch?v=AxcLk3RA3-4.
 - **NextToppers (NT)** — https://www.nexttoppers.com/
 - **Science and Fun (SNF)** — https://www.youtube.com/@ScienceAndFun
 - **All About Mathematics (Nitin Goyal)** — Hindi Class XII Maths revision material: https://www.youtube.com/watch?v=Ru_MxfyVyzQ
