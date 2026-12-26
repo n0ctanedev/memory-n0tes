@@ -821,40 +821,63 @@ $
 \boxed{Z_{\min}=6\text{ at }(0,2)}
 $
 
-### 15 - Solve the official CHSE multiple-optimum problem
+### 15 - Solve the official CHSE minimum-cost LPP
 
-**Official CHSE Odisha Question Bank · Linear Programming, Q3 (PDF p.26) · suggested 5-mark depth**
+**Official CHSE Odisha Question Bank · Linear Programming, Group C, Q2 · PDF p.26 · suggested 5-mark depth**
 
-Maximize $Z=14x-4y$ subject to
+Minimize $Z=6x+9y$ subject to
 
 $
-x+12y\le65,\quad7x-2y\le25,\quad
-2x+3y\ge10,\quad x,y\ge0.
+x+12y\le65,\qquad
+7x-2y\le25,\qquad
+2x+3y\ge10,\qquad
+x,y\ge0.
 $
-
-Also identify the other points that maximize $Z$.
 
 **Solution**
 
-The feasible corner points are
+Find the intersections of the boundary lines.
+
+From $2x+3y=10$ and $7x-2y=25$:
+
+$
+\begin{aligned}
+4x+6y&=20,\\
+21x-6y&=75,\\
+25x&=95,
+\end{aligned}
+$
+so $x=19/5$ and $y=4/5$.
+
+The $y$-axis intersections relevant to the feasible region are obtained by setting $x=0$:
+
+- $2x+3y=10$ gives $(0,10/3)$.
+- $x+12y=65$ gives $(0,65/12)$.
+
+The intersection of $x+12y=65$ and $7x-2y=25$ is $(5,5)$. It satisfies the remaining inequality, so the feasible vertices are
 
 $
 \left(0,\frac{10}{3}\right),\quad
 \left(0,\frac{65}{12}\right),\quad
-\left(\frac{19}{5},\frac45\right),\quad(5,5).
+\left(\frac{19}{5},\frac45\right),\quad
+(5,5).
 $
 
-The objective values are
+Evaluate the objective at each vertex:
+
+| Vertex | $Z=6x+9y$ |
+|---|---:|
+| $(0,10/3)$ | $30$ |
+| $(0,65/12)$ | $195/4$ |
+| $(19/5,4/5)$ | $30$ |
+| $(5,5)$ | $75$ |
+
+The minimum value $30$ occurs at both $(0,10/3)$ and $(19/5,4/5)$. Since these endpoints lie on the same feasible boundary segment $2x+3y=10$ and the objective is linear, every point on the segment joining them is also optimal.
 
 $
--\frac{40}{3},\quad-\frac{65}{3},\quad50,\quad50.
-$
-
-The maximum is $50$ at both $(19/5,4/5)$ and $(5,5)$. Since the objective is linear, every point on the joining segment is also optimal. For example, the midpoint $(22/5,29/10)$ is another maximizing point.
-
-$
-\boxed{Z_{\max}=50\text{ on the entire segment joining }
-\left(\frac{19}{5},\frac45\right)\text{ and }(5,5)}
+\boxed{Z_{\min}=30\text{ on the segment joining }
+\left(0,\frac{10}{3}\right)\text{ and }
+\left(\frac{19}{5},\frac45\right)}
 $
 
 ### 16 - Formulate and solve the furniture dealer's profit problem
