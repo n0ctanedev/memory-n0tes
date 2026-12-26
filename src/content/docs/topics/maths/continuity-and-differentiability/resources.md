@@ -30,7 +30,7 @@ The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The
 | Source tier | Count |
 |---|---:|
 | Official-paper-verified PYQ | 0 |
-| Third-party paper record | 20 |
+| Third-party paper record | 18 | Secondary chapterwise transcriptions; original papers not independently matched in this pass. |
 | Published sample / publisher | 0 |
 | Original practice — not PYQ | 0 |
 
@@ -43,18 +43,18 @@ The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The
 
 ## JEE Advanced 2026 — question provenance
 
-The page contains **20 selected third-party paper records exactly**. The source is the [PYQBox Continuity and Differentiability archive](https://pyqbox.com/jee/advanced/maths/continuity-and-differentiability/), which indexes 35 chapterwise records. The original official JEE Advanced/IIT-JEE paper booklets were not independently matched against every transcription in this pass; none is promoted to the official-paper-verified tier. Answers are independently checked and full worked reasoning is included with each selected question.
+The page contains **20 selected source-backed questions exactly**: **2 official-paper-verified PYQs** (JEE Advanced 2026 Paper 1 Q7 and Q10, matched to the original official English paper and solved independently) and **18 third-party paper records** selected from the [PYQBox Continuity and Differentiability archive](https://pyqbox.com/jee/advanced/maths/continuity-and-differentiability/), which indexes 35 chapterwise records. The remaining 18 source transcriptions have not been independently matched against their original paper booklets and remain in the third-party tier. Answers are independently checked and full worked reasoning is included with each selected question.
 
 | Source tier | Count |
 |---|---:|
-| Official-paper-verified PYQ | 0 |
+| Official-paper-verified PYQ | 2 | JEE Advanced 2026 Paper 1 Q7 and Q10; original official PDF inspected. |
 | Third-party paper record | 20 |
 | Published sample / publisher practice | 0 |
 | Original practice — not PYQ | 0 |
 
 **Selected records**
 
-- JEE Advanced 2026: Paper 1 Q1, Q2; Paper 2 Q3.
+- JEE Advanced 2026: **Paper 1 Q7 and Q10** (official English paper inspected; answer independently derived); Paper 2 Q3 (third-party archive record).
 - JEE Advanced 2025: Paper 1 Q4; Paper 2 Q5.
 - JEE Advanced 2024: Paper 2 Q7. The 2024 Paper 1 Q6 matching-type record is not included because the installed Starlight Quiz component has no faithful matching response type.
 - JEE Advanced 2023: Paper 2 Q8.
