@@ -17,11 +17,11 @@
   <path d="M322 175 L331 180 L336 172" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
   <path d="M349 194 L357 189 L362 197" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
   <g font-family="inherit" font-size="17" fill="var(--n0ct-text-primary)">
-    <text x="500" y="67">L₁</text>
-    <text x="85" y="48">L₂</text>
-    <text x="371" y="193">d</text>
-    <text x="343" y="147">P</text>
-    <text x="371" y="223">Q</text>
+    <text fill="var(--n0ct-text-primary)" x="500" y="67">L₁</text>
+    <text fill="var(--n0ct-text-primary)" x="85" y="48">L₂</text>
+    <text fill="var(--n0ct-text-primary)" x="371" y="193">d</text>
+    <text fill="var(--n0ct-text-primary)" x="343" y="147">P</text>
+    <text fill="var(--n0ct-text-primary)" x="371" y="223">Q</text>
     <text x="205" y="324" font-size="15" fill="var(--n0ct-text-muted)">PQ ⟂ direction(L₁) and PQ ⟂ direction(L₂)</text>
   </g>
 </svg>
