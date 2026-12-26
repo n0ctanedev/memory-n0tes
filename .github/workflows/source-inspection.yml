@@ -74,6 +74,19 @@ jobs:
               sheet.save(root / "contact-sheets" / f"pages-{start + 1:03d}-{start + len(batch):03d}.jpg", quality=88)
           print(f"Extracted {len(pages)} text pages; text candidates {matches}; rendered {len(images)} pages into {(len(images)+per_sheet-1)//per_sheet} contact sheets.")
           PY
+      - name: Download and render the CHSE official Mathematics Question Bank
+        run: |
+          curl --fail --location --retry 4 --retry-all-errors \
+            'https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf' \
+            --output source-output/chse-mathematics-question-bank.pdf
+          pdfinfo source-output/chse-mathematics-question-bank.pdf | tee source-output/chse-qbank-pdfinfo.txt
+          pdftotext -layout -enc UTF-8 source-output/chse-mathematics-question-bank.pdf source-output/chse-qbank.txt
+          mkdir -p source-output/chse-qbank-pages
+          pdftoppm -f 24 -l 26 -png -r 180 \
+            source-output/chse-mathematics-question-bank.pdf \
+            source-output/chse-qbank-pages/page >/dev/null 2>&1
+          grep -n -i -E 'Three-dimensional Geometry|direction cosines|shortest distance|skew' \
+            source-output/chse-qbank.txt | tee source-output/chse-qbank-locators.txt || true
       - name: Upload inspection bundle
         uses: actions/upload-artifact@v4
         with:
@@ -85,6 +98,6 @@ jobs:
             source-output/sha256.txt
             source-output/matching-pages.txt
             source-output/candidate-pages.txt
-            source-output/contact-sheets/
+            source-output/contact-sheets/\n            source-output/chse-mathematics-question-bank.pdf\n            source-output/chse-qbank-pdfinfo.txt\n            source-output/chse-qbank-locators.txt\n            source-output/chse-qbank-pages/
           if-no-files-found: error
           retention-days: 2
