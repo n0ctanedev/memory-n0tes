@@ -45,12 +45,31 @@ Both videos are from the official Next Toppers - 12th Science channel. The previ
 
 - **Boards Questions — 30 exactly.** Four official Odisha Government workbook items, three third-party CHSE 2024 paper records (one is transparently adapted from its original 1-mark allocation to a 2-mark practice answer), nine published NCERT/NCERT Exemplar items, and 14 clearly labelled original practice questions. The original items appear only after the inspected paper and published source tiers. Mark labels are suggested answer depth, not official allocations.
 
-### General MCQ — 25 / 25 exact quota
+### General MCQ — exact source-tier audit
 
-- **Official CHSE Odisha Physics Question Bank: 5** verbatim-source items, P5 MCQ 51–55 (diamagnetic repulsion, paramagnetic permeability, demagnetisation, diamagnetic susceptibility and Curie's law). The official answer key is checked against the PDF.
-- **Published practice: 5** NCERT Exemplar Chapter 5 Q5.4 and Q5.6–Q5.9. These preserve the original single-/multiple-correct response types and are labelled separately from CHSE question-bank items.
-- **Original practice: 15** independently authored items. Four lower-value originals that duplicated the official question-bank coverage were removed; the remaining original items are clearly labelled and fully explained. One additional Curie-law calculation is placed after the published source tiers.
-- **Final allocation: 25 exactly (5 official question-bank + 5 published Exemplar + 15 original practice).** No annual CHSE PYQ claim is made.
+**25 questions exactly · 5 official CHSE Physics Question Bank MCQs +19 Odisha Government CHSE Workbook MCQs +1 NCERT Exemplar MCQ · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| Official CHSE Odisha Physics Question Bank, P5 | 5 | MCQ 51–55. |
+| Odisha Government CHSE Physics Workbook-cum-Question Bank (2022), Chapter 5 | 19 | MCQ Q1, Q2, Q3, Q5–Q10, Q12, Q14, Q15, Q17–Q19, Q21, Q22, Q24 and Q26. |
+| NCERT Exemplar Class XII Physics, Chapter 5 | 1 | MCQ II Q5.7 (multiple correct). |
+| Original practice | 0 | Not needed. |
+
+**Workbook exclusions**
+- Q4, Q13, Q16 and Q25 repeat the official CHSE Question Bank's diamagnetic/Curie-law coverage.
+- Q23 is a near-duplicate of Q15 on dip angle at the poles.
+- Q11 uses “magnetic field intensity” ambiguously between $B$ and $H$.
+- Q20 does not specify the orientation of the cut through the bar magnet, so its magnetic moment/pole-strength answer is not uniquely determined.
+- All 19 retained workbook questions have independently checked answers.
+
+The NCERT Exemplar Q5.7 is retained as a multiple-answer item: atomic currents and intrinsic electron spin both contribute to magnetism. The page contains no original practice and makes no dated annual-PYQ claim.
+
+Sources:
+- [Official CHSE Odisha Physics Question Bank 2023](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf) — P5, MCQ 51–55.
+- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter 5, printed pages 50–52, Group A MCQ Q1–Q26 and answer key.
+- [NCERT Exemplar Class XII Physics · Chapter 5 — Magnetism and Matter](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep105.pdf) — MCQ II Q5.7.
+
 
 ### JEE Main — 20 / 20 exact quota
 
