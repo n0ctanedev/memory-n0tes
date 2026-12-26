@@ -23,7 +23,7 @@ sidebar:
 
 - [CHSE Odisha Class XII Mathematics syllabus (2023–24)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — M11: direction ratios/cosines of a line joining two points, Cartesian/vector equations of a line, skew lines, shortest distance and angle between two lines.
 - [CHSE Odisha Mathematics Question Bank (2023)](https://chseodisha.nic.in/sites/default/files/2023-10/Mathematics%20Qn%20Bank.pdf) — separate Three-dimensional Geometry section; the selected written-response tasks are Board-style question-bank practice, **not annual Board PYQs**.
-- [Government of Odisha, Class XII CHSE Workbook-cum-Question Bank](https://stsc.odisha.gov.in/en/scst-department-workbook-cum-question-bank) — examined as a follow-up source; no chapter-specific 3D item was needed after the textbook and official CHSE question-bank tiers.
+- [Government of Odisha, Class XII Mathematics CHSE Workbook (2022), Chapter 12 — Three-Dimensional Geometry](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — official workbook-cum-question-bank PDF; Group A MCQ, Group B fill-in-the-blank and long-type questions are used as a separate published practice tier.
 - [NTA JEE Main 2027 syllabus and documents](https://jeemain.nta.nic.in/document/syllabus-2027/) — Unit 11 includes space coordinates, distance/section formula, direction ratios/cosines, lines, skew lines and shortest distance; does not list plane equations in this unit.
 - [JEE Advanced official syllabus page](https://jeeadv.ac.in/syllabus.html) — the latest published syllabus found on 26 December 2026 was 2026. The official 2027 page was still marked “Coming soon”; plane coverage is therefore labelled 2026 reference only pending the 2027 publication.
 - [JEE Advanced official past-paper archive](https://jeeadv.ac.in/archive.html) — source used for official-paper inspection.
@@ -34,10 +34,10 @@ sidebar:
 
 | Tier | Selected | Source allocation |
 |---|---:|---|
-| Elements textbook | 4 | Chapter 13, Exercise 13(a), Q1(a)–(d), objective sub-questions. |
-| Official CHSE Question Bank | 0 | The 3D section supplies written-response problems rather than a distinct bank of MCQ stems. |
-| Government workbook / published MCQ | 0 | No selected chapter-specific MCQ needed after the above source check. |
-| Original practice — not a PYQ | 21 | New, independently authored checks covering coordinate geometry, DR/DC, line equations, line relations and shortest distance. |
+| Elements textbook | 9 | Chapter 13, Exercise 13(a), Q1(a)–(d) and Q2(a)–(e), including the five original true/false statements. |
+| Official CHSE Question Bank | 0 | Its 3D section supplies written-response tasks rather than a distinct objective pool. |
+| Government workbook / published question bank | 14 | Chapter 12: Group A (MCQ) Q2, Q3, Q10, Q13, Q16, Q17; Group B (Fill in the blanks) Q2, Q3, Q7, Q8, Q10, Q12, Q14, Q15. |
+| Original practice — not a PYQ | 2 | Two additional items on line classification and shortest distance, labelled at question level. |
 
 The quota stops at 25. Original practice is labelled at question level. No question is described as a CHSE annual-paper PYQ.
 
@@ -47,10 +47,11 @@ The quota stops at 25. Original practice is labelled at question level. No quest
 
 | Source tier | Selected | Notes |
 |---|---:|---|
-| Elements textbook | 6 | Exercise 13(a), written-response tasks restated with their original data and exercise locators. |
-| Official CHSE Question Bank | 4 | Three-dimensional Geometry Q2, Q8, Q9 and Q10; each selected stem and original data are retained in the Board bank. These are question-bank exercises, not annual PYQs. |
-| Original CHSE-pattern practice | 20 | Independently written only after selected Elements and official CHSE question-bank items; fills remaining skills and multi-step worked-answer coverage. Items are labelled as practice, not attributed to CHSE. |
-| Verified annual CHSE PYQ | 0 | No actual annual paper question was upgraded to PYQ without an inspected official paper. |
+| Elements textbook | 16 | Exercise 13(a): Q3(b), Q4(a–d), Q5(a–c), Q6(a–f), Q7 and Q8. The false collinearity statement in Q3(a) was excluded because its printed coordinates do not satisfy the claim. |
+| Official CHSE Question Bank | 4 | Three-dimensional Geometry Q2, Q8, Q9 and Q10; stems and original data are retained. These are question-bank tasks, not annual PYQs. |
+| Government workbook | 10 | Chapter 12: Group A (MCQ) Q2, Q10, Q13, Q16, Q17; Group B (Fill in the blanks) Q7, Q10, Q12, Q14; Long Type Q1. Restated as fully worked written responses. |
+| Original CHSE-pattern practice | 0 | All 30 selected questions have a source locator; no filler questions were added. |
+| Verified annual CHSE PYQ | 0 | No annual examination paper question is claimed. |
 
 ## JEE Main 2027 — exact source allocation
 
@@ -59,11 +60,11 @@ The quota stops at 25. Original practice is labelled at question level. No quest
 | Tier | Selected | Notes |
 |---|---:|---|
 | Official-paper-verified PYQs | 0 | No selected question was represented as directly matched to an original official NTA paper in this audit. |
-| Third-party paper records | 20 | Seventeen entries have a paper/date/shift/question locator in the Parth Goyal archive; three additional 2026 archive records supplied the complete stem and key but did not expose a full paper/date/question locator in the retrieved record. All 20 remain secondary-source records, not official-paper-verified. |
+| Third-party paper records | 20 | All 20 have a full year/date/shift/question locator in the Parth Goyal archive. They remain secondary-source paper records, not official-paper-verified against original NTA PDFs in this audit. |
 | Published sample / publisher practice | 0 | The third-party paper tier fills the quota. |
 | Original practice | 0 | No filler after reaching 20. |
 
-Primary discovery ledger: [JEE Main 3D Geometry PYQ archive (39 paper-labelled records from 2025–2026)](https://jee.parthgoyal.in/jee-main-pyq/mathematics/three-dimensional-geometry/). The archive reports 39 questions and its own NTA-key/solution checks; the project keeps their status at the third-party tier unless an original paper is independently inspected. Only current line-geometry topics were selected; plane material was excluded. Seventeen Quiz labels preserve the full paper/date/shift/question locator; the other three are explicitly marked as archive records with no full locator in the retrieved entry, rather than inventing missing metadata.
+Primary discovery ledger: [JEE Main 3D Geometry PYQ archive (39 paper-labelled records from 2025–2026)](https://jee.parthgoyal.in/jee-main-pyq/mathematics/three-dimensional-geometry/). The archive reports 39 questions and its own NTA-key/solution checks; the project keeps their status at the third-party tier unless an original paper is independently inspected. Only current line-geometry topics were selected; plane material was excluded. All 20 Quiz labels preserve the full paper/date/shift/question locator.
 
 A second pool was checked for cross-coverage: [PrepWiser Three-Dimensional Geometry JEE Main PYQ PDF (2020–2026)](https://prepwiser.in/pyq-pdfs/mathematics/PrepWiser_Three-Dimensional-Geometry_JEE-Main-PYQs.pdf). Its historical collection includes older plane questions; these were excluded from current Main preparation. It was not needed to fill the quota.
 
