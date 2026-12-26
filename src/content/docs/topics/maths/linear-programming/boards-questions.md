@@ -8,7 +8,7 @@ sidebar:
 
 # Linear Programming — Boards Questions
 
-**30 questions exactly · 18 Elements of Mathematics textbook questions + 8 official CHSE Question Bank questions + 4 Government of Odisha workbook questions.**
+**30 questions exactly · 17 Elements of Mathematics textbook questions + 8 official CHSE Question Bank questions + 5 Government of Odisha workbook questions.**
 
 *Question sources and exact locators are listed in the Resources page. Mark groups below indicate suggested answer depth only; they are not official CHSE mark allocations unless a question is individually verified against an actual annual Board paper.*
 
@@ -43,42 +43,7 @@ $
 \end{aligned}}
 $
 
-### 2 - Formulate the poultry-farm stocking problem
-
-**Practice · Elements of Mathematics, Class XII, Exercise 3(a), Q4 · suggested 2-mark depth**
-
-A poultry farmer can invest at most ₹3,000 and house no more than 30 hens. An old hen costs ₹80 and a young hen costs ₹140. Old hens lay 4 eggs per week and young hens lay 5 eggs per week. Eggs sell for ₹5 each. Weekly feed costs are ₹5 per old hen and ₹8 per young hen. Formulate a model to determine the numbers of each type for a weekly profit target above ₹300.
-
-**Solution**
-
-Let $x$ and $y$ be the numbers of old and young hens.
-
-The investment and housing constraints are
-
-$
-80x+140y\le3000,\qquad x+y\le30.
-$
-
-Weekly egg revenue is $5(4x+5y)=20x+25y$. Weekly feed cost is $5x+8y$. Therefore the net weekly contribution is
-
-$
-Z=(20x+25y)-(5x+8y)=15x+17y.
-$
-
-The LPP is
-
-$
-\boxed{\begin{aligned}
-\text{Maximize }&Z=15x+17y\\
-\text{subject to }&80x+140y\le3000,\\
-&x+y\le30,\\
-&x,y\ge0.
-\end{aligned}}
-$
-
-The stated ₹300 is the target to be exceeded by the resulting weekly profit; it is not a resource limit. The model must be checked to see whether its optimal value exceeds ₹300.
-
-### 3 - Find the feasible region between two parallel boundaries
+### 2 - Find the feasible region between two parallel boundaries
 
 **Official CHSE Odisha Question Bank · Linear Programming, Q2 (PDF p.19) · suggested 2-mark depth**
 
@@ -110,7 +75,7 @@ $
 
 The region lies in the first quadrant between the parallel lines $y=x/2$ and $y=x/2+7/2$. It extends indefinitely to the right, so the feasible region is **unbounded**.
 
-### 4 - Find the feasible region under three restrictions
+### 3 - Find the feasible region under three restrictions
 
 **Official CHSE Odisha Question Bank · Linear Programming, Q7 (PDF p.20) · suggested 2-mark depth**
 
@@ -134,7 +99,7 @@ $
 
 The region is non-empty and bounded.
 
-### 5 - State the general form and components of an LPP
+### 4 - State the general form and components of an LPP
 
 **Official CHSE Odisha Question Bank · Linear Programming, Q9 (PDF p.20) · suggested 2-mark depth**
 
@@ -786,7 +751,7 @@ $
 \boxed{Z_{\max}=100\text{ at }(5,0)}
 $
 
-### 13 - Check feasibility and solve the official three-constraint model
+### 13 - Check feasibility of two candidate solutions
 
 **Official CHSE Odisha Question Bank · Linear Programming, Q4 (PDF p.19) · suggested 5-mark depth**
 
@@ -1047,3 +1012,49 @@ Therefore,
 $
 \boxed{Z_{\min}=160\text{ at }(x_1,x_2)=(4,2)}
 $
+
+### 20 - Solve the Government workbook mixed-constraint maximization problem
+
+**Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q6 · suggested 5-mark depth**
+
+Maximize $Z=2x+10y$ subject to
+
+$
+x+2y\le40,\qquad3x+y\ge30,\qquad x,y\ge0.
+$
+
+**Solution**
+
+The boundary lines are
+
+$
+x+2y=40,\qquad3x+y=30.
+$
+
+Their intersection is obtained by solving the simultaneous equations. From the second equation, $y=30-3x$. Substitute into the first:
+
+$
+x+2(30-3x)=40
+\Rightarrow -5x=-20
+\Rightarrow x=4,\quad y=18.
+$
+
+Find the feasible axis endpoints:
+
+- On the $x$-axis ($y=0$), the constraints give $10\le x\le40$, so the endpoints are $(10,0)$ and $(40,0)$.
+- On the $y$-axis ($x=0$), the constraints require $y\le20$ and $y\ge30$, which cannot both hold. There is no feasible vertex on the positive $y$-axis.
+
+The feasible vertices are $(10,0)$, $(40,0)$ and $(4,18)$.
+
+| Vertex | $Z=2x+10y$ |
+|---|---:|
+| $(10,0)$ | $20$ |
+| $(40,0)$ | $80$ |
+| $(4,18)$ | $188$ |
+
+Therefore,
+
+$
+\boxed{Z_{\max}=188\text{ at }(x,y)=(4,18)}
+$
+
