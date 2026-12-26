@@ -856,7 +856,7 @@ $
 \boxed{Z_{\min}=6\text{ at }(0,2)}
 $
 
-### 14 - Solve the official CHSE multiple-optimum problem
+### 15 - Solve the official CHSE multiple-optimum problem
 
 **Official CHSE Odisha Question Bank · Linear Programming, Q3 (PDF p.26) · suggested 5-mark depth**
 
@@ -892,7 +892,7 @@ $
 \left(\frac{19}{5},\frac45\right)\text{ and }(5,5)}
 $
 
-### 14 - Formulate and solve the furniture dealer's profit problem
+### 16 - Formulate and solve the furniture dealer's profit problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q1 · suggested 5-mark depth**
 
@@ -933,7 +933,7 @@ $
 
 The dealer should buy 10 tables and 50 chairs.
 
-### 14 - Formulate and solve the two-cake production problem
+### 17 - Formulate and solve the two-cake production problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q2 · suggested 5-mark depth**
 
@@ -976,7 +976,7 @@ $
 
 The maximum production is 20 cakes of the first kind and 10 of the second kind.
 
-### 14 - Solve the Government workbook two-constraint maximization problem
+### 18 - Solve the Government workbook two-constraint maximization problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q3 · suggested 5-mark depth**
 
@@ -1012,7 +1012,7 @@ $
 \boxed{Z_{\max}=392\text{ at }(x,y)=(8,12)}
 $
 
-### 14 - Solve the Government workbook three-constraint minimization problem
+### 19 - Solve the Government workbook three-constraint minimization problem
 
 **Government of Odisha, SCSTRTI Class XII Mathematics Workbook (2022) · Chapter 3, Group C, Long Q4 · suggested 5-mark depth**
 
