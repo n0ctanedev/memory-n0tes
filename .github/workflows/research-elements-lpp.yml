@@ -1,0 +1,35 @@
+name: Temporary Elements LPP source inspection
+
+on:
+  push:
+    branches:
+      - research/lpp-elements-2017-inspection
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+      - name: Download and inspect the prescribed Elements textbook
+        run: |
+          mkdir -p /tmp/elements
+          curl --fail --location --retry 4 --retry-all-errors 'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf' --output /tmp/elements/elements-math-part-1.pdf
+          file /tmp/elements/elements-math-part-1.pdf
+          pdfinfo /tmp/elements/elements-math-part-1.pdf | tee /tmp/elements/pdfinfo.txt
+          sha256sum /tmp/elements/elements-math-part-1.pdf | tee /tmp/elements/sha256.txt
+          pdftotext -layout -enc UTF-8 /tmp/elements/elements-math-part-1.pdf /tmp/elements/elements-math-part-1.txt
+          grep -in -E 'linear programming|exercise 3|feasible region|objective function' /tmp/elements/elements-math-part-1.txt | head -100 | tee /tmp/elements/lpp-hits.txt
+          pdftoppm -f 1 -l 80 -jpeg -r 110 /tmp/elements/elements-math-part-1.pdf /tmp/elements/page
+      - uses: actions/upload-artifact@v4
+        with:
+          name: elements-lpp-source-inspection
+          path: /tmp/elements/
+          if-no-files-found: error
+          retention-days: 1
