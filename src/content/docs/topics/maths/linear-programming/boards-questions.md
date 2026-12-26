@@ -395,9 +395,10 @@ The boundary equations are $x_1+x_2=1$ and $3x_1+x_2=3/2$.
 Their intersection is
 
 $
-x_1+x_2=1,\quad3x_1+x_2=\frac32
-\quad\Rightarrow\quad
-(x_1,x_2)=\left(\frac14,\frac34\right).
+\begin{aligned}
+x_1+x_2&=1,\quad3x_1+x_2=\frac32,\\
+&\Rightarrow (x_1,x_2)=\left(\frac14,\frac34\right).
+\end{aligned}
 $
 
 The feasible vertices are $(0,0)$, $(0,1)$, $(1/2,0)$ and $(1/4,3/4)$.
@@ -533,10 +534,12 @@ $
 The feasible corner points are found from the axes and pairwise intersections of the three boundary lines:
 
 $
-(0,0),\quad\left(0,\frac{15}{4}\right),\quad
+\begin{gathered}
+(0,0),\quad\left(0,\frac{15}{4}\right),\\
 \left(\frac23,\frac{10}{3}\right),\quad
-\left(\frac73,\frac53\right),\quad
-\left(\frac72,0\right).
+\left(\frac73,\frac53\right),\\
+\left(\frac72,0).
+\end{gathered}
 $
 
 | Vertex | $Z=5x_1+7x_2$ |
@@ -570,9 +573,11 @@ Also give two other points that maximize $Z$.
 The feasible corner points are
 
 $
+\begin{gathered}
 \left(0,\frac{10}{3}\right),\quad
-\left(0,\frac{65}{12}\right),\quad
+\left(0,\frac{65}{12}\right),\\
 \left(\frac{19}{5},\frac45\right),\quad(5,5).
+\end{gathered}
 $
 
 | Vertex | $Z=14x_1-4x_2$ |
@@ -585,16 +590,19 @@ $
 The two adjacent corners $(19/5,4/5)$ and $(5,5)$ give the same maximum. Every point on the edge segment joining them is also optimal. For example, two other optimal points are
 
 $
-\left(\frac{22}{5},\frac{29}{10}\right)
-\quad\text{and}\quad
+\begin{gathered}
+\left(\frac{22}{5},\frac{29}{10}\right)\quad\text{and}\\
 \left(\frac{47}{10},\frac{79}{20}\right).
+\end{gathered}
 $
 
 Both lie on the segment and give $Z=50$.
 
 $
-\boxed{Z_{\max}=50\text{ at every point on the segment joining }
-\left(\frac{19}{5},\frac45\right)\text{ and }(5,5)}
+\boxed{\begin{gathered}
+Z_{\max}=50\text{ at every point on the segment joining}\\
+\left(\frac{19}{5},\frac45\right)\text{ and }(5,5)
+\end{gathered}}
 $
 
 ### 9 - Reduce a three-variable model to two variables and solve it
@@ -604,8 +612,10 @@ $
 Maximize $Z=10x_1+12x_2+8x_3$ subject to
 
 $
-x_1+2x_2\le30,\quad5x_1-7x_3\ge12,\quad
-x_1+x_2+x_3=20,\quad x_1,x_2,x_3\ge0.
+\begin{aligned}
+x_1+2x_2&\le30,\quad5x_1-7x_3\ge12,\\
+x_1+x_2+x_3&=20,\quad x_1,x_2,x_3\ge0.
+\end{aligned}
 $
 
 The textbook hint asks that $x_3$ be eliminated. **Source clarification:** the printed exercise lists only $x_1,x_2\ge0$ on its final sign line. Because $x_3$ is the quantity of a third product, this worked formulation makes the natural non-negativity condition $x_3\ge0$ explicit; without that interpretation, the additional restriction $x+y\le20$ would not follow from the printed line.
@@ -623,8 +633,10 @@ Put $x=x_1$ and $y=x_2$. The non-negativity of $x_3$ gives $x+y\le20$.
 The second inequality becomes
 
 $
-5x-7(20-x-y)\ge12
-\quad\Rightarrow\quad12x+7y\ge152.
+\begin{aligned}
+5x-7(20-x-y)&\ge12\\
+&\Rightarrow12x+7y\ge152.
+\end{aligned}
 $
 
 The first constraint is $x+2y\le30$.
@@ -650,8 +662,10 @@ $
 The feasible vertices are
 
 $
-\left(\frac{94}{17},\frac{208}{17}\right),\quad
-(10,10),\quad\left(\frac{38}{3},0\right),\quad(20,0).
+\begin{gathered}
+\left(\frac{94}{17},\frac{208}{17}\right),\quad(10,10),\\
+\left(\frac{38}{3},0\right),\quad(20,0).
+\end{gathered}
 $
 
 The objective values are respectively $220$, $220$, $556/3$ and $200$. The maximum value $220$ is attained at both adjacent vertices where $x+2y=30$; it is attained along the whole segment joining them.
@@ -667,8 +681,10 @@ $
 Minimize $Z=20x_1+10x_2$ subject to
 
 $
-x_1+2x_2\le40,\quad3x_1+x_2\ge30,\quad
-4x_1+3x_2\ge60,\quad x_1,x_2\ge0.
+\begin{aligned}
+x_1+2x_2&\le40,\quad3x_1+x_2\ge30,\\
+4x_1+3x_2&\ge60,\quad x_1,x_2\ge0.
+\end{aligned}
 $
 
 **Solution**
@@ -699,8 +715,10 @@ $
 Maximize $Z=4x_1+3x_2$ subject to
 
 $
-x_1+x_2\le50,\quad x_1+2x_2\le80,\quad
-2x_1+x_2\ge20,\quad x_1,x_2\ge0.
+\begin{aligned}
+x_1+x_2&\le50,\quad x_1+2x_2\le80,\\
+2x_1+x_2&\ge20,\quad x_1,x_2\ge0.
+\end{aligned}
 $
 
 **Solution**
@@ -764,8 +782,10 @@ $
 subject to
 
 $
-5x+3y\le30,\quad x+2y\le12,\quad
-2x+5y\le20,\quad x,y\ge0.
+\begin{aligned}
+5x+3y&\le30,\quad x+2y\le12,\\
+2x+5y&\le20,\quad x,y\ge0.
+\end{aligned}
 $
 
 Test whether $(2,3)$ and $(-3,4)$ are feasible solutions.
@@ -828,10 +848,12 @@ $
 Minimize $Z=6x+9y$ subject to
 
 $
-x+12y\le65,\qquad
-7x-2y\le25,\qquad
-2x+3y\ge10,\qquad
-x,y\ge0.
+\begin{aligned}
+x+12y&\le65,\\
+7x-2y&\le25,\\
+2x+3y&\ge10,\\
+x,y&\ge0.
+\end{aligned}
 $
 
 **Solution**
@@ -857,10 +879,11 @@ The $y$-axis intersections relevant to the feasible region are obtained by setti
 The intersection of $x+12y=65$ and $7x-2y=25$ is $(5,5)$. It satisfies the remaining inequality, so the feasible vertices are
 
 $
+\begin{gathered}
 \left(0,\frac{10}{3}\right),\quad
-\left(0,\frac{65}{12}\right),\quad
-\left(\frac{19}{5},\frac45\right),\quad
-(5,5).
+\left(0,\frac{65}{12}\right),\\
+\left(\frac{19}{5},\frac45\right),\quad(5,5).
+\end{gathered}
 $
 
 Evaluate the objective at each vertex:
@@ -875,9 +898,11 @@ Evaluate the objective at each vertex:
 The minimum value $30$ occurs at both $(0,10/3)$ and $(19/5,4/5)$. Since these endpoints lie on the same feasible boundary segment $2x+3y=10$ and the objective is linear, every point on the segment joining them is also optimal.
 
 $
-\boxed{Z_{\min}=30\text{ on the segment joining }
+\boxed{\begin{gathered}
+Z_{\min}=30\text{ on the segment joining}\\
 \left(0,\frac{10}{3}\right)\text{ and }
-\left(\frac{19}{5},\frac45\right)}
+\left(\frac{19}{5},\frac45\right)
+\end{gathered}}
 $
 
 ### 16 - Formulate and solve the furniture dealer's profit problem
@@ -916,7 +941,7 @@ The feasible vertices are $(0,0)$, $(20,0)$, $(10,50)$ and $(0,60)$.
 Therefore,
 
 $
-\boxed{Z_{\max}=₹6,250\text{ at }(x,y)=(10,50)}
+\boxed{Z_{\max}=6250\text{ rupees at }(x,y)=(10,50)}
 $
 
 The dealer should buy 10 tables and 50 chairs.
@@ -981,8 +1006,10 @@ The boundary lines are $x+y=20$ and $3x+2y=48$.
 Solving simultaneously:
 
 $
-x+y=20,\quad3x+2y=48
-\Rightarrow x=8,\ y=12.
+\begin{aligned}
+x+y&=20,\quad3x+2y=48\\
+&\Rightarrow x=8,\ y=12.
+\end{aligned}
 $
 
 The feasible vertices are $(0,0)$, $(16,0)$, $(8,12)$ and $(0,20)$.
@@ -1007,10 +1034,12 @@ $
 Minimize $Z=20x_1+40x_2$ subject to
 
 $
-36x_1+6x_2\ge108,\quad
-3x_1+12x_2\ge36,\quad
-2x_1+x_2\ge10,\quad
-x_1,x_2\ge0.
+\begin{aligned}
+36x_1+6x_2&\ge108,\\
+3x_1+12x_2&\ge36,\\
+2x_1+x_2&\ge10,\\
+x_1,x_2&\ge0.
+\end{aligned}
 $
 
 **Solution**
@@ -1057,9 +1086,11 @@ $
 Their intersection is obtained by solving the simultaneous equations. From the second equation, $y=30-3x$. Substitute into the first:
 
 $
-x+2(30-3x)=40
-\Rightarrow -5x=-20
-\Rightarrow x=4,\quad y=18.
+\begin{aligned}
+x+2(30-3x)&=40\\
+&\Rightarrow -5x=-20\\
+&\Rightarrow x=4,\quad y=18.
+\end{aligned}
 $
 
 Find the feasible axis endpoints:
