@@ -151,6 +151,8 @@ This is not a separate CHSE Class XII chapter, carries no Class XII marks, and i
 
 ### C7. Alcohols, Phenols and Ethers
 
+**Memory N0ctane chapter:** [Alcohols, Phenols and Ethers](/topics/chem/alcohols-phenols-and-ethers/)
+
 **CHSE Odisha**
 - Alcohols: nomenclature, preparation and physical/chemical properties of **primary alcohols only**; identification of primary, secondary and tertiary alcohols; dehydration mechanism; uses with special reference to methanol and ethanol.
 - Phenols: nomenclature, preparation, physical/chemical properties, acidic nature, electrophilic substitution and uses.
