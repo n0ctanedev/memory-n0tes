@@ -65,8 +65,8 @@ The workbook's Group A objective section is also used in the General MCQ bank, s
 
 | Selected source tier | Questions | Count |
 |---|---|---:|
-| Government of Odisha Class XII Mathematics Workbook, Chapter 3, Group A | Q1–Q7, Q9 and Q10 | 8 |
-| NCERT Exemplar Problems, Class XII Mathematics, Chapter 12 — Linear Programming | Objective Example 7; Q26 and Q32–Q34; True/False Q42–Q44 | 7 |
+| Government of Odisha Class XII Mathematics Workbook, Chapter 3, Group A | Q1–Q5, Q7, Q9 and Q10 | 8 |
+| NCERT Exemplar Problems, Class XII Mathematics, Chapter 12 — Linear Programming | Objective Example 7; Q26 and Q32–Q34; True/False Q42–Q44 | 8 |
 | Original practice — not a PYQ | Independently authored questions covering feasibility, boundedness, infeasibility, objective evaluation, multiple optima, formulation and the corner-point principle | 9 |
 | **Total** |  | **25** |
 
