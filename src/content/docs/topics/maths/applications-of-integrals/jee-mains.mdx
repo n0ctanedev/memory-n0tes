@@ -93,29 +93,32 @@ A&=\int_1^9\left(\frac{27}{y}-\sqrt y\right)dy\\
 $
 </Quiz>
 
-<Quiz id="aoi-main-pyq-2026-jan28-s1" title="JEE Main 2026 · 28 January · Shift 1">
-**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-170/)
+<Quiz id="aoi-main-pyq-2025-jan28-s2-misc" title="JEE Main 2025 · 28 January · Shift 2">
+**Third-party paper record · not independently verified against the original NTA paper/key.** [Question locator](https://www.molsynapse.com/maths/jee-main/area-under-curves/q/main-math-area-under-curves-152/)
 
-The area of
-$
-R=\{(x,y):xy\le8,\quad1\le y\le x^2,\quad x\ge0\}
-$
+The area of the region bounded by
+\[
+x(1+y^2)=1,\qquad y^2=2x
+\]
 is:
 
-- [x] (A) $\frac32(24\ln2-7)$
-- [ ] (B) $\frac13(40\ln2+27)$
-- [ ] (C) $\frac32(20\ln2+9)$
-- [ ] (D) $\frac13(49\ln2-15)$
+- [ ] (A) $2\left(\frac\pi2-\frac13\right)$
+- [x] (B) $\frac\pi2-\frac13$
+- [ ] (C) $\frac\pi4-\frac13$
+- [ ] (D) $\frac12\left(\frac\pi2-\frac13\right)$
 
-The parabolas meet $y=1$ at $x=1$, and the parabola and hyperbola meet at $(2,4)$. The hyperbola meets $y=1$ at $x=8$. Thus
-$
+Write both curves as $x$ in terms of $y$:
+\[
+x_{right}=\frac1{1+y^2},\qquad x_{left}=\frac{y^2}{2}.
+\]
+Their intersections satisfy $y^2(1+y^2)=2$, giving $y=\pm1$. Therefore
+\[
 \begin{aligned}
-A&=\int_1^2(x^2-1)dx+\int_2^8\left(\frac8x-1\right)dx\\
-&=\frac43+16\ln2-6\\
-&=16\ln2-\frac{14}{3}.
+A&=\int_{-1}^{1}\left(\frac1{1+y^2}-\frac{y^2}{2}\right)dy\\
+&=2\tan^{-1}(1)-\frac13\\
+&=\frac\pi2-\frac13.
 \end{aligned}
-$
-This is option A.
+\]
 </Quiz>
 
 <Quiz id="aoi-main-pyq-2026-jan21-s2" title="JEE Main 2026 · 21 January · Shift 2">

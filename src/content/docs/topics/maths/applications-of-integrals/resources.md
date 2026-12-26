@@ -50,13 +50,14 @@ The published bank contains **20 questions exactly**: **2 official-paper-verifie
 
 **MolSynapse selections (18 third-party records)**
 
-- JEE Main 2026: 6 April Shift 1 (record 177); 5 April Shift 1 (175); 28 January Shift 1 (170); 21 January Shift 2 (163).
-- JEE Main 2025: 8 April Shift 2 (161); 7 April Shift 2 (160); 3 April Shift 2 (157); 29 January Shift 1 (153); 28 January Shift 1 (151).
+- JEE Main 2026: 6 April Shift 1 (record 177); 5 April Shift 1 (175); 21 January Shift 2 (163).
+- JEE Main 2025: 28 January Shift 2 (record 152), a distinct miscellaneous-area question added in place of a duplicate.
+- JEE Main 2025: 8 April Shift 2 (161); 7 April Shift 2 (160); 3 April Shift 2 (157); 29 January Shift 1 (153); 28 January Shift 1 (151); 28 January Shift 2, miscellaneous area under curves (152).
 - JEE Main 2024: 4 April Shift 2 (134); 31 January Shift 1 (128); 29 January Shift 2 (125); 27 January Shift 2 (123); 27 January Shift 1 (122).
 - JEE Main 2023: 8 April Shift 1 (112); 6 April Shift 1 (110); 30 January Shift 2 (103).
 - JEE Main 2022: 25 July Shift 1 (87).
 
-The 2024 4 April Shift 2 record 134 is a different stem from the retained 2026 LumiPrep record and is not a duplicate. Another 2023 record (MolSynapse 109) has the same inequality-defined region as 2026 record 170 with different exam metadata, so it was excluded as a duplicate rather than counted twice. Candidates outside this selected set remain source-audit material and do not appear in the published bank.
+The 2024 4 April Shift 2 record 134 is a different stem from the retained 2026 LumiPrep record and is not a duplicate. The 2026 record 170 (and a second archive entry, record 109, with the same inequality-defined region) duplicates JEE Advanced 2019 Paper 1 Q4, which is retained in the separate JEE Advanced bank. Both Main candidates are excluded from the selected set to prevent a cross-bank duplicate. Candidates outside this selected set remain source-audit material and do not appear in the published bank.
 
 All response types are preserved: the source archive's single-correct items remain multiple choice; its numerical-response questions use native exact-response blanks. Each answer has been recalculated independently. Source identity and answer-check status are distinct: third-party archive attribution does not become official-paper verification.
 
