@@ -65,16 +65,16 @@ The workbook's Group A objective section is also used in the General MCQ bank, s
 
 | Selected source tier | Questions | Count |
 |---|---|---:|
-| Government of Odisha Class XII Mathematics Workbook, Chapter 3, Group A | Q1–Q5, Q7, Q9 and Q10 | 8 |
-| NCERT Exemplar Problems, Class XII Mathematics, Chapter 12 — Linear Programming | Objective Example 7; Q26 and Q32–Q34; True/False Q42–Q44 | 8 |
-| Original practice — not a PYQ | Independently authored questions covering feasibility, boundedness, infeasibility, objective evaluation, multiple optima, formulation and the corner-point principle | 9 |
+| Government of Odisha Class XII Mathematics Workbook, Chapter 3, Group A | Q1–Q5, Q9 and Q10 | 7 |
+| NCERT Exemplar Problems, Class XII Mathematics, Chapter 12 — Linear Programming | Example 7; Q26; Q32–Q33 grouped as one shared-stem problem; Q34; True/False Q42–Q44 | 7 |
+| Original practice — not a PYQ | Independently authored questions covering feasibility, boundedness, infeasibility, objective evaluation, multiple optima, mixed-bound formulation and the corner-point principle | 11 |
 | **Total** |  | **25** |
 
 The LPP one-mark items in the official CHSE Question Bank are short-response or fill-in forms, not choice questions. They are not converted into MCQs. The workbook MCQs are selected only where their source answer and all objective-function calculations check out. NCERT Exemplar fill-in items and source questions requiring an uninspected graph are not changed into choice questions.
 
-**Workbook Q6 and Q8 exclusions:** Q6 duplicates the official CHSE Question Bank's Board problem on the same objective function and constraint, so the official item is retained in Boards Questions and the workbook version is omitted from General MCQ. Q8 is also excluded because its printed answer options do not agree with the stated objective and constraints: it gives $Z=5x+3y$, $3x+5y\le15$, $5x+2y\le10$, and non-negative variables. Solving the two active boundaries gives $(x,y)=(20/19,45/19)$, hence $Z=235/19$; the choices do not include that result. [The workbook's official PDF](https://scstrti.in/images/phocagallery/books/workbook/xii/xii_sc_math_q.pdf) is the source record.
+**Workbook Q6–Q8 exclusions:** Q6 duplicates the official CHSE Question Bank's Board problem on the same objective function and constraint, so the official item is retained in Boards Questions and the workbook version is omitted from General MCQ. Q7 changes only the right-hand-side number of Elements Exercise 3(b), Q2, so it is not counted as a distinct question. Q8 is also excluded because its printed answer options do not agree with the stated objective and constraints: it gives $Z=5x+3y$, $3x+5y\le15$, $5x+2y\le10$, and non-negative variables. Solving the two active boundaries gives $(x,y)=(20/19,45/19)$, hence $Z=235/19$; the choices do not include that result. [The workbook's official PDF](https://scstrti.in/images/phocagallery/books/workbook/xii/xii_sc_math_q.pdf) is the source record.
 
-**NCERT Exemplar Q45 exclusion:** the available answer-key transcriptions consulted were inconsistent with the statement's unbounded-region case. It is not used. Exemplar Q28 and Q29 depend on a separate graphical figure; they were not used without reproducing that source figure. Fill-in and written-response exercises are not converted to MCQs.
+**NCERT Exemplar shared stem:** Q32 and Q33 both refer to the same feasible-region corner points. Both separate objective prompts are preserved in the interactive bank, but the matching `question-group` marker makes them count as one distinct source problem. **NCERT Exemplar Q45 exclusion:** the available answer-key transcriptions consulted were inconsistent with the statement's unbounded-region case. It is not used. Exemplar Q28 and Q29 depend on a separate graphical figure; they were not used without reproducing that source figure. Fill-in and written-response exercises are not converted to MCQs.
 
 ### NCERT Exemplar reference
 
@@ -107,7 +107,7 @@ The channel's public listings identify the chapter coverage, official channel an
 | Page | Exact count | Verified source allocation |
 |---|---:|---|
 | Boards Questions | **30** | 17 Elements + 8 official CHSE Question Bank + 5 Government of Odisha workbook |
-| General MCQ | **25** | 8 Government workbook MCQs + 8 NCERT Exemplar objective questions + 9 original practice |
+| General MCQ | **25** | 7 Government workbook MCQs + 7 NCERT Exemplar distinct problems (Q32–Q33 count once) + 11 original practice |
 | JEE Main | Not applicable | LPP is not in the 2027 Paper 1 Mathematics syllabus |
 | JEE Advanced | Not applicable | No current LPP scope is claimed; 2027 syllabus not published at audit |
 | NEET | Not applicable | NEET has no Mathematics paper |
