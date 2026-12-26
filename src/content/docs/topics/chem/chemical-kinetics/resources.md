@@ -68,13 +68,26 @@ Both existing SVG assets were retained after checking the axes/curves, scientifi
 - **Scope boundary:** The previous BFC-based trim removed Arrhenius equation, activation energy and collision theory; all three are regular CHSE Class XII Unit III topics and are now restored. Detailed enzyme/homogeneous/heterogeneous catalysis and solid-catalyst activity/selectivity, pressure as an additional rate factor, and surface-area/nature/light effects remain outside the named CHSE core unless a newer official subject-specific source adds them. Pseudo-first-order treatment remains NCERT textbook context, not a separately listed CHSE Unit III topic. The catalyst as a rate factor remains in the Board bank.
 - **PYQ search status:** CHSE 2025 Set B/C, 2024 Set D/regular, and 2023 Set A Chemistry paper records were located through [ExamSiri's Odisha Chemistry archive](https://www.examsiri.com/board/odisha/class12/chemistry). Their Google Drive previews did not expose inspectable paper contents in this research pass; the 2026 paper page still listed its PDF as forthcoming. No question is therefore mislabelled as a verified annual-paper PYQ. If an inspectable official booklet becomes available, map chapter questions and keys before adding a PYQ label.
 - **Question-count / presentation audit:** 30 distinct visible written-response questions; all are Probable, not PYQ. No Quiz, QuizResults, details, summary or collapsed answer wrappers. Every question has its worked answer immediately below it. Q27 uses the existing theme-aware activation-energy/catalysis SVG from the chapter asset directory; no new diagram was introduced.
-## Chemical Kinetics General MCQ — content and quality audit
+## Chemical Kinetics General MCQ — exact source-tier audit
 
-- **Bank:** 25 unique original practice MCQs, 0 PYQs. It retains the 20 strongest core items plus all five higher-reasoning synthesis items; five lower-value recall/unit-definition items were removed to keep the exact quota.
-- **Source basis:** concepts are checked against NCERT Class XII Chemistry, Chemical Kinetics, and the relevant published syllabi: [NTA JEE Main 2027 Chemistry syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/), [NMC/NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) and [JEE Advanced 2026 Chemistry syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). The questions are independently authored; no item is represented as a PYQ or copied from an official paper.
-- **Coverage:** reaction-rate definitions and graph interpretation; stoichiometric rate expressions; experimental order and molecularity; zero-/first-order integrated laws and half-lives; kinetic plots; pseudo-first-order conditions; Arrhenius relation; effective collision, catalyst and enzyme concepts; plus five multi-step numerical/reasoning items on initial rates, completion-time, activation energy and catalyst effects.
-- **Answer audit:** all 30 items have four options, one keyed answer and a worked explanation. New numerical checks: Q26 order(A)=2/order(B)=1, k=2 L² mol⁻² s⁻¹, target rate 2.25×10⁻³ mol L⁻¹ s⁻¹; Q27 t1/2=8.61 min; Q28 Ea=55.3 kJ mol⁻¹; Q29 kcat/kuncat≈3.0×10³ under the stated equal-pre-exponential-factor assumption; Q30 remaining reactant=1%.
-- **Presentation:** stable unique Quiz IDs, exactly one QuizResults component, no disclosure wrappers, no custom scoring interface.
+**25 questions exactly: 11 official CHSE Chemistry Question Bank 2023 Group A MCQs + 14 NCERT Exemplar Class XII Chemistry Chapter 4 MCQs; 0 original practice and 0 annual-paper PYQ claims.**
+
+| Source tier | Selected | Source records |
+|---|---:|---|
+| Official CHSE Chemistry Question Bank 2023 · Unit III · Group A | **11** | Q1–Q5, Q8 and Q11–Q15; stems paraphrased and answer-checked. |
+| NCERT Exemplar Class XII Chemistry · Chapter 4 | **14** | MCQ Type-I Q1, Q2, Q3, Q7, Q9, Q11, Q14, Q15, Q16, Q18, Q19; MCQ Type-II Q2, Q9, Q10. Single- and multiple-correct formats are preserved. |
+| Original practice | **0** | The entire previous 25-item original-only set was removed. |
+| Annual CHSE/JEE/NEET PYQs | **0** | The CHSE question bank and NCERT Exemplar are published practice sources, not annual examination papers. |
+
+**First-tier exclusions:** CHSE Group A Q6 is malformed in the accessible transcription; Q7 omits the reaction order needed to determine its half-life result; Q9 duplicates the acid-hydrolysis item at Q8; and Q10 is corrupted/incomplete in the accessible source text. Group A Q16–Q25 are fill-in or short-response items, not MCQs, so they are not converted into invented choice questions. The quota is filled from the next published tier only after the 11 eligible CHSE MCQs are selected.
+
+**NCERT Exemplar selection and exclusions:** 14 items are adapted from the published MCQ Type-I and Type-II sections. Diagram-dependent candidates without a reliable accompanying figure were not selected. All selected stems were independently checked and have an answer key and worked explanation. The negative-statement collision-theory item preserves its intended key: sufficient collision energy alone does not guarantee reaction; suitable orientation is also required.
+
+- [Official CHSE Odisha Chemistry Question Bank 2023, Unit III](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — primary source for the first 11 selected MCQs.
+- [NCERT Exemplar Class XII Chemistry, Chapter 4 — chapter locator](https://schools.aglasem.com/ncert-exemplar-class-12-chemistry-chapter-4/) — secondary locator for the published Exemplar questions; [official NCERT Exemplar index](https://www.ncert.nic.in/exemplar-problems.php) identifies the official source series.
+- [NTA JEE Main 2027 Chemistry syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/), [NMC/NTA NEET UG 2026 syllabus](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) and [JEE Advanced 2026 Chemistry syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) were used as scope cross-checks, not as question-bank sources.
+
+**Validation:** 25 unique stable Quiz IDs, four options per question, one or more keyed answers according to the preserved source response type, post-submission explanations, one QuizResults component and zero disclosure wrappers.
 
 ## Chemical Kinetics JEE Main — PYQ expansion and audit
 
