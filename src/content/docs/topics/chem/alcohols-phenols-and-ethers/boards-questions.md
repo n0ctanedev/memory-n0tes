@@ -11,6 +11,8 @@ sidebar:
 
 **30 distinct written-response questions exactly · 10 each in the suggested 2-, 3- and 5-mark sections.**
 
+## Quick navigation
+
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
 **Marking note:** Mark groups are suggested answer-depth guidance, not claims about the official allocation of the source prompts. The CHSE source is the official 2023 Chemistry Question Bank, not an annual Board PYQ. NCERT items are Exemplar practice, not CHSE PYQs. Every answer is shown in the normal page flow.
