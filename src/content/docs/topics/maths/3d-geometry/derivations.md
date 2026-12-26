@@ -27,7 +27,7 @@ $D^2=(Dl)^2+(Dm)^2+(Dn)^2$.
 
 Divide by $D^2$ (valid because the direction vector is non-zero):
 
-$\oxed{l^2+m^2+n^2=1}$.
+$\boxed{l^2+m^2+n^2=1}$.
 
 ## 2. Angle between two line directions
 
@@ -37,7 +37,7 @@ $\vec a\cdot\vec b=|\vec a|\,|\vec b|\cos\theta$.
 
 For two unoriented lines, reversing either direction does not change the geometric angle. Therefore choose the acute representative and take the absolute value:
 
-$\oxed{\cos\theta=\frac{|\vec a\cdot\vec b|}{|\vec a|\,|\vec b|}}$.
+$\boxed{\cos\theta=\frac{|\vec a\cdot\vec b|}{|\vec a|\,|\vec b|}}$.
 
 If a directed angle of the two vectors is asked, retain the sign and specify the angle range.
 
@@ -50,7 +50,7 @@ L_2:\vec r=\vec a_2+\mu\vec b_2$.
 
 The vectors $\vec b_1$, $\vec b_2$ and $\vec a_2-\vec a_1$ are coplanar exactly when their scalar triple product vanishes:
 
-$\oxed{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0}$.
+$\boxed{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0}$.
 
 This is the coplanarity test. For non-parallel lines, coplanarity means they intersect; if the directions are parallel, they may instead be coincident or distinct parallel lines. A non-zero value proves the lines are skew.
 
@@ -68,7 +68,7 @@ $\frac{(\vec a_2-\vec a_1)\cdot\vec n}{|\vec n|}$.
 
 Taking its magnitude gives
 
-$\oxed{d=\frac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}}$.
+$\boxed{d=\frac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}}$.
 
 The numerator is the absolute volume of the parallelepiped formed by the displacement and the two direction vectors; the denominator is the base area. Their quotient is its perpendicular height.
 
@@ -80,13 +80,13 @@ $|(\vec a_2-\vec a_1)\times\vec b|$.
 
 Divide by the base length $|\vec b|$:
 
-$\oxed{d=\frac{|(\vec a_2-\vec a_1)\times\vec b|}{|\vec b|}}$.
+$\boxed{d=\frac{|(\vec a_2-\vec a_1)\times\vec b|}{|\vec b|}}$.
 
 ## 6. Vector equation of a line through two points
 
 Let $A$ and $B$ have position vectors $\vec a$ and $\vec b$, with $A\ne B$. A general point on the line is obtained by starting at $A$ and travelling a real multiple of $\overrightarrow{AB}=\vec b-\vec a$:
 
-$\oxed{\vec r=\vec a+\lambda(\vec b-\vec a),\quad\lambda\in\mathbb R}$.
+$\boxed{\vec r=\vec a+\lambda(\vec b-\vec a),\quad\lambda\in\mathbb R}$.
 
 For $\lambda=0$ the point is $A$; for $\lambda=1$ it is $B$. Values between 0 and 1 give points on the segment; values outside that interval give points on the extensions.
 
@@ -98,7 +98,7 @@ These derivations are **not part of CHSE or JEE Main 2027 core**.
 
 For plane $Ax+By+Cz+D=0$, its normal is $\vec n=(A,B,C)$. For point $P(x_1,y_1,z_1)$, the signed projection of the displacement from any plane point onto the unit normal is the perpendicular distance:
 
-$\oxed{d=\frac{|Ax_1+By_1+Cz_1+D|}{\sqrt{A^2+B^2+C^2}}}$.
+$\boxed{d=\frac{|Ax_1+By_1+Cz_1+D|}{\sqrt{A^2+B^2+C^2}}}$.
 
 The denominator normalises the normal vector. The absolute value removes dependence on which side of the plane contains the point.
 
