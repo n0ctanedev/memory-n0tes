@@ -41,14 +41,17 @@ Enter: [[4]]
 <Quiz id="math-3d-main-2026-08apr-s2-q15" autoNumber={true} autoSubmit={true}>
 **Third-party paper record · JEE Main 2026 · 8 April · Shift 2 · Q15 · MCQ**
 
-Two parallel lines have common direction $(2,3,6)$ and pass through $A(1,2,-4)$ and $B(2,3,-5)$. Their shortest distance is:
+Let the foot of perpendicular from $P(\lambda,2,3)$ to
+$\frac{x-4}{1}=\frac{y-9}{2}=\frac{z-5}{1}$ be $F(1,\mu,2)$. The distance between
+$\frac{x-1}{2}=\frac{y-2}{3}=\frac{z+4}{6}$ and
+$\frac{x-\lambda}{2}=\frac{y-\mu}{3}=\frac{z+5}{6}$ is:
 
-- [ ] $\sqrt{146}$
-- [ ] $\dfrac{\sqrt{146}}{3}$
-- [x] $\dfrac{\sqrt{146}}7$
-- [ ] $\dfrac{\sqrt{146}}{14}$
+- [ ] $\frac{12}{7}$
+- [ ] $\frac{\sqrt{145}}{7}$
+- [x] $\frac{\sqrt{146}}{7}$
+- [ ] $\frac{\sqrt{143}}{7}$
 
-**Explanation:** $\overrightarrow{AB}=(1,1,-1)$. The distance is $\frac{|\overrightarrow{AB}\times(2,3,6)|}{7}$. The cross product is $(9,-8,1)$, with magnitude $\sqrt{146}$.
+**Explanation:** Since $F$ lies on the first line, its parameter is $-3$, so $\mu=3$. Perpendicularity gives $(F-P)\cdot(1,2,1)=0$, hence $\lambda=2$. The two required lines are parallel with direction $(2,3,6)$ and base points $(1,2,-4)$, $(2,3,-5)$. Therefore $d=\frac{|(1,1,-1)\times(2,3,6)|}{7}=\frac{\sqrt{146}}7$.
 </Quiz>
 
 <Quiz id="math-3d-main-2026-06apr-s2-q24" autoNumber={true} autoSubmit={true}>
@@ -304,45 +307,10 @@ The image $Q(\alpha,\beta,\gamma)$ of $P(1,0,3)$ in the line through $A(4,7,1)$ 
 **Explanation:** The line direction is $d=(-1,-2,2)$. Its perpendicular foot is $F=(5/3,7/3,17/3)$. The image is $Q=2F-P=(7/3,14/3,25/3)$; the coordinate sum is $46/3$.
 </Quiz>
 
-<Quiz id="math-3d-main-2025-04apr-s2-q14" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Main 2025 · 4 April · Shift 2 · Q14 · MCQ**
 
-Three lines meet pairwise at $P,Q,R$, where
-$P=(-2,1,0)$, $Q=(3,0,1)$ and $R=(0,3,2)$.
-The square of the area of triangle $PQR$ is:
 
-- [ ] 36
-- [x] 56
-- [ ] 64
-- [ ] 72
 
-**Explanation:** $PQ=(5,-1,1)$ and $PR=(2,2,2)$. Their cross product is $(-4,-8,12)$, so $A^2=\frac14(16+64+144)=56$.
-</Quiz>
 
-<Quiz id="math-3d-main-2025-04apr-s1-q14b" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Main 2025 · 4 April · Shift 1 · Q14 · MCQ**
 
-A line through a prescribed point is parallel to direction $(3,2,-2)$. Its foot of perpendicular from $(1,2,3)$ is $(3,5,9)$. The two points on the line at distance $2\sqrt{17}$ from the foot are $A,B$. Find $\overrightarrow{OA}\cdot\overrightarrow{OB}$.
-
-- [ ] 42
-- [ ] 45
-- [x] 47
-- [ ] 51
-
-**Explanation:** $A,B=F\pm2(3,2,-2)$ with $F=(3,5,9)$. Thus $A=(9,9,5)$ and $B=(-3,1,13)$. Their dot product is $-27+9+65=47$.
-</Quiz>
-
-<Quiz id="math-3d-main-2025-23jan-s2-q13" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Main 2025 · 23 January · Shift 2 · Q13 · MCQ**
-
-For the two statements about a triangle formed by points in the $xy$-plane that are constrained to be equidistant from a fixed point, which conclusion is recorded by the paper archive?
-
-- [ ] Only statement $S_2$ is true.
-- [x] Only statement $S_1$ is true.
-- [ ] Both $S_1$ and $S_2$ are true.
-- [ ] Neither $S_1$ nor $S_2$ is true.
-
-**Explanation:** The archive's question record and final-key listing identify only $S_1$ as correct. Use the original paper record for the complete geometric construction; this compressed locator is included for source tracking, not as a replacement for the original printed paper.
-</Quiz>
 
 <QuizResults />
