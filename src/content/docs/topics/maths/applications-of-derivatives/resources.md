@@ -23,6 +23,32 @@ sidebar:
 
 The Board probable set is written as practice, not as a prediction. Its items are not claimed to be verbatim future-paper questions.
 
+## General MCQ — exact source-tier audit
+
+**25 distinct MCQs exactly · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| CHSE annual-paper scan | 1 | 2025 Set A, Group A Q1(o): monotonicity of $\ln x$. |
+| NCERT Exemplar Class XII Mathematics, Chapter 6 | 15 | Objective Q35, Q36, Q46–Q49, Q51–Q59. Q50 is not selected because the same decreasing-$\cos x$ skill is already represented by the CHSE workbook. |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 7 | 6 | MCQ Q11, Q12, Q14, Q17, Q19 and Q20. |
+| Odisha Government CBSE Workbook-cum-Question Bank (2022), Chapter 2 | 3 | MCQ Q3, Q4 and Q8. |
+| Original practice | 0 | Not needed; the published source tiers filled the quota. |
+
+The NCERT Exemplar selection includes Q57 (maximum slope) as a clearly labelled extension. It is not presented as a CHSE-core requirement. Fill-in-the-blank and written-response items are not converted to MCQs. Tangent/normal-only and approximation-only items are excluded from this bank's CHSE-core scope.
+
+**Source screening notes**
+- CHSE 2025 Q1(o) is transcribed from the third-party-hosted Set A paper scan linked above; the paper identity and Group A locator are recorded, and the hosting site is not represented as the Council.
+- NCERT Exemplar Q53 and Q55 were retained only after independently correcting the printed-key/transcription slips: Q53's minimum is $0$ (option B); Q55's maximum is $1/2$ (option B).
+- The CHSE workbook's Q13 omits the boundary case $p=1/2$ in its options; Q15 repeats the no-increasing-interval trig skill; Q16's printed option/key is inconsistent; Q18's stated minimum for $(1/x)^x$ is mathematically false. These candidates are not selected.
+- The CBSE workbook Q3, Q4 and Q8 are the only selected MCQs from that tier; tangent/normal-only items and the questionable balloon item are not selected.
+
+Sources:
+- [CHSE Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — Group A Q1(o).
+- [NCERT Exemplar Class XII Mathematics · Chapter 6 — Applications of Derivatives](https://ncert.nic.in/exemplar-problems.php) — objective questions, printed pages 138–141.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 7, printed pages 118–120.
+- [Government of Odisha Class XII Mathematics CBSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics%20%28CBSE%29_Workbook.pdf) — Chapter 2, printed pages 69–70.
+
 ## JEE Main — 20 selected paper questions (24 candidates audited)
 
 The bank contains **20 selected native Quiz questions exactly**: **16 official-paper-verified records** followed by **4 third-party paper records**. Direct Applications of Derivatives items and relevant cross-topic derivative/optimisation problems are identified in their labels. The table below preserves the 24-candidate discovery audit; only the 20 selected stems appear in the JEE Main question page. No publisher-sample or original-practice filler is used.
@@ -116,6 +142,7 @@ Student-facing labels stay compact (year/paper/shift, **Probable**, **Adapted PY
 
 | Bank | Exact count | Retained source allocation |
 |---|---:|---|
+| General MCQ | 25 | 1 CHSE annual-paper MCQ +15 NCERT Exemplar +6 Odisha Government CHSE Workbook +3 Odisha Government CBSE Workbook; 0 original fillers. |
 | JEE Main | 20 | 16 official-paper-verified PYQs and 4 third-party paper records (2 scans and 2 secondary archive records). |
 | JEE Advanced | 20 | 19 verified PYQs and 1 transparently adapted PYQ. Three lower-ranked candidates are excluded and retained only in the research ledger. |
 
