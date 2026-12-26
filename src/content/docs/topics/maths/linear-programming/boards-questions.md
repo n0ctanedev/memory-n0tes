@@ -608,7 +608,7 @@ x_1+2x_2\le30,\quad5x_1-7x_3\ge12,\quad
 x_1+x_2+x_3=20,\quad x_1,x_2,x_3\ge0.
 $
 
-The textbook hint asks that $x_3$ be eliminated.
+The textbook hint asks that $x_3$ be eliminated. **Source clarification:** the printed exercise lists only $x_1,x_2\ge0$ on its final sign line. Because $x_3$ is the quantity of a third product, this worked formulation makes the natural non-negativity condition $x_3\ge0$ explicit; without that interpretation, the additional restriction $x+y\le20$ would not follow from the printed line.
 
 **Solution**
 
