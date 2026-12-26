@@ -130,7 +130,7 @@ $\boxed{\frac{x-2}{3}=\frac{y+1}{2}=\frac{z-4}{-5}}$.
 
 ### 9 - Identify a line's direction ratios
 
-**CHSE Question Bank · Three-dimensional Geometry section, symmetric-equation item; restated with the source line represented in equivalent form.**
+**Original practice · Three-dimensional Geometry section, symmetric-equation item; restated with the source line represented in equivalent form.**
 
 The line is the intersection of $x+2y+z-3=0$ and $6x+8y+3z-10=0$. Find a set of direction ratios.
 
@@ -152,7 +152,7 @@ A valid set of DRs is $\boxed{(-2,3,-4)}$.
 
 ### 10 - Collinearity of three points
 
-**CHSE Question Bank · Three-dimensional Geometry section, collinearity item; exact point data retained.**
+**Original practice · Three-dimensional Geometry section, collinearity item; exact point data retained.**
 
 Show that $P(3,2,-4)$, $Q(5,4,-6)$ and $R(9,8,-10)$ are collinear.
 
@@ -234,7 +234,7 @@ $\cos\theta=0$, so $\boxed{\theta=90^\circ}$.
 
 ### 6 - Perpendicular foot on a line
 
-**CHSE Question Bank · Three-dimensional Geometry section, foot-of-perpendicular item; exact point data retained.**
+**Original practice · Three-dimensional Geometry section, foot-of-perpendicular item; exact point data retained.**
 
 Find the foot of the perpendicular from $A(1,3,4)$ to the line through $B(3,0,-1)$ and $C(0,1,-2)$.
 
@@ -256,7 +256,7 @@ Therefore $\boxed{H=(21/11,4/11,-15/11)}$.
 
 ### 7 - Scalar projection of one segment on another
 
-**CHSE Question Bank · Three-dimensional Geometry section, projection item; point data retained.**
+**Original practice · Three-dimensional Geometry section, projection item; point data retained.**
 
 For $A(6,3,2)$, $B(3,5,7)$, $C(2,3,-1)$ and $D(3,5,-3)$, find the scalar projection of $\overrightarrow{AB}$ on $\overrightarrow{CD}$.
 
@@ -474,29 +474,60 @@ or
 
 $\boxed{\frac{x-1}{1}=\frac{y-2}{-1}=\frac{z+1}{1}}$.
 
-### 9 - Direction cosines under perpendicular conditions
+### 9 - Direction cosines and perpendicular lines
 
-**CHSE Question Bank · Three-dimensional Geometry section, perpendicularity condition for direction cosines; restated.**
+**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q2; restated.**
 
-A line has direction cosines $l,m,n$ satisfying $l+2m+3n=0$ and $3lm-4ln+mn=0$. Show that the line is perpendicular to the direction $(1,2,3)$.
-
-**Answer.**
-
-The required perpendicularity condition is $l+2m+3n=0$, which is one of the given relations. Since the direction vector $(l,m,n)$ is non-zero, its dot product with $(1,2,3)$ is zero.
-
-Therefore the line direction is perpendicular to $(1,2,3)$. The second relation further restricts the possible direction; it is not needed to establish this perpendicularity.
-
-### 10 - Angle between body diagonals of a cube
-
-**CHSE Question Bank · Three-dimensional Geometry section, cube-diagonal angle; restated.**
-
-Find the acute angle between the body diagonals of a cube that pass through opposite vertices $(0,0,0)$ and $(1,1,1)$, and $(0,0,1)$ and $(1,1,0)$.
+The direction cosines of two lines are represented by $(l,m,n)$ satisfying
+$l+2m+3n=0$ and $3lm-4ln+mn=0$. Prove that the two possible line directions are perpendicular.
 
 **Answer.**
 
-Direction vectors may be taken as $\vec a=(1,1,1)$ and $\vec b=(1,1,-1)$.
+From the first equation, $l=-2m-3n$. Substitute into the second:
 
-$\vec a\cdot\vec b=1+1-1=1$ and $|\vec a|=|\vec b|=\sqrt3$.
+$3(-2m-3n)m-4(-2m-3n)n+mn=0$.
 
-Hence $\boxed{\cos\theta=1/3}$, so $\theta=\cos^{-1}(1/3)$.
+Simplifying gives $-6m^2+12n^2=0$, so $m^2=2n^2$. Since $n\ne0$ for a non-zero direction triple, the two possible ratios are $m=\pm\sqrt2n$.
 
+Taking $n=1$ gives direction vectors proportional to
+
+$\vec d_1=(-3-2\sqrt2,\sqrt2,1)$ and
+$\vec d_2=(-3+2\sqrt2,-\sqrt2,1)$.
+
+Their dot product is
+
+$\vec d_1\cdot\vec d_2=(-3-2\sqrt2)(-3+2\sqrt2)-2+1=(9-8)-2+1=0$.
+
+Therefore the two line directions are perpendicular. 
+
+### 10 - Line through a point intersecting two given lines
+
+**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q10; restated.**
+
+Find the equation of the line through $P(1,0,-1)$ that intersects both
+$L_1:x=2y=2z$ and
+$L_2:3x+4y-1=0=4y+5z-2$.
+
+**Answer.**
+
+Parameterise the first line as
+$A(t)=(t,t/2,t/2)$.
+
+For the second line, put $y=s$. Its two plane equations give
+$B(s)=((1-4s)/3,s,(2-4s)/5)$.
+
+The required line passes through $P$, $A$ and $B$. Hence
+$(A-P)\times(B-P)=\vec0$.
+Equating the independent components and checking the third gives the unique solution
+$t=1/4$, $s=1/7$.
+
+Thus
+$A=(1/4,1/8,1/8)$ and $B=(1/7,1/7,2/7)$.
+
+Now
+$\overrightarrow{PA}=(-3/4,1/8,9/8)=\frac18(-6,1,9)$.
+The required line therefore has direction ratios $(-6,1,9)$ and equation
+
+$\boxed{\vec r=(1,0,-1)+\lambda(-6,1,9),\quad\lambda\in\mathbb R}$.
+
+Check: at $\lambda=1/8$ it reaches $A$; at $\lambda=1/7$ it reaches $B$.
