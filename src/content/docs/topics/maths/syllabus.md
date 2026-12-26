@@ -206,6 +206,8 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 **JEE Main 2027:** Not included in Paper 1 Mathematics syllabus.
 
+**JEE Advanced 2026 (latest published syllabus):** Linear Programming is not listed in the Mathematics syllabus. The official JEE Advanced 2027 syllabus page is still marked “Coming soon” (checked 26 December 2026); recheck this classification when the 2027 syllabus is published.
+
 **NEET UG 2026:** Not applicable.
 
 ### M13. Probability
