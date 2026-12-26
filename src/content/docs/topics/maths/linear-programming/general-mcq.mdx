@@ -7,12 +7,14 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import lppExemplarFigureSvg from './assets/ncert-exemplar-fig-12-12.svg?raw';
 
 # Linear Programming — General MCQ
 
-**25 questions exactly · 7 Government workbook MCQs + 7 NCERT Exemplar questions + 11 original practice questions**
+**25 questions exactly · 7 Government workbook MCQs + 8 NCERT Exemplar distinct questions + 10 original practice questions**
 
-The objective-question source sequence is explicit. The official CHSE Question Bank's Linear Programming section was inspected first; its relevant one-mark items are short-response or fill-in forms rather than choice questions, so they are not converted into MCQs. The next source tier contributes seven answer-consistent MCQs from the Government of Odisha Class XII workbook. Seven distinct NCERT Exemplar questions then complete the published-source tier; its two questions that refer to the same feasible-region stem are grouped and count once. The final nine questions are clearly marked as original practice to cover the remaining useful graphical and formulation skills.
+The objective-question source sequence is explicit. The official CHSE Question Bank's Linear Programming section was inspected first; its relevant one-mark items are short-response or fill-in forms rather than choice questions, so they are not converted into MCQs. The next source tier contributes seven answer-consistent MCQs from the Government of Odisha Class XII workbook. Seven distinct NCERT Exemplar questions then complete the published-source tier; its two questions that refer to the same feasible-region stem are grouped and count once. The final ten questions are clearly marked as original practice to cover the remaining useful graphical and formulation skills.
 
 ## A · Government of Odisha Class XII Mathematics Workbook-cum-Question Bank (2022)
 
@@ -146,6 +148,50 @@ The corner points of a feasible region are $(0,0)$, $(0,40)$, $(20,40)$, $(60,20
 </Quiz>
 
 {/* question-group: lpp-exemplar-q32-q33 */}
+{/* question-group: lpp-exemplar-q27-q29 */}
+<Quiz id="lpp-exemplar-q27" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q27**
+
+The feasible region shown below is Fig. 12.12 from the Exemplar. Let $Z=3x-4y$. At which corner does the minimum of $Z$ occur?
+
+<ThemeSvg svg={lppExemplarFigureSvg} label="NCERT Exemplar Figure 12.12, bounded feasible polygon with vertices from zero zero to five zero." />
+
+- [ ] $(0,0)$
+- [x] $(0,8)$
+- [ ] $(5,0)$
+- [ ] $(4,10)$
+
+**Explanation:** At the six vertices, $Z$ is respectively $0,-32,-28,-14,-2$ and $15$. The minimum is $-32$ at $(0,8)$.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q27-q29 */}
+<Quiz id="lpp-exemplar-q28" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q28**
+
+Refer to Fig. 12.12. For $Z=3x-4y$, the maximum of $Z$ occurs at:
+
+- [x] $(5,0)$
+- [ ] $(6,5)$
+- [ ] $(6,8)$
+- [ ] $(4,10)$
+
+**Explanation:** Evaluate $Z$ at the vertices: $0,-32,-28,-14,-2,15$. The maximum is $15$ at $(5,0)$.
+</Quiz>
+
+{/* question-group: lpp-exemplar-q27-q29 */}
+<Quiz id="lpp-exemplar-q29" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Linear Programming · Objective Type Q29**
+
+Refer to Fig. 12.12. The sum of the maximum and minimum values of $Z=3x-4y$ is:
+
+- [ ] $13$
+- [ ] $1$
+- [ ] $-13$
+- [x] $-17$
+
+**Explanation:** The maximum value is $15$ and the minimum is $-32$. Their sum is $15+(-32)=-17$.
+</Quiz>
+
 <Quiz id="lpp-exemplar-q32" autoNumber={true} autoSubmit={true}>
 **NCERT Exemplar · Linear Programming · Objective Type Q32**
 
@@ -316,18 +362,7 @@ Product P uses 2 hours of machine A and 1 hour of machine B. Product Q uses 1 ho
 **Explanation:** Multiply each product quantity by the number of hours of the relevant machine. “At most” means the total use cannot exceed availability.
 </Quiz>
 
-<Quiz id="lpp-original-08" autoNumber={true} autoSubmit={true}>
-**Original practice · Minimum on an unbounded region**
 
-Minimize $Z=3x+2y$ subject to $x+2y\ge6$, $x,y\ge0$. The minimum value is:
-
-- [ ] $3$
-- [ ] $5$
-- [x] $6$
-- [ ] No minimum exists.
-
-**Explanation:** The boundary intercepts are $(6,0)$ and $(0,3)$. The objective values there are $18$ and $6$. The feasible region extends away from the origin, but the minimum is finite and equals $6$ at $(0,3)$.
-</Quiz>
 
 <Quiz id="lpp-original-09" autoNumber={true} autoSubmit={true}>
 **Original practice · Corner-point principle**
