@@ -40,8 +40,8 @@ The NCERT Exemplar selection includes Q57 (maximum slope) as a clearly labelled 
 **Source screening notes**
 - CHSE 2025 Q1(o) is transcribed from the third-party-hosted Set A paper scan linked above; the paper identity and Group A locator are recorded, and the hosting site is not represented as the Council.
 - CHSE 2026 Set A Q1(h) was located as a candidate, but the accessible scan did not expose its complete answer choices for a source-faithful native Quiz. It is not selected; no distractors are reconstructed or counted.
-- NCERT Exemplar Q53 and Q55 were retained only after independently correcting the printed-key/transcription slips: Q53's minimum is $0$ (option B); Q55's maximum is $1/2$ (option B).
-- The CHSE workbook's Q13 omits the boundary case $p=1/2$ in its options; Q15 repeats the no-increasing-interval trig skill; Q16's printed option/key is inconsistent; Q18's stated minimum for $(1/x)^x$ is mathematically false. These candidates are not selected.
+- NCERT Exemplar Q53 and Q55 were retained only after independently correcting the printed-key/transcription slips: Q53's minimum is $0$ (option B); Q55's maximum is $1/2$ (option B). Q56 is also independently corrected: at $x=5\pi/6$, $f'(x)=6\cos(5\pi/2)-9\sin(5\pi/2)=-9\ne0$, so the function is neither at a maximum nor a minimum there (option D), despite the printed solution's maximum label.
+- The CHSE workbook's Q13 omits the boundary case $p=1/2$ in its options; Q15 repeats an already represented sine-minus-x monotonicity skill; Q16's printed option/key is inconsistent; Q18's stated minimum for $(1/x)^x$ is mathematically false. These candidates are not selected. Selected Q14 is the printed $sin^2x-x$ item; direct differentiation confirms the empty set (option C). Selected Q17 gives $a=2$ (option D). Selected Q19's exact source options are $3\pi/4$, $5a/4$, $a/\sqrt2$, and $2a/\sqrt3$; selected Q20's source options are $3\sqrt3/4$, $3$, $4$, and $3,\sqrt3$ (answer A).
 - The CBSE workbook Q3, Q4 and Q8 are the only selected MCQs from that tier; tangent/normal-only items and the questionable balloon item are not selected.
 
 Sources:
