@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">JEE Advanced 2022 Paper 1 Question 15 — rate-law profiles</title>
+  <desc id="desc">Five graph profiles labelled P through T. P is half-life increasing linearly with initial concentration and a positive intercept. Q is constant half-life versus initial concentration. R is a rate increasing then saturating with initial concentration. S is concentration decreasing linearly with time. T is logarithm of concentration decreasing linearly with time.</desc>
+  <text x="600" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="var(--n0ct-text-primary)">LIST-II · kinetic profiles</text>
+  <g transform="translate(38 82)">
+    <rect width="355" height="330" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="var(--n0ct-text-primary)">(P)</text>
+    <path d="M76 82V250H320" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M76 190L300 104" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="200" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Initial concentration of X</text>
+    <text x="28" y="174" text-anchor="middle" transform="rotate(-90 28 174)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Half-life (t₁/₂)</text>
+  </g>
+  <g transform="translate(422 82)">
+    <rect width="355" height="330" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="var(--n0ct-text-primary)">(Q)</text>
+    <path d="M76 82V250H320" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M76 164H300" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="200" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Initial concentration of X</text>
+    <text x="28" y="174" text-anchor="middle" transform="rotate(-90 28 174)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Half-life (t₁/₂)</text>
+  </g>
+  <g transform="translate(806 82)">
+    <rect width="355" height="330" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="var(--n0ct-text-primary)">(R)</text>
+    <path d="M76 82V250H320" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M76 248C106 188 143 137 192 121S272 118 300 118" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="200" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Initial concentration of X</text>
+    <text x="28" y="174" text-anchor="middle" transform="rotate(-90 28 174)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Rate</text>
+  </g>
+  <g transform="translate(230 476)">
+    <rect width="355" height="330" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="var(--n0ct-text-primary)">(S)</text>
+    <path d="M76 82V250H320" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M76 115L300 224" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="200" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Time</text>
+    <text x="28" y="174" text-anchor="middle" transform="rotate(-90 28 174)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">[X]</text>
+  </g>
+  <g transform="translate(614 476)">
+    <rect width="355" height="330" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="var(--n0ct-text-primary)">(T)</text>
+    <path d="M76 82V250H320" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M76 115L300 224" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="200" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Time</text>
+    <text x="28" y="174" text-anchor="middle" transform="rotate(-90 28 174)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">ln[X]</text>
+  </g>
+</svg>

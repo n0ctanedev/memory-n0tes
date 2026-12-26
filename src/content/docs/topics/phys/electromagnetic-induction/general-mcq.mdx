@@ -1,7 +1,6 @@
 ---
 title: "Electromagnetic Induction — General MCQ"
-description: "25 source-led concept and calculation questions for the CHSE Class XII Electromagnetic Induction core."
-topic: phys
+description: "25 exact-source MCQs from CHSE annual papers, the Odisha Government workbook, NCERT Exemplar and a published CBSE practice source."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -11,9 +10,39 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Electromagnetic Induction — General MCQ
 
-25 questions · CHSE core · concepts, directions and calculations
+**25 questions exactly · 2 CHSE annual-paper MCQs +9 Odisha Government CHSE Workbook MCQs +8 NCERT Exemplar MCQs +6 published CBSE MCQs · 0 original fillers**
 
-## Flux and Faraday's law
+The source hierarchy is followed in order: CHSE annual papers, the Odisha Government CHSE workbook, NCERT Exemplar, then a published CBSE question collection. The workbook's AC/motor items and an incorrectly printed self-inductance formula are excluded. Multiple-answer NCERT Exemplar questions retain all correct choices. No original practice is added.
+
+## A · CHSE Odisha annual papers
+
+<Quiz id="emi-chse-2024-q1e" autoNumber={true} autoSubmit={true}>
+**CHSE Odisha Physics 2024 · Group A · Q1(e)**
+
+The SI unit of self-inductance is:
+
+- [ ] Farad
+- [x] Henry
+- [ ] Weber
+- [ ] Oersted
+
+**Explanation:** Self-inductance is measured in henry (H), equivalent to weber per ampere.
+</Quiz>
+
+<Quiz id="emi-chse-2025-q1c" autoNumber={true} autoSubmit={true}>
+**CHSE Odisha Physics 2025 · Group A · Q1(c)**
+
+A coil has self-inductance $5\,\mathrm H$. Its current changes from $1\,\mathrm A$ to $2\,\mathrm A$ in $5\,\mathrm s$. The magnitude of induced emf is:
+
+- [ ] $10\,\mathrm V$
+- [ ] $0.1\,\mathrm V$
+- [x] $1\,\mathrm V$
+- [ ] $100\,\mathrm V$
+
+**Explanation:** $|\varepsilon|=L|\Delta I/\Delta t|=5(1/5)=1\,\mathrm V$.
+</Quiz>
+
+## B · Odisha Government Class XII Physics CHSE Workbook-cum-Question Bank (2022) · Chapter 6
 
 <Quiz id="emi-gen-01">
 **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 1.** Magnetic flux through a plane surface in a uniform field is:
@@ -54,47 +83,6 @@ Flux linkage is $N\Phi_B$, so it is directly proportional to turn count.
 Faraday's law gives $|\mathcal E|=|d(N\Phi_B)/dt|$. Resistance determines current, not the induced emf.
 </Quiz>
 
-<Quiz id="emi-gen-04">
-A single-turn loop of area $0.020\,\mathrm{m^2}$ is placed normal to a uniform $0.50\,\mathrm T$ field. The flux magnitude is:
-
-- [ ] $0.010\,\mathrm{Wb}$
-- [x] $0.010\,\mathrm{Wb}$
-- [ ] $0.025\,\mathrm{Wb}$
-- [ ] $0.040\,\mathrm{Wb}$
-
----
-
-The normal is parallel to the field, so $\Phi_B=BA=(0.50)(0.020)=0.010\,\mathrm{Wb}$.
-</Quiz>
-
-<Quiz id="emi-gen-05">
-A stationary coil is in a spatially non-uniform but time-independent magnetic field. Its area and orientation remain fixed. The induced emf is:
-
-- [ ] Always large because the field is non-uniform
-- [ ] Non-zero because the field is strong
-- [x] Zero because the flux is constant in time
-- [ ] Infinite at the centre of the coil
-
----
-
-Induced emf requires change of flux with time. Spatial variation alone does not cause induction in a stationary, fixed coil.
-</Quiz>
-
-<Quiz id="emi-gen-06">
-The flux per turn through a 100-turn coil changes from $2\,\mathrm{mWb}$ to $6\,\mathrm{mWb}$ in $0.20\,\mathrm s$. The average induced emf magnitude is:
-
-- [ ] $0.2\,\mathrm V$
-- [ ] $1.0\,\mathrm V$
-- [x] $2.0\,\mathrm V$
-- [ ] $20\,\mathrm V$
-
----
-
-$|\mathcal E|=N|\Delta\Phi|/\Delta t=100(4\times10^{-3})/0.20=2.0\,\mathrm V$.
-</Quiz>
-
-## Lenz's law and direction
-
 <Quiz id="emi-gen-07">
 **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 3.** The direction of induced current is governed by:
 
@@ -121,47 +109,6 @@ Faraday's law gives the magnitude/rate relation; Lenz's law determines the direc
 The induced effect opposes the change, preventing a self-reinforcing production of energy without external work.
 </Quiz>
 
-<Quiz id="emi-gen-09">
-A north pole approaches a conducting loop along its axis. The near face of the loop becomes:
-
-- [x] North
-- [ ] South
-- [ ] Electrically positive
-- [ ] Electrically negative
-
----
-
-The approaching north pole increases flux. The coil opposes the increase by presenting a north pole and repelling the magnet.
-</Quiz>
-
-<Quiz id="emi-gen-10">
-A north pole moves away from a coil along its axis. The near face of the coil becomes:
-
-- [ ] North
-- [x] South
-- [ ] A magnetic monopole
-- [ ] Non-magnetic
-
----
-
-The north pole's retreat decreases flux. The coil tries to maintain the flux by attracting the magnet; its near face becomes south.
-</Quiz>
-
-<Quiz id="emi-gen-11">
-Which statement about Lenz's law is correct?
-
-- [ ] Induced field always opposes the external magnetic field
-- [x] Induced field opposes the change in linked magnetic flux
-- [ ] Induced field always points opposite to the loop normal
-- [ ] Induced current always decreases the resistance
-
----
-
-When the external flux is decreasing, the induced field may point in the same direction as the external field. It opposes the change, not necessarily the field.
-</Quiz>
-
-## Motional emf
-
 <Quiz id="emi-gen-12">
 **Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 6.** For a straight rod moving perpendicular to a uniform field, the motional emf magnitude is:
 
@@ -173,60 +120,6 @@ When the external flux is decreasing, the induced field may point in the same di
 ---
 
 For mutually perpendicular rod, velocity and field, $|\mathcal E|=Blv$.
-</Quiz>
-
-<Quiz id="emi-gen-13">
-A rod of length $0.30\,\mathrm m$ moves at $5.0\,\mathrm{m\,s^{-1}}$ perpendicular to a $0.40\,\mathrm T$ field. The induced emf is:
-
-- [ ] $0.06\,\mathrm V$
-- [ ] $0.30\,\mathrm V$
-- [x] $0.60\,\mathrm V$
-- [ ] $6.0\,\mathrm V$
-
----
-
-$\mathcal E=Blv=(0.40)(0.30)(5.0)=0.60\,\mathrm V$.
-</Quiz>
-
-<Quiz id="emi-gen-14">
-A straight rod moves parallel to a uniform magnetic field. The motional emf between its ends is:
-
-- [ ] $Blv$
-- [ ] $B/lv$
-- [x] Zero
-- [ ] Dependent only on its resistance
-
----
-
-Here $\vec v\times\vec B=0$, so magnetic force does not separate charges along the rod.
-</Quiz>
-
-<Quiz id="emi-gen-15">
-A moving rod, the velocity and the magnetic field are mutually perpendicular. Which end becomes positive?
-
-- [ ] Always the left end
-- [ ] Always the upper end
-- [x] The end toward which $\vec v\times\vec B$ points for positive charges
-- [ ] The end connected to earth
-
----
-
-The magnetic force on positive charges is $q(\vec v\times\vec B)$. The actual polarity depends on the specified geometry.
-</Quiz>
-
-## Self-induction
-
-<Quiz id="emi-gen-16">
-**Government of Odisha CHSE-pattern Physics Workbook · Chapter 6, Section A, MCQ 7.** Henry is the SI unit of:
-
-- [ ] Induced emf only
-- [ ] Magnetic flux only
-- [x] Both self-inductance and mutual inductance
-- [ ] Resistance
-
----
-
-Both $L$ and $M$ measure flux linkage per current and have unit henry.
 </Quiz>
 
 <Quiz id="emi-gen-17">
@@ -242,110 +135,219 @@ Both $L$ and $M$ measure flux linkage per current and have unit henry.
 $L=\mu N^2A/\ell$ for an ideal long solenoid.
 </Quiz>
 
-<Quiz id="emi-gen-18">
-The current through a coil is constant. Its self-induced emf is:
+<Quiz id="emi-workbook-q12" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Physics Workbook · Chapter 6 · MCQ Q12**
+
+Mutual inductance between two closed circuits depends on:
+
+- [ ] Number of turns in both coils only
+- [ ] Area of cross-section of the coils only
+- [ ] Permeability of the cores and separating medium only
+- [x] All the above factors
+
+**Explanation:** Mutual inductance depends on the turns, shared magnetic geometry and the permeability of the magnetic path.
+</Quiz>
+
+<Quiz id="emi-workbook-q13" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Physics Workbook · Chapter 6 · MCQ Q13**
+
+The self-inductance of a coil depends on its length $l$ and cross-sectional area $A$:
+
+- [ ] Directly as $l$ and inversely as $A$
+- [x] Directly as $A$ and inversely as $l$
+- [ ] Directly as both $l$ and $A$
+- [ ] Inversely as both $l$ and $A$
+
+**Explanation:** For a long solenoid, $L=\mu N^2A/l$.
+</Quiz>
+
+## C · NCERT Exemplar Class XII Physics · Chapter 6: Electromagnetic Induction
+
+<Quiz id="emi-exemplar-q6-1" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ I, Q6.1**
+
+A square of side $L$ lies in the $x$-$y$ plane where
+$\vec B=B_0(2\hat i+3\hat j+4\hat k)$. The magnitude of magnetic flux through the square is:
+
+- [ ] $2B_0L^2$
+- [ ] $3B_0L^2$
+- [x] $4B_0L^2$
+- [ ] $\sqrt{29}B_0L^2$
+
+**Explanation:** The area vector is $L^2\hat k$, so only the $4B_0$ component contributes.
+</Quiz>
+
+<Quiz id="emi-exemplar-q6-2" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ I, Q6.2**
+
+A non-planar loop has successive vertices
+$A(0,0,0)$, $B(L,0,0)$, $C(L,L,0)$, $D(0,L,0)$, $E(0,L,L)$ and $F(0,0,L)$.
+In a field $\vec B=B_0(\hat i+\hat k)$, the flux through loop $ABCDEF A$ is:
+
+- [ ] $B_0L^2$
+- [x] $2B_0L^2$
+- [ ] $\sqrt2B_0L^2$
+- [ ] $4B_0L^2$
+
+**Explanation:** The loop is equivalent to two square faces with area vectors $L^2\hat k$ and $L^2\hat i$; their fluxes add.
+</Quiz>
+
+<Quiz id="emi-exemplar-q6-3" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ I, Q6.3**
+
+A cylindrical bar magnet is rotated about its own axis while a coil surrounds it. The induced current in the coil is:
 
 - [ ] Maximum
-- [ ] Equal to $LI$
 - [x] Zero
-- [ ] Equal to the resistance
+- [ ] Alternating
+- [ ] Dependent on angular speed only
 
----
-
-$\mathcal E_L=-L\,dI/dt$. For constant current, $dI/dt=0$.
+**Explanation:** Rotation about the magnet's own axis does not change the magnetic flux linked with the surrounding coil.
 </Quiz>
 
-<Quiz id="emi-gen-19">
-A coil has $L=0.50\,\mathrm H$. Current rises at $4.0\,\mathrm{A\,s^{-1}}$. The magnitude of back emf is:
+<Quiz id="emi-exemplar-q6-4" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ I, Q6.4**
 
-- [ ] $0.125\,\mathrm V$
-- [ ] $0.50\,\mathrm V$
-- [x] $2.0\,\mathrm V$
-- [ ] $4.5\,\mathrm V$
+Two coils $A$ and $B$ share a common axis. A current starts in $B$ only while $A$ moves towards $B$, and stops when $A$ stops. The current in $A$ is counterclockwise. We infer that the current in $A$ is:
 
----
+- [ ] Constant and clockwise
+- [ ] Varying
+- [ ] Zero
+- [x] Constant and counterclockwise
 
-$|\mathcal E_L|=L|dI/dt|=(0.50)(4.0)=2.0\,\mathrm V$.
+**Explanation:** Since current in $B$ exists only while $A$ moves, the changing flux is caused by motion, not a changing current in $A$.
 </Quiz>
 
-<Quiz id="emi-gen-20">
-For a long solenoid, if the number of turns is doubled while length, area and core remain unchanged, its inductance becomes:
+<Quiz id="emi-exemplar-q6-7" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ II, Q6.7 · Multiple correct**
 
-- [ ] Half
-- [ ] Double
-- [x] Four times
-- [ ] Eight times
+A metallic plate can be heated by:
 
----
+- [x] Passing a direct current through it
+- [x] Placing it in a time-varying magnetic field
+- [ ] Placing it in a spatially varying but static magnetic field while it is stationary
+- [x] Passing either direct or alternating current through it
 
-Because $L\propto N^2$, doubling $N$ multiplies $L$ by $2^2=4$.
+**Explanation:** Direct/alternating current produces Joule heating; a time-varying magnetic field induces eddy currents. A stationary plate in a static field has no induced eddy current.
 </Quiz>
 
-<Quiz id="emi-gen-21">
-A coil has 500 turns, and flux per turn is $4.0\times10^{-4}\,\mathrm{Wb}$ at current $2.0\,\mathrm A$. Its self-inductance is:
+<Quiz id="emi-exemplar-q6-8" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ II, Q6.8 · Multiple correct**
 
-- [ ] $0.010\,\mathrm H$
-- [x] $0.10\,\mathrm H$
-- [ ] $0.20\,\mathrm H$
-- [ ] $1.0\,\mathrm H$
+An emf can be induced in a coil not connected to an external voltage source when:
 
----
+- [x] The coil is placed in a time-varying magnetic field.
+- [x] The coil moves in a time-varying magnetic field.
+- [x] The coil moves in a constant magnetic field.
+- [ ] The coil is stationary in a spatially varying but static magnetic field.
 
-$L=N\Phi/I=500(4.0\times10^{-4})/2.0=0.10\,\mathrm H$.
+**Explanation:** The first three situations can change the magnetic flux linked with the coil. A stationary coil in a static field has constant flux.
 </Quiz>
 
-## Mutual induction
+<Quiz id="emi-exemplar-q6-9" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ II, Q6.9 · Multiple correct**
 
-<Quiz id="emi-gen-22">
-Mutual induction occurs when:
+The mutual inductance $M_{12}$ of two coils:
 
-- [ ] A constant current flows in one isolated coil
-- [x] Changing current in one coil changes flux linked with another coil
-- [ ] Resistance of both coils is equal
-- [ ] A coil is heated uniformly
+- [x] Increases when the coils are brought nearer.
+- [ ] Depends on the current flowing in the coils.
+- [ ] Necessarily increases when one coil is rotated about an axis.
+- [x] Is equal to $M_{21}$.
 
----
-
-The changing magnetic field due to one coil links the second coil and induces emf there.
+**Explanation:** Mutual inductance depends on geometry and medium, not current; reciprocity gives $M_{12}=M_{21}$.
 </Quiz>
 
-<Quiz id="emi-gen-23">
-For two fixed, linear, reciprocal coils, the mutual inductances satisfy:
+<Quiz id="emi-exemplar-q6-10" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Electromagnetic Induction · MCQ II, Q6.10 · Multiple correct**
 
-- [ ] $M_{12}=2M_{21}$
-- [ ] $M_{12}=1/M_{21}$
-- [x] $M_{12}=M_{21}$
-- [ ] $M_{12}=0$ always
+A circular coil is expanding radially in a magnetic field. No emf is induced if:
 
----
+- [ ] The magnetic field is constant.
+- [x] The magnetic field lies in the plane of the coil.
+- [x] The component of the magnetic field perpendicular to the coil decreases suitably.
+- [ ] The perpendicular component of the magnetic field is constant.
 
-Reciprocity gives equal mutual inductance in the two directions for the same linear magnetic system.
+**Explanation:** Flux is $BA\cos\theta$. It remains zero when the field lies in the plane, or constant if the normal component decreases in inverse proportion to the expanding area.
 </Quiz>
 
-<Quiz id="emi-gen-24">
-Two coils have mutual inductance $0.20\,\mathrm H$. Current in coil 1 changes at $5.0\,\mathrm{A\,s^{-1}}$. The magnitude of emf induced in coil 2 is:
+## D · Competishun · CBSE Class XII Physics · Chapter 6: Electromagnetic Induction
 
-- [ ] $0.04\,\mathrm V$
-- [ ] $0.20\,\mathrm V$
-- [x] $1.0\,\mathrm V$
-- [ ] $5.0\,\mathrm V$
+<Quiz id="emi-competishun-q17" autoNumber={true} autoSubmit={true}>
+**Competishun · CBSE Class 12 Physics · Electromagnetic Induction · MCQ 17**
 
----
+A thin circular ring of area $A$ is held perpendicular to a uniform magnetic field $B$. A small cut is made in the ring and a galvanometer is connected across its ends; total circuit resistance is $R$. When the ring is squeezed to zero area, the charge through the galvanometer is:
 
-$|\mathcal E_2|=M|dI_1/dt|=(0.20)(5.0)=1.0\,\mathrm V$.
+- [ ] $\frac{BR}{A}$
+- [x] $\frac{AB}{R}$
+- [ ] $ABR$
+- [ ] $\frac{B^2A}{R^2}$
+
+**Explanation:** The flux changes from $BA$ to zero, so $q=|\Delta\Phi|/R=BA/R$.
 </Quiz>
 
-<Quiz id="emi-gen-25">
-A coil's resistance is doubled while the rate of change of flux linkage is unchanged. The induced emf magnitude:
+<Quiz id="emi-competishun-q19" autoNumber={true} autoSubmit={true}>
+**Competishun · CBSE Physics 2025 (55/7/1) · MCQ 19**
 
-- [x] Remains unchanged
-- [ ] Doubles
-- [ ] Halves
-- [ ] Becomes zero
+A vertical metal rod of length $50\,\mathrm{cm}$ moves east at $10\,\mathrm{m/s}$. The horizontal component of Earth's magnetic field is $0.4\,\mathrm G$ towards north. The induced emf across the rod is:
 
----
+- [ ] $0.1\,\mathrm{mV}$
+- [x] $0.2\,\mathrm{mV}$
+- [ ] $0.8\,\mathrm{mV}$
+- [ ] $1.6\,\mathrm{mV}$
 
-Faraday's law determines emf from the rate of change of flux linkage. Resistance changes the current ($I=\mathcal E/R$), not the induced emf itself.
+**Explanation:** $\varepsilon=Blv=(0.4\times10^{-4})(0.50)(10)=2\times10^{-4}\,\mathrm V$.
+</Quiz>
+
+<Quiz id="emi-competishun-q22" autoNumber={true} autoSubmit={true}>
+**Competishun · CBSE Physics 2022 (55/2/4), Term-I · MCQ 22**
+
+The current in a primary coil changes from $7\,\mathrm A$ to $3\,\mathrm A$ in $0.04\,\mathrm s$. The mutual inductance of the coils is $0.5\,\mathrm H$. The induced emf in the secondary coil is:
+
+- [x] $50\,\mathrm V$
+- [ ] $75\,\mathrm V$
+- [ ] $100\,\mathrm V$
+- [ ] $220\,\mathrm V$
+
+**Explanation:** $|\varepsilon_2|=M|\Delta I/\Delta t|=0.5(4/0.04)=50\,\mathrm V$.
+</Quiz>
+
+<Quiz id="emi-competishun-q23" autoNumber={true} autoSubmit={true}>
+**Competishun · CBSE Sample Question Paper 2022, Term-I · MCQ 23**
+
+A conducting square loop of side $L$ moves in its plane with uniform velocity perpendicular to one side. A magnetic field $B$ is constant in time and space, directed into the plane everywhere. The induced current is:
+
+- [ ] $\frac{BLv}{R}$ clockwise
+- [ ] $\frac{BLv}{R}$ anticlockwise
+- [ ] $\frac{2BLv}{R}$ anticlockwise
+- [x] Zero
+
+**Explanation:** The flux $BL^2$ remains constant as the loop moves through a uniform field that fills the region.
+</Quiz>
+
+<Quiz id="emi-competishun-q24" autoNumber={true} autoSubmit={true}>
+**Competishun · CBSE Sample Question Paper 2022, Term-I · MCQ 24**
+
+Two coils are placed close to each other. Their mutual inductance depends on the:
+
+- [ ] Rate of change of current in the two coils
+- [x] Relative position and orientation of the coils
+- [ ] Rate of change of induced voltage
+- [ ] Currents in the two coils
+
+**Explanation:** Mutual inductance depends on coil geometry, separation, orientation and the surrounding medium.
+</Quiz>
+
+<Quiz id="emi-competishun-q25" autoNumber={true} autoSubmit={true}>
+**Competishun · CBSE Sample Question Paper 2022, Term-I · MCQ 25**
+
+The magnetic flux linked with a coil is $\phi=5t^2+3t+16$ Wb. The induced emf at $t=4\,\mathrm s$ is:
+
+- [ ] $-27\,\mathrm V$
+- [x] $-43\,\mathrm V$
+- [ ] $-108\,\mathrm V$
+- [ ] $210\,\mathrm V$
+
+**Explanation:** $\varepsilon=-d\phi/dt=-(10t+3)$, so at $t=4\,\mathrm s$, $\varepsilon=-43\,\mathrm V$.
 </Quiz>
 
 <QuizResults />

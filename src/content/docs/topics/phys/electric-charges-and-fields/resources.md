@@ -22,27 +22,19 @@ topic: phys
 
 ### Question provenance
 
-The `boards-questions.md` page now contains 41 numbered written-response questions: 40 independently worded CHSE-syllabus Practice items and one separately identified, paraphrased 2025(A) Group A Q1(a) annual-paper record (Q31). Q32–Q41 were added to cover the regular P1 syllabus families that the earlier BFC-based audit had wrongly left outside the Board core. Only Q31 is presented as an annual-paper PYQ; official Question Bank items below are source-family references, not annual examination questions. The printed-paper scan is hosted by a third party, not by CHSE.
+The `boards-questions.md` page now contains **30 numbered written-response questions exactly**: 29 independently worded CHSE-syllabus Practice items and one separately identified, paraphrased 2025(A) Group A Q1(a) annual-paper record. The paper question is currently the second question in the 3 Marks group; its original one-mark allocation is disclosed, and the practice-depth adaptation is not represented as the original marking scheme. Official Question Bank items below are source-family references, not annual examination papers. The printed-paper scan is hosted by a third party, not by CHSE.
 
 ### Board-bank question-family source map
 
-The following is a source map for the current 41-question Board page. Practice questions are independently worded; source question numbers identify the topic families used for grounding, not verbatim reproductions.
+The page uses marks-wise numbering, reset within each section. Practice questions are independently worded; the source question numbers below identify topic families used for grounding, not verbatim reproductions of the current page headings.
 
 | Board-page questions | Coverage | Source / locator |
 |---|---|---|
-| Q01–Q06 | Elementary charge, quantisation, charge transfer, conservation and additivity | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q1–Q7. |
-| Q07–Q16 | Coulomb's law, force direction, inverse-square dependence and multiple-charge interactions | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q8–Q14 and Unit I MCQs Q8, Q18 and Q32; regular P1 syllabus. |
-| Q17–Q26 | Electric-field definition, SI unit, point-charge field, test-charge force and field comparisons | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q15–Q17; regular P1 syllabus for the point-charge field. |
-| Q27–Q30 | Direction, field-line tangent, non-intersection and relative field strength | Regular CHSE Physics 2023–24 P1 syllabus topic “electric field lines”; these are independently written Practice prompts. |
-| Q31 | Coulomb's law annual-paper record | CHSE Physics 2025(A), Group A Q1(a), paraphrased; third-party-hosted printed-paper scan identified below. |
-| Q32 | Superposition / field due to multiple charges | CHSE Physics Question Bank 2023, Unit I MCQ Q2; numerical values independently written for Practice. |
-| Q33 | Linear, surface and volume charge densities | Regular CHSE Physics 2023–24 P1 syllabus, which includes continuous charge distributions. |
-| Q34 | Dipole moment magnitude and direction | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q18–Q19. |
-| Q35 | Short-dipole axial/equatorial field | CHSE Physics Question Bank 2023, Unit I MCQ Q13; derivation aligned to regular P1. |
-| Q36 | Dipole torque, potential energy and equilibrium | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q20–Q21 and Q26–Q27. |
-| Q37 | Electric flux definition, SI unit and angle dependence | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q22–Q23; regular P1 syllabus. |
-| Q38 | Gauss's law and zero net flux for an enclosed dipole | CHSE Physics Question Bank 2023, Electrostatics fill-ins Q24–Q25. |
-| Q39–Q41 | Gauss-law applications to an infinite line, infinite plane sheet and thin spherical shell | Regular CHSE Physics 2023–24 P1 syllabus, which names all three applications explicitly. |
+| Page section and current item range | Coverage retained | Source-family evidence |
+|---|---|---|
+| 2 Marks · Q1–Q19 | Charge properties, Coulomb interaction, field definition and point-charge field, field lines, dipole moment and electric flux | CHSE Physics Question Bank 2023 Electrostatics fill-ins Q1–Q17 and Unit I MCQs; regular P1 syllabus. |
+| 3 Marks · Q1–Q6 | Coulomb-law application, superposition, continuous charge density, dipole torque/energy and net flux of a dipole | CHSE Physics Question Bank 2023 fill-ins/MCQs and regular P1 syllabus. The second question is the paraphrased CHSE 2025(A) Group A Q1(a) Coulomb-law record. |
+| 5 Marks · Q1–Q5 | Derivation/application of point-charge field, dipole axial/equatorial field, infinite line, infinite sheet and spherical-shell field | Regular CHSE P1 syllabus, which includes all three Gauss-law applications; calculations are independently worked. |
 
 ## Entrance-exam syllabus references
 
@@ -74,6 +66,26 @@ The following is a source map for the current 41-question Board page. Practice q
 | JEE Advanced 2020 · Paper 1 · Q18 | Non-uniformly charged disc and enclosed flux ratio; numerical answer 32/5. [Official Paper 1](https://jeeadv.ac.in/past_qps/2020_1_English.pdf). |
 | JEE Advanced 2024 · Paper 2 · Q10 | Flux through a cylindrical curved surface; numerical answer 3. Third-party record, not official-paper-verified. [Question record](https://jeeneetai.com/pyq/jee-advanced-2024-paper-2/4774-a-charge-is-kept-at-the-central-point). |
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly · 16 Odisha Government CHSE Workbook MCQs +9 NCERT Exemplar MCQs · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| Odisha Government CHSE Physics Workbook-cum-Question Bank (2022), Chapter 1 | 16 | Group A MCQ Q1–Q16. |
+| NCERT Exemplar Class XII Physics, Chapter 1 | 9 | MCQ I Q1.1, Q1.3–Q1.7; MCQ II Q1.8, Q1.10 and Q1.12. |
+| Original practice | 0 | Not needed. |
+
+The CHSE workbook's 16 chapter-specific MCQs fill the first tier. Nine NCERT Exemplar questions then complete the quota. NCERT MCQ-II items with multiple correct answers are retained as multiple-answer questions.
+
+**NCERT exclusions:** Q1.2 was not used because the source diagram could not be transcribed unambiguously; Q1.9 has overlapping statements that make its answer set unclear; Q1.11 depends on an unstated non-zero dipole-moment assumption; Q1.13 uses ring-charge equilibrium beyond this CHSE chapter's scope.
+
+The workbook's hemispherical-surface item is explicitly described as flux through the *curved surface*, matching its printed answer key. All retained numerical and vector answers were independently recalculated.
+
+Sources:
+- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter 1, Group A MCQ Q1–Q16 and printed answer key.
+- [NCERT Exemplar Class XII Physics · Chapter 1 — Electric Charges and Fields](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep101.pdf) — MCQ I and MCQ II objective questions.
+
 ## JEE Main / JEE Advanced PYQ research and provenance
 
 - [Accelerate Physics — Electric Charges and Fields JEE Main PYQs](https://acceleratephysics.in/electrostatics-jee-main-physics-pyq/) — chapter-wise locator for 2021–2026 with dates, shifts, question numbers and answer cross-checks. Only the 2026, 2 April, Shift 1, Physics Q36 item is counted as official-paper-verified on this page, with the NTA paper and final key checked. All other dated items are identified as secondary paper records unless independently verified against the original official paper.
@@ -81,10 +93,10 @@ The following is a source map for the current 41-question Board page. Practice q
 - [PreviousYearQuestions — JEE Advanced Electrostatics](https://previousyearquestions.app/jee-advanced/chapters/electrostatics/) — chapter-level locator covering 37 electrostatics questions from 22 official JEE Advanced papers (2016–2026). It separates Electric Charges and Fields topics (Coulomb force, fields, dipoles, flux/Gauss law) from potential/capacitance topics. Each retained item is labelled by year, paper and question number and checked against the official paper/final key where available.
 - [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) — authoritative question papers and final keys. Examples checked for this page include [2026 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions_final.pdf), [2025 Paper 2 final solutions](https://jeeadv.ac.in/documents/p2_solutions.pdf), and the official archive's 2024, 2022 and 2020 papers.
 
-**Electric Charges and Fields — JEE Advanced provenance split:** 9 official-paper-verified PYQs (7 existing choice-based items plus 2022 Paper 2 Q6 and 2020 Paper 1 Q18 converted to numerical Quiz responses), 1 third-party paper record (2024 Paper 2 Q10 numerical response), and 20 independently authored Original Practice questions. The 2025 Paper 1 Q14 matching-list item is a single-correct question with four complete mapping combinations, so its actual choice response is preserved as a native single-choice Quiz. The 2022 Paper 2 Q9 remains a multiple-correct Quiz even though only option B is true.
+**Electric Charges and Fields — JEE Advanced provenance split:** 9 official-paper-verified PYQs (7 choice-based items plus 2022 Paper 2 Q6 and 2020 Paper 1 Q18 as numerical Quiz responses), and 11 third-party paper records (2024 P2 Q10, 2025 P2 Q5/Q7, 2020 P2 Q5, 2019 P1 Q8, 2018 P2 Q3/Q9, 2015 P1 Q2/Q14, 2014 P1 Q8 and 2013 P1 Q15). There are zero original-practice fillers. The 2025 Paper 1 Q14 matching-list item is a single-correct question with four complete mapping combinations, so its actual choice response is preserved as a native single-choice Quiz. The 2022 Paper 2 Q9 remains a multiple-correct Quiz even though only option B is true.
 - [2022 Paper 1 electrostatics solution record](https://cdn1.byjus.com/wp-content/uploads/2022/08/August-28-JEE-Main-Advanced-2022-Paper-1-Physics-Solution.pdf) and [2022 Paper 2 electrostatics solution record](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2022/Solutions/Paper-2/Physics.pdf) were used as independent solution checks; official papers remain the provenance authority.
 
-**Electric Charges and Fields — JEE Main provenance split:** 1 official-paper-verified PYQ (2026, 2 April, Shift 1, Physics Q36; NTA paper and final key checked); 27 third-party paper records, not independently authenticated against the original NTA paper in this pass; and 20 original Practice questions. No publisher/sample questions are included. The JEE Main page orders these tiers as official → third-party → original practice. The JEE Advanced page is documented separately.
+**Electric Charges and Fields — JEE Main provenance split:** 1 official-paper-verified PYQ (2026, 2 April, Shift 1, Physics Q36; NTA paper and final key checked); 19 third-party paper records, not independently authenticated against the original NTA paper in this pass; and zero original Practice questions. No publisher/sample questions are included. The JEE Main page orders these tiers as official → third-party → original practice. The JEE Advanced page is documented separately.
 
 ## Verified CHSE PYQ and paper-scope audit
 
@@ -103,7 +115,7 @@ Only Q31 is treated as the paraphrased 2025(A) annual-paper record; all other Bo
 
 ### Paper sources and answer-key verification
 
-- **Provenance limit:** no original NTA question booklet was independently retrieved and inspected for this bank. An NTA final key can check an answer for a paper code, but does not by itself authenticate that a secondary transcription faithfully reproduces the original question. Accordingly, **all 31 entries are third-party paper records (not official-paper-verified)**.
+- **Provenance limit:** no original NTA question booklet was independently retrieved and inspected for this bank. An NTA final key can check an answer for a paper code, but does not by itself authenticate that a secondary transcription faithfully reproduces the original question. Accordingly, **all 20 selected entries are third-party paper records (not official-paper-verified)**.
 - [Turron — Electric Charges and Fields NEET PYQs](https://www.turron.in/neet/pyq/physics/electric-charges-and-fields) — chapter-wise discovery and option/answer cross-check; secondary archive, not an NTA booklet.
 - [NEETCoaching — Electric Charges and Fields PYQ archive](https://neetcoaching.com/neet/pyq/physics/electric-charges-and-fields) — secondary discovery archive with transcription/option-order inconsistencies; do not use its snippet alone to authenticate a question.
 - [VocoStudy — Electric Charges and Fields PYQs](https://www.vocostudy.com/neet/physics/electric-charges-and-fields/pyq) and [Parth Goyal — NEET Physics PYQs](https://parthgoyal.in/neet/pyq/physics/electric-charges-and-fields) — additional secondary locators and solution cross-checks.
@@ -118,7 +130,7 @@ Only Q31 is treated as the paraphrased 2025(A) annual-paper record; all other Bo
 
 ### Bank composition, selection and exclusions
 
-The NEET page contains **31 distinct native Quiz questions**, all in the third-party-paper-record tier. There are no official-paper-verified items, publisher/sample questions or independently authored quota fillers. NTA final-key cross-checks are separately identified; they do not convert a secondary question record into an official-paper-verified item. The bank exceeds the 20-question minimum using past-paper records alone.
+The NEET page contains **20 selected native Quiz questions exactly**, all in the third-party-paper-record tier. There are no official-paper-verified items, publisher/sample questions or independently authored quota fillers. NTA final-key cross-checks are separately identified; they do not convert a secondary question record into an official-paper-verified item. The wider chapter-wise candidate search was used to choose the strongest 20 syllabus-matched records; lower-ranked candidates were not published.
 
 Coverage includes charge quantisation and transfer; force, acceleration and equilibrium of charges; field superposition and line/sheet/spherical distributions; dipoles and their field/torque; conductors; electric flux and Gauss's law; and symmetry-based applications. The repeated NEET 2016 Phase II / 2023 dipole-torque stem is retained once, not counted twice.
 
@@ -141,3 +153,15 @@ The selected diagram-dependent records were reviewed at source: the 2008 conduct
 | Chapter One-Shot | [Electric Charges and Fields Class 12 One Shot](https://www.youtube.com/watch?v=PKE3NhcOays) | Next Toppers - 12th Science · Ravi Sir | Hindi · 6 June 2025 |
 
 The earlier SWAHA-series link has been replaced with the verified Next Toppers full-chapter session. The selected narration is Hindi, with English scientific terms.
+
+## Final exact question-bank selection
+
+These are final retained page counts; larger numbers above refer to source-candidate pools.
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| Board Questions | 30 | 1 CHSE paper question and 29 CHSE-pattern practice questions. |
+| JEE Advanced | 20 | 9 official-paper-verified PYQs and 11 third-party paper records; zero original practice fillers. |
+| JEE Main | 20 | 1 official-paper-verified PYQ and 19 third-party paper records; no original filler. |
+| NEET | 20 | 18 third-party records with final-key cross-checks and 2 additional third-party paper records. |
+

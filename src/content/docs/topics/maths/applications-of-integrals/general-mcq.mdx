@@ -1,337 +1,352 @@
 ---
-title: "Applications of the Integrals — General MCQ"
-description: "Progressive multiple-choice practice with checked answers and worked explanations."
+title: "Applications of Integrals — General MCQ"
+description: "25 source-led MCQs from the Odisha Government CHSE workbook, NCERT Exemplar and O.P. Gupta published test."
 sidebar:
   label: "General MCQ"
+  order: 2
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 
-# Applications of the Integrals — General MCQ
+# Applications of Integrals — General MCQ
 
-<Quiz id="aoi-general-g01" title="Line and axis">
-Find the area bounded by $y=2x$, the $x$-axis, $x=0$ and $x=3$.
+**25 questions exactly · 6 Odisha Government CHSE Workbook MCQs +10 NCERT Exemplar MCQs +9 O.P. Gupta published-test MCQs · 0 original fillers**
 
-- [ ] 6
-- [x] 9
-- [ ] 12
-- [ ] 18
+The CHSE-specific workbook is screened first, followed by NCERT Exemplar and a published Class XII MCQ test. Only source-authentic, in-syllabus MCQs with independently verified answers are retained. No original practice is added.
 
----
+## A · Odisha Government Class XII CHSE Workbook-cum-Question Bank (2022) · Chapter 9
 
-It is a triangle with base 3 and height 6: $A=\frac12(3)(6)=9$.
+<Quiz id="aoi-chse-workbook-q1" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Applications of Integrals · MCQ Q1**
+
+The area of the trapezium bounded by $y=x$, $x=0$, $y=3$ and $y=4$ is:
+
+- [ ] $\frac52$
+- [x] $\frac72$
+- [ ] $\frac92$
+- [ ] $\frac{11}{2}$
+
+**Explanation:** Integrate $x=y$ with respect to $y$: $\int_3^4y\,dy=\frac72$.
 </Quiz>
 
-<Quiz id="aoi-general-g02" title="Below-axis curve">
-Find the geometric area between $y=-x$ and the $x$-axis on $[0,2]$.
+<Quiz id="aoi-chse-workbook-q2" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Applications of Integrals · MCQ Q2**
 
-- [ ] -2
-- [ ] 1
-- [x] 2
-- [ ] 4
+The area enclosed by the curve $y^2=x$, the line $x=0$ and the ordinate $y=1$ is:
 
----
+- [ ] $\frac17$
+- [ ] $\frac15$
+- [x] $\frac13$
+- [ ] $\frac12$
 
-$A=\int_0^2|-x|dx=\int_0^2x\,dx=2$.
+**Explanation:** Integrate $x=y^2$ with respect to $y$ from $0$ to $1$: $\int_0^1y^2\,dy=\frac13$.
 </Quiz>
 
-<Quiz id="aoi-general-g03" title="Two curves">
-Find the area between $y=x$ and $y=x^2$ on $[0,1]$.
+<Quiz id="aoi-chse-workbook-q3" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Applications of Integrals · MCQ Q3**
 
-- [ ] $1/3$
-- [x] $1/6$
-- [ ] $1/2$
-- [ ] $2/3$
+The area bounded by $y=\sin x$, $y=0$, $x=0$ and $x=\frac\pi2$ is:
 
----
-
-$x$ is the upper curve: $A=\int_0^1(x-x^2)dx=1/6$.
-</Quiz>
-
-<Quiz id="aoi-general-g04" title="Vertical strips">
-For vertical strips between curves, the strip length is:
-
-- [ ] right minus left
-- [x] upper minus lower
-- [ ] upper plus lower
-- [ ] lower minus upper
-
----
-
-A vertical strip has vertical length $y_{top}-y_{bottom}$ and thickness $dx$.
-</Quiz>
-
-<Quiz id="aoi-general-g05" title="Horizontal strips">
-For horizontal strips, the strip length is:
-
-- [ ] upper minus lower
-- [x] right minus left
-- [ ] left plus right
-- [ ] lower minus upper
-
----
-
-A horizontal strip has length $x_{right}-x_{left}$ and thickness $dy$.
-</Quiz>
-
-<Quiz id="aoi-general-g06" title="Circle area">
-The area enclosed by $x^2+y^2=a^2$ is:
-
-- [ ] $2\pi a$
-- [x] $\pi a^2$
-- [ ] $4\pi a^2$
-- [ ] $\pi a$
-
----
-
-The radius is $a$, so area is $\pi a^2$.
-</Quiz>
-
-<Quiz id="aoi-general-g07" title="Upper semicircle">
-Evaluate $\int_{-a}^{a}\sqrt{a^2-x^2}dx$.
-
-- [ ] $\pi a^2$
-- [x] $\frac12\pi a^2$
-- [ ] $2a^2$
-- [ ] $a^2$
-
----
-
-The curve is the upper semicircle; the integral is half the disk area.
-</Quiz>
-
-<Quiz id="aoi-general-g08" title="Ellipse area">
-The area enclosed by $x^2/a^2+y^2/b^2=1$ is:
-
-- [ ] $\pi(a+b)$
-- [ ] $2\pi ab$
-- [x] $\pi ab$
-- [ ] $\pi ab/2$
-
----
-
-The ellipse scales the unit circle by $a$ and $b$, so area is $\pi ab$.
-</Quiz>
-
-<Quiz id="aoi-general-g09" title="Quarter ellipse">
-The first-quadrant area of the ellipse with semi-axes $a,b$ is:
-
-- [ ] $\pi ab$
-- [ ] $\pi ab/2$
-- [x] $\pi ab/4$
-- [ ] $ab$
-
----
-
-The ellipse is symmetric in both axes; each quadrant has one quarter of its total area.
-</Quiz>
-
-<Quiz id="aoi-general-g10" title="Parabolic cap">
-For $y^2=4px$ and chord $x=p$, the area between the chord and parabola is:
-
-- [ ] $4p^2/3$
-- [x] $8p^2/3$
-- [ ] $16p^2/3$
-- [ ] $2p^2$
-
----
-
-Use horizontal strips: $A=\int_{-2p}^{2p}(p-y^2/(4p))dy=8p^2/3$.
-</Quiz>
-
-<Quiz id="aoi-general-g11" title="Parabola under x-axis?">
-The area under $y=x^2$ from $x=0$ to $x=2$ is:
-
-- [ ] $2/3$
-- [ ] $4/3$
-- [x] $8/3$
-- [ ] $16/3$
-
----
-
-$A=\int_0^2x^2dx=[x^3/3]_0^2=8/3$.
-</Quiz>
-
-<Quiz id="aoi-general-g12" title="Symmetry">
-A region symmetric about the $y$-axis has right-half area $K$. Its total area is:
-
-- [ ] $K/2$
-- [ ] $K$
-- [x] $2K$
-- [ ] $4K$
-
----
-
-The two halves are congruent, so the total is $2K$.
-</Quiz>
-
-<Quiz id="aoi-general-g13" title="Triangle area">
-The line $x+y=4$ with the coordinate axes encloses area:
-
-- [ ] 4
-- [ ] 6
-- [x] 8
-- [ ] 16
-
----
-
-Intercepts are 4 and 4; triangle area is $\frac12(4)(4)=8$.
-</Quiz>
-
-<Quiz id="aoi-general-g14" title="Reverse the strip">
-Between $x=y^2$ and $x=2y$ in the first quadrant, the area is:
-
-- [ ] $1/3$
-- [ ] $2/3$
-- [x] $4/3$
-- [ ] 2
-
----
-
-Intersections $y=0,2$. $A=\int_0^2(2y-y^2)dy=[y^2-y^3/3]_0^2=4/3$.
-</Quiz>
-
-<Quiz id="aoi-general-g15" title="Circle quadrant">
-The first-quadrant area of $x^2+y^2=25$ is:
-
-- [ ] $5\pi$
-- [x] $25\pi/4$
-- [ ] $25\pi/2$
-- [ ] 25
-
----
-
-One quarter of a radius-5 circle has area $25\pi/4$.
-</Quiz>
-
-<Quiz id="aoi-general-g16" title="Two curves intersection">
-The curves $y=x$ and $y=x^2-2x$ intersect at:
-
-- [ ] $x=0,1$
-- [x] $x=0,3$
-- [ ] $x=-1,2$
-- [ ] $x=1,2$
-
----
-
-Solve $x=x^2-2x$: $x(x-3)=0$.
-</Quiz>
-
-<Quiz id="aoi-general-g17" title="Even function">
-For even $f$, the integral on a symmetric interval is:
-
-- [ ] $\int_{-a}^af(x)dx=0$
-- [x] $\int_{-a}^af(x)dx=2\int_0^af(x)dx$
-- [ ] $\int_{-a}^af(x)dx=\int_0^af(x)dx$
-- [ ] always negative
-
----
-
-Evenness gives equal left and right contributions.
-</Quiz>
-
-<Quiz id="aoi-general-g18" title="Vertical strip setup">
-If $u(x)$ is above $l(x)$ from $a$ to $b$, the area is:
-
-- [ ] $\int_a^b(l-u)dx$
-- [x] $\int_a^b(u-l)dx$
-- [ ] $\int_a^b(u+l)dx$
-- [ ] $\int_b^a(u-l)dx$
-
----
-
-Subtract lower from upper and integrate across the $x$-interval.
-</Quiz>
-
-<Quiz id="aoi-general-g19" title="Horizontal strip setup">
-If $r(y)$ is right of $l(y)$ from $c$ to $d$, the area is:
-
-- [x] $\int_c^d(r-l)dy$
-- [ ] $\int_c^d(l-r)dy$
-- [ ] $\int_c^d(r+l)dy$
-- [ ] $\int_d^c(r-l)dy$
-
----
-
-The horizontal strip length is $r-l$.
-</Quiz>
-
-<Quiz id="aoi-general-g20" title="Area between line and parabola">
-The area enclosed by $y=2x$ and $y=x^2$ is:
-
-- [ ] $2/3$
-- [x] $4/3$
-- [ ] $8/3$
+- [x] $1$
+- [ ] $2$
+- [ ] $3$
 - [ ] $4$
 
----
-
-They meet at $0,2$. $A=\int_0^2(2x-x^2)dx=4/3$.
+**Explanation:** $\int_0^{\pi/2}\sin x\,dx=[-\cos x]_0^{\pi/2}=1$.
 </Quiz>
 
-<Quiz id="aoi-general-g21" title="Ellipse axes">
-For $x^2/9+y^2/4=1$, the semi-axes are:
+<Quiz id="aoi-chse-workbook-q4" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Applications of Integrals · MCQ Q4**
 
-- [ ] 9 and 4
-- [x] 3 and 2
-- [ ] $\sqrt3$ and $\sqrt2$
-- [ ] 6 and 4
+The area of the circle $x^2+y^2=2ax$ is:
 
----
+- [ ] $4\pi a^2$
+- [ ] $3\pi a^2$
+- [ ] $2\pi a^2$
+- [x] $\pi a^2$
 
-Compare the denominators with $a^2,b^2$.
+**Explanation:** Completing the square gives $(x-a)^2+y^2=a^2$, a circle of radius $a$.
 </Quiz>
 
-<Quiz id="aoi-general-g22" title="Parabola endpoints">
-For $y^2=8x$, the double ordinate at $x=2$ has endpoints:
+<Quiz id="aoi-chse-workbook-q5" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Applications of Integrals · MCQ Q5**
 
-- [ ] $(2,\pm2)$
-- [x] $(2,\pm4)$
-- [ ] $(2,\pm8)$
-- [ ] $(2,\pm\sqrt8)$
+The area bounded by $y=2x$, the $x$-axis and $x=3$ is:
 
----
+- [x] $9$
+- [ ] $8$
+- [ ] $7$
+- [ ] $6$
 
-At $x=2$, $y^2=16$.
+**Explanation:** The region is a triangle with base $3$ and height $6$, so its area is $9$.
 </Quiz>
 
-<Quiz id="aoi-general-g23" title="Signed integral">
-If $f(x)\le0$ on $[a,b]$, geometric area between graph and axis is:
+<Quiz id="aoi-chse-workbook-q10" autoNumber={true} autoSubmit={true}>
+**Odisha Government CHSE Workbook · Applications of Integrals · MCQ Q10**
 
-- [ ] $\int_a^bf(x)dx$
-- [x] $-\int_a^bf(x)dx$
-- [ ] 0
-- [ ] $\int_b^af(x)dx$ with negative sign
+The area enclosed by $y^2=4ax$ and $x^2=4ay$ is:
 
----
+- [ ] $\frac{10a^2}{3}$
+- [ ] $\frac{13a^2}{3}$
+- [x] $\frac{16a^2}{3}$
+- [ ] $\frac{20a^2}{3}$
 
-The signed integral is non-positive; negate it to obtain positive geometric area.
+**Explanation:** The curves meet at $(0,0)$ and $(4a,4a)$. Integrate the difference of the upper and lower branches from $x=0$ to $4a$.
 </Quiz>
 
-<Quiz id="aoi-general-g24" title="Ellipse scaling">
-Doubling both semi-axes of an ellipse changes its area by a factor of:
+## B · NCERT Exemplar Class XII Mathematics · Chapter 8
 
-- [ ] 2
-- [ ] 3
-- [x] 4
-- [ ] 8
+<Quiz id="aoi-exemplar-q24" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q24**
 
----
+The area of the region bounded by the $y$-axis, $y=\cos x$ and $y=\sin x$, for $0\le x\le\frac\pi2$, is:
 
-Area $\pi ab$ scales by $2\times2=4$.
+- [ ] $\sqrt2$
+- [ ] $\sqrt2+1$
+- [x] $\sqrt2-1$
+- [ ] $2\sqrt2-1$
+
+**Explanation:** The region bounded with the $y$-axis runs from $x=0$ to the intersection $x=\pi/4$: $\int_0^{\pi/4}(\cos x-\sin x)\,dx=\sqrt2-1$.
 </Quiz>
 
-<Quiz id="aoi-general-g25" title="Lines with axes">
-The lines $y=x+1$, $y=3-x$ and the $x$-axis enclose area:
+<Quiz id="aoi-exemplar-q25" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q25**
 
-- [ ] 2
-- [ ] 3
-- [x] 4
-- [ ] 8
+The area bounded by $x^2=4y$ and the line $x=4y-2$ is:
 
----
+- [ ] $\frac38$
+- [ ] $\frac58$
+- [ ] $\frac78$
+- [x] $\frac98$
 
-The triangle has base 4 between x-intercepts $-1,3$ and height 2; area is 4.
+**Explanation:** The intersections are $x=-1,2$. Integrating the difference of the line and parabola gives $\frac98$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q27" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q27**
+
+The area in the first quadrant enclosed by the $x$-axis, $y=x$ and $x^2+y^2=32$ is:
+
+- [ ] $16\pi$
+- [x] $4\pi$
+- [ ] $32\pi$
+- [ ] $24$
+
+**Explanation:** This is a sector of radius $\sqrt{32}$ and angle $\pi/4$: $\frac12(32)(\pi/4)=4\pi$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q28" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q28**
+
+The geometric area bounded by $y=\cos x$ between $x=0$ and $x=\pi$ and the $x$-axis is:
+
+- [x] $2$
+- [ ] $4$
+- [ ] $3$
+- [ ] $1$
+
+**Explanation:** Split at $\pi/2$ and add the magnitudes: $\int_0^{\pi/2}\cos x\,dx-\int_{\pi/2}^{\pi}\cos x\,dx=2$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q29" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q29**
+
+The area bounded by the parabola $y^2=x$ and the line $x=2y$ is:
+
+- [x] $\frac43$
+- [ ] $1$
+- [ ] $\frac23$
+- [ ] $\frac13$
+
+**Explanation:** The curves intersect at $y=0,2$. The area is $\int_0^2(2y-y^2)\,dy=\frac43$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q30" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q30**
+
+The area bounded by $y=\sin x$, $x=0$, $x=\frac\pi2$ and the $x$-axis is:
+
+- [ ] $2$
+- [ ] $4$
+- [ ] $3$
+- [x] $1$
+
+**Explanation:** $\int_0^{\pi/2}\sin x\,dx=1$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q31" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q31**
+
+The area bounded by the ellipse $\frac{x^2}{25}+\frac{y^2}{16}=1$ is:
+
+- [x] $20\pi$
+- [ ] $20\pi^2$
+- [ ] $16\pi^2$
+- [ ] $25\pi$
+
+**Explanation:** The semi-axes are $a=5$ and $b=4$, so the area is $\pi ab=20\pi$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q32" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q32**
+
+The area bounded by the circle $x^2+y^2=1$ is:
+
+- [ ] $2\pi$
+- [x] $\pi$
+- [ ] $3\pi$
+- [ ] $4\pi$
+
+**Explanation:** The circle has radius $1$, so its area is $\pi$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q33" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q33**
+
+The area bounded by $y=x+1$, $x=2$ and $x=3$ is:
+
+- [x] $\frac72$
+- [ ] $\frac92$
+- [ ] $\frac{11}{2}$
+- [ ] $\frac{13}{2}$
+
+**Explanation:** $\int_2^3(x+1)\,dx=\frac72$.
+</Quiz>
+
+<Quiz id="aoi-exemplar-q34" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Applications of Integrals · Objective Q34**
+
+The area bounded by $x=2y+3$, the $y$-axis and $y=1$, $y=-1$ is:
+
+- [ ] $4$
+- [ ] $\frac32$
+- [x] $6$
+- [ ] $8$
+
+**Explanation:** $\int_{-1}^{1}(2y+3)\,dy=6$.
+</Quiz>
+
+## C · O.P. Gupta · Class XII Mathematics · Test 08: Application of Integrals
+
+<Quiz id="aoi-opg-q1" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q1**
+
+The area enclosed by the circle $x^2+y^2=25$ is represented by:
+
+- [ ] $4\int_0^5\sqrt{25-y^2}\,dx$
+- [ ] $\int_0^5\sqrt{25-x^2}\,dx$
+- [ ] $2\int_0^5\sqrt{25-x^2}\,dx$
+- [x] $4\int_0^5\sqrt{25-x^2}\,dx$
+
+**Explanation:** The first-quadrant area is multiplied by four to obtain the full circle.
+</Quiz>
+
+<Quiz id="aoi-opg-q4" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q4**
+
+The area of the region bounded by the parabola $y^2=x$ and its latus rectum is:
+
+- [ ] $\frac1{12}$
+- [x] $\frac16$
+- [ ] $\frac13$
+- [ ] $\frac{32}{3}$
+
+**Explanation:** Write $y^2=4ax$ with $a=\frac14$. The latus rectum is $x=\frac14$, with endpoints $y=\pm\frac12$. Thus $\int_{-1/2}^{1/2}(\frac14-y^2)\,dy=\frac16$.
+</Quiz>
+
+<Quiz id="aoi-opg-q5" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q5**
+
+The area bounded by $x^2=4y$, the $x$-axis and $x=4$ is divided into two equal parts by $x=a$. The value of $a$ is:
+
+- [ ] $2^{1/3}$
+- [ ] $2^{2/3}$
+- [ ] $2^{4/3}$
+- [x] $2^{5/3}$
+
+**Explanation:** $\int_0^a\frac{x^2}{4}\,dx=\frac12\int_0^4\frac{x^2}{4}\,dx$, so $a^3=32$.
+</Quiz>
+
+
+
+<Quiz id="aoi-opg-q9" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q9**
+
+The area of the region bounded by $9x^2+4y^2-36=0$ in the first quadrant is:
+
+- [ ] $9\pi$
+- [ ] $4\pi$
+- [ ] $36\pi$
+- [x] None of these
+
+**Explanation:** The ellipse has semi-axes $2$ and $3$; its first-quadrant area is $\frac14\pi(2)(3)=\frac{3\pi}{2}$.
+</Quiz>
+
+<Quiz id="aoi-opg-q10" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q10**
+
+The area bounded by $y^2=4ax$ and the lines $x=a$ and $x=4a$ is:
+
+- [ ] $\frac{35a^2}{3}$
+- [x] $\frac{56a^2}{3}$
+- [ ] $\frac{49a^2}{3}$
+- [ ] $\frac{28a^2}{3}$
+
+**Explanation:** The area between the two branches is $\int_a^{4a}4\sqrt{ax}\,dx=\frac{56a^2}{3}$.
+</Quiz>
+
+<Quiz id="aoi-opg-q11" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q11**
+
+The area bounded by $y^2=4x$, $y=3$ and the $y$-axis is:
+
+- [ ] $2$
+- [ ] $6\sqrt2$
+- [x] $\frac94$
+- [ ] $3\sqrt2$
+
+**Explanation:** $x=y^2/4$, so the area is $\int_0^3\frac{y^2}{4}\,dy=\frac94$.
+</Quiz>
+
+<Quiz id="aoi-opg-q12" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q12**
+
+The area of the smaller region bounded by the circle $x^2+y^2=9$ and the line $x=1$ is:
+
+- [x] $9\sec^{-1}3-2\sqrt2$
+- [ ] $\frac92\sec^{-1}3-\sqrt2$
+- [ ] $2\sqrt2-9\sec^{-1}3$
+- [ ] $2\sqrt2$
+
+**Explanation:** The minor segment is the sector of half-angle $\sec^{-1}3$ minus the isosceles triangle of area $2\sqrt2$.
+</Quiz>
+
+<Quiz id="aoi-opg-q13" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q13**
+
+The area bounded by $y=x^2$ and $y=|x|$ is:
+
+- [ ] $\frac16$
+- [x] $\frac13$
+- [ ] $\frac56$
+- [ ] $\frac53$
+
+**Explanation:** By symmetry, $2\int_0^1(x-x^2)\,dx=\frac13$.
+</Quiz>
+
+<Quiz id="aoi-opg-q14" autoNumber={true} autoSubmit={true}>
+**O.P. Gupta · Test 08 · Q14 · Assertion–Reason**
+
+**Assertion (A):** The area of the circle $x^2+y^2=1$ in the first quadrant is $\pi$.
+
+**Reason (R):** The area in the first quadrant is $\int_0^1\sqrt{1-x^2}\,dx$.
+
+- [ ] Both A and R are true, and R explains A.
+- [ ] Both A and R are true, but R does not explain A.
+- [ ] A is true, but R is false.
+- [x] A is false, but R is true.
+
+**Explanation:** The first-quadrant area is $\pi/4$, not $\pi$. The stated integral equals $\pi/4$.
 </Quiz>
 
 <QuizResults />

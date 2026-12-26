@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">JEE Advanced 2020 Paper 2 Question 8 — kinetic graph options</title>
+  <desc id="desc">Four plots from a reaction of tert-butyl bromide P with aqueous sodium hydroxide to form tert-butyl alcohol Q. A is a horizontal half-life versus initial P concentration plot. B is a horizontal initial-rate versus initial concentration plot. C is a concave-up product fraction versus time plot. D is an increasing straight line for the logarithm of reactant concentration ratio versus time.</desc>
+  <text x="600" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="var(--n0ct-text-primary)">Tert-butyl bromide hydrolysis · graph options</text>
+  <text x="600" y="76" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="var(--n0ct-text-primary)">P + aqueous NaOH → Q + NaBr  ·  P = tert-butyl bromide  ·  Q = tert-butyl alcohol</text>
+
+  <g transform="translate(45 108)">
+    <rect width="535" height="282" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="var(--n0ct-text-primary)">(A)</text>
+    <path d="M92 66V218H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M92 128H470" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="285" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">[P]₀</text>
+    <text x="35" y="150" text-anchor="middle" transform="rotate(-90 35 150)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">t₁/₂</text>
+  </g>
+
+  <g transform="translate(620 108)">
+    <rect width="535" height="282" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="var(--n0ct-text-primary)">(B)</text>
+    <path d="M92 66V218H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M92 128H470" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="285" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">[P]₀</text>
+    <text x="35" y="150" text-anchor="middle" transform="rotate(-90 35 150)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Initial rate</text>
+  </g>
+
+  <g transform="translate(45 426)">
+    <rect width="535" height="282" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="var(--n0ct-text-primary)">(C)</text>
+    <path d="M92 66V218H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M92 218C180 215 230 200 290 166S412 80 470 74" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="285" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Time</text>
+    <text x="35" y="150" text-anchor="middle" transform="rotate(-90 35 150)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">[Q]/[P]₀</text>
+  </g>
+
+  <g transform="translate(620 426)">
+    <rect width="535" height="282" rx="14" fill="var(--n0ct-surface)" stroke="var(--n0ct-border)" stroke-width="2"/>
+    <text x="22" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="var(--n0ct-text-primary)">(D)</text>
+    <path d="M92 66V218H485" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M92 205L470 78" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round"/>
+    <text x="285" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">Time</text>
+    <text x="35" y="150" text-anchor="middle" transform="rotate(-90 35 150)" font-family="Arial,sans-serif" font-size="17" fill="var(--n0ct-text-primary)">ln([P]/[P]₀)</text>
+  </g>
+</svg>

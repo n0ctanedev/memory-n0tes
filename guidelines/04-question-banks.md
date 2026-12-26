@@ -1,25 +1,29 @@
 # 4. Question banks
 
-Question counts are quality-controlled targets for the required practice-page types. A target applies separately to each exam page; it is never permission to invent material or pad a weak bank. A page may remain below target when the source pool is exhausted and no further question meets the quality bar.
+Question-bank counts are **hard, exact limits**, not targets, minimums, ranges or suggestions. Every applicable bank must contain exactly its required number of distinct, eligible questions: General MCQ 25; Boards Questions 30; JEE Main 20; JEE Advanced 20; NEET 20. Never publish or mark a bank complete with fewer or more. A page is not exempt because a source pool is small: follow the entire source-allocation sequence, including genuine original practice for a remaining documented gap where that page type permits it. If the full sequence still cannot produce the exact number without duplicates, out-of-syllabus material or weak/fabricated questions, keep the bank explicitly incomplete and report the precise blocker; do not pretend it is complete or relax the count.
 
-## Target counts and research priorities
+## Exact counts and sequential source allocation
 
-| Page | Target distinct questions |
+| Page | Required distinct questions (exact) |
 |---|---:|
-| General MCQ | 25 |
-| Boards Questions | 30 |
-| JEE Main | 20 |
-| JEE Advanced | 20 |
-| NEET | 20 |
+| General MCQ | **25 exactly** |
+| Boards Questions | **30 exactly** |
+| JEE Main | **20 exactly** |
+| JEE Advanced | **20 exactly** |
+| NEET | **20 exactly** |
 
-Treat 20 as a research target, not a padding quota. Search official exam papers and final answer keys first, corroborate candidates against multiple reputable third-party PYQ records, then inspect real published sample papers, publisher exercises and coaching DPPs (PW, Next Toppers, Cengage, Arihant and other credible providers). Only after all relevant source pools have been exhausted may an original question be written to address a genuine, documented coverage gap. Original work must be authentic exam-standard and require meaningful reasoning; board-level recall, one-step substitution, cosmetic number-swaps and easy fillers are prohibited. If no strong original problem is justified, leave the bank below target and report the shortfall. Keep the source tiers separate and never fabricate PYQ metadata.
+The quota is a **stop condition**. Research and fill the bank in the required source order. At each tier, add only as many eligible, distinct, syllabus-valid and answer-checked questions as are still needed. If the current tier supplies enough candidates to fill the remaining slots, select the best candidates needed to reach the exact count and **stop immediately**. Do not continue into, append, cite as selected, or create entries from any lower tier after the quota has been reached. Do not collect every question found in a source archive or publisher chapter merely because it exists.
+
+Example for a 20-question entrance bank: 13 official-paper-verified + 4 third-party paper records + 2 published practice + 1 original practice = **20**. If official papers yield 15 and the third-party pool yields 10, retain 15 official plus only the 5 strongest eligible third-party records; do not record the remaining 5, and do not inspect/use lower tiers for the bank. Apply the same arithmetic to 25-question General MCQ and 30-question Board banks using their page-specific source hierarchy.
+
+When a tier contains more candidates than the remaining slots, curate within that tier: prefer the strongest source identity and locator, correct syllabus/session, verified answer, authentic response type, meaningful difficulty, distinct skill coverage and preserved visual information. Never exceed the quota to improve variety. Shared-stem subparts count as one question; duplicates, superficial number-swaps and repeated concept variants do not create extra slots. Adapted questions stay in the tier of their underlying source; they do not become original practice. Keep the unused candidate pool in research notes only, not in the published question bank.
 
 Never create NEET Mathematics or JEE Biology pages. NEET-UG has no Mathematics paper; Mathematics entrance banks are JEE Main and JEE Advanced only.
 
 ### What counts as one question
 
 - One distinct problem or MCQ counts as one question.
-- A multi-part problem counts as one question, not one per subpart.
+- A multi-part problem counts as one question, not one per subpart. For an interactive bank that needs multiple Quiz blocks to preserve the original response types, put the same immediately preceding marker on every block in that shared stem: `{/* question-group: stable-shared-stem-id */}` in MDX or `<!-- question-group: stable-shared-stem-id -->` in Markdown. The validator counts that marked group once while still validating every subpart block. Do not group unrelated questions.
 - Repeating the same concept with only changed numbers, names or symbols does not create a new question.
 - A question duplicated across sections or pages does not increase the count.
 - Every counted question must have a complete, checked answer. Board questions need full worked answers; entrance questions need a worked explanation, not just an answer key.
@@ -30,7 +34,7 @@ Native Starlight Quiz blocks are required for **General MCQ, JEE Main, JEE Advan
 
 ### Interactive Quiz banks
 
-Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question only counts toward its page target when it is represented by a valid Quiz block.
+Every question in General MCQ, JEE Main, JEE Advanced and NEET must be one native Starlight Quiz block. A question counts toward the exact page limit only when it is represented by a valid Quiz block.
 
 - Single-correct and multiple-correct questions use the plugin's native checkbox-list syntax (`- [x]` / `- [ ]`). Multiple correct answers are represented by multiple checked choices.
 - Exact-response questions may use the plugin's fill-in-the-blank syntax (`[[answer]]`) only when the original response can be faithfully and deterministically graded by its exact-match behaviour. State any required unit, sign and rounding format in the stem. Do not assume numerical tolerance, aliases or symbolic equivalence.
@@ -66,11 +70,11 @@ Every existing and newly generated Boards Questions page MUST use mark-wise sect
 
 ### Coverage and question quality
 
-- Target **30 distinct questions** covering the full applicable CHSE chapter syllabus. This is not permission to invent or pad; report the source-backed shortfall if no suitable published material or genuine high-quality original question remains.
+- Include **exactly 30 distinct questions** covering the full applicable CHSE chapter syllabus. Use the Board-specific source order below and stop adding questions as soon as 30 have been selected. Fewer or more than 30 makes the bank incomplete; do not pad with weak items.
 - Cover every examinable subtopic, core skill and meaningful written-response form. Do not let one popular subtopic consume the entire bank.
 - Include verified CHSE Odisha PYQs wherever identifiable papers are available, then add source-grounded CHSE-pattern probable/practice questions where the subject rules permit them.
 - For non-Mathematics Board banks, probable questions must be grounded in an actual textbook exercise, official workbook, CHSE-style test paper or reputable Odisha/CHSE practice book. Do not label a self-invented problem as a sourced probable.
-- For Mathematics Boards Questions, **Elements of Mathematics, Class XII remains the preferred and primary textbook source, but it is not the exclusive source**. Use direct, unmodified Elements exercise questions wherever they fit the current CHSE chapter scope. Use verified official CHSE Odisha question banks and actual CHSE Board papers/PYQs first, then Odisha Government-issued CHSE-pattern workbooks/question banks and published textbook material to cover the syllabus. Thirty is a target, not permission to invent or pad. Preserve each source's exact question identity, original data, conditions, subparts and mathematical task; do not relabel a government workbook item as a PYQ unless its own source explicitly identifies the exam/year and that claim is independently checked. Do not invent or disguise an original question as sourced. Only after applicable official and published source pools have been exhausted may a genuinely challenging original CHSE-pattern problem address a documented syllabus/skill gap. Never add an easy count filler; report the shortfall when no strong question is justified.
+- For Mathematics Boards Questions, **Elements of Mathematics, Class XII, accepted 2017 edition is the preferred first textbook source**. Select eligible direct, unmodified Elements exercise questions first; next select verified actual CHSE Board PYQs and official CHSE Odisha question-bank items; then Odisha Government-issued CHSE-pattern workbooks/question banks and other published textbook material. Add original CHSE-pattern practice only for a genuine syllabus/skill gap after those source tiers. Maintain exactly 30 items: stop the moment the 30th eligible question is selected, even when later source tiers contain more. Do not relabel workbook items as PYQs, alter source data/conditions or disguise original work as sourced.
 - Accepted Mathematics source edition: **Elements of Mathematics, Class XII, 2017 edition (ISBN 978-81-8005-397-9), prescribed for CHSE from 2018 onwards**. For this project, the later two-part presentation is treated as the same unchanged textbook content, not as a replacement edition, unless the maintainer later supplies evidence of a content revision.
 - Keep Mathematics Board questions inside the applicable CHSE chapter boundary even when the textbook contains additional sections. For Applications of Derivatives, the CHSE M6 core maps to Elements Chapter 8 Exercises 8(a), 8(c) and 8(d); do not include 8(b), 8(e) or 8(f) as CHSE Board questions because they cover topics outside the listed M6 core.
 - Increase difficulty progressively and include variety across 2-, 3- and 5-mark written responses: definitions with explanation, distinctions, reasoning/proofs, calculations, multi-step applications and optimisation where relevant. Use only formats supported by the current CHSE pattern.
@@ -80,13 +84,13 @@ Every existing and newly generated Boards Questions page MUST use mark-wise sect
 - Preserve the original question's intent, data, conditions, diagram and subparts. Do not silently alter an official question.
 - Keep actual PYQs separate from probable/sample questions. Never call a sample or probable item a PYQ.
 - Never invent PYQ years, sessions, paper codes, question numbers, marks, keys or source records.
-- If a source search does not produce enough suitable problems, broaden the search and document it. A count target may remain unmet; do not pad with duplicates or disguise invented filler as sourced material.
+- The final bank must contain exactly 30 eligible written-response questions. Research the complete permitted source sequence and, for any remaining slots, add only genuinely useful, independently authored CHSE-standard questions addressing documented coverage gaps. If the sequence still cannot produce 30 valid questions, do not call the bank complete: record the exact source searches and blocker, and do not lower the required count or invent material.
 
 ## General MCQ — general-mcq.mdx
 
 Keep the existing native Starlight Quiz format. Do not create a second quiz interface.
 
-- Target **25 distinct MCQs** with a keyed answer and a useful explanation in every item; do not add easy questions merely to meet the count.
+- Include **exactly 25 distinct MCQs**, each with a keyed answer and useful explanation. Fill the official-source pool first, then traceable published practice, and only then genuine original gap-filling practice. Select only the number needed to reach 25; stop immediately at 25.
 - Group questions into concise sections that collectively cover the full chapter.
 - Increase complexity progressively: foundational recall and direct application → relationships/conditions → multi-step applications → challenging synthesis.
 - Include variety in the reasoning and distractors: conceptual, algebraic, graphical, numerical, condition/domain and application-based items where the syllabus permits.
@@ -95,7 +99,7 @@ Keep the existing native Starlight Quiz format. Do not create a second quiz inte
 - Use stable, unique Quiz IDs and the installed plugin's documented API.
 - Retain the existing native answer/result behaviour and project quiz defaults. Do not add separate scoring systems, duplicate answer models or custom quiz UI unless explicitly requested.
 
-General MCQ must also be source-led: inspect relevant official PYQs/papers first, then published question banks, textbook/workbook exercises and reputable sample material. Only after that search may an original item be added to cover a genuine gap; it must test a worthwhile concept or reasoning skill, not act as an easy filler. Distinguish source-derived and independently authored practice in the source record; never imply practice material is an actual PYQ.
+General MCQ must also be source-led: inspect relevant official PYQs/papers first, then published question banks, textbook/workbook exercises and reputable sample material. Allocate these sources sequentially and stop when the 25th eligible question has been selected. Only if the earlier tiers leave vacancies may an original item cover a documented gap; it must test a worthwhile concept or reasoning skill, not act as an easy filler. Distinguish source-derived and independently authored practice in the source record; never imply practice material is an actual PYQ.
 
 ## JEE Main, JEE Advanced and NEET
 
@@ -127,14 +131,9 @@ The source ledger in `resources.md` must report separate counts for official-pap
 
 ### Source-first question selection and genuine original problems
 
-- Target 20 distinct questions separately for each applicable entrance exam. The count is a research target, not a quota; a high-quality bank may remain below 20.
-- Follow this strict selection order and keep each tier visible and separate:
-  1. **Official-paper-verified PYQs:** inspect the original NTA/IIT paper and official final answer key. Label exactly what was inspected.
-  2. **Third-party paper records:** use traceable date/year/shift/question locators. Unless the official paper and key were independently checked, label the item **Third-party paper record — not independently verified against the official paper/key**.
-  3. **Published sample/publisher practice:** inspect the actual question in a named sample paper, mock, textbook, publisher exercise or coaching DPP. Preserve its item locator and label it **Sample-paper practice** or **Publisher practice**, never PYQ.
-  4. **Original practice — not a PYQ:** only after the relevant official and published source pools have been exhausted may an original question address a genuine, documented syllabus-coverage gap. Record which archives, years, shifts, papers and publishers were searched and why no suitable published item covered that skill.
-- Original questions must be authentic to the target examination: meaningful multi-step reasoning, non-routine interpretation, interacting concepts, parameter/condition sensitivity or genuine graph/circuit analysis where appropriate. Do not write board-style exercises, one-line recall, direct substitutions, superficial number swaps, artificial distractors or questions whose only purpose is reaching 20.
-- When the source pool already covers the relevant skill, do not create another question for it. When no original problem of sufficient quality can be designed, stop below target and report the precise remaining gap.
+- Every applicable entrance bank must contain **exactly 20 distinct questions**. Follow the four tiers above in order and allocate only the remaining slots at each stage. The 20th selected question ends the process: do not append or record any additional third-party, publisher or original items after that point. If a tier has more candidates than remaining slots, retain only the strongest eligible candidates needed to reach 20.
+- Original practice is allowed only for the still-unfilled slots after all relevant official-paper and third-party records and the pre-made published pool have been searched. It must fill a documented syllabus/skill gap, be genuinely exam-standard and add reasoning not already represented. No original filler is allowed merely because a count is missing. When an out-of-syllabus historical/enrichment archive is expressly authorized, use only authentic historical records or traceable published practice; do not invent original questions for an archive. If an archive cannot reach exactly 20 from permitted sources, leave it explicitly incomplete and report the blocker.
+- When the source pool already covers the relevant skill, do not create another question for it. Stop as soon as the exact quota is met; when the permitted source sequence cannot reach the quota, report the exact blocker without representing the page as complete.
 - Do not silently modify a source question's data, conditions, diagram, response format or mathematical task. If materially adapted, label it **Adapted PYQ**, disclose the exact change and retain its underlying provenance tier.
 - Every selected problem needs a checked answer and worked explanation. Independently recompute the result and compare with the official final key when available. If the source figure or key is missing, unclear or contradictory, record the limitation or exclude the item; do not guess.
 - Audit every source for graph, circuit and other visual questions. Preserve labels, values, scales, units, polarity, orientation and geometry. Use a transparent, palette-aware `ThemeSvg` for a simple redraw only when the complete figure can be reproduced accurately; use a faithful, attributed source image for complex or source-specific figures. Do not force every visual into a custom white-background SVG.

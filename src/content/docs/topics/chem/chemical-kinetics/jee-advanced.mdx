@@ -1,6 +1,6 @@
 ---
 title: "Chemical Kinetics — JEE Advanced"
-description: "40-question JEE Advanced Chemical Kinetics bank: 20 paper-record PYQs and 20 advanced practice questions."
+description: "20 selected JEE Advanced Chemical Kinetics paper questions with worked explanations."
 sidebar:
   label: "JEE Advanced"
   order: 6
@@ -10,13 +10,15 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import kineticsReversibleSvg from './assets/jee-advanced-2026-p1-q2-reversible.svg?raw';
 import kineticsFirstOrderGraphsSvg from './assets/jee-advanced-2026-p2-q5-first-order.svg?raw';
+import kineticsArrheniusPlotSvg from './assets/jee-advanced-2023-p1-q10-arrhenius-plot.svg?raw';
+import kineticsRateProfilesSvg from './assets/jee-advanced-2022-p1-q15-rate-profiles.svg?raw';
+import kinetics2020PlotsSvg from './assets/jee-advanced-2020-p2-q8-kinetics-plots.svg?raw';
 
 # Chemical Kinetics — JEE Advanced
 
-40 distinct questions · 20 paper-record PYQs and 20 original higher-level practice questions. The 2027 syllabus is not yet published; scope uses the latest complete official 2026 syllabus provisionally.
+**20 distinct paper questions exactly · 5 official-paper-verified PYQs + 15 third-party paper records · 0 original-practice fillers.** The 2027 syllabus is not yet published; scope uses the latest complete official 2026 syllabus provisionally.
 
-## Paper-record PYQs · 2009–2026
-
+## Official-paper-verified PYQs · 2020–2026
 
 <Quiz id="chem-kinetics-advanced-pyq-2026-p1-q2" title="JEE Advanced 2026 · Paper 1 · Q2" autoNumber={true} autoSubmit={true}>
 **PYQ · official paper-record cross-check; graph redrawn schematically.**
@@ -50,7 +52,67 @@ For a first-order reaction $R\rightarrow P$ at fixed temperature, select the cor
 ---
 
 $[P]=[R]_0(1-e^{-kt})$ rises with decreasing slope, not with the concave-up shape in A. Also $d[R]/dt=-k[R]$, so its graph against $[R]$ has negative, not positive, slope. The product-formation rate $d[P]/dt=k[R]_0e^{-kt}$ decays exponentially, and $k$ is constant at fixed temperature. Therefore C and D are correct. [Official paper](https://jeeadv.ac.in/past_qps/2026_2_English.pdf).
+
 </Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2023-p1-q10" title="JEE Advanced 2023 · Paper 1 · Q10" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper directly inspected; answer independently derived; Arrhenius plot redrawn schematically.**
+
+The plot of $\log k_f$ against $1/T$ for the reversible reaction $A(g)\rightleftharpoons P(g)$ is shown.
+
+<figure><ThemeSvg svg={kineticsArrheniusPlotSvg} /><figcaption>The original paper gives $\log k_f=9$ at $1/T=0.002\ \mathrm{K}^{-1}$ (500 K).</figcaption></figure>
+
+The pre-exponential factors for the forward and backward reactions are $10^{15}\ \mathrm{s}^{-1}$ and $10^{11}\ \mathrm{s}^{-1}$, respectively. If $\log K=6$ at 500 K, find $|\log k_b|$ at 250 K.
+
+[[5]]
+
+---
+
+At 500 K, $\log K=\log k_f-\log k_b=6$. Since the graph gives $\log k_f=9$, $\log k_b=3$. From the Arrhenius equation, $\log k_b=\log A_b-E_{a,b}/(2.303RT)$, so the activation term is $11-3=8$ at 500 K. At 250 K it doubles to 16; hence $\log k_b=11-16=-5$ and $|\log k_b|=5$. [Official paper](https://jeeadv.ac.in/past_qps/2023_1_English.pdf).
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2022-p1-q15" title="JEE Advanced 2022 · Paper 1 · Q15" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper directly inspected; answer independently derived; rate profiles redrawn schematically.**
+
+Match the rate expressions in List I with the corresponding kinetic profiles in List II. Here $X_s$ and $k$ are positive constants with appropriate units.
+
+| List I | Condition |
+|---|---|
+| (I) $\displaystyle r=\frac{k[X]}{X_s+[X]}$ | All possible initial concentrations of X |
+| (II) $\displaystyle r=\frac{k[X]}{X_s+[X]}$ | Initial $[X]_0\ll X_s$ |
+| (III) $\displaystyle r=\frac{k[X]}{X_s+[X]}$ | Initial $[X]_0\gg X_s$ |
+| (IV) $\displaystyle r=\frac{k[X]^2}{X_s+[X]}$ | Initial $[X]_0\gg X_s$ |
+
+<figure><ThemeSvg svg={kineticsRateProfilesSvg} /><figcaption>List II: P–T are the five profiles exactly as represented in the official question paper.</figcaption></figure>
+
+- [x] (A) I → P; II → Q; III → S; IV → T
+- [ ] (B) I → R; II → S; III → S; IV → T
+- [ ] (C) I → P; II → Q; III → Q; IV → R
+- [ ] (D) I → R; II → S; III → Q; IV → R
+
+---
+
+For (II), the low-concentration limit is first order, so $t_{1/2}$ is independent of $[X]_0$: Q. For (III), the rate approaches a constant, giving zero-order linear decrease of $[X]$ with time: S. For (IV), the high-concentration limit is first order, so $\ln[X]$ decreases linearly with time: T. For (I), integration gives $t_{1/2}=\frac{X_s\ln2}{k}+\frac{[X]_0}{2k}$, a straight increasing half-life plot with a positive intercept: P. Therefore A is the only correct mapping. [Official paper](https://jeeadv.ac.in/past_qps/2022_1_English.pdf).
+</Quiz>
+
+<Quiz id="chem-kinetics-advanced-pyq-2020-p2-q8" title="JEE Advanced 2020 · Paper 2 · Q8" autoNumber={true} autoSubmit={true}>
+**PYQ · official paper directly inspected; answer independently derived; original graph alternatives redrawn schematically.**
+
+In the reaction, tert-butyl bromide $P$ reacts with aqueous NaOH to form tert-butyl alcohol $Q$ and NaBr. Which of the following plots is correct? Here $[P]_0$ is the initial concentration of P.
+
+<figure><ThemeSvg svg={kinetics2020PlotsSvg} /><figcaption>The four candidate plots reproduce the axes, curve directions and qualitative shapes in the official paper.</figcaption></figure>
+
+- [x] (A)
+- [ ] (B)
+- [ ] (C)
+- [ ] (D)
+
+---
+
+A tertiary alkyl halide undergoes hydrolysis by an $S_N1$ pathway, so the rate is $r=k[P]$. Thus $t_{1/2}=0.693/k$ is independent of $[P]_0$, making A correct. The initial rate is $k[P]_0$ and must increase linearly, so B is wrong. The product fraction $[Q]/[P]_0=1-e^{-kt}$ is concave down, not concave up, so C is wrong. Finally, $\ln([P]/[P]_0)=-kt$ is a decreasing straight line, not an increasing one, so D is wrong. [Official paper](https://jeeadv.ac.in/past_qps/2020_2_English.pdf).
+</Quiz>
+
+## Third-party paper records
 
 <Quiz id="chem-electrochem-advanced-pyq-2025-p2-pseudo-first-order" title="JEE Advanced 2025 · Paper 2 · pseudo-first-order relative-error numerical response" autoNumber={true} autoSubmit={true}>
 **PYQ · third-party paper record; paraphrased; answer independently recomputed.**
@@ -75,7 +137,6 @@ The reaction $2\mathrm{H_2}+2\mathrm{NO}\rightarrow\mathrm{N_2}+2\mathrm{H_2O}$ 
 
 The slow step gives r=k2[N2O2][H2]. The pre-equilibrium gives [N2O2]=(k1/k-1)[NO]^2. Thus r=(k1k2/k-1)[NO]^2[H2], an overall third-order law. [Question record](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/reaction-mechanism-and-molecularity/).
 </Quiz>
-
 
 <Quiz id="chem-kinetics-advanced-pyq-2021-p2" title="JEE Advanced 2021 · Paper 2" autoNumber={true} autoSubmit={true}>
 **PYQ · third-party paper record; multiple correct; answer independently recomputed.**
@@ -132,33 +193,6 @@ For the first-order reaction $2N₂O₅(g)\rightarrow4NO₂(g)+O₂(g)$, which s
 ---
 
 For first order, $[A]=[A]_0e^{-kt}$, so A is true. The half-life is $0.693/k$, independent of initial concentration and decreases as temperature raises k; B is true and C false. After eight half-lives, the fraction remaining is $1/2^8=1/256=0.00391$, so completion is 99.6%; D is true. [Paper-record locator](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/integrated-rate-equations/).
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-pyq-2020-p1-u238-alpha" title="JEE Advanced 2020 · Paper 1 · U-238 alpha count" autoNumber={true} autoSubmit={true}>
-**PYQ · third-party paper record; paraphrased; answer independently recomputed.**
-
-A rock initially contains 68 x 10^-6 g of U-238. In its decay to Pb-206, each fully decayed nucleus emits eight alpha particles. After three half-lives, the number of alpha particles emitted is Z x 10^18. Find Z.
-
-[[1.2]]
-
----
-
-Initial U atoms=(68 x 10^-6/238)NA=1.72 x 10^17. In three half-lives, 7/8 decay. Alpha particles=8(7/8)(1.72 x 10^17)=1.20 x 10^18, so Z=1.2. [Question record](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/radioactive-decay/).
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-pyq-2019-p1-decay-sequence" title="JEE Advanced 2019 · Paper 1 · radioactive decay sequence" autoNumber={true} autoSubmit={true}>
-**PYQ · third-party paper record; paraphrased; answer independently recomputed.**
-
-In the sequence U-238 -> Th-234 -> Pa-234 -> Z-234 -> Th-230, identify the correct statements: (A) Z is an isotope of uranium. (B) The second emission is beta-minus. (C) The first alpha particle deflects toward a negatively charged plate. (D) The third emission is gamma radiation.
-
-- [ ] A and B only
-- [ ] B and C only
-- [x] A, B and C only
-- [ ] All four
-
----
-
-U-238 to Th-234 is alpha emission, so it bends toward the negative plate. Th-234 to Pa-234 is beta-minus. Pa-234 to Z-234 must be beta-minus to reach atomic number 92, making Z U-234; the third emission is not gamma. A, B and C are correct. [Question record](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/radioactive-decay/).
 </Quiz>
 
 <Quiz id="chem-kinetics-advanced-pyq-2019-p1-rate-data" title="JEE Advanced 2019 · Paper 1 · rate law from kinetic data" autoNumber={true} autoSubmit={true}>
@@ -282,328 +316,6 @@ For a first-order reaction, log10 k = -2000/T + 6.0. Find the pre-exponential fa
 ---
 
 log A=6, so A=10^6 s^-1. Comparing the slope with log10 k=log10 A-Ea/(2.303RT), Ea=2000(2.303R)=38.3 kJ mol^-1. [Question record](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/arrhenius-equation-and-activation-energy/).
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-pyq-2009-p2-alpha-beta-count" title="JEE Advanced 2009 · Paper 2 · alpha and beta emissions" autoNumber={true} autoSubmit={true}>
-**PYQ · third-party paper record; paraphrased; answer independently recomputed.**
-
-In the nuclear change U-238 -> Pb-214, how many alpha and beta particles are emitted in total?
-
-[[8]]
-
----
-
-The mass number falls by 24, requiring six alpha emissions. These reduce atomic number by 12, from 92 to 80. The final atomic number is 82, so two beta-minus emissions are needed. Total particles=6+2=8. [Question record](https://www.molsynapse.com/pyq/jee-advanced/chemical-kinetics/radioactive-decay/).
-</Quiz>
-
-## A · Mechanistic and rate-law reasoning
-
-<Quiz id="chem-kinetics-advanced-01" title="Stoichiometric rate consistency" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For $2A+3B\rightarrow4C$, at an instant $-d[A]/dt=0.12$ M s$^{-1}$. What are $-d[B]/dt$ and $d[C]/dt$?
-
-- [x] 0.18 and 0.24 M s$^{-1}$
-- [ ] 0.24 and 0.18 M s$^{-1}$
-- [ ] 0.12 and 0.24 M s$^{-1}$
-- [ ] 0.18 and 0.12 M s$^{-1}$
-
----
-
-$r=(1/2)(0.12)=0.06$. Therefore $-d[B]/dt=3r=0.18$ and $d[C]/dt=4r=0.24$ M s$^{-1}$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-02" title="Partial orders" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For $r=k[A]^x[B]^y$, doubling A increases rate by 8, while tripling B increases rate by 9. Find x+y.
-
-- [ ] 2
-- [ ] 3
-- [ ] 4
-- [x] 5
-
----
-
-$2^x=8$ gives $x=3$. $3^y=9$ gives $y=2$. Overall order is 5.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-03" title="Third-order constant units" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-The rate law is $r=k[A][B]^2$. With rate units mol L$^{-1}$ s$^{-1}$, the unit of k is:
-
-- [ ] L mol$^{-1}$ s$^{-1}$
-- [x] L$^2$ mol$^{-2}$ s$^{-1}$
-- [ ] L$^3$ mol$^{-3}$ s$^{-1}$
-- [ ] s$^{-1}$
-
----
-
-This rate law has order three, so $[k]=C^{-2}t^{-1}=\mathrm{L^2\,mol^{-2}\,s^{-1}}$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-04" title="Molecularity versus order" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which statement about a termolecular elementary step is correct?
-
-- [x] Its molecularity is three; its elementary-step rate law contains three reactant concentration factors
-- [ ] Its molecularity can be zero
-- [ ] Its molecularity equals the overall order of any mechanism containing it
-- [ ] It cannot be rate-limiting
-
----
-
-A termolecular elementary step involves three reacting species. For an elementary step, the rate law follows that step's molecular event; this does not make the overall reaction order equal to three.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-05" title="Rate-law inference" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Experimental data show that doubling [A] at fixed [B] doubles the rate, but doubling [B] at fixed [A] leaves the rate unchanged. Which rate law is consistent?
-
-- [ ] $r=k[A][B]$
-- [ ] $r=k[A]^2$
-- [x] $r=k[A]$
-- [ ] $r=k[B]$
-
----
-
-The rate is first-order in A and zero-order in B, giving $r=k[A]$.
-</Quiz>
-
-## B · Zero-order analysis
-
-<Quiz id="chem-kinetics-advanced-06" title="Zero-order half-life calculation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A zero-order process has [A]$_0=0.72$ M and half-life 18 min. Find k.
-
-- [ ] 0.010 M min$^{-1}$
-- [x] 0.020 M min$^{-1}$
-- [ ] 0.030 M min$^{-1}$
-- [ ] 0.040 M min$^{-1}$
-
----
-
-$t_{1/2}=[A]_0/(2k)$, so $k=0.72/(2\times18)=0.020$ M min$^{-1}$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-07" title="Zero-order extrapolation" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A zero-order reaction has [A]$_0=0.48$ M and k=0.008 M s$^{-1}$. At what time does its concentration reach 0.16 M?
-
-- [ ] 20 s
-- [ ] 30 s
-- [x] 40 s
-- [ ] 60 s
-
----
-
-$t=([A]_0-[A]_t)/k=(0.48-0.16)/0.008=40$ s.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-08" title="Zero-order graphical signature" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For a valid zero-order interval, the slope and intercept of [A] versus t are:
-
-- [ ] Slope $+k$, intercept 0
-- [x] Slope $-k$, intercept [A]$_0$
-- [ ] Slope $-k$, intercept ln[A]$_0$
-- [ ] Slope $+k$, intercept [A]$_0$
-
----
-
-The integrated equation is $[A]_t=[A]_0-kt$, matching a straight line with slope $-k$ and intercept [A]$_0$.
-</Quiz>
-
-## C · First-order analysis
-
-<Quiz id="chem-kinetics-advanced-09" title="First-order rate constant" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A first-order sample falls from 0.80 M to 0.10 M in 30 min. Calculate k.
-
-- [ ] 0.0231 min$^{-1}$
-- [ ] 0.0462 min$^{-1}$
-- [x] 0.0693 min$^{-1}$
-- [ ] 0.0924 min$^{-1}$
-
----
-
-$k=\ln(0.80/0.10)/30=\ln8/30=2.0794/30=0.0693$ min$^{-1}$. The correct value is 0.0693 min$^{-1}$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-10" title="First-order fraction after time" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A first-order reaction has half-life 8 min. What percentage remains after 24 min?
-
-- [ ] 6.25%
-- [x] 12.5%
-- [ ] 25%
-- [ ] 37.5%
-
----
-
-24 min is three half-lives, so the fraction is $(1/2)^3=1/8=12.5\%$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-11" title="Half-life diagnostic" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A sample's first-order half-life is 15 min at a fixed temperature. If its initial concentration is tripled, its new half-life is:
-
-- [ ] 5 min
-- [x] 15 min
-- [ ] 30 min
-- [ ] 45 min
-
----
-
-For first order, $t_{1/2}=0.693/k$, independent of initial concentration.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-12" title="Common-log slope" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A plot of $\log_{10}[A]$ against time has slope $-0.020$ s$^{-1}$. Find k.
-
-- [ ] 0.00869 s$^{-1}$
-- [ ] 0.0200 s$^{-1}$
-- [x] 0.0461 s$^{-1}$
-- [ ] 0.0921 s$^{-1}$
-
----
-
-$k=2.303(0.020)=0.0461$ s$^{-1}$.
-</Quiz>
-
-## D · Arrhenius and reaction pathways
-
-<Quiz id="chem-kinetics-advanced-13" title="Activation energy from Arrhenius slope" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-An Arrhenius plot of ln k against 1/T has slope $-6000$ K. Using R=8.314 J mol$^{-1}$ K$^{-1}$, find Ea.
-
-- [ ] 4.99 kJ mol$^{-1}$
-- [ ] 24.9 kJ mol$^{-1}$
-- [x] 49.9 kJ mol$^{-1}$
-- [ ] 83.1 kJ mol$^{-1}$
-
----
-
-Slope $=-E_a/R$, so $E_a=6000(8.314)=49884$ J mol$^{-1}$, or 49.9 kJ mol$^{-1}$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-14" title="Temperature at rate ratio" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-For $E_a=40.0$ kJ mol$^{-1}$, the ratio $k_{320}/k_{300}$ is closest to which value? Use R=8.314 J mol$^{-1}$ K$^{-1}$.
-
-- [ ] 1.5
-- [x] 2.7
-- [ ] 3.1
-- [ ] 5.4
-
----
-
-$\ln(k_{320}/k_{300})=40000/8.314(1/300-1/320)\approx1.003$, so the ratio is $e^{1.003}\approx2.73$.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-15" title="Catalysed pathway energy" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A catalyst lowers the activation energy by 20 kJ mol$^{-1}$ while T and A remain unchanged. The rate-constant ratio is described by:
-
-- [ ] $k_{cat}/k_{uncat}=e^{-20000/(RT)}$
-- [x] $k_{cat}/k_{uncat}=e^{20000/(RT)}$
-- [ ] $k_{cat}/k_{uncat}=20000/RT$
-- [ ] The rate constants must be equal
-
----
-
-From Arrhenius, reducing Ea by $\Delta E_a$ increases k by $\exp(\Delta E_a/RT)$ if A is unchanged.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-16" title="Catalyst properties" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which pair of terms describes how fast and how selectively a solid catalyst works?
-
-- [ ] Activation and molecularity
-- [x] Activity and selectivity
-- [ ] Order and half-life
-- [ ] Frequency and stoichiometry
-
----
-
-Activity describes rate enhancement. Selectivity describes preference for a desired product or reaction pathway.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-17" title="Enzyme mechanism" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which sequence represents the simplified enzyme-catalysed pathway?
-
-- [ ] $E+P\rightarrow ES\rightarrow S$
-- [x] $E+S\rightleftharpoons ES\rightarrow E+P$
-- [ ] $S\rightarrow E+P$
-- [ ] $E\rightarrow E+S+P$
-
----
-
-The enzyme binds substrate reversibly to form ES, then product is released and enzyme is regenerated.
-</Quiz>
-
-## E · Collision theory and mechanisms
-
-<Quiz id="chem-kinetics-advanced-18" title="Effective collision requirement" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-Which statement is necessary for a collision to be effective in the elementary collision model?
-
-- [ ] Only high frequency is sufficient
-- [x] Energy at least Ea and suitable orientation
-- [ ] Only a catalyst must be present
-- [ ] Reactants must have identical molecular masses
-
----
-
-Both sufficient collision energy and an appropriate orientation are required to produce products.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-19" title="Slow-step inference" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A proposed multistep mechanism has a slow first step followed by a very fast second step. Which qualitative inference is reasonable?
-
-- [x] The first step may control the observed rate
-- [ ] The second step must set the rate
-- [ ] The overall order is always two
-- [ ] Molecularity of the overall reaction is two
-
----
-
-A slow elementary step can act as the rate-limiting step, though a correct quantitative rate law must consider the full mechanism.
-</Quiz>
-
-<Quiz id="chem-kinetics-advanced-20" title="Catalyst and equilibrium" autoNumber={true} autoSubmit={true}>
-**Original practice · not a PYQ.**
-
-A reversible reaction reaches equilibrium faster after catalyst addition. Which quantities stay unchanged at fixed temperature?
-
-- [ ] Forward and reverse rates at every instant
-- [x] Equilibrium constant and equilibrium composition
-- [ ] Activation energy of both pathways
-- [ ] Time needed to reach equilibrium
-
----
-
-A catalyst changes kinetics, not the thermodynamic equilibrium constant or equilibrium composition. Both directions are accelerated.
 </Quiz>
 
 <QuizResults />

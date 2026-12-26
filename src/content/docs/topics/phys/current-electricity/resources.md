@@ -25,11 +25,28 @@ topic: phys
 - [NCERT Class XII Physics, Chapter 3 — Current Electricity (official PDF)](https://www.ncert.nic.in/textbook/pdf/leph103.pdf). Primary concept reference for definitions, drift model, Ohm's law, resistivity, power, cells, Kirchhoff rules and Wheatstone bridge.
 - [NCERT Exemplar Problems — official portal](https://www.ncert.nic.in/exemplar-problems.php?ln=en). Physics Unit 3 includes Current Electricity; used for concept-level objective practice. [Class XII Physics Exemplar PDF mirror](https://avanti.in/wp-content/uploads/2018/02/Exemplar-Problems-Physics-Class-12.pdf). The PDF is hosted by Avanti rather than the NCERT domain; NCERT's portal remains the bibliographic authority.
 
-## NCERT Exemplar problem sourcing
+## General MCQ — exact source-tier audit
 
-The General MCQ bank uses identified questions from NCERT Exemplar Class XII Physics, Chapter 3. Source locators are printed in each Quiz block. The General MCQ selection includes MCQ I Q3.1, Q3.2, Q3.3, Q3.5 and Q3.6; MCQ II Q3.7–Q3.11; and selected written-response/numerical exercises Q3.25, Q3.26, Q3.28, Q3.29 and Q3.31. They are textbook Exemplar exercises, not PYQs. Correct option sets and numerical results have been checked independently. Where an original open-response item is represented through the Quiz integration, the expected exact response and formatting are stated explicitly.
+**25 questions exactly · 4 CHSE annual-paper MCQs +16 Odisha Government CHSE Workbook MCQs +5 NCERT Exemplar MCQs · 0 original fillers.**
 
-The Boards Questions page uses separate Exemplar written-response exercises Q3.13, Q3.14, Q3.16, Q3.17, Q3.21, Q3.22 and Q3.27. They remain written-response practice, not official Board PYQs. The Board question stems and source locators appear beside the worked answers.
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| CHSE Odisha Physics 2025, Group A | 4 | Q1(q), Q1(r), Q1(s), Q1(t). |
+| Odisha Government CHSE Physics Workbook (2022), Chapter 3 | 16 | MCQ Q2–Q6, Q8–Q9, Q12–Q19 and Q22. |
+| NCERT Exemplar Class XII Physics, Chapter 3 | 5 | MCQ I Q3.1, Q3.2 and Q3.5; MCQ II Q3.7 and Q3.9. |
+| Original practice | 0 | Not needed. |
+
+**Source screening**
+- The CHSE 2025 paper supplies the wire-stretch resistance ratio, charge-flow calculation, parallel-current ratio and square-network equivalent resistance.
+- Government workbook Q1 and Q10 are excluded as near-duplicates of the annual-paper wire-stretch question. Q7 is excluded because the cell-polarity diagram is not recoverable from the scan text; Q11 and Q20–Q21/Q23–Q24 are excluded where the circuit/network diagram cannot be transcribed without guessing.
+- The retained workbook MCQs Q13, Q14, Q16, Q17, Q18 and Q22 cover potentiometer/metre-bridge material. They are explicitly marked as JEE Main / NEET extensions, not CHSE core.
+- NCERT Exemplar MCQ II Q3.7 and Q3.9 retain their multiple-correct answer sets. The open-response Exemplar exercises previously shown in this page are not counted as MCQs; they remain in the Board written-practice source list.
+- All retained numerical and circuit answers were independently recalculated. No original item is included.
+
+Sources:
+- [CHSE Odisha Physics 2025 paper](https://brainsedu.in/wp-content/uploads/2026/11/2025-Physics-chse-board.pdf) — Group A Q1(q)–Q1(t).
+- [Government of Odisha Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf) — Chapter 3, printed pp.20–36, Group A MCQs and answer key.
+- [NCERT Exemplar Problems, Class XII Physics](https://www.ncert.nic.in/exemplar-problems.php?ln=en) — Chapter 3 objective questions. The [Class XII Physics Exemplar PDF mirror](https://avanti.in/wp-content/uploads/2018/02/Exemplar-Problems-Physics-Class-12.pdf) is hosted by Avanti, not NCERT.
 
 
 ## CHSE Odisha written practice sources

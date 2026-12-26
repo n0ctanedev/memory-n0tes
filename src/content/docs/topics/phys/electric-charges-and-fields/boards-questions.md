@@ -1,6 +1,6 @@
 ---
 title: "Electric Charges and Fields — Boards Questions"
-description: "41 regular CHSE P1 questions: one verified 2025(A) PYQ and 40 fully worked Practice questions."
+description: "30 regular CHSE P1 written-response questions: one verified 2025(A) PYQ and 29 fully worked Practice questions."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -9,7 +9,7 @@ topic: phys
 
 # Electric Charges and Fields — Boards Questions
 
-Q31 is a paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**. The other 40 questions are independently worded Practice items aligned to the regular CHSE Odisha +2 Science Class XII Physics 2023–24 syllabus, Chapter P1. Q01–Q30 retain their original charge, Coulomb-law, point-field and field-line coverage; Q32–Q41 add the prescribed superposition, continuous-distribution, dipole, flux and Gauss-law application families. The CHSE Physics Question Bank (2023 upload) is used as a question-family reference, not as an annual examination paper. Practice mark labels guide answer depth and are not claims of official mark allocation.
+The page contains **30 written-response questions exactly**: one paraphrased **CHSE PYQ · 2025(A) · Group A Q1(a)**, retained as a one-mark source record within the three-mark practice group with its original allocation disclosed, and 29 independently worded CHSE-syllabus Practice items. The practice set covers charge and Coulomb’s law, electric fields, dipoles, flux and Gauss-law applications. The CHSE Physics Question Bank (2023 upload) is used as a question-family reference, not as an annual examination paper. Practice mark labels guide answer depth and are not claims of official mark allocation.
 
 ## Quick navigation
 
@@ -53,44 +53,7 @@ $
 
 Therefore, $1\ \mathrm C$ corresponds to a charge magnitude equal to approximately $6.25\times10^{18}$ electron charges.
 
-### 3 - Sign of charge after electron transfer
-
-**Practice · 2 marks**
-
-A neutral metal sphere loses electrons during charging. State the sign of its final charge and explain why.
-
-**Answer:** It becomes positively charged. Electrons carry negative charge; removing them leaves the body with an excess of positive charge relative to its electrons.
-
-### 4 - Charge transferred between two bodies
-
-**Practice · 2 marks**
-
-Two initially neutral bodies form an isolated system. After rubbing, body A has charge $+3.2\times10^{-8}\ \mathrm C$. Find the charge on body B and the number of electrons transferred.
-
-**Answer:**
-
-Conservation of charge requires
-
-$
-q_A+q_B=0
-$
-
-$
-q_B=-3.2\times10^{-8}\ \mathrm C
-$
-
-The magnitude of transferred charge is $3.2\times10^{-8}\ \mathrm C$, so
-
-$
-\begin{aligned}
-N&=\frac{3.2\times10^{-8}}{1.6\times10^{-19}}\\
-&=2.0\times10^{11}
-\end{aligned}
-$
-
-Thus $2.0\times10^{11}$ electrons moved from A to B; B gained electrons and became negative.
-
-### 5 - Conservation of charge in an isolated system
+### 3 - Conservation of charge in an isolated system
 
 **Practice · 2 marks**
 
@@ -106,23 +69,7 @@ $
 
 Charge conservation means rearrangement cannot change this total. The final algebraic sum remains $+3\ \mu\mathrm C$.
 
-### 6 - Additivity of charge
-
-**Practice · 2 marks**
-
-Three isolated parts of a system carry $+2\ \mu\mathrm C$, $-7\ \mu\mathrm C$ and $+9\ \mu\mathrm C$. Find the total charge and state why the signs must be retained.
-
-**Answer:**
-
-Charge is an algebraic scalar, so positive and negative contributions must be added with their signs:
-
-$
-Q_{\mathrm{total}}=2-7+9=+4\ \mu\mathrm C
-$
-
-The total is $+4\ \mu\mathrm C$.
-
-### 7 - Statement and mathematical form
+### 4 - Statement and mathematical form
 
 **Practice · 2 marks**
 
@@ -139,7 +86,7 @@ $
 
 The force is repulsive for like charges and attractive for unlike charges.
 
-### 8 - Direct Coulomb-force calculation
+### 5 - Direct Coulomb-force calculation
 
 **Practice · 2 marks**
 
@@ -157,7 +104,7 @@ $
 
 Both charges are positive, so the force is repulsive. Each charge experiences a force of magnitude $0.60\ \mathrm N$ in opposite directions.
 
-### 9 - Force between unlike charges
+### 6 - Force between unlike charges
 
 **Practice · 2 marks**
 
@@ -174,29 +121,7 @@ $
 
 The charges have opposite signs, so the force is attractive.
 
-### 10 - Effect of doubling separation
-
-**Practice · 2 marks**
-
-If the separation of two stationary point charges is doubled, state the new force magnitude as a fraction of the original and show the inverse-square reasoning.
-
-**Answer:** It becomes one-fourth of the original value because
-
-$
-F'\propto\frac{1}{(2r)^2}=\frac{1}{4r^2}
-$
-
-Hence $F'=F/4$.
-
-### 11 - Effect of changing both charges
-
-**Practice · 2 marks**
-
-The magnitudes of both charges are tripled while their separation remains fixed. By what factor does the force magnitude change?
-
-**Answer:** Coulomb's law gives $F\propto|q_1q_2|$. The product becomes $(3q_1)(3q_2)=9q_1q_2$. Therefore the new force is $9F$.
-
-### 12 - Force in a dielectric medium
+### 7 - Force in a dielectric medium
 
 **Practice · 2 marks**
 
@@ -210,32 +135,7 @@ $
 
 The new force magnitude is $4\ \mathrm N$.
 
-### 13 - Comparing two separations
-
-**Practice · 2 marks**
-
-The same pair of point charges is first placed at separation $r$ and then at separation $3r/2$. Find the ratio of the second force to the first force.
-
-**Answer:**
-
-$
-\begin{aligned}
-\frac{F_2}{F_1}&=\frac{r^2}{(3r/2)^2}\\
-&=\frac{4}{9}
-\end{aligned}
-$
-
-The second force is $4/9$ of the first.
-
-### 14 - Identifying the direction of force
-
-**Practice · 2 marks**
-
-Charge A is positive and charge B is negative. B lies to the right of A on a straight line. State the direction of the force on each charge.
-
-**Answer:** The charges attract. The force on A is towards the right (towards B); the force on B is towards the left (towards A). The magnitudes are equal.
-
-### 15 - Vector nature and line of action
+### 8 - Vector nature and line of action
 
 **Practice · 2 marks**
 
@@ -243,7 +143,7 @@ Why is Coulomb's force called a central force? State the line along which it act
 
 **Answer:** It is called a central force because its direction is along the line joining the two interacting charges and its magnitude depends on their separation. The force on either charge acts along the line joining the pair.
 
-### 16 - Definition and SI unit
+### 9 - Definition and SI unit
 
 **Practice · 2 marks**
 
@@ -257,7 +157,7 @@ $
 
 Its SI unit is $\mathrm{N\,C^{-1}}$ (equivalently $\mathrm{V\,m^{-1}}$).
 
-### 17 - Field due to a point charge
+### 10 - Field due to a point charge
 
 **Practice · 2 marks**
 
@@ -271,7 +171,7 @@ $
 
 For $q>0$, the field is radially outward. For $q<0$, it is radially inward. The magnitude is $E=k|q|/r^2$.
 
-### 18 - Direction for a negative source
+### 11 - Direction for a negative source
 
 **Practice · 2 marks**
 
@@ -279,7 +179,7 @@ A point P is located to the left of a negative point charge. State the direction
 
 **Answer:** To the right, towards the negative source charge.
 
-### 19 - Force on a test charge
+### 12 - Force on a test charge
 
 **Practice · 2 marks**
 
@@ -293,24 +193,7 @@ $
 
 The magnitude is $0.06\ \mathrm N$. Since the charge is negative, the force is opposite to the electric-field direction.
 
-### 20 - Comparing fields at two distances
-
-**Practice · 2 marks**
-
-At distance $r$ from a fixed point charge, the electric field is $E$. Find the field at $4r$.
-
-**Answer:**
-
-$
-\begin{aligned}
-E'&=\frac{k|q|}{(4r)^2}\\
-&=\frac{1}{16}\frac{k|q|}{r^2}
-\end{aligned}
-$
-
-Thus $E'=E/16$.
-
-### 21 - Find the ratio of field magnitudes produced by charges q and 3q at equal distances
+### 13 - Find the ratio of field magnitudes produced by charges q and 3q at equal distances
 
 **Practice · 2 marks**
 
@@ -324,31 +207,7 @@ $
 
 Therefore $E_1:E_2=1:3$.
 
-### 22 - Direction of field of a positive source
-
-**Practice · 2 marks**
-
-A point charge is positive. State the direction of its electric field at an arbitrary point and explain the direction using the force on a positive test charge.
-
-**Answer:** The field is radially outward from the positive point charge.
-
-### 23 - Dimensional consistency of the field definition
-
-**Practice · 2 marks**
-
-A force of $0.12\ \mathrm N$ acts on a small positive test charge of $3\ \mu\mathrm C$. Calculate the field magnitude at the test-charge position.
-
-**Answer:**
-
-$
-\begin{aligned}
-E&=\frac{F}{q_0}\\
-&=\frac{0.12}{3\times10^{-6}}\\
-&=4.0\times10^4\ \mathrm{N\,C^{-1}}
-\end{aligned}
-$
-
-### 24 - Coulomb force versus electric field
+### 14 - Coulomb force versus electric field
 
 **Practice · 2 marks**
 
@@ -356,7 +215,7 @@ Distinguish between Coulomb force and electric field in terms of what each descr
 
 **Answer:** Coulomb force is the interaction force between specified charges; for a fixed source charge it is proportional to the test charge. Electric field is a property of the source configuration at a point, defined as force per unit positive test charge. It does not depend on the magnitude of the sufficiently small test charge used to measure it.
 
-### 25 - Meaning of a field-line tangent
+### 15 - Meaning of a field-line tangent
 
 **Practice · 2 marks**
 
@@ -364,7 +223,7 @@ What does the tangent to an electric-field line at a point represent, and what d
 
 **Answer:** It gives the direction of the electric field at that point.
 
-### 26 - Why field lines do not intersect
+### 16 - Why field lines do not intersect
 
 **Practice · 2 marks**
 
@@ -372,15 +231,7 @@ Give the physical reason why two electrostatic field lines cannot intersect.
 
 **Answer:** If two lines intersected, their tangents at the intersection would indicate two different directions of electric field at the same point. The field has a unique direction at any point where it is non-zero, so intersection is impossible.
 
-### 27 - Relative field strength from a sketch
-
-**Practice · 2 marks**
-
-In a field-line sketch, region A contains twice as many evenly spaced field lines per unit cross-sectional area as region B. Compare the represented field strengths.
-
-**Answer:** Field-line density is proportional to field magnitude. Therefore the sketch represents $E_A:E_B=2:1$. This is a relative visual comparison, not an absolute measurement.
-
-### 28 - Field lines around an isolated negative charge
+### 17 - Field lines around an isolated negative charge
 
 **Practice · 2 marks**
 
@@ -388,7 +239,7 @@ Describe the pattern and arrow direction of electric field lines around an isola
 
 **Answer:** The lines are radial and symmetrically distributed around the charge. Their arrows point radially inward, terminating on the negative charge. A denser pattern would represent a larger field magnitude.
 
-### 29 - Dipole moment and direction
+### 18 - Dipole moment and direction
 
 **Practice · 2 marks**
 
@@ -408,7 +259,7 @@ The dipole moment vector is directed from the negative charge towards the positi
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Electrostatics fill-in-the-blanks Q18–Q19 (dipole-moment magnitude and direction); the charges and separation here are original Practice data.
 
-### 30 - Electric flux through a plane surface
+### 19 - Electric flux through a plane surface
 
 **Practice · 2 marks**
 

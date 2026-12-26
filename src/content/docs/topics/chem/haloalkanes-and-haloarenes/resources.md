@@ -26,12 +26,37 @@ sidebar:
 ## Boards Questions and General MCQ
 
 - **Boards Questions:** 30 distinct written-response practice questions: 10 × 2-mark, 10 × 3-mark and 10 × 5-mark styles. Each has a complete answer. The questions are independently worded practice based on NCERT and the regular CHSE Unit VI outline; they are not annual CHSE PYQs.
-- **General MCQ:** 25 original native Quiz blocks with one keyed answer and explanation each. These are practice, not PYQs.
+
+### General MCQ — exact source-tier audit
+
+**25 questions exactly: 7 official CHSE Chemistry Question Bank 2023 Unit VI MCQs +18 NCERT Exemplar Class XII Chemistry Chapter 10 MCQs · 0 original fillers.**
+
+| Source tier | Selected | Result |
+|---|---:|---|
+| Official CHSE Chemistry Question Bank 2023 · Unit VI · Group A | **7** | Q3, Q4, Q5, Q6, Q8, Q9 and Q15; paraphrased and independently answer-checked. |
+| NCERT Exemplar Class XII Chemistry · Chapter 10 · MCQ Type-I | **18** | Q2, Q4–Q8, Q11–Q14, Q16, Q17 and Q19–Q24. |
+| Publisher / other practice | 0 | NCERT Exemplar completed the quota. |
+| Original practice | **0** | All 25 prior original-only items were removed. |
+| Annual CHSE/JEE/NEET PYQs | 0 | Both the CHSE Question Bank and NCERT Exemplar are practice sources, not annual papers. |
+
+**Official CHSE first-tier selection:** the seven eligible items test the iodoform reaction, conversion of propan-1-ol to a haloalkane, dehydrohalogenation with alcoholic KOH, relative reactivity of hydrogen halides, melting points of dihalobenzene isomers, sulphonation/directing effects in chlorobenzene and DDT use.
+
+**First-tier exclusions:** Q1’s structure is missing from the accessible transcription; Q2 contains a missing option/structure; Q7’s compound structures are missing; Q10’s comparison table is scrambled; Q11’s reaction formula is corrupted; Q12’s product-choice structures are absent; Q13’s reaction/options are absent; and Q14 contains two synonymous answer options (“ethyl propyl ether” and “propoxyethane”). They are not reconstructed by guesswork.
+
+**NCERT Exemplar second-tier selection:** the 18 retained items cover tertiary-alcohol reactivity, electrophilic substitution, Finkelstein halogen exchange, free-radical chlorination, density and boiling-point trends, vicinal/allylic/geminal halides, electrophilic attack, substitution mechanisms, nomenclature, aryl methyl halogenation, amine formation, chirality and asymmetric carbon atoms.
+
+**NCERT Exemplar exclusions:** Q1’s accessible worked-solution key marks the wrong alcohol-reactivity order, Q3’s reaction scheme is missing, Q9–Q10 depend on stereochemical structures not included in this selection, Q15’s reaction scheme is absent, Q18’s parent structure is missing, and Q25 does not state mechanistic conditions needed to guarantee a racemic product. The source tier is stopped immediately after 18 eligible items are selected; subsequent Exemplar questions do not enter this bank.
+
+- [Official CHSE Chemistry Question Bank 2023, Unit VI](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf) — first-tier official practice pool.
+- [NCERT Exemplar Class XII Chemistry, Chapter 10 — Haloalkanes and Haloarenes](https://schools.aglasem.com/ncert-exemplar-class-12-chemistry-chapter-10/) — secondary online locator to the published NCERT Exemplar set.
+- [Official NCERT Exemplar index](https://www.ncert.nic.in/exemplar-problems.php) — publisher source index.
+
+**Validation:** 25 unique native Quiz IDs; one keyed answer and worked explanation for every item; one QuizResults; zero disclosure wrappers; zero original practice.
 
 ## JEE Main 2027 — question provenance
 
 - **Official-paper-verified PYQs:** 0. Original NTA paper booklets were not independently matched for the retained records.
-- **Third-party paper records (not official-paper-verified):** 21. All were adapted from the MolSynapse Haloalkanes and Haloarenes JEE Main archive, last updated 27 November 2026. The archive reports 192 chapter records from 2002–2026; the bank selects 21 distinct records from SN1/SN2, stereochemistry, polyhalogen compounds, named reactions and haloarene chemistry.
+- **Third-party paper records (not official-paper-verified):** 20 selected from 21 eligible records in the MolSynapse Haloalkanes and Haloarenes JEE Main archive, last updated 27 November 2026. The bank stops at 20; one lower-ranked candidate is not included. The archive reports 192 chapter records from 2002–2026; selected questions cover SN1/SN2, stereochemistry, polyhalogen compounds, named reactions and haloarene chemistry.
 - **Published sample/publisher practice:** 0.
 - **Original practice:** 0.
 - Discovery/source archive: [MolSynapse — JEE Main Haloalkanes and Haloarenes](https://www.molsynapse.com/pyq/jee-main/haloalkanes-haloarenes/). Secondary archive, not an NTA publication. Paper/date identities are reproduced only where the archive provides them; the student-facing stems are paraphrased and solutions independently checked.

@@ -27,7 +27,26 @@ topic: phys
 
 ## CHSE question-bank audit
 
-- **CHSE Odisha — Physics Question Bank.** [Official PDF](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf). Its semiconductor section contains objective questions on carrier concentration and mobility, energy-gap properties, p/n doping, majority/minority carriers, p–n junction diffusion and drift currents, forward/reverse bias, diode leakage and half-wave rectification. The inspected semiconductor block is around PDF pages 24–26 (question numbers approximately 30–56). This is a question bank, not an annual examination paper. Its objective items are not relabelled as CHSE written-response PYQs in the Board page.
+**CHSE Odisha — Physics Question Bank.** [Official PDF](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf). Its semiconductor section contains Group A objective items Q30–Q56 on carrier concentration, band gaps, doping, carrier mobility, p–n junctions and rectifiers. This is a question bank, not an annual examination paper; the selected MCQs are not labelled as annual CHSE PYQs.
+
+## General MCQ source-tier ledger
+
+**25 questions exactly · 25 official CHSE Physics Question Bank 2023 semiconductor MCQs · 0 third-party, 0 publisher/NCERT Exemplar and 0 original fillers.**
+
+| Source tier | Eligible candidates | Selected |
+|---|---:|---:|
+| Official CHSE Physics Question Bank 2023 · Semiconductor set | 27 (Q30–Q56) | **25** |
+| NCERT Exemplar / publisher practice | Not searched after quota | 0 |
+| Original practice | Not used | 0 |
+
+The page selects Q30, Q32–Q35 and Q37–Q56. Every retained stem has a source locator, one keyed answer and a worked explanation; the question wording is cleaned up where the source transcription contains grammatical/OCR errors without changing the underlying task.
+
+**Two first-tier exclusions**
+
+- **Q31:** the source asks for the relation between hole and electron concentrations in an *extrinsic* semiconductor but does not specify whether it is p-type or n-type. The result depends on the doping type, so the item has no unique answer as printed.
+- **Q36:** the printed resistivity-range notation is not reliably recoverable from the accessible PDF text extraction; the range and exponent are ambiguous. It is excluded rather than silently repairing the source data.
+
+The remaining 25 eligible items fill the quota inside the official CHSE question-bank tier. No later source tier is used.
 
 ## Entrance-paper research and question provenance
 
@@ -64,8 +83,10 @@ topic: phys
 
 - **Current syllabus:** the [JEE Advanced 2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf) does not list Semiconductor Electronics / Electronic Devices. The [official JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) still displayed “Coming soon” when checked on 20 December 2026. This historical practice page does not claim current-syllabus inclusion.
 - **Historical source:** [Vedantu / Selfstudys · Semiconductor chapter PDF](https://www.selfstudys.com/sitepdfs/NnkpFe3wJ0Gj5xP6iziN), Exercise 4, “Previous Year JEE Advanced Questions”, printed pages 39–40; answer key printed page 41. The seven selected records are labelled 1993 Q2, 1995 Q6, 1997 Q7, 1997 Q9, 1998 Q10, 1988 Q12 and 1996 Q14. They are historical IIT-JEE predecessor questions, not modern JEE Advanced papers. The original IIT-JEE PDFs were not independently checked.
-- **Historical Advanced bank count:** **7 historical paper records**. No invented items were added to reach 20.
-- **Visual-question exclusions:** the same compilation also contains rectifier waveform and diode-temperature graph questions. They were not added because the source figure/answer mapping was not sufficiently rechecked in this pass. The 1997 diode network was included and redrawn; its reproduction as PW Lakshya JEE 2025 DPP 2 Q11 is noted but counted only once as a historical paper question.
+- **Historical Advanced bank count:** **18 third-party historical IIT-JEE paper records** (seven from the Selfstudys/Vedantu compilation plus eleven from the LearnCBSE / secondary paper archives). The added records are 1984 diode rectification, 1989 series p–n junctions, 1992 NPN transistor current, 1998 common-emitter amplification, 1988 forward bias, 1990 reverse bias, 1991 bridge rectifier, 1996 full-wave rectifier diode conduction, two distinct 1997 semiconductor questions, and the 1994 junction-conduction threshold question. Original official IIT-JEE PDFs were not independently rechecked; all remain third-party records.
+- **Published practice:** two Studyadda JEE Main & Advanced question-bank items (silicon cut-in voltage and reverse-bias current behaviour) complete the exact 20 after the historical record pool. They are not labelled as historical papers or PYQs.
+- **Final allocation: 20 exactly (18 third-party historical IIT-JEE records + 1 third-party MP PET 1993 record + 1 published practice; 0 official-paper-verified, 0 original practice).** The source sequence stops at 20.
+- The 1989 series-junction, 1991 bridge-rectifier and 1996 diode-contribution questions retain their source figures because the original circuit/interval labels are essential. The diode-temperature graph item was excluded because it describes a thermionic cathode diode rather than a semiconductor junction.
 
 ## Revision video record
 
@@ -80,6 +101,14 @@ The One-Shot is from NCERT Wallah, a PW teaching channel; it is not a PW Hindi M
 
 - No standalone derivations page: the CHSE chapter description is qualitative and does not prescribe a chapter-specific derivation.
 - No standalone formula sheet: the CHSE core does not contain a substantial set of formulas that warrants a separate chapter sheet.
-- A separate Advanced page holds seven historical IIT-JEE records only; it is not a current-syllabus bank.
+- A separate Advanced page holds 18 historical IIT-JEE records, one MP PET 1993 paper record and one clearly labelled publisher-practice item; it is not a current-syllabus bank.
 - The Board Questions page contains 30 independently written, clearly labelled **Original practice — not a PYQ** questions. No unverified question has been attributed to a CHSE annual examination year.
-- Practice counts: 25 General MCQ; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 7 historical IIT-JEE records (not current JEE Advanced coverage); 20 NEET entries (the existing 8 legacy original-practice entries were not changed in this focused update).
+- Practice counts: **25 General MCQs from the official CHSE Physics Question Bank only**; 30 Board written-response questions; 20 sourced JEE Main items (16 archive transcriptions + 2 paper reproductions + 2 publisher DPP questions); 20 exact entries (18 historical IIT-JEE + 1 MP PET paper record + 1 publisher practice; not current JEE Advanced coverage); 20 third-party NEET/AIPMT paper records (12 retained from the 2019–2026 source pool plus eight additional 2005–2018 records from the RankUp archive); zero General MCQ original-practice fillers.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| General MCQ | 25 | 25 official CHSE Physics Question Bank semiconductor MCQs; two poor/ambiguous first-tier candidates excluded; zero lower-tier fillers. |
+| JEE Advanced historical/enrichment page | 20 | 18 third-party historical IIT-JEE paper records, 1 third-party MP PET 1993 paper record and 1 Studyadda published-practice question; zero original practice fillers. |
+

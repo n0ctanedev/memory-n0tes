@@ -129,3 +129,10 @@ Both videos come from the official Next Toppers - 12th Science channel. The publ
 - [JEE Main](/topics/phys/moving-charges-and-magnetism/jee-mains/)
 - [JEE Advanced](/topics/phys/moving-charges-and-magnetism/jee-advanced/)
 - [NEET](/topics/phys/moving-charges-and-magnetism/neet/)
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained selection |
+|---|---:|---|
+| JEE Advanced | 20 distinct question stems across 22 native Quiz blocks: 4 verified PYQs and 16 third-party paper-record stems. The IIT-JEE 2017 P1 Q13–Q15 shared stem is marked as one question group across three response blocks. |
+

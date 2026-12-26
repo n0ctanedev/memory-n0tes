@@ -78,7 +78,7 @@ function checkNoStandaloneQuizQuestionContent(data, label) {
   }
 }
 
-function checkQuizPage(data, label, minimum = 0) {
+function checkQuizPage(data, label, expectedCount = null) {
   checkNoCollapsedQuestionContent(data, label);
   checkNoStandaloneQuizQuestionContent(data, label);
   const matches = [...data.matchAll(/<Quiz\b([^>]*)>([\s\S]*?)<\/Quiz>/g)];
@@ -116,19 +116,28 @@ function checkQuizPage(data, label, minimum = 0) {
     if (results.length !== 1) errors.push(label + ": expected exactly one QuizResults after the question bank");
     else if (data.indexOf("<QuizResults") < data.lastIndexOf("</Quiz>")) errors.push(label + ": QuizResults must appear after the final Quiz");
   }
-  if (minimum > 0 && matches.length < minimum) errors.push(label + ": has " + matches.length + " native Quiz questions; minimum is " + minimum);
-  return matches.length;
+  const questionUnits = new Set();
+  const groupCounts = new Map();
+  for (const [index, match] of matches.entries()) {
+    const preceding = data.slice(Math.max(0, match.index - 180), match.index);
+    const group = preceding.match(/(?:<!--[ \t]*question-group:[ \t]*([a-z0-9][a-z0-9._-]*)[ \t]*-->|\{\/\*[ \t]*question-group:[ \t]*([a-z0-9][a-z0-9._-]*)[ \t]*\*\/\})[ \t\r\n]*$/i);
+    const groupId = group?.[1] ?? group?.[2];
+    const id = (match[1] ?? "").match(/\bid\s*=\s*"([^"]+)"/)?.[1];
+    questionUnits.add(groupId ? "group:" + groupId : "quiz:" + (id ?? index + 1));
+    if (groupId) groupCounts.set(groupId, (groupCounts.get(groupId) ?? 0) + 1);
+  }
+  for (const [group, count] of groupCounts) {
+    if (count < 2) errors.push(label + ": question-group " + group + " is marked on only one Quiz block");
+  }
+  if (expectedCount !== null && questionUnits.size !== expectedCount) errors.push(label + ": has " + questionUnits.size + " distinct questions across " + matches.length + " native Quiz blocks; exact required count is " + expectedCount);
+  return questionUnits.size;
 }
 
 function checkEntrancePage(data, label) {
-  const count = checkQuizPage(data, label);
-  if (count < 20) {
-    console.warn(label + ": " + count + " questions; below the research target of 20. Check resources.md for the completed source audit and documented shortfall. Do not add fillers to satisfy the target.");
-  }
-  return count;
+  return checkQuizPage(data, label, 20);
 }
 
-function checkBoardsPage(data, label, minimum = 0) {
+function checkBoardsPage(data, label, expectedCount = 30) {
   checkNoCollapsedQuestionContent(data, label);
   const hasIndex =
     /^##\s+(?:Sections|Quick navigation|Quick index|Contents)\b/im.test(data) ||
@@ -140,8 +149,8 @@ function checkBoardsPage(data, label, minimum = 0) {
   }
 
   const questions = [...data.matchAll(/^###\s+\d+ - .+$/gm)];
-  if (minimum > 0 && questions.length < minimum) {
-    errors.push(label + ": has " + questions.length + " numbered written-response questions; minimum is " + minimum);
+  if (questions.length !== expectedCount) {
+    errors.push(label + ": has " + questions.length + " numbered written-response questions; exact required count is " + expectedCount);
   }
 
   for (const [index, question] of questions.entries()) {
@@ -246,25 +255,9 @@ async function checkPage(file, subject, chapter, name) {
     checkReferenceFormulaNotes(data, label);
   }
 
-  if (name === "general-mcq.mdx") {
-    const count = checkQuizPage(data, label);
-    if (count < 25) console.warn(label + ": " + count + " questions; below the research target of 25. Document the source-backed shortfall; do not pad.");
-  }
-  if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) {
-    // Count only native Quiz blocks. Historical IIT-JEE archives are explicitly
-    // exempt from the modern per-exam target because they are not current syllabus banks.
-    const historicalAdvancedArchive =
-      name === "jee-advanced.mdx" && /historical practice only|not current syllabus coverage/i.test(data);
-    if (historicalAdvancedArchive) checkQuizPage(data, label);
-    else checkEntrancePage(data, label);
-  }
-  if (name === "boards-questions.md" || name === "boards-questions.mdx") {
-    // The Elements AOI Exercise 10 has 16 distinct printed subparts; do not pad it
-    // to the 30-question minimum used by the other written-response Board banks.
-    const boardTarget = subject === "maths" && chapter === "applications-of-integrals" ? 16 : 30;
-    const count = checkBoardsPage(data, label);
-    if (count < boardTarget) console.warn(label + ": " + count + " questions; below the research target of " + boardTarget + ". Document the source-backed shortfall; do not pad.");
-  }
+  if (name === "general-mcq.mdx") checkQuizPage(data, label, 25);
+  if (["jee-mains.mdx", "jee-advanced.mdx", "neet.mdx"].includes(name)) checkEntrancePage(data, label);
+  if (name === "boards-questions.md" || name === "boards-questions.mdx") checkBoardsPage(data, label, 30);
   if (["formula-sheet.md", "formula-sheet.mdx", "calculus-formula-sheet.mdx"].includes(name)) await checkFormulaSheet(file, label);
 }
 
@@ -366,5 +359,5 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log("Content structure OK: " + chapterCount + " registered chapter folders and " + pageCount + " content/reference pages checked.");
-  console.log("Question counts are advisory research targets, not CI quotas. Source-backed shortfalls are preferable to invented fillers; collapsed and legacy question wrappers are rejected.");
+  console.log("Exact question-bank quotas passed: 25 General MCQ, 30 Boards Questions and 20 per applicable entrance bank; collapsed and legacy question wrappers are rejected.");
 }

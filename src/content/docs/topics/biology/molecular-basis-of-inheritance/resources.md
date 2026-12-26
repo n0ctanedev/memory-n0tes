@@ -70,9 +70,31 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 - The Rice Genome Project question is grounded in the official CHSE syllabus inclusion and the IRGSP primary sequence publication; it is not represented as a verbatim item from the question bank.
 - No question is claimed to be an annual CHSE PYQ and no official marking scheme is implied. The source is a question bank, not an annual paper.
 
+## General MCQ source-status ledger
+
+**25 official CHSE question-bank MCQs exactly · 0 third-party · 0 publisher/NCERT Exemplar · 0 original practice.** The CHSE Odisha Botany Question Bank 2023, Molecular Basis of Inheritance, Group A contains 30 objective items. The bank retains 25 syllabus-valid, independently answer-checked items in source order: Q1–Q6, Q8–Q10, Q12, Q14–Q17, Q19 and Q21–Q30. The exact quota is reached within this first source tier, so no NCERT Exemplar, publisher or independently authored practice question is added.
+
+| Source | Candidate set | Retained | Result |
+|---|---:|---:|---|
+| CHSE Odisha Botany Question Bank 2023 · Molecular Basis of Inheritance · Group A | 30 | **25** | Official question-bank practice, paraphrased; all retained items have a checked single-best answer. |
+| NCERT Exemplar / other published practice | Not searched after quota | 0 | Stop condition reached at the official CHSE tier. |
+| Original practice | Not used | 0 | No filler needed. |
+
+**Five source candidates excluded before publication**
+
+- **Q7 — Sickle-cell anaemia:** the “most appropriate” stem combines statements that require qualification (iron supplementation is not a general treatment, and malaria protection is associated with the heterozygous trait rather than categorical resistance to acquiring malaria).
+- **Q11 — Human chromosome gene-count ranking:** the source item relies on older genome-count data and is not a robust current fact question.
+- **Q13 — Blocking DNA polymerisation by removing the 3′-OH:** this is a chain-termination/resequencing-method concept beyond the chapter's prescribed core treatment of DNA replication.
+- **Q18 — Last human chromosome to be completely sequenced:** the source's option set and answer are outdated after later completion of the Y-chromosome sequence.
+- **Q20 — Chargaff base-composition inference:** the printed base percentages sum to 95% and do not satisfy complementary-strand equality; the numeric data are internally inconsistent.
+
+The retained questions are paraphrased, not presented as annual CHSE Board PYQs. The official CHSE PDF is the source of the published question-bank pool; its Group A answer key is used as an initial key reference and each scientific explanation was independently checked. The PDF screenshot service was unavailable in this pass, so this record does not claim page-image verification.
+
+Source: [official CHSE Odisha Botany Question Bank 2023 (PDF)](https://chseodisha.nic.in/sites/default/files/2023-10/Botany%20Qn%20Bank.pdf).
+
 ## NEET question-bank source-status ledger
 
-**22 adapted paper records; 0 original filler; 0 publisher-sample questions.** All 22 are Tier 2 secondary paper records. Memory N0ctes has not matched the selected items to their original NTA booklet codes and final answer keys; therefore none is labelled official-paper-verified.
+**20 adapted paper records exactly; 0 original filler; 0 publisher-sample questions.** All 20 are Tier 2 secondary paper records; two lower-ranked records were excluded at the exact quota. Memory N0ctes has not matched the selected items to their original NTA booklet codes and final answer keys; therefore none is labelled official-paper-verified.
 
 | Stable Quiz ID | Secondary locator | Paper identity reported by source | Verification status |
 |---|---|---|---|
@@ -86,7 +108,6 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 | bio-mbi-neet-2020-q12 | BrainIt PDF, listed Q12 | NEET 2020 Q12 | Third-party paper record; original NTA booklet/key not matched |
 | bio-mbi-neet-2020-q24 | BrainIt PDF, listed Q24 | NEET 2020 Q24 | Third-party paper record; original NTA booklet/key not matched |
 | bio-mbi-neet-2020-q62 | BrainIt PDF, listed Q62 | NEET 2020 Q62 | Third-party paper record; original NTA booklet/key not matched |
-| bio-mbi-neet-2017-q1 | [RJ Vision PDF](https://www.rjvision.org/files/catalog/PYQ%2011%20YEARS/Ch-5%28Molecular-Basis-of-Inheritance%29.pdf), archive item 1, p.22 | NEET 2017 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-aipmt-2010-q2 | RJ Vision PDF, archive item 2, p.22 | AIPMT 2010 Mains | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-aipmt-2011-q3 | RJ Vision PDF, archive item 3, p.22 | AIPMT 2011 Pre | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-aipmt-2013-q4 | RJ Vision PDF, archive item 4, p.22 | AIPMT 2013 | Third-party archive record; printed item locator, not independently matched to NTA paper |
@@ -95,7 +116,6 @@ The overview uses externally hosted figures from Wikimedia Commons rather than h
 | bio-mbi-neet-2017-q20 | RJ Vision PDF, archive item 20, p.23 | NEET 2017 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2018-q21 | RJ Vision PDF, archive item 21, p.23 | NEET 2018 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2016-p2-q28 | RJ Vision PDF, archive item 28, p.23 | NEET 2016 Phase II | Third-party archive record; printed item locator, not independently matched to NTA paper |
-| bio-mbi-neet-2017-q30 | RJ Vision PDF, archive item 30, p.23 | NEET 2017 | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2016-p2-q38 | RJ Vision PDF, archive item 38, p.24 | NEET 2016 Phase II | Third-party archive record; printed item locator, not independently matched to NTA paper |
 | bio-mbi-neet-2016-p1-q42 | RJ Vision PDF, archive item 42, p.24 | NEET 2016 Phase I | Third-party archive record; printed item locator, not independently matched to NTA paper |
 
@@ -107,3 +127,11 @@ Additional discovery/cross-check source:
 - The official NCERT and CHSE syllabus/question-bank PDFs were accessible as extracted text during research. The PDF page-screenshot service returned an access error for the official question-bank PDF, so source PDF figures were not independently screenshot-checked in this pass. No claim of visual verification of those PDF figures is made.
 - The Wikimedia source pages and metadata were inspected for figure identity, author and licence information. The remote images have not been downloaded into the repository.
 - The overview now includes both a quick concept-revision candidate and the full-chapter revision. The quick candidate's exact runtime and presenter are not listed; no details have been inferred.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| General MCQ | 25 | 25 official CHSE Botany Question Bank Group A MCQs; 5 lower-quality or out-of-scope candidates excluded; 0 lower-tier filler. |
+| NEET | 20 | 20 third-party NEET/AIPMT paper-record adaptations; two lower-ranked records excluded at the quota. |
+

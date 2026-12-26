@@ -1,6 +1,6 @@
 ---
 title: "Electrostatic Potential and Capacitance — Boards Questions"
-description: "35 regular CHSE P2 practice questions (16 in 2-mark, 13 in 3-mark and 6 in 5-mark styles), plus two separately identified CHSE PYQs."
+description: "30 CHSE P2 written-response practice questions: 16 in 2-mark, 8 in 3-mark and 6 in 5-mark styles."
 sidebar:
   label: "Boards Questions"
   order: 5
@@ -9,7 +9,7 @@ topic: phys
 
 # Electrostatic Potential and Capacitance — Boards Questions
 
-The **Practice** section contains 35 independently worded written-response questions: 16 in a 2-mark style, 13 in a 3-mark style and 6 in a 5-mark style. These mark values guide answer depth; they are not claims about an official allocation for each practice question. The final two questions are paraphrased CHSE Odisha annual-paper questions and retain their actual 1-mark format. The previous bank audit used the vocational BFC PCMB scope, so this page has been re-audited against the regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2. Q31–Q35 restore the prescribed dipole-potential, equipotential-surface, dielectric-polarisation and parallel-plate-capacitance topics. Official CHSE Question Bank locators are used as topic-family evidence; the Practice items are independently worded and are not presented as PYQs.
+The page contains **30 written-response Practice questions exactly**: 16 in a 2-mark style, 8 in a 3-mark style and 6 in a 5-mark style. Mark values guide answer depth; they are not claims about an official allocation for each practice question. The bank is aligned to the regular CHSE Odisha +2 Science Physics 2023–24 syllabus, Chapter P2, rather than the vocational BFC PCMB scope. The selected questions cover potential and potential energy, conductors, equipotentials, dipoles, dielectrics, capacitance and capacitor energy. CHSE Question Bank and Odisha Government workbook locators are used as topic-family evidence; the page does not claim annual-paper PYQs.
 
 **Potential and potential difference**
 
@@ -179,15 +179,7 @@ State the path-independence property of work done by an electrostatic field. Wri
 
 **Answer:** The electrostatic force is conservative. Therefore, the work done in moving a charge between fixed endpoints is independent of the path followed and depends only on the endpoint positions. For charge $q$, $W_{\mathrm{field},\,A\to B}=q(V_A-V_B)=-q(V_B-V_A)$. Hence, the work done around any closed path is zero.
 
-### 3 - Potential energy of a charge at a point
-
-**Practice · 3-mark style**
-
-A point in an external electrostatic field is at potential $+300\,\mathrm V$ relative to infinity. Find the potential energy of a $+2\,\mu\mathrm C$ charge placed there. State the relation used.
-
-**Answer:** The potential energy of a charge $q$ at potential $V$ is $U=qV$. Thus $U=(2\times10^{-6})(300)=\boxed{6.0\times10^{-4}\,\mathrm J}$.
-
-### 4 - Dipole potential energy: numerical
+### 3 - Dipole potential energy: numerical
 
 **Practice · 3-mark style**
 
@@ -195,7 +187,7 @@ An electric dipole of moment $4\times10^{-8}\,\mathrm{C\,m}$ is placed in a unif
 
 **Answer:** $U=-pE\cos60^\circ=-(4\times10^{-8})(2\times10^5)(1/2)=\boxed{-4.0\times10^{-3}\,\mathrm J}$.
 
-### 5 - Work in rotating a dipole
+### 4 - Work in rotating a dipole
 
 **Practice · 3-mark style**
 
@@ -205,7 +197,7 @@ A dipole of moment $2\times10^{-6}\,\mathrm{C\,m}$ is rotated slowly from parall
 
 **Conductors and insulators**
 
-### 6 - Free and bound charges in a conductor
+### 5 - Free and bound charges in a conductor
 
 **Practice · 3-mark style**
 
@@ -213,39 +205,7 @@ What are free charges and bound charges in a metallic conductor? Describe their 
 
 **Answer:** In a metal, some outer electrons are delocalised and can move through the material; these are the free charge carriers. The positive ion cores remain bound to their lattice positions and are not free to drift through the solid. The mobile electrons redistribute when an electric influence is applied, while the bound ion cores provide the fixed positive lattice.
 
-### 7 - Charging an isolated conducting sphere
-
-**Practice · 3-mark style**
-
-An isolated solid metal sphere is given an excess positive charge. State where the excess charge resides in electrostatic equilibrium and what the electric field is inside the conducting material. Give the reason.
-
-**Answer:** The excess charge resides on the outer surface of the sphere. The electric field within the conducting material is zero in electrostatic equilibrium. If a non-zero internal field remained, free electrons would continue to move; their redistribution continues until the interior field vanishes.
-
-### 8 - Charge and capacitance
-
-**Practice · 3-mark style**
-
-A capacitor has capacitance $10\,\mu\mathrm F$ and is connected across a $50\,\mathrm V$ supply. Calculate the charge stored. If the charge on the same capacitor is doubled while its geometry and dielectric remain unchanged, state what happens to its capacitance and potential difference.
-
-**Answer:** Initially $Q=CV=(10\,\mu\mathrm F)(50\,\mathrm V)=500\,\mu\mathrm C$. For a fixed capacitor, capacitance is set by its construction and insulating medium; it does not increase merely because more charge is stored. If $Q$ doubles, $C$ remains $10\,\mu\mathrm F$ and $V=Q/C$ doubles to $100\,\mathrm V$.
-
-### 9 - Three identical capacitors in series
-
-**Practice · 3-mark style**
-
-Three identical capacitors, each of capacitance $2\,\mu\mathrm F$, are connected in series across a $12\,\mathrm V$ source. Find the equivalent capacitance, charge on each capacitor and potential difference across each capacitor.
-
-**Answer:** For three in series, $1/C_{\mathrm{eq}}=1/2+1/2+1/2=3/2\,\mu\mathrm F^{-1}$, so $C_{\mathrm{eq}}=2/3\,\mu\mathrm F$. The series charge is $Q=C_{\mathrm{eq}}V=(2/3)(12)=8\,\mu\mathrm C$ on each capacitor. Each has $V_i=Q/C_i=8/2=\boxed{4\,\mathrm V}$.
-
-### 10 - Charge and voltage in a series pair
-
-**Practice · 3-mark style**
-
-Capacitors of $2\,\mu\mathrm F$ and $3\,\mu\mathrm F$ are connected in series across a $10\,\mathrm V$ battery. Find the charge on each capacitor and the potential difference across each.
-
-**Answer:** $C_{\mathrm{eq}}=C_1C_2/(C_1+C_2)=(2\times3)/(2+3)=1.2\,\mu\mathrm F$. Thus the common series charge is $Q=C_{\mathrm{eq}}V=1.2(10)=12\,\mu\mathrm C$. The voltage across the $2\,\mu\mathrm F$ capacitor is $V_1=Q/C_1=6\,\mathrm V$; across the $3\,\mu\mathrm F$ capacitor it is $V_2=Q/C_2=4\,\mathrm V$. The voltages add to $10\,\mathrm V$.
-
-### 11 - Potential due to a short electric dipole
+### 6 - Potential due to a short electric dipole
 
 **Practice · 3-mark style**
 
@@ -261,7 +221,7 @@ For a short dipole with $r\gg a$, $r^2-a^2\approx r^2$. Therefore $V\approx kp/r
 
 **Equipotential surfaces**
 
-### 12 - Dielectric polarisation and relative permittivity
+### 7 - Dielectric polarisation and relative permittivity
 
 **Practice · 3-mark style**
 
@@ -273,7 +233,7 @@ What is a dielectric? Explain electric polarisation in a dielectric placed in an
 
 **Parallel-plate capacitance**
 
-### 13 - Parallel-plate capacitor fully filled with a dielectric
+### 8 - Parallel-plate capacitor fully filled with a dielectric
 
 **Practice · 3-mark style**
 
@@ -282,26 +242,6 @@ A parallel-plate capacitor has plate area $2.0\times10^{-2}\,\mathrm{m^2}$ and s
 **Answer:** In vacuum, $C_0=\varepsilon_0A/d=(8.854\times10^{-12})(2.0\times10^{-2})/(1.0\times10^{-3})=1.7708\times10^{-10}\,\mathrm F\approx177\,\mathrm{pF}$. When fully filled by a dielectric, $C=KC_0=5(177.08\,\mathrm{pF})\approx\boxed{885\,\mathrm{pF}}$.
 
 **Source basis:** CHSE Odisha Physics Question Bank (2023 upload), Chapter 2, Fill-in-the-blanks Q15 (capacitance change on inserting a dielectric); the numerical values are independently written Practice data.
-
-### 14 - Find the ratio of series to parallel equivalent capacitance for two identical capacitors
-
-**CHSE PYQ · 1 mark · paraphrased from the scanned paper**
-
-Two identical capacitors are connected in series and then in parallel. Find the ratio of their equivalent capacitances, $C_s/C_p$.
-
-**Answer:** For each capacitor of capacitance $C$, $C_s=C/2$ and $C_p=2C$. Hence $C_s/C_p=(C/2)/(2C)=\boxed{1/4}$.
-
-Source identity: 2024(A), Set B, code 603 R/E, printed page 4, Group A Q1(d). The PDF cover and question page were inspected; the hosting mirror is third-party, not the CHSE website.
-
-### 15 - Two identical capacitors have a series equivalent capacitance
-
-**CHSE PYQ · 1 mark · paraphrased from the scanned paper**
-
-Two identical capacitors have a series equivalent capacitance of $3\,\mu\mathrm F$ and a parallel equivalent capacitance of $12\,\mu\mathrm F$. Find the capacitance of each capacitor.
-
-**Answer:** If each has capacitance $C$, the series combination gives $C/2=3\,\mu\mathrm F$, so $C=6\,\mu\mathrm F$. The parallel combination gives $2C=12\,\mu\mathrm F$, confirming $\boxed{C=6\,\mu\mathrm F}$ for each capacitor.
-
-Source identity: 2025(A), Group A Q1(c), printed page 3. The scanned question page was inspected; the hosting mirror is third-party, not the CHSE website.
 
 ## 5 Marks
 

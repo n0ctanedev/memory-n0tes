@@ -1,6 +1,6 @@
 ---
 title: "Vector Algebra — General MCQ"
-description: "Progressive Class XII practice on vector components, direction, section formula, dot and cross products, and Elements extensions."
+description: "25 source-led Vector Algebra MCQs from the CHSE 2025 paper and Odisha Government CHSE workbook, with checked solutions."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,291 +10,338 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Vector Algebra — General MCQ
 
-<small>25 questions · Q01–Q20: CHSE core · Q21–Q25: Elements extension</small>
+**25 distinct questions exactly · 2 CHSE Mathematics 2025 Set A paper MCQs +23 Odisha Government CHSE Workbook-cum-Question Bank 2022 MCQs · 0 original fillers**
 
-## Vectors, magnitude and direction
+The source sequence is applied strictly. Two independent MCQs are taken from CHSE Mathematics 2025 Set A, Group A Q1(s) and Q1(t). Twenty-three distinct MCQs follow from Chapter 11 of the Government of Odisha CHSE workbook. The quota is reached at 25; no lower source tier is added. The workbook's MCQ subparts are separate numbered questions, while no subparts of a shared stem are counted independently.
 
-<Quiz id="maths-vector-algebra-q01" title="Magnitude from components">
-Find the magnitude of $\vec a=3\hat i-4\hat j+12\hat k$.
+## A · CHSE Mathematics 2025 · Set A · Group A
 
-- [ ] $5$
-- [ ] $12$
-- [x] $13$
-- [ ] $19$
+<Quiz id="vector-chse-2025-q1s" autoNumber={true} autoSubmit={true}>
+**CHSE Mathematics 2025 · Set A · Group A · Q1(s) · paper scan**
 
-Use $|\vec a|=\sqrt{3^2+(-4)^2+12^2}=\sqrt{169}=13$.
+If $\vec a=\hat i+7\hat j+4\hat k$ and $\vec b=3\hat i+\hat j+\hat k$, then the unit vector in the direction of $\vec a-\vec b$ is:
+
+- [ ] (i) $\dfrac17(2\hat i+6\hat j-3\hat k)$
+- [x] (ii) $\dfrac17(-2\hat i+6\hat j+3\hat k)$
+- [ ] (iii) $\dfrac17(-2\hat i-6\hat j+3\hat k)$
+- [ ] (iv) $\dfrac17(2\hat i-6\hat j+3\hat k)$
+
+**Explanation:** $\vec a-\vec b=-2\hat i+6\hat j+3\hat k$. Its magnitude is $\sqrt{4+36+9}=7$. Divide by 7 to obtain the unit vector.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q02" title="Unit vector">
-Which is the unit vector in the direction of $2\hat i-\hat j+2\hat k$?
+<Quiz id="vector-chse-2025-q1t" autoNumber={true} autoSubmit={true}>
+**CHSE Mathematics 2025 · Set A · Group A · Q1(t) · paper scan**
 
-- [ ] $2\hat i-\hat j+2\hat k$
-- [x] $\frac13(2\hat i-\hat j+2\hat k)$
-- [ ] $\frac12(2\hat i-\hat j+2\hat k)$
-- [ ] $\frac19(2\hat i-\hat j+2\hat k)$
+Which vector is normal to both $\hat i+\hat k$ and $\hat i+\hat j$?
 
-The vector has magnitude $\sqrt{4+1+4}=3$. Divide by its magnitude.
+- [ ] (i) $\hat i-\hat j+\hat k$
+- [ ] (ii) $-\hat i+\hat j-\hat k$
+- [ ] (iii) $\hat i+\hat j+\hat k$
+- [x] (iv) $\hat i-\hat j-\hat k$
+
+**Explanation:** A normal vector is parallel to $(\hat i+\hat k)\times(\hat i+\hat j)=-\hat i+\hat j+\hat k$. Option (iv) is its negative, so it is also normal to both vectors.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q03" title="Direction cosines">
-The direction cosines of $2\hat i-3\hat j+6\hat k$ are:
+## B · Government of Odisha CHSE Workbook-cum-Question Bank (2022) · Chapter 11
 
-- [ ] $\left(\frac27,\frac37,\frac67\right)$
-- [ ] $\left(\frac27,-\frac37,-\frac67\right)$
-- [ ] $\left(\frac29,-\frac39,\frac69\right)$
-- [x] $\left(\frac27,-\frac37,\frac67\right)$
+<Quiz id="vector-workbook-q06" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q6**
 
-The vector magnitude is $7$, so divide each component by $7$. The negative $j$-component gives a negative middle direction cosine.
+Evaluate $(2\hat i-4\hat j)\cdot(\hat i+\hat j+\hat k)$.
+
+- [ ] (a) $-3$
+- [ ] (b) $2$
+- [ ] (c) $-1$
+- [x] (d) $-2$
+
+**Explanation:** $(2\hat i-4\hat j)\cdot(\hat i+\hat j+\hat k)=2-4+0=-2$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q04" title="Zero vector">
-Which statement about the zero vector is correct?
+<Quiz id="vector-workbook-q07" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q7**
 
-- [ ] Its magnitude is $1$.
-- [ ] Its direction is the positive $x$-axis.
-- [x] Its magnitude is $0$ and its direction is undefined.
-- [ ] It is perpendicular to every vector in a way that defines a unique angle.
+Let $\vec a=\hat i+2\hat j-\hat k$, $\vec b=\hat i+\hat j+2\hat k$ and $\vec c=2\hat i-\hat j$. Which pair is perpendicular?
 
-The zero vector has no direction. The angle formula is not defined when one vector has zero magnitude.
+- [ ] (a) $\vec a\perp\vec b$
+- [ ] (b) $\vec b\perp\vec c$
+- [x] (c) $\vec a\perp\vec c$
+- [ ] (d) No pair of vectors is perpendicular
+
+**Explanation:** $\vec a\cdot\vec c=(1)(2)+(2)(-1)+(-1)(0)=0$. The other two dot products are non-zero.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q05" title="Vector joining two points">
-If $A(1,-2,3)$ and $B(4,1,-1)$, then $\overrightarrow{AB}$ is:
+<Quiz id="vector-workbook-q08" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q8**
 
-- [ ] $-3\hat i-3\hat j+4\hat k$
-- [x] $3\hat i+3\hat j-4\hat k$
-- [ ] $5\hat i-\hat j+2\hat k$
-- [ ] $3\hat i-\hat j+4\hat k$
+Evaluate $(\hat i+\hat k)\times(\hat i+\hat j+\hat k)$.
 
-Subtract the coordinates of the initial point $A$ from those of the terminal point $B$: $(4-1,1+2,-1-3)=(3,3,-4)$.
+- [ ] (a) $\hat i-\hat k$
+- [x] (b) $\hat k-\hat i$
+- [ ] (c) $\hat k-2\hat i-\hat j$
+- [ ] (d) $2$
+
+**Explanation:** Expanding the cross product gives $\hat i\times\hat j+\hat k\times\hat i+\hat k\times\hat j=\hat k+\hat j-\hat i-\hat j=\hat k-\hat i$.
 </Quiz>
 
-## Operations and section formula
+<Quiz id="vector-workbook-q09" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q9**
 
-<Quiz id="maths-vector-algebra-q06" title="Addition by components">
-For $\vec a=2\hat i-\hat j+3\hat k$ and $\vec b=-\hat i+4\hat j+2\hat k$, find $\vec a+\vec b$.
+A vector perpendicular to both $\hat i+\hat j$ and $\hat i+\hat k$ is:
 
-- [ ] $3\hat i+3\hat j+5\hat k$
-- [ ] $-\hat i+3\hat j+\hat k$
-- [x] $\hat i+3\hat j+5\hat k$
-- [ ] $\hat i-5\hat j+\hat k$
+- [x] (a) $\hat i-\hat j-\hat k$
+- [ ] (b) $\hat j-\hat k+\hat i$
+- [ ] (c) $\hat k-\hat j-\hat i$
+- [ ] (d) $\hat i+\hat j+\hat k$
 
-Add corresponding components: $(2-1,-1+4,3+2)=(1,3,5)$.
+**Explanation:** $(\hat i+\hat j)\times(\hat i+\hat k)=\hat i-\hat j-\hat k$, which is perpendicular to both given vectors.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q07" title="Scalar multiplication">
-For a non-zero vector $\vec a$, the vector $-3\vec a$ has:
+<Quiz id="vector-workbook-q10" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q10**
 
-- [ ] One-third the magnitude and the same direction.
-- [ ] Three times the magnitude and the same direction.
-- [x] Three times the magnitude and the opposite direction.
-- [ ] One-third the magnitude and the opposite direction.
+The area of the triangle with vertices $(1,0,0)$, $(0,1,0)$ and $(0,0,1)$ is:
 
-$|{-3}\vec a|=3|\vec a|$ and the negative scalar reverses the direction.
+- [ ] (a) $\frac12$
+- [ ] (b) $1$
+- [x] (c) $\frac{\sqrt3}{2}$
+- [ ] (d) $2$
+
+**Explanation:** Two side vectors from the first vertex are $(-1,1,0)$ and $(-1,0,1)$. Their cross product is $(1,1,1)$, of magnitude $\sqrt3$. The triangle area is half of this, $\sqrt3/2$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q08" title="Parallel vectors">
-Which pair of non-zero vectors is parallel?
+<Quiz id="vector-workbook-q17" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q17**
 
-- [ ] $2\hat i+\hat j$ and $\hat i-2\hat j$
-- [x] $2\hat i+4\hat j+6\hat k$ and $\hat i+2\hat j+3\hat k$
-- [ ] $\hat i+\hat j$ and $\hat i-\hat j$
-- [ ] $\hat i$ and $\hat j$
+The unit vector along $\hat i+\hat j+\hat k$ is:
 
-The first vector in the correct pair is twice the second. One vector is a scalar multiple of the other.
+- [ ] (a) $\dfrac{\hat i-\hat j+\hat k}{\sqrt3}$
+- [ ] (b) $\dfrac{\hat i+\hat j-\hat k}{\sqrt3}$
+- [x] (c) $\dfrac{\hat i+\hat j+\hat k}{\sqrt3}$
+- [ ] (d) None of these
+
+**Explanation:** The magnitude of $\hat i+\hat j+\hat k$ is $\sqrt3$. Dividing by this magnitude gives the stated unit vector.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q09" title="Internal section formula">
-$P$ divides the segment joining $A(1,0,2)$ and $B(4,3,-1)$ internally in the ratio $AP:PB=2:3$. Find its position vector.
+<Quiz id="vector-workbook-q18" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q18**
 
-- [ ] $\frac15(2\vec a+3\vec b)$
-- [x] $\frac15(3\vec a+2\vec b)$
-- [ ] $\frac15(\vec a+\vec b)$
-- [ ] $\frac15(3\vec b-2\vec a)$
+If the position vectors of $A$ and $B$ are $3\hat i+2\hat j-3\hat k$ and $2\hat i+5\hat j-\hat k$, respectively, then $\overrightarrow{AB}$ is:
 
-For $m:n=2:3$, $\vec p=(n\vec a+m\vec b)/(m+n)=(3\vec a+2\vec b)/5$. The coefficients are the opposite segment lengths.
+- [ ] (a) $\hat i-3\hat j+2\hat k$
+- [x] (b) $-\hat i+3\hat j+2\hat k$
+- [ ] (c) $\hat i+3\hat j-2\hat k$
+- [ ] (d) None of these
+
+**Explanation:** $\overrightarrow{AB}=\vec b-\vec a=(2-3)\hat i+(5-2)\hat j+[-1-(-3)]\hat k=-\hat i+3\hat j+2\hat k$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q10" title="External section formula">
-$P$ divides $AB$ externally in the directed ratio $AP:PB=3:1$. If $\vec a=\hat i+2\hat j$ and $\vec b=5\hat i+4\hat k$, then $\vec p$ is:
+<Quiz id="vector-workbook-q19" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q19**
 
-- [ ] $7\hat i+\hat j+6\hat k$
-- [x] $7\hat i-\hat j+6\hat k$
-- [ ] $4\hat i+2\hat j+4\hat k$
-- [ ] $-\hat i+7\hat j+6\hat k$
+In a parallelogram $ABCD$, the diagonals intersect at $P$. If $O$ is the origin, then $\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}+\overrightarrow{OD}$ equals:
 
-Use $\vec p=(m\vec b-n\vec a)/(m-n)=(3\vec b-\vec a)/2$. This gives $(7,-1,6)$.
+- [ ] (a) $\overrightarrow{OP}$
+- [ ] (b) $2\overrightarrow{OP}$
+- [ ] (c) $3\overrightarrow{OP}$
+- [x] (d) $4\overrightarrow{OP}$
+
+**Explanation:** The diagonals bisect each other, so $\vec a+\vec c=2\vec p$ and $\vec b+\vec d=2\vec p$. Adding gives $\vec a+\vec b+\vec c+\vec d=4\vec p$.
 </Quiz>
 
-## Scalar product and projections
+<Quiz id="vector-workbook-q20" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q20**
 
-<Quiz id="maths-vector-algebra-q11" title="Dot product in components">
-If $\vec a=\hat i+2\hat j-\hat k$ and $\vec b=3\hat i-\hat j+4\hat k$, then $\vec a\cdot\vec b$ equals:
+Two forces $4\hat i+\hat j-3\hat k$ and $3\hat i+\hat j-\hat k$ act on a particle. Their resultant is:
 
-- [ ] $5$
-- [ ] $-1$
-- [x] $-3$
-- [ ] $3$
+- [x] (a) $7\hat i+2\hat j-4\hat k$
+- [ ] (b) $7\hat i-2\hat j+4\hat k$
+- [ ] (c) $-7\hat i+2\hat j+4\hat k$
+- [ ] (d) None of these
 
-Multiply corresponding components and add: $1(3)+2(-1)+(-1)(4)=3-2-4=-3$.
+**Explanation:** Add corresponding components: $(4+3)\hat i+(1+1)\hat j+(-3-1)\hat k=7\hat i+2\hat j-4\hat k$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q12" title="Angle between vectors">
-The angle between $\vec a=\hat i$ and $\vec b=\hat i+\hat j$ is:
+<Quiz id="vector-workbook-q21" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q21**
 
-- [ ] $30^\circ$
-- [x] $45^\circ$
-- [ ] $60^\circ$
-- [ ] $90^\circ$
+If $|3\hat i+\hat j-a\hat k|=5$, then the value of $a$ is:
 
-$\cos\theta=(\vec a\cdot\vec b)/(|\vec a||\vec b|)=1/\sqrt2$, so $\theta=45^\circ$.
+- [ ] (a) $\pm\sqrt5$
+- [ ] (b) $\pm\sqrt{10}$
+- [x] (c) $\pm\sqrt{15}$
+- [ ] (d) $\pm\sqrt{20}$
+
+**Explanation:** Squaring the magnitude gives $9+1+a^2=25$, so $a^2=15$ and $a=\pm\sqrt{15}$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q13" title="Perpendicular vectors">
-For two non-zero vectors $\vec a,\vec b$, which condition is equivalent to perpendicularity?
+<Quiz id="vector-workbook-q23" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q23**
 
-- [ ] $\vec a\times\vec b=\vec0$
-- [x] $\vec a\cdot\vec b=0$
-- [ ] $|\vec a|=|\vec b|$
-- [ ] $\vec a+\vec b=\vec0$
+If $\vec a=\hat i+\sqrt3\hat j$ and $\vec b=3\hat j+4\hat k$, then $|\vec a|+|\vec b|$ is:
 
-From $\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta$, the dot product vanishes when $\theta=90^\circ$.
+- [ ] (a) $5$
+- [ ] (b) $6$
+- [x] (c) $7$
+- [ ] (d) $8$
+
+**Explanation:** $|\vec a|=\sqrt{1+3}=2$ and $|\vec b|=\sqrt{9+16}=5$. Their magnitudes sum to 7.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q14" title="Scalar projection">
-The scalar projection of $\vec a=\hat i+2\hat j+2\hat k$ on $\vec b=2\hat i+\hat j+2\hat k$ is:
+<Quiz id="vector-workbook-q24" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q24**
 
-- [ ] $8$
-- [ ] $8/9$
-- [x] $8/3$
-- [ ] $3/8$
+If $\vec a=3\hat i+3\hat j+\hat k$ and $\vec b=-2\hat i+\hat j-2\hat k$, the unit vector parallel to $\vec a+\vec b$ is:
 
-$\vec a\cdot\vec b=2+2+4=8$ and $|\vec b|=3$. Therefore the scalar projection is $8/3$.
+- [x] (a) $\dfrac{\hat i+4\hat j-\hat k}{3\sqrt2}$
+- [ ] (b) $\dfrac{\hat i+\hat j+\hat k}{3\sqrt2}$
+- [ ] (c) $\dfrac{-\hat i+4\hat j-\hat k}{3\sqrt2}$
+- [ ] (d) None of these
+
+**Explanation:** $\vec a+\vec b=\hat i+4\hat j-\hat k$, whose magnitude is $\sqrt{1+16+1}=3\sqrt2$. Divide by its magnitude.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q15" title="Vector projection">
-The vector projection of $\vec a=\hat i+2\hat j+2\hat k$ on $\vec b=2\hat i+\hat j+2\hat k$ is:
+<Quiz id="vector-workbook-q25" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q25**
 
-- [ ] $\frac83\vec b$
-- [x] $\frac89(2\hat i+\hat j+2\hat k)$
-- [ ] $\frac38(2\hat i+\hat j+2\hat k)$
-- [ ] $\frac19(\hat i+2\hat j+2\hat k)$
+If $\vec a,\vec b,\vec c$ are the position vectors of the vertices of triangle $ABC$, then $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}$ equals:
 
-Use $\operatorname{proj}_{\vec b}\vec a=(\vec a\cdot\vec b)/|\vec b|^2\,\vec b$. Here the dot product is $8$ and $|\vec b|^2=9$.
+- [x] (a) $\vec0$
+- [ ] (b) $2(\vec b-\vec a)$
+- [ ] (c) $2(\vec c-\vec a)$
+- [ ] (d) $\vec a+\vec b+\vec c$
+
+**Explanation:** $\overrightarrow{AB}=\vec b-\vec a$, $\overrightarrow{BC}=\vec c-\vec b$ and $\overrightarrow{CA}=\vec a-\vec c$. Their sum is zero.
 </Quiz>
 
-## Vector product and area
+<Quiz id="vector-workbook-q26" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q26**
 
-<Quiz id="maths-vector-algebra-q16" title="Unit-vector cross product">
-What is $\hat i\times\hat k$?
+If $D,E,F$ are the midpoints of $BC,CA,AB$ respectively in triangle $ABC$, then $\overrightarrow{AD}+\overrightarrow{BE}+\overrightarrow{CF}$ is:
 
-- [ ] $\hat j$
-- [x] $-\hat j$
-- [ ] $\hat k$
-- [ ] $\vec0$
+- [ ] (a) $2\vec a$
+- [ ] (b) $2\vec b$
+- [ ] (c) $2\vec c$
+- [x] (d) $\vec0$
 
-The positive cyclic order is $\hat i\times\hat j=\hat k$, $\hat j\times\hat k=\hat i$, $\hat k\times\hat i=\hat j$. Reversing an order changes the sign.
+**Explanation:** $\overrightarrow{AD}=(\vec b+\vec c-2\vec a)/2$, $\overrightarrow{BE}=(\vec c+\vec a-2\vec b)/2$ and $\overrightarrow{CF}=(\vec a+\vec b-2\vec c)/2$. Their sum is $\vec0$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q17" title="Cross product components">
-If $\vec a=\hat i+2\hat j+3\hat k$ and $\vec b=2\hat i+\hat j$, then $\vec a\times\vec b$ is:
+<Quiz id="vector-workbook-q27" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q27**
 
-- [ ] $3\hat i+6\hat j-3\hat k$
-- [ ] $-3\hat i-6\hat j+3\hat k$
-- [x] $-3\hat i+6\hat j-3\hat k$
-- [ ] $3\hat i-6\hat j+3\hat k$
+If $\vec a,\vec b$ are the position vectors of $A,B$, the position vector of a point $C$ on $AB$ produced such that $\overrightarrow{AC}=3\overrightarrow{AB}$ is:
 
-The determinant expansion gives $(2\cdot0-3\cdot1)\hat i-(1\cdot0-3\cdot2)\hat j+(1\cdot1-2\cdot2)\hat k=-3\hat i+6\hat j-3\hat k$.
+- [ ] (a) $3\vec a-\vec b$
+- [ ] (b) $3\vec b-\vec a$
+- [ ] (c) $3\vec a-2\vec b$
+- [x] (d) $3\vec b-2\vec a$
+
+**Explanation:** $\vec c-\vec a=3(\vec b-\vec a)$, hence $\vec c=3\vec b-2\vec a$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q18" title="Area of parallelogram">
-Two adjacent sides of a parallelogram are $\vec a=2\hat i$ and $\vec b=3\hat j$. Its area is:
+<Quiz id="vector-workbook-q28" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q28**
 
-- [ ] $3$
-- [ ] $5$
-- [x] $6$
-- [ ] $12$
+In parallelogram $ABCD$, if $\overrightarrow{AB}=\vec a$ and $\overrightarrow{AD}=\vec b$, then $\overrightarrow{BD}$ is:
 
-The vectors are perpendicular, so $|\vec a\times\vec b|=|\vec a||\vec b|\sin90^\circ=2\cdot3=6$.
+- [x] (a) $\vec b-\vec a$
+- [ ] (b) $\vec a-\vec b$
+- [ ] (c) $\vec a+\vec b$
+- [ ] (d) None of these
+
+**Explanation:** $\overrightarrow{BD}=\overrightarrow{BA}+\overrightarrow{AD}=-\vec a+\vec b=\vec b-\vec a$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q19" title="Cross-product magnitude">
-If $\vec a,\vec b$ are unit vectors with angle $30^\circ$ between them, then $|\vec a\times\vec b|$ is:
+<Quiz id="vector-workbook-q29" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q29**
 
-- [ ] $1$
-- [x] $1/2$
-- [ ] $\sqrt3/2$
-- [ ] $0$
+In parallelogram $ABCD$, if $\overrightarrow{AB}=\hat i+2\hat j+3\hat k$ and $\overrightarrow{BC}=2\hat i+4\hat j-5\hat k$, the unit vector along $\overrightarrow{AC}$ is:
 
-$|\vec a\times\vec b|=|\vec a||\vec b|\sin30^\circ=1/2$.
+- [ ] (a) $\dfrac1{7}(-3\hat i+6\hat j+2\hat k)$
+- [ ] (b) $\dfrac1{7}(3\hat i-6\hat j+2\hat k)$
+- [x] (c) $\dfrac1{7}(3\hat i+6\hat j-2\hat k)$
+- [ ] (d) None of these
+
+**Explanation:** $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{BC}=3\hat i+6\hat j-2\hat k$. Its magnitude is $\sqrt{9+36+4}=7$, so divide by 7.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q20" title="Parallelism and cross product">
-For two non-zero vectors, which statement is true?
+<Quiz id="vector-workbook-q31" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q31**
 
-- [ ] $\vec a\times\vec b$ is always a unit vector.
-- [ ] $\vec a\times\vec b=\vec a\cdot\vec b$.
-- [x] $\vec a\times\vec b=\vec0$ if and only if they are parallel.
-- [ ] $\vec a\times\vec b$ is commutative.
+If the position vectors of $A$ and $B$ are $3\hat i-2\hat j+\hat k$ and $2\hat i+4\hat j-3\hat k$, respectively, the length of $\overrightarrow{AB}$ is:
 
-The cross-product magnitude is $|\vec a||\vec b|\sin\theta$. It is zero for parallel or anti-parallel non-zero vectors.
+- [ ] (a) $\sqrt{15}$
+- [ ] (b) $\sqrt{25}$
+- [ ] (c) $\sqrt{35}$
+- [x] (d) $\sqrt{53}$
+
+**Explanation:** $\overrightarrow{AB}=(-1,6,-4)$. Its length is $\sqrt{(-1)^2+6^2+(-4)^2}=\sqrt{53}$.
 </Quiz>
 
-## Elements extension — triple products
+<Quiz id="vector-workbook-q32" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q32**
 
-<Quiz id="maths-vector-algebra-q21" title="Scalar triple product">
-The scalar triple product of $\vec a,\vec b,\vec c$ is:
+If $\vec a,\vec b$ represent the consecutive sides $\overrightarrow{AB}$ and $\overrightarrow{BC}$ of a regular hexagon $ABCDEF$, then $\overrightarrow{FA}$ is:
 
-- [ ] $\vec a\times(\vec b\times\vec c)$
-- [x] $\vec a\cdot(\vec b\times\vec c)$
-- [ ] $(\vec a\cdot\vec b)\times\vec c$
-- [ ] $\vec a+\vec b+\vec c$
+- [ ] (a) $\vec b-\vec a$
+- [x] (b) $\vec a-\vec b$
+- [ ] (c) $\vec a+\vec b$
+- [ ] (d) None of these
 
-The cross product is formed first; taking its dot product with the remaining vector gives a scalar.
+**Explanation:** The final side $\overrightarrow{FA}$ has the same length as $AB$ and points in the direction obtained by turning the first side through $-60^\circ$. With consecutive side vectors separated by $60^\circ$, this vector is $\vec a-\vec b$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q22" title="Coplanarity condition">
-Three vectors from a common origin are coplanar when:
+<Quiz id="vector-workbook-q34" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q34**
 
-- [ ] Their pairwise dot products are all $1$.
-- [ ] Their magnitudes are equal.
-- [x] Their scalar triple product is zero.
-- [ ] Their cross products are all unit vectors.
+If $|\vec a+\vec b|=|\vec a-\vec b|$, then:
 
-The scalar triple product is the signed volume of the parallelepiped. It is zero exactly when the three vectors are coplanar.
+- [ ] (a) $\vec a$ is parallel to $\vec b$
+- [x] (b) $\vec a$ is perpendicular to $\vec b$
+- [ ] (c) $|\vec a|=|\vec b|$
+- [ ] (d) None of these
+
+**Explanation:** Squaring both sides gives $|\vec a|^2+2\vec a\cdot\vec b+|\vec b|^2=|\vec a|^2-2\vec a\cdot\vec b+|\vec b|^2$. Thus $\vec a\cdot\vec b=0$, so the vectors are perpendicular (unless one is zero).
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q23" title="Tetrahedron volume">
-If the absolute scalar triple product of three edge vectors from a common vertex is $18$, the tetrahedron volume is:
+<Quiz id="vector-workbook-q35" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q35**
 
-- [ ] $18$
-- [ ] $9$
-- [x] $3$
-- [ ] $6$
+If $\vec a,\vec b,\vec c$ are three mutually perpendicular vectors, each of unit magnitude, then $|\vec a+\vec b+\vec c|$ is:
 
-A tetrahedron occupies one-sixth of the parallelepiped generated by the same three vectors: $V=18/6=3$.
+- [ ] (a) $3$
+- [ ] (b) $1$
+- [x] (c) $\sqrt3$
+- [ ] (d) None of these
+
+**Explanation:** The vectors are pairwise orthogonal and each has squared magnitude 1. Therefore $|\vec a+\vec b+\vec c|^2=1+1+1=3$, so the magnitude is $\sqrt3$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q24" title="Cyclic property">
-Which equality is always true for a scalar triple product?
+<Quiz id="vector-workbook-q36" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q36**
 
-- [ ] $[\vec a,\vec b,\vec c]=-[\vec b,\vec c,\vec a]$
-- [x] $[\vec a,\vec b,\vec c]=[\vec b,\vec c,\vec a]$
-- [ ] $[\vec a,\vec b,\vec c]=[\vec a,\vec c,\vec b]$
-- [ ] $[\vec a,\vec b,\vec c]=|\vec a||\vec b||\vec c|$
+The angle between $2\hat i+3\hat j+\hat k$ and $2\hat i-\hat j-\hat k$ is:
 
-A cyclic permutation is two row interchanges in the determinant, so its sign remains unchanged. Interchanging only two vectors reverses the sign.
+- [x] (a) $\frac{\pi}{2}$
+- [ ] (b) $\frac{\pi}{4}$
+- [ ] (c) $\frac{\pi}{3}$
+- [ ] (d) None of these
+
+**Explanation:** Their dot product is $2(2)+3(-1)+1(-1)=0$. Both vectors are non-zero, so they are perpendicular and the angle is $\pi/2$.
 </Quiz>
 
-<Quiz id="maths-vector-algebra-q25" title="BAC–CAB identity">
-Choose the correct vector triple product identity.
+<Quiz id="vector-workbook-q40" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 11 · Group A · Q40**
 
-- [ ] $\vec a\times(\vec b\times\vec c)=\vec a(\vec b\cdot\vec c)$
-- [x] $\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$
-- [ ] $\vec a\times(\vec b\times\vec c)=(\vec a\times\vec b)\times\vec c$
-- [ ] $\vec a\times(\vec b\times\vec c)=\vec0$
+For any vector $\vec a$, evaluate
+$|\vec a\times\hat i|^2+|\vec a\times\hat j|^2+|\vec a\times\hat k|^2$.
 
-This is the BAC–CAB identity. The cross product is not associative.
+- [ ] (a) $|\vec a|^2$
+- [x] (b) $2|\vec a|^2$
+- [ ] (c) $3|\vec a|^2$
+- [ ] (d) $4|\vec a|^2$
+
+**Explanation:** For $\vec a=(x,y,z)$, the three squared magnitudes are $y^2+z^2$, $x^2+z^2$ and $x^2+y^2$. Their sum is $2(x^2+y^2+z^2)=2|\vec a|^2$.
 </Quiz>
 
 <QuizResults />

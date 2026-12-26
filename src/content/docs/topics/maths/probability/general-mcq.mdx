@@ -1,6 +1,6 @@
 ---
 title: "Probability — General MCQ"
-description: "Twenty-five interactive concept and calculation questions across the full CHSE Probability core."
+description: "25 selected NCERT Exemplar Class XII Mathematics Chapter 13 MCQs with independently checked solutions."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,291 +10,335 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Probability — General MCQ
 
-Twenty-five distinct questions progress from definitions and conditional probability to independence, Bayes' theorem, probability distributions and expectation.
+**25 distinct published questions exactly · NCERT Exemplar Class XII Mathematics · Chapter 13 · 0 original fillers**
 
-## Foundations and conditional probability
+The NCERT Exemplar objective pool contains 27 candidates, Q56–Q82. The bank retains 25 distinct, answerable MCQs: Q56–Q61, Q63–Q74 and Q76–Q82. Q62 is an elementary formula-definition check with less value than the retained application questions. Q75 is a second part referring to the same shared bag-drawing stem as Q74; a shared stem counts once, so only Q74 is retained. No independently authored practice is added.
 
-<Quiz id="math-prob-general-01" title="Conditional probability definition">
-For $P(B)>0$, which expression defines $P(A\mid B)$?
+## A · Conditional probability and event operations
 
-- [ ] $P(A\cap B)/P(A)$
-- [x] $P(A\cap B)/P(B)$
-- [ ] $P(A)P(B)$
-- [ ] $P(A\cup B)/P(B)$
+<Quiz id="prob-exemplar-q56" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q56**
 
-The event after the bar is the known event and supplies the denominator.
+If $P(A)=\frac45$ and $P(A\cap B)=\frac7{10}$, then $P(B\mid A)$ is:
+
+- [ ] $\frac1{10}$
+- [ ] $\frac18$
+- [x] $\frac78$
+- [ ] $\frac{17}{20}$
+
+**Explanation:** $P(B\mid A)=\frac{P(A\cap B)}{P(A)}=\frac{7/10}{4/5}=\frac78$.
 </Quiz>
 
-<Quiz id="math-prob-general-02" title="Conditioning event">
-Which condition is required for the ratio formula for $P(A\mid B)$?
+<Quiz id="prob-exemplar-q57" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q57**
 
-- [x] $P(B)>0$
-- [ ] $P(A)>0$
-- [ ] $P(A\cap B)=1$
-- [ ] $A$ and $B$ must be independent
+If $P(A\cap B)=\frac7{10}$ and $P(B)=\frac{17}{20}$, then $P(A\mid B)$ is:
 
-The denominator $P(B)$ must be non-zero.
+- [x] $\frac{14}{17}$
+- [ ] $\frac{17}{20}$
+- [ ] $\frac78$
+- [ ] $\frac18$
+
+**Explanation:** $P(A\mid B)=\frac{P(A\cap B)}{P(B)}=\frac{7/10}{17/20}=\frac{14}{17}$.
 </Quiz>
 
-<Quiz id="math-prob-general-03" title="Conditional complement">
-If $P(A\mid B)=0.37$, find $P(A'\mid B)$.
+<Quiz id="prob-exemplar-q58" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q58**
 
-- [ ] $0.37$
-- [ ] $0.37P(B)$
-- [x] $0.63$
-- [ ] $1.37$
+If $P(A)=\frac3{10}$, $P(B)=\frac25$ and $P(A\cup B)=\frac35$, then $P(B\mid A)+P(A\mid B)$ equals:
 
-Use $P(A'\mid B)=1-P(A\mid B)=0.63$.
-</Quiz>
-
-<Quiz id="math-prob-general-04" title="Conditioning direction">
-If $P(A\cap B)=0.12$, $P(A)=0.3$ and $P(B)=0.4$, what is $P(A\mid B)$?
-
-- [ ] $0.25$
-- [x] $0.30$
-- [ ] $0.40$
-- [ ] $0.60$
-
-The ratio is $0.12/0.4=0.3$. This equals $P(A)$ because the events are independent.
-</Quiz>
-
-## Multiplication and independence
-
-<Quiz id="math-prob-general-05" title="Multiplication theorem">
-Which expression is valid when the conditional probability is defined?
-
-- [ ] $P(A\cup B)=P(A)P(B\mid A)$
-- [x] $P(A\cap B)=P(A)P(B\mid A)$
-- [ ] $P(A\mid B)=P(A)P(B)$
-- [ ] $P(A\cap B)=P(A)+P(B)$
-
-The product combines the probability of $A$ with the chance of $B$ after $A$ has occurred.
-</Quiz>
-
-<Quiz id="math-prob-general-06" title="Independence test">
-If $P(A)=0.2$, $P(B)=0.7$ and $P(A\cap B)=0.14$, what follows?
-
-- [x] $A$ and $B$ are independent.
-- [ ] $A$ and $B$ are mutually exclusive.
-- [ ] $A$ and $B$ are complementary.
-- [ ] $A$ and $B$ are exhaustive.
-
-Since $P(A)P(B)=0.2(0.7)=0.14$, the independence criterion is satisfied.
-</Quiz>
-
-<Quiz id="math-prob-general-07" title="Mutually exclusive events">
-Two events are mutually exclusive and each has positive probability. Which statement is true?
-
-- [ ] They must be independent.
-- [x] They cannot be independent.
-- [ ] They must have equal probabilities.
-- [ ] Their union has probability zero.
-
-Their intersection is zero, whereas the product of their positive probabilities is positive.
-</Quiz>
-
-<Quiz id="math-prob-general-08" title="Sampling with replacement">
-A ball is drawn from an urn, replaced, and a second ball is drawn. Which statement best describes the two draws?
-
-- [ ] They are always mutually exclusive.
-- [x] They are independent when the same random selection procedure is used.
-- [ ] They are always dependent.
-- [ ] The second draw has no probability.
-
-Replacement restores the original composition, so the first result does not change the second-draw probabilities.
-</Quiz>
-
-## Total probability and Bayes' theorem
-
-<Quiz id="math-prob-general-09" title="Partition">
-Which condition makes $E_1,\ldots,E_n$ a partition of the sample space?
-
-- [ ] Pairwise independent and equally likely
-- [x] Pairwise disjoint and exhaustive
-- [ ] Pairwise overlapping and exhaustive
-- [ ] Their probabilities are all zero
-
-A partition contains every possible outcome exactly once.
-</Quiz>
-
-<Quiz id="math-prob-general-10" title="Total probability">
-Two alternatives form a partition. Their probabilities are $0.3$ and $0.7$, while $P(A\mid E_1)=0.6$ and $P(A\mid E_2)=0.2$. Find $P(A)$.
-
-- [ ] $0.20$
-- [ ] $0.30$
-- [x] $0.32$
-- [ ] $0.42$
-
-$P(A)=0.3(0.6)+0.7(0.2)=0.18+0.14=0.32$.
-</Quiz>
-
-<Quiz id="math-prob-general-11" title="Bayes' theorem numerator">
-In Bayes' theorem for $P(E_k\mid A)$, what does the numerator represent?
-
-- [ ] $P(A)$ only
-- [ ] $P(E_k)+P(A)$
-- [x] $P(E_k)P(A\mid E_k)$
-- [ ] $P(A\mid E_k)/P(E_k)$
-
-It is the joint probability of selecting alternative $E_k$ and observing $A$.
-</Quiz>
-
-<Quiz id="math-prob-general-12" title="Bayes calculation">
-A source $A$ supplies 40% of items and has a 3% defect rate. Source $B$ supplies 60% and has a 1% defect rate. Given a defective item, find the probability that it came from $A$.
-
-- [ ] $0.4$
-- [x] $\frac23$
+- [ ] $\frac14$
 - [ ] $\frac13$
-- [ ] $0.6$
+- [ ] $\frac5{12}$
+- [x] $\frac7{12}$
 
-$P(D)=0.4(0.03)+0.6(0.01)=0.018$. Thus $P(A\mid D)=0.012/0.018=2/3$.
+**Explanation:** $P(A\cap B)=\frac3{10}+\frac25-\frac35=\frac1{10}$. Hence $P(B\mid A)=1/3$ and $P(A\mid B)=1/4$, giving $7/12$.
 </Quiz>
 
-<Quiz id="math-prob-general-13" title="Total probability denominator">
-A partition contains three events. When using Bayes' theorem, what belongs in the denominator?
+<Quiz id="prob-exemplar-q59" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q59**
 
-- [ ] Only the probability of the requested source
-- [ ] Only the largest conditional probability
-- [x] The total probability of the observed event across all partition members
-- [ ] The sum of the prior probabilities multiplied by each other
+If $P(A)=\frac25$, $P(B)=\frac3{10}$ and $P(A\cap B)=\frac15$, then $P(A'\mid B')\cdot P(B'\mid A')$ equals:
 
-The denominator is $\sum_iP(E_i)P(A\mid E_i)$, accounting for every possible source.
-</Quiz>
-
-## Random variables and expectation
-
-<Quiz id="math-prob-general-14" title="Valid distribution">
-Which property must every discrete probability distribution satisfy?
-
-- [ ] Every probability must be strictly greater than zero.
-- [x] Every probability is non-negative and the total is one.
-- [ ] Every possible value must be positive.
-- [ ] All possible values must be equally likely.
-
-Some values may have probability zero; the essential requirements are non-negativity and total probability one.
-</Quiz>
-
-<Quiz id="math-prob-general-15" title="Find missing probability">
-A random variable has probabilities $0.1$, $0.25$, $k$ and $0.4$. Find $k$.
-
-- [ ] $0.10$
-- [x] $0.25$
-- [ ] $0.40$
-- [ ] $0.75$
-
-The probabilities sum to one: $k=1-(0.1+0.25+0.4)=0.25$.
-</Quiz>
-
-<Quiz id="math-prob-general-16" title="Probability range">
-A random variable has $P(X=0)=1/5$, $P(X=1)=1/2$ and $P(X=2)=3/10$. Find $P(X\geq1)$.
-
-- [ ] $1/5$
-- [ ] $1/2$
-- [x] $4/5$
-- [ ] $3/10$
-
-Add the probabilities of 1 and 2: $1/2+3/10=4/5$.
-</Quiz>
-
-<Quiz id="math-prob-general-17" title="Expected value">
-A random variable takes values $0,1,3$ with probabilities $1/4,1/2,1/4$. Find its expectation.
-
+- [ ] $\frac56$
+- [ ] $\frac57$
+- [x] $\frac{25}{42}$
 - [ ] $1$
-- [x] $\frac54$
-- [ ] $\frac32$
-- [ ] $2$
 
-$E(X)=0(1/4)+1(1/2)+3(1/4)=5/4$.
+**Explanation:** $P(A'\cap B')=1-P(A\cup B)=1-(2/5+3/10-1/5)=1/2$. Therefore $P(A'\mid B')=(1/2)/(7/10)=5/7$ and $P(B'\mid A')=(1/2)/(3/5)=5/6$. Their product is $25/42$.
 </Quiz>
 
-<Quiz id="math-prob-general-18" title="Mean need not be an outcome">
-A random variable takes only the values 0 and 2, each with probability $1/2$. What is its mean?
+<Quiz id="prob-exemplar-q60" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q60**
 
-- [ ] $0$
-- [ ] $2$
+If $P(A)=\frac12$, $P(B)=\frac13$ and $P(A\mid B)=\frac14$, then $P(A'\cap B')$ equals:
+
+- [ ] $\frac1{12}$
+- [ ] $\frac34$
+- [x] $\frac14$
+- [ ] $\frac3{16}$
+
+**Explanation:** $P(A\cap B)=P(A\mid B)P(B)=1/12$. Thus $P(A'\cap B')=1-P(A\cup B)=1-\left(\frac12+\frac13-\frac1{12}\right)=\frac14$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q61" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q61**
+
+If $P(A)=0.4$, $P(B)=0.8$ and $P(B\mid A)=0.6$, then $P(A\cup B)$ equals:
+
+- [ ] $0.24$
+- [ ] $0.3$
+- [ ] $0.48$
+- [x] $0.96$
+
+**Explanation:** $P(A\cap B)=P(B\mid A)P(A)=0.24$. Thus $P(A\cup B)=0.4+0.8-0.24=0.96$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q63" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q63**
+
+If $P(A)=0.4$, $P(B)=0.3$ and $P(A\cup B)=0.5$, then $P(B'\cap A)$ equals:
+
+- [ ] $\frac23$
+- [ ] $\frac12$
+- [ ] $\frac3{10}$
+- [x] $\frac15$
+
+**Explanation:** $P(A\cap B)=0.4+0.3-0.5=0.2$. Therefore $P(A\cap B')=P(A)-P(A\cap B)=0.4-0.2=0.2$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q64" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q64**
+
+If $P(B)=\frac35$, $P(A\mid B)=\frac12$ and $P(A\cup B)=\frac45$, then $P(A)$ is:
+
+- [ ] $\frac3{10}$
+- [ ] $\frac15$
+- [x] $\frac12$
+- [ ] $\frac35$
+
+**Explanation:** $P(A\cap B)=P(A\mid B)P(B)=3/10$. Hence $P(A)=P(A\cup B)-P(B)+P(A\cap B)=4/5-3/5+3/10=1/2$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q65" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q65**
+
+Using the data in Question 64, $P(B\mid A')$ equals:
+
+- [ ] $\frac15$
+- [ ] $\frac3{10}$
+- [ ] $\frac12$
+- [x] $\frac35$
+
+**Explanation:** From Q64, $P(A\cap B)=3/10$, $P(B)=3/5$ and $P(A')=1/2$. Thus $P(B\mid A')=\frac{P(A'\cap B)}{P(A')}=\frac{3/5-3/10}{1/2}=\frac35$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q66" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q66**
+
+If $P(B)=\frac35$, $P(A\mid B)=\frac12$ and $P(A\cup B)=\frac45$, then $P((A\cup B)')+P(A'\cup B)$ equals:
+
+- [ ] $\frac15$
+- [ ] $\frac45$
+- [ ] $\frac12$
 - [x] $1$
-- [ ] $1/2$
 
-$E(X)=0(1/2)+2(1/2)=1$. The mean need not be a possible value.
+**Explanation:** $P(A\cap B)=3/10$. Then $P((A\cup B)')=1/5$, and $P(A'\cup B)=1-P(A\cap B')=1-(1/2-3/10)=4/5$. The sum is 1.
 </Quiz>
 
-## Mixed applications
+<Quiz id="prob-exemplar-q67" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q67**
 
-<Quiz id="math-prob-general-19" title="Condition on an odd sum">
-Two fair dice are rolled. Given that the sum is odd, what is the probability that the sum is 7?
+If $P(A)=\frac7{13}$, $P(B)=\frac9{13}$ and $P(A\cap B)=\frac4{13}$, then $P(A'\mid B)$ equals:
 
-- [ ] $1/6$
-- [ ] $1/2$
-- [x] $1/3$
-- [ ] $2/3$
+- [ ] $\frac6{13}$
+- [ ] $\frac4{13}$
+- [ ] $\frac49$
+- [x] $\frac59$ 
 
-There are 18 outcomes with an odd sum and six with sum 7, giving $6/18=1/3$.
+**Explanation:** $P(A'\cap B)=P(B)-P(A\cap B)=5/13$. Dividing by $P(B)=9/13$ gives $5/9$.
 </Quiz>
 
-<Quiz id="math-prob-general-20" title="Conditional card selection">
-A card is selected from a standard deck. Given that it is red, find the probability that it is an ace.
+<Quiz id="prob-exemplar-q68" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q68**
 
-- [ ] $1/52$
-- [ ] $1/26$
-- [x] $1/13$
-- [ ] $1/4$
+For events $A,B$ with $P(A)>0$ and $P(B)\ne1$, $P(A'\mid B')$ equals:
 
-There are 26 red cards, including two red aces: $2/26=1/13$.
+- [ ] $1-P(A\mid B)$
+- [ ] $1-P(A'\mid B)$
+- [x] $\dfrac{1-P(A\cup B)}{P(B')}$
+- [ ] $P(A')/P(B')$
+
+**Explanation:** $P(A'\mid B')=\frac{P(A'\cap B')}{P(B')}=\frac{1-P(A\cup B)}{P(B')}$.
 </Quiz>
 
-<Quiz id="math-prob-general-21" title="Without replacement">
-An urn contains 5 white and 3 black balls. Two are drawn without replacement. Find the probability both are white.
+<Quiz id="prob-exemplar-q69" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q69**
 
-- [ ] $5/8$
-- [x] $5/14$
-- [ ] $25/64$
-- [ ] $3/14$
+If $A$ and $B$ are independent events with $P(A)=\frac35$ and $P(B)=\frac49$, then $P(A'\cap B')$ equals:
 
-The probability is $(5/8)(4/7)=5/14$.
+- [ ] $\frac4{15}$
+- [ ] $\frac8{45}$
+- [ ] $\frac13$
+- [x] $\frac29$
+
+**Explanation:** Independence also holds for complements, so $P(A'\cap B')=P(A')P(B')=(2/5)(5/9)=2/9$.
 </Quiz>
 
-<Quiz id="math-prob-general-22" title="Partition source">
-A product comes from $A$ with probability $1/3$ or $B$ with probability $2/3$. Its defect probabilities are $1/10$ and $1/20$, respectively. Find the overall defect probability.
+<Quiz id="prob-exemplar-q70" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q70**
 
-- [ ] $1/30$
-- [x] $1/15$
-- [ ] $1/10$
-- [ ] $1/12$
+If two events are independent, then which statement must hold?
 
-$P(D)=(1/3)(1/10)+(2/3)(1/20)=1/30+1/30=1/15$.
+- [ ] They must be mutually exclusive.
+- [ ] The sum of their probabilities must equal 1.
+- [ ] Both (A) and (B) are correct.
+- [x] None of the above is correct.
+
+**Explanation:** Independent events need not be mutually exclusive, and their probabilities do not need to sum to 1.
 </Quiz>
 
-<Quiz id="math-prob-general-23" title="Joint probability of independent events">
-Events $A$ and $B$ are independent, with $P(A)=0.3$ and $P(B)=0.2$. Find $P(A\cap B)$.
+<Quiz id="prob-exemplar-q71" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q71**
 
-- [x] $0.06$
-- [ ] $0.44$
-- [ ] $0.50$
-- [ ] $0.56$
+If $P(A)=\frac38$, $P(B)=\frac58$ and $P(A\cup B)=\frac34$, then $P(A\mid B)P(A'\mid B)$ equals:
 
-Independence gives $P(A\cap B)=P(A)P(B)=0.3(0.2)=0.06$.
+- [ ] $\frac25$
+- [ ] $\frac38$
+- [ ] $\frac3{20}$
+- [x] $\frac6{25}$
+
+**Explanation:** $P(A\cap B)=3/8+5/8-3/4=1/4$. Thus $P(A\mid B)=\frac{1/4}{5/8}=2/5$, and $P(A'\mid B)=3/5$. The product is $6/25$.
 </Quiz>
 
-<Quiz id="math-prob-general-24" title="Expected value from outcomes">
-A fair die is rolled. Let $X=1$ if the result is a multiple of 3 and $X=0$ otherwise. What is $E(X)$?
+<Quiz id="prob-exemplar-q72" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q72**
 
-- [ ] $1$
-- [ ] $1/6$
-- [x] $1/3$
-- [ ] $2/3$
+If events $A$ and $B$ are independent, then $P(A\cap B)$ equals:
 
-There are two multiples of 3, so $P(X=1)=2/6=1/3$ and $E(X)=1(1/3)+0(2/3)=1/3$.
+- [ ] $P(A)+P(B)$
+- [ ] $P(A)-P(B)$
+- [x] $P(A)P(B)$
+- [ ] $P(A)\div P(B)$
+
+**Explanation:** This is the defining multiplication property of independent events.
 </Quiz>
 
-<Quiz id="math-prob-general-25" title="Distribution of heads">
-Three fair coins are tossed. Let $X$ be the number of heads. Find $E(X)$.
+<Quiz id="prob-exemplar-q73" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q73**
 
-- [ ] $1$
-- [x] $3/2$
-- [ ] $2$
-- [ ] $3$
+Events $E$ and $F$ are independent. If $P(E)=0.3$ and $P(E\cup F)=0.5$, then $P(E\mid F)-P(F\mid E)$ equals:
 
-The distribution for $X=0,1,2,3$ is $1/8,3/8,3/8,1/8$. Thus $E(X)=0+3/8+6/8+3/8=12/8=3/2$.
+- [ ] $\frac27$
+- [ ] $\frac3{35}$
+- [x] $\frac1{70}$
+- [ ] $\frac17$
+
+**Explanation:** Independence gives $0.3+P(F)-0.3P(F)=0.5$, hence $P(F)=2/7$. Then $P(E\mid F)=0.3$ and $P(F\mid E)=2/7$, so the difference is $1/70$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q74" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q74**
+
+A bag contains 5 red and 3 blue balls. Three balls are drawn at random without replacement. The probability of getting exactly one red ball is:
+
+- [ ] $\frac{45}{196}$
+- [ ] $\frac{135}{392}$
+- [x] $\frac{15}{56}$
+- [ ] $\frac{15}{29}$
+
+**Explanation:** The probability is $\frac{\binom51\binom32}{\binom83}=\frac{15}{56}$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q76" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q76**
+
+Three persons $A,B,C$ fire at a target in turn, starting with $A$. Their probabilities of hitting the target are $0.4,0.3,0.2$ respectively. The probability of exactly two hits is:
+
+- [ ] $0.024$
+- [x] $0.188$
+- [ ] $0.336$
+- [ ] $0.452$
+
+**Explanation:** Exactly two hits occur with probability $0.4(0.3)(0.8)+0.4(0.7)(0.2)+0.6(0.3)(0.2)=0.188$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q77" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q77**
+
+A family with three children is chosen at random. Assuming each child is equally likely to be a boy or a girl, the probability that the eldest child is a girl given that the family has at least one girl is:
+
+- [ ] $\frac12$
+- [ ] $\frac13$
+- [ ] $\frac23$
+- [x] $\frac47$
+
+**Explanation:** Seven equally likely birth-order outcomes contain at least one girl. Four have a girl as the eldest child: GGG, GGB, GBG and GBB. Thus the probability is $4/7$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q78" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q78**
+
+A die is thrown and a card is selected at random from a standard deck of 52 cards. The probability of getting an even number on the die and a spade card is:
+
+- [ ] $\frac12$
+- [ ] $\frac14$
+- [x] $\frac18$
+- [ ] $\frac34$
+
+**Explanation:** The independent events have probabilities $1/2$ and $1/4$. Their intersection has probability $1/8$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q79" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q79**
+
+A box contains 3 orange balls, 3 green balls and 2 blue balls. Three balls are drawn without replacement. The probability of drawing 2 green balls and 1 blue ball is:
+
+- [x] $\frac3{28}$
+- [ ] $\frac2{21}$
+- [ ] $\frac1{28}$
+- [ ] $\frac{167}{168}$
+
+**Explanation:** $\frac{\binom32\binom21}{\binom83}=\frac6{56}=\frac3{28}$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q80" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q80**
+
+A flashlight has 8 batteries, of which 3 are dead. Two batteries are selected without replacement. The probability that both are dead is:
+
+- [ ] $\frac{33}{56}$
+- [ ] $\frac9{64}$
+- [ ] $\frac1{14}$
+- [x] $\frac3{28}$
+
+**Explanation:** $\frac38\times\frac27=\frac3{28}$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q81" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q81**
+
+Eight fair coins are tossed together. The probability of getting exactly 3 heads is:
+
+- [ ] $\frac1{256}$
+- [x] $\frac7{32}$
+- [ ] $\frac5{32}$
+- [ ] $\frac3{32}$
+
+**Explanation:** $\frac{\binom83}{2^8}=\frac{56}{256}=\frac7{32}$.
+</Quiz>
+
+<Quiz id="prob-exemplar-q82" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar Class XII Mathematics · Chapter 13 · Q82**
+
+Two dice are thrown. Given that the sum is less than 6, the probability that the sum is 3 is:
+
+- [ ] $\frac1{18}$
+- [ ] $\frac5{18}$
+- [x] $\frac15$
+- [ ] $\frac25$
+
+**Explanation:** The ten ordered outcomes with sum less than 6 are equally likely; two have sum 3. The required probability is $2/10=1/5$.
 </Quiz>
 
 <QuizResults />

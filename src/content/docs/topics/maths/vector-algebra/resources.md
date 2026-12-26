@@ -33,6 +33,39 @@ sidebar:
 
 The Boards Questions page contains 30 direct written-response subquestions from Elements, Part II, Chapter 12, Exercises 12(a)–12(c). Printed task wording, mathematical data and exercise locators are retained; worked solutions are independently written. The multiple-choice items in Exercise 12(a), Question 1 are not converted into written questions. Exercise 12(d)'s triple-product/coplanarity/volume material is excluded from the current CHSE Vector bank.
 
+## General MCQ — exact source-tier audit
+
+**25 distinct MCQs exactly · 2 CHSE Mathematics 2025 Set A paper questions +23 Odisha Government CHSE workbook MCQs · 0 Elements/NCERT/original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| CHSE Mathematics 2025 · Set A · Group A | **2** | Q1(s) and Q1(t), both separately worded objective questions from the same Group A objective section. |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 11: Vectors | **23** | MCQ Q6–Q10, Q17–Q21, Q23–Q29, Q31–Q32, Q34–Q36 and Q40. |
+| Elements of Mathematics / NCERT Exemplar / other published practice | 0 | The official paper plus the next published Government source tier already fill the quota. |
+| Original practice | **0** | No original filler is needed or included. |
+
+### CHSE annual-paper selection
+
+The two selected stems are independent MCQs, not subparts sharing one stem:
+
+- **Q1(s):** unit vector in the direction of $\vec a-\vec b$ for $\vec a=\hat i+7\hat j+4\hat k$ and $\vec b=3\hat i+\hat j+\hat k$.
+- **Q1(t):** a vector normal to both $\hat i+\hat k$ and $\hat i+\hat j$.
+
+They are transcribed from the 2025 Set A paper scan linked below. The host is a third-party document viewer; the scan is identified as the CHSE paper, not represented as an official Council-hosted file.
+
+### Odisha Government workbook selection
+
+The 23 selected objective items are Q6–Q10, Q17–Q21, Q23–Q29, Q31–Q32, Q34–Q36 and Q40 from Group A in Chapter 11, printed pages 163–166. All selected stems preserve the workbook's objective response format. The printed answer table was used as a locator, but each answer was independently recomputed.
+
+**Candidates not selected:** the textbook's Elements Exercise 12(a), Q1 subparts (i), (iii) and (v) were previously counted as three questions. Those subparts share one parent stem, so they count as one grouped question under the project rule, not three. They are not used in this final bank because the two CHSE annual-paper questions plus 23 distinct Government-workbook MCQs already fill the exact quota. No later source tier is searched or added.
+
+The Government workbook is a CHSE-pattern practice resource from SCSTRTI, Government of Odisha, published in 2022 for the then-current examination-pattern transition. It is not an annual Board paper and its items are labelled workbook practice, not PYQs.
+
+Sources:
+- [CHSE Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — Group A Q1(s) and Q1(t); the paper scan page shows both source stems and their four options.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 11, printed pages 163–166; Vector MCQ Group A and printed answer table.
+- [Elements of Mathematics II · Exercise 12(a)](https://bseodisha.guru/chse-odisha-class-12-math-solutions-chapter-12-ex-12a/) — retained as a textbook locator, but no Elements question is needed in the final 25-question MCQ allocation.
+
 ## CHSE syllabus
 
 - [Official CHSE Odisha Mathematics syllabus (2023–24 revised syllabus PDF)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf) — Class XII Unit IV lists vector types, direction cosines/ratios, position vectors, components, addition, scalar multiplication, section formula, dot product and cross product. It does not list scalar/vector triple products in the Vector unit. Use the latest Council notice if the syllabus is amended.
@@ -51,7 +84,9 @@ The Elements book continues with Exercise 12(d). Those triple-product/coplanarit
 - [JEE Advanced 2018 Paper 1](https://jeeadv.ac.in/past_qps/2018_1.pdf) and [Paper 2](https://jeeadv.ac.in/past_qps/2018_2.pdf).
 - [JEE Advanced 2026 information brochure](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf) — latest complete published syllabus used for the Advanced extension; recheck against the 2027 detailed syllabus when published.
 
-The JEE Main bank contains **29 third-party paper records** from 2024–2026: 26 choice-based and 3 numerical-response Quiz blocks. All questions have question-level secondary source locators and worked explanations; none is represented as official-paper-verified. One non-vector-centered trigonometric item and one incomplete source record were excluded; a verified vector-product PYQ was used instead. The JEE Advanced bank contains **23 supported third-party paper records** from 2011–2026, represented by 23 native Quiz blocks: 10 choice-based and 13 numerical-response. Two matching-type questions are excluded because the installed Starlight Quiz does not provide a matching response widget: JEE Advanced 2025 Paper 1 Q16 and 2013 Paper 2 Q39. They are not converted into invented MCQ or fill-in formats. The 2019 Paper 2 item remains labelled by year/paper only because secondary locators conflict on its printed number.
+The JEE Main bank contains **20 third-party paper records exactly**, selected from a 29-record 2024–2026 discovery pool. All retained questions have question-level secondary locators and worked explanations; none is represented as official-paper-verified. Nine lower-ranked or ineligible records were not selected.
+
+The JEE Advanced bank contains **20 selected source-recorded questions exactly**, selected from a 23-record discovery pool. The final allocation is 12 third-party paper records and 8 year-labelled JEE Advanced paper records. Two additional matching-type candidates (JEE Advanced 2025 Paper 1 Q16 and 2013 Paper 2 Q39) were excluded because the installed Starlight Quiz has no matching response widget; they are not converted into invented MCQ or fill-in formats. The 2019 Paper 2 item remains labelled by year/paper only because secondary locators conflict on its printed number.
 
 **Visual audit:** the cube and triangle-direction questions include all coordinates or directed-side definitions needed to solve them. No answer depends on an omitted source-only diagram.
 
@@ -63,3 +98,13 @@ The JEE Main bank contains **29 third-party paper records** from 2024–2026: 26
 - **Optional extended chapter one-shot (120–150 min):** [VECTOR Super One Shot Maths 2024–25](https://www.youtube.com/watch?v=U7nSbEZyYnA) — Ushank Sir, official Science and Fun Education; 143 minutes (2 h 23 min). This is a longer Class XII NCERT concept session. Publication date: not listed.
 
 The former PW JEE English session is approximately 282 minutes and is not a chapter-level 60–90-minute recap. The 76-minute NCERT Wallah Mind Map Series upload above is the selected PW full-chapter resource.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| General MCQ | 25 | 2 CHSE Mathematics 2025 Set A MCQs +23 Odisha Government CHSE workbook MCQs; zero original fillers. |
+| General MCQ | 25 | 3 Elements of Mathematics Exercise 12(a) Q1 subparts +22 Odisha Government CHSE Workbook MCQs; 0 original fillers. |
+| JEE Main | 20 | 20 third-party paper records selected from the larger archive; lower-ranked excess records removed. |
+| JEE Advanced | 20 | 20 source-recorded questions: 12 third-party paper records and 8 year-labelled JEE Advanced records. |
+

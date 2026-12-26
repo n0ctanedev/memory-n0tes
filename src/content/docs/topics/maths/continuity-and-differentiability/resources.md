@@ -23,26 +23,75 @@ The Board bank stays within continuity, chain rule, CHSE-listed inverse-trigonom
 - Exercise 7(m): Rolle's theorem / Mean Value Theorem material.
 - Inverse cotangent, secant and cosecant variants not listed in the current CHSE chapter description are not represented as CHSE Board core.
 
+## General MCQ — exact source-tier audit
+
+**25 questions exactly · 2 CHSE annual-paper MCQs +23 Odisha Government CHSE Workbook MCQs · 0 original fillers.**
+
+| Source tier | Selected | Exact retained source IDs |
+|---|---:|---|
+| CHSE Odisha Mathematics 2025, Set A, Group A | 2 | Q1(m), continuity at $x=0$; Q1(n), derivative of $\tan^{-1}x$ with respect to $\sin^{-1}x$. |
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 6 | 23 | MCQ Q2, Q4–Q5, Q10, Q13–Q15, Q19–Q21, Q23, Q25–Q37 excluding Q36 and Q38; see the selected IDs below. |
+| Original practice | 0 | Not needed. |
+
+**Exact Government workbook selection:** Q2, Q4, Q5, Q10, Q13, Q14, Q15, Q19, Q20, Q21, Q23, Q25, Q26, Q27, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35 and Q37.
+
+**Source exclusions**
+- Q1 refers to continuity at the wrong point; Q3's printed answer key conflicts with the limit; Q8 is ambiguous in the printed expression; Q9's printed key is wrong.
+- Q11's printed derivative options do not contain the correct derivative; Q12 uses degree notation rather than the syllabus's radian convention; Q16's keyed answer is incorrect; Q17 lacks the interval needed to resolve the inverse-trigonometric branch.
+- Q18 duplicates Q10; Q22 omits the arbitrary constant in the general solution; Q24's keyed derivative is incorrect.
+- Q6 and Q7 are near-identical removable-continuity variants of Q5; only the stronger double-root item Q5 is retained. Q36 is a low-value direct continuity fact; Q38 is a shifted copy of the absolute-value differentiability item Q37.
+
+Sources:
+- [CHSE Odisha Mathematics 2025 · Set A paper scan](https://docs.aglasem.com/view/db79f3da-2429-11f1-ae55-0a5e36bc6706) — printed page 8, Group A Q1(m) and Q1(n); the scan host is not represented as the Council.
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 6, printed pages 98–100, MCQ Group A and printed answer key.
+
 ## JEE Main 2027 — question provenance
 
-The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. Four paper records in the bank are transcribed in a third-party source that explicitly states the question text comes from the official NTA paper and its answer from the final answer key. They are deliberately labelled **Third-party paper record**, because this authoring pass did not independently compare each transcription against the original NTA PDF. The remaining 16 questions are independently authored and labelled original practice.
+The 2027 syllabus includes Unit 7, Limits, Continuity and Differentiability. The published bank contains **20 third-party paper records exactly**: four retained from LumiPrep's dated shift-wise question index and 16 selected from PYQBox's 148-record chapterwise archive (2010–2026). The original NTA question booklets were not independently compared against every transcript in this authoring pass; no item is promoted to the official-paper-verified tier. The student-facing page preserves the examination year/session/date metadata supplied by each archive, links each selected record, and gives an independently checked worked answer. No publisher-practice or original-practice filler remains.
 
 | Source tier | Count |
 |---|---:|
 | Official-paper-verified PYQ | 0 |
-| Third-party paper record | 4 |
+| Third-party paper record | 18 | Four LumiPrep and 16 PYQBox records; original papers not independently matched in this pass. |
 | Published sample / publisher | 0 |
-| Original practice — not PYQ | 16 |
+| Original practice — not PYQ | 0 |
 
-- [2025 · 7 April · Shift 1 · Maths Q25](https://www.lumineet.com/past-papers/jee-main/2025/apr-07-shift-1/q25) — greatest-integer discontinuity count; final-key answer 8.
-- [2024 · 27 January · Shift 1 · Maths Q23](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q23) — functional inequality determines $f'$, numerical answer 2890.
-- [2024 · 27 January · Shift 1 · Maths Q25](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q25) — self-referential polynomial derivative values, answer 202.
-- [2024 · 31 January · Shift 2 · Maths Q9](https://www.lumineet.com/past-papers/jee-main/2024/jan-31-shift-2/q9) — squeeze argument for a monotone function, answer option 4 (0).
+**Selected source records**
+
+- LumiPrep: [JEE Main 2025 · 7 April · Shift 1](https://www.lumineet.com/past-papers/jee-main/2025/apr-07-shift-1/q25); [2024 · 27 January · Shift 1](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q23) and [Q25](https://www.lumineet.com/past-papers/jee-main/2024/jan-27-shift-1/q25); [2024 · 31 January · Shift 2](https://www.lumineet.com/past-papers/jee-main/2024/jan-31-shift-2/q9).
+- PYQBox: [2026 · 23 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/if-f-x-a-x-x-2-2-x-x-x-x-0-b-x-0-is-continuous-at-x-0-288de648/); [2026 · 24 January · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-r-be-such-that-the-function-f-x-2-x-2-2-2-x-x-1-3-3124271e/); [2026 · 8 April · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/for-the-function-f-x-e-x-x-x-r-consider-the-following-385430f9/); [2026 · 4 April · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-e-x-1-x-0-x-2-5x-6-x-0-and-g-x-f-x-f-x-if-the-727f3119/); [2026 · 2 April · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/the-number-of-points-in-the-interval-2-4-at-which-the-8ad29b46/); [2026 · 4 April · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/the-number-of-points-at-which-the-function-f-x-6x-2-3x-8bf40c97/); [2026 · 8 April · Shift 2 (second selected record)](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-1-3-x-2-b-1-x-2x-2-x-2-if-f-is-continuous-at-x-ad25e228/); [2026 · 22 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-denote-the-greatest-integer-function-and-let-f-x-2-c2fae3ca/); [2026 · 24 January · Shift 1 (second selected record)](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/if-the-function-f-x-e-x-e-x-x-1-e-x-x-x-x-x-is-f52ffcd9/); [2025 · 3 April · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-1-ax-1-x-x-0-1-b-x-0-x-4-1-2-2-x-c-1-3-2-be-0cea14bb/); [2025 · 29 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-the-function-f-x-x-2-1-x-2-a-x-2-x-be-not-130d0063/); [2025 · 22 January · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-be-a-real-differentiable-function-such-that-f-528db596/); [2025 · 28 January · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-3-x-x-0-1-x-x-x-2-x-0-x-2-5-x-2-where-denotes-543e0a17/); [2025 · 4 April · Shift 1](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-m-and-n-be-the-number-of-points-at-which-the-ba5f9b78/); [2024 · 1 February · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/let-f-x-2x-2-5-x-3-x-r-if-m-and-n-denote-the-number-of-1840f4a8/); [2024 · 31 January · Shift 2](https://pyqbox.com/jee/main/maths/continuity-and-differentiability/consider-the-function-f-0-r-defined-by-f-x-e-log-e-x-2bc13777/).
+
 - [NTA JEE Main 2027 syllabus](https://jeemain.nta.nic.in/document/syllabus-2027/) — current scope reference.
 
-## JEE Advanced
+## JEE Advanced 2026 — question provenance
 
-The bank contains 20 independently authored higher-difficulty questions and is labelled **Original practice — not PYQs**. Check the [official JEE Advanced syllabus page](https://jeeadv.ac.in/syllabus.html) and [paper archive](https://jeeadv.ac.in/archive.html) when adding sourced questions. At the audit date, the 2027 syllabus page was not yet published as a final syllabus.
+The page contains **20 selected source-backed questions exactly**: **2 official-paper-verified PYQs** (JEE Advanced 2026 Paper 1 Q7 and Q10, matched to the original official English paper and solved independently) and **18 third-party paper records** selected from the [PYQBox Continuity and Differentiability archive](https://pyqbox.com/jee/advanced/maths/continuity-and-differentiability/), which indexes 35 chapterwise records. The remaining 18 source transcriptions have not been independently matched against their original paper booklets and remain in the third-party tier. Answers are independently checked and full worked reasoning is included with each selected question.
+
+| Source tier | Count |
+|---|---:|
+| Official-paper-verified PYQ | 2 | JEE Advanced 2026 Paper 1 Q7 and Q10; original official PDF inspected. |
+| Third-party paper record | 20 |
+| Published sample / publisher practice | 0 |
+| Original practice — not PYQ | 0 |
+
+**Selected records**
+
+- JEE Advanced 2026: **Paper 1 Q7 and Q10** (official English paper inspected; answer independently derived); Paper 2 Q3 (third-party archive record).
+- JEE Advanced 2025: Paper 1 Q4; Paper 2 Q5.
+- JEE Advanced 2024: Paper 2 Q7. The 2024 Paper 1 Q6 matching-type record is not included because the installed Starlight Quiz component has no faithful matching response type.
+- JEE Advanced 2023: Paper 2 Q8.
+- JEE Advanced 2022: Paper 1 Q9; Paper 2 Q10 and Q11.
+- JEE Advanced 2021: Paper 1 Q12; Paper 2 Q13.
+- JEE Advanced 2020: Paper 1 Q14 and Q15; Paper 2 Q16, Q17 and Q18.
+- JEE Advanced 2016: Paper 2 Q22.
+- **IIT-JEE 2011** (pre-2013 examination name): Paper 2 Q29.
+- JEE Advanced 2018: Paper 1 Q21.
+
+The archive contains additional candidates not selected after the exact quota was reached. Matching-type questions are excluded rather than converted to multiple choice or fill-in; lower-ranked candidates are not presented as part of the student-facing bank. The source list also includes an older 2019 Paper 2 item whose extracted denominator notation could not be reconciled confidently during this audit; it is excluded rather than silently corrected.
+
+**Visual/source audit:** no selected item depends on a diagram. Each Quiz stem preserves its source question's single-correct, multiple-correct or exact-numerical response mode. The 2011 record is named IIT-JEE, not JEE Advanced, because the modern JEE Advanced examination name began in 2013.
+
+**Syllabus boundary:** the latest complete official reference for this pass is the [JEE Advanced 2026 Information Brochure, Annexure-I: Mathematics](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Its Differential Calculus scope includes limits, continuity, differentiability, L'Hospital's rule, composite continuity, intermediate-value property, derivatives, monotonicity, second derivatives, extrema, Rolle's theorem and Lagrange's mean value theorem. The [official 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) had not yet published a final syllabus at the audit date. Recheck against the 2027 syllabus once available.
 
 ## Revision-video audit
 

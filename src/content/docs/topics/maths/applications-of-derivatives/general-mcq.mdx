@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives — General MCQ"
-description: "Twenty-five progressively difficult MCQs covering rates of change, monotonicity, extrema and optimisation."
+description: "25 source-led MCQs from the CHSE paper, NCERT Exemplar and Odisha Government workbooks, with independently checked answers."
 sidebar:
   label: "General MCQ"
   order: 2
@@ -10,289 +10,341 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Applications of Derivatives — General MCQ
 
-Questions progress from direct understanding to multi-step applications. Each item has one keyed answer and an explanation.
+**25 distinct questions exactly · 1 CHSE annual-paper MCQ +15 NCERT Exemplar MCQs +6 Odisha Government CHSE-workbook MCQs +3 Odisha Government CBSE-workbook MCQs · 0 original fillers**
 
-## A · Rates of change
+The source tiers are selected in order and stop at 25. The CHSE 2025 Set A scan contributes one verified paper item. Fifteen syllabus-eligible NCERT Exemplar MCQs follow; the decreasing-cosine candidate is not selected because the CHSE workbook already tests that skill. Six further questions come from the Government of Odisha CHSE workbook and three from its CBSE-pattern workbook. No independently authored questions are added.
 
-<Quiz id="math-aod-gen-q01" autoNumber={true} autoSubmit={true}>
-If $A$ is the area of a circle of radius $r$, which relation gives the rate of change of area with time?
+## A · CHSE Mathematics 2025 · Set A paper scan
 
-- [ ] $\dfrac{dA}{dt}=\pi\dfrac{dr}{dt}$
-- [x] $\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}$
-- [ ] $\dfrac{dA}{dt}=2\pi\dfrac{dr}{dt}$
-- [ ] $\dfrac{dA}{dt}=\pi r^2\dfrac{dr}{dt}$
+<Quiz id="aod-chse-2025-q1o" autoNumber={true} autoSubmit={true}>
+**CHSE Mathematics 2025 · Set A · Group A · Q1(o) · scanned Board paper**
 
-Since $A=\pi r^2$, the chain rule gives $dA/dt=2\pi r(dr/dt)$.
+In which interval is the function $y=\ln x$, $x\in\mathbb R^+$, increasing?
+
+- [x] (i) $(0,\infty)$
+- [ ] (ii) $(-\infty,\infty)$
+- [ ] (iii) $(-\infty,0)$
+- [ ] (iv) $(-1,\infty)$
+
+**Explanation:** The domain of $\ln x$ is $(0,\infty)$ and $f'(x)=1/x>0$ throughout that domain. Hence it is strictly increasing on $(0,\infty)$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q02" autoNumber={true} autoSubmit={true}>
-The radius of a circle is increasing at $2\ \mathrm{cm\,s^{-1}}$. Find $dA/dt$ when $r=3\ \mathrm{cm}$.
+## B · NCERT Exemplar Class XII Mathematics · Chapter 6
 
-- [ ] $3\pi\ \mathrm{cm^2\,s^{-1}}$
-- [ ] $6\pi\ \mathrm{cm^2\,s^{-1}}$
-- [x] $12\pi\ \mathrm{cm^2\,s^{-1}}$
-- [ ] $18\pi\ \mathrm{cm^2\,s^{-1}}$
+<Quiz id="aod-exemplar-q35" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q35**
 
-$\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}=2\pi(3)(2)=12\pi\ \mathrm{cm^2\,s^{-1}}$.
+The sides of an equilateral triangle are increasing at $2\,\mathrm{cm/s}$. The rate at which its area increases when the side is $10\,\mathrm{cm}$ is:
+
+- [ ] (a) $10\,\mathrm{cm^2/s}$
+- [ ] (b) $\sqrt3\,\mathrm{cm^2/s}$
+- [x] (c) $10\sqrt3\,\mathrm{cm^2/s}$
+- [ ] (d) $\frac{10}{3}\,\mathrm{cm^2/s}$
+
+**Explanation:** If the side is $s$, then $A=\frac{\sqrt3}{4}s^2$. Thus $\frac{dA}{dt}=\frac{\sqrt3}{2}s\frac{ds}{dt}$. Substituting $s=10$ and $\frac{ds}{dt}=2$ gives $10\sqrt3\,\mathrm{cm^2/s}$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q03" autoNumber={true} autoSubmit={true}>
-The volume of a sphere is $V=\dfrac{4}{3}\pi r^3$. Which expression gives its rate of change with time?
+<Quiz id="aod-exemplar-q36" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q36**
 
-- [ ] $4\pi r\dfrac{dr}{dt}$
-- [x] $4\pi r^2\dfrac{dr}{dt}$
-- [ ] $3\pi r^2\dfrac{dr}{dt}$
-- [ ] $\dfrac{4}{3}\pi r^2\dfrac{dr}{dt}$
+A $5\,\mathrm m$ ladder leans against a vertical wall. Its top slides down at $10\,\mathrm{cm/s}$. When the lower end is $2\,\mathrm m$ from the wall, the rate at which the angle between the floor and ladder is decreasing is:
 
-Differentiating with respect to time gives $dV/dt=4\pi r^2(dr/dt)$.
+- [ ] (a) $\frac1{10}\,\mathrm{rad/s}$
+- [x] (b) $\frac1{20}\,\mathrm{rad/s}$
+- [ ] (c) $20\,\mathrm{rad/s}$
+- [ ] (d) $10\,\mathrm{rad/s}$
+
+**Explanation:** Let $\theta$ be the angle with the floor and $y$ the height of the ladder top. Since $\sin\theta=y/5$, differentiating gives $\cos\theta\,\frac{d\theta}{dt}=\frac15\frac{dy}{dt}$. Here $\frac{dy}{dt}=-0.1\,\mathrm{m/s}$ and $\cos\theta=2/5$, so $\frac{d\theta}{dt}=-1/20\,\mathrm{rad/s}$. The angle decreases at $1/20\,\mathrm{rad/s}$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q04" autoNumber={true} autoSubmit={true}>
-If $x$ and $y$ depend on time and satisfy $x^2+y^2=25$, which equation follows by differentiating with respect to time?
+<Quiz id="aod-exemplar-q46" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q46**
 
-- [ ] $2x+2y=0$
-- [ ] $x\dfrac{dx}{dt}+y=0$
-- [x] $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$
-- [ ] $\dfrac{dx}{dt}+\dfrac{dy}{dt}=25$
+The interval on which $f(x)=2x^3+9x^2+12x-1$ is decreasing is:
 
-Differentiation gives $2x(dx/dt)+2y(dy/dt)=0$; divide by $2$.
+- [ ] (a) $[-1,\infty)$
+- [x] (b) $[-2,-1]$
+- [ ] (c) $(-\infty,-2]$
+- [ ] (d) $[-1,1]$
+
+**Explanation:** $f'(x)=6x^2+18x+12=6(x+2)(x+1)$. The derivative is negative between $-2$ and $-1$, and zero at the endpoints. Thus the function decreases on $[-2,-1]$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q05" autoNumber={true} autoSubmit={true}>
-The side of a cube is increasing at $0.1\ \mathrm{cm\,s^{-1}}$. What is the rate of increase of its volume when the side is $3\ \mathrm{cm}$?
+<Quiz id="aod-exemplar-q47" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q47**
 
-- [ ] $0.9\ \mathrm{cm^3\,s^{-1}}$
-- [x] $2.7\ \mathrm{cm^3\,s^{-1}}$
-- [ ] $3.0\ \mathrm{cm^3\,s^{-1}}$
-- [ ] $9.0\ \mathrm{cm^3\,s^{-1}}$
+Let $f:\mathbb R\to\mathbb R$ be defined by $f(x)=2x+\cos x$. Then $f$:
 
-For $V=a^3$, $dV/dt=3a^2(da/dt)=3(3)^2(0.1)=2.7\ \mathrm{cm^3\,s^{-1}}$.
+- [ ] (a) has a minimum at $x=\pi$
+- [ ] (b) has a maximum at $x=0$
+- [ ] (c) is a decreasing function
+- [x] (d) is an increasing function
+
+**Explanation:** $f'(x)=2-\sin x\ge1>0$ for every real $x$. Therefore $f$ is strictly increasing on $\mathbb R$.
 </Quiz>
 
-## B · Increasing and decreasing functions
+<Quiz id="aod-exemplar-q48" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q48**
 
-<Quiz id="math-aod-gen-q06" autoNumber={true} autoSubmit={true}>
-If $f'(x)>0$ at every point of an interval, then $f$ is:
+The function $y=x(x-3)^2$ decreases for:
 
-- [ ] Decreasing on that interval
-- [ ] Constant on that interval
-- [x] Strictly increasing on that interval
-- [ ] Necessarily discontinuous
+- [x] (a) $1<x<3$
+- [ ] (b) $x<0$
+- [ ] (c) $x>0$
+- [ ] (d) $0<x<\frac32$
 
-A positive derivative throughout an interval implies strict increase on that interval.
+**Explanation:** $y'=3(x-3)(x-1)$. Its sign is negative exactly when $1<x<3$, so the function decreases on that interval.
 </Quiz>
 
-<Quiz id="math-aod-gen-q07" autoNumber={true} autoSubmit={true}>
-Which statement correctly describes $f(x)=2x^3+3x-7$ on $\mathbb R$?
+<Quiz id="aod-exemplar-q49" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q49**
 
-- [ ] It is decreasing everywhere.
-- [x] It is strictly increasing everywhere.
-- [ ] It has exactly one local maximum.
-- [ ] It has exactly one local minimum.
+The function $f(x)=4\sin^3x-6\sin^2x+12\sin x+100$ is strictly:
 
-$f'(x)=6x^2+3>0$ for every real $x$, so $f$ is strictly increasing.
+- [ ] (a) increasing in $(\pi,3\pi/2)$
+- [x] (b) decreasing in $(\pi/2,\pi)$
+- [ ] (c) decreasing in $[-\pi/2,\pi/2]$
+- [ ] (d) decreasing in $[0,\pi/2]$
+
+**Explanation:** $f'(x)=12\cos x(\sin^2x-\sin x+1)$. The bracket is always positive because $\sin^2x-\sin x+1=(\sin x-\frac12)^2+\frac34>0$. Hence $f'(x)<0$ whenever $\cos x<0$, including $(\pi/2,\pi)$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q08" autoNumber={true} autoSubmit={true}>
-For $f(x)=x^3-3x$, at which stationary point does the function change from increasing to decreasing?
+<Quiz id="aod-exemplar-q51" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q51**
 
-- [ ] $x=1$ is a local maximum
-- [ ] $x=-1$ is a local minimum
-- [x] $x=-1$ is a local maximum
-- [ ] Neither stationary point is a local extremum
+For $f(x)=\tan x-x$, the correct statement is:
 
-$f'(x)=3x^2-3=3(x-1)(x+1)$ is negative exactly between $-1$ and $1$.
+- [x] (a) it is increasing on each connected interval of its domain
+- [ ] (b) it is decreasing on each connected interval of its domain
+- [ ] (c) it never increases
+- [ ] (d) it sometimes increases and sometimes decreases on a connected interval of its domain
+
+**Explanation:** The domain excludes $x=\frac{\pi}{2}+n\pi$. On every connected interval in that domain, $f'(x)=\sec^2x-1=\tan^2x\ge0$ and is not identically zero. Thus the function is strictly increasing on each such interval. The source's shorthand “always increases” must not be read as asserting continuity across its vertical asymptotes.
 </Quiz>
 
-<Quiz id="math-aod-gen-q09" autoNumber={true} autoSubmit={true}>
-The function $f(x)=\ln x$ is increasing on:
+<Quiz id="aod-exemplar-q52" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q52**
 
-- [ ] $\mathbb R$
-- [ ] $(-\infty,0)$
-- [x] $(0,\infty)$
-- [ ] $[0,\infty)$
+If $x$ is real, the minimum value of $x^2-8x+17$ is:
 
-Its domain is $(0,\infty)$ and $f'(x)=1/x>0$ there.
+- [ ] (a) $-1$
+- [ ] (b) $0$
+- [x] (c) $1$
+- [ ] (d) $2$
+
+**Explanation:** $x^2-8x+17=(x-4)^2+1$. Since the square is non-negative, the minimum value is $1$ at $x=4$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q10" autoNumber={true} autoSubmit={true}>
-For $f(x)=\dfrac{x}{1+x^2}$, on which interval is $f'(x)$ positive?
+<Quiz id="aod-exemplar-q53" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q53**
 
-- [ ] $(-\infty,-1)\cup(1,\infty)$
-- [x] $(-1,1)$
-- [ ] $\mathbb R$
-- [ ] $(0,\infty)$
+The smallest value of $x^3-18x^2+96x$ on $[0,9]$ is:
 
-$f'(x)=\dfrac{1-x^2}{(1+x^2)^2}$. The denominator is positive for every real $x$, so the derivative is positive exactly when $1-x^2>0$, i.e. $-1<x<1$.
+- [ ] (a) $126$
+- [x] (b) $0$
+- [ ] (c) $135$
+- [ ] (d) $160$
+
+**Explanation:** The derivative is $3(x-4)(x-8)$, so the candidates are $x=0,4,8,9$. The corresponding values are $0,160,128,135$. The minimum is $0$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q11" autoNumber={true} autoSubmit={true}>
-For $f(x)=x+\dfrac1x$, $x>0$, the function is decreasing on:
+<Quiz id="aod-exemplar-q54" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q54**
 
-- [x] $(0,1)$
-- [ ] $(1,\infty)$
-- [ ] $(0,\infty)$
-- [ ] No interval
+The function $f(x)=2x^3-3x^2-12x+4$ has:
 
-$f'(x)=1-1/x^2=(x^2-1)/x^2$. It is negative on $(0,1)$ and positive on $(1,\infty)$.
+- [ ] (a) two points of local maximum
+- [ ] (b) two points of local minimum
+- [x] (c) one local maximum and one local minimum
+- [ ] (d) no local maximum or minimum
+
+**Explanation:** $f'(x)=6(x+1)(x-2)$, so the stationary points are $x=-1$ and $x=2$. Since $f''(x)=12x-6$, it is negative at $-1$ (local maximum) and positive at $2$ (local minimum).
 </Quiz>
 
-<Quiz id="math-aod-gen-q12" autoNumber={true} autoSubmit={true}>
-For $f(x)=x^3+ax^2+3x$ to be increasing for every real $x$, the allowable values of $a$ are:
+<Quiz id="aod-exemplar-q55" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q55**
 
-- [ ] $a>3$
-- [ ] $a<-3$
-- [x] $-3\le a\le3$
-- [ ] Every real value
+The maximum value of $\sin x\cos x$ is:
 
-$f'(x)=3x^2+2ax+3$ must be non-negative for all real $x$. Its discriminant must satisfy $4a^2-36\le0$, giving $-3\le a\le3$.
+- [ ] (a) $\frac14$
+- [x] (b) $\frac12$
+- [ ] (c) $\sqrt2$
+- [ ] (d) $2\sqrt2$
+
+**Explanation:** $\sin x\cos x=\frac12\sin2x$. Since the maximum value of $\sin2x$ is $1$, the required maximum is $\frac12$.
 </Quiz>
 
-## C · Maxima and minima
+<Quiz id="aod-exemplar-q56" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q56**
 
-<Quiz id="math-aod-gen-q13" autoNumber={true} autoSubmit={true}>
-Which value of $x$ is a stationary point of $f(x)=x^2-4x+7$?
+At $x=\frac{5\pi}{6}$, the function $f(x)=2\sin3x+3\cos3x$ is:
 
-- [ ] $x=1$
-- [x] $x=2$
-- [ ] $x=3$
-- [ ] $x=4$
+- [ ] (a) at a maximum
+- [ ] (b) at a minimum
+- [ ] (c) zero
+- [x] (d) neither at a maximum nor at a minimum
 
-$f'(x)=2x-4=0$ gives $x=2$.
+**Explanation:** $f'(x)=6\cos3x-9\sin3x$. At $x=5\pi/6$, this is $6\cos(5\pi/2)-9\sin(5\pi/2)=-9\ne0$. Therefore the point is not stationary and cannot be a local maximum or minimum. The printed Exemplar solution's “maximum” label is incorrect.
 </Quiz>
 
-<Quiz id="math-aod-gen-q14" autoNumber={true} autoSubmit={true}>
-The minimum value of $f(x)=x^2-6x+11$ is:
+<Quiz id="aod-exemplar-q57" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q57 · JEE-only extension**
 
-- [ ] $1$
-- [x] $2$
-- [ ] $3$
-- [ ] $5$
+The maximum slope of the curve $y=-x^3+3x^2+9x-27$ is:
 
-Completing the square gives $f(x)=(x-3)^2+2$, so the minimum is $2$ at $x=3$.
+- [ ] (a) $0$
+- [x] (b) $12$
+- [ ] (c) $16$
+- [ ] (d) $32$
+
+**Explanation:** The slope is $m=y'=-3x^2+6x+9$. Its maximum occurs at the vertex $x=1$, giving $m_{\max}=-3+6+9=12$. This is retained as a clearly labelled Exemplar extension rather than a CHSE-core syllabus claim.
 </Quiz>
 
-<Quiz id="math-aod-gen-q15" autoNumber={true} autoSubmit={true}>
-If $f'(c)=0$ and $f''(c)<0$, then the second derivative test gives a:
+<Quiz id="aod-exemplar-q58" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q58**
 
-- [x] Local maximum at $x=c$
-- [ ] Local minimum at $x=c$
-- [ ] Point of inflection necessarily
-- [ ] Discontinuity at $x=c$
+The function $f(x)=x^x$ has a stationary point at:
 
-At a stationary point, a negative second derivative indicates a local maximum.
+- [ ] (a) $x=e$
+- [x] (b) $x=\frac1e$
+- [ ] (c) $x=1$
+- [ ] (d) $x=\sqrt e$
+
+**Explanation:** For $x>0$, logarithmic differentiation gives $f'(x)=x^x(1+\ln x)$. Setting $f'(x)=0$ yields $\ln x=-1$, so $x=1/e$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q16" autoNumber={true} autoSubmit={true}>
-The stationary points of $f(x)=x^3-6x^2+9x+1$ are:
+<Quiz id="aod-exemplar-q59" autoNumber={true} autoSubmit={true}>
+**NCERT Exemplar · Chapter 6 · Objective Q59**
 
-- [ ] $x=0,3$
-- [x] $x=1,3$
-- [ ] $x=-1,3$
-- [ ] $x=1,6$
+For $x>0$, the maximum value of $\left(\frac1x\right)^x$ is:
 
-$f'(x)=3x^2-12x+9=3(x-1)(x-3)$, so the stationary points occur at $1$ and $3$.
+- [ ] (a) $e$
+- [ ] (b) $e^e$
+- [x] (c) $e^{1/e}$
+- [ ] (d) $\left(\frac1e\right)^{1/e}$
+
+**Explanation:** Let $f(x)=(1/x)^x$. Then $\ln f(x)=-x\ln x$, so $f'(x)=-f(x)(1+\ln x)$. The stationary point is $x=1/e$; the derivative changes from positive to negative there. Thus $f_{\max}=e^{1/e}$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q17" autoNumber={true} autoSubmit={true}>
-The function $f(x)=x^3$ has at $x=0$:
+## C · Odisha Government CHSE Workbook-cum-Question Bank (2022) · Chapter 7
 
-- [ ] A local maximum
-- [ ] A local minimum
-- [x] A stationary point that is not a local extremum
-- [ ] A discontinuity
+<Quiz id="aod-chse-workbook-q11" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 7 · Group A · Q11**
 
-$f'(0)=0$, but $x^3<0$ for $x<0$ and $x^3>0$ for $x>0$. The function passes through the stationary point while increasing.
+The function $f(x)=\cos x$ is decreasing on:
+
+- [ ] (a) $(\pi,3\pi/2)$
+- [x] (b) $(0,\pi/2)$
+- [ ] (c) $(3\pi/2,2\pi)$
+- [ ] (d) $(\pi/2,3\pi/2)$
+
+**Explanation:** $f'(x)=-\sin x<0$ throughout $(0,\pi/2)$, so the function is decreasing on the selected interval.
 </Quiz>
 
-<Quiz id="math-aod-gen-q18" autoNumber={true} autoSubmit={true}>
-The absolute maximum of $f(x)=x^3-3x$ on $[-2,2]$ is:
+<Quiz id="aod-chse-workbook-q12" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 7 · Group A · Q12**
 
-- [ ] $-2$
-- [ ] $0$
-- [ ] $1$
-- [x] $2$
+If $f'(x)=x(x-1)$, then $f$ is increasing for:
 
-Check endpoints and critical points: $f(-2)=-2$, $f(-1)=2$, $f(1)=-2$, $f(2)=2$. The absolute maximum is $2$.
+- [ ] (a) $0\le x<1$
+- [ ] (b) $0<x\le1$
+- [ ] (c) $0<x<1$
+- [x] (d) $x<0$ or $x>1$
+
+**Explanation:** A function increases where its derivative is positive. The product $x(x-1)$ is positive for $x<0$ and for $x>1$.
 </Quiz>
 
-## D · Optimisation
+<Quiz id="aod-chse-workbook-q14" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 7 · Group A · Q14**
 
-<Quiz id="math-aod-gen-q19" autoNumber={true} autoSubmit={true}>
-Two positive numbers have sum $20$. Which pair gives their greatest product?
+In which interval is the function $f(x)=\sin^2x-x$ increasing?
 
-- [ ] $8,12$
-- [ ] $9,11$
-- [x] $10,10$
-- [ ] $5,15$
+- [ ] (a) $0<x<1$
+- [ ] (b) $-1<x<0$
+- [x] (c) $\varnothing$
+- [ ] (d) None of these
 
-For $P=x(20-x)$, $P'=20-2x=0$ at $x=10$ and $P''=-2<0$. The product is greatest when the numbers are equal.
+**Explanation:** $f'(x)=2\sin x\cos x-1=\sin2x-1\le0$ for every real $x$. The derivative is never positive, so there is no interval on which the function is increasing. The workbook's answer key gives option (c).
 </Quiz>
 
-<Quiz id="math-aod-gen-q20" autoNumber={true} autoSubmit={true}>
-A rectangle has perimeter $20\ \mathrm{cm}$. Its maximum possible area is:
+<Quiz id="aod-chse-workbook-q17" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 7 · Group A · Q17**
 
-- [ ] $20\ \mathrm{cm^2}$
-- [ ] $24\ \mathrm{cm^2}$
-- [x] $25\ \mathrm{cm^2}$
-- [ ] $30\ \mathrm{cm^2}$
+For $f(x)=a\sin x+\frac13\sin3x$ to have an extremum at $x=\frac{\pi}{3}$, the value of $a$ is:
 
-Let the sides be $x$ and $10-x$. Then $A=10x-x^2$, whose maximum occurs at $x=5$, giving area $25\ \mathrm{cm^2}$.
+- [ ] (a) $-1$
+- [ ] (b) $0$
+- [ ] (c) $1$
+- [x] (d) $2$
+
+**Explanation:** $f'(x)=a\cos x+\cos3x$. At $x=\pi/3$, $f'(\pi/3)=a/2-1=0$, giving $a=2$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q21" autoNumber={true} autoSubmit={true}>
-Squares of side $x$ are cut from each corner of a $20\ \mathrm{cm}$ square sheet to form an open box. Which value of $x$ gives maximum volume?
+<Quiz id="aod-chse-workbook-q19" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 7 · Group A · Q19**
 
-- [ ] $2\ \mathrm{cm}$
-- [x] $\dfrac{10}{3}\ \mathrm{cm}$
-- [ ] $5\ \mathrm{cm}$
-- [ ] $10\ \mathrm{cm}$
+The height of the cylinder of maximum volume that can be inscribed in a sphere of radius $a$ is:
 
-$V=x(20-2x)^2$. Differentiating gives $V'=4(10-x)(10-3x)$. The interior critical point $x=10/3$ is the maximum; at $x=10$ the volume is zero.
+- [ ] (a) $\frac{3\pi}{4}$
+- [ ] (b) $\frac{5a}{4}$
+- [ ] (c) $\frac{a}{\sqrt2}$
+- [x] (d) $\frac{2a}{\sqrt3}$
+
+**Explanation:** If the cylinder height is $h$, its radius satisfies $r^2=a^2-h^2/4$. Thus $V=\pi h(a^2-h^2/4)$. Differentiating gives $V'=\pi(a^2-3h^2/4)=0$, hence $h=2a/\sqrt3$ for the interior maximum.
 </Quiz>
 
-<Quiz id="math-aod-gen-q22" autoNumber={true} autoSubmit={true}>
-The profit function is $P(x)=-2x^2+80x-300$. The production level giving maximum profit is:
+<Quiz id="aod-chse-workbook-q20" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CHSE Workbook 2022 · Chapter 7 · Group A · Q20**
 
-- [ ] $10$
-- [ ] $15$
-- [x] $20$
-- [ ] $40$
+The maximum value of $f(x)=\sin x(1+\cos x)$ is:
 
-$P'(x)=-4x+80=0$ gives $x=20$, and $P''(x)=-4<0$ confirms a maximum.
+- [x] (a) $\frac{3\sqrt3}{4}$
+- [ ] (b) $3$
+- [ ] (c) $4$
+- [ ] (d) $3,\sqrt3$
+
+**Explanation:** $f'(x)=\cos x+\cos2x$. Setting it to zero gives $2\cos^2x+\cos x-1=0$, so $\cos x=\frac12$ or $-1$. The maximum occurs at $\sin x=\frac{\sqrt3}{2}$, $\cos x=\frac12$, giving $f_{\max}=\frac{3\sqrt3}{4}$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q23" autoNumber={true} autoSubmit={true}>
-A right triangle has perpendicular sides on the coordinate axes and its opposite vertex lies on $x+2y=12$ in the first quadrant. Its maximum possible area is:
+## D · Odisha Government CBSE-pattern Workbook-cum-Question Bank (2022) · Chapter 2
 
-- [ ] $6$ square units
-- [ ] $8$ square units
-- [x] $9$ square units
-- [ ] $12$ square units
+<Quiz id="aod-cbse-workbook-q03" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CBSE Workbook 2022 · Chapter 2 · MCQ Q3**
 
-The intercepts are $a$ and $b$ with $a+2b=12$. Thus $A=ab/2=a(12-a)/4$. The maximum occurs at $a=6$, $b=3$, giving $A=9$.
+For $f(x)=x^{1/x}$, $x>0$, the interval on which $f$ is decreasing is:
+
+- [ ] (a) $(-\infty,e)$
+- [x] (b) $(e,\infty)$
+- [ ] (c) $(-e,e)$
+- [ ] (d) None of these
+
+**Explanation:** $\ln f(x)=\frac{\ln x}{x}$, hence $\frac{f'(x)}{f(x)}=\frac{1-\ln x}{x^2}$. Since $f(x)>0$, the derivative is negative exactly when $x>e$.
 </Quiz>
 
-<Quiz id="math-aod-gen-q24" autoNumber={true} autoSubmit={true}>
-The total cost is $C(x)=x^3-6x^2+20x+50$. The marginal cost at $x=4$ is:
+<Quiz id="aod-cbse-workbook-q04" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CBSE Workbook 2022 · Chapter 2 · MCQ Q4**
 
-- [ ] $12$
-- [ ] $16$
-- [x] $20$
-- [ ] $24$
+The function $y=\frac{\ln x}{x}$, $x>0$, is increasing on:
 
-Marginal cost is $C'(x)=3x^2-12x+20$. Therefore $C'(4)=48-48+20=20$.
+- [ ] (a) $(-\infty,e)$
+- [ ] (b) $(0,\infty)$
+- [x] (c) $(0,e)$
+- [ ] (d) None of these
+
+**Explanation:** $y'=\frac{1-\ln x}{x^2}$. For $0<x<e$, the numerator and denominator are positive, so the function is increasing.
 </Quiz>
 
-<Quiz id="math-aod-gen-q25" autoNumber={true} autoSubmit={true}>
-A rectangular field is to be fenced on three sides using $40\ \mathrm{m}$ of fencing; the fourth side lies along a straight wall and needs no fence. What is the maximum enclosed area?
+<Quiz id="aod-cbse-workbook-q08" autoNumber={true} autoSubmit={true}>
+**Government of Odisha CBSE Workbook 2022 · Chapter 2 · MCQ Q8**
 
-- [ ] $100\ \mathrm{m^2}$
-- [x] $200\ \mathrm{m^2}$
-- [ ] $300\ \mathrm{m^2}$
-- [ ] $400\ \mathrm{m^2}$
+The rate of change of the area of a circle with respect to its radius is:
 
-Let the two widths be $x$ and the fenced length be $y$. Then $2x+y=40$, so $A=x(40-2x)$. Its derivative is $A'=40-4x$, giving $x=10$ and $y=20$. Since $A''=-4<0$, the maximum area is $200\ \mathrm{m^2}$.
+- [ ] (a) $2\pi$
+- [ ] (b) $2r$
+- [x] (c) $2\pi r$
+- [ ] (d) $\pi r^2$
+
+**Explanation:** Since $A=\pi r^2$, differentiating with respect to $r$ gives $\frac{dA}{dr}=2\pi r$.
 </Quiz>
 
 <QuizResults />

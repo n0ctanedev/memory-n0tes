@@ -18,9 +18,36 @@ sidebar:
 
 The CHSE Board bank uses independently worded, syllabus-mapped questions and does not claim the workbook variants as PYQs or future-paper predictions.
 
-## JEE Main — 23 distinct question entries
+## General MCQ — exact source-tier audit
 
-The Main bank contains **23 distinct paper questions**, all represented by native Quiz blocks, and no publisher-sample or original-practice fillers. Eight entries are explicitly third-party paper records: five January-session entries from 2025–2026, where complete NTA shift PDFs were not publicly released, plus three 2023 records discovered in this follow-up. The other 15 entries have paper locators and answer-key cross-checks.
+**25 questions exactly · 20 Odisha Government CHSE Workbook MCQs +5 NCERT Exemplar MCQs · 0 original fillers.**
+
+| Source tier | Available / selected | Retained source IDs |
+|---|---:|---|
+| Odisha Government CHSE Workbook-cum-Question Bank (2022), Chapter 8, Group A | 30 / **20** | MCQ Q1, Q4–Q6, Q10, Q13–Q16, Q19–Q22, Q24–Q30. |
+| NCERT Exemplar Class XII Mathematics, Chapter 7 | 20 / **5** | Objective Q20, Q22, Q25, Q26 and Q27. |
+| Original practice | 0 | Not needed; the published tiers filled the quota. |
+
+**Government workbook screening**
+- Q2 and Q3 have answer-key/option inconsistencies for the printed integrands.
+- Q7–Q9 and Q11 use differential-form expressions in $dx,dy$ rather than the single-variable CHSE Integrals syllabus; they are not converted into single-variable questions.
+- Q12 and Q17 are not sufficiently legible/consistent in the source extraction to support a faithful item.
+- Q18's printed expression and keyed option do not agree.
+- Q23's formula is garbled in the available source text, so it is not reconstructed.
+- The remaining 20 retained questions are transcribed with their printed options and independently checked solutions.
+
+**Official paper screening**
+- CHSE 2025 Set A Group A Q1(p) was inspected, but the visible integrand and the marked answer choice do not agree mathematically. It is excluded rather than silently repairing the paper or inventing new options.
+- No original-practice filler is used. The bank moves from the Government workbook to NCERT Exemplar only for the five remaining places, then stops at 25.
+
+Sources:
+- [Government of Odisha Class XII Mathematics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf) — Chapter 8, printed pages 130–133; Group A MCQ Q1–Q30 and printed answer key.
+- [Official NCERT Exemplar Problems index](https://www.ncert.nic.in/exemplar-problems.php) — publisher source-series index.
+- [NCERT Exemplar Class XII Mathematics · Chapter 7 — Integrals](https://www.shaalaa.com/textbook-solutions/ncert-exemplar-problems-mathematics-class-12_148) — secondary question locator; retained numbering follows the NCERT Exemplar.
+
+## JEE Main — 20 selected entries (23 candidates audited)
+
+The published Main bank contains **20 distinct paper questions exactly**, all represented by native Quiz blocks. The audit identified 23 candidate stems; the 20 strongest eligible, syllabus-matched and answer-checked records are retained, while three lower-ranked candidates are excluded. The final allocation is 15 verified paper questions and 5 additional sourced paper records. No publisher-sample or original-practice fillers are used.
 
 | Paper identity | Source / verification record |
 |---|---|
@@ -51,9 +78,9 @@ The Main bank contains **23 distinct paper questions**, all represented by nativ
 These three older entries are explicitly third-party paper records. ExamArc supplies paper/session locators and worked records; the full original NTA shift PDFs were not independently inspected for these additions in this follow-up. They are therefore not described as separately official-paper-verified.
 NTA's public archive is [JEE Main Documents](https://jeemain.nta.nic.in/documents/); shift-specific answer-key notices are in the [NTA 2026 public-notices archive](https://jeemain.nta.nic.in/document-category/2026-public-notices/) and [NTA 2024 final-answer-key notice](https://www.nta.ac.in/Download/Notice/Notice_20240424132602.pdf).
 
-## JEE Advanced — 39 distinct question stems
+## JEE Advanced — 20 selected stems (39 candidates audited)
 
-The Advanced page now contains **39 distinct JEE Advanced Integral Calculus stems**, all represented by native Quiz blocks. Shared stems with multiple subparts count once. Choice, numerical and matching response types are preserved; no sample-paper or original-practice fillers are used. The expanded pool is source-first and includes official-paper questions from 2007–2026. No sample-paper or original-practice fillers are needed. The scope deliberately excludes Area Under Curves and unrelated Limits/Continuity questions; cross-topic items are identified where the exam question itself combines an integral technique with another topic.
+The published Advanced bank contains **20 distinct JEE Advanced Integral Calculus stems exactly**, all represented by native Quiz blocks. The research audit identified 39 candidates from official papers across 2007–2026; the 20 strongest eligible, answer-checked and syllabus-matched stems were selected. The remaining 19 candidates are research-only exclusions and do not appear in the bank. No sample-paper or original-practice fillers are used. The scope excludes unrelated Limits/Continuity questions; cross-topic items are identified where the exam problem combines an integral technique with another topic.
 
 | Official paper | Integral Calculus questions included |
 |---|---|
@@ -108,3 +135,12 @@ The question-by-question [Integral Calculus index](https://test.shiwamsclass.com
 **Optional — Extended Chapter One-Shot (120–150 min)**
 
 - No suitable full-chapter session in the 120–150-minute range was verified. [JEE Wallah — Indefinite Integration, Sachin Jakhar Sir](https://www.youtube.com/watch?v=7dVDuyI_8FA) is approximately 6 h 12 min and does not cover the complete definite-integral portion.
+
+## Final exact question-bank selection
+
+| Bank | Exact count | Retained source allocation |
+|---|---:|---|
+| General MCQ | 25 | 20 Odisha Government CHSE Workbook MCQs +5 NCERT Exemplar MCQs; 0 original fillers or converted fill-ins. |
+| JEE Main | 20 | 15 verified PYQs and 5 additional sourced PYQs; the page stops at the exact limit. |
+| JEE Advanced | 20 | 20 verified PYQs; no publisher or original fillers. |
+
