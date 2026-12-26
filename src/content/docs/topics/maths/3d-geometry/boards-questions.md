@@ -270,7 +270,7 @@ The scalar projection is $\dfrac{\overrightarrow{AB}\cdot\overrightarrow{CD}}{|C
 
 ### 8 - Intersection point of two lines
 
-**CHSE Question Bank · Three-dimensional Geometry section, intersecting-joining-lines item; point data retained.**
+**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q9; restated.**
 
 Verify that the line through $(1,2,3)$ and $(2,1,-1)$ meets the line through $(-1,3,1)$ and $(3,1,5)$.
 
@@ -364,7 +364,7 @@ $l^2+m^2+n^2=9/169+16/169+144/169=169/169=1$.
 
 ### 3 - Find the equation of a line from two plane equations
 
-**CHSE Question Bank · Three-dimensional Geometry section, line as intersection of two planes; restated.**
+**CHSE Odisha Mathematics Question Bank · Three-dimensional Geometry, Q8; restated.**
 
 Find the symmetric equation of the line common to $x-y+z+1=0$ and $x-2y+z+1=0$.
 
