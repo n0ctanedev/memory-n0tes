@@ -11,10 +11,10 @@ jobs:
   inspect:
     runs-on: ubuntu-latest
     steps:
-      - name: Install PDF tools
+      - name: Install PDF tools and image processing
         run: |
           sudo apt-get update
-          sudo apt-get install --yes poppler-utils
+          sudo apt-get install --yes poppler-utils python3-pil
       - name: Download prescribed Elements PDF
         run: |
           mkdir -p /tmp/elements
@@ -23,34 +23,29 @@ jobs:
           pdfinfo /tmp/elements/part-2.pdf | tee /tmp/elements/pdfinfo.txt
           sha256sum /tmp/elements/part-2.pdf | tee /tmp/elements/sha256.txt
           pdftotext -layout -enc UTF-8 /tmp/elements/part-2.pdf /tmp/elements/part-2.txt
-      - name: Locate and render Determinants chapter
+          pdftoppm -f 1 -l 12 -png -r 130 /tmp/elements/part-2.pdf /tmp/elements/front
+          pdftoppm -jpeg -jpegopt quality=75 -scale-to 300 /tmp/elements/part-2.pdf /tmp/elements/thumb
+      - name: Build visual page map
         run: |
           python3 - <<'PY'
           from pathlib import Path
-          import re, subprocess
+          from PIL import Image, ImageDraw, ImageFont
           root = Path('/tmp/elements')
-          pages = (root / 'part-2.txt').read_text(errors='replace').split('\f')
-          patterns = [
-              re.compile(r'\bDETERMINANTS\b', re.I),
-              re.compile(r'5\.0\s+INTRODUCTION', re.I),
-              re.compile(r'EXERCISES?\s*5\s*\(?[a-z]?\)?', re.I),
-              re.compile(r'5\.8\s+CONSISTENCY', re.I),
-              re.compile(r'5\.9\s+INVERSE', re.I),
-          ]
-          hits = []
-          for i, page in enumerate(pages, 1):
-              if any(p.search(page) for p in patterns):
-                  hits.append(i)
-          if not hits:
-              raise SystemExit('Could not locate chapter pages from text layer; inspect PDF contents manually.')
-          start, end = max(1, min(hits)-2), min(len(pages), max(hits)+2)
-          (root / 'chapter-page-map.txt').write_text(
-              f'PDF pages: {len(pages)}\nHit pages: {hits}\nRender range: {start}-{end}\n\n' +
-              '\n'.join(f'===== PDF page {i} =====\n{pages[i-1]}' for i in range(start, end+1))
-          )
-          subprocess.run(['pdftoppm','-f',str(start),'-l',str(end),'-png','-r','140',
-                          str(root/'part-2.pdf'),str(root/'determinants-page')], check=True)
-          print(f'Located/rendered PDF pages {start}-{end}')
+          pages = sorted(root.glob('thumb-*.jpg'))
+          font = ImageFont.load_default()
+          for batch_start in range(0, len(pages), 20):
+              batch = pages[batch_start:batch_start+20]
+              sheet = Image.new('RGB', (5*210, 4*300), 'white')
+              draw = ImageDraw.Draw(sheet)
+              for j, path in enumerate(batch):
+                  img = Image.open(path).convert('RGB')
+                  img.thumbnail((200, 270))
+                  x = (j % 5)*210 + 5
+                  y = (j // 5)*300 + 25
+                  sheet.paste(img, (x, y))
+                  draw.text((x, y-18), f'PDF page {batch_start+j+1}', fill='black', font=font)
+              sheet.save(root / f'contact-{batch_start//20+1:02d}.jpg', quality=86)
+          print(f'Created {len(pages)} page thumbnails in {(len(pages)+19)//20} contact sheets.')
           PY
       - name: Upload inspection artifact
         uses: actions/upload-artifact@v4
