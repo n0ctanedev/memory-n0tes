@@ -30,11 +30,11 @@ sidebar:
 
 | Slot | Resource | Verification and decision |
 |---|---|---|
-| Quick Revision | **Left empty** | No eligible short, spoken-Hindi recap from the approved Next Toppers - 12th Science, main PW or Science and Fun channel set was verified for this chapter during this audit. The slot is intentionally empty; it is not filled with an ineligible branch or a long full-chapter lesson. |
+| Quick Revision — embedded | [Maintainer-supplied YouTube video](https://youtu.be/r8e5NTkQaw0?si=1rrfc4pxuKapf0fF) | The maintainer assigned this video to C7. Title, channel, spoken language, educator, publication date and runtime were not independently verified; no metadata is inferred. |
 | Chapter One-Shot — embedded | [Alcohols, Phenols and Ethers — complete chapter one-shot](https://www.youtube.com/watch?v=7yCbbjWrE6A) | Next Toppers - 12th Science · Tapur Ma'am · spoken Hindi · published 28 September 2025. Complete chapter lesson. |
 | Focused recall — supplementary link, not a third tab | [Named-reactions revision](https://www.youtube.com/watch?v=5UsGrHc-TH4) | Next Toppers - 12th Science · Tapur Ma'am · spoken Hindi · published 13 January 2026. Focused named-reaction supplement; not described as a full chapter lesson. |
 
-The overview retains the two required tabs, **Quick Revision** and **Chapter One-Shot**. The Quick Revision tab is intentionally blank. The focused resource is a supplementary link, not a duplicated or relabelled video slot.
+The overview retains the two required tabs, **Quick Revision** and **Chapter One-Shot**. The maintainer-supplied Quick Revision video is placed in C7 only; its unverified metadata is deliberately left unstated. The focused named-reactions resource remains a supplementary link, not a duplicated or relabelled video slot.
 
 ## Question-bank totals and provenance
 
