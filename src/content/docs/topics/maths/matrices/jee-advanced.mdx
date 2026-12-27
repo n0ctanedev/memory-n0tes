@@ -34,9 +34,11 @@ Which one of the following matrices can be obtained by performing elementary row
 **Verified PYQ · JEE Advanced 2026 · Paper 1 · Q8 · Official paper and final key checked**
 
 Let
-$$M=\begin{bmatrix}2&-1\\1&0\end{bmatrix},\quad
+$
+M=\begin{bmatrix}2&-1\\1&0\end{bmatrix},\quad
 M^{26}=\begin{bmatrix}p&q\\r&s\end{bmatrix},\quad
-\sum_{k=1}^{26}M^k=\begin{bmatrix}a&b\\c&d\end{bmatrix}.$$
+\sum_{k=1}^{26}M^k=\begin{bmatrix}a&b\\c&d\end{bmatrix}.
+$
 Select all correct statements.
 
 - [x] There exists an invertible real matrix $N$ such that $MN=N\begin{bmatrix}1&1\\0&1\end{bmatrix}$.
@@ -45,12 +47,18 @@ Select all correct statements.
 - [x] For every positive real $t$, the system $(a+t)x+by=1$, $cx+(d+t)y=-1$ has a unique solution.
 
 **Explanation:** Write $M=I+K$, where
-$$K=\begin{bmatrix}1&-1\\1&-1\end{bmatrix},\qquad K^2=O.$$
+$
+K=\begin{bmatrix}1&-1\\1&-1\end{bmatrix},\qquad K^2=O.
+$
 Thus $M^k=I+kK$, so
-$$M^{26}=\begin{bmatrix}27&-26\\26&-25\end{bmatrix},\qquad
-\sum_{k=1}^{26}M^k=\begin{bmatrix}377&-351\\351&-325\end{bmatrix}.$$
+$
+M^{26}=\begin{bmatrix}27&-26\\26&-25\end{bmatrix},\qquad
+\sum_{k=1}^{26}M^k=\begin{bmatrix}377&-351\\351&-325\end{bmatrix}.
+$
 Therefore $a=377$, not 378, so B is false. The characteristic polynomial of $M$ is $(\lambda-1)^2$, and $M$ is a non-identity Jordan block, hence similar to $\begin{bmatrix}1&1\\0&1\end{bmatrix}$; A is true. Also $\det(M^{26})=1$, so its inverse has integer entries and the integer solution in C is unique. Finally, the determinant of the coefficient matrix in D is
-$$(377+t)(t-325)+351^2=(t+26)^2>0,$$
+$
+(377+t)(t-325)+351^2=(t+26)^2>0,
+$
 for $t>0$. D is true. The correct set is A, C and D.
 </Quiz>
 
@@ -58,7 +66,9 @@ for $t>0$. D is true. The correct set is A, C and D.
 **Verified PYQ · JEE Advanced 2025 · Paper 1 · Q4 · Official paper and final key checked**
 
 Let
-$$P=\begin{bmatrix}2&0&0\\0&2&0\\0&0&3\end{bmatrix}.$$
+$
+P=\begin{bmatrix}2&0&0\\0&2&0\\0&0&3\end{bmatrix}.
+$
 The matrix $Q$ is a $3\times3$ invertible matrix with integer entries satisfying $Q^{-1}=Q^T$ and $PQ=QP$. How many such matrices $Q$ are possible?
 
 - [ ] 8
@@ -73,7 +83,9 @@ The matrix $Q$ is a $3\times3$ invertible matrix with integer entries satisfying
 **Verified PYQ · JEE Advanced 2023 · Paper 2 · Q5 · Official paper checked; answer independently verified**
 
 Let $M=(a_{ij})$ be a $3\times3$ matrix, where $i$ and $j$ each belong to the set 1, 2, 3, and
-$$a_{ij}=\begin{cases}1,&\text{if }j+1\text{ is divisible by }i,\\0,&\text{otherwise.}\end{cases}$$
+$
+a_{ij}=\begin{cases}1,&\text{if }j+1\text{ is divisible by }i,\\0,&\text{otherwise.}\end{cases}
+$
 Select all correct statements.
 
 - [ ] $M$ is invertible.
@@ -82,9 +94,13 @@ Select all correct statements.
 - [ ] $M-2I_3$ is invertible.
 
 **Explanation:** The matrix is
-$$M=\begin{bmatrix}1&1&1\\1&0&1\\0&1&0\end{bmatrix}.$$
+$
+M=\begin{bmatrix}1&1&1\\1&0&1\\0&1&0\end{bmatrix}.
+$
 Its characteristic polynomial is
-$$\det(\lambda I-M)=\lambda(\lambda-2)(\lambda+1).$$
+$
+\det(\lambda I-M)=\lambda(\lambda-2)(\lambda+1).
+$
 Hence $-1$ and $2$ are eigenvalues and $0$ is also an eigenvalue. Therefore $M$ is singular, so A is false and its null space contains a non-zero vector, making C true. Since $-1$ is an eigenvalue, B is true. Since $2$ is an eigenvalue, $M-2I_3$ is singular, so D is false. The correct set is B and C.
 </Quiz>
 
@@ -92,9 +108,11 @@ Hence $-1$ and $2$ are eigenvalues and $0$ is also an eigenvalue. Therefore $M$ 
 **Verified PYQ · JEE Advanced 2021 · Paper 1 · Q11 · Official paper checked; answer independently verified**
 
 Let
-$$E=\begin{bmatrix}1&2&3\\2&3&4\\8&13&18\end{bmatrix},\quad
+$
+E=\begin{bmatrix}1&2&3\\2&3&4\\8&13&18\end{bmatrix},\quad
 P=\begin{bmatrix}1&0&0\\0&0&1\\0&1&0\end{bmatrix},\quad
-F=\begin{bmatrix}1&3&2\\8&18&13\\2&4&3\end{bmatrix}.$$
+F=\begin{bmatrix}1&3&2\\8&18&13\\2&4&3\end{bmatrix}.
+$
 Let $Q$ be any nonsingular $3\times3$ matrix. Select all correct statements.
 
 - [x] $F=PEP$ and $P^2=I_3$.
@@ -111,7 +129,9 @@ Let $Q$ be any nonsingular $3\times3$ matrix. Select all correct statements.
 **Original practice — symmetric/skew-symmetric decomposition**
 
 For
-$$A=\begin{bmatrix}2&5\\-1&4\end{bmatrix},$$
+$
+A=\begin{bmatrix}2&5\\-1&4\end{bmatrix},
+$
 its unique decomposition $A=S+K$, where $S$ is symmetric and $K$ is skew-symmetric, is:
 
 - [x] $S=\begin{bmatrix}2&2\\2&4\end{bmatrix},\ K=\begin{bmatrix}0&3\\-3&0\end{bmatrix}$
@@ -178,8 +198,10 @@ Which elementary row operation leaves the determinant unchanged?
 **Original practice — solve a matrix equation**
 
 Find the unique matrix $X$ satisfying
-$$\begin{bmatrix}1&1\\0&1\end{bmatrix}X
-=\begin{bmatrix}3&1\\2&4\end{bmatrix}.$$
+$
+\begin{bmatrix}1&1\\0&1\end{bmatrix}X
+=\begin{bmatrix}3&1\\2&4\end{bmatrix}.
+$
 
 - [x] $X=\begin{bmatrix}1&-3\\2&4\end{bmatrix}$
 - [ ] $X=\begin{bmatrix}3&1\\2&4\end{bmatrix}$
@@ -193,7 +215,9 @@ $$\begin{bmatrix}1&1\\0&1\end{bmatrix}X
 **Original practice — inverse from elementary operations**
 
 For
-$$A=\begin{bmatrix}1&2\\3&5\end{bmatrix},$$
+$
+A=\begin{bmatrix}1&2\\3&5\end{bmatrix},
+$
 which is the inverse of $A$?
 
 - [x] $\begin{bmatrix}-5&2\\3&-1\end{bmatrix}$
@@ -234,7 +258,9 @@ Let $D=\operatorname{diag}(1,2,3)$ and let $X=(x_{ij})$ be a real $3\times3$ mat
 **Original practice — inverse of a block diagonal matrix**
 
 Suppose $A$ and $B$ are invertible square matrices. The inverse of
-$$M=\begin{bmatrix}A&O\\O&B\end{bmatrix}$$
+$
+M=\begin{bmatrix}A&O\\O&B\end{bmatrix}
+$
 is:
 
 - [x] $\begin{bmatrix}A^{-1}&O\\O&B^{-1}\end{bmatrix}$
@@ -288,7 +314,9 @@ Suppose $B$ and $C$ are both two-sided inverses of $A$. Which equality chain pro
 **Original practice — solve a simultaneous system using a matrix inverse**
 
 The system
-$$2x+y=5,\qquad x+y=3$$
+$
+2x+y=5,\qquad x+y=3
+$
 has solution:
 
 - [ ] $(x,y)=(1,3)$

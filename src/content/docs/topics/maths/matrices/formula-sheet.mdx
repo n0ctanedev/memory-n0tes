@@ -30,10 +30,14 @@ tags:
 For $A=[a_{ij}]_{m\times n}$:
 
 {/* formula-result */}
-$$\boxed{\operatorname{order}(A)=m\times n,\qquad \text{number of entries}=mn}$$
+$
+\boxed{\operatorname{order}(A)=m\times n,\qquad \text{number of entries}=mn}
+$
 
 {/* formula-result */}
-$$\boxed{A=B\iff\text{same order and }a_{ij}=b_{ij}\quad\forall i,j}$$
+$
+\boxed{A=B\iff\text{same order and }a_{ij}=b_{ij}\quad\forall i,j}
+$
 
 For a square matrix of order $n$, the identity is $I_n$. The zero matrix $O$ has the order required by the operation.
 
@@ -42,35 +46,53 @@ For a square matrix of order $n$, the identity is $I_n$. The zero matrix $O$ has
 **Condition:** $A$ and $B$ must have the same order; $k,\ell$ are real scalars.
 
 {/* formula-result */}
-$$\boxed{A\pm B=[a_{ij}\pm b_{ij}]}$$
+$
+\boxed{A\pm B=[a_{ij}\pm b_{ij}]}
+$
 
 {/* formula-result */}
-$$\boxed{kA=[ka_{ij}]}$$
+$
+\boxed{kA=[ka_{ij}]}
+$
 
 {/* formula-result */}
-$$\boxed{A+B=B+A,\qquad (A+B)+C=A+(B+C)}$$
+$
+\boxed{A+B=B+A,\qquad (A+B)+C=A+(B+C)}
+$
 
 {/* formula-result */}
-$$\boxed{k(A+B)=kA+kB,\qquad (k+\ell)A=kA+\ell A}$$
+$
+\boxed{k(A+B)=kA+kB,\qquad (k+\ell)A=kA+\ell A}
+$
 
 {/* formula-result */}
-$$\boxed{A+O=A,\qquad A+(-A)=O}$$
+$
+\boxed{A+O=A,\qquad A+(-A)=O}
+$
 
 ## Matrix multiplication
 
 **Condition:** if $A$ is $m\times n$ and $B$ is $n\times p$, then $AB$ exists and is $m\times p$.
 
 {/* formula-result */}
-$$\boxed{(AB)_{ij}=\sum_{k=1}^{n}a_{ik}b_{kj}}$$
+$
+\boxed{(AB)_{ij}=\sum_{k=1}^{n}a_{ik}b_{kj}}
+$
 
 {/* formula-result */}
-$$\boxed{A(BC)=(AB)C}$$
+$
+\boxed{A(BC)=(AB)C}
+$
 
 {/* formula-result */}
-$$\boxed{A(B+C)=AB+AC,\qquad (A+B)C=AC+BC}$$
+$
+\boxed{A(B+C)=AB+AC,\qquad (A+B)C=AC+BC}
+$
 
 {/* formula-result */}
-$$\boxed{AI_n=A,\qquad I_mA=A}$$
+$
+\boxed{AI_n=A,\qquad I_mA=A}
+$
 
 **Do not assume commutativity:** $AB\ne BA$ in general. Non-zero matrices $A,B$ of order $2\times2$ can also satisfy $AB=O$.
 
@@ -79,16 +101,24 @@ $$\boxed{AI_n=A,\qquad I_mA=A}$$
 If $A$ is $m\times n$, then $A^T$ is $n\times m$.
 
 {/* formula-result */}
-$$\boxed{(A^T)_{ij}=a_{ji}}$$
+$
+\boxed{(A^T)_{ij}=a_{ji}}
+$
 
 {/* formula-result */}
-$$\boxed{(A^T)^T=A}$$
+$
+\boxed{(A^T)^T=A}
+$
 
 {/* formula-result */}
-$$\boxed{(A+B)^T=A^T+B^T,\qquad (kA)^T=kA^T}$$
+$
+\boxed{(A+B)^T=A^T+B^T,\qquad (kA)^T=kA^T}
+$
 
 {/* formula-result */}
-$$\boxed{(AB)^T=B^TA^T}$$
+$
+\boxed{(AB)^T=B^TA^T}
+$
 
 The order of factors reverses when the product is transposed.
 
@@ -97,15 +127,21 @@ The order of factors reverses when the product is transposed.
 **Condition:** $A$ is square.
 
 {/* formula-result */}
-$$\boxed{A\text{ symmetric}\iff A^T=A}$$
+$
+\boxed{A\text{ symmetric}\iff A^T=A}
+$
 
 {/* formula-result */}
-$$\boxed{A\text{ skew-symmetric}\iff A^T=-A}$$
+$
+\boxed{A\text{ skew-symmetric}\iff A^T=-A}
+$
 
 For a real skew-symmetric matrix:
 
 {/* formula-result */}
-$$\boxed{a_{ii}=0\quad\text{for every diagonal position }i}$$
+$
+\boxed{a_{ii}=0\quad\text{for every diagonal position }i}
+$
 
 A real matrix that is both symmetric and skew-symmetric must be $O$.
 
@@ -114,19 +150,25 @@ A real matrix that is both symmetric and skew-symmetric must be $O$.
 **Condition:** $A$ is square of order $n$, and an inverse exists.
 
 {/* formula-result */}
-$$\boxed{AA^{-1}=A^{-1}A=I_n}$$
+$
+\boxed{AA^{-1}=A^{-1}A=I_n}
+$
 
 The inverse is unique. If $B$ and $C$ are both inverses, then:
 
 {/* formula-result */}
-$$\boxed{B=B(AC)=(BA)C=C}$$
+$
+\boxed{B=B(AC)=(BA)C=C}
+$
 
 ## JEE Advanced extension — symmetric/skew-symmetric split
 
 For any real square matrix $A$:
 
 {/* formula-result */}
-$$\boxed{A=\underbrace{\frac{A+A^T}{2}}_{\text{symmetric}}+
-\underbrace{\frac{A-A^T}{2}}_{\text{skew-symmetric}}}$$
+$
+\boxed{A=\underbrace{\frac{A+A^T}{2}}_{\text{symmetric}}+
+\underbrace{\frac{A-A^T}{2}}_{\text{skew-symmetric}}}
+$
 
 This decomposition is unique. The JEE-only extension is separate from the CHSE core; revise the [JEE Advanced question bank](/topics/maths/matrices/jee-advanced/) for additional transformations and matrix methods.

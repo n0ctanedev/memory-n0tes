@@ -11,6 +11,8 @@ sidebar:
 
 **30 distinct written-response questions exactly.** The mark sections indicate suggested answer depth; they are not claimed to be the official allocations of a particular annual CHSE paper.
 
+## Quick navigation
+
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
 
 ## 2 Marks
@@ -64,7 +66,9 @@ Example: $\begin{bmatrix}2&0&0\\0&-1&0\\0&0&5\end{bmatrix}$.
 **Original practice — suggested 2-mark response**
 
 **Question.** State the order and number of entries of
-$$A=\begin{bmatrix}1&0&2&-1\\3&4&5&6\end{bmatrix}.$$
+$
+A=\begin{bmatrix}1&0&2&-1\\3&4&5&6\end{bmatrix}.
+$
 
 **Answer.** There are 2 rows and 4 columns, so the order is $2\times4$. The number of entries is $2\cdot4=8$.
 
@@ -73,10 +77,14 @@ $$A=\begin{bmatrix}1&0&2&-1\\3&4&5&6\end{bmatrix}.$$
 **Original practice — suggested 2-mark response**
 
 **Question.** Find the transpose of
-$$A=\begin{bmatrix}2&-1&4\\0&3&5\end{bmatrix}.$$
+$
+A=\begin{bmatrix}2&-1&4\\0&3&5\end{bmatrix}.
+$
 
 **Answer.** Interchange rows and columns:
-$$A^T=\begin{bmatrix}2&0\\-1&3\\4&5\end{bmatrix}.$$
+$
+A^T=\begin{bmatrix}2&0\\-1&3\\4&5\end{bmatrix}.
+$
 
 ### 8 - Inverse matrix definition
 
@@ -85,7 +93,9 @@ $$A^T=\begin{bmatrix}2&0\\-1&3\\4&5\end{bmatrix}.$$
 **Question.** What is the inverse of a square matrix $A$?
 
 **Answer.** A matrix $B$ is the inverse of a square matrix $A$ when both products equal the identity matrix of the same order:
-$$AB=BA=I.$$
+$
+AB=BA=I.
+$
 The inverse is written $A^{-1}$ and is unique if it exists.
 
 ### 9 - Construct a matrix from its general entry
@@ -95,12 +105,16 @@ The inverse is written $A^{-1}$ and is unique if it exists.
 **Question.** Construct the $2\times3$ matrix whose entries are $a_{ij}=2i+3j$, for $i=1,2$ and $j=1,2,3$.
 
 **Answer.** Evaluate the expression for each index:
-$$\begin{aligned}
+$
+\begin{aligned}
 a_{11}=5,&\quad a_{12}=8,\quad a_{13}=11,\\
 a_{21}=7,&\quad a_{22}=10,\quad a_{23}=13.
-\end{aligned}$$
+\end{aligned}
+$
 Therefore,
-$$A=\begin{bmatrix}5&8&11\\7&10&13\end{bmatrix}.$$
+$
+A=\begin{bmatrix}5&8&11\\7&10&13\end{bmatrix}.
+$
 
 ### 10 - Test a symmetric matrix
 
@@ -109,7 +123,9 @@ $$A=\begin{bmatrix}5&8&11\\7&10&13\end{bmatrix}.$$
 **Question.** Determine whether $A=\begin{bmatrix}4&-2\\-2&7\end{bmatrix}$ is symmetric.
 
 **Answer.** Its transpose is
-$$A^T=\begin{bmatrix}4&-2\\-2&7\end{bmatrix}=A.$$
+$
+A^T=\begin{bmatrix}4&-2\\-2&7\end{bmatrix}=A.
+$
 Hence $A$ is symmetric.
 
 ## 3 Marks
@@ -121,9 +137,13 @@ Hence $A$ is symmetric.
 **Question.** For compatible matrices $A$ and $B$, prove that $(AB)^T=B^TA^T$.
 
 **Solution.** Let $A$ be $m\times n$ and $B$ be $n\times p$. The $(i,j)$ entry of $(AB)^T$ is
-$$[(AB)^T]_{ij}=(AB)_{ji}=\sum_{k=1}^{n}a_{jk}b_{ki}.$$
+$
+[(AB)^T]_{ij}=(AB)_{ji}=\sum_{k=1}^{n}a_{jk}b_{ki}.
+$
 The $(i,j)$ entry of $B^TA^T$ is
-$$(B^TA^T)_{ij}=\sum_{k=1}^{n}b_{ki}a_{jk}.$$
+$
+(B^TA^T)_{ij}=\sum_{k=1}^{n}b_{ki}a_{jk}.
+$
 Since real-number multiplication is commutative, these entries are equal for every $i,j$. Therefore $(AB)^T=B^TA^T$.
 
 ### 2 - Difference of products of symmetric matrices
@@ -133,13 +153,15 @@ Since real-number multiplication is commutative, these entries are equal for eve
 **Question.** If $A$ and $B$ are symmetric matrices of the same order and $AB\ne BA$, prove that $AB-BA$ is skew-symmetric.
 
 **Solution.** Since $A^T=A$ and $B^T=B$,
-$$\begin{aligned}
+$
+\begin{aligned}
 (AB-BA)^T
 &=(AB)^T-(BA)^T\\
 &=B^TA^T-A^TB^T\\
 &=BA-AB\\
 &=-(AB-BA).
-\end{aligned}$$
+\end{aligned}
+$
 Thus $(AB-BA)^T=-(AB-BA)$, so the matrix is skew-symmetric. The inequality $AB\ne BA$ means this skew-symmetric matrix is non-zero.
 
 ### 3 - Verify symmetric and skew-symmetric results
@@ -147,17 +169,25 @@ Thus $(AB-BA)^T=-(AB-BA)$, so the matrix is skew-symmetric. The inequality $AB\n
 **Elements of Mathematics, Class XII (2017) · Exercise 4(b), Q5 · Direct textbook question**
 
 **Question.** For
-$$A=\begin{bmatrix}1&2&0\\0&1&3\\-2&5&3\end{bmatrix},$$
+$
+A=\begin{bmatrix}1&2&0\\0&1&3\\-2&5&3\end{bmatrix},
+$
 verify that $A+A^T$ is symmetric and $A-A^T$ is skew-symmetric.
 
 **Solution.** First,
-$$A^T=\begin{bmatrix}1&0&-2\\2&1&5\\0&3&3\end{bmatrix}.$$
+$
+A^T=\begin{bmatrix}1&0&-2\\2&1&5\\0&3&3\end{bmatrix}.
+$
 Then
-$$A+A^T=\begin{bmatrix}2&2&-2\\2&2&8\\-2&8&6\end{bmatrix}.$$
+$
+A+A^T=\begin{bmatrix}2&2&-2\\2&2&8\\-2&8&6\end{bmatrix}.
+$
 This matrix equals its transpose, so it is symmetric.
 
 Also,
-$$A-A^T=\begin{bmatrix}0&2&2\\-2&0&-2\\-2&2&0\end{bmatrix}.$$
+$
+A-A^T=\begin{bmatrix}0&2&2\\-2&0&-2\\-2&2&0\end{bmatrix}.
+$
 Its transpose is its negative, so it is skew-symmetric.
 
 ### 4 - Add and subtract two matrices
@@ -165,30 +195,38 @@ Its transpose is its negative, so it is skew-symmetric.
 **Original practice — suggested 3-mark response**
 
 **Question.** For
-$$A=\begin{bmatrix}2&-1\\0&3\end{bmatrix},\quad
-B=\begin{bmatrix}4&5\\-2&1\end{bmatrix},$$
+$
+A=\begin{bmatrix}2&-1\\0&3\end{bmatrix},\quad
+B=\begin{bmatrix}4&5\\-2&1\end{bmatrix},
+$
 find $A+B$ and $A-B$.
 
 **Solution.** Add or subtract corresponding entries:
-$$A+B=\begin{bmatrix}6&4\\-2&4\end{bmatrix},\qquad
-A-B=\begin{bmatrix}-2&-6\\2&2\end{bmatrix}.$$
+$
+A+B=\begin{bmatrix}6&4\\-2&4\end{bmatrix},\qquad
+A-B=\begin{bmatrix}-2&-6\\2&2\end{bmatrix}.
+$
 
 ### 5 - Multiply two square matrices
 
 **Original practice — suggested 3-mark response**
 
 **Question.** Calculate $AB$ for
-$$A=\begin{bmatrix}1&2\\3&0\end{bmatrix},\quad
-B=\begin{bmatrix}2&-1\\4&5\end{bmatrix}.$$
+$
+A=\begin{bmatrix}1&2\\3&0\end{bmatrix},\quad
+B=\begin{bmatrix}2&-1\\4&5\end{bmatrix}.
+$
 
 **Solution.** Row-by-column multiplication gives
-$$\begin{aligned}
+$
+\begin{aligned}
 AB&=\begin{bmatrix}
 1(2)+2(4)&1(-1)+2(5)\\
 3(2)+0(4)&3(-1)+0(5)
 \end{bmatrix}\\
 &=\begin{bmatrix}10&9\\6&-3\end{bmatrix}.
-\end{aligned}$$
+\end{aligned}
+$
 
 ### 6 - Decide product existence and order
 
@@ -207,13 +245,17 @@ AB&=\begin{bmatrix}
 **Elements of Mathematics, Class XII (2017) · Exercise 4(b), Q8 · Direct textbook question**
 
 **Question.** Show that
-$$A=\begin{bmatrix}0&1\\1&0\end{bmatrix}$$
+$
+A=\begin{bmatrix}0&1\\1&0\end{bmatrix}
+$
 is its own inverse.
 
 **Solution.** Multiply $A$ by itself:
-$$A^2=\begin{bmatrix}0&1\\1&0\end{bmatrix}
+$
+A^2=\begin{bmatrix}0&1\\1&0\end{bmatrix}
 \begin{bmatrix}0&1\\1&0\end{bmatrix}
-=\begin{bmatrix}1&0\\0&1\end{bmatrix}=I_2.$$
+=\begin{bmatrix}1&0\\0&1\end{bmatrix}=I_2.
+$
 Thus $A^{-1}=A$.
 
 ### 8 - Prove the identity matrix is its own inverse
@@ -223,11 +265,15 @@ Thus $A^{-1}=A$.
 **Question.** Prove that the unit matrix is its own inverse. Is the converse true?
 
 **Solution.** For an identity matrix $I_n$,
-$$I_nI_n=I_n,$$
+$
+I_nI_n=I_n,
+$
 so $I_n^{-1}=I_n$.
 
 The converse is false. The matrix
-$$A=\begin{bmatrix}1&0\\0&-1\end{bmatrix}$$
+$
+A=\begin{bmatrix}1&0\\0&-1\end{bmatrix}
+$
 satisfies $A^2=I_2$, so $A^{-1}=A$, but $A\ne I_2$. Hence a matrix may be its own inverse without being the identity matrix.
 
 ### 9 - Find a scalar matrix expression
@@ -235,27 +281,37 @@ satisfies $A^2=I_2$, so $A^{-1}=A$, but $A\ne I_2$. Hence a matrix may be its ow
 **Original practice — suggested 3-mark response**
 
 **Question.** If
-$$A=\begin{bmatrix}1&2\\-1&0\end{bmatrix},\quad
-B=\begin{bmatrix}0&3\\4&-2\end{bmatrix},$$
+$
+A=\begin{bmatrix}1&2\\-1&0\end{bmatrix},\quad
+B=\begin{bmatrix}0&3\\4&-2\end{bmatrix},
+$
 find $2A-3B$.
 
 **Solution.**
-$$2A=\begin{bmatrix}2&4\\-2&0\end{bmatrix},\qquad
-3B=\begin{bmatrix}0&9\\12&-6\end{bmatrix}.$$
+$
+2A=\begin{bmatrix}2&4\\-2&0\end{bmatrix},\qquad
+3B=\begin{bmatrix}0&9\\12&-6\end{bmatrix}.
+$
 Therefore,
-$$2A-3B=\begin{bmatrix}2&-5\\-14&6\end{bmatrix}.$$
+$
+2A-3B=\begin{bmatrix}2&-5\\-14&6\end{bmatrix}.
+$
 
 ### 10 - Demonstrate non-commutative multiplication
 
 **Original practice — suggested 3-mark response**
 
 **Question.** Show that matrix multiplication is not commutative in general by calculating both products for
-$$A=\begin{bmatrix}1&1\\0&2\end{bmatrix},\quad
-B=\begin{bmatrix}0&1\\3&1\end{bmatrix}.$$
+$
+A=\begin{bmatrix}1&1\\0&2\end{bmatrix},\quad
+B=\begin{bmatrix}0&1\\3&1\end{bmatrix}.
+$
 
 **Solution.**
-$$AB=\begin{bmatrix}3&2\\6&2\end{bmatrix},\qquad
-BA=\begin{bmatrix}0&2\\3&5\end{bmatrix}.$$
+$
+AB=\begin{bmatrix}3&2\\6&2\end{bmatrix},\qquad
+BA=\begin{bmatrix}0&2\\3&5\end{bmatrix}.
+$
 Since $AB\ne BA$, matrix multiplication is not commutative in general.
 
 ## 5 Marks
@@ -341,40 +397,50 @@ Since $AB\ne BA$, matrix multiplication is not commutative in general.
 (vii) $\begin{bmatrix}0&1\\1&0\end{bmatrix}$.
 
 **Solution.** For every square matrix $A$, use
-$$S=\frac{A+A^T}{2},\qquad K=\frac{A-A^T}{2},\qquad A=S+K.$$
+$
+S=\frac{A+A^T}{2},\qquad K=\frac{A-A^T}{2},\qquad A=S+K.
+$
 Then $S^T=S$ and $K^T=-K$.
 
 (i)
-$$\begin{bmatrix}1&2&3\\4&0&1\\-1&5&-2\end{bmatrix}
+$
+\begin{bmatrix}1&2&3\\4&0&1\\-1&5&-2\end{bmatrix}
 =
 \begin{bmatrix}1&3&1\\3&0&3\\1&3&-2\end{bmatrix}
 +
-\begin{bmatrix}0&-1&2\\1&0&-2\\-2&2&0\end{bmatrix}.$$
+\begin{bmatrix}0&-1&2\\1&0&-2\\-2&2&0\end{bmatrix}.
+$
 
 (ii)
-$$\begin{bmatrix}2&-1&3\\5&7&-2\\1&4&6\end{bmatrix}
+$
+\begin{bmatrix}2&-1&3\\5&7&-2\\1&4&6\end{bmatrix}
 =
 \begin{bmatrix}2&2&2\\2&7&1\\2&1&6\end{bmatrix}
 +
-\begin{bmatrix}0&-3&1\\3&0&-3\\-1&3&0\end{bmatrix}.$$
+\begin{bmatrix}0&-3&1\\3&0&-3\\-1&3&0\end{bmatrix}.
+$
 
 (iii) The matrix is already symmetric, so take $S=A$ and $K=O$.
 
 (iv) The matrix is already skew-symmetric, so take $S=O$ and $K=A$.
 
 (v)
-$$\begin{bmatrix}1&5\\7&-3\end{bmatrix}
+$
+\begin{bmatrix}1&5\\7&-3\end{bmatrix}
 =
 \begin{bmatrix}1&6\\6&-3\end{bmatrix}
 +
-\begin{bmatrix}0&-1\\1&0\end{bmatrix}.$$
+\begin{bmatrix}0&-1\\1&0\end{bmatrix}.
+$
 
 (vi)
-$$\begin{bmatrix}4&-3\\1&2\end{bmatrix}
+$
+\begin{bmatrix}4&-3\\1&2\end{bmatrix}
 =
 \begin{bmatrix}4&-1\\-1&2\end{bmatrix}
 +
-\begin{bmatrix}0&-2\\2&0\end{bmatrix}.$$
+\begin{bmatrix}0&-2\\2&0\end{bmatrix}.
+$
 
 (vii) The matrix is symmetric, so take $S=A$ and $K=O$.
 
@@ -383,12 +449,15 @@ $$\begin{bmatrix}4&-3\\1&2\end{bmatrix}
 **Official CHSE Odisha Mathematics Question Bank (2023) · Matrices and Determinants Q1 · Board-pattern question, not an annual PYQ**
 
 **Question.** For
-$$A=\begin{bmatrix}2&5\\3&1\end{bmatrix},\qquad
-B=\frac1{13}\begin{bmatrix}-1&5\\3&-2\end{bmatrix},$$
+$
+A=\begin{bmatrix}2&5\\3&1\end{bmatrix},\qquad
+B=\frac1{13}\begin{bmatrix}-1&5\\3&-2\end{bmatrix},
+$
 verify that $B$ is the inverse of $A$.
 
 **Solution.** Calculate the first product:
-$$\begin{aligned}
+$
+\begin{aligned}
 AB&=\frac1{13}
 \begin{bmatrix}
 2(-1)+5(3)&2(5)+5(-2)\\
@@ -396,9 +465,11 @@ AB&=\frac1{13}
 \end{bmatrix}\\
 &=\frac1{13}\begin{bmatrix}13&0\\0&13\end{bmatrix}
 =I_2.
-\end{aligned}$$
+\end{aligned}
+$
 Now calculate the reverse product:
-$$\begin{aligned}
+$
+\begin{aligned}
 BA&=\frac1{13}
 \begin{bmatrix}
 (-1)2+5(3)&(-1)5+5(1)\\
@@ -406,7 +477,8 @@ BA&=\frac1{13}
 \end{bmatrix}\\
 &=\frac1{13}\begin{bmatrix}13&0\\0&13\end{bmatrix}
 =I_2.
-\end{aligned}$$
+\end{aligned}
+$
 Both products equal the identity; therefore $B=A^{-1}$.
 
 ### 5 - Prove uniqueness of the inverse
@@ -416,15 +488,19 @@ Both products equal the identity; therefore $B=A^{-1}$.
 **Question.** Prove that the inverse of a square matrix, if it exists, is unique.
 
 **Solution.** Suppose $B$ and $C$ are both inverses of $A$. Then
-$$AB=BA=I,\qquad AC=CA=I.$$
+$
+AB=BA=I,\qquad AC=CA=I.
+$
 Using associativity and the identity property,
-$$\begin{aligned}
+$
+\begin{aligned}
 B&=BI\\
 &=B(AC)\\
 &=(BA)C\\
 &=IC\\
 &=C.
-\end{aligned}$$
+\end{aligned}
+$
 Therefore $B=C$, proving that the inverse is unique.
 
 ### 6 - Solve a matrix equation
@@ -432,16 +508,22 @@ Therefore $B=C$, proving that the inverse is unique.
 **Original practice — suggested 5-mark response**
 
 **Question.** If
-$$2X+\begin{bmatrix}1&-2\\3&0\end{bmatrix}
-=\begin{bmatrix}7&4\\-1&8\end{bmatrix},$$
+$
+2X+\begin{bmatrix}1&-2\\3&0\end{bmatrix}
+=\begin{bmatrix}7&4\\-1&8\end{bmatrix},
+$
 find $X$.
 
 **Solution.** Subtract the known matrix:
-$$2X=\begin{bmatrix}7&4\\-1&8\end{bmatrix}
+$
+2X=\begin{bmatrix}7&4\\-1&8\end{bmatrix}
 -\begin{bmatrix}1&-2\\3&0\end{bmatrix}
-=\begin{bmatrix}6&6\\-4&8\end{bmatrix}.$$
+=\begin{bmatrix}6&6\\-4&8\end{bmatrix}.
+$
 Divide every entry by 2:
-$$X=\begin{bmatrix}3&3\\-2&4\end{bmatrix}.$$
+$
+X=\begin{bmatrix}3&3\\-2&4\end{bmatrix}.
+$
 
 ### 7 - Prove uniqueness of the symmetric and skew-symmetric split
 
@@ -450,14 +532,20 @@ $$X=\begin{bmatrix}3&3\\-2&4\end{bmatrix}.$$
 **Question.** Prove that every real square matrix can be written uniquely as the sum of a symmetric matrix and a skew-symmetric matrix.
 
 **Solution.** For a real square matrix $A$, put
-$$S=\frac{A+A^T}{2},\qquad K=\frac{A-A^T}{2}.$$
+$
+S=\frac{A+A^T}{2},\qquad K=\frac{A-A^T}{2}.
+$
 Then $S+K=A$. Also,
-$$S^T=\frac{A^T+A}{2}=S,\qquad
-K^T=\frac{A^T-A}{2}=-K.$$
+$
+S^T=\frac{A^T+A}{2}=S,\qquad
+K^T=\frac{A^T-A}{2}=-K.
+$
 Thus $S$ is symmetric and $K$ is skew-symmetric.
 
 For uniqueness, suppose $A=S_1+K_1=S_2+K_2$, where each $S_i$ is symmetric and each $K_i$ is skew-symmetric. Then
-$$S_1-S_2=-(K_1-K_2).$$
+$
+S_1-S_2=-(K_1-K_2).
+$
 The left side is symmetric and the right side is skew-symmetric. A real matrix that is both symmetric and skew-symmetric must be zero. Hence $S_1=S_2$ and $K_1=K_2$. The decomposition is unique.
 
 ### 8 - Exhibit non-zero matrices with zero product
@@ -467,11 +555,15 @@ The left side is symmetric and the right side is skew-symmetric. A real matrix t
 **Question.** Find two non-zero matrices of order $2\times2$ whose product is the zero matrix, and verify the result.
 
 **Solution.** Choose
-$$A=\begin{bmatrix}1&-1\\0&0\end{bmatrix},\qquad
-B=\begin{bmatrix}1&0\\1&0\end{bmatrix}.$$
+$
+A=\begin{bmatrix}1&-1\\0&0\end{bmatrix},\qquad
+B=\begin{bmatrix}1&0\\1&0\end{bmatrix}.
+$
 Neither matrix is zero. Their product is
-$$AB=\begin{bmatrix}1(1)+(-1)(1)&0\\0&0\end{bmatrix}
-=\begin{bmatrix}0&0\\0&0\end{bmatrix}=O_2.$$
+$
+AB=\begin{bmatrix}1(1)+(-1)(1)&0\\0&0\end{bmatrix}
+=\begin{bmatrix}0&0\\0&0\end{bmatrix}=O_2.
+$
 Thus non-zero matrices can have zero product. The cancellation property of real-number multiplication does not hold for matrices.
 
 ### 9 - Calculate products to test commutativity
@@ -479,13 +571,17 @@ Thus non-zero matrices can have zero product. The cancellation property of real-
 **Original practice — suggested 5-mark response**
 
 **Question.** For
-$$A=\begin{bmatrix}1&2\\0&1\end{bmatrix},\qquad
-B=\begin{bmatrix}2&0\\3&1\end{bmatrix},$$
+$
+A=\begin{bmatrix}1&2\\0&1\end{bmatrix},\qquad
+B=\begin{bmatrix}2&0\\3&1\end{bmatrix},
+$
 calculate $AB$ and $BA$, and hence decide whether $A$ and $B$ commute.
 
 **Solution.**
-$$AB=\begin{bmatrix}8&2\\3&1\end{bmatrix},\qquad
-BA=\begin{bmatrix}2&4\\3&7\end{bmatrix}.$$
+$
+AB=\begin{bmatrix}8&2\\3&1\end{bmatrix},\qquad
+BA=\begin{bmatrix}2&4\\3&7\end{bmatrix}.
+$
 Since these products are unequal, $A$ and $B$ do not commute.
 
 ### 10 - Find a parameter for symmetry
@@ -493,7 +589,9 @@ Since these products are unequal, $A$ and $B$ do not commute.
 **Original practice — suggested 5-mark response**
 
 **Question.** Find $k$ for which
-$$A=\begin{bmatrix}2&k&-1\\3&4&5\\-1&5&6\end{bmatrix}$$
+$
+A=\begin{bmatrix}2&k&-1\\3&4&5\\-1&5&6\end{bmatrix}
+$
 is symmetric.
 
 **Solution.** Symmetry requires $a_{ij}=a_{ji}$ for every off-diagonal pair. From positions $(1,2)$ and $(2,1)$, $k=3$. The other pairs already match: $a_{13}=a_{31}=-1$ and $a_{23}=a_{32}=5$. Hence $k=3$.
