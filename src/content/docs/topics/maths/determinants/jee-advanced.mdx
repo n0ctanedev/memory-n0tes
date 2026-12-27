@@ -264,14 +264,16 @@ $
 
 For a real number $\alpha$, if
 $
+\begin{aligned}
 \begin{bmatrix}
 1&\alpha&\alpha^2\\
 \alpha&1&\alpha\\
 \alpha^2&\alpha&1
 \end{bmatrix}
 \begin{bmatrix}x\\y\\z\end{bmatrix}
-=
+&=
 \begin{bmatrix}1\\-1\\1\end{bmatrix}
+\end{aligned}
 $
 has infinitely many solutions, find $1+\alpha+\alpha^2$.
 
@@ -281,12 +283,14 @@ has infinitely many solutions, find $1+\alpha+\alpha^2$.
 
 **Explanation:** Infinitely many solutions require the coefficient determinant to be zero:
 $
+\begin{aligned}
 \begin{vmatrix}
 1&\alpha&\alpha^2\\
 \alpha&1&\alpha\\
 \alpha^2&\alpha&1
 \end{vmatrix}
-=(1-\alpha^2)^2=0.
+&=(1-\alpha^2)^2=0.
+\end{aligned}
 $
 Hence $\alpha=\pm1$. At $\alpha=1$, the first and second equations have the same left-hand side but different right-hand sides, so the system is inconsistent. At $\alpha=-1$, all three equations reduce to $x-y+z=1$, giving infinitely many solutions. Therefore
 $
@@ -299,9 +303,10 @@ $
 
 Let $A$ be a $2\times2$ matrix such that
 $
-\operatorname{tr}(A)=3
-\qquad\text{and}\qquad
-\operatorname{tr}(A^3)=-18.
+\begin{aligned}
+\operatorname{tr}(A)&=3,\\
+\operatorname{tr}(A^3)&=-18.
+\end{aligned}
 $
 Find $\det(A)$.
 
@@ -319,9 +324,10 @@ r^3+s^3=(r+s)^3-3rs(r+s),
 $
 we obtain
 $
--18=27-9rs
-\quad\Longrightarrow\quad
-rs=5.
+\begin{aligned}
+-18&=27-9rs\\
+&\Longrightarrow rs=5.
+\end{aligned}
 $
 Since $rs=\det(A)$, the required answer is $\boxed5$.
 </Quiz>
@@ -358,8 +364,10 @@ where each of $a,b,c$ is either $\omega$ or $\omega^2$. The number of elements i
 
 **Explanation:** Expanding the determinant gives
 $
-D=1-\omega c-a\omega+\omega^2ac
-=(1-a\omega)(1-c\omega).
+\begin{aligned}
+D&=1-\omega c-a\omega+\omega^2ac\\
+&=(1-a\omega)(1-c\omega).
+\end{aligned}
 $
 Since $\omega^3=1$, a factor vanishes when its associated entry is $\omega^2$. The matrix is non-singular only when $a=c=\omega$. The value of $b$ can then be either $\omega$ or $\omega^2$, giving **two** matrices.
 
