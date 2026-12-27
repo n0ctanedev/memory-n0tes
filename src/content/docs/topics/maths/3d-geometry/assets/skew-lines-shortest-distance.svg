@@ -60,7 +60,7 @@
     <text x="410" y="205" fill="var(--n0ct-text-muted)">PQ · u = 0</text>
     <text x="410" y="228" fill="var(--n0ct-text-muted)">PQ · v = 0</text>
     <text x="410" y="265" fill="var(--n0ct-text-primary)" font-weight="600">Shortest distance</text>
-    <text x="410" y="291" fill="var(--n0ct-accent)" font-size="19" font-weight="700">d = |PQ| = √2</text>
+    <text x="410" y="291" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">d = |PQ| = √2</text>
     <text x="410" y="325" fill="var(--n0ct-text-muted)" font-size="13">Illustrative coordinates;</text>
     <text x="410" y="345" fill="var(--n0ct-text-muted)" font-size="13">the lines do not intersect.</text>
   </g>
