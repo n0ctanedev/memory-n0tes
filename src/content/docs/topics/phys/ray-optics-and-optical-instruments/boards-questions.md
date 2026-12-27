@@ -36,7 +36,7 @@ These are chapter-aligned written-response practice questions, not a claim that 
 
 A thin convex lens and a thin concave lens have equal focal-length magnitudes. They are placed in contact. Find the equivalent focal length and power.
 
-**Answer / Solution**
+**Answer:**
 
 Let the convex lens have focal length $+f$ and the concave lens have focal length $-f$.
 
@@ -64,7 +64,7 @@ The two powers cancel exactly. The combination is afocal in the thin-lens approx
 
 What is linear magnification? Write its expression for a thin lens and state what its sign indicates.
 
-**Answer / Solution**
+**Answer:**
 
 Linear magnification is the ratio of the signed height of the image to the signed height of the object:
 
@@ -86,7 +86,7 @@ A positive value means an erect image; a negative value means an inverted image.
 
 Draw or describe the image formed when an object is placed at the principal focus of a convex lens.
 
-**Answer / Solution**
+**Answer:**
 
 A ray from the object tip parallel to the principal axis refracts through the second focus. A ray passing through the optical centre continues undeviated. When the object lies at the first focus, the emergent rays are parallel to one another.
 
@@ -98,7 +98,7 @@ Thus the image is formed at infinity. It is real, inverted and highly enlarged i
 
 State how the angular magnifying power of an astronomical refracting telescope in normal adjustment can be increased.
 
-**Answer / Solution**
+**Answer:**
 
 For normal adjustment,
 
@@ -114,7 +114,7 @@ Increase the focal length of the objective $f_o$ and/or decrease the focal lengt
 
 Why should the objective of a compound microscope have a very small focal length?
 
-**Answer / Solution**
+**Answer:**
 
 The approximate magnitude of the objective's linear magnification is $|m_o|\approx L/f_o$, where $L$ is the tube length. A small objective focal length increases this magnification.
 
@@ -126,7 +126,7 @@ The objective therefore forms a much enlarged real intermediate image, which the
 
 Define the angle of minimum deviation for a prism. State the symmetry condition at this position.
 
-**Answer / Solution**
+**Answer:**
 
 The angle of minimum deviation $\delta_m$ is the least value of the angle through which a prism deviates a ray as the angle of incidence is varied.
 
@@ -144,7 +144,7 @@ Here $A$ is the prism angle, $i$ the angle of incidence and $e$ the angle of eme
 
 Calculate the critical angle for light travelling from a medium of refractive index 2 into air.
 
-**Answer / Solution**
+**Answer:**
 
 For denser-to-air travel:
 
@@ -170,7 +170,7 @@ This is the incidence angle in the denser medium for which the refracted ray tra
 
 Find the critical angle for light travelling from glass with $n_g=3/2$ into water with $n_w=4/3$.
 
-**Answer / Solution**
+**Answer:**
 
 Since $n_g>n_w$, critical-angle refraction is possible from glass to water.
 
@@ -192,7 +192,7 @@ $
 
 A convex lens of focal length $+20\,\mathrm{cm}$ and a concave lens of focal length $-100\,\mathrm{cm}$ are placed in contact in air. Find the equivalent power, focal length and nature of the combination.
 
-**Answer / Solution**
+**Answer:**
 
 Convert focal lengths to metres:
 
@@ -228,7 +228,7 @@ The positive power means the combination is converging.
 
 State the two necessary conditions for total internal reflection.
 
-**Answer / Solution**
+**Answer:**
 
 Both conditions must hold:
 
