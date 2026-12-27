@@ -8,7 +8,7 @@
   <path d="M285 75Q355 215 285 355"/>
   <path d="M650 80Q555 215 650 350"/>
 </g>
-<g fill="none" stroke="var(--n0ct-muted)" stroke-width="2" stroke-dasharray="7 6">
+<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="7 6">
   <path d="M110 215H375"/>
   <path d="M565 215H840"/>
   <path d="M355 90V338"/>
@@ -26,11 +26,11 @@
   <circle cx="785" cy="215" r="6"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
-  <text x="225" y="42" text-anchor="middle" font-size="21" font-weight="650">Spherical interface</text>
-  <text x="355" y="194">C</text><text x="282" y="245">P</text><text x="322" y="187">R</text>
-  <text x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Converging thin lens</text>
-  <text x="785" y="245">F</text><text x="650" y="385" text-anchor="middle" fill="var(--n0ct-muted)">Optical centre O</text>
-  <text x="785" y="385" text-anchor="middle" fill="var(--n0ct-muted)">Principal focus</text>
-  <text x="220" y="385" text-anchor="middle" fill="var(--n0ct-muted)">Paraxial refraction; use directed R</text>
+  <text fill="var(--n0ct-text-primary)" x="225" y="42" text-anchor="middle" font-size="21" font-weight="650">Spherical interface</text>
+  <text fill="var(--n0ct-text-primary)" x="355" y="194">C</text><text fill="var(--n0ct-text-primary)" x="282" y="245">P</text><text fill="var(--n0ct-text-primary)" x="322" y="187">R</text>
+  <text fill="var(--n0ct-text-primary)" x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Converging thin lens</text>
+  <text fill="var(--n0ct-text-primary)" x="785" y="245">F</text><text x="650" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Optical centre O</text>
+  <text x="785" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Principal focus</text>
+  <text x="220" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Paraxial refraction; use directed R</text>
 </g>
 </svg>
