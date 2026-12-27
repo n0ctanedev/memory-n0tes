@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
+<title id="title">Prism ray path at minimum deviation</title>
+<desc id="desc">An equilateral prism with a symmetric ray path at minimum deviation. The incident and emergent rays make equal angles i with the normals, internal refraction angles are equal to A over two, and total deviation is delta minimum.</desc>
+<g fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linejoin="round">
+  <path d="M260 350L450 70L640 350Z" opacity=".55"/>
+</g>
+<g fill="none" stroke="var(--n0ct-muted)" stroke-width="2" stroke-dasharray="7 6">
+  <path d="M260 350L450 70L640 350"/>
+  <path d="M260 350L390 130"/>
+  <path d="M640 350L510 130"/>
+  <path d="M450 70V405"/>
+</g>
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M75 165L355 260L545 260L825 165"/>
+</g>
+<g fill="none" stroke="var(--n0ct-accent-500)" stroke-width="3">
+  <path d="M355 260L260 350M545 260L640 350"/>
+  <path d="M450 70L450 25"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
+  <text x="450" y="32" text-anchor="middle" font-size="21" font-weight="650">Prism at minimum deviation</text>
+  <text x="105" y="145">Incident ray</text><text x="715" y="145">Emergent ray</text>
+  <text x="330" y="245">r₁</text><text x="565" y="245">r₂</text>
+  <text x="445" y="110" text-anchor="end">A</text>
+  <text x="200" y="210">i</text><text x="690" y="210">e = i</text>
+  <text x="450" y="400" text-anchor="middle">r₁ = r₂ = A/2</text>
+  <text x="450" y="428" text-anchor="middle" fill="var(--n0ct-muted)" font-size="15">δₘ = 2i − A</text>
+</g>
+</svg>
