@@ -2,29 +2,29 @@
   <title id="matrix-dim-title">Matrix multiplication dimension rule</title>
   <desc id="matrix-dim-desc">An m by n matrix multiplied by an n by p matrix gives an m by p matrix. The inner dimensions n must match, and the product's outer dimensions m and p determine its order.</desc>
   <g font-family="Inter, Arial, sans-serif" fill="var(--n0ct-text-primary)">
-    <text x="420" y="36" text-anchor="middle" font-size="20" font-weight="700">Row count × matching inner dimension</text>
+    <text fill="var(--n0ct-text-primary)" x="420" y="36" text-anchor="middle" font-size="20" font-weight="700">Row count × matching inner dimension</text>
     <g transform="translate(70 76)">
       <rect x="0" y="0" width="170" height="145" rx="14" fill="var(--n0ct-primary)" opacity=".11" stroke="var(--n0ct-primary)" stroke-width="2"/>
-      <text x="85" y="58" text-anchor="middle" font-size="33" font-weight="700">A</text>
-      <text x="85" y="91" text-anchor="middle" font-size="20">m × n</text>
+      <text fill="var(--n0ct-text-primary)" x="85" y="58" text-anchor="middle" font-size="33" font-weight="700">A</text>
+      <text fill="var(--n0ct-text-primary)" x="85" y="91" text-anchor="middle" font-size="20">m × n</text>
       <text x="85" y="122" text-anchor="middle" font-size="14" fill="var(--n0ct-text-muted)">m rows, n columns</text>
     </g>
     <text x="270" y="158" text-anchor="middle" font-size="33" font-weight="600" fill="var(--n0ct-text-muted)">×</text>
     <g transform="translate(305 76)">
       <rect x="0" y="0" width="170" height="145" rx="14" fill="var(--n0ct-secondary)" opacity=".12" stroke="var(--n0ct-secondary)" stroke-width="2"/>
-      <text x="85" y="58" text-anchor="middle" font-size="33" font-weight="700">B</text>
-      <text x="85" y="91" text-anchor="middle" font-size="20">n × p</text>
+      <text fill="var(--n0ct-text-primary)" x="85" y="58" text-anchor="middle" font-size="33" font-weight="700">B</text>
+      <text fill="var(--n0ct-text-primary)" x="85" y="91" text-anchor="middle" font-size="20">n × p</text>
       <text x="85" y="122" text-anchor="middle" font-size="14" fill="var(--n0ct-text-muted)">n rows, p columns</text>
     </g>
     <text x="508" y="158" text-anchor="middle" font-size="33" font-weight="600" fill="var(--n0ct-text-muted)">=</text>
     <g transform="translate(545 76)">
       <rect x="0" y="0" width="225" height="145" rx="14" fill="var(--n0ct-accent)" opacity=".12" stroke="var(--n0ct-accent)" stroke-width="2"/>
-      <text x="112.5" y="58" text-anchor="middle" font-size="33" font-weight="700">AB</text>
-      <text x="112.5" y="91" text-anchor="middle" font-size="20">m × p</text>
+      <text fill="var(--n0ct-text-primary)" x="112.5" y="58" text-anchor="middle" font-size="33" font-weight="700">AB</text>
+      <text fill="var(--n0ct-text-primary)" x="112.5" y="91" text-anchor="middle" font-size="20">m × p</text>
       <text x="112.5" y="122" text-anchor="middle" font-size="14" fill="var(--n0ct-text-muted)">m rows, p columns</text>
     </g>
     <path d="M215 238 V254 H390 V238" stroke="var(--n0ct-primary)" stroke-width="2.5" fill="none"/>
     <path d="M450 238 V254 H475 V238" stroke="var(--n0ct-secondary)" stroke-width="2.5" fill="none"/>
-    <text x="420" y="282" text-anchor="middle" font-size="16" font-weight="600">Inner dimensions match: n = n</text>
+    <text fill="var(--n0ct-text-primary)" x="420" y="282" text-anchor="middle" font-size="16" font-weight="600">Inner dimensions match: n = n</text>
   </g>
 </svg>
