@@ -63,39 +63,80 @@ The workbook is a legacy practice resource. Questions were selected only where t
 
 ## Question-bank provenance and final counts
 
-Counts below are exact and refer to distinct questions, not subparts or headings.
+Counts below are exact and refer to distinct questions, not subparts or headings. Sources are tiered in the order required by the question-bank guidelines. A question is not called official-paper-verified merely because a third-party archive attributes it to an exam year.
 
 | Page | Final count | Provenance |
 |---|---:|---|
-| Boards Questions | **30** | 9 Elements of Mathematics; 13 Government of Odisha workbook; 8 original CHSE-style practice; 0 annual CHSE PYQs found in the reviewed public source set. |
+| Boards Questions | **30** | 9 Elements of Mathematics; 13 Government of Odisha workbook; 8 clearly labelled original CHSE-style practice; 0 annual CHSE PYQs found in the reviewed public source set. |
 | General MCQ | **25** | 25 selected Government of Odisha workbook MCQs; workbook practice, not annual PYQs. |
-| JEE Main | **20** | 4 2026 paper questions checked against NTA's published final key; 4 earlier paper transcriptions with secondary-source provenance; 12 original practice. |
-| JEE Advanced | **20** | 4 official-paper-verified PYQs (2021, 2022, 2024, 2025); 16 original practice. |
+| JEE Main | **20** | 4 NTA-paper/final-key-verified 2026 PYQs; 16 third-party paper records (11 MathonGo April 2023 + 5 UltraScholar). No original-practice filler. |
+| JEE Advanced | **20** | 4 official-paper-verified PYQs (2021, 2022, 2024, 2025); 16 third-party paper records from chapterwise archives/transcriptions. No original-practice filler. |
 | NEET | Not applicable | No Mathematics examination. |
 
 ### JEE Main source records
 
-The 2026 official-paper questions in the JEE Main bank are labelled by session/date and question number. Paper text and keyed answer were checked against the NTA paper/final-answer-key record where available. In particular:
+**Official-paper-verified tier — four questions**
+
+- JEE Main 2026 · 2 April · Shift 1 — official paper and NTA final key; the bank preserves the source's quotient-domain caveat (\(\alpha=\beta=0\) makes the printed quotient undefined).
+- JEE Main 2026 · 8 April · Shift 2 — official paper and NTA final-key mapping; system with infinitely many solutions.
+- JEE Main 2026 · 6 April · Shift 2 — official paper and NTA final-key mapping; homogeneous trigonometric system.
+- JEE Main 2026 · 6 April · Shift 1 — official paper and NTA final-key mapping; adjugate-of-adjugate matrix identity.
+
+Reference records:
 - [NTA JEE Main 2026 question paper — 2 April, Shift 1 (PDF)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf)
 - [NTA JEE Main 2026 final answer key (PDF)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf)
-- The other 2026 date/shift entries were checked against NTA's final-answer-key mapping; the question and answer calculations are also reproduced in the JEE Main bank so a student can verify the determinant condition independently.
+- The remaining date/shift entries were cross-checked against the NTA final-key mapping in the earlier source audit; all calculations are reproduced and recomputed in the question page.
 
-Older paper records in the Main bank are explicitly labelled **third-party paper transcription**, not official-paper-verified. These are:
-- JEE Main 2022 · 25 July · Shift 1
-- JEE Main 2022 · 27 June · Shift 1
-- JEE Main 2024 · 5 April · Shift 2
-- JEE Main 2025 · 24 January · Shift 1
+**Third-party paper-record tier — sixteen questions**
 
-Their displayed stems/answers were checked algebraically, but secondary transcription provenance is retained. They are not counted among the four NTA-key-verified 2026 items.
+Eleven questions are attributed to JEE Main 2023 April shifts in the [MathonGo April chapterwise compilation landing page](https://www.mathongo.com/iit-jee/jee-main-maths-chapter-wise-questions-with-solutions-april-2023) and its [Determinants PDF](https://files.exambash.com/uploads/Determinants%20-%20JEE%20Main%202023%20April%20Chapterwise%20PYQ%20-%20MathonGo.pdf). They cover 6 April Shift 1 and Shift 2; 8 April Shift 2; 10 April Shift 1 and Shift 2; 11 April Shift 1 and Shift 2; 12 April Shift 1; and 13 April Shift 1 and Shift 2. The displayed Q1–Q11 labels are compilation positions, not original exam question numbers.
 
-### JEE Advanced official-paper records
+Five further records are from the [UltraScholar JEE Main Determinants archive](https://app.ultrascholar.in/pyq/topics/jee-m-det): 25 February 2021 evening shift; 27 July 2021 morning shift; 24 June 2022 morning shift; 27 June 2022 morning shift; and 28 June 2022 morning shift. The archive's Q69/Q68 identifiers are retained only where its page explicitly supplies them.
 
-- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf#page=25) — system consistency and determinant value.
-- [JEE Advanced 2022 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2022_2_English.pdf#page=2) — singular matrix polynomial; the bank includes the factorisation and determinant calculation.
-- [JEE Advanced 2024 · Paper 1 (official PDF)](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf#page=5) — binary-entry third-order determinant count.
-- [JEE Advanced 2025 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions (PDF)](https://jeeadv.ac.in/documents/p2_solutions.pdf#page=3) — matrix intertwining condition and determinant options.
+The original NTA paper and final key were not independently retrieved for these sixteen records. They are therefore labelled third-party transcriptions, not official-paper-verified PYQs. Their mathematical statements and keyed answers were independently checked for this bank.
 
-Only these four are represented as official-paper-verified PYQs. The other sixteen are original practice questions, not past-paper questions.
+### JEE Advanced source records
+
+**Official-paper-verified tier — four questions**
+
+- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q54, consistency condition and determinant value. The older label Q7 in the superseded bank was wrong; the rebuilt page uses Q54.
+- [JEE Advanced 2022 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) — Q6, singular matrix polynomial.
+- [JEE Advanced 2024 · Paper 1 (official PDF)](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf) — Q10, binary-entry determinant count.
+- [JEE Advanced 2025 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions (PDF)](https://jeeadv.ac.in/documents/p2_solutions.pdf) — Q5, matrix intertwining and determinant statements.
+
+**Third-party paper-record tier — sixteen questions**
+
+- 2021 Paper 1 · Q11 — [Compass Learning](https://www.compasslearning.in/pyq/question/27933/jee-advanced-2021-determinants).
+- 2018 Paper 2 — [Compass Learning](https://www.compasslearning.in/pyq/question/28277/jee-advanced-2018-determinants).
+- 2015 Paper 1 — [Compass Learning](https://www.compasslearning.in/pyq/question/28668/jee-advanced-2015-determinants).
+- 2012 Paper 1 — [Compass Learning](https://www.compasslearning.in/pyq/question/29049/jee-advanced-2012-determinants).
+- 2011 Paper 2 · Q3 — [Compass Learning](https://www.compasslearning.in/pyq/question/29151/jee-advanced-2011-determinants).
+- 2016 Paper 1 · Q12 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/total-number-distinct-cccx-2x-4x-8x-3x-9x-27x-10-69d3ab42c05338d4e905b5b1).
+- 2017 Paper 1 · Q10 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/real-number-system-lll1-lx-l1-linear-equations-has-infinitely-many-69d3ab42c05338d4e905b5eb).
+- 2016 Paper 2 · linear-system statements — [Lyceuma](https://lyceuma.com/pyq/jee-advanced/2016-paper-2/q41-let-a-lambda-mu-r-consider-the-system-of-linear-equations-a-x-2-y).
+- 2014 Paper 1 · Q15 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/let-symmetric-matrix-with-integer-entries-then-invertible-69d3ab44c05338d4e905b66e).
+- 2014 Paper 1 · Q41 — [PremierGuru solution transcription](https://premierguru.in/jee-advanced/papers/2014-paper-1/question-41).
+- 2017 Paper 2 · Q11 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/ccccos-2x-cos-2x-sin-2x-cos-cos-sin-sin-sin-cos-then-69d3ab4cc05338d4e905ba28).
+- 2008 Paper 1 · Q24 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/consider-system-equations-tatement-system-equations-has-no-solution-69d3ab43c05338d4e905b609).
+- 2023 Paper 2 · Q12 — [ExamAbhyas chapter archive](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants).
+- 2022 Paper 1 · determinant-defined function/MSQ — [ExamAbhyas chapter archive](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants).
+- 2010 · 11 April · Paper 1 · Q16 — [Compass Learning](https://www.compasslearning.in/pyq/question/29323/jee-advanced-2010-determinants).
+- 2024 Paper 1 · positive-definite quadratic form — [EduRev](https://edurev.in/t/333804/jee-advanced-previous-year-questions-matrices-and-determinants).
+
+These sixteen remain explicitly labelled third-party records. Their mathematical answers were independently checked, but the source attribution alone is not treated as proof of official-paper identity. Matching-list question types found during research were excluded rather than converted into ordinary MCQs or split into ungradable pieces.
+
+### Audit and correction decisions
+
+- The previous Main bank's four older-question transcriptions plus twelve original questions did not follow the source-first quota. The replacement now uses the available paper-record tier before any original practice; no original filler remains.
+- The previous Advanced bank moved from four official questions directly to sixteen originals. The replacement uses sixteen separately sourced third-party paper records; no original filler remains.
+- Main and Advanced each contain exactly 20 distinct quiz blocks and one results component. Fill-blank blocks have a blank line before the horizontal-rule separator so Starlight Quiz receives a real horizontal-rule boundary and can hide the explanation until submission.
+- The 2011 Advanced cube-root-of-unity item's keyed count was recomputed as \(2\); the answer marker now matches the algebra.
+- The Main 13 April Shift 1 system's determinant is \(2(a-3)\), not \(-18(a-3)\). The rebuilt explanation now uses the correct determinant.
+- The 2017 Advanced determinant-function question uses the original determinant and its correct key (B and D); its derivative-root count and extremum check are shown.
+- The 2023 Advanced invertible-matrix count \(3780\) was independently checked by counting singular matrices (\(316\)) from \(ad=bc\); no unverified source key is copied blindly.
+- Question banks preserve native MCQ, MSQ and numeric-response types where the quiz system can grade them. Matching-list items are excluded with that limitation documented.
+- No separate NEET page, announcement, PWA notification, blog post or extra placeholder page was created.
+- A separate Rule Sheet is unnecessary: determinant properties and conditions are in the overview and formula sheet. The companion derivations page records the reproducible proofs.
 
 ## Revision-video record
 
