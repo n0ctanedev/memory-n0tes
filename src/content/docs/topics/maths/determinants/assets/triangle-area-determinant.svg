@@ -7,7 +7,7 @@
     </marker>
   </defs>
   <g font-family="Inter, Arial, sans-serif" fill="var(--n0ct-text-primary)">
-    <text x="420" y="34" text-anchor="middle" font-size="22" font-weight="700">Coordinate determinant = twice the signed area</text>
+    <text x="420" y="34" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="22" font-weight="700">Coordinate determinant = twice the signed area</text>
     <path d="M72 325 H750" stroke="var(--n0ct-text-muted)" stroke-width="2" marker-end="url(#axis-arrow)"/>
     <path d="M110 350 V65" stroke="var(--n0ct-text-muted)" stroke-width="2" marker-end="url(#axis-arrow)"/>
     <text x="760" y="331" font-size="17" fill="var(--n0ct-text-muted)">x</text>
@@ -21,13 +21,13 @@
     <circle cx="190" cy="260" r="6" fill="var(--n0ct-primary)"/>
     <circle cx="650" cy="290" r="6" fill="var(--n0ct-secondary)"/>
     <circle cx="390" cy="90" r="6" fill="var(--n0ct-accent)"/>
-    <text x="164" y="286" font-size="19" font-weight="700">A(x₁, y₁)</text>
-    <text x="658" y="313" font-size="19" font-weight="700">B(x₂, y₂)</text>
-    <text x="405" y="81" font-size="19" font-weight="700">C(x₃, y₃)</text>
+    <text x="164" y="286" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">A(x₁, y₁)</text>
+    <text x="658" y="313" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">B(x₂, y₂)</text>
+    <text x="405" y="81" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">C(x₃, y₃)</text>
     <rect x="660" y="92" width="150" height="116" rx="12" fill="var(--n0ct-surface-elevated)" stroke="var(--n0ct-border)" stroke-width="1.5"/>
-    <text x="735" y="124" text-anchor="middle" font-size="15" font-weight="700">Signed area</text>
-    <text x="735" y="153" text-anchor="middle" font-size="15">depends on</text>
-    <text x="735" y="180" text-anchor="middle" font-size="15">vertex order</text>
+    <text x="735" y="124" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15" font-weight="700">Signed area</text>
+    <text x="735" y="153" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15">depends on</text>
+    <text x="735" y="180" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15">vertex order</text>
     <text x="420" y="369" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">Absolute value gives a non-negative geometric area; zero means the three points are collinear.</text>
   </g>
 </svg>
