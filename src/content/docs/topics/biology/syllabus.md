@@ -13,7 +13,7 @@ sidebar:
 
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE | NEET UG 2026 |
 |---|---|---|---|
-| Sexual Reproduction in Flowering Plants (Botany) | Included; Unit VI Botany = 5 marks shared within Reproduction | Not included — JEE has no Biology paper. | Included — Unit 6, Reproduction |
+| [Sexual Reproduction in Flowering Plants (Botany)](/topics/biology/sexual-reproduction-in-flowering-plants/) | Included; Unit VI Botany = 5 marks shared within Reproduction | Not included — JEE has no Biology paper. | Included — Unit 6, Reproduction |
 | [Human Reproduction](/topics/biology/human-reproduction/) (Zoology) | Included; Unit VI Zoology = 11 marks shared with Reproductive Health | Not included. | Included — Unit 6 |
 | Reproductive Health (Zoology) | Included; same Unit VI Zoology 11-mark group | Not included. | Included — Unit 6 |
 | Principles of Inheritance and Variation (Botany + Zoology) | Included; Unit VII Botany 11 + Zoology 9 marks shared with Molecular Basis/Evolution | Not included. | Included — Unit 7, Genetics and Evolution |
