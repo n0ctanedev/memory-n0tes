@@ -70,7 +70,7 @@ Counts below are exact and refer to distinct questions, not subparts or headings
 | Boards Questions | **30** | 9 Elements of Mathematics; 13 Government of Odisha workbook; 8 clearly labelled original CHSE-style practice; 0 annual CHSE PYQs found in the reviewed public source set. |
 | General MCQ | **25** | 25 selected Government of Odisha workbook MCQs; workbook practice, not annual PYQs. |
 | JEE Main | **20** | 4 NTA-paper/final-key-verified 2026 PYQs; 16 third-party paper records (11 MathonGo April 2023 + 5 UltraScholar). No original-practice filler. |
-| JEE Advanced | **20** | 10 official-paper-verified PYQs (2008–2025 selected official-paper sessions); 10 third-party paper records from chapterwise archives/transcriptions. No original-practice filler. |
+| JEE Advanced | **20** | 10 official-paper-verified PYQs (2012–2025 selected official-paper sessions); 10 third-party paper records from chapterwise archives/transcriptions. No original-practice filler. |
 | NEET | Not applicable | No Mathematics examination. |
 
 ### JEE Main source records
