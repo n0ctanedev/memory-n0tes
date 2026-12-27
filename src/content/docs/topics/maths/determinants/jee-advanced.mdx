@@ -11,7 +11,7 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Determinants — JEE Advanced
 
-**20 distinct questions · 4 official-paper-verified PYQs + 16 third-party paper records.** No original-practice filler is used. Third-party records are explicitly distinguished from questions independently matched to an official paper.
+**20 distinct questions · 10 official-paper-verified PYQs + 10 third-party paper records.** No original-practice filler is used. Third-party records are explicitly distinguished from questions independently matched to an official paper.
 
 The latest published JEE Advanced syllabus is 2026. Its determinant scope includes determinants up to order three, minors/cofactors, determinant properties and transformations, adjoint/inverse, and linear systems. The official 2027 syllabus page still states “Coming soon” (checked 27 December 2026), so the 2026 syllabus is a provisional scope reference only.
 
@@ -156,20 +156,16 @@ $
 At $\lambda=2,6,3$, the values are $0,12,0$, respectively. Thus A and B only are correct.
 </Quiz>
 
-## II · Third-party paper records (not independently verified against the original paper)
-
-The following questions are attributed to the stated JEE Advanced/IIT-JEE year and paper by third-party chapter-wise archives or coaching transcriptions. Their solutions have been recomputed for this bank, but their identity has not been elevated to official-paper-verified status.
-
-<Quiz id="det-adv-third-2021-p1-q11" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2021 · Paper 1 · compilation Q11 · Compass Learning**
+<Quiz id="determinants-adv-2021-p1-q11" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2021 · Paper 1 · Q11 · answer independently recomputed**
 
 For the matrices
 $
-E=\begin{bmatrix}1&2&8\\2&3&13\\3&4&18\end{bmatrix},
+E=\begin{bmatrix}1&2&3\\2&3&4\\8&13&18\end{bmatrix},
 \quad
 P=\begin{bmatrix}1&0&0\\0&0&1\\0&1&0\end{bmatrix},
 \quad
-F=\begin{bmatrix}1&8&2\\3&18&4\\2&13&3\end{bmatrix},
+F=\begin{bmatrix}1&3&2\\8&18&13\\2&4&3\end{bmatrix},
 $
 and any non-singular $3\times3$ matrix $Q$, which statements are true?
 
@@ -185,8 +181,8 @@ $
 so its determinant is zero, equal to the sum of the two zero determinants on the right. This proves B. Since $|EF|=0$, statement C asserts $0>0$, which is false. Finally, trace is invariant under similarity and $\operatorname{tr}(F)=\operatorname{tr}(E)$, so both sides of D equal $2\operatorname{tr}(E)$.
 </Quiz>
 
-<Quiz id="det-adv-third-2018-p2" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2018 · Paper 2 · Compass Learning transcription**
+<Quiz id="determinants-adv-2018-p2-q8" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2018 · Paper 2 · Q8 · answer independently recomputed**
 
 Let $P$ be a $3\times3$ matrix whose entries all belong to $\{-1,0,1\}$. Find the maximum possible value of $\det P$.
 
@@ -208,8 +204,8 @@ $
 Therefore the maximum is $\boxed4$.
 </Quiz>
 
-<Quiz id="det-adv-third-2015-p1" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2015 · Paper 1 · Compass Learning transcription**
+<Quiz id="determinants-adv-2015-p1-q50" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2015 · Paper 1 · Q50 · official answer B and C**
 
 For real $\alpha$, which values satisfy
 $
@@ -235,8 +231,8 @@ $
 The algebraic solutions are $0,9,-9$, but $0$ is not among the four listed choices. Hence the correct listed options are B and C.
 </Quiz>
 
-<Quiz id="det-adv-third-2012-p1" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2012 · Paper 1 · Compass Learning transcription**
+<Quiz id="determinants-adv-2012-p1-q47" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2012 · Paper 1 · Q47 · official answer D**
 
 Let $P=[a_{ij}]$ be a $3\times3$ matrix and $Q=[b_{ij}]$, where
 $
@@ -257,6 +253,85 @@ $
 =\boxed{2^{13}}.
 $
 </Quiz>
+
+<Quiz id="determinants-adv-2017-p1-q46" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2017 · Paper 1 · Q46 · answer independently recomputed**
+
+For a real number $\alpha$, if
+$
+\begin{bmatrix}
+1&\alpha&\alpha^2\\
+\alpha&1&\alpha\\
+\alpha^2&\alpha&1
+\end{bmatrix}
+\begin{bmatrix}x\\y\\z\end{bmatrix}
+=
+\begin{bmatrix}1\\-1\\1\end{bmatrix}
+$
+has infinitely many solutions, find $1+\alpha+\alpha^2$.
+
+[[1]]
+
+---
+
+**Explanation:** Infinitely many solutions require the coefficient determinant to be zero:
+$
+\begin{vmatrix}
+1&\alpha&\alpha^2\\
+\alpha&1&\alpha\\
+\alpha^2&\alpha&1
+\end{vmatrix}
+=(1-\alpha^2)^2=0.
+$
+Hence $\alpha=\pm1$. At $\alpha=1$, the first and second equations have the same left-hand side but different right-hand sides, so the system is inconsistent. At $\alpha=-1$, all three equations reduce to $x-y+z=1$, giving infinitely many solutions. Therefore
+$
+1+\alpha+\alpha^2=1-1+1=\boxed1.
+$
+</Quiz>
+
+<Quiz id="determinants-adv-2020-p2-q4" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2020 · Paper 2 · Mathematics · Q4 · answer independently recomputed**
+
+Let $A$ be a $2\times2$ matrix such that
+$
+\operatorname{tr}(A)=3
+\qquad\text{and}\qquad
+\operatorname{tr}(A^3)=-18.
+$
+Find $\det(A)$.
+
+[[5]]
+
+---
+
+**Explanation:** Let the eigenvalues of $A$ be $r$ and $s$. Then
+$
+r+s=3,\qquad r^3+s^3=-18.
+$
+Using
+$
+r^3+s^3=(r+s)^3-3rs(r+s),
+$
+we obtain
+$
+-18=27-9rs
+\quad\Longrightarrow\quad
+rs=5.
+$
+Since $rs=\det(A)$, the required answer is $\boxed5$.
+</Quiz>
+
+## II · Third-party paper records (not independently verified against the original paper)
+
+The following questions are attributed to the stated JEE Advanced/IIT-JEE year and paper by third-party chapter-wise archives or coaching transcriptions. Their solutions have been recomputed for this bank, but their identity has not been elevated to official-paper-verified status.
+
+
+
+
+
+
+
+
 
 <Quiz id="det-adv-third-2011-p2" autoNumber={true} autoSubmit={true}>
 **Third-party paper record · JEE Advanced 2011 · Paper 2 · Compass Learning transcription**
@@ -315,40 +390,7 @@ $
 Thus $x^3=1$ or $x^3=-\tfrac56$. Each equation has exactly one real solution, so the total number of distinct real values is $\boxed2$.
 </Quiz>
 
-<Quiz id="det-adv-third-2017-p1-q10" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2017 · Paper 1 · Q10 · ExamAbhyas**
 
-For a real number $\alpha$, if
-$
-\begin{bmatrix}
-1&\alpha&\alpha^2\\
-\alpha&1&\alpha\\
-\alpha^2&\alpha&1
-\end{bmatrix}
-\begin{bmatrix}x\\y\\z\end{bmatrix}
-=
-\begin{bmatrix}1\\-1\\1\end{bmatrix}
-$
-has infinitely many solutions, find $1+\alpha+\alpha^2$.
-
-[[1]]
-
----
-
-**Explanation:** Infinitely many solutions require the coefficient determinant to be zero:
-$
-\begin{vmatrix}
-1&\alpha&\alpha^2\\
-\alpha&1&\alpha\\
-\alpha^2&\alpha&1
-\end{vmatrix}
-=(1-\alpha^2)^2=0.
-$
-Hence $\alpha=\pm1$. At $\alpha=1$, the first and second equations have the same left-hand side but different right-hand sides, so the system is inconsistent. At $\alpha=-1$, all three equations reduce to $x-y+z=1$, giving infinitely many solutions. Therefore
-$
-1+\alpha+\alpha^2=1-1+1=\boxed1.
-$
-</Quiz>
 
 <Quiz id="det-adv-third-2016-p2-system" autoNumber={true} autoSubmit={true}>
 **Third-party paper record · JEE Advanced 2016 · Paper 2 · Lyceuma transcription**
@@ -586,32 +628,7 @@ p^3-p^2=\boxed{p^3-p^2}.
 $
 </Quiz>
 
-<Quiz id="det-adv-third-2020-p1-q2" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2020 · Paper 1 · Q2 · EduRev chapterwise archive**
 
-Let $M$ be an invertible $3\times3$ matrix with real entries and let $I$ be the identity matrix of order $3$. If
-\[
-M^{-1}=\operatorname{adj}(\operatorname{adj}M),
-\]
-which statements are always true?
-
-- [ ] $M=I$
-- [x] $\det M=1$
-- [x] $M^2=I$
-- [x] $(\operatorname{adj}M)^2=I$
-
-**Explanation:** For an invertible matrix of order three,
-\[
-\operatorname{adj}(\operatorname{adj}M)=|M|M.
-\]
-Writing $d=|M|$, the given condition becomes
-\[
-M^{-1}=dM
-\quad\Longrightarrow\quad
-I=dM^2.
-\]
-Taking determinants gives $1=d^3|M|^2=d^5$. Since $d$ is real, $d=1$. Hence $M^2=I$. Also $\operatorname{adj}M=|M|M^{-1}=M^{-1}=M$, so $(\operatorname{adj}M)^2=M^2=I$. Therefore B, C and D are always true.
-</Quiz>
 
 <QuizResults />
 
