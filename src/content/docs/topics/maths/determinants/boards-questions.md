@@ -421,17 +421,17 @@ $
 
 $
 \begin{aligned}
-D=\begin{vmatrix}
+D&=\begin{vmatrix}
 1+x&1&1\\
 -x&x&0\\
 -x&0&x
-\end{vmatrix}
-&=
+\end{vmatrix}\\
+&=x^2\begin{vmatrix}
 1+x&1&1\\
 -1&1&0\\
 -1&0&1
-\end{vmatrix}.
-\end{aligned}
+\end{vmatrix}\\
+&=x^2(x+3)\end{aligned}
 $
 
 The remaining determinant is $x+3$. Hence
