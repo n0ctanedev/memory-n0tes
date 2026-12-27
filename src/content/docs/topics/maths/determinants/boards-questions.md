@@ -364,7 +364,7 @@ $
 
 (with repeated roots possible when parameter values coincide).
 
-### 8 - Use a row relation to evaluate a determinant
+### 8 - Evaluate a determinant by direct expansion
 
 **Original CHSE-style practice — not a PYQ**
 
@@ -378,11 +378,15 @@ D=\begin{vmatrix}
 \end{vmatrix}.
 $
 
-**Solution.** Here the second column plus the third column is not a fixed multiple of the first, so expand directly:
+**Solution.** Expand along the first row:
 
 $
 \begin{aligned}
-D&=1(15-9)-2(12-18)+3(4-10)\\
+D
+&=1\begin{vmatrix}5&9\\1&3\end{vmatrix}
+-2\begin{vmatrix}4&9\\2&3\end{vmatrix}
++3\begin{vmatrix}4&5\\2&1\end{vmatrix}\\
+&=1(15-9)-2(12-18)+3(4-10)\\
 &=6+12-18.
 \end{aligned}
 $
