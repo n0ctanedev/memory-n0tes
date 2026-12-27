@@ -1,0 +1,584 @@
+---
+title: "Ray Optics — JEE Advanced"
+description: "20 worked JEE Advanced/IIT-JEE optics PYQs from 2010–2026, with year and paper labels."
+sidebar:
+  label: "JEE Advanced"
+  order: 8
+tags: ["JEE Advanced Physics", "Ray Optics PYQ", "Refraction", "Spherical surfaces", "Lenses", "Mirrors", "Prisms", "TIR"]
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Ray Optics — JEE Advanced
+
+**20 paper-labelled questions · 2010–2026.** This bank follows the published **JEE Advanced 2026** Physics scope. The 2027 syllabus page had not published a syllabus at the time of the source audit, so this is not labelled as 2027-verified. The 2026 syllabus does not list microscopes or telescopes; those instruments remain in the CHSE/NEET notes and are deliberately not included in this Advanced bank.
+
+Question stems are reformatted from JEE Advanced/IIT-JEE papers. Paper labels and numerical answers are cross-checked against the paper-indexed source record; use the linked official paper archive for the original wording and figures. These solutions are independently worked below.
+
+## JEE Advanced 2026
+
+<Quiz id="ray-adv-01" title="JEE Advanced 2026 · Paper 1 · Lens in a liquid">
+A symmetric biconvex glass lens has refractive index $1.5$ and radii of curvature $+20\,\mathrm{cm}$ and $-20\,\mathrm{cm}$. It is immersed in a liquid of refractive index $n_L$. Which expression gives its power in dioptres?
+
+- [x] $P=15/n_L-10$
+- [ ] $P=10/n_L-15$
+- [ ] $P=15n_L-10$
+- [ ] $P=10n_L-15$
+
+---
+
+For a thin lens in a surrounding medium,
+
+$
+P=\left(\frac{n_{\rm lens}}{n_L}-1\right) \left(\frac1{R_1}-\frac1{R_2}\right)
+$
+
+With radii in metres:
+
+$
+\begin{aligned}
+P&=\left(\frac{1.5}{n_L}-1\right) \left(\frac1{0.20}+\frac1{0.20}\right) \\
+&=\boxed{\frac{15}{n_L}-10}\,\mathrm D
+\end{aligned}
+$
+
+Check: $P=+5\,\mathrm D$ in air, zero when $n_L=1.5$, and $-2.5\,\mathrm D$ when $n_L=2$.
+
+Source: [JEE Advanced 2026 Paper 1 — official paper archive](https://jeeadv.ac.in/past_qps/2026_1_English.pdf); question locator: [MolSynapse 2026 lens-in-liquid PYQ](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<Quiz id="ray-adv-02" title="JEE Advanced 2026 · Paper 2 · Q3">
+A thin prism has angle $A=6^\circ$. For the incident wavelength $\lambda$ in micrometres, its refractive index is
+
+$
+\mu(\lambda)=3\lambda+\frac{0.096}{\lambda^2}
+$
+
+Find the deviation at the wavelength for which the prism's deviation is minimum.
+
+- [ ] $3.6^\circ$
+- [x] $4.8^\circ$
+- [ ] $6.0^\circ$
+- [ ] $7.2^\circ$
+
+---
+
+For a thin prism, $\delta\approx(\mu-1)A$, so minimum deviation occurs at the minimum of $\mu(\lambda)$.
+
+$
+\begin{aligned}
+&\frac{d\mu}{d\lambda} \\
+&=3-\frac{0.192}{\lambda^3}=0 \\
+&\Rightarrow\lambda^3=0.064 \\
+&\Rightarrow\lambda=0.4\,\mu\mathrm m
+\end{aligned}
+$
+
+$
+\mu=3(0.4)+\frac{0.096}{0.16}=1.8
+$
+
+$
+\begin{aligned}
+&\delta_{\min}\approx(1.8-1)(6^\circ) \\
+&=\boxed{4.8^\circ}
+\end{aligned}
+$
+
+Source: [JEE Advanced 2026 Paper 2 — official paper archive](https://jeeadv.ac.in/past_qps/2026_2_English.pdf).
+</Quiz>
+
+## JEE Advanced 2025
+
+<Quiz id="ray-adv-03" title="JEE Advanced 2025 · Paper 2 · Q6 · Multiple correct">
+Two identical concave mirrors of focal length f face each other. A plane-parallel glass slab of thickness t and refractive index $n_0$ is placed midway between them, perpendicular to their common axis. A point source S is at the slab centre. For which mirror separations can the image coincide with S?
+
+- [x] $4f+(1-1/n_0)t$
+- [x] $2f+(1-1/n_0)t$
+- [ ] $4f+(n_0-1)t$
+- [ ] $2f+(n_0-1)t$
+
+---
+
+The slab changes the apparent optical distance: the source is seen at a reduced depth $t/n_0$ rather than its physical depth t. The optical separation correction therefore involves $(1-1/n_0)t$.
+
+Two return conditions are possible. One mirror alone returns the image to S when the apparent object distance to that mirror is $2f$; alternatively, one mirror sends a parallel beam to the other mirror, which returns it to S when the apparent distance is f. These give:
+
+$
+\boxed{D=4f+(1-1/n_0)t}\qquad\text{or}\qquad\boxed{D=2f+(1-1/n_0)t}
+$
+
+Source: [JEE Advanced 2025 Paper 2 — official paper archive](https://jeeadv.ac.in/past_qps/2025_2_English.pdf); [worked question record](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2024
+
+<Quiz id="ray-adv-04" title="JEE Advanced 2024 · Paper 2 · Q11">
+Two equilateral prisms are arranged with parallel corresponding sides in vacuum. Their refractive indices are $\sqrt{3/2}$ and $\sqrt3$. The ray emerging from the second prism is at minimum deviation. If the first prism's incidence angle is written as
+
+$
+\theta=\sin^{-1}\left[\sqrt{\frac32}\sin\left(\frac{\pi}{\beta}\right)\right],
+$
+
+find the integer $\beta$.
+
+- [ ] 6
+- [ ] 8
+- [x] 12
+- [ ] 15
+
+---
+
+For minimum deviation in the second equilateral prism, its internal ray angles are $30^\circ$ and the external incidence/emergence angle is $60^\circ$. At the parallel interface between prisms:
+
+$
+\begin{aligned}
+\sqrt{\frac32}\sin r_2&=\sin60^\circ \\
+&\Rightarrow r_2=45^\circ
+\end{aligned}
+$
+
+In the first prism, $r_1=60^\circ-45^\circ=15^\circ$. Snell's law at the first face gives:
+
+$
+\begin{aligned}
+\sin\theta&=\sqrt{\frac32}\sin15^\circ \\
+&=\sqrt{\frac32}\sin\left(\frac{\pi}{12}\right)
+\end{aligned}
+$
+
+Thus $\boxed{\beta=12}$.
+
+Source: [JEE Advanced 2024 Paper 2 — official paper archive](https://jeeadv.ac.in/past_qps/2024_2_English.pdf).
+</Quiz>
+
+## JEE Advanced 2022
+
+<Quiz id="ray-adv-05" title="JEE Advanced 2022 · Paper 2 · Moving mirror">
+A concave mirror of focal length 10 cm and an object both move along the principal axis. In the laboratory frame, the object moves towards the mirror at $15\,\mathrm{cm\,s^{-1}}$. At the instant when the object is 30 cm from the mirror, its real image is instantaneously at rest in the laboratory. Find the magnitude of the mirror speed.
+
+- [ ] $1\,\mathrm{cm\,s^{-1}}$
+- [ ] $2\,\mathrm{cm\,s^{-1}}$
+- [x] $3\,\mathrm{cm\,s^{-1}}$
+- [ ] $5\,\mathrm{cm\,s^{-1}}$
+
+---
+
+At that instant, the mirror-frame object distance is $u=-30\,\mathrm{cm}$ and $f=-10\,\mathrm{cm}$.
+
+$
+\begin{aligned}
+\frac1v+\frac1u&=\frac1f \\
+&\Rightarrow\frac1v=-\frac1{10}+\frac1{30} \\
+&=-\frac1{15}
+\end{aligned}
+$
+
+So $v=-15\,\mathrm{cm}$ and $m=-v/u=-1/2$. Differentiate the mirror equation in the mirror frame; the image velocity relative to the mirror is $-m^2$ times the object velocity relative to the mirror. Set the laboratory image velocity to zero:
+
+$
+\begin{aligned}
+V_m-\frac14(15-V_m)&=0 \\
+&\Rightarrow\frac54V_m=\frac{15}{4}
+\end{aligned}
+$
+
+$
+\boxed{V_m=3\,\mathrm{cm\,s^{-1}}}
+$
+
+Source: [JEE Advanced 2022 Paper 2](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<Quiz id="ray-adv-06" title="JEE Advanced 2022 · Paper 1 · Two separated lenses">
+Two thin lenses are 5 cm apart. An object is 20 cm left of lens 1. Match the four signed focal-length pairs (in cm) with final image positions measured from lens 2:
+
+(I) $f_1=+10$, $f_2=+15$; (II) $f_1=+10$, $f_2=-10$; (III) $f_1=+10$, $f_2=-20$; (IV) $f_1=-20$, $f_2=+10$.
+
+(P) 7.5 cm right; (Q) 60 cm right; (R) 30 cm left; (T) 30 cm right.
+
+- [x] I→P, II→R, III→Q, IV→T
+- [ ] I→Q, II→P, III→T, IV→R
+- [ ] I→P, II→T, III→R, IV→Q
+- [ ] I→T, II→R, III→Q, IV→P
+
+---
+
+For I–III, lens 1 forms its image 20 cm right of itself. This is a virtual object 15 cm right of lens 2. Applying the lens equation to lens 2 gives:
+- $f_2=+15$: $v_2=+7.5$ cm (P).
+- $f_2=-10$: $v_2=-30$ cm (R).
+- $f_2=-20$: $v_2=+60$ cm (Q).
+
+For IV, lens 1 has $f_1=-20$ cm and forms an image 10 cm left of itself. It is a real object 15 cm left of lens 2; with $f_2=+10$ cm, $v_2=+30$ cm (T).
+
+Hence the mapping is $\boxed{\mathrm{I\to P,\ II\to R,\ III\to Q,\ IV\to T}}$.
+
+Source: [JEE Advanced 2022 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<Quiz id="ray-adv-07" title="JEE Advanced 2022 · Paper 1 · Oblique rod and lens">
+A 2 cm rod makes an angle $2\pi/3$ with the principal axis of a thin convex lens of focal length 10 cm. The lens is $40/3$ cm from the rod's axial endpoint. The image rod makes an angle $\alpha=\pi/n$ with the axis. Find n.
+
+- [ ] 3
+- [ ] 4
+- [ ] 5
+- [x] 6
+
+---
+
+Resolve the rod into axial and transverse components: $2\cos60^\circ=1$ cm and $2\sin60^\circ=\sqrt3$ cm. The end points are imaged separately using the thin-lens equation; their axial image separation is $90/13$ cm and their transverse image separation is $30\sqrt3/13$ cm.
+
+$
+\begin{aligned}
+\tan\alpha&=\frac{30\sqrt3/13}{90/13} \\
+&=\frac1{\sqrt3}
+\end{aligned}
+$
+
+Thus $\alpha=\pi/6$, so $\boxed{n=6}$.
+
+Source: [JEE Advanced 2022 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2021
+
+<Quiz id="ray-adv-08" title="JEE Advanced 2021 · Paper 1 · Two-lens magnification">
+An extended object is 10 cm in front of a symmetric biconvex lens $L_1$. A symmetric biconcave lens $L_2$ is 10 cm behind it. Both lenses have refractive index 1.5, and each curved surface has radius of curvature magnitude 20 cm. Find the magnitude of total magnification.
+
+- [ ] 0.4
+- [x] 0.8
+- [ ] 1.3
+- [ ] 1.6
+
+---
+
+Lens-maker gives $f_1=+20$ cm and $f_2=-20$ cm. For lens 1, $u_1=-10$ cm:
+
+$
+\begin{aligned}
+\frac1{v_1}-\frac1{-10}&=\frac1{20} \\
+&\Rightarrow v_1=-20\,\mathrm{cm},\quad m_1=2
+\end{aligned}
+$
+
+This virtual image is 30 cm left of lens 2, so $u_2=-30$ cm:
+
+$
+\begin{aligned}
+\frac1{v_2}+\frac1{30}&=-\frac1{20} \\
+&\Rightarrow v_2=-12\,\mathrm{cm}
+\end{aligned}
+$
+
+$m_2=v_2/u_2=0.4$. Therefore $|m|=2(0.4)=\boxed{0.8}$.
+
+Source: [JEE Advanced 2021 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2019
+
+<Quiz id="ray-adv-09" title="JEE Advanced 2019 · Paper 2 · Optical bench">
+A 1.5 m optical bench has four equal divisions per centimetre. A convex lens is at the 75 cm mark, an object pin at 45 cm and its image pin at 135 cm. Find the percentage error in the measured focal length.
+
+- [ ] 0.69%
+- [x] 1.39%
+- [ ] 2.50%
+- [ ] 5.00%
+
+---
+
+Object and image distances are 30 cm and 60 cm, so $f=20$ cm. Least count is 0.25 cm; each distance is a difference of two readings, so $\Delta u=\Delta v=0.5$ cm.
+
+$
+\begin{aligned}
+&\frac{\Delta f}{f} \\
+&=f\left(\frac{\Delta u}{u^2}+\frac{\Delta v}{v^2}\right)
+\end{aligned}
+$
+
+$
+\begin{aligned}
+&=20(0.5)\left(\frac1{30^2}+\frac1{60^2}\right) \\
+&=0.01389
+\end{aligned}
+$
+
+Thus the percentage error is $\boxed{1.39\%}$.
+
+Source: [JEE Advanced 2019 Paper 2](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<Quiz id="ray-adv-10" title="JEE Advanced 2019 · Paper 1 · Two-material lens · Multiple correct">
+A thin convex lens is made from two materials of refractive indices n and $n+\Delta n$, with equal radii for its two external spherical surfaces. For $n=1.5$, $\Delta n=10^{-3}$ and original focal length 20 cm, which statements are correct?
+
+- [x] $|\Delta f|=0.02$ cm (to 2 decimal places).
+- [x] The first-order relation between $\Delta f/f$ and $\Delta n$ is unchanged if both curved surfaces are concave.
+- [ ] $|\Delta f|/f<\Delta n/n$.
+- [x] If $\Delta n<0$, then $\Delta f>0$.
+
+---
+
+The two plano-convex halves act as thin lenses in contact. Their powers add; to first order,
+
+$
+\frac{\Delta f}{f}\approx-\frac{\Delta n}{2(n-1)}
+$
+
+For the numerical values, $|\Delta f|=20(10^{-3})/[2(0.5)]=0.02$ cm. Reversing both radii changes the sign of both surface powers consistently, leaving the relative first-order relation unchanged. For option C, $|\Delta f|/f\approx\Delta n/[2(n-1)]$. Since $1<n<2$, $2(n-1)<2n$, so $1/[2(n-1)]>1/n$ and the stated less-than inequality is false. A negative $\Delta n$ reduces power, so focal length increases.
+
+Correct: $\boxed{\mathrm{A,\ B,\ D}}$.
+
+Source: [JEE Advanced 2019 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2016
+
+<Quiz id="ray-adv-11" title="JEE Advanced 2016 · Paper 1 · Plano-convex lens and reflection · Multiple correct">
+A plano-convex lens forms a real image twice the object size when an object is 30 cm from its curved face. Reflection from that curved surface produces a faint second image 10 cm behind the surface. Which statements are true?
+
+- [x] The refractive index of the lens is 2.5.
+- [ ] The radius of curvature is 45 cm.
+- [ ] The faint image is real and erect.
+- [x] The focal length of the lens is 20 cm.
+
+---
+
+The real image has $|m|=2$, so $v=60$ cm. Lens equation:
+
+$
+\begin{aligned}
+\frac1f&=\frac1{60}+\frac1{30}=\frac1{20} \\
+&\Rightarrow f=20\,\mathrm{cm}
+\end{aligned}
+$
+
+The curved face acts as a convex mirror for reflection. With object 30 cm in front and a virtual image 10 cm behind it, the mirror equation gives $R=30$ cm. For a plano-convex lens, $1/f=(\mu-1)/R$, hence $\mu=1+30/20=2.5$. The faint reflected image is virtual and erect, not real.
+
+Correct: $\boxed{\mathrm{A,\ D}}$.
+
+Source: [JEE Advanced 2016 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2015
+
+<Quiz id="ray-adv-12" title="JEE Advanced 2015 · Paper 1 · Two glass rods">
+Two identical glass rods ($\mu=1.5$) have one convex end each of radius 10 cm. A point source inside the first rod is 50 cm from its curved face. The curved faces are separated by distance d. Find d such that the rays inside the second rod are parallel to the axis.
+
+- [ ] 60 cm
+- [x] 70 cm
+- [ ] 80 cm
+- [ ] 90 cm
+
+---
+
+At the first glass-to-air curved surface, $u=-50$ cm and $R=-10$ cm:
+
+$
+\begin{aligned}
+&\frac1v-\frac{1.5}{-50} \\
+&=\frac{1-1.5}{-10}
+\end{aligned}
+$
+
+Hence $1/v=1/50$ and $v=50$ cm. The second air-to-glass surface must receive the rays as if they originate 20 cm to its left so the refracted beam is parallel. Therefore:
+
+$
+d=50+20=\boxed{70\,\mathrm{cm}}
+$
+
+Source: [JEE Advanced 2015 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<Quiz id="ray-adv-13" title="JEE Advanced 2015 · Paper 1 · Mirror–lens system in a medium">
+A concave mirror and a convex lens of focal length 10 cm are 50 cm apart. An object is 15 cm from the mirror. The magnitude of the overall image magnification is $M_1$ in air and $M_2$ when the setup is immersed in a medium of refractive index $7/6$. Find $M_2/M_1$.
+
+- [ ] 3
+- [ ] 5
+- [x] 7
+- [ ] 14
+
+---
+
+The mirror is unchanged by the surrounding medium. It forms a real image 30 cm to its right (towards the lens), with magnification magnitude 2. Since the mirror and lens are 50 cm apart, this intermediate image is 20 cm to the left of the lens and acts as the lens object. In air the lens forms an image 20 cm away, so $M_1=2$.
+
+In the medium, the lens's relative index is $(1.5)/(7/6)=9/7$. Its focal length becomes 17.5 cm. With object distance 20 cm, the image distance is 140 cm and lens magnification magnitude is 7. Including the mirror, $M_2=14$.
+
+$
+\boxed{\frac{M_2}{M_1}=\frac{14}{2}=7}
+$
+
+Source: [JEE Advanced 2015 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2014
+
+<Quiz id="ray-adv-14" title="JEE Advanced 2014 · Paper 1 · Thin film on a curved surface · Multiple correct">
+A thin uniform film of refractive index 1.4 coats a convex spherical surface of radius R at the end of a glass cylinder of refractive index 1.5. The film is thin enough that both of its surfaces have radius R. For collimated light, which focal-length magnitudes are correct?
+
+- [x] Air to glass through the film: $|f_1|=3R$.
+- [ ] Air to glass through the film: $|f_1|=2.8R$.
+- [x] Glass to air through the film: $|f_2|=2R$.
+- [ ] Glass to air through the film: $|f_2|=1.4R$.
+
+---
+
+Treat the film as a thin layer, so the two coincident surface contributions combine to the net paraxial power for the full transition. For air-to-glass transmission the net power is $(n_2-n_0)/R=(1.5-1)/R=0.5/R$. The formed image lies in glass, so the surface-refraction relation gives $n_2/v_1=0.5/R$. Hence $|f_1|=|v_1|=1.5R/0.5=3R$.
+
+For glass-to-air transmission the signed curvature reverses and the output medium has index 1; the corresponding image distance is $|f_2|=2R$. Thus $|f_1|=3R$ and $|f_2|=2R$.
+
+Correct: $\boxed{\mathrm{A,\ C}}$.
+
+Source: [JEE Advanced 2014 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2013
+
+<Quiz id="ray-adv-15" title="JEE Advanced 2013 · Paper 1 · Plano-convex lens">
+A plano-convex lens forms a real image 8 m behind the lens, one-third the size of the object. The wavelength in the lens is two-thirds its free-space wavelength. Find the radius of curvature of its curved surface.
+
+- [ ] 1 m
+- [ ] 2 m
+- [x] 3 m
+- [ ] 6 m
+
+---
+
+$m=-1/3=v/u$ and $v=+8$ m, so $u=-24$ m. The refractive index is $\mu=\lambda_0/\lambda=3/2$.
+
+$
+\begin{aligned}
+\frac1f&=\frac1v-\frac1u \\
+&=\frac18+\frac1{24} \\
+&=\frac16
+\end{aligned}
+$
+
+For a plano-convex lens, $1/f=(\mu-1)/R=1/(2R)$. Thus $f=6$ m and $\boxed{R=3\,\mathrm m}$.
+
+Source: [JEE Advanced 2013 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2012
+
+<Quiz id="ray-adv-16" title="JEE Advanced 2012 · Paper 1 · Two-material biconvex lens">
+A biconvex lens is formed by joining two thin plano-convex lenses of refractive indices 1.5 and 1.2. Both curved surfaces have radius 14 cm. An object is 40 cm in front of the combination. Find the image distance.
+
+- [ ] −280 cm
+- [x] +40 cm
+- [ ] +21.5 cm
+- [ ] +13.3 cm
+
+---
+
+The two component powers are:
+
+$
+P_1=\frac{1.5-1}{14}=\frac1{28}\,\mathrm{cm}^{-1}, \qquad P_2=\frac{1.2-1}{14}=\frac1{70}\,\mathrm{cm}^{-1}
+$
+
+Thus $1/F=1/28+1/70=1/20$, so $F=20$ cm. The object is at $2F$, so the image is at $+2F$:
+
+$
+\boxed{v=+40\,\mathrm{cm}}
+$
+
+Source: [JEE Advanced 2012 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2011
+
+<Quiz id="ray-adv-17" title="JEE Advanced 2011 · Paper 2 · Curved oil surface">
+A tank is 18 cm deep and contains water of refractive index $4/3$. An oil layer of index $7/4$ has a convex surface of radius 6 cm. An object is 24 cm above the water surface. Treat the curved oil surface as a thin lens and find the height x of its image above the bottom of the tank.
+
+- [ ] 1 cm
+- [x] 2 cm
+- [ ] 4 cm
+- [ ] 6 cm
+
+---
+
+At the air-to-oil curved surface, $u=-24$ cm and $R=+6$ cm:
+
+$
+\begin{aligned}
+&\frac{7/4}{v}-\frac1{-24} \\
+&=\frac{7/4-1}{6}
+\end{aligned}
+$
+
+This gives $v=21$ cm. At the plane oil-to-water boundary, use $n_2/v_2=n_1/u_2$:
+
+$
+\begin{aligned}
+\frac{4/3}{v_2}&=\frac{7/4}{21} \\
+&\Rightarrow v_2=16\,\mathrm{cm}
+\end{aligned}
+$
+
+The image is 16 cm below the water surface. The tank is 18 cm deep, so $x=18-16=\boxed{2\,\mathrm{cm}}$ above the bottom.
+
+Source: [JEE Advanced 2011 Paper 2](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## JEE Advanced 2010
+
+<Quiz id="ray-adv-18" title="JEE Advanced 2010 · Paper 2 · Convex mirror motion">
+An object approaches a convex mirror of radius of curvature 20 m along its principal axis. Its virtual image moves from $25/3$ m to $50/7$ m from the pole in 30 s. Find the object's speed in km/h.
+
+- [ ] 1 km/h
+- [ ] 2 km/h
+- [x] 3 km/h
+- [ ] 4 km/h
+
+---
+
+The focal length is $f=+10$ m. The mirror equation gives object distances $u_1=-50$ m and $u_2=-25$ m for the two image positions. The object travels 25 m in 30 s:
+
+$
+\begin{aligned}
+v&=\frac{25}{30}\,\mathrm{m\,s^{-1}} \\
+&=3\,\mathrm{km\,h^{-1}}
+\end{aligned}
+$
+
+Source: [JEE Advanced 2010 Paper 2](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<Quiz id="ray-adv-19" title="JEE Advanced 2010 · Paper 2 · Lens and plane mirror">
+A convex lens of focal length 15 cm is 10 cm in front of a plane mirror. An object is 30 cm in front of the lens. Find the final image nature and its distance from the mirror.
+
+- [ ] Virtual, 16 cm from mirror
+- [x] Real, 16 cm from mirror
+- [ ] Virtual, 20 cm from mirror
+- [ ] Real, 20 cm from mirror
+
+---
+
+The object is at $2f$, so the first pass through the lens forms an image 30 cm behind the lens, which is 20 cm behind the plane mirror. The mirror reflects this position to 20 cm in front of the mirror, 10 cm beyond the lens on its object side for the return pass. Treating that point as a virtual object for the returning rays, the second lens pass forms a real image 6 cm to the object side of the lens. It is therefore 10+6=16 cm from the mirror.
+
+Source: [JEE Advanced 2010 Paper 2](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+## IIT-JEE 2007
+
+<Quiz id="ray-adv-20" title="IIT-JEE 2007 · Concave mirror and parallax">
+In the u-v method for finding the focal length of a concave mirror, an object pin is at distance x from the pole. An observer looks along the principal axis at the pin and its inverted image. When the observer shifts their eye to the left, the image appears to shift to the right relative to the object. Which range is correct?
+
+- [ ] $x<f$
+- [x] $f<x<2f$
+- [ ] $x=2f$
+- [ ] $x>2f$
+
+---
+
+The image appears to shift opposite to the eye's movement, so it is nearer the eye than the object. For a real image this means the image is farther from the mirror than the object: $v>x$. For a concave mirror this occurs when the object lies between F and C.
+
+$
+\boxed{f<x<2f}
+$
+
+Source: [IIT-JEE 2007 mirror parallax PYQ record](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
+</Quiz>
+
+<QuizResults />

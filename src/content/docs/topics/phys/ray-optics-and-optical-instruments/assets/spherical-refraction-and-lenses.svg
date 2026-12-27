@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">Refraction at a spherical surface and thin lens</title>
+<desc id="desc">Left panel illustrates a ray from an object refracted at a convex spherical boundary, with principal axis, centre of curvature and radius. Right panel shows a convex lens with an incident parallel ray converging through the focus.</desc>
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2">
+  <path d="M35 215H420M480 215H865"/>
+</g>
+<g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="5" stroke-linecap="round">
+  <path d="M285 75Q355 215 285 355"/>
+  <path d="M650 80Q555 215 650 350"/>
+</g>
+<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="7 6">
+  <path d="M110 215H375"/>
+  <path d="M565 215H840"/>
+  <path d="M355 90V338"/>
+</g>
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M75 110L285 215L355 300"/>
+  <path d="M75 215L285 215L355 215"/>
+  <path d="M75 320L285 215L355 130" stroke-dasharray="8 6"/>
+  <path d="M510 110H650L785 215"/>
+  <path d="M510 215H650L785 215"/>
+  <path d="M510 320H650L785 215"/>
+</g>
+<g fill="var(--n0ct-accent-500)">
+  <circle cx="285" cy="215" r="6"/><circle cx="355" cy="215" r="6"/>
+  <circle cx="785" cy="215" r="6"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
+  <text fill="var(--n0ct-text-primary)" x="225" y="42" text-anchor="middle" font-size="21" font-weight="650">Spherical interface</text>
+  <text fill="var(--n0ct-text-primary)" x="355" y="194">C</text><text fill="var(--n0ct-text-primary)" x="282" y="245">P</text><text fill="var(--n0ct-text-primary)" x="322" y="187">R</text>
+  <text fill="var(--n0ct-text-primary)" x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Converging thin lens</text>
+  <text fill="var(--n0ct-text-primary)" x="785" y="245">F</text><text x="650" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Optical centre O</text>
+  <text x="785" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Principal focus</text>
+  <text x="220" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Paraxial refraction; use directed R</text>
+</g>
+</svg>

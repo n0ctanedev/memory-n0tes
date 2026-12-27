@@ -21,7 +21,7 @@ sidebar:
 | Electromagnetic Induction | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Alternating Current | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Electromagnetic Waves | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
-| Ray Optics and Optical Instruments | Included; same 18-mark combined group | Included — Unit 16, Optics | Included — Unit 16, Optics |
+| [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) | Included; same 18-mark combined group | Included — Unit 16, Optics | Included — Unit 16, Optics |
 | Wave Optics | Included; same 18-mark combined group | Included — Unit 16 | Included — Unit 16 |
 | Dual Nature of Radiation and Matter | Included; combined group VII+VIII = 12 marks shared with Chapters 12–13 | Included — Unit 17, Dual Nature | Included — Unit 17, Dual Nature |
 | [Atoms](/topics/phys/atoms-and-nuclei/) | Included; same 12-mark combined group | Included — Unit 18, Atoms and Nuclei | Included — Unit 18, Atoms and Nuclei |
@@ -182,6 +182,8 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - Included.
 
 ### P9. Ray Optics and Optical Instruments
+
+**Chapter notes:** [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/).
 
 **CHSE Odisha**
 - Reflection and spherical mirrors; mirror formula.

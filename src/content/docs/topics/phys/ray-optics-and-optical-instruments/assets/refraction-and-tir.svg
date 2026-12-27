@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
+<title id="title">Refraction, critical angle and optical fibre total internal reflection</title>
+<desc id="desc">Left panel shows a ray refracting from a rarer medium into a denser medium and a separate ray undergoing total internal reflection above the critical angle. Right panel shows light guided in a high-index fibre core by repeated reflection at lower-index cladding boundaries.</desc>
+<g stroke="var(--n0ct-border)" stroke-width="2" fill="none">
+  <path d="M40 215H425"/>
+  <path d="M620 85V340M620 85H860M620 340H860"/>
+</g>
+<g fill="var(--n0ct-surface)">
+  <path d="M40 215H425V380H40Z" opacity=".45"/>
+  <rect x="620" y="110" width="240" height="205" rx="28" opacity=".3"/>
+</g>
+<g stroke="var(--n0ct-text-muted)" stroke-width="2.2" stroke-dasharray="6 6">
+  <path d="M230 60V365"/>
+  <path d="M620 215H860"/>
+</g>
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M80 75L230 215L330 345"/>
+  <path d="M80 355L230 215L380 355" stroke-dasharray="9 7"/>
+  <path d="M640 165L705 265L770 165L835 265" stroke-width="5"/>
+</g>
+<g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="3">
+  <path d="M230 215L280 215"/>
+  <path d="M230 215L230 275"/>
+  <path d="M640 143H840M640 287H840"/>
+</g>
+<g fill="var(--n0ct-accent-500)">
+  <circle cx="230" cy="215" r="6"/>
+  <circle cx="705" cy="265" r="5"/>
+  <circle cx="770" cy="165" r="5"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif">
+  <text fill="var(--n0ct-text-primary)" x="225" y="34" text-anchor="middle" font-size="21" font-weight="650">Plane interface</text>
+  <text fill="var(--n0ct-text-primary)" x="75" y="55" font-size="16">Rarer medium n₁</text>
+  <text fill="var(--n0ct-text-primary)" x="72" y="392" font-size="16">Denser medium n₂ &gt; n₁</text>
+  <text fill="var(--n0ct-text-primary)" x="244" y="198" font-size="16">i</text>
+  <text fill="var(--n0ct-text-primary)" x="286" y="250" font-size="16">r</text>
+  <text x="80" y="425" font-size="15" fill="var(--n0ct-text-muted)">TIR requires n₁ &gt; n₂ and i &gt; C</text>
+  <text fill="var(--n0ct-text-primary)" x="740" y="48" text-anchor="middle" font-size="21" font-weight="650">Optical fibre</text>
+  <text fill="var(--n0ct-text-primary)" x="740" y="101" text-anchor="middle" font-size="16">Lower-index cladding</text>
+  <text fill="var(--n0ct-text-primary)" x="740" y="234" text-anchor="middle" font-size="18" font-weight="650">Higher-index core</text>
+  <text fill="var(--n0ct-text-primary)" x="740" y="365" text-anchor="middle" font-size="16">Repeated total internal reflection</text>
+</g>
+</svg>
