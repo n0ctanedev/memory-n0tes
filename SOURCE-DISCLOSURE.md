@@ -80,6 +80,7 @@ These archives are used to discover question identities, locate paper scans and 
 - **NTA NEET UG 2025 final answer key, booklet Code 48:** official key used to confirm the selected option for C7 question 66; the chapter's question wording remains transcribed from secondary paper copies: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/06/2025061450.pdf.
 - **Next Toppers - 12th Science — Tapur Ma'am, complete C7 one-shot:** public Hindi video, 28 September 2025: https://www.youtube.com/watch?v=7yCbbjWrE6A.
 - **Next Toppers - 12th Science — Tapur Ma'am, C7 named-reactions recap:** public Hindi supplementary video, 13 January 2026: https://www.youtube.com/watch?v=5UsGrHc-TH4.
+- **C7 Quick Revision — maintainer-supplied YouTube video:** https://youtu.be/r8e5NTkQaw0?si=1rrfc4pxuKapf0fF. The title, channel, spoken language, educator, publication date and runtime were not independently verified.
 
 ## Chemistry — Aldehydes, Ketones and Carboxylic Acids (C8)
 
@@ -96,8 +97,7 @@ These archives are used to discover question identities, locate paper scans and 
 - **Gyan2U:** third-party JEE Main chapter archive, used as a question locator: https://gyan2u.com/answer-keys/jee-main/chapters/chemistry/aldehydes-ketones-and-carboxylic-acids.
 - **NEET Master Academy:** third-party NEET question transcription archive; the reported NTA-final-key status does not make the question wording an official NTA paper: https://www.neetmaster.academy/neet-previous-year-papers.
 - **Next Toppers - 12th Science — Tapur Ma'am, C8 complete chapter one-shot:** public Hindi lesson: https://www.youtube.com/watch?v=tfM6-iEd6Ac.
-- **C8 Rapid Revision 1:** maintainer-supplied YouTube URL embedded in the chapter overview; title/channel metadata not independently verified: https://youtu.be/r8e5NTkQaw0?si=1rrfc4pxuKapf0fF.
-- **C8 Rapid Revision 2:** maintainer-supplied YouTube URL embedded in the chapter overview; title/channel metadata not independently verified: https://youtu.be/ivf9km8xnAY?si=n0EPCID0qZCDG3ct.
+- **C8 Quick Revision — maintainer-supplied YouTube video:** https://youtu.be/ivf9km8xnAY?si=n0EPCID0qZCDG3ct. Assigned to C8; title, channel, spoken language, educator, publication date and runtime were not independently verified.
 
 ## Educators and revision-video references
 
