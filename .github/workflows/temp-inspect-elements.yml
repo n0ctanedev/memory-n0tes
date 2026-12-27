@@ -15,42 +15,42 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes poppler-utils python3-pil
-      - name: Download prescribed Elements PDF
+      - name: Download prescribed Elements Part 1 PDF
         run: |
-          mkdir -p /tmp/elements
-          curl --fail --location --retry 4 --retry-all-errors 'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/%2B2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf' --output /tmp/elements/part-2.pdf
-          file /tmp/elements/part-2.pdf
-          pdfinfo /tmp/elements/part-2.pdf | tee /tmp/elements/pdfinfo.txt
-          sha256sum /tmp/elements/part-2.pdf | tee /tmp/elements/sha256.txt
-          pdftotext -layout -enc UTF-8 /tmp/elements/part-2.pdf /tmp/elements/part-2.txt
-          pdftoppm -f 1 -l 12 -png -r 130 /tmp/elements/part-2.pdf /tmp/elements/front
-          pdftoppm -jpeg -jpegopt quality=75 -scale-to 300 /tmp/elements/part-2.pdf /tmp/elements/thumb
+          mkdir -p /tmp/elements-part-1
+          curl --fail --location --retry 4 --retry-all-errors 'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math_Part-1_Sc2_Math1.pdf' --output /tmp/elements-part-1/part-1.pdf
+          file /tmp/elements-part-1/part-1.pdf
+          pdfinfo /tmp/elements-part-1/part-1.pdf | tee /tmp/elements-part-1/pdfinfo.txt
+          sha256sum /tmp/elements-part-1/part-1.pdf | tee /tmp/elements-part-1/sha256.txt
+          pdftotext -layout -enc UTF-8 /tmp/elements-part-1/part-1.pdf /tmp/elements-part-1/part-1.txt
+          pdftoppm -f 1 -l 12 -png -r 140 /tmp/elements-part-1/part-1.pdf /tmp/elements-part-1/front
+          pdftoppm -jpeg -jpegopt quality=78 -scale-to 360 /tmp/elements-part-1/part-1.pdf /tmp/elements-part-1/thumb
       - name: Build visual page map
         run: |
           python3 - <<'PY'
           from pathlib import Path
-          from PIL import Image, ImageDraw, ImageFont
-          root = Path('/tmp/elements')
+          from PIL import Image, ImageDraw
+          root = Path('/tmp/elements-part-1')
           pages = sorted(root.glob('thumb-*.jpg'))
           font = ImageFont.load_default()
           for batch_start in range(0, len(pages), 20):
               batch = pages[batch_start:batch_start+20]
-              sheet = Image.new('RGB', (5*210, 4*300), 'white')
+              sheet = Image.new('RGB', (5*250, 4*380), 'white')
               draw = ImageDraw.Draw(sheet)
               for j, path in enumerate(batch):
                   img = Image.open(path).convert('RGB')
-                  img.thumbnail((200, 270))
-                  x = (j % 5)*210 + 5
-                  y = (j // 5)*300 + 25
+                  img.thumbnail((240, 345))
+                  x = (j % 5)*250 + 5
+                  y = (j // 5)*380 + 25
                   sheet.paste(img, (x, y))
                   draw.text((x, y-18), f'PDF page {batch_start+j+1}', fill='black', font=font)
-              sheet.save(root / f'contact-{batch_start//20+1:02d}.jpg', quality=86)
+              sheet.save(root / f'contact-{batch_start//20+1:02d}.jpg', quality=88)
           print(f'Created {len(pages)} page thumbnails in {(len(pages)+19)//20} contact sheets.')
           PY
       - name: Upload inspection artifact
         uses: actions/upload-artifact@v4
         with:
-          name: elements-determinants-inspection
-          path: /tmp/elements/
+          name: elements-part-1-inspection
+          path: /tmp/elements-part-1/
           if-no-files-found: error
           retention-days: 1
