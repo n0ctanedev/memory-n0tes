@@ -1,27 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title desc">
-  <title id="title">Shortest distance between skew lines</title>
-  <desc id="desc">Two non-parallel skew lines with a segment joining them perpendicular to both directions; the segment is the shortest distance.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-labelledby="title desc">
+  <title id="title">Shortest distance between two skew lines in three dimensions</title>
+  <desc id="desc">A true three-dimensional oblique projection of two skew, non-intersecting, non-coplanar lines. L1 has direction (1,0,1), L2 has direction (0,1,0). P(1,0,1) and Q(0,0,2) are the feet of the common perpendicular PQ, with PQ perpendicular to both line directions and length square root of 2. The x, y and z axes are colour-coded.</desc>
   <defs>
-    <marker id="lineA" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-      <path d="M0 0 L6 3 L0 6" fill="none" stroke="var(--n0ct-accent-primary)" stroke-width="1.2"/>
+    <marker id="skew-axis-x" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-primary)"/>
     </marker>
-    <marker id="lineB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-      <path d="M0 0 L6 3 L0 6" fill="none" stroke="var(--n0ct-accent-secondary)" stroke-width="1.2"/>
+    <marker id="skew-axis-y" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-secondary)"/>
+    </marker>
+    <marker id="skew-axis-z" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-accent)"/>
+    </marker>
+    <marker id="skew-line-one" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-primary)"/>
+    </marker>
+    <marker id="skew-line-two" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-secondary)"/>
+    </marker>
+    <marker id="skew-distance" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="var(--n0ct-accent)"/>
     </marker>
   </defs>
-  <path d="M62 275 L532 83" fill="none" stroke="var(--n0ct-accent-primary)" stroke-width="4" stroke-linecap="round" marker-end="url(#lineA)"/>
-  <path d="M115 64 L500 264" fill="none" stroke="var(--n0ct-accent-secondary)" stroke-width="4" stroke-linecap="round" marker-end="url(#lineB)"/>
-  <path d="M330 165 L357 203" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="3" stroke-dasharray="5 4"/>
-  <circle cx="330" cy="165" r="5" fill="var(--n0ct-accent-primary)"/>
-  <circle cx="357" cy="203" r="5" fill="var(--n0ct-accent-secondary)"/>
-  <path d="M322 175 L331 180 L336 172" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
-  <path d="M349 194 L357 189 L362 197" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
-  <g font-family="inherit" font-size="17" fill="var(--n0ct-text-primary)">
-    <text fill="var(--n0ct-text-primary)" x="500" y="67">L₁</text>
-    <text fill="var(--n0ct-text-primary)" x="85" y="48">L₂</text>
-    <text fill="var(--n0ct-text-primary)" x="371" y="193">d</text>
-    <text fill="var(--n0ct-text-primary)" x="343" y="147">P</text>
-    <text fill="var(--n0ct-text-primary)" x="371" y="223">Q</text>
-    <text x="205" y="324" font-size="15" fill="var(--n0ct-text-muted)">PQ ⟂ direction(L₁) and PQ ⟂ direction(L₂)</text>
+
+  <!-- Three distinct coordinate axes share the same origin O. -->
+  <path d="M150 300 L452 350" fill="none" stroke="var(--n0ct-primary)" stroke-width="3" stroke-linecap="round" marker-end="url(#skew-axis-x)"/>
+  <path d="M150 300 L42 376" fill="none" stroke="var(--n0ct-secondary)" stroke-width="3" stroke-linecap="round" marker-end="url(#skew-axis-y)"/>
+  <path d="M150 300 L150 54" fill="none" stroke="var(--n0ct-accent)" stroke-width="3" stroke-linecap="round" marker-end="url(#skew-axis-z)"/>
+  <circle cx="150" cy="300" r="4" fill="var(--n0ct-text-primary)"/>
+
+  <!-- L1: r = t(1,0,1). Its closest point to L2 is P=(1,0,1). -->
+  <path d="M82 354 L335 150" fill="none" stroke="var(--n0ct-primary)" stroke-width="5" stroke-linecap="round" marker-end="url(#skew-line-one)"/>
+  <!-- L2: r = (0,0,2) + s(0,1,0). Its closest point is Q=(0,0,2). -->
+  <path d="M270 52 L30 220" fill="none" stroke="var(--n0ct-secondary)" stroke-width="5" stroke-linecap="round" marker-end="url(#skew-line-two)"/>
+
+  <!-- The common perpendicular joins P=(1,0,1) to Q=(0,0,2). -->
+  <path d="M234 232 L150 136" fill="none" stroke="var(--n0ct-accent)" stroke-width="4.5" stroke-linecap="round" marker-end="url(#skew-distance)"/>
+  <circle cx="234" cy="232" r="6" fill="var(--n0ct-primary)" stroke="var(--n0ct-surface)" stroke-width="2"/>
+  <circle cx="150" cy="136" r="6" fill="var(--n0ct-secondary)" stroke="var(--n0ct-surface)" stroke-width="2"/>
+
+  <g font-family="inherit" font-weight="600">
+    <text x="462" y="356" font-size="17" fill="var(--n0ct-text-primary)">x</text>
+    <text x="23" y="393" font-size="17" fill="var(--n0ct-text-primary)">y</text>
+    <text x="161" y="56" font-size="17" fill="var(--n0ct-text-primary)">z</text>
+    <text x="132" y="322" font-size="15" fill="var(--n0ct-text-primary)">O</text>
+
+    <text x="342" y="145" font-size="18" fill="var(--n0ct-text-primary)">L₁</text>
+    <text x="30" y="241" font-size="18" fill="var(--n0ct-text-primary)">L₂</text>
+    <text x="244" y="250" font-size="15" fill="var(--n0ct-text-primary)">P(1, 0, 1)</text>
+    <text x="162" y="127" font-size="15" fill="var(--n0ct-text-primary)">Q(0, 0, 2)</text>
+    <text x="175" y="183" font-size="16" fill="var(--n0ct-text-primary)">PQ</text>
+  </g>
+
+  <g font-family="inherit" font-size="15">
+    <text x="410" y="74" fill="var(--n0ct-text-primary)" font-weight="600">Direction vectors</text>
+    <text x="410" y="99" fill="var(--n0ct-text-muted)">u = (1, 0, 1)</text>
+    <text x="410" y="122" fill="var(--n0ct-text-muted)">v = (0, 1, 0)</text>
+    <text x="410" y="157" fill="var(--n0ct-text-primary)" font-weight="600">Common perpendicular</text>
+    <text x="410" y="182" fill="var(--n0ct-text-muted)">PQ = (-1, 0, 1)</text>
+    <text x="410" y="205" fill="var(--n0ct-text-muted)">PQ · u = 0</text>
+    <text x="410" y="228" fill="var(--n0ct-text-muted)">PQ · v = 0</text>
+    <text x="410" y="265" fill="var(--n0ct-text-primary)" font-weight="600">Shortest distance</text>
+    <text x="410" y="291" fill="var(--n0ct-accent)" font-size="19" font-weight="700">d = |PQ| = √2</text>
+    <text x="410" y="325" fill="var(--n0ct-text-muted)" font-size="13">Illustrative coordinates;</text>
+    <text x="410" y="345" fill="var(--n0ct-text-muted)" font-size="13">the lines do not intersect.</text>
   </g>
 </svg>
