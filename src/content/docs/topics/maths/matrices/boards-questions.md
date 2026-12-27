@@ -252,9 +252,11 @@ is its own inverse.
 
 **Solution.** Multiply $A$ by itself:
 $
+\begin{aligned}
 A^2=\begin{bmatrix}0&1\\1&0\end{bmatrix}
 \begin{bmatrix}0&1\\1&0\end{bmatrix}
-=\begin{bmatrix}1&0\\0&1\end{bmatrix}=I_2.
+&=\begin{bmatrix}1&0\\0&1\end{bmatrix}=I_2.
+\end{aligned}
 $
 Thus $A^{-1}=A$.
 
@@ -404,20 +406,24 @@ Then $S^T=S$ and $K^T=-K$.
 
 (i)
 $
+\begin{aligned}
 \begin{bmatrix}1&2&3\\4&0&1\\-1&5&-2\end{bmatrix}
-=
+&=
 \begin{bmatrix}1&3&1\\3&0&3\\1&3&-2\end{bmatrix}
 +
 \begin{bmatrix}0&-1&2\\1&0&-2\\-2&2&0\end{bmatrix}.
+\end{aligned}
 $
 
 (ii)
 $
+\begin{aligned}
 \begin{bmatrix}2&-1&3\\5&7&-2\\1&4&6\end{bmatrix}
-=
+&=
 \begin{bmatrix}2&2&2\\2&7&1\\2&1&6\end{bmatrix}
 +
 \begin{bmatrix}0&-3&1\\3&0&-3\\-1&3&0\end{bmatrix}.
+\end{aligned}
 $
 
 (iii) The matrix is already symmetric, so take $S=A$ and $K=O$.
@@ -426,20 +432,24 @@ $
 
 (v)
 $
+\begin{aligned}
 \begin{bmatrix}1&5\\7&-3\end{bmatrix}
-=
+&=
 \begin{bmatrix}1&6\\6&-3\end{bmatrix}
 +
 \begin{bmatrix}0&-1\\1&0\end{bmatrix}.
+\end{aligned}
 $
 
 (vi)
 $
+\begin{aligned}
 \begin{bmatrix}4&-3\\1&2\end{bmatrix}
-=
+&=
 \begin{bmatrix}4&-1\\-1&2\end{bmatrix}
 +
 \begin{bmatrix}0&-2\\2&0\end{bmatrix}.
+\end{aligned}
 $
 
 (vii) The matrix is symmetric, so take $S=A$ and $K=O$.
@@ -463,8 +473,7 @@ AB&=\frac1{13}
 2(-1)+5(3)&2(5)+5(-2)\\
 3(-1)+1(3)&3(5)+1(-2)
 \end{bmatrix}\\
-&=\frac1{13}\begin{bmatrix}13&0\\0&13\end{bmatrix}
-=I_2.
+&=\frac1{13}\begin{bmatrix}13&0\\0&13\end{bmatrix}=I_2.
 \end{aligned}
 $
 Now calculate the reverse product:
@@ -475,8 +484,7 @@ BA&=\frac1{13}
 (-1)2+5(3)&(-1)5+5(1)\\
 3(2)+(-2)3&3(5)+(-2)1
 \end{bmatrix}\\
-&=\frac1{13}\begin{bmatrix}13&0\\0&13\end{bmatrix}
-=I_2.
+&=\frac1{13}\begin{bmatrix}13&0\\0&13\end{bmatrix}=I_2.
 \end{aligned}
 $
 Both products equal the identity; therefore $B=A^{-1}$.
@@ -509,16 +517,20 @@ Therefore $B=C$, proving that the inverse is unique.
 
 **Question.** If
 $
+\begin{aligned}
 2X+\begin{bmatrix}1&-2\\3&0\end{bmatrix}
-=\begin{bmatrix}7&4\\-1&8\end{bmatrix},
+&=\begin{bmatrix}7&4\\-1&8\end{bmatrix},
+\end{aligned}
 $
 find $X$.
 
 **Solution.** Subtract the known matrix:
 $
+\begin{aligned}
 2X=\begin{bmatrix}7&4\\-1&8\end{bmatrix}
 -\begin{bmatrix}1&-2\\3&0\end{bmatrix}
-=\begin{bmatrix}6&6\\-4&8\end{bmatrix}.
+&=\begin{bmatrix}6&6\\-4&8\end{bmatrix}.
+\end{aligned}
 $
 Divide every entry by 2:
 $
@@ -537,8 +549,10 @@ S=\frac{A+A^T}{2},\qquad K=\frac{A-A^T}{2}.
 $
 Then $S+K=A$. Also,
 $
+\begin{aligned}
 S^T=\frac{A^T+A}{2}=S,\qquad
 K^T=\frac{A^T-A}{2}=-K.
+\end{aligned}
 $
 Thus $S$ is symmetric and $K$ is skew-symmetric.
 
@@ -561,8 +575,10 @@ B=\begin{bmatrix}1&0\\1&0\end{bmatrix}.
 $
 Neither matrix is zero. Their product is
 $
+\begin{aligned}
 AB=\begin{bmatrix}1(1)+(-1)(1)&0\\0&0\end{bmatrix}
-=\begin{bmatrix}0&0\\0&0\end{bmatrix}=O_2.
+&=\begin{bmatrix}0&0\\0&0\end{bmatrix}=O_2.
+\end{aligned}
 $
 Thus non-zero matrices can have zero product. The cancellation property of real-number multiplication does not hold for matrices.
 
