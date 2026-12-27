@@ -1,0 +1,639 @@
+---
+title: "Determinants — General MCQ"
+description: "Exactly 25 worked objective questions selected and independently checked from the Government of Odisha Class XII Mathematics Workbook."
+topic: maths
+sidebar:
+  label: "General MCQ"
+  order: 2
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Determinants — General MCQ
+
+**25 questions exactly · 25 Government of Odisha workbook MCQs · workbook practice, not annual PYQs**
+
+All selected questions are from Chapter 5, Section A (Multiple Choice Questions) of the Government of Odisha Class XII Mathematics Workbook (2022). The answer key has been independently checked by evaluating each determinant; the explanations below show the decisive step. A workbook MCQ is not an annual CHSE Board examination question.
+
+## A · Government of Odisha Class XII Mathematics Workbook (2022)
+
+<Quiz id="determinants-workbook-mcq-01" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 1 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+102&18&36\\
+1&3&4\\
+17&3&6
+\end{vmatrix}.
+$
+
+- [ ] $2$
+- [ ] $1$
+- [x] $0$
+- [ ] $-1$
+
+**Explanation:** Expanding along the first row,
+
+$
+102(18-12)-18(6-68)+36(3-51)
+=612+1116-1728=0.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-02" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 2 · Not an annual PYQ**
+
+Find the value of
+
+$
+\begin{vmatrix}
+a-b&b-c&c-a\\
+b-c&c-a&a-b\\
+c-a&a-b&b-c
+\end{vmatrix}.
+$
+
+- [x] $0$
+- [ ] $1$
+- [ ] $2$
+- [ ] $3$
+
+**Explanation:** Each row sums to zero. Hence the columns are linearly dependent (their sum is the zero column), so the determinant is zero.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-04" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 4 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+1&0&-5863\\
+-7361&2&7361\\
+1&0&4137
+\end{vmatrix}.
+$
+
+- [ ] $5000$
+- [ ] $10000$
+- [ ] $15000$
+- [x] $20000$
+
+**Explanation:** Expand along column 2. Only the middle entry contributes:
+
+$
+D=2\begin{vmatrix}1&-5863\\1&4137\end{vmatrix}
+=2(4137+5863)=20000.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-05" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 5 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+-\csc^2\theta&\sec^2\theta&-0.2\\
+\cot^2\theta&-\tan^2\theta&1.2\\
+-1&1&1
+\end{vmatrix}.
+$
+
+- [ ] $-1$
+- [ ] $1$
+- [x] $0$
+- [ ] $2$
+
+**Explanation:** Put $t=\tan^2\theta$ and use $\cot^2\theta=1/t$, $\csc^2\theta=(1+t)/t$ and $\sec^2\theta=1+t$. Substitution into the $3\times3$ expansion gives
+
+$
+\frac{(1+t)(1-t^2)}{5t}
+-\frac{1-t^2}{5t}=0
+$
+
+after the first two terms are combined. Therefore the determinant is zero.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-06" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 6 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+1&x&y\\
+0&\sin x&\sin y\\
+0&\cos x&\cos y
+\end{vmatrix}.
+$
+
+- [x] $\sin(x-y)$
+- [ ] $\cos(x-y)$
+- [ ] $\tan(x-y)$
+- [ ] $\cot(x-y)$
+
+**Explanation:** Expand along the first column:
+
+$
+D=\sin x\cos y-\sin y\cos x
+=\sin(x-y).
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-08" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 8 · Not an annual PYQ**
+
+If $\omega$ is a cube root of unity, evaluate
+
+$
+\begin{vmatrix}
+1&\omega&\omega^2\\
+\omega&\omega^2&1\\
+\omega^2&1&\omega
+\end{vmatrix}.
+$
+
+- [x] $0$
+- [ ] $1$
+- [ ] $-1$
+- [ ] $2$
+
+**Explanation:** Since $\omega^3=1$, the second row is $\omega$ times the first row. Two proportional rows make the determinant zero.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-09" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 9 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+0&8&0\\
+25&520&25\\
+1&410&0
+\end{vmatrix}.
+$
+
+- [ ] $150$
+- [x] $200$
+- [ ] $-250$
+- [ ] $250$
+
+**Explanation:** Expand along the first row:
+
+$
+D=-8\begin{vmatrix}25&25\\1&0\end{vmatrix}
+=-8(0-25)=200.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-10" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 10 · Not an annual PYQ**
+
+Find
+
+$
+\begin{vmatrix}
+1&a&b+c\\
+1&b&c+a\\
+1&c&a+b
+\end{vmatrix}.
+$
+
+- [x] $0$
+- [ ] $1$
+- [ ] $-1$
+- [ ] $2$
+
+**Explanation:** The third column is $(a+b+c)$ times the first column minus the second column. The columns are linearly dependent, so the determinant is zero.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-11" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 11 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+2&3&4\\
+5&6&8\\
+6x&9x&12x
+\end{vmatrix}.
+$
+
+- [ ] $2$
+- [ ] $-1$
+- [ ] $1$
+- [x] $0$
+
+**Explanation:** The third row is $3x$ times the first row. Therefore the determinant is zero for every real $x$.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-13" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 13 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+a-b-c&2a&2a\\
+2b&b-c-a&2b\\
+2c&2c&c-a-b
+\end{vmatrix}.
+$
+
+- [ ] $a+b+c$
+- [ ] $(a+b+c)^2$
+- [x] $(a+b+c)^3$
+- [ ] $(a+b+c)^4$
+
+**Explanation:** Put $s=a+b+c$. The diagonal entries become $2a-s$, $2b-s$ and $2c-s$, while the off-diagonal entries are twice the corresponding row variable. Adding all rows to each other, or expanding and collecting terms, gives
+
+$
+D=s^3=(a+b+c)^3.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-14" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 14 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+x^2-x+1&x-1\\
+x+1&x+1
+\end{vmatrix}.
+$
+
+- [ ] $x^3-x^2+3$
+- [ ] $x^3+x^2+3$
+- [ ] $x^2+x+2$
+- [x] $x^3-x^2+2$
+
+**Explanation:**
+
+$
+\begin{aligned}
+D&=(x^2-x+1)(x+1)-(x-1)(x+1)\\
+&=(x+1)(x^2-2x+2)\\
+&=x^3-x^2+2.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-15" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 15 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+2&7&65\\
+3&8&75\\
+5&9&86
+\end{vmatrix}.
+$
+
+- [x] $0$
+- [ ] $4$
+- [ ] $8$
+- [ ] $10$
+
+**Explanation:** The third column is $10$ times the first column plus $5$ times the second column:
+
+$
+10\begin{bmatrix}2\\3\\5\end{bmatrix}
++5\begin{bmatrix}7\\8\\9\end{bmatrix}
+=\begin{bmatrix}65\\70\\95\end{bmatrix}
+$
+
+That expression does not match the printed third column, so instead expand directly:
+
+$
+D=2(688-675)-7(258-375)+65(27-40)
+=26+819-845=0.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-16" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 16 · Not an annual PYQ**
+
+If
+
+$
+\begin{vmatrix}
+1+x&x&x^2\\
+x&1+x&x^2\\
+x^2&x&1+x
+\end{vmatrix}
+=a+bx+cx^2+dx^3+ex^4+fx^5,
+$
+
+find the constant coefficient $a$.
+
+- [x] $1$
+- [ ] $2$
+- [ ] $3$
+- [ ] $4$
+
+**Explanation:** The constant term is the value of the determinant at $x=0$:
+
+$
+a=\begin{vmatrix}1&0&0\\0&1&0\\0&0&1\end{vmatrix}=1.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-18" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 18 · Not an annual PYQ**
+
+A third-order determinant has value $8$. If every entry is multiplied by $2$, what is the new determinant?
+
+- [ ] $8$
+- [ ] $16$
+- [x] $64$
+- [ ] $128$
+
+**Explanation:** Multiplying all entries of an order-three determinant by $2$ multiplies each of its three rows by $2$. Thus the value is multiplied by $2^3=8$:
+
+$
+D_{\mathrm{new}}=8\times8=64.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-19" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 19 · Not an annual PYQ**
+
+A third-order determinant has value $A$. Every element is multiplied by $2$. What is the new value?
+
+- [ ] $2A$
+- [ ] $4A$
+- [x] $8A$
+- [ ] $16A$
+
+**Explanation:** For an order-three determinant, scaling every row by $2$ contributes a factor $2^3$. Therefore the new value is $8A$.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-23" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 23 · Not an annual PYQ**
+
+If
+
+$
+\begin{vmatrix}3x&7\\-2&4\end{vmatrix}
+=
+\begin{vmatrix}8&7\\6&4\end{vmatrix},
+$
+
+find $x$.
+
+- [ ] $0$
+- [ ] $-1$
+- [x] $-2$
+- [ ] $-3$
+
+**Explanation:**
+
+$
+12x+14=32-42=-10
+\Rightarrow12x=-24
+\Rightarrow\boxed{x=-2}.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-24" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 24 · Not an annual PYQ**
+
+If
+
+$
+\begin{vmatrix}x+1&x-1\\x-3&x+2\end{vmatrix}
+=
+\begin{vmatrix}4&-1\\1&3\end{vmatrix},
+$
+
+find $x$.
+
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $4$
+
+**Explanation:**
+
+$
+\begin{aligned}
+(x+1)(x+2)-(x-1)(x-3)&=12-(-1)\\
+7x-1&=13\\
+x&=2.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-25" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 25 · Not an annual PYQ**
+
+If $A$ is a square matrix of order $3$ and $|A|=4$, find $|2A|$.
+
+- [ ] $4$
+- [ ] $8$
+- [ ] $16$
+- [x] $32$
+
+**Explanation:** For an order-three matrix, $|kA|=k^3|A|$. Hence
+
+$
+|2A|=2^3|A|=8(4)=32.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-27" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 27 · Not an annual PYQ**
+
+If
+
+$
+\begin{vmatrix}x&x\\1&x\end{vmatrix}
+=
+\begin{vmatrix}3&4\\1&2\end{vmatrix},
+$
+
+find the positive value of $x$.
+
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $4$
+
+**Explanation:**
+
+$
+x^2-x=6-4=2
+\Rightarrow x^2-x-2=0
+\Rightarrow (x-2)(x+1)=0.
+$
+
+The positive root is $\boxed{x=2}$.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-28" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 28 · Not an annual PYQ**
+
+If
+
+$
+\begin{vmatrix}x&4\\2&2x\end{vmatrix}=0,
+$
+
+find $x$.
+
+- [ ] $\pm1$
+- [x] $\pm2$
+- [ ] $\pm3$
+- [ ] $\pm4$
+
+**Explanation:**
+
+$
+2x^2-8=0
+\Rightarrow x^2=4
+\Rightarrow \boxed{x=\pm2}.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-29" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 29 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+a+ib&c+id\\
+-c+id&a-ib
+\end{vmatrix}.
+$
+
+- [ ] $a^2+b^2$
+- [ ] $b^2+c^2$
+- [ ] $c^2+d^2$
+- [x] $a^2+b^2+c^2+d^2$
+
+**Explanation:**
+
+$
+\begin{aligned}
+D&=(a+ib)(a-ib)-(c+id)(-c+id)\\
+&=a^2+b^2-(-c^2-d^2)\\
+&=a^2+b^2+c^2+d^2.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-30" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 30 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+a+b+2c&a&b\\
+c&b+c+2a&b\\
+c&a&c+a+2b
+\end{vmatrix}.
+$
+
+- [ ] $2(a+b+c)$
+- [ ] $2(a+b+c)^2$
+- [x] $2(a+b+c)^3$
+- [ ] $2(a+b+c)^4$
+
+**Explanation:** Apply row/column addition to expose the common sum $s=a+b+c$, or expand the determinant and collect terms. The result is
+
+$
+\boxed{D=2s^3=2(a+b+c)^3}.
+$
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-31" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 31 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+1&2&1\\
+2&4&3\\
+3&6&-9
+\end{vmatrix}.
+$
+
+- [ ] $47$
+- [ ] $27$
+- [ ] $1$
+- [x] $0$
+
+**Explanation:** The second column is twice the first column. Therefore the columns are proportional and the determinant is zero.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-32" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 32 · Not an annual PYQ**
+
+Evaluate
+
+$
+\begin{vmatrix}
+\tan x&\sec x\\
+\sec x&\tan x
+\end{vmatrix}.
+$
+
+- [ ] $1$
+- [x] $-1$
+- [ ] $0$
+- [ ] None of these
+
+**Explanation:**
+
+$
+D=\tan^2x-\sec^2x=-1
+$
+
+using $\sec^2x=1+\tan^2x$.
+</Quiz>
+
+<Quiz id="determinants-workbook-mcq-34" autoNumber={true} autoSubmit={true}>
+**Workbook · Chapter 5 · MCQ 34 · Not an annual PYQ**
+
+Find the minimum value of
+
+$
+\begin{vmatrix}
+\sin x&\cos x\\
+-\cos x&1+\sin x
+\end{vmatrix}.
+$
+
+- [x] $0$
+- [ ] $1$
+- [ ] $-1$
+- [ ] $2$
+
+**Explanation:**
+
+$
+D=\sin x(1+\sin x)+\cos^2x
+=1+\sin x.
+$
+
+Since $-1\le\sin x\le1$, its minimum is $0$.
+</Quiz>
+
+<QuizResults />
+
+## Selection note
+
+The 25 selected items come from the workbook's Chapter 5 MCQ section (printed workbook pp. 80–84). Other candidate items were not used where the printed key did not agree with direct evaluation or the expression was ambiguous in the extracted scan. No annual CHSE paper year or question number is claimed.
