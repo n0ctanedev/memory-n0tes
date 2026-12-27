@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390" role="img" aria-labelledby="tri-area-title tri-area-desc">
+  <title id="tri-area-title">Triangle area from a coordinate determinant</title>
+  <desc id="tri-area-desc">A triangle with vertices A, B and C on coordinate axes. The orientation of the two side vectors from A determines signed area; the absolute value makes the geometric area non-negative.</desc>
+  <defs>
+    <marker id="axis-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="var(--n0ct-text-muted)"/>
+    </marker>
+  </defs>
+  <g font-family="Inter, Arial, sans-serif" fill="var(--n0ct-text-primary)">
+    <text x="420" y="34" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="22" font-weight="700">Coordinate determinant = twice the signed area</text>
+    <path d="M72 325 H750" stroke="var(--n0ct-text-muted)" stroke-width="2" marker-end="url(#axis-arrow)"/>
+    <path d="M110 350 V65" stroke="var(--n0ct-text-muted)" stroke-width="2" marker-end="url(#axis-arrow)"/>
+    <text x="760" y="331" font-size="17" fill="var(--n0ct-text-muted)">x</text>
+    <text x="95" y="58" font-size="17" fill="var(--n0ct-text-muted)">y</text>
+    <path d="M190 260 L650 290 L390 90 Z" fill="var(--n0ct-primary)" opacity=".16" stroke="var(--n0ct-primary)" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M190 260 L650 290" stroke="var(--n0ct-primary)" stroke-width="3.5"/>
+    <path d="M190 260 L390 90" stroke="var(--n0ct-secondary)" stroke-width="3.5"/>
+    <path d="M650 290 L390 90" stroke="var(--n0ct-accent)" stroke-width="3.5"/>
+    <path d="M190 260 V325 M650 290 V325 M390 90 V325" stroke="var(--n0ct-text-muted)" stroke-width="1.2" stroke-dasharray="5 6" opacity=".55"/>
+    <path d="M190 260 H110 M390 90 H110" stroke="var(--n0ct-text-muted)" stroke-width="1.2" stroke-dasharray="5 6" opacity=".55"/>
+    <circle cx="190" cy="260" r="6" fill="var(--n0ct-primary)"/>
+    <circle cx="650" cy="290" r="6" fill="var(--n0ct-secondary)"/>
+    <circle cx="390" cy="90" r="6" fill="var(--n0ct-accent)"/>
+    <text x="164" y="286" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">A(x₁, y₁)</text>
+    <text x="658" y="313" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">B(x₂, y₂)</text>
+    <text x="405" y="81" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">C(x₃, y₃)</text>
+    <rect x="660" y="92" width="150" height="116" rx="12" fill="var(--n0ct-secondary)" fill-opacity=".12" stroke="var(--n0ct-text-muted)" stroke-width="1.5"/>
+    <text x="735" y="124" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15" font-weight="700">Signed area</text>
+    <text x="735" y="153" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15">depends on</text>
+    <text x="735" y="180" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15">vertex order</text>
+    <text x="420" y="369" text-anchor="middle" font-size="16" fill="var(--n0ct-text-muted)">Absolute value gives a non-negative geometric area; zero means the three points are collinear.</text>
+  </g>
+</svg>

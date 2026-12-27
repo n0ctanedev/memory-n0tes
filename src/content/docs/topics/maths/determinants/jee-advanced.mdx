@@ -1,0 +1,636 @@
+---
+title: "Determinants — JEE Advanced"
+description: "Exactly 20 worked JEE Advanced problems, with official-paper-verified questions and original advanced practice."
+topic: maths
+sidebar:
+  label: "JEE Advanced"
+  order: 5
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Determinants — JEE Advanced
+
+**20 questions exactly · 4 official-paper-verified PYQs + 16 original practice questions**
+
+The latest published syllabus is JEE Advanced 2026. Determinants up to order three, minors/cofactors, determinant properties, adjoint/inverse and elementary row/column transformations are included. The official 2027 syllabus page still says “Coming soon” (checked 27 December 2026); the 2026 syllabus is therefore a provisional scope reference, not a confirmed 2027 syllabus.
+
+## I · Official-paper-verified PYQs
+
+<Quiz id="determinants-adv-2021-p1-q7" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2021 · Paper 1 · Q7 · Official paper**
+
+The system
+
+$
+\begin{cases}
+x+2y+3z=\alpha,\\
+4x+5y+6z=\beta,\\
+7x+8y+9z=\gamma-1
+\end{cases}
+$
+
+is consistent. Find the value of
+
+$
+\begin{vmatrix}
+\alpha&2&\gamma\\
+\beta&1&0\\
+-1&0&1
+\end{vmatrix}.
+$
+
+[[1]]
+---
+
+**Explanation:** In the coefficient matrix, the third row is twice the second row minus the first row:
+
+$
+(7,8,9)=2(4,5,6)-(1,2,3).
+$
+
+Consistency therefore requires the same relation on the right-hand sides:
+
+$
+\begin{aligned}
+\gamma-1=2\beta-\alpha
+\Rightarrow \alpha-2\beta+\gamma=1.
+\end{aligned}
+$
+
+Expanding the determinant along its first row gives
+
+$
+\begin{aligned}
+D
+&=\alpha(1)-2(\beta)-\gamma(-1)\\
+&=\alpha-2\beta+\gamma\\
+&=\boxed{1}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-adv-2022-p2-q6" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2022 · Paper 2 · Q6 · Official paper**
+
+Let
+
+$
+A=\begin{bmatrix}
+\beta&0&1\\
+2&1&-2\\
+3&1&-2
+\end{bmatrix},
+\qquad
+P=A^7-(\beta-1)A^6-\beta A^5.
+$
+
+If $P$ is singular, find the value of $9\beta$.
+
+[[3]]
+---
+
+**Explanation:** Factor the matrix polynomial:
+
+$
+\begin{aligned}
+P=A^5\left(A^2-(\beta-1)A-\beta I\right)
+&=
+\end{aligned}
+$
+
+Use determinant multiplicativity:
+
+$
+|P|=|A|^5|A-\beta I||A+I|.
+$
+
+Direct evaluation gives
+
+$
+|A|=-1,\qquad |A-\beta I|=3\beta-1,\qquad |A+I|=-4.
+$
+
+Therefore
+
+$
+|P|=(-1)^5(3\beta-1)(-4)=4(3\beta-1).
+$
+
+Since $P$ is singular, $|P|=0$, so $3\beta-1=0$. Hence
+
+$
+\boxed{9\beta=3}.
+$
+</Quiz>
+
+<Quiz id="determinants-adv-2024-p1-q10" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2024 · Paper 1 · Q10 · Official paper**
+
+Let $a,b,c,d,e\in\{0,1\}$. The number of choices of $(a,b,c,d,e)$ for which
+
+$
+\left|
+\begin{matrix}
+0&1&c\\
+1&a&d\\
+1&b&e
+\end{matrix}
+\right|\in\{-1,1\}
+$
+
+is:
+
+- [ ] $8$
+- [ ] $12$
+- [x] $16$
+- [ ] $24$
+
+**Explanation:** Expand along the first row:
+
+$
+D=d-e+bc-ac=d-e+c(b-a).
+$
+
+Enumerate the two values of $c$.
+
+- If $c=0$, $D=d-e$. This is $\pm1$ when $(d,e)=(1,0)$ or $(0,1)$. The values of $a,b$ are free, giving $2\cdot4=8$ choices.
+- If $c=1$, $D=d-e+b-a$. For each of the four pairs $(a,b)$, count the binary pairs $(d,e)$ giving $D=\pm1$. The counts are $2,2,2,2$, giving 8 choices.
+
+Total:
+
+$
+\boxed{8+8=16}.
+$
+</Quiz>
+
+<Quiz id="determinants-adv-2025-p2-q5" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2025 · Paper 2 · Q5 · Official paper and official solution**
+
+Let
+
+$
+P=\begin{bmatrix}2&0\\0&3\end{bmatrix},
+\qquad
+Q=\begin{bmatrix}x&y\\z&4\end{bmatrix},
+$
+
+where $x,y,z$ are non-zero real numbers. Suppose there is a $2\times2$ matrix $R$, all of whose entries are non-zero, such that $QR=RP$. Select all correct statements.
+
+- [x] $\det(Q-2I_2)=0$
+- [x] $\det(Q-6I_2)=12$
+- [ ] $\det(Q-3I_2)=15$
+- [ ] $yz=2$
+
+**Explanation:** Write $R=\begin{bmatrix}r_{11}&r_{12}\\r_{21}&r_{22}\end{bmatrix}$. The equation $QR=RP$ gives
+
+$
+\begin{aligned}
+xr_{11}+yr_{21}&=2r_{11},\\
+xr_{12}+yr_{22}&=3r_{12},\\
+zr_{11}+4r_{21}&=2r_{21},\\
+zr_{12}+4r_{22}&=3r_{22}.
+\end{aligned}
+$
+
+Because all entries of $R$ are non-zero, these equations imply $x=1$ and $yz=-2$. Thus
+
+$
+\begin{aligned}
+\det(Q-\lambda I_2)
+&=a)-yz
+&=
+&=
+\end{aligned}
+$
+
+At $\lambda=2$ the determinant is $0$; at $\lambda=6$ it is $12$; at $\lambda=3$ it is $0$. Hence A and B only are correct, and $yz=-2$.
+</Quiz>
+
+## II · Original JEE Advanced practice
+
+<Quiz id="determinants-adv-original-05" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of a matrix with equal off-diagonal entries**
+
+For
+
+$
+A=\begin{bmatrix}
+x+1&x&x\\
+x&x+1&x\\
+x&x&x+1
+\end{bmatrix},
+$
+
+find $|A|$.
+
+- [ ] $1+x$
+- [ ] $1+2x$
+- [x] $1+3x$
+- [ ] $1+4x$
+
+**Explanation:** The vector $(1,1,1)^T$ has eigenvalue $1+3x$. The two-dimensional subspace whose coordinates sum to zero has eigenvalue $1$ twice. Therefore
+
+$
+\boxed{|A|=1+3x}.
+$
+</Quiz>
+
+<Quiz id="determinants-adv-original-06" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of a product**
+
+Let $A$ and $B$ be third-order matrices with $|A|=-2$ and $|B|=3$. Find $|A^TBA^{-1}|$.
+
+- [ ] $-12$
+- [ ] $-6$
+- [x] $3$
+- [ ] $6$
+
+**Explanation:**
+
+$
+\begin{aligned}
+|A^TBA^{-1}|
+&=|A^T|\,|B|\,|A^{-1}|\\
+&=|A|\,|B|\,\frac1{|A|}\\
+&=\boxed{3}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-adv-original-07" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant under elementary operations**
+
+A third-order determinant has value $-5$. First interchange rows 1 and 3, then replace row 2 by $R_2-4R_1$. What is the final determinant?
+
+- [x] $5$
+- [ ] $-5$
+- [ ] $20$
+- [ ] $-20$
+
+**Explanation:** Interchanging two rows changes the sign, giving $5$. Adding a multiple of one row to a different row leaves the determinant unchanged. The final value is $\boxed{5}$.
+</Quiz>
+
+<Quiz id="determinants-adv-original-08" autoNumber={true} autoSubmit={true}>
+**Original practice · adjugate identities**
+
+Let $A$ be a non-singular matrix of order $3$ with $|A|=-2$. Find
+
+$
+\left|\operatorname{adj}(\operatorname{adj}A)\right|.
+$
+
+- [ ] $-16$
+- [ ] $-8$
+- [x] $16$
+- [ ] $4$
+
+**Explanation:** For order three,
+
+$
+\operatorname{adj}(\operatorname{adj}A)=|A|A.
+$
+
+Taking determinants,
+
+$
+\begin{aligned}
+\left|\operatorname{adj}(\operatorname{adj}A)\right|
+&=\left||A|A\right|\\
+&=|A|^3|A|\\
+&=|A|^4=(-2)^4=\boxed{16}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-adv-original-09" autoNumber={true} autoSubmit={true}>
+**Original practice · Vandermonde determinant**
+
+Evaluate
+
+$
+D=\begin{vmatrix}
+1&1&1\\
+2&5&7\\
+4&25&49
+\end{vmatrix}.
+$
+
+- [ ] $20$
+- [ ] $25$
+- [x] $30$
+- [ ] $35$
+
+**Explanation:** This is the Vandermonde determinant for $a=2$, $b=5$, $c=7$:
+
+$
+\begin{aligned}
+D=(b-a)(c-a)(c-b)
+&=ed{30}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-adv-original-10" autoNumber={true} autoSubmit={true}>
+**Original practice · singular coefficient matrix and consistency**
+
+For what value of $k$ is the system
+
+$
+\begin{cases}
+x+y+z=1,\\
+2x+3y+4z=2,\\
+3x+4y+kz=3
+\end{cases}
+$
+
+consistent and dependent?
+
+- [ ] $k=4$
+- [x] $k=5$
+- [ ] $k=6$
+- [ ] $k=7$
+
+**Explanation:** The third coefficient row must be the sum of the first two:
+
+$
+(3,4,k)=(1,1,1)+(2,3,4),
+$
+
+so $k=5$. The right-hand side is also consistent because $3=1+2$. Therefore the third equation is the sum of the first two, and the system is consistent and dependent.
+</Quiz>
+
+<Quiz id="determinants-adv-original-11" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of an inverse and a scalar multiple**
+
+If $A$ is of order $3$ and $|A|=4$, find $|\operatorname{adj}(3A^{-1})|$.
+
+- [x] $\frac{729}{16}$
+- [ ] $\frac{729}{256}$
+- [ ] $\frac{27}{16}$
+- [ ] $\frac{81}{64}$
+
+**Explanation:** First,
+
+$
+|3A^{-1}|=3^3|A^{-1}|=27\cdot\frac14=\frac{27}{4}.
+$
+
+For an order-three matrix $M$, $|\operatorname{adj}(M)|=|M|^2$. Thus
+
+$
+\begin{aligned}
+\boxed{
+|\operatorname{adj}(3A^{-1})|
+\;=
+\;=
+}.
+\end{aligned}
+$
+
+The correct option is A.
+</Quiz>
+
+<Quiz id="determinants-adv-original-12" autoNumber={true} autoSubmit={true}>
+**Original practice · triangle area with a parameter**
+
+Find the sum of the positive values of $k$ if the area of the triangle with vertices $(1,0)$, $(3,2)$ and $(k,4)$ is $4$.
+
+- [ ] $6$
+- [ ] $8$
+- [x] $10$
+- [ ] $12$
+
+**Explanation:**
+
+$
+\begin{aligned}
+\Delta&=\frac12\left|
+\begin{vmatrix}
+1&0&1\\3&2&1\\k&4&1
+\end{vmatrix}\right|\\
+&=\frac12|10-2k|=|5-k|.
+\end{aligned}
+$
+
+Set $|5-k|=4$. Then $k=1$ or $k=9$, both positive. Their sum is $\boxed{10}$.
+</Quiz>
+
+<Quiz id="determinants-adv-original-13" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant equation**
+
+Find the sum of the real roots, **counting multiplicity**, of
+
+$
+\begin{vmatrix}
+x&1&1\\
+1&x&1\\
+1&1&x
+\end{vmatrix}=0.
+$
+
+- [ ] $-3$
+- [ ] $-1$
+- [x] $0$
+- [ ] $2$
+
+**Explanation:** The determinant factors as
+
+$
+(x-1)^2(x+2)=0.
+$
+
+The roots are $1$ (twice) and $-2$, so their distinct values sum to $-1$; counting multiplicity, the sum is $1+1-2=\boxed{0}$.
+
+Therefore option C is correct.
+</Quiz>
+
+<Quiz id="determinants-adv-original-14" autoNumber={true} autoSubmit={true}>
+**Original practice · adjoint and inverse**
+
+Let $A$ be a non-singular third-order matrix with $|A|=2$. Find $|\operatorname{adj}(A^{-1})|$.
+
+- [ ] $\frac12$
+- [x] $\frac14$
+- [ ] $2$
+- [ ] $4$
+
+**Explanation:** Since $|A^{-1}|=1/2$ and for order three $|\operatorname{adj}(M)|=|M|^2$,
+
+$
+\begin{aligned}
+\boxed{
+|\operatorname{adj}(A^{-1})|
+\;=
+}.
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-adv-original-15" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant with trigonometric columns**
+
+Evaluate
+
+$
+D=\begin{vmatrix}
+\cos^2\theta&\sin^2\theta&1\\
+\cos^2\phi&\sin^2\phi&1\\
+1&1&1
+\end{vmatrix}.
+$
+
+- [x] $\sin(\theta-\phi)\sin(\theta+\phi)$
+- [ ] $\sin(\theta-\phi)$
+- [ ] $\cos(\theta-\phi)$
+- [ ] $0$
+
+**Explanation:** Subtract the third row from each of the first two rows. Expansion along the third column gives
+
+$
+\begin{aligned}
+D=\begin{vmatrix}
+-\sin^2\theta&-\cos^2\theta\\
+-\sin^2\phi&-\cos^2\phi
+\end{vmatrix}
+&=
+\end{aligned}
+$
+
+Factor the difference of squares:
+
+$
+\begin{aligned}
+D=(\sin\theta\cos\phi-\cos\theta\sin\phi)
+(\sin\theta\cos\phi+\cos\theta\sin\phi)
+&=
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-adv-original-16" autoNumber={true} autoSubmit={true}>
+**Original practice · consistency of a homogeneous system**
+
+A homogeneous system of three linear equations in three unknowns has coefficient determinant $0$. Which statement must be true?
+
+- [ ] The system has no solution.
+- [ ] The system has exactly one solution.
+- [x] The system has infinitely many solutions.
+- [ ] The system has either no solution or infinitely many solutions.
+
+**Explanation:** A homogeneous system always has the trivial solution. If its coefficient determinant is zero, the coefficient matrix is singular, so the null space has dimension at least one. There is a non-zero solution as well, and every scalar multiple of it is a solution. Hence there are infinitely many solutions.
+</Quiz>
+
+<Quiz id="determinants-adv-original-17" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant scaling**
+
+If $A$ is a matrix of order $3$ and $|A|=5$, find $|2A^T A^{-1}|$.
+
+- [ ] $5$
+- [ ] $10$
+- [x] $8$
+- [ ] $80$
+
+**Explanation:**
+
+$
+\begin{aligned}
+|2A^T A^{-1}|
+&=2^3|A^T|\,|A^{-1}|\\
+&=8\cdot5\cdot\frac15\\
+&=\boxed{8}.
+\end{aligned}
+$
+
+The value is $\\boxed{8}$.
+</Quiz>
+
+<Quiz id="determinants-adv-original-18" autoNumber={true} autoSubmit={true}>
+**Original practice · cofactor and minor**
+
+For the matrix
+
+$
+A=\begin{bmatrix}2&1&0\\3&-1&4\\1&2&5\end{bmatrix},
+$
+
+find the cofactor $C_{23}$.
+
+- [ ] $-9$
+- [x] $-3$
+- [ ] $3$
+- [ ] $11$
+
+**Explanation:** Delete row 2 and column 3:
+
+$
+M_{23}=\begin{vmatrix}2&1\\1&2\end{vmatrix}=4-1=3.
+$
+
+Since $(-1)^{2+3}=-1$,
+
+$
+\boxed{C_{23}=-3}.
+$
+
+Thus the correct choice is B: $\\boxed{-3}$.
+</Quiz>
+
+<Quiz id="determinants-adv-original-19" autoNumber={true} autoSubmit={true}>
+**Original practice · parameter for singularity**
+
+Find the sum of the distinct real values of $k$ for which
+
+$
+\begin{vmatrix}
+1&k&1\\
+k&1&1\\
+1&1&k
+\end{vmatrix}=0.
+$
+
+- [ ] $-2$
+- [ ] $0$
+- [x] $-1$
+- [ ] $3$
+
+**Explanation:** Expanding and factorising gives
+
+$
+D=-(k-1)^2(k+2).
+$
+
+The distinct roots are $k=1$ and $k=-2$. Their sum is $\boxed{-1}$.
+</Quiz>
+
+<Quiz id="determinants-adv-original-20" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of a triangular matrix**
+
+Evaluate
+
+$
+D=\begin{vmatrix}
+2&1&3&4\\
+0&-1&5&2\\
+0&0&3&7\\
+0&0&0&4
+\end{vmatrix}.
+$
+
+- [ ] $-12$
+- [ ] $12$
+- [x] $-24$
+- [ ] $24$
+
+**Explanation:** A triangular determinant is the product of its diagonal entries:
+
+$
+D=2(-1)(3)(4)=\boxed{-24}.
+$
+</Quiz>
+
+<QuizResults />
+
+## Provenance and syllabus boundary
+
+The four PYQs are cited to official JEE Advanced papers and the official answer/solution records. The remaining sixteen questions are original problems; they are not presented as past-paper questions. For the official 2027 syllabus release status and source links, see the chapter Resources page.

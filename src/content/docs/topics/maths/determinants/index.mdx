@@ -1,0 +1,733 @@
+---
+title: "Determinants"
+description: "Class XII determinants up to order three: minors, cofactors, triangle area, adjoint, inverse and linear systems."
+topic: maths
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Determinants"
+  - "Determinant of order two"
+  - "Determinant of order three"
+  - "Minor"
+  - "Cofactor"
+  - "Laplace expansion"
+  - "Area of a triangle"
+  - "Collinearity"
+  - "Determinant properties"
+  - "Adjoint"
+  - "Inverse of a matrix"
+  - "Singular matrix"
+  - "Non-singular matrix"
+  - "Consistency"
+  - "Inconsistent system"
+  - "Cramer's rule"
+  - "Linear systems"
+  - "Cofactor matrix"
+  - "Row operations"
+  - "Matrix inverse method"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import triangleAreaSvg from './assets/triangle-area-determinant.svg?raw';
+
+# Determinants
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="maths-determinants-revision">
+    <TabItem label="Quick Revision">
+      <div class="not-content">
+        <iframe class="revision-video-embed" width="100%"
+          src="https://www.youtube-nocookie.com/embed/HTQjgtkm2mg"
+          title="Determinants Rapid Revision — Class 12 Maths — Kuldeep Sir, Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin" allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 24 December 2026</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe class="revision-video-embed" width="100%"
+          src="https://www.youtube-nocookie.com/embed/yh0_kxyBPNk"
+          title="Determinants Full Chapter One Shot — Class 12 Maths — Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin" allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Presenter not listed · Published: 10 August 2025 · Runtime: 1:52:55</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+<Callout tone="note" title="CHSE scope and assessment weightage">
+  Determinants is part of **Unit II — Algebra**, which carries **10 marks jointly with Matrices** in the published CHSE Class XII syllabus. The Council explicitly states that there is **no chapter-wise weightage**; these 10 marks are not an allocation for Determinants alone. The CHSE core covers square determinants up to order $3$, minors and cofactors, triangle area, adjoint and inverse, consistency of linear systems, and inverse-matrix solutions when the solution is unique.
+</Callout>
+
+## Chapter map
+
+- [Determinant notation and evaluation](#determinant-notation-and-evaluation)
+- [Minors and cofactors](#minors-and-cofactors)
+- [Expansion by cofactors](#expansion-by-cofactors)
+- [Area of a triangle](#area-of-a-triangle)
+- [Useful determinant properties](#useful-determinant-properties)
+- [Adjoint and inverse](#adjoint-and-inverse)
+- [Consistency of linear systems](#consistency-of-linear-systems)
+- [Solving a system by inverse matrix](#solving-a-system-by-inverse-matrix)
+- [Worked examples](#worked-examples)
+- [Common errors](#common-errors)
+- [Entrance-exam extension](#entrance-exam-extension)
+
+## Determinant notation and evaluation
+
+A **determinant** is a scalar associated with a square matrix. It is written using vertical bars around the entries or as $\det(A)$. A determinant is defined only for a square matrix; a rectangular matrix has no determinant.
+
+For a $1\times1$ matrix:
+
+$
+\boxed{\begin{vmatrix}a\end{vmatrix}=a}
+$
+
+For a $2\times2$ matrix, multiply the main-diagonal entries and subtract the product of the other diagonal:
+
+$
+\boxed{
+\begin{vmatrix}
+a&b\\
+c&d
+\end{vmatrix}=ad-bc
+}
+$
+
+**Example.** Evaluate:
+
+$
+\begin{aligned}
+\begin{vmatrix}4&-3\\2&5\end{vmatrix}
+&=4(5)-(-3)(2)\\
+&=20+6\\
+&=26.
+\end{aligned}
+$
+
+For a $3\times3$ determinant, use cofactor expansion along any row or column. The sign pattern is essential:
+
+$
+\boxed{
+\begin{bmatrix}
++&-&+\\
+-&+&-\\
++&-&+
+\end{bmatrix}
+}
+$
+
+For
+
+$
+D=
+\begin{vmatrix}
+a&b&c\\
+d&e&f\\
+g&h&i
+\end{vmatrix},
+$
+
+expansion along the first row gives
+
+$
+\begin{aligned}
+\boxed{
+D=a(ei-fh)-b(di-fg)+c(dh-eg)
+}
+\end{aligned}
+$
+
+The middle term is subtracted because its cofactor sign is negative.
+
+**Worked example.** Evaluate:
+
+$
+D=
+\begin{vmatrix}
+1&2&3\\
+0&1&4\\
+5&6&0
+\end{vmatrix}.
+$
+
+Expand along row 1:
+
+$
+\begin{aligned}
+D
+&=1\begin{vmatrix}1&4\\6&0\end{vmatrix}
+-2\begin{vmatrix}0&4\\5&0\end{vmatrix}
++3\begin{vmatrix}0&1\\5&6\end{vmatrix}\\
+&=1(0-24)-2(0-20)+3(0-5)\\
+&=-24+40-15\\
+&=1.
+\end{aligned}
+$
+
+**Choosing an expansion line:** choose a row or column with the most zeros or the simplest entries. Every term in that expansion uses the entry and its own signed cofactor.
+
+## Minors and cofactors
+
+For a determinant of order $3$, the **minor** $M_{ij}$ of the element $a_{ij}$ is the determinant left after deleting the $i$-th row and $j$-th column. The **cofactor** $C_{ij}$ is the signed minor.
+
+$
+\boxed{C_{ij}=(-1)^{i+j}M_{ij}}
+$
+
+The sign pattern is a checkerboard beginning with a plus sign in the upper-left corner:
+
+$
+\boxed{
+\begin{bmatrix}
++&-&+\\
+-&+&-\\
++&-&+
+\end{bmatrix}
+}
+$
+
+For example, in
+
+$
+A=
+\begin{bmatrix}
+1&2&3\\
+4&5&6\\
+7&8&9
+\end{bmatrix},
+$
+
+the minor of $a_{23}=6$ is obtained by deleting row 2 and column 3:
+
+$
+M_{23}=\begin{vmatrix}1&2\\7&8\end{vmatrix}=8-14=-6.
+$
+
+Its cofactor is
+
+$
+C_{23}=(-1)^{2+3}M_{23}=-(-6)=6.
+$
+
+**Do not confuse a minor with a cofactor:** the minor is the unsigned determinant; the cofactor includes the sign factor.
+
+## Expansion by cofactors
+
+A determinant can be expanded along any one row or any one column. The determinant equals the sum of each entry multiplied by its corresponding cofactor.
+
+**Along row $i$:**
+
+$
+\boxed{D=\sum_{j=1}^{n}a_{ij}C_{ij}}
+$
+
+**Along column $j$:**
+
+$
+\boxed{D=\sum_{i=1}^{n}a_{ij}C_{ij}}
+$
+
+For a third-order determinant, expansion along the first column is
+
+$
+D=a_{11}C_{11}+a_{21}C_{21}+a_{31}C_{31}.
+$
+
+The cofactor signs are already included in $C_{ij}$; do not attach a second alternating sign.
+
+**Example.** Evaluate by expanding along the second column:
+
+$
+D=
+\begin{vmatrix}
+1&0&2\\
+3&4&5\\
+2&0&1
+\end{vmatrix}.
+$
+
+$
+\begin{aligned}
+D
+&=0\cdot C_{12}+4\cdot C_{22}+0\cdot C_{32}\\
+&=4\begin{vmatrix}1&2\\2&1\end{vmatrix}\\
+&=4(1-4)=-12.
+\end{aligned}
+$
+
+## Area of a triangle
+
+For vertices $A(x_1,y_1)$, $B(x_2,y_2)$ and $C(x_3,y_3)$, the signed coordinate determinant gives twice the signed area. The geometric area is non-negative, so take the absolute value:
+
+$
+\boxed{
+\Delta ABC=
+\frac12
+\left|
+\begin{vmatrix}
+x_1&y_1&1\\
+x_2&y_2&1\\
+x_3&y_3&1
+\end{vmatrix}
+\right|
+}
+$
+
+This formula is valid for any three points in the Cartesian plane.
+
+<ThemeSvg svg={triangleAreaSvg} label="Coordinate triangle showing vertices A, B and C. The determinant gives twice the signed area; the absolute value gives non-negative area, and zero identifies collinear points." />
+
+**Worked example.** Find the area of the triangle with vertices $(1,1)$, $(4,1)$ and $(2,5)$.
+
+$
+\begin{aligned}
+\Delta
+&=\frac12
+\left|
+\begin{vmatrix}
+1&1&1\\
+4&1&1\\
+2&5&1
+\end{vmatrix}
+\right|\\
+&=\frac12\left|1(1-5)-1(4-2)+1(20-2)\right|\\
+&=\frac12|-4-2+18|\\
+&=6\text{ square units}.
+\end{aligned}
+$
+
+**Collinearity test:** three points are collinear if and only if the determinant above is zero.
+
+$
+\boxed{
+\begin{vmatrix}
+x_1&y_1&1\\
+x_2&y_2&1\\
+x_3&y_3&1
+\end{vmatrix}=0
+\iff A,B,C\text{ are collinear}
+}
+$
+
+## Useful determinant properties
+
+These properties shorten evaluation. Apply one operation at a time and keep track of how it changes the value.
+
+| Operation | Effect on determinant |
+|---|---|
+| Interchange two rows or two columns | Changes the sign. |
+| Two rows or columns are equal | Determinant is zero. |
+| Two rows or columns are proportional | Determinant is zero. |
+| One row or column is multiplied by $k$ | Determinant is multiplied by $k$. |
+| A multiple of one row is added to another row | Determinant is unchanged. |
+| A multiple of one column is added to another column | Determinant is unchanged. |
+| A complete row or column is zero | Determinant is zero. |
+| Rows are changed to columns (transpose) | Determinant is unchanged. |
+
+**Practical reduction:** if a row contains terms with a common factor, factor it out first. If two rows become equal after a permitted row replacement, the determinant is zero. A row swap changes sign; adding a multiple of another row does not.
+
+**Example.** Show that
+
+$
+D=
+\begin{vmatrix}
+1&2&3\\
+2&4&6\\
+1&0&1
+\end{vmatrix}=0.
+$
+
+The second row is twice the first row. Hence the rows are proportional and $D=0$.
+
+## Adjoint and inverse
+
+The **cofactor matrix** of $A$ is the matrix formed by placing all cofactors in their original positions. The **adjoint** (adjugate) is its transpose:
+
+$
+\boxed{\operatorname{adj}(A)=[C_{ij}]^T}
+$
+
+The defining identity is
+
+$
+\begin{aligned}
+\boxed{
+A\operatorname{adj}(A)=\operatorname{adj}(A)A=|A|I
+}
+\end{aligned}
+$
+
+If $|A|\ne0$, divide this identity by $|A|$ to obtain the inverse:
+
+$
+\begin{aligned}
+\boxed{
+A^{-1}=\frac{1}{|A|}\operatorname{adj}(A),
+\qquad |A|\ne0
+}
+\end{aligned}
+$
+
+If $|A|=0$, the matrix is **singular** and has no inverse. If $|A|\ne0$, it is **non-singular** and its inverse exists.
+
+For a $2\times2$ matrix:
+
+$
+\begin{aligned}
+\boxed{
+\begin{bmatrix}
+a&b\\c&d
+\end{bmatrix}^{-1}
+\;=
+\frac{1}{ad-bc}
+\begin{bmatrix}
+d&-b\\-c&a
+\end{bmatrix},
+\quad ad-bc\ne0
+}
+\end{aligned}
+$
+
+**Worked example.** Find the inverse of
+
+$
+A=
+\begin{bmatrix}
+2&1\\
+5&3
+\end{bmatrix}.
+$
+
+First,
+
+$
+|A|=2(3)-1(5)=1\ne0.
+$
+
+The cofactor matrix is
+
+$
+C=
+\begin{bmatrix}
+3&-5\\
+-1&2
+\end{bmatrix},
+$
+
+so
+
+$
+\operatorname{adj}(A)=C^T=
+\begin{bmatrix}
+3&-1\\
+-5&2
+\end{bmatrix}.
+$
+
+Therefore
+
+$
+\boxed{
+A^{-1}=
+\begin{bmatrix}
+3&-1\\
+-5&2
+\end{bmatrix}
+}
+$
+
+Check by multiplication: $AA^{-1}=I_2$.
+
+For a third-order matrix, calculate all nine cofactors, arrange them in the cofactor matrix, transpose that matrix, then divide by $|A|$. Keep the positions and signs visible; transposing the cofactor matrix is essential.
+
+## Consistency of linear systems
+
+A system is **consistent** if it has at least one solution. It is **inconsistent** if it has no solution. A consistent system may have either a unique solution or infinitely many solutions.
+
+For a square system $AX=B$, let $D=|A|$ be the determinant of the coefficient matrix.
+
+- If $D\ne0$, the coefficient matrix is invertible and the system has exactly one solution.
+- If $D=0$, the inverse method cannot be used. The system may be inconsistent or may have infinitely many solutions; the zero determinant alone does **not** decide which.
+- For two equations in two unknowns, parallel distinct lines have no solution; coincident lines have infinitely many solutions.
+- For three equations in three unknowns, compare the equations after elimination or inspect the augmented system. A zero coefficient determinant may still give a consistent dependent system.
+
+**Inconsistent example:**
+
+$
+\begin{cases}
+x+y=2,\\
+2x+2y=5.
+\end{cases}
+$
+
+The second left-hand side is twice the first, but its right-hand side is not twice the first right-hand side. Subtracting twice the first equation from the second gives $0=1$. Hence there is no solution.
+
+**Infinitely many solutions example:**
+
+$
+\begin{cases}
+x+y=2,\\
+2x+2y=4.
+\end{cases}
+$
+
+The second equation is exactly twice the first. Both equations describe the same line, so every point satisfying $x+y=2$ is a solution.
+
+## Solving a system by inverse matrix
+
+Write the system as $AX=B$, where $A$ is the coefficient matrix, $X$ is the column of unknowns and $B$ is the constant column. If $|A|\ne0$:
+
+$
+\begin{aligned}
+AX=B
+\implies A^{-1}AX=A^{-1}B
+\implies
+\boxed{X=A^{-1}B}.
+\end{aligned}
+$
+
+**Two-variable example.** Solve
+
+$
+\begin{cases}
+2x+y=5,\\
+x+2y=4.
+\end{cases}
+$
+
+$
+A=\begin{bmatrix}2&1\\1&2\end{bmatrix},
+\quad
+B=\begin{bmatrix}5\\4\end{bmatrix}.
+$
+
+$
+|A|=4-1=3\ne0,
+\qquad
+A^{-1}=\frac13
+\begin{bmatrix}
+2&-1\\-1&2
+\end{bmatrix}.
+$
+
+$
+\begin{aligned}
+X&=A^{-1}B\\
+&=\frac13
+\begin{bmatrix}
+2&-1\\-1&2
+\end{bmatrix}
+\begin{bmatrix}5\\4\end{bmatrix}\\
+&=\frac13
+\begin{bmatrix}6\\3\end{bmatrix}
+&=
+\begin{bmatrix}2\\1\end{bmatrix}.
+\end{aligned}
+$
+
+Thus $x=2$, $y=1$.
+
+**Three-variable example.** Solve
+
+$
+\begin{cases}
+x+y+z=6,\\
+2x-y+z=3,\\
+x+2y-z=2.
+\end{cases}
+$
+
+$
+A=
+\begin{bmatrix}
+1&1&1\\
+2&-1&1\\
+1&2&-1
+\end{bmatrix},
+\quad
+B=
+\begin{bmatrix}
+6\\3\\2
+\end{bmatrix}.
+$
+
+The determinant is
+
+$
+|A|=7\ne0.
+$
+
+The cofactor matrix and adjoint are
+
+$
+C=
+\begin{bmatrix}
+-1&3&5\\
+3&-2&-1\\
+2&1&-3
+\end{bmatrix},
+\qquad
+\operatorname{adj}(A)=
+\begin{bmatrix}
+-1&3&2\\
+3&-2&1\\
+5&-1&-3
+\end{bmatrix}.
+$
+
+Hence
+
+$
+\begin{aligned}
+X
+&=\frac17\operatorname{adj}(A)B\\
+&=\frac17
+\begin{bmatrix}
+-1&3&2\\
+3&-2&1\\
+5&-1&-3
+\end{bmatrix}
+\begin{bmatrix}
+6\\3\\2
+\end{bmatrix}\\
+&=\frac17
+\begin{bmatrix}
+7\\14\\21
+\end{bmatrix}
+&=
+\begin{bmatrix}
+1\\2\\3
+\end{bmatrix}.
+\end{aligned}
+$
+
+Therefore $x=1$, $y=2$, $z=3$. Substitution in all three original equations verifies the solution.
+
+## Worked examples
+
+### Evaluate a determinant using a convenient row
+
+$
+D=
+\begin{vmatrix}
+1&2&3\\
+2&5&8\\
+3&7&11
+\end{vmatrix}.
+$
+
+Apply $R_2\to R_2-2R_1$ and $R_3\to R_3-3R_1$:
+
+$
+D=
+\begin{vmatrix}
+1&2&3\\
+0&1&2\\
+0&1&2
+\end{vmatrix}=0,
+$
+
+because the second and third rows are equal.
+
+### Find a parameter for a singular matrix
+
+Find $k$ if
+
+$
+\begin{vmatrix}
+k&1&1\\
+1&k&1\\
+1&1&k
+\end{vmatrix}=0.
+$
+
+$
+\begin{aligned}
+D
+&=k(k^2-1)-(k-1)+(1-k)\\
+&=k^3-3k+2\\
+&=(k-1)^2(k+2).
+\end{aligned}
+$
+
+Thus $D=0$ when $k=1$ or $k=-2$.
+
+### Test collinearity
+
+Check whether $(1,2)$, $(3,6)$ and $(5,10)$ are collinear:
+
+$
+\begin{vmatrix}
+1&2&1\\
+3&6&1\\
+5&10&1
+\end{vmatrix}=0,
+$
+
+since the second coordinate is twice the first for all three points. Therefore the points are collinear.
+
+## Common errors
+
+- Using the $2\times2$ cross-product rule on a third-order determinant.
+- Forgetting the negative sign of the middle term in first-row expansion.
+- Computing the minor correctly but omitting $(-1)^{i+j}$ from the cofactor.
+- Forming the cofactor matrix but forgetting to transpose it to obtain the adjoint.
+- Calculating an inverse when $|A|=0$.
+- Assuming $|A|=0$ automatically means no solution. It means the inverse does not exist; consistency must be checked separately.
+- Reporting a negative triangle area. The absolute value is required.
+- Multiplying a row by a constant without multiplying the determinant by that same constant.
+- Solving $AX=B$ as $X=BA^{-1}$. The correct order is $X=A^{-1}B$.
+
+## Entrance-exam extension
+
+<Callout tone="warning" title="JEE extensions — keep separate from CHSE Board scope">
+  JEE Main combines Matrices and Determinants in Unit 3. The latest published JEE Advanced 2026 syllabus includes elementary row and column transformations along with determinants up to order three, adjoint/inverse and simultaneous linear equations. The official JEE Advanced 2027 syllabus page still says “Coming soon” (checked 27 December 2026); the 2026 list is therefore a provisional reference, not confirmed 2027 coverage.
+</Callout>
+
+### Additional determinant identities
+
+For a square matrix $A$ of order $n$ and scalar $k$:
+
+$
+\boxed{|kA|=k^n|A|}
+$
+
+For square matrices $A$ and $B$ of the same order:
+
+$
+\boxed{|AB|=|A||B|}
+$
+
+For invertible $A$:
+
+$
+\boxed{|A^{-1}|=\frac1{|A|}}
+$
+
+For a third-order matrix:
+
+$
+\boxed{|\operatorname{adj}(A)|=|A|^2}
+$
+
+The last identity is the $n=3$ case of $|\operatorname{adj}(A)|=|A|^{n-1}$.
+
+### Elementary row and column transformations
+
+- Interchanging two rows/columns multiplies the determinant by $-1$.
+- Multiplying one row/column by a non-zero scalar multiplies the determinant by that scalar.
+- Adding a multiple of one row/column to another leaves the determinant unchanged.
+
+These transformations are useful for simplifying JEE-level determinants, but the exact transformation work should not be confused with the CHSE syllabus statement of determinants up to order three.
+
+Use the [Determinants Formula Sheet](/topics/maths/determinants/formula-sheet/), [JEE Main question bank](/topics/maths/determinants/jee-mains/) and [JEE Advanced question bank](/topics/maths/determinants/jee-advanced/) for compact recall and entrance practice.

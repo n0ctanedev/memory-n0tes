@@ -1,0 +1,727 @@
+---
+title: "Determinants — JEE Main"
+description: "Exactly 20 worked JEE Main questions, with official-paper-checked PYQs first and original practice clearly separated."
+topic: maths
+sidebar:
+  label: "JEE Main"
+  order: 4
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Determinants — JEE Main
+
+**20 questions exactly.** The first eight are past-paper questions with their source status stated beside the year and shift. The remaining twelve are original practice problems written for this bank; they are not labelled as PYQs.
+
+## I · Past-paper questions
+
+<Quiz id="determinants-jee-main-2026-apr02-q03" autoNumber={true} autoSubmit={true}>
+**JEE Main 2026 · 2 April · Shift 1 · Question 3 · NTA final-key answer B**
+
+Let $\alpha,\beta\in\mathbb R$ be such that the system
+
+$
+\begin{cases}
+x+2y+z=5,\\
+2x+y+\alpha z=5,\\
+8x+4y+\beta z=18
+\end{cases}
+$
+
+has no solution. Then $\beta/\alpha$ is equal to:
+
+- [ ] $-4$
+- [x] $4$
+- [ ] $8$
+- [ ] $-8$
+
+**Explanation:** The coefficient determinant must vanish:
+
+$
+\begin{aligned}
+D&=\begin{vmatrix}1&2&1\\2&1&\alpha\\8&4&\beta\end{vmatrix}\\
+&=\beta-4\alpha-2(2\beta-8\alpha)+8-8\\
+&=12\alpha-3\beta.
+\end{aligned}
+$
+
+Thus $\beta=4\alpha$. The third coefficient row is then four times the second row, but the right-hand side is $18\ne4(5)=20$, so the system is inconsistent. Since the question asks for the quotient, $\alpha\ne0$ is implicit and the keyed value is $4$. **Edge-case note:** as printed, $\alpha=\beta=0$ also gives an inconsistent system, but the requested quotient is undefined there; this does not change the NTA-keyed answer under the quotient's domain.
+</Quiz>
+
+<Quiz id="determinants-jee-main-2026-apr08-q03" autoNumber={true} autoSubmit={true}>
+**JEE Main 2026 · 8 April · Shift 2 · Question 3 · answer cross-checked with the NTA final key**
+
+If the system
+
+$
+\begin{cases}
+x+y+z=6,\\
+x+2y+5z=10,\\
+2x+3y+\lambda z=\mu
+\end{cases}
+$
+
+has infinitely many solutions, find $\lambda+\mu$.
+
+- [ ] $12$
+- [ ] $16$
+- [x] $22$
+- [ ] $28$
+
+**Explanation:** For infinitely many solutions, the coefficient rows must be dependent. The determinant is
+
+$
+\begin{vmatrix}
+1&1&1\\
+1&2&5\\
+2&3&\lambda
+\end{vmatrix}=\lambda-6.
+$
+
+Hence $\lambda=6$. The third coefficient row is then the sum of the first two, so consistency requires $\mu=6+10=16$. Therefore
+
+$
+\boxed{\lambda+\mu=6+16=22}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-2026-apr06-s2-q04" autoNumber={true} autoSubmit={true}>
+**JEE Main 2026 · 6 April · Shift 2 · Question 4 · answer cross-checked with the NTA final key**
+
+The sum of all $\theta\in[0,2\pi]$ for which the homogeneous system
+
+$
+\begin{cases}
+x\cos3\theta-8y-12z=0,\\
+x\cos2\theta+3y+3z=0,\\
+x+y+3z=0
+\end{cases}
+$
+
+has a non-trivial solution is:
+
+- [ ] $\pi$
+- [ ] $2\pi$
+- [ ] $3\pi$
+- [x] $4\pi$
+
+**Explanation:** A non-trivial solution requires the coefficient determinant to be zero:
+
+$
+\begin{vmatrix}
+\cos3\theta&-8&-12\\
+\cos2\theta&3&3\\
+1&1&3
+\end{vmatrix}=0.
+$
+
+Expanding and simplifying gives
+
+$
+\cos3\theta+2\cos2\theta+2=0.
+$
+
+Let $c=\cos\theta$. Using $\cos3\theta=4c^3-3c$ and $\cos2\theta=2c^2-1$,
+
+$
+\begin{aligned}
+4c^3+4c^2-3c=0
+\Rightarrow c(2c-1)(2c+3)=0.
+\end{aligned}
+$
+
+Since $c\in[-1,1]$, $c=0$ or $c=\tfrac12$. In $[0,2\pi]$, the angles are $\pi/2,3\pi/2,\pi/3,5\pi/3$. Their sum is
+
+$
+\boxed{4\pi}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-2026-apr06-s1-q21" autoNumber={true} autoSubmit={true}>
+**JEE Main 2026 · 6 April · Shift 1 · Question 21 · answer cross-checked with the NTA final key**
+
+Let
+
+$
+A=\begin{bmatrix}
+-1&1&-1\\
+1&0&1\\
+0&0&1
+\end{bmatrix}
+$
+
+satisfy
+
+$
+\begin{aligned}
+A^2+\alpha\,\operatorname{adj}(\operatorname{adj}A)
++\beta\,\operatorname{adj}(A)\operatorname{adj}(\operatorname{adj}A)
+&=
+\begin{bmatrix}
+2&-2&2\\
+-2&0&-1\\
+0&0&-1
+\end{bmatrix}.
+\end{aligned}
+$
+
+Find $(\alpha-\beta)^2$.
+
+[[4]]
+---
+
+**Explanation:** Here $|A|=-1$. For a third-order matrix,
+
+$
+\operatorname{adj}(\operatorname{adj}A)=|A|A=-A
+$
+
+and
+
+$
+\begin{aligned}
+\operatorname{adj}(A)\operatorname{adj}(\operatorname{adj}A)
+&=
+\end{aligned}
+$
+
+because $\operatorname{adj}(A)A=|A|I_3=-I_3$. Also
+
+$
+A^2=
+\begin{bmatrix}
+2&-1&1\\
+-1&1&0\\
+0&0&1
+\end{bmatrix}.
+$
+
+The given equation becomes $A^2-\alpha A+\beta I_3=B$. Comparing the $(1,2)$ entry gives $-1-\alpha=-2$, so $\alpha=1$. Comparing the $(1,1)$ entry gives $2+\alpha+\beta=2$, so $\beta=-1$. Thus
+
+$
+\boxed{(\alpha-\beta)^2=(1+1)^2=4}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-2022-jul25-s1" autoNumber={true} autoSubmit={true}>
+**JEE Main 2022 · 25 July · Shift 1 · Question 4 · third-party paper transcription; NTA key reported as B**
+
+The number of $\theta\in(0,4\pi)$ for which the system
+
+$
+\begin{cases}
+3(\sin3\theta)x-y+z=2,\\
+3(\cos2\theta)x+4y+3z=3,\\
+6x+7y+7z=9
+\end{cases}
+$
+
+has no solution is:
+
+- [ ] $6$
+- [x] $7$
+- [ ] $8$
+- [ ] $9$
+
+**Explanation:** For the system to be inconsistent, the coefficient rows must be dependent. The determinant condition reduces to
+
+$
+\sin3\theta+2\cos2\theta-2=0.
+$
+
+Put $s=\sin\theta$:
+
+$
+\begin{aligned}
+3s-4s^3+2(1-2s^2)-2=0
+\Rightarrow s(2s-1)(2s+3)=0.
+\end{aligned}
+$
+
+Thus $\sin\theta=0$ or $\sin\theta=\tfrac12$. In the open interval $(0,4\pi)$, these give respectively $3$ and $4$ values, for a total of
+
+$
+\boxed{7}.
+$
+
+For every such angle, the third coefficient row is the sum of the first row and twice the second; the corresponding right-hand-side sum is $2+2(3)=8\ne9$, so each singular system is indeed inconsistent.
+</Quiz>
+
+<Quiz id="determinants-jee-main-2024-apr05-s2" autoNumber={true} autoSubmit={true}>
+**JEE Main 2024 · 5 April · Shift 2 · Question 69 · third-party paper transcription**
+
+Let $\alpha\beta\ne0$ and
+
+$
+A=\begin{bmatrix}
+\beta&\alpha&3\\
+\alpha&\alpha&\beta\\
+-\beta&\alpha&2\alpha
+\end{bmatrix},
+\quad
+B=\begin{bmatrix}
+3\alpha&-9&3\alpha\\
+-\alpha&7&-2\alpha\\
+-2\alpha&5&-2\beta
+\end{bmatrix},
+$
+
+where $B$ is the matrix of cofactors of the entries of $A$. Find $\det(AB)$.
+
+- [ ] $64$
+- [x] $216$
+- [ ] $343$
+- [ ] $125$
+
+**Explanation:** The cofactor $C_{23}$ of $A$ is $-2\alpha\beta$. Equating it to $B_{23}=-2\alpha$ and using $\alpha\ne0$ gives $\beta=1$. Next,
+
+$
+\begin{aligned}
+C_{13}=\alpha^2+\alpha\beta=3\alpha
+\Rightarrow \alpha+1=3
+\Rightarrow \alpha=2.
+\end{aligned}
+$
+
+Thus
+
+$
+A=\begin{bmatrix}1&2&3\\2&2&1\\-1&2&4\end{bmatrix}
+$
+
+and $|A|=6$. Since $B$ is the cofactor matrix, $|B|=|\operatorname{adj}A|=|A|^2$. Therefore
+
+$
+\begin{aligned}
+|AB|=|A||B|=6\cdot6^2
+&=
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-2025-jan24-s1" autoNumber={true} autoSubmit={true}>
+**JEE Main 2025 · 24 January · Shift 1 · integer-answer question · third-party paper transcription**
+
+Let $A$ be a $3\times3$ matrix such that $X^TAX=0$ for every non-zero column vector $X$. Also,
+
+$
+\begin{aligned}
+A\begin{bmatrix}1\\1\\1\end{bmatrix}
+&=
+\qquad
+A\begin{bmatrix}1\\2\\1\end{bmatrix}
+&=
+\end{aligned}
+$
+
+If
+
+$
+\begin{aligned}
+\det(\operatorname{adj}(2(A+I)))
+&=
+\end{aligned}
+$
+
+find $\alpha^2+\beta^2+\gamma^2$.
+
+[[44]]
+---
+
+**Explanation:** The condition $X^TAX=0$ for every $X$ implies that $A$ is skew-symmetric. Write
+
+$
+A=\begin{bmatrix}
+0&p&q\\-p&0&r\\-q&-r&0
+\end{bmatrix}.
+$
+
+The two vector equations give $p+q=1$, $-p+r=4$, $-q-r=-5$, $2p+q=0$ and $-q-2r=-8$. Solving gives $p=-1$, $q=2$, $r=3$. Hence
+
+$
+A=\begin{bmatrix}0&-1&2\\1&0&3\\-2&-3&0\end{bmatrix}.
+$
+
+Now $|2(A+I)|=120$. For a third-order matrix $M$,
+
+$
+|\operatorname{adj}(M)|=|M|^2.
+$
+
+Therefore
+
+$
+\begin{aligned}
+\det(\operatorname{adj}(2(A+I)))=120^2
+&=
+\end{aligned}
+$
+
+Thus $(\alpha,\beta,\gamma)=(6,2,2)$ and
+
+$
+\boxed{36+4+4=44}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-2022-jun27-s1" autoNumber={true} autoSubmit={true}>
+**JEE Main 2022 · 27 June · Shift 1 · integer-answer question · third-party paper transcription; NTA-key answer**
+
+The positive value of $|A|$ is required, where
+
+$
+\operatorname{adj}(\operatorname{adj}A)=
+\begin{bmatrix}
+14&28&-14\\
+-14&14&28\\
+28&-14&14
+\end{bmatrix}.
+$
+
+[[14]]
+---
+
+**Explanation:** For a third-order matrix,
+
+$
+\operatorname{adj}(\operatorname{adj}A)=|A|A.
+$
+
+Taking determinants gives
+
+$
+|\operatorname{adj}(\operatorname{adj}A)|=|A|^4.
+$
+
+Factor $14$ from each row of the given matrix:
+
+$
+\begin{aligned}
+|\operatorname{adj}(\operatorname{adj}A)|
+&=
+\begin{vmatrix}
+1&2&-1\\-1&1&2\\2&-1&1
+\end{vmatrix}.
+\end{aligned}
+$
+
+The remaining determinant is $14$, so $|A|^4=14^4$. The positive value is
+
+$
+\boxed{|A|=14}.
+$
+</Quiz>
+
+## II · Original JEE Main practice
+
+<Quiz id="determinants-jee-main-original-09" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of an adjugate**
+
+Let $A$ be a matrix of order $3$ with $|A|=-3$. Find $|\operatorname{adj}(2A)|$.
+
+- [ ] $144$
+- [ ] $288$
+- [x] $576$
+- [ ] $1296$
+
+**Explanation:** $|2A|=2^3|A|=-24$. For an order-three matrix, $|\operatorname{adj}(M)|=|M|^2$. Hence
+
+$
+|\operatorname{adj}(2A)|=(-24)^2=\boxed{576}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-10" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant evaluation**
+
+Evaluate
+
+$
+\begin{vmatrix}
+1&2&3\\
+2&5&8\\
+1&3&5
+\end{vmatrix}.
+$
+
+- [ ] $-2$
+- [ ] $-1$
+- [x] $0$
+- [ ] $2$
+
+**Explanation:** Expanding along the first row,
+
+$
+\begin{aligned}
+D=1(25-24)-2(10-8)+3(6-5)
+&=
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-11" autoNumber={true} autoSubmit={true}>
+**Original practice · singularity parameter**
+
+Find all real values of $k$ for which
+
+$
+\begin{vmatrix}
+k&1&1\\
+1&k&1\\
+1&1&k
+\end{vmatrix}=0.
+$
+
+- [ ] $k=1$ only
+- [ ] $k=-2$ only
+- [x] $k=1$ or $k=-2$
+- [ ] No real value
+
+**Explanation:** Subtract the first row from the second and third:
+
+$
+D=(k-1)^2(k+2).
+$
+
+Therefore the determinant is zero precisely when
+
+$
+\boxed{k=1\text{ or }k=-2}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-12" autoNumber={true} autoSubmit={true}>
+**Original practice · area from a coordinate determinant**
+
+Find the area of the triangle with vertices $(0,0)$, $(4,1)$ and $(2,5)$.
+
+- [ ] $6$
+- [ ] $8$
+- [x] $9$
+- [ ] $10$
+
+**Explanation:**
+
+$
+\begin{aligned}
+\Delta
+&=\frac12\left|
+\begin{vmatrix}
+0&0&1\\4&1&1\\2&5&1
+\end{vmatrix}\right|\\
+&=\frac12|4(5)-1(2)|=\frac{18}{2}.
+\end{aligned}
+$
+
+$
+\boxed{\Delta=9\text{ square units}}
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-13" autoNumber={true} autoSubmit={true}>
+**Original practice · inverse-matrix solution**
+
+Solve
+
+$
+\begin{cases}
+x+y+z=3,\\
+2x-y+z=2,\\
+x+2y-z=2.
+\end{cases}
+$
+
+- [x] $(1,1,1)$
+- [ ] $(1,2,0)$
+- [ ] $(2,0,1)$
+- [ ] $(0,1,2)$
+
+**Explanation:** The coefficient matrix has determinant
+
+$
+\begin{vmatrix}
+1&1&1\\2&-1&1\\1&2&-1
+\end{vmatrix}=7\ne0,
+$
+
+so the system has a unique solution. Substitution of $(1,1,1)$ gives $3,2,2$ respectively, satisfying all three equations. Thus the unique solution is $(1,1,1)$.
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-14" autoNumber={true} autoSubmit={true}>
+**Original practice · adjoint and transpose**
+
+If $A$ is a third-order matrix with $|A|=5$, find $|\operatorname{adj}(A^T)|$.
+
+- [ ] $5$
+- [ ] $10$
+- [x] $25$
+- [ ] $125$
+
+**Explanation:** Transposition does not change a determinant, and
+
+$
+\begin{aligned}
+|\operatorname{adj}(A^T)|
+&=
+&=
+\end{aligned}
+$
+
+$
+\boxed{25}
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-15" autoNumber={true} autoSubmit={true}>
+**Original practice · row operation**
+
+A determinant has value $-4$. What is its value after the operation $R_2\to R_2+3R_1$?
+
+- [x] $-4$
+- [ ] $-12$
+- [ ] $4$
+- [ ] $12$
+
+**Explanation:** Adding a multiple of one row to a different row does not change the determinant. Its value remains $\boxed{-4}$.
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-16" autoNumber={true} autoSubmit={true}>
+**Original practice · expansion through a sparse column**
+
+Evaluate
+
+$
+\begin{vmatrix}
+1&0&2\\
+3&4&5\\
+2&0&1
+\end{vmatrix}.
+$
+
+- [ ] $12$
+- [x] $-12$
+- [ ] $-8$
+- [ ] $8$
+
+**Explanation:** Expand along column 2:
+
+$
+\begin{aligned}
+D=4(-1)^{2+2}
+\begin{vmatrix}1&2\\2&1\end{vmatrix}
+&=
+&=
+\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-17" autoNumber={true} autoSubmit={true}>
+**Original practice · consistency with infinitely many solutions**
+
+Find $k+m$ if the system
+
+$
+\begin{cases}
+x+2y+z=1,\\
+2x+4y+2z=2,\\
+3x+6y+kz=m
+\end{cases}
+$
+
+has infinitely many solutions.
+
+- [ ] $3$
+- [ ] $4$
+- [x] $6$
+- [ ] $8$
+
+**Explanation:** The second coefficient row is twice the first. For the third row also to be dependent, it must be three times the first, so $k=3$. Consistency requires the third right-hand side to be three times the first, so $m=3$. Hence
+
+$
+\boxed{k+m=3+3=6}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-18" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of a power**
+
+If $A$ is a third-order matrix with $|A|=2$, find $|\operatorname{adj}(A^2)|$.
+
+- [ ] $4$
+- [ ] $8$
+- [x] $16$
+- [ ] $64$
+
+**Explanation:** $|A^2|=|A|^2=4$. For an order-three matrix $M$,
+
+$
+|\operatorname{adj}(M)|=|M|^2.
+$
+
+Therefore
+
+$
+|\operatorname{adj}(A^2)|=4^2=\boxed{16}.
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-19" autoNumber={true} autoSubmit={true}>
+**Original practice · Vandermonde determinant**
+
+Evaluate
+
+$
+\begin{vmatrix}
+1&1&1\\
+1&3&5\\
+1&9&25
+\end{vmatrix}.
+$
+
+- [ ] $8$
+- [ ] $12$
+- [x] $16$
+- [ ] $20$
+
+**Explanation:** This is a Vandermonde determinant with $a=1$, $b=3$, $c=5$:
+
+$
+\begin{aligned}
+D&=(b-a)(c-a)(c-b)\\
+&=(3-1)(5-1)(5-3)=16.\end{aligned}
+$
+</Quiz>
+
+<Quiz id="determinants-jee-main-original-20" autoNumber={true} autoSubmit={true}>
+**Original practice · determinant of a matrix product**
+
+Let $A$ and $B$ be third-order matrices with $|A|=2$ and $|B|=-3$. Find
+
+$
+|AB^{-1}A^T|.
+$
+
+- [ ] $-\frac23$
+- [x] $-\frac43$
+- [ ] $\frac23$
+- [ ] $\frac43$
+
+**Explanation:** Use multiplicativity and $|A^T|=|A|$:
+
+$
+\begin{aligned}
+|AB^{-1}A^T|
+&=|A|\,|B^{-1}|\,|A^T|\\
+&=2\cdot\left(-\frac13\right)\cdot2\\
+&=\boxed{-\frac43}.
+\end{aligned}
+$
+</Quiz>
+
+<QuizResults />
+
+## Question-source audit
+
+- **Official-paper stem and NTA final-key cross-check:** JEE Main 2026, 2 April Shift 1 Q3; 8 April Shift 2 Q3; 6 April Shift 2 Q4; 6 April Shift 1 Q21. Stems and solution cross-check pages are listed in the chapter Resources page.
+- **Third-party paper transcriptions with reported NTA answer keys:** JEE Main 2022 (25 July Shift 1; 27 June Shift 1), 2024 (5 April Shift 2), and 2025 (24 January Shift 1).
+- **Original practice:** Questions 9–20. These are newly written, not past-paper questions.

@@ -1,0 +1,217 @@
+---
+title: "Determinants — Formula Sheet"
+description: "Determinant expansions, minors, cofactors, triangle area, adjoint, inverse and linear-system tests."
+topic: maths
+sidebar:
+  label: "Formula Sheet"
+  order: 3
+tags:
+  - "Determinant order two"
+  - "Determinant order three"
+  - "Minor"
+  - "Cofactor"
+  - "Cofactor expansion"
+  - "Triangle area"
+  - "Collinearity"
+  - "Determinant properties"
+  - "Adjoint"
+  - "Inverse matrix"
+  - "Singular matrix"
+  - "Non-singular matrix"
+  - "Consistency"
+  - "Linear systems"
+  - "Cramer's rule"
+  - "Determinant of a product"
+  - "Determinant of inverse"
+---
+
+# Determinants — Formula Sheet
+
+**CHSE Class XII core.** Conditions are included wherever they affect the result. The final section separates additional determinant identities useful for entrance practice.
+
+## Evaluation
+
+$
+\boxed{
+\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc
+}
+$
+
+$
+\begin{aligned}
+\boxed{
+\begin{vmatrix}a&b&c\\d&e&f\\g&h&i\end{vmatrix}
+\;=
+}
+\end{aligned}
+$
+
+## Minors and cofactors
+
+$
+\boxed{C_{ij}=(-1)^{i+j}M_{ij}}
+$
+
+$
+\boxed{
+\text{Cofactor sign pattern}=
+\begin{bmatrix}
++&-&+\\
+-&+&-\\
++&-&+
+\end{bmatrix}
+}
+$
+
+## Cofactor expansion
+
+$
+\begin{aligned}
+\boxed{D=\sum_{j=1}^{n}a_{ij}C_{ij}}
+\quad\text{(expansion along row }i\text{)}
+\end{aligned}
+$
+
+$
+\begin{aligned}
+\boxed{D=\sum_{i=1}^{n}a_{ij}C_{ij}}
+\quad\text{(expansion along column }j\text{)}
+\end{aligned}
+$
+
+## Triangle area and collinearity
+
+$
+\boxed{
+\Delta ABC=
+\frac12
+\left|
+\begin{vmatrix}
+x_1&y_1&1\\
+x_2&y_2&1\\
+x_3&y_3&1
+\end{vmatrix}
+\right|
+}
+$
+
+$
+\boxed{
+A,B,C\text{ collinear}
+\iff
+\begin{vmatrix}
+x_1&y_1&1\\
+x_2&y_2&1\\
+x_3&y_3&1
+\end{vmatrix}=0
+}
+$
+
+## Adjoint and inverse
+
+$
+\boxed{\operatorname{adj}(A)=[C_{ij}]^T}
+$
+
+$
+\begin{aligned}
+\boxed{
+A\operatorname{adj}(A)=\operatorname{adj}(A)A=|A|I
+}
+\end{aligned}
+$
+
+$
+\begin{aligned}
+\boxed{A^{-1}=\frac{\operatorname{adj}(A)}{|A|}}
+\qquad |A|\ne0
+\end{aligned}
+$
+
+$
+\boxed{|A|=0\Rightarrow A\text{ is singular and }A^{-1}\text{ does not exist}}
+$
+
+$
+\boxed{|A|\ne0\Rightarrow A\text{ is non-singular and }A^{-1}\text{ exists}}
+$
+
+For order two:
+
+$
+\begin{aligned}
+\boxed{
+\begin{bmatrix}a&b\\c&d\end{bmatrix}^{-1}
+\;=
+\begin{bmatrix}d&-b\\-c&a\end{bmatrix}
+}
+\end{aligned}
+$
+
+## Linear systems
+
+For `AX=B`:
+
+$
+\boxed{|A|\ne0\Rightarrow X=A^{-1}B\text{ is the unique solution}}
+$
+
+$
+\boxed{|A|=0\Rightarrow \text{inverse method is not available}}
+$
+
+A zero coefficient determinant does not by itself prove inconsistency. Check the augmented system: a consistent dependent system has infinitely many solutions; an inconsistent system has none.
+
+For two variables, the coefficient determinant is
+
+$
+\begin{aligned}
+\boxed{
+D=
+\begin{vmatrix}
+a_1&b_1\\
+a_2&b_2
+\end{vmatrix}
+\;=
+}
+\end{aligned}
+$
+
+## Additional entrance identities
+
+For a matrix `A` of order `n` and scalar `k`:
+
+$
+\boxed{|kA|=k^n|A|}
+$
+
+$
+\boxed{|AB|=|A||B|}
+$
+
+For non-singular `A`:
+
+$
+\boxed{|A^{-1}|=\frac1{|A|}}
+$
+
+For order `n`:
+
+$
+\boxed{|\operatorname{adj}(A)|=|A|^{n-1}}
+$
+
+For order three specifically:
+
+$
+\boxed{|\operatorname{adj}(A)|=|A|^2}
+$
+
+$
+\begin{aligned}
+\boxed{\operatorname{adj}(\operatorname{adj}(A))=|A|A}
+\quad\text{(order three)}
+\end{aligned}
+$
+
+[Full Determinants notes](/topics/maths/determinants/)
