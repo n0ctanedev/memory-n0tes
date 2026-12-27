@@ -46,13 +46,11 @@ The sign depends on the position of the element.
 **Question.** Find the minor $M_{31}$ of the element $a_{31}$ in
 
 $
-\begin{aligned}
 A=\begin{bmatrix}
 2&1&3\\
 0&-1&4\\
 1&2&5
 \end{bmatrix}.
-\end{aligned}
 $
 
 **Solution.** Delete row 3 and column 1:
@@ -60,7 +58,7 @@ $
 $
 \begin{aligned}
 M_{31}=\begin{vmatrix}1&3\\-1&4\end{vmatrix}
-&=1(4)-3(-1)=4+3.
+&=
 \end{aligned}
 $
 
@@ -75,13 +73,11 @@ $
 **Question.** Find the cofactor $C_{12}$ of the element in row 1, column 2 of
 
 $
-\begin{aligned}
 A=\begin{bmatrix}
 1&2&3\\
 4&5&6\\
 7&8&9
 \end{bmatrix}.
-\end{aligned}
 $
 
 **Solution.** Delete row 1 and column 2:
@@ -89,7 +85,7 @@ $
 $
 \begin{aligned}
 M_{12}=\begin{vmatrix}4&6\\7&9\end{vmatrix}
-&=36-42=-6.
+&=
 \end{aligned}
 $
 
@@ -202,13 +198,11 @@ $
 **Question.** Evaluate
 
 $
-\begin{aligned}
 D=\begin{vmatrix}
 224&777&32\\
 735&888&105\\
 812&999&116
 \end{vmatrix}.
-\end{aligned}
 $
 
 **Solution.** Expanding along the first row,
@@ -250,7 +244,6 @@ $
 **Answer.** The signed determinant gives twice the signed area. Taking the absolute value gives the non-negative geometric area:
 
 $
-\begin{aligned}
 \boxed{
 \Delta=
 \frac12\left|
@@ -261,7 +254,6 @@ x_3&y_3&1
 \end{vmatrix}
 \right|
 }
-\end{aligned}
 $
 
 ### 4 - Test three points for collinearity
@@ -289,11 +281,9 @@ Since $D=0$, the three points are collinear.
 **Question.** Solve
 
 $
-\begin{aligned}
 \begin{vmatrix}x&y\\1&1\end{vmatrix}=2,
 \qquad
 \begin{vmatrix}x&3\\y&2\end{vmatrix}=1.
-\end{aligned}
 $
 
 **Solution.** Evaluate the determinants:
@@ -325,13 +315,11 @@ $
 **Question.** Show that $(a+1)$ is a factor of
 
 $
-\begin{aligned}
 D=\begin{vmatrix}
 a+1&2&3\\
 1&a+1&3\\
 3&-6&a+1
 \end{vmatrix}.
-\end{aligned}
 $
 
 **Solution.** Expanding along the first row,
@@ -339,7 +327,7 @@ $
 $
 \begin{aligned}
 D
-&={}&(a+1)\big((a+1)^2+18\big)\\
+&=^2+18\big)\\
 &-2\big((a+1)+9\big)
 +3\big(-6-3(a+1)\big).
 \end{aligned}
@@ -350,7 +338,7 @@ Simplifying,
 $
 \begin{aligned}
 D=a^3+3a^2+10a+8
-&=(a+1)(a^2+2a+8).
+&=
 \end{aligned}
 $
 
@@ -363,13 +351,11 @@ Therefore $(a+1)$ is a factor.
 **Question.** Solve
 
 $
-\begin{aligned}
 \begin{vmatrix}
 x+a&0&0\\
 a&x+b&0\\
 a&0&x+c
 \end{vmatrix}=0.
-\end{aligned}
 $
 
 **Solution.** The determinant is triangular, so it is the product of its diagonal entries:
@@ -393,13 +379,11 @@ $
 **Question.** Evaluate
 
 $
-\begin{aligned}
 D=\begin{vmatrix}
 1&2&3\\
 4&5&9\\
 2&1&3
 \end{vmatrix}.
-\end{aligned}
 $
 
 **Solution.** Expand along the first row:
@@ -426,13 +410,11 @@ $
 **Question.** Solve
 
 $
-\begin{aligned}
 \begin{vmatrix}
 1+x&1&1\\
 1&1+x&1\\
 1&1&1+x
 \end{vmatrix}=0.
-\end{aligned}
 $
 
 **Solution.** Subtract row 1 from rows 2 and 3:
@@ -444,7 +426,7 @@ D=\begin{vmatrix}
 -x&x&0\\
 -x&0&x
 \end{vmatrix}
-&=x^2\begin{vmatrix}
+&=
 1+x&1&1\\
 -1&1&0\\
 -1&0&1
@@ -493,13 +475,11 @@ $
 **Question.** Find the value of $\lambda$ for which
 
 $
-\begin{aligned}
 \begin{cases}
 x+y+z=6,\\
 4x+\lambda y-\lambda z=0,\\
 3x+2y-4z=-5
 \end{cases}
-\end{aligned}
 $
 
 does not possess a solution.
@@ -513,7 +493,7 @@ D=\begin{vmatrix}
 4&\lambda&-\lambda\\
 3&2&-4
 \end{vmatrix}
-&=8(3-\lambda).
+&=
 \end{aligned}
 $
 
@@ -555,8 +535,8 @@ $
 \begin{aligned}
 \boxed{
 A\operatorname{adj}(A)
-&=2I_3
-&=\begin{bmatrix}2&0&0\\0&2&0\\0&0&2\end{bmatrix}
+\;=
+\;=d{bmatrix}
 }
 \end{aligned}
 $
@@ -588,7 +568,7 @@ so the adjoint is
 $
 \begin{aligned}
 \operatorname{adj}(A)=C^T
-&=\begin{bmatrix}3&-1\\-5&2\end{bmatrix}.
+&=end{bmatrix}.
 \end{aligned}
 $
 
@@ -598,7 +578,7 @@ $
 \begin{aligned}
 \boxed{
 A^{-1}=\frac{1}{|A|}\operatorname{adj}(A)
-&=\begin{bmatrix}3&-1\\-5&2\end{bmatrix}
+\;=
 }.
 \end{aligned}
 $
@@ -612,21 +592,17 @@ $
 **Solution.** Write $AX=B$, where
 
 $
-\begin{aligned}
 A=\begin{bmatrix}2&1\\1&2\end{bmatrix},
 \quad X=\begin{bmatrix}x\\y\end{bmatrix},
 \quad B=\begin{bmatrix}5\\4\end{bmatrix}.
-\end{aligned}
 $
 
 The determinant and inverse are
 
 $
-\begin{aligned}
 |A|=4-1=3,
 \qquad
 A^{-1}=\frac13\begin{bmatrix}2&-1\\-1&2\end{bmatrix}.
-\end{aligned}
 $
 
 Hence
@@ -636,8 +612,8 @@ $
 X&=A^{-1}B\\
 &=\frac13\begin{bmatrix}2&-1\\-1&2\end{bmatrix}
 \begin{bmatrix}5\\4\end{bmatrix}
-&=\frac13\begin{bmatrix}6\\3\end{bmatrix}
-&=\begin{bmatrix}2\\1\end{bmatrix}.
+&=
+&=
 \end{aligned}
 $
 
@@ -652,13 +628,11 @@ $
 **Question.** Solve
 
 $
-\begin{aligned}
 \begin{cases}
 x+y+z=6,\\
 2x-y+z=3,\\
 x+2y-z=2
 \end{cases}
-\end{aligned}
 $
 
 using the inverse matrix.
@@ -666,16 +640,13 @@ using the inverse matrix.
 **Solution.** Write $AX=B$:
 
 $
-\begin{aligned}
 A=\begin{bmatrix}1&1&1\\2&-1&1\\1&2&-1\end{bmatrix},
 \quad B=\begin{bmatrix}6\\3\\2\end{bmatrix}.
-\end{aligned}
 $
 
 The determinant is $|A|=7\ne0$. The cofactor matrix and adjoint are
 
 $
-\begin{aligned}
 C=\begin{bmatrix}
 -1&3&5\\
 3&-2&-1\\
@@ -688,7 +659,6 @@ C=\begin{bmatrix}
 3&-2&1\\
 5&-1&-3
 \end{bmatrix}.
-\end{aligned}
 $
 
 Therefore
@@ -702,7 +672,7 @@ X&=A^{-1}B=\frac17\operatorname{adj}(A)B\\
 \end{bmatrix}
 \begin{bmatrix}6\\3\\2\end{bmatrix}\\
 &=\frac17\begin{bmatrix}7\\14\\21\end{bmatrix}
-&=\begin{bmatrix}1\\2\\3\end{bmatrix}.
+&=
 \end{aligned}
 $
 
@@ -715,32 +685,27 @@ Thus $\boxed{x=1,\ y=2,\ z=3}$. Substitution verifies all three equations.
 **Question.** Find the cofactor matrix and adjoint of
 
 $
-\begin{aligned}
 A=\begin{bmatrix}
 1&0&2\\
 2&1&3\\
 0&1&1
 \end{bmatrix}.
-\end{aligned}
 $
 
 **Solution.** Calculate the nine signed minors:
 
 $
-\begin{aligned}
 C=
 \begin{bmatrix}
 -2&-2&2\\
 2&1&-1\\
 -2&1&1
 \end{bmatrix}.
-\end{aligned}
 $
 
 The adjoint is the transpose of the cofactor matrix:
 
 $
-\begin{aligned}
 \boxed{
 \operatorname{adj}(A)=C^T=
 \begin{bmatrix}
@@ -749,7 +714,6 @@ $
 2&-1&1
 \end{bmatrix}
 }.
-\end{aligned}
 $
 
 As a check, $|A|=2$ and $A\operatorname{adj}(A)=2I_3$.
@@ -807,13 +771,11 @@ $
 **Question.** Find $k$ and $m$ if the system
 
 $
-\begin{aligned}
 \begin{cases}
 x+2y+z=4,\\
 2x+4y+2z=8,\\
 3x+6y+kz=m
 \end{cases}
-\end{aligned}
 $
 
 has infinitely many solutions.
@@ -843,13 +805,11 @@ $
 **Question.** Evaluate
 
 $
-\begin{aligned}
 D=\begin{vmatrix}
 1&2&3\\
 2&5&8\\
 1&3&4
 \end{vmatrix}
-\end{aligned}
 $
 
 using elementary row operations.
