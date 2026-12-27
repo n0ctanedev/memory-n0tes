@@ -860,16 +860,10 @@ $
 \qquad (1)
 $
 
-Since the lenses are in contact, the intermediate image acts as an object for the second lens at distance $-v_1$:
+Since the lenses are in contact, the intermediate image is a virtual object for the second lens, with directed object distance $+v_1$:
 
 $
-\frac1v-\frac1{-v_1}=\frac1{f_2}
-$
-
-Thus:
-
-$
-\frac1v+\frac1{v_1}=\frac1{f_2}
+\frac1v-\frac1{v_1}=\frac1{f_2}
 \qquad (2)
 $
 
