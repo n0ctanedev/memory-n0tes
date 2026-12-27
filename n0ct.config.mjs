@@ -97,6 +97,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 const maths = [
   ["relations-and-functions","Relations and Functions"],
   ["matrices","Matrices"],
+  ["determinants","Determinants"],
   ["continuity-and-differentiability","Continuity and Differentiability"],
   ["applications-of-derivatives","Applications of Derivatives"],
   ["integrals","Integrals"],
