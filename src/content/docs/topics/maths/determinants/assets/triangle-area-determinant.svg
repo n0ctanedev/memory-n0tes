@@ -24,7 +24,7 @@
     <text x="164" y="286" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">A(x₁, y₁)</text>
     <text x="658" y="313" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">B(x₂, y₂)</text>
     <text x="405" y="81" fill="var(--n0ct-text-primary)" font-size="19" font-weight="700">C(x₃, y₃)</text>
-    <rect x="660" y="92" width="150" height="116" rx="12" fill="var(--n0ct-surface-elevated)" stroke="var(--n0ct-border)" stroke-width="1.5"/>
+    <rect x="660" y="92" width="150" height="116" rx="12" fill="var(--n0ct-secondary)" fill-opacity=".12" stroke="var(--n0ct-text-muted)" stroke-width="1.5"/>
     <text x="735" y="124" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15" font-weight="700">Signed area</text>
     <text x="735" y="153" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15">depends on</text>
     <text x="735" y="180" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="15">vertex order</text>
