@@ -99,7 +99,7 @@ The original NTA paper and final key were not independently retrieved for these 
 
 **Official-paper-verified tier — four questions**
 
-- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q54, consistency condition and determinant value. The older label Q7 in the superseded bank was wrong; the rebuilt page uses Q54.
+- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q7, consistency condition and determinant value. The linked official PDF was visually checked on the page containing the shared stem for Q7 and Q8.
 - [JEE Advanced 2022 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) — Q6, singular matrix polynomial.
 - [JEE Advanced 2024 · Paper 1 (official PDF)](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf) — Q10, binary-entry determinant count.
 - [JEE Advanced 2025 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions (PDF)](https://jeeadv.ac.in/documents/p2_solutions.pdf) — Q5, matrix intertwining and determinant statements.
