@@ -1,34 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-labelledby="title desc">
-<title id="title">Compound microscope and astronomical refracting telescope</title>
-<desc id="desc">Two schematic optical instruments. A compound microscope shows an objective forming a real inverted intermediate image followed by an eyepiece. An astronomical telescope shows a long focal length objective and a short focal length eyepiece in normal adjustment.</desc>
-<g fill="none" stroke="var(--n0ct-border)" stroke-width="2">
-  <path d="M35 210H420M480 210H865"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="instrument-title instrument-desc">
+<title id="instrument-title">Compound microscope and astronomical refracting telescope ray diagrams</title>
+<desc id="instrument-desc">The compound microscope panel traces two rays from the object through an objective to a real inverted intermediate image at the eyepiece focal plane. The eyepiece then makes the final rays parallel, so the final image is at infinity. The telescope panel traces parallel rays from a distant on-axis object through the objective to the common focal plane and through the eyepiece into a parallel emerging beam in normal adjustment.</desc>
+<defs>
+  <marker id="instrument-ray-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-primary-500)"/></marker>
+</defs>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" font-weight="700">
+  <text x="285" y="42" text-anchor="middle">Compound microscope</text>
+  <text x="890" y="42" text-anchor="middle">Astronomical refracting telescope</text>
 </g>
-<g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="6" stroke-linecap="round">
-  <path d="M110 135Q130 210 110 285M330 135Q350 210 330 285"/>
-  <path d="M540 135Q560 210 540 285M800 135Q820 210 800 285"/>
+<!-- MICROSCOPE: object -> objective -> real inverted image at the eyepiece front focal plane -> parallel output. -->
+<path d="M35 230H555" fill="none" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 7"/>
+<path d="M177 85Q174 230 177 375M183 85Q186 230 183 375M357 85Q354 230 357 375M363 85Q366 230 363 375" fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="7" stroke-linecap="round"/>
+<!-- The intermediate-image plane is the eyepiece's front focal plane (Fₑ). -->
+<path d="M270 125V360" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="2.5" stroke-dasharray="2 8"/>
+<!-- Object and real inverted intermediate image. -->
+<path d="M90 230V165M80 178L90 165L100 178" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 230V295M260 282L270 295L280 282" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Objective forms the real inverted intermediate image. -->
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#instrument-ray-arrow)">
+  <path d="M90 165H180L225 230L270 295"/>
+  <path d="M90 165L180 230L270 295"/>
+  <!-- The intermediate image is at Fₑ; therefore the eyepiece makes the emerging rays parallel. -->
+  <path d="M270 295L360 230L470 151"/>
+  <path d="M270 295L360 200L470 121"/>
 </g>
-<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="3.5" stroke-linecap="round">
-  <path d="M60 150L110 150L225 280L330 210"/>
-  <path d="M60 270L110 270L225 280L330 210"/>
-  <path d="M510 120L540 210L670 210L800 210"/>
-  <path d="M510 300L540 210"/>
-</g>
-<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="6 6">
-  <path d="M225 280V210"/>
-  <path d="M670 70V350"/>
-  <path d="M540 210H800"/>
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2.3" stroke-dasharray="8 7">
+  <path d="M225 205V255"/>
+  <path d="M315 205V255"/>
 </g>
 <g fill="var(--n0ct-accent-500)">
-  <circle cx="225" cy="280" r="5"/><circle cx="670" cy="210" r="5"/>
+  <circle cx="225" cy="230" r="5"/><circle cx="270" cy="295" r="6"/><circle cx="360" cy="230" r="5"/>
 </g>
-<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
-  <text fill="var(--n0ct-text-primary)" x="220" y="42" text-anchor="middle" font-size="21" font-weight="650">Compound microscope</text>
-  <text fill="var(--n0ct-text-primary)" x="110" y="325" text-anchor="middle">Objective</text><text fill="var(--n0ct-text-primary)" x="330" y="325" text-anchor="middle">Eyepiece</text>
-  <text fill="var(--n0ct-text-primary)" x="225" y="305" text-anchor="middle">Intermediate image</text>
-  <text fill="var(--n0ct-text-primary)" x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Astronomical telescope</text>
-  <text fill="var(--n0ct-text-primary)" x="540" y="325" text-anchor="middle">Objective</text><text fill="var(--n0ct-text-primary)" x="800" y="325" text-anchor="middle">Eyepiece</text>
-  <text fill="var(--n0ct-text-primary)" x="670" y="380" text-anchor="middle">Common focal plane</text>
-  <text x="450" y="427" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">Schematic only — not to scale</text>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
+  <text x="90" y="135" text-anchor="middle">Object</text>
+  <text x="180" y="415" text-anchor="middle">Objective</text>
+  <text x="225" y="188" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">F′ₒ</text>
+  <text x="270" y="330" text-anchor="middle">Real, inverted</text><text x="270" y="352" text-anchor="middle">intermediate image</text>
+  <text x="270" y="115" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">Fₑ plane</text>
+  <text x="360" y="415" text-anchor="middle">Eyepiece</text>
+  <text x="465" y="95" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">Parallel output</text>
+  <text x="285" y="470" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Final image at infinity (relaxed eye)</text>
+</g>
+<!-- TELESCOPE: distant parallel beam -> objective focus -> eyepiece -> parallel output. -->
+<path d="M625 230H1165" fill="none" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 7"/>
+<path d="M757 85Q754 230 757 375M763 85Q766 230 763 375M977 85Q974 230 977 375M983 85Q986 230 983 375" fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="7" stroke-linecap="round"/>
+<path d="M890 115V360" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="2.5" stroke-dasharray="2 8"/>
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#instrument-ray-arrow)">
+  <path d="M635 150H760L890 230L980 190H1150"/>
+  <path d="M635 310H760L890 230L980 270H1150"/>
+</g>
+<g fill="var(--n0ct-accent-500)"><circle cx="890" cy="230" r="6"/></g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
+  <text x="635" y="115">Distant object</text>
+  <text x="760" y="415" text-anchor="middle">Objective (long fₒ)</text>
+  <text x="890" y="285" text-anchor="middle">Common focal plane</text>
+  <text x="980" y="415" text-anchor="middle">Eyepiece (short fₑ)</text>
+  <text x="1080" y="125" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">Parallel output</text>
+  <text x="890" y="470" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Normal adjustment: F′ₒ coincides with Fₑ</text>
+</g>
+<!-- Corner legend: readable two-column layout, no overlapping labels. -->
+<g transform="translate(625 520)">
+  <rect x="0" y="0" width="540" height="125" rx="12" fill="var(--n0ct-surface)" fill-opacity=".45" stroke="var(--n0ct-border)"/>
+  <path d="M18 28H78" stroke="var(--n0ct-primary-500)" stroke-width="4" marker-end="url(#instrument-ray-arrow)"/>
+  <text x="92" y="34" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Actual light ray</text>
+  <path d="M300 28H356" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 7"/>
+  <text x="368" y="34" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Principal axis</text>
+  <path d="M18 76H78" stroke="var(--n0ct-accent-500)" stroke-width="3" stroke-dasharray="2 8"/>
+  <text x="92" y="82" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Object / image / focal plane</text>
+  <path d="M300 76H356" stroke="var(--n0ct-secondary-500)" stroke-width="7" stroke-linecap="round"/>
+  <text x="368" y="82" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Lens surface</text>
 </g>
 </svg>

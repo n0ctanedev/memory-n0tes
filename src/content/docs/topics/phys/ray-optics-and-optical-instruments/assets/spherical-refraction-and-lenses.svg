@@ -1,36 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
-<title id="title">Refraction at a spherical surface and thin lens</title>
-<desc id="desc">Left panel illustrates a ray from an object refracted at a convex spherical boundary, with principal axis, centre of curvature and radius. Right panel shows a convex lens with an incident parallel ray converging through the focus.</desc>
-<g fill="none" stroke="var(--n0ct-border)" stroke-width="2">
-  <path d="M35 215H420M480 215H865"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 570" role="img" aria-labelledby="surface-title surface-desc">
+<title id="surface-title">Paraxial refraction at a spherical surface and a converging convex lens</title>
+<desc id="surface-desc">On the left, two parallel rays strike a convex spherical interface exactly at its surface and bend towards the normal as they enter a denser medium, meeting at an image point. The radius, pole and centre of curvature are marked. On the right, parallel rays strike both curved surfaces of a biconvex lens, bend towards the axis and converge at the principal focus.</desc>
+<defs>
+  <marker id="lens-refraction-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-primary-500)"/></marker>
+</defs>
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="8 7">
+  <path d="M35 250H520M580 250H1065"/>
 </g>
-<g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="5" stroke-linecap="round">
-  <path d="M285 75Q355 215 285 355"/>
-  <path d="M650 80Q555 215 650 350"/>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" font-weight="700">
+  <text x="270" y="42" text-anchor="middle">Spherical refracting surface</text>
+  <text x="825" y="42" text-anchor="middle">Converging biconvex lens</text>
 </g>
-<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="7 6">
-  <path d="M110 215H375"/>
-  <path d="M565 215H840"/>
-  <path d="M355 90V338"/>
+<!-- Left: sphere centre C=(360,250), radius 80, vertex P=(280,250). -->
+<path d="M297.5 200A80 80 0 0 0 297.5 300" fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="8" stroke-linecap="round"/>
+<path d="M280 250H360" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+<!-- Ray height +/-20 gives actual surface contact x=282.54. Each ray changes direction only at the interface. -->
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#lens-refraction-arrow)">
+  <path d="M55 230H282.54L520 250"/>
+  <path d="M55 270H282.54L520 250"/>
 </g>
-<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M75 110L285 215L355 300"/>
-  <path d="M75 215L285 215L355 215"/>
-  <path d="M75 320L285 215L355 130" stroke-dasharray="8 6"/>
-  <path d="M510 110H650L785 215"/>
-  <path d="M510 215H650L785 215"/>
-  <path d="M510 320H650L785 215"/>
+<!-- Normals are radii from the actual contact points to C. -->
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 6">
+  <path d="M282.54 230L360 250"/>
+  <path d="M282.54 270L360 250"/>
+  <path d="M280 130V370" stroke-dasharray="3 7"/>
 </g>
 <g fill="var(--n0ct-accent-500)">
-  <circle cx="285" cy="215" r="6"/><circle cx="355" cy="215" r="6"/>
-  <circle cx="785" cy="215" r="6"/>
+  <circle cx="280" cy="250" r="6"/><circle cx="360" cy="250" r="5"/><circle cx="520" cy="250" r="6"/>
+  <circle cx="282.54" cy="230" r="4"/><circle cx="282.54" cy="270" r="4"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
-  <text fill="var(--n0ct-text-primary)" x="225" y="42" text-anchor="middle" font-size="21" font-weight="650">Spherical interface</text>
-  <text fill="var(--n0ct-text-primary)" x="355" y="194">C</text><text fill="var(--n0ct-text-primary)" x="282" y="245">P</text><text fill="var(--n0ct-text-primary)" x="322" y="187">R</text>
-  <text fill="var(--n0ct-text-primary)" x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Converging thin lens</text>
-  <text fill="var(--n0ct-text-primary)" x="785" y="245">F</text><text x="650" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Optical centre O</text>
-  <text x="785" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Principal focus</text>
-  <text x="220" y="385" text-anchor="middle" fill="var(--n0ct-text-muted)">Paraxial refraction; use directed R</text>
+  <text x="75" y="155">Rarer medium: n₁ = 1.0</text><text x="380" y="155">Denser medium: n₂ = 1.5</text>
+  <text x="276" y="278">P</text><text x="360" y="278">C</text><text x="325" y="238">R</text><text x="520" y="278" text-anchor="middle">I</text>
+  <text x="270" y="430" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Rays meet the interface, bend towards its normal, then converge.</text>
+</g>
+<!-- Right: true double-curved biconvex lens; its two surfaces meet at the upper/lower vertices. -->
+<path d="M720 110C650 145 650 355 720 390C790 355 790 145 720 110Z" fill="var(--n0ct-secondary-500)" fill-opacity=".12" stroke="var(--n0ct-secondary-500)" stroke-width="7" stroke-linejoin="round"/>
+<!-- Parallel rays meet each lens surface, refract inside, and emerge towards F. -->
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#lens-refraction-arrow)">
+  <path d="M600 180L676 180L768 195.3L915 250"/>
+  <path d="M600 320L676 320L768 304.7L915 250"/>
+</g>
+<!-- Approximate normals at the two non-axial contact points. -->
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 7">
+  <path d="M651.5 173.8L676 180L700.2 186.2"/>
+  <path d="M738.2 200.8L768 195.3L797.1 189.8"/>
+  <path d="M651.5 326.2L676 320L700.2 313.8"/>
+  <path d="M738.2 299.2L768 304.7L797.1 310.2"/>
+  <path d="M720 125V375" stroke-dasharray="3 7"/>
+</g>
+<g fill="var(--n0ct-accent-500)">
+  <circle cx="720" cy="250" r="6"/><circle cx="915" cy="250" r="6"/>
+  <circle cx="676" cy="180" r="4"/><circle cx="768" cy="195.3" r="4"/>
+  <circle cx="676" cy="320" r="4"/><circle cx="768" cy="304.7" r="4"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
+  <text x="720" y="278" text-anchor="middle">O</text><text x="915" y="278" text-anchor="middle">F</text>
+  <text x="720" y="430" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Optical centre</text>
+  <text x="915" y="430" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Principal focus</text>
+  <text x="720" y="442" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">Parallel rays converge after refraction.</text>
+</g>
+<!-- A clear legend in the lower-right corner. -->
+<g transform="translate(610 458)">
+  <rect x="0" y="0" width="455" height="92" rx="12" fill="var(--n0ct-surface)" fill-opacity=".45" stroke="var(--n0ct-border)"/>
+  <path d="M18 25H78" stroke="var(--n0ct-primary-500)" stroke-width="4" marker-end="url(#lens-refraction-arrow)"/>
+  <text x="90" y="31" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="15">Actual light ray</text>
+  <path d="M245 25H300" stroke="var(--n0ct-accent-500)" stroke-width="3" stroke-dasharray="2 8"/>
+  <text x="312" y="31" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="15">Construction</text>
+  <path d="M18 66H78" stroke="var(--n0ct-border)" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="90" y="72" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="15">Axis / normal</text>
+  <path d="M245 66H300" stroke="var(--n0ct-secondary-500)" stroke-width="7"/>
+  <text x="312" y="72" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="15">Surface</text>
 </g>
 </svg>

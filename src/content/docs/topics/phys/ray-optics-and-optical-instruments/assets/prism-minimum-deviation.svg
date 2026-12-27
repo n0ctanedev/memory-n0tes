@@ -1,29 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
-<title id="title">Prism ray path at minimum deviation</title>
-<desc id="desc">An equilateral prism with a symmetric ray path at minimum deviation. The incident and emergent rays make equal angles i with the normals, internal refraction angles are equal to A over two, and total deviation is delta minimum.</desc>
-<g fill="var(--n0ct-surface)" stroke="var(--n0ct-secondary-500)" stroke-width="4" stroke-linejoin="round">
-  <path d="M260 350L450 70L640 350Z" opacity=".55"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="prism-title prism-desc">
+<title id="prism-title">Prism ray path at minimum deviation</title>
+<desc id="prism-desc">A sixty-degree prism with symmetric minimum-deviation geometry. The incident ray meets the left face, refracts horizontally inside the prism parallel to the base, and exits symmetrically through the right face. Dashed slanted lines are the normals at each face. The incidence and emergence angles are fifty degrees and both internal angles are thirty degrees.</desc>
+<defs>
+  <marker id="prism-min-ray-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="var(--n0ct-primary-500)"/></marker>
+</defs>
+<text x="500" y="38" text-anchor="middle" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="23" font-weight="700">Prism at minimum deviation</text>
+<!-- Equilateral prism: apex angle A = 60 degrees. -->
+<path d="M500 80L330 374H670Z" fill="var(--n0ct-secondary-500)" fill-opacity=".12" stroke="var(--n0ct-secondary-500)" stroke-width="6" stroke-linejoin="round"/>
+<!-- The ray meets both refracting faces. At minimum deviation the internal segment is parallel to the base. -->
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#prism-min-ray-arrow)">
+  <path d="M100 376L390 270"/>
+  <path d="M390 270L610 270"/>
+  <path d="M610 270L900 376"/>
 </g>
-<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="7 6">
-  <path d="M260 350L450 70L640 350"/>
-  <path d="M260 350L390 130"/>
-  <path d="M640 350L510 130"/>
-  <path d="M450 70V405"/>
+<!-- Face normals: perpendicular to each inclined refracting face. -->
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2.7" stroke-dasharray="8 7">
+  <path d="M330 235L450 305"/>
+  <path d="M550 305L670 235"/>
+  <path d="M500 80V48" stroke-dasharray="3 7"/>
 </g>
-<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M75 165L355 260L545 260L825 165"/>
+<!-- Small angle arcs show the relation of the ray to the normals. -->
+<g fill="none" stroke="var(--n0ct-accent-500)" stroke-width="2.5">
+  <path d="M350 285A48 48 0 0 1 349 255"/>
+  <path d="M425 270A38 38 0 0 0 423 251"/>
+  <path d="M575 270A38 38 0 0 1 577 251"/>
+  <path d="M651 255A48 48 0 0 1 650 285"/>
 </g>
-<g fill="none" stroke="var(--n0ct-accent-500)" stroke-width="3">
-  <path d="M355 260L260 350M545 260L640 350"/>
-  <path d="M450 70L450 25"/>
+<g fill="var(--n0ct-accent-500)">
+  <circle cx="390" cy="270" r="6"/><circle cx="610" cy="270" r="6"/><circle cx="500" cy="80" r="5"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
-  <text fill="var(--n0ct-text-primary)" x="450" y="32" text-anchor="middle" font-size="21" font-weight="650">Prism at minimum deviation</text>
-  <text fill="var(--n0ct-text-primary)" x="105" y="145">Incident ray</text><text fill="var(--n0ct-text-primary)" x="715" y="145">Emergent ray</text>
-  <text fill="var(--n0ct-text-primary)" x="330" y="245">r₁</text><text fill="var(--n0ct-text-primary)" x="565" y="245">r₂</text>
-  <text fill="var(--n0ct-text-primary)" x="445" y="110" text-anchor="end">A</text>
-  <text fill="var(--n0ct-text-primary)" x="200" y="210">i</text><text fill="var(--n0ct-text-primary)" x="690" y="210">e = i</text>
-  <text fill="var(--n0ct-text-primary)" x="450" y="400" text-anchor="middle">r₁ = r₂ = A/2</text>
-  <text x="450" y="428" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">δₘ = 2i − A</text>
+  <text x="500" y="116" text-anchor="middle" font-weight="650">A = 60°</text>
+  <text x="120" y="340">Incident ray</text>
+  <text x="760" y="340">Emergent ray</text>
+  <text x="315" y="238" text-anchor="end">i = 50°</text>
+  <text x="430" y="245">r₁ = 30°</text>
+  <text x="570" y="245" text-anchor="end">r₂ = 30°</text>
+  <text x="680" y="238">e = 50°</text>
+  <text x="500" y="414" text-anchor="middle" font-size="20" font-weight="700">Internal ray is parallel to the prism base</text>
+  <text x="500" y="446" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="17">i = e; r₁ = r₂ = A/2; δₘ = i + e − A = 40°</text>
+  <text x="500" y="474" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">The net deviation is towards the base of the prism.</text>
+</g>
+<!-- Corner legend: each line style has one unambiguous meaning. -->
+<g transform="translate(610 500)">
+  <rect x="0" y="0" width="360" height="125" rx="12" fill="var(--n0ct-surface)" fill-opacity=".45" stroke="var(--n0ct-border)"/>
+  <path d="M18 28H78" stroke="var(--n0ct-primary-500)" stroke-width="4" marker-end="url(#prism-min-ray-arrow)"/>
+  <text x="90" y="34" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Actual light ray</text>
+  <path d="M18 62H78" stroke="var(--n0ct-border)" stroke-width="2.7" stroke-dasharray="8 7"/>
+  <text x="90" y="68" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Face normal</text>
+  <path d="M18 96H78" stroke="var(--n0ct-accent-500)" stroke-width="2.5"/>
+  <text x="90" y="102" fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="16">Angle / construction arc</text>
 </g>
 </svg>
