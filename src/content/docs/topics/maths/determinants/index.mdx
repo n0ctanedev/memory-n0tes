@@ -95,12 +95,14 @@ $
 For a $2\times2$ matrix, multiply the main-diagonal entries and subtract the product of the other diagonal:
 
 $
+\begin{aligned}
 \boxed{
 \begin{vmatrix}
 a&b\\
 c&d
 \end{vmatrix}=ad-bc
 }
+\end{aligned}
 $
 
 **Example.** Evaluate:
@@ -117,6 +119,7 @@ $
 For a $3\times3$ determinant, use cofactor expansion along any row or column. The sign pattern is essential:
 
 $
+\begin{aligned}
 \boxed{
 \begin{bmatrix}
 +&-&+\\
@@ -124,25 +127,30 @@ $
 +&-&+
 \end{bmatrix}
 }
+\end{aligned}
 $
 
 For
 
 $
+\begin{aligned}
 D=
 \begin{vmatrix}
 a&b&c\\
 d&e&f\\
 g&h&i
 \end{vmatrix},
+\end{aligned}
 $
 
 expansion along the first row gives
 
 $
+\begin{aligned}
 \boxed{
 D=a(ei-fh)-b(di-fg)+c(dh-eg)
 }
+\end{aligned}
 $
 
 The middle term is subtracted because its cofactor sign is negative.
@@ -150,12 +158,14 @@ The middle term is subtracted because its cofactor sign is negative.
 **Worked example.** Evaluate:
 
 $
+\begin{aligned}
 D=
 \begin{vmatrix}
 1&2&3\\
 0&1&4\\
 5&6&0
 \end{vmatrix}.
+\end{aligned}
 $
 
 Expand along row 1:
@@ -185,6 +195,7 @@ $
 The sign pattern is a checkerboard beginning with a plus sign in the upper-left corner:
 
 $
+\begin{aligned}
 \boxed{
 \begin{bmatrix}
 +&-&+\\
@@ -192,17 +203,20 @@ $
 +&-&+
 \end{bmatrix}
 }
+\end{aligned}
 $
 
 For example, in
 
 $
+\begin{aligned}
 A=
 \begin{bmatrix}
 1&2&3\\
 4&5&6\\
 7&8&9
 \end{bmatrix},
+\end{aligned}
 $
 
 the minor of $a_{23}=6$ is obtained by deleting row 2 and column 3:
@@ -246,12 +260,14 @@ The cofactor signs are already included in $C_{ij}$; do not attach a second alte
 **Example.** Evaluate by expanding along the second column:
 
 $
+\begin{aligned}
 D=
 \begin{vmatrix}
 1&0&2\\
 3&4&5\\
 2&0&1
 \end{vmatrix}.
+\end{aligned}
 $
 
 $
@@ -268,6 +284,7 @@ $
 For vertices $A(x_1,y_1)$, $B(x_2,y_2)$ and $C(x_3,y_3)$, the signed coordinate determinant gives twice the signed area. The geometric area is non-negative, so take the absolute value:
 
 $
+\begin{aligned}
 \boxed{
 \Delta ABC=
 \frac12
@@ -279,6 +296,7 @@ x_3&y_3&1
 \end{vmatrix}
 \right|
 }
+\end{aligned}
 $
 
 This formula is valid for any three points in the Cartesian plane.
@@ -307,6 +325,7 @@ $
 **Collinearity test:** three points are collinear if and only if the determinant above is zero.
 
 $
+\begin{aligned}
 \boxed{
 \begin{vmatrix}
 x_1&y_1&1\\
@@ -315,6 +334,7 @@ x_3&y_3&1
 \end{vmatrix}=0
 \iff A,B,C\text{ are collinear}
 }
+\end{aligned}
 $
 
 ## Useful determinant properties
@@ -337,12 +357,14 @@ These properties shorten evaluation. Apply one operation at a time and keep trac
 **Example.** Show that
 
 $
+\begin{aligned}
 D=
 \begin{vmatrix}
 1&2&3\\
 2&4&6\\
 1&0&1
 \end{vmatrix}=0.
+\end{aligned}
 $
 
 The second row is twice the first row. Hence the rows are proportional and $D=0$.
@@ -358,18 +380,22 @@ $
 The defining identity is
 
 $
+\begin{aligned}
 \boxed{
 A\operatorname{adj}(A)=\operatorname{adj}(A)A=|A|I
 }
+\end{aligned}
 $
 
 If $|A|\ne0$, divide this identity by $|A|$ to obtain the inverse:
 
 $
+\begin{aligned}
 \boxed{
 A^{-1}=\frac{1}{|A|}\operatorname{adj}(A),
 \qquad |A|\ne0
 }
+\end{aligned}
 $
 
 If $|A|=0$, the matrix is **singular** and has no inverse. If $|A|\ne0$, it is **non-singular** and its inverse exists.
@@ -377,27 +403,31 @@ If $|A|=0$, the matrix is **singular** and has no inverse. If $|A|\ne0$, it is *
 For a $2\times2$ matrix:
 
 $
+\begin{aligned}
 \boxed{
 \begin{bmatrix}
 a&b\\c&d
 \end{bmatrix}^{-1}
-=
+&=
 \frac{1}{ad-bc}
 \begin{bmatrix}
 d&-b\\-c&a
 \end{bmatrix},
 \quad ad-bc\ne0
 }
+\end{aligned}
 $
 
 **Worked example.** Find the inverse of
 
 $
+\begin{aligned}
 A=
 \begin{bmatrix}
 2&1\\
 5&3
 \end{bmatrix}.
+\end{aligned}
 $
 
 First,
@@ -409,26 +439,31 @@ $
 The cofactor matrix is
 
 $
+\begin{aligned}
 C=
 \begin{bmatrix}
 3&-5\\
 -1&2
 \end{bmatrix},
+\end{aligned}
 $
 
 so
 
 $
+\begin{aligned}
 \operatorname{adj}(A)=C^T=
 \begin{bmatrix}
 3&-1\\
 -5&2
 \end{bmatrix}.
+\end{aligned}
 $
 
 Therefore
 
 $
+\begin{aligned}
 \boxed{
 A^{-1}=
 \begin{bmatrix}
@@ -436,6 +471,7 @@ A^{-1}=
 -5&2
 \end{bmatrix}
 }
+\end{aligned}
 $
 
 Check by multiplication: $AA^{-1}=I_2$.
@@ -456,10 +492,12 @@ For a square system $AX=B$, let $D=|A|$ be the determinant of the coefficient ma
 **Inconsistent example:**
 
 $
+\begin{aligned}
 \begin{cases}
 x+y=2,\\
 2x+2y=5.
 \end{cases}
+\end{aligned}
 $
 
 The second left-hand side is twice the first, but its right-hand side is not twice the first right-hand side. Subtracting twice the first equation from the second gives $0=1$. Hence there is no solution.
@@ -467,10 +505,12 @@ The second left-hand side is twice the first, but its right-hand side is not twi
 **Infinitely many solutions example:**
 
 $
+\begin{aligned}
 \begin{cases}
 x+y=2,\\
 2x+2y=4.
 \end{cases}
+\end{aligned}
 $
 
 The second equation is exactly twice the first. Both equations describe the same line, so every point satisfying $x+y=2$ is a solution.
@@ -480,34 +520,42 @@ The second equation is exactly twice the first. Both equations describe the same
 Write the system as $AX=B$, where $A$ is the coefficient matrix, $X$ is the column of unknowns and $B$ is the constant column. If $|A|\ne0$:
 
 $
+\begin{aligned}
 AX=B
 \implies A^{-1}AX=A^{-1}B
 \implies
 \boxed{X=A^{-1}B}.
+\end{aligned}
 $
 
 **Two-variable example.** Solve
 
 $
+\begin{aligned}
 \begin{cases}
 2x+y=5,\\
 x+2y=4.
 \end{cases}
+\end{aligned}
 $
 
 $
+\begin{aligned}
 A=\begin{bmatrix}2&1\\1&2\end{bmatrix},
 \quad
 B=\begin{bmatrix}5\\4\end{bmatrix}.
+\end{aligned}
 $
 
 $
+\begin{aligned}
 |A|=4-1=3\ne0,
 \qquad
 A^{-1}=\frac13
 \begin{bmatrix}
 2&-1\\-1&2
 \end{bmatrix}.
+\end{aligned}
 $
 
 $
@@ -520,7 +568,7 @@ X&=A^{-1}B\\
 \begin{bmatrix}5\\4\end{bmatrix}\\
 &=\frac13
 \begin{bmatrix}6\\3\end{bmatrix}
-=
+&=
 \begin{bmatrix}2\\1\end{bmatrix}.
 \end{aligned}
 $
@@ -530,14 +578,17 @@ Thus $x=2$, $y=1$.
 **Three-variable example.** Solve
 
 $
+\begin{aligned}
 \begin{cases}
 x+y+z=6,\\
 2x-y+z=3,\\
 x+2y-z=2.
 \end{cases}
+\end{aligned}
 $
 
 $
+\begin{aligned}
 A=
 \begin{bmatrix}
 1&1&1\\
@@ -549,6 +600,7 @@ B=
 \begin{bmatrix}
 6\\3\\2
 \end{bmatrix}.
+\end{aligned}
 $
 
 The determinant is
@@ -560,6 +612,7 @@ $
 The cofactor matrix and adjoint are
 
 $
+\begin{aligned}
 C=
 \begin{bmatrix}
 -1&3&5\\
@@ -573,6 +626,7 @@ C=
 3&-2&1\\
 5&-1&-3
 \end{bmatrix}.
+\end{aligned}
 $
 
 Hence
@@ -594,7 +648,7 @@ X
 \begin{bmatrix}
 7\\14\\21
 \end{bmatrix}
-=
+&=
 \begin{bmatrix}
 1\\2\\3
 \end{bmatrix}.
@@ -608,23 +662,27 @@ Therefore $x=1$, $y=2$, $z=3$. Substitution in all three original equations veri
 ### Evaluate a determinant using a convenient row
 
 $
+\begin{aligned}
 D=
 \begin{vmatrix}
 1&2&3\\
 2&5&8\\
 3&7&11
 \end{vmatrix}.
+\end{aligned}
 $
 
 Apply $R_2\to R_2-2R_1$ and $R_3\to R_3-3R_1$:
 
 $
+\begin{aligned}
 D=
 \begin{vmatrix}
 1&2&3\\
 0&1&2\\
 0&1&2
 \end{vmatrix}=0,
+\end{aligned}
 $
 
 because the second and third rows are equal.
@@ -634,11 +692,13 @@ because the second and third rows are equal.
 Find $k$ if
 
 $
+\begin{aligned}
 \begin{vmatrix}
 k&1&1\\
 1&k&1\\
 1&1&k
 \end{vmatrix}=0.
+\end{aligned}
 $
 
 $
@@ -657,11 +717,13 @@ Thus $D=0$ when $k=1$ or $k=-2$.
 Check whether $(1,2)$, $(3,6)$ and $(5,10)$ are collinear:
 
 $
+\begin{aligned}
 \begin{vmatrix}
 1&2&1\\
 3&6&1\\
 5&10&1
 \end{vmatrix}=0,
+\end{aligned}
 $
 
 since the second coordinate is twice the first for all three points. Therefore the points are collinear.
