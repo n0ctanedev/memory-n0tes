@@ -70,7 +70,7 @@ Counts below are exact and refer to distinct questions, not subparts or headings
 | Boards Questions | **30** | 9 Elements of Mathematics; 13 Government of Odisha workbook; 8 clearly labelled original CHSE-style practice; 0 annual CHSE PYQs found in the reviewed public source set. |
 | General MCQ | **25** | 25 selected Government of Odisha workbook MCQs; workbook practice, not annual PYQs. |
 | JEE Main | **20** | 4 NTA-paper/final-key-verified 2026 PYQs; 16 third-party paper records (11 MathonGo April 2023 + 5 UltraScholar). No original-practice filler. |
-| JEE Advanced | **20** | 4 official-paper-verified PYQs (2021, 2022, 2024, 2025); 16 third-party paper records from chapterwise archives/transcriptions. No original-practice filler. |
+| JEE Advanced | **20** | 10 official-paper-verified PYQs (2008–2025 selected official-paper sessions); 10 third-party paper records from chapterwise archives/transcriptions. No original-practice filler. |
 | NEET | Not applicable | No Mathematics examination. |
 
 ### JEE Main source records
@@ -97,22 +97,24 @@ The original NTA paper and final key were not independently retrieved for these 
 
 ### JEE Advanced source records
 
-**Official-paper-verified tier — four questions**
+**Official-paper-verified tier — ten questions**
 
-- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q7, consistency condition and determinant value. The linked official PDF was visually checked on the page containing the shared stem for Q7 and Q8.
+The following original JEE Advanced papers were inspected and their question identities matched. Answers were independently recomputed; where available, the official key/solution was also checked.
+
+- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q7, consistency condition and determinant value; and Q11, matrices \(E,P,F\) with trace/determinant statements.
 - [JEE Advanced 2022 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) — Q6, singular matrix polynomial.
 - [JEE Advanced 2024 · Paper 1 (official PDF)](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf) — Q10, binary-entry determinant count.
-- [JEE Advanced 2025 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions (PDF)](https://jeeadv.ac.in/documents/p2_solutions.pdf) — Q5, matrix intertwining and determinant statements.
+- [JEE Advanced 2025 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions (PDF)](https://jeeadv.ac.in/documents/p2_solutions.pdf) — Q5, matrix intertwining and determinant statements; the official solution was cross-checked.
+- [JEE Advanced 2020 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) — Mathematics Q4, trace of \(A\) and \(A^3\) determining \(\det A\).
+- [JEE Advanced 2018 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2018_2.pdf) — Q8, maximum determinant for a \(3\times3\) matrix with entries in \(\{-1,0,1\}\).
+- [JEE Advanced 2017 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2017_1.pdf) — Q46, singular symmetric coefficient matrix and infinitely many solutions.
+- [JEE Advanced 2015 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2015_1.pdf) — Q50, determinant equation in \(\alpha\); official options B and C.
+- [JEE Advanced 2012 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Q47, row/column scaling relation for \(Q\) and \(\det Q=2^{13}\).
 
-**Third-party paper-record tier — sixteen questions**
+**Third-party paper-record tier — ten questions (not independently verified against the original paper)**
 
-- 2021 Paper 1 · Q11 — [Compass Learning](https://www.compasslearning.in/pyq/question/27933/jee-advanced-2021-determinants).
-- 2018 Paper 2 — [Compass Learning](https://www.compasslearning.in/pyq/question/28277/jee-advanced-2018-determinants).
-- 2015 Paper 1 — [Compass Learning](https://www.compasslearning.in/pyq/question/28668/jee-advanced-2015-determinants).
-- 2012 Paper 1 — [Compass Learning](https://www.compasslearning.in/pyq/question/29049/jee-advanced-2012-determinants).
 - 2011 Paper 2 · Q3 — [Compass Learning](https://www.compasslearning.in/pyq/question/29151/jee-advanced-2011-determinants).
 - 2016 Paper 1 · Q12 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/total-number-distinct-cccx-2x-4x-8x-3x-9x-27x-10-69d3ab42c05338d4e905b5b1).
-- 2017 Paper 1 · Q10 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/real-number-system-lll1-lx-l1-linear-equations-has-infinitely-many-69d3ab42c05338d4e905b5eb).
 - 2016 Paper 2 · linear-system statements — [Lyceuma](https://lyceuma.com/pyq/jee-advanced/2016-paper-2/q41-let-a-lambda-mu-r-consider-the-system-of-linear-equations-a-x-2-y).
 - 2014 Paper 1 · Q15 — [ExamAbhyas](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants/let-symmetric-matrix-with-integer-entries-then-invertible-69d3ab44c05338d4e905b66e).
 - 2014 Paper 1 · Q41 — [PremierGuru solution transcription](https://premierguru.in/jee-advanced/papers/2014-paper-1/question-41).
@@ -121,16 +123,15 @@ The original NTA paper and final key were not independently retrieved for these 
 - 2023 Paper 2 · Q12 — [ExamAbhyas chapter archive](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants).
 - 2022 Paper 1 · determinant-defined function/MSQ — [ExamAbhyas chapter archive](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants).
 - 2010 · 11 April · Paper 1 · Q16 — [Compass Learning](https://www.compasslearning.in/pyq/question/29323/jee-advanced-2010-determinants).
-- 2020 Paper 1 · Q2 · inverse/adjugate identity — [EduRev chapterwise archive](https://edurev.in/t/333804/jee-advanced-previous-year-questions-matrices-and-determinants).
 
-These sixteen remain explicitly labelled third-party records. Their mathematical answers were independently checked, but the source attribution alone is not treated as proof of official-paper identity. Matching-list question types found during research were excluded rather than converted into ordinary MCQs or split into ungradable pieces.
+The remaining ten stay explicitly labelled third-party records. Their mathematical answers were independently checked, but the source attribution alone is not treated as proof of official-paper identity. Matching-list question types found during research were excluded rather than converted into ordinary MCQs or split into ungradable pieces.
 
 ### Audit and correction decisions
 
 - The previous Main bank's four older-question transcriptions plus twelve original questions did not follow the source-first quota. The replacement now uses the available paper-record tier before any original practice; no original filler remains.
 - The previous Advanced bank moved from four official questions directly to sixteen originals. The replacement uses sixteen separately sourced third-party paper records; no original filler remains.
 - Main and Advanced each contain exactly 20 distinct quiz blocks and one results component. Fill-blank blocks have a blank line before the horizontal-rule separator so Starlight Quiz receives a real horizontal-rule boundary and can hide the explanation until submission.
-- The 2011 Advanced cube-root-of-unity item's keyed count was recomputed as $2$; the answer marker now matches the algebra.
+- The 2011 Advanced cube-root-of-unity item's keyed count was recomputed as $2$; the answer marker now matches the algebra. The 2015 determinant-equation item, 2017 singular-system item, 2018 maximum-determinant item, 2020 trace/adjugate item and 2012 scaling item were checked against their original official papers and reclassified accordingly.
 - The Main 13 April Shift 1 system's determinant is $2(a-3)$, not $-18(a-3)$. The rebuilt explanation now uses the correct determinant.
 - The 2017 Advanced determinant-function question uses the original determinant and its correct key (B and D); its derivative-root count and extremum check are shown.
 - The 2023 Advanced invertible-matrix count $3780$ was independently checked by counting singular matrices ($316$) from $ad=bc$; no unverified source key is copied blindly.
