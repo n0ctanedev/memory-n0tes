@@ -73,10 +73,9 @@ The cumulative [Organic Chemistry Cheatsheet](/topics/chem/organic-cheatsheet/) 
 ## Revision-video audit
 
 - **Chapter One-Shot:** [Aldehydes, Ketones and Carboxylic Acids — Tapur Ma'am, Next Toppers - 12th Science](https://www.youtube.com/watch?v=tfM6-iEd6Ac). Public Hindi full-chapter lesson.
-- **Quick Revision 1:** [maintainer-supplied YouTube video](https://youtu.be/r8e5NTkQaw0?si=1rrfc4pxuKapf0fF) — embedded in the overview's Quick Revision tab.
-- **Quick Revision 2:** [maintainer-supplied YouTube video](https://youtu.be/ivf9km8xnAY?si=n0EPCID0qZCDG3ct) — embedded in the overview's Quick Revision tab.
-- Video titles, channels, language, teacher credits and runtimes for these two supplied IDs were not independently retrievable during this update, so the page uses neutral labels and does not invent metadata.
-- Video credits, runtime and date are only stated where publicly listed; unknown details are not guessed.
+- **Quick Revision — embedded:** [maintainer-supplied C8 YouTube video](https://youtu.be/ivf9km8xnAY?si=n0EPCID0qZCDG3ct) — assigned to C8; the first supplied video is assigned to C7.
+- The supplied video's title, channel, language, educator, publication date and runtime were not independently retrievable, so the overview uses a neutral label and does not invent metadata.
+- Publicly unverified video details remain unstated.
 
 ## Validation record
 
