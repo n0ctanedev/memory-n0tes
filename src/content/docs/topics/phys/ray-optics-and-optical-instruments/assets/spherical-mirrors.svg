@@ -9,8 +9,8 @@
   <path d="M35 165H420M480 165H865" stroke-dasharray="5 6"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="20" font-weight="650">
-  <text x="225" y="40" text-anchor="middle">Concave mirror</text>
-  <text x="675" y="40" text-anchor="middle">Convex mirror</text>
+  <text fill="var(--n0ct-text-primary)" x="225" y="40" text-anchor="middle">Concave mirror</text>
+  <text fill="var(--n0ct-text-primary)" x="675" y="40" text-anchor="middle">Convex mirror</text>
 </g>
 <g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="6" stroke-linecap="round">
   <path d="M370 75Q425 165 370 255"/>
@@ -24,7 +24,7 @@
   <path d="M845 165H540"/>
   <path d="M845 235H540L680 165"/>
 </g>
-<g fill="none" stroke="var(--n0ct-muted)" stroke-width="2.5" stroke-dasharray="7 6">
+<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2.5" stroke-dasharray="7 6">
   <path d="M680 165L845 95"/>
   <path d="M680 165L845 235"/>
 </g>
@@ -35,10 +35,10 @@
   <circle cx="585" cy="165" r="5"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
-  <text x="190" y="193">F</text><text x="309" y="193">C</text><text x="359" y="290">P</text>
-  <text x="674" y="193">F</text><text x="580" y="193">P</text><text x="548" y="290">C</text>
-  <text x="210" y="330" text-anchor="middle" fill="var(--n0ct-muted)">Reflected rays meet at F</text>
-  <text x="675" y="330" text-anchor="middle" fill="var(--n0ct-muted)">Backward extensions meet at F</text>
-  <text x="450" y="395" text-anchor="middle" font-size="15" fill="var(--n0ct-muted)">Paraxial rays parallel to the principal axis</text>
+  <text fill="var(--n0ct-text-primary)" x="190" y="193">F</text><text fill="var(--n0ct-text-primary)" x="309" y="193">C</text><text fill="var(--n0ct-text-primary)" x="359" y="290">P</text>
+  <text fill="var(--n0ct-text-primary)" x="674" y="193">F</text><text fill="var(--n0ct-text-primary)" x="580" y="193">P</text><text fill="var(--n0ct-text-primary)" x="548" y="290">C</text>
+  <text x="210" y="330" text-anchor="middle" fill="var(--n0ct-text-muted)">Reflected rays meet at F</text>
+  <text x="675" y="330" text-anchor="middle" fill="var(--n0ct-text-muted)">Backward extensions meet at F</text>
+  <text x="450" y="395" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">Paraxial rays parallel to the principal axis</text>
 </g>
 </svg>
