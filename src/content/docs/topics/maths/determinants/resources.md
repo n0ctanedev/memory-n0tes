@@ -101,15 +101,15 @@ The original NTA paper and final key were not independently retrieved for these 
 
 The following original JEE Advanced papers were inspected and their question identities matched. Answers were independently recomputed; where available, the official key/solution was also checked.
 
-- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q7, consistency condition and determinant value; and Q11, matrices \(E,P,F\) with trace/determinant statements.
+- [JEE Advanced 2021 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2021_1_English.pdf) — Q7, consistency condition and determinant value; and Q11, matrices $E,P,F$ with trace/determinant statements.
 - [JEE Advanced 2022 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2022_2_English.pdf) — Q6, singular matrix polynomial.
 - [JEE Advanced 2024 · Paper 1 (official PDF)](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf) — Q10, binary-entry determinant count.
 - [JEE Advanced 2025 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2025_2_English.pdf) and [official Paper 2 solutions (PDF)](https://jeeadv.ac.in/documents/p2_solutions.pdf) — Q5, matrix intertwining and determinant statements; the official solution was cross-checked.
-- [JEE Advanced 2020 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) — Mathematics Q4, trace of \(A\) and \(A^3\) determining \(\det A\).
-- [JEE Advanced 2018 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2018_2.pdf) — Q8, maximum determinant for a \(3\times3\) matrix with entries in \(\{-1,0,1\}\).
+- [JEE Advanced 2020 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) — Mathematics Q4, trace of $A$ and $A^3$ determining $\det A$.
+- [JEE Advanced 2018 · Paper 2 (official PDF)](https://jeeadv.ac.in/past_qps/2018_2.pdf) — Q8, maximum determinant for a $3\times3$ matrix with entries in $\{-1,0,1\}$.
 - [JEE Advanced 2017 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2017_1.pdf) — Q46, singular symmetric coefficient matrix and infinitely many solutions.
-- [JEE Advanced 2015 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2015_1.pdf) — Q50, determinant equation in \(\alpha\); official options B and C.
-- [JEE Advanced 2012 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Q47, row/column scaling relation for \(Q\) and \(\det Q=2^{13}\).
+- [JEE Advanced 2015 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2015_1.pdf) — Q50, determinant equation in $\alpha$; official options B and C.
+- [JEE Advanced 2012 · Paper 1 (official PDF)](https://jeeadv.ac.in/past_qps/2012_1.pdf) — Q47, row/column scaling relation for $Q$ and $\det Q=2^{13}$.
 
 **Third-party paper-record tier — ten questions (not independently verified against the original paper)**
 
