@@ -8,7 +8,7 @@ sidebar:
 
 # Sexual Reproduction in Flowering Plants · Diagrams & Processes
 
-Use the anatomical figures as labelled drawing references. Process maps below are sequence aids; they do not replace a properly labelled biological diagram. Source and attribution details are recorded in [Resources](./resources/).
+Use the anatomical figures as labelled drawing references. Process maps below are sequence aids; they do not replace a properly labelled biological diagram. Source and attribution details are recorded in [Resources](/topics/biology/sexual-reproduction-in-flowering-plants/resources/).
 
 ## Flower and reproductive whorls
 
@@ -170,4 +170,4 @@ flowchart TB
 
 ## Figure provenance
 
-All static anatomical figures are sourced from the NCERT Class XII Biology chapter, Reprint 2026–27, through its accessible 2026 image assets. They are not hand-redrawn. See [Resources](./resources/) for the original textbook locator, asset paths and figure-by-figure audit.
+All static anatomical figures are sourced from the NCERT Class XII Biology chapter, Reprint 2026–27, through its accessible 2026 image assets. They are not hand-redrawn. See [Resources](/topics/biology/sexual-reproduction-in-flowering-plants/resources/) for the original textbook locator, asset paths and figure-by-figure audit.
