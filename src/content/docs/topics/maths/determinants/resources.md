@@ -29,7 +29,7 @@ The governing Board reference is the [Council of Higher Secondary Education Odis
 | NEET UG | Not applicable; NEET has no Mathematics paper. |
 
 Official examination references:
-- [NTA JEE Main 2027 syllabus document page](https://jeemain.nta.nic.in/document/syllabus-2027/)
+- [NTA JEE Main 2027 syllabus PDF](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf)
 - [JEE Advanced official syllabus page](https://jeeadv.ac.in/syllabus.html)
 - [JEE Advanced 2026 Information Brochure / syllabus PDF](https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf#page=78)
 - [JEE Advanced official archive of papers and answer keys](https://jeeadv.ac.in/archive.html)
@@ -104,7 +104,7 @@ Both embedded videos are public Next Toppers - 12th Science resources with Hindi
 | Slot | Resource | Channel / educator | Public listing metadata |
 |---|---|---|---|
 | Quick Revision | [Determinants Rapid Revision](https://www.youtube.com/watch?v=HTQjgtkm2mg) | Next Toppers - 12th Science · Kuldeep Sir | Published 24 December 2026; short recap. |
-| Chapter One-Shot | [Determinants Full Chapter One-Shot](https://www.youtube.com/watch?v=yh0_kxyBPNk) | Next Toppers - 12th Science · educator not listed | Published 2025; full Class XII lesson; runtime not shown in this page's credit line. |
+| Chapter One-Shot | [Determinants Full Chapter One-Shot](https://www.youtube.com/watch?v=yh0_kxyBPNk) | Next Toppers - 12th Science · educator not listed | Published 10 August 2025; full Class XII lesson; runtime 1:52:55. |
 
 ## Audit decisions
 
