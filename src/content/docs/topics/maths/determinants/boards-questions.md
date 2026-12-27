@@ -39,43 +39,58 @@ $
 
 The sign depends on the position of the element.
 
-### 3 - Find a minor in a third-order determinant
+### 3 - Find a third-order minor
 
 **Original CHSE-style practice — not a PYQ**
 
-**Question.** Find the minor $M_{23}$ of the element in row 2, column 3 of
+**Question.** Find the minor $M_{31}$ of the element $a_{31}$ in
 
 $
-A=\begin{bmatrix}1&2&3\\4&5&6\\7&8&9\end{bmatrix}.
+A=\begin{bmatrix}
+2&1&3\\
+0&-1&4\\
+1&2&5
+\end{bmatrix}.
 $
 
-**Solution.** Delete row 2 and column 3:
+**Solution.** Delete row 3 and column 1:
 
 $
-M_{23}=\begin{vmatrix}1&2\\7&8\end{vmatrix}
-=1(8)-2(7)=8-14.
+M_{31}=\begin{vmatrix}1&3\\-1&4\end{vmatrix}
+=1(4)-3(-1)=4+3.
 $
 
 $
-\boxed{M_{23}=-6}
+\boxed{M_{31}=7}
 $
 
-### 4 - Find the corresponding cofactor
+### 4 - Find a cofactor using its sign
 
 **Original CHSE-style practice — not a PYQ**
 
-**Question.** For the determinant in Question 3, find the cofactor $C_{23}$.
-
-**Solution.** From Question 3, $M_{23}=-6$. Since $(-1)^{2+3}=-1$,
+**Question.** Find the cofactor $C_{12}$ of the element in row 1, column 2 of
 
 $
-C_{23}=(-1)^5M_{23}=-(-6).
+A=\begin{bmatrix}
+1&2&3\\
+4&5&6\\
+7&8&9
+\end{bmatrix}.
 $
 
+**Solution.** Delete row 1 and column 2:
+
 $
-\boxed{C_{23}=6}
+M_{12}=\begin{vmatrix}4&6\\7&9\end{vmatrix}
+=36-42=-6.
 $
 
+Since $(-1)^{1+2}=-1$,
+
+$
+C_{12}=-M_{12}=\boxed{6}.
+$
+ 
 ### 5 - Evaluate a determinant of order two
 
 **Original CHSE-style practice — not a PYQ**
@@ -96,24 +111,14 @@ $
 \boxed{D=1}
 $
 
-### 6 - State the determinant test for collinearity
+### 6 - State the effect of interchanging two rows
 
 **Original CHSE-style practice — not a PYQ**
 
-**Question.** State the determinant condition for three points $(x_1,y_1)$, $(x_2,y_2)$ and $(x_3,y_3)$ to be collinear.
+**Question.** What happens to the value of a determinant when any two rows are interchanged?
 
-**Answer.** The three points are collinear exactly when the signed-area determinant is zero:
-
-$
-\boxed{
-\begin{vmatrix}
-x_1&y_1&1\\
-x_2&y_2&1\\
-x_3&y_3&1
-\end{vmatrix}=0
-}
-$
-
+**Answer.** The determinant changes sign. If the original value is $D$, the new value is $-D$. Interchanging two columns has the same sign-changing effect.
+ 
 ### 7 - State the effect of scaling a determinant
 
 **Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, MCQ 18–19 / worked scaling rule · Practice, not a PYQ**
@@ -423,390 +428,27 @@ x^2(x+3)=0
 \boxed{x=0\text{ or }x=-3}.
 $
 
-### 10 - Obtain the collinearity condition from area
+### 10 - Prove a determinant row-replacement property
 
 **Original CHSE-style practice — not a PYQ**
 
-**Question.** Explain why the determinant condition for three collinear points is zero.
+**Question.** Show that replacing a row by itself plus a multiple of another row does not change the determinant.
 
-**Solution.** The area of a triangle with vertices $(x_1,y_1)$, $(x_2,y_2)$ and $(x_3,y_3)$ is
-
-$
-\Delta=\frac12\left|
-\begin{vmatrix}
-x_1&y_1&1\\x_2&y_2&1\\x_3&y_3&1
-\end{vmatrix}
-\right|.
-$
-
-Three points are collinear exactly when they form a degenerate triangle of area zero. Therefore
-
-$
-\boxed{
-\begin{vmatrix}
-x_1&y_1&1\\x_2&y_2&1\\x_3&y_3&1
-\end{vmatrix}=0
-}
-$
-
-## 5 Marks
-
-### 1 - Find the parameter for which a system has no solution
-
-**Elements of Mathematics, Class XII (2017) · Chapter 5, determinant exercises, Q21 · Practice, not a PYQ**
-
-**Question.** Find the value of $\lambda$ for which
-
-$
-\begin{cases}
-x+y+z=6,\\
-4x+\lambda y-\lambda z=0,\\
-3x+2y-4z=-5
-\end{cases}
-$
-
-does not possess a solution.
-
-**Solution.** The coefficient determinant is
-
-$
-D=\begin{vmatrix}
-1&1&1\\
-4&\lambda&-\lambda\\
-3&2&-4
-\end{vmatrix}
-=24-8\lambda=8(3-\lambda).
-$
-
-For inconsistency, the coefficient rows must be dependent, so $D=0$ and $\lambda=3$.
-
-At $\lambda=3$, the second coefficient row is the sum of the first and third coefficient rows:
-
-$
-(4,3,-3)=(1,1,1)+(3,2,-4).
-$
-
-But the corresponding right-hand sides do not obey the same relation:
-
-$
-0\ne6+(-5)=1.
-$
-
-Subtracting the first and third equations from the second therefore gives a contradiction. Hence the system is inconsistent precisely when
-
-$
-\boxed{\lambda=3}.
-$
-
-### 2 - Find the product of a matrix and its adjoint
-
-**Elements of Mathematics, Class XII (2017) · Chapter 5, determinant exercises, Q22 · Practice, not a PYQ**
-
-**Question.** If $A$ is a $3\times3$ matrix and $|A|=2$, find $A\,\operatorname{adj}(A)$.
-
-**Solution.** For every square matrix,
-
-$
-A\operatorname{adj}(A)=|A|I.
-$
-
-Here $|A|=2$ and the identity matrix has order three. Thus
-
-$
-\boxed{
-A\operatorname{adj}(A)
-=2I_3
-=\begin{bmatrix}2&0&0\\0&2&0\\0&0&2\end{bmatrix}
-}
-$
-
-### 3 - Find the inverse of a second-order matrix
-
-**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, adjoint/inverse exercises · Practice, not a PYQ**
-
-**Question.** Find the inverse of
-
-$
-A=\begin{bmatrix}2&1\\5&3\end{bmatrix}.
-$
-
-**Solution.** First calculate the determinant:
-
-$
-|A|=2(3)-1(5)=1\ne0.
-$
-
-The cofactor matrix is
-
-$
-C=\begin{bmatrix}3&-5\\-1&2\end{bmatrix},
-$
-
-so the adjoint is
-
-$
-\operatorname{adj}(A)=C^T
-=\begin{bmatrix}3&-1\\-5&2\end{bmatrix}.
-$
-
-Therefore
-
-$
-A^{-1}=\frac{1}{|A|}\operatorname{adj}(A)
-=\boxed{\begin{bmatrix}3&-1\\-5&2\end{bmatrix}}.
-$
-
-### 4 - Solve two simultaneous equations by the inverse method
-
-**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, inverse-matrix method · Practice, not a PYQ**
-
-**Question.** Solve $2x+y=5$ and $x+2y=4$ using the inverse of the coefficient matrix.
-
-**Solution.** Write $AX=B$, where
-
-$
-A=\begin{bmatrix}2&1\\1&2\end{bmatrix},
-\quad X=\begin{bmatrix}x\\y\end{bmatrix},
-\quad B=\begin{bmatrix}5\\4\end{bmatrix}.
-$
-
-The determinant and inverse are
-
-$
-|A|=4-1=3,
-\qquad
-A^{-1}=\frac13\begin{bmatrix}2&-1\\-1&2\end{bmatrix}.
-$
-
-Hence
+**Solution.** Let the rows of a third-order determinant be $R_1,R_2,R_3$. Replace $R_2$ by $R_2+kR_1$. By linearity of the determinant in a row,
 
 $
 \begin{aligned}
-X&=A^{-1}B\\
-&=\frac13\begin{bmatrix}2&-1\\-1&2\end{bmatrix}
-\begin{bmatrix}5\\4\end{bmatrix}
-=\frac13\begin{bmatrix}6\\3\end{bmatrix}
-=\begin{bmatrix}2\\1\end{bmatrix}.
+D'
+&=\det(R_1,R_2+kR_1,R_3)\\
+&=\det(R_1,R_2,R_3)+k\det(R_1,R_1,R_3).
 \end{aligned}
 $
 
-$
-\boxed{x=2,\quad y=1}
-$
-
-### 5 - Solve three simultaneous equations by the inverse method
-
-**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, inverse-matrix method · Practice, not a PYQ**
-
-**Question.** Solve
+The second determinant is zero because it has two equal rows. Therefore
 
 $
-\begin{cases}
-x+y+z=6,\\
-2x-y+z=3,\\
-x+2y-z=2
-\end{cases}
+\boxed{D'=D}.
 $
-
-using the inverse matrix.
-
-**Solution.** Write $AX=B$:
-
-$
-A=\begin{bmatrix}1&1&1\\2&-1&1\\1&2&-1\end{bmatrix},
-\quad B=\begin{bmatrix}6\\3\\2\end{bmatrix}.
-$
-
-The determinant is $|A|=7\ne0$. The cofactor matrix and adjoint are
-
-$
-C=\begin{bmatrix}
--1&3&5\\
-3&-2&-1\\
-2&1&-3
-\end{bmatrix},
-\qquad
-\operatorname{adj}(A)=
-\begin{bmatrix}
--1&3&2\\
-3&-2&1\\
-5&-1&-3
-\end{bmatrix}.
-$
-
-Therefore
-
-$
-\begin{aligned}
-X&=A^{-1}B=\frac17\operatorname{adj}(A)B\\
-&=\frac17
-\begin{bmatrix}
--1&3&2\\3&-2&1\\5&-1&-3
-\end{bmatrix}
-\begin{bmatrix}6\\3\\2\end{bmatrix}\\
-&=\frac17\begin{bmatrix}7\\14\\21\end{bmatrix}
-=\begin{bmatrix}1\\2\\3\end{bmatrix}.
-\end{aligned}
-$
-
-Thus $\boxed{x=1,\ y=2,\ z=3}$. Substitution verifies all three equations.
-
-### 6 - Determine the adjoint of a second-order matrix
-
-**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, cofactor and adjoint section · Practice, not a PYQ**
-
-**Question.** Find the cofactor matrix and adjoint of
-
-$
-A=\begin{bmatrix}1&2\\3&4\end{bmatrix}.
-$
-
-**Solution.** The four cofactors are
-
-$
-C_{11}=4,\quad C_{12}=-3,\quad
-C_{21}=-2,\quad C_{22}=1.
-$
-
-Therefore
-
-$
-C=\begin{bmatrix}4&-3\\-2&1\end{bmatrix}
-$
-
-and the adjoint is its transpose:
-
-$
-\boxed{
-\operatorname{adj}(A)=
-\begin{bmatrix}4&-2\\-3&1\end{bmatrix}
-}
-$
-
-### 7 - Distinguish an inconsistent system from a dependent system
-
-**Elements of Mathematics, Class XII (2017) · Chapter 5, Section 5.8 · Practice, not a PYQ**
-
-**Question.** Explain the difference between an inconsistent system and a consistent dependent system, using one example of each.
-
-**Solution.** An inconsistent system has no solution. For example,
-
-$
-x+y=2,\qquad 2x+2y=5.
-$
-
-The left-hand side of the second equation is twice the first, but its right-hand side is not. Subtraction gives $0=1$, so no solution exists.
-
-A consistent dependent system has infinitely many solutions. For example,
-
-$
-x+y=2,\qquad 2x+2y=4.
-$
-
-The second equation is exactly twice the first, so both represent the same line and every point on that line is a solution.
-
-### 8 - Evaluate a triangle area from coordinates
-
-**Elements of Mathematics, Class XII (2017) · Chapter 5, Section 5.7 · Practice, not a PYQ**
-
-**Question.** Find the area of the triangle with vertices $(1,1)$, $(4,1)$ and $(2,5)$.
-
-**Solution.** Use the coordinate determinant:
-
-$
-\begin{aligned}
-\Delta
-&=\frac12\left|
-\begin{vmatrix}1&1&1\\4&1&1\\2&5&1\end{vmatrix}
-\right|\\
-&=\frac12|1(1-5)-1(4-2)+1(20-2)|\\
-&=\frac12|-4-2+18|\\
-&=\frac12(12).
-\end{aligned}
-$
-
-$
-\boxed{\Delta=6\text{ square units}}
-$
-
-### 9 - Find the parameter for a dependent consistent system
-
-**Original CHSE-style practice — not a PYQ**
-
-**Question.** Find $k$ and $m$ if the system
-
-$
-\begin{cases}
-x+2y+z=4,\\
-2x+4y+2z=8,\\
-3x+6y+kz=m
-\end{cases}
-$
-
-has infinitely many solutions.
-
-**Solution.** The first two equations are dependent. For the third equation to be a multiple of the first, its coefficient row must be three times the first row:
-
-$
-(3,6,k)=3(1,2,1),
-$
-
-so $k=3$. The constants must obey the same relation:
-
-$
-m=3(4)=12.
-$
-
-All three equations then represent the same plane, so there are infinitely many solutions.
-
-$
-\boxed{k=3,\quad m=12}
-$
-
-### 10 - Evaluate a third-order determinant using row operations
-
-**Original CHSE-style practice — not a PYQ**
-
-**Question.** Evaluate
-
-$
-D=\begin{vmatrix}
-1&2&3\\
-2&5&8\\
-1&3&4
-\end{vmatrix}
-$
-
-using elementary row operations.
-
-**Solution.** Apply operations that do not change the determinant:
-
-$
-R_2\to R_2-2R_1,
-\qquad
-R_3\to R_3-R_1.
-$
-
-Then
-
-$
-\begin{aligned}
-D
-&=\begin{vmatrix}
-1&2&3\\
-0&1&2\\
-0&1&1
-\end{vmatrix}\\
-&=1\begin{vmatrix}1&2\\1&1\end{vmatrix}\\
-&=1(1-2)=-1.
-\end{aligned}
-$
-
-$
-\boxed{D=-1}
-$
-
-## Source-count audit
 
 ## Source-count audit
 
