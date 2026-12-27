@@ -80,14 +80,17 @@ The [JEE Advanced bank](/topics/phys/ray-optics-and-optical-instruments/jee-adva
 
 The page follows the published 2026 syllabus only. It does not include telescope/microscope questions as Advanced PYQs, because those instruments are in CHSE/NEET coverage but not listed in the checked JEE Advanced 2026 optics syllabus.
 
-## Revision video verification
+## Revision video record
 
-| Required slot | Status | Reason |
-|---|---|---|
-| Quick Revision | Not embedded | Public candidate listings were not sufficient to verify the spoken language as Hindi from the public audio/transcript or other reliable source evidence. |
-| Chapter One-Shot | Not embedded | No candidate was embedded without confirming that the actual spoken instruction is Hindi and that the lesson covers the complete chapter. |
+These three video URLs were supplied by the maintainer and are embedded in the chapter overview under the requested revision slots. The table records only public listing metadata available during this audit. Spoken narration was not independently verified, so the resources are not claimed to be Hindi based only on their titles or channel names. The chapter's CHSE syllabus callout remains the authority for Board scope.
 
-This is an intentional source gap, not an invitation to substitute a video from an ineligible channel or assume language from the title/channel name. The chapter's revision-video slots should be added only after the public video itself or a reliable transcript verifies Hindi narration and chapter coverage.
+| Slot | Video | Channel · educator | Publication / runtime | Language evidence |
+|---|---|---|---|---|
+| Quick Revision | [Ray Optics and Optical Instruments Class 12 RAPID REVISION](https://youtu.be/F1Ri66_1Se8) | Next Toppers - 12th Science · Ravi Sir | 2 February 2026 · 27:02 | Spoken language not independently verified from the accessible listing. |
+| Chapter One-Shot | [Maintainer-supplied One-Shot](https://youtu.be/_Jj3fbRJPjQ) | Not listed · not listed | Not listed · not listed | Not independently verifiable from accessible public metadata. |
+| Extended Chapter One-Shot | [Ray Optics and Optical Instruments in ONE SHOT](https://youtu.be/n6ciKPywK5A) | Rakshak Sir Science · Rakshak Sir | 28 January 2026 · approximately 4:21:52 | Spoken language not independently verified from the accessible listing. |
+
+The Quick Revision listing describes a rapid recap of the full chapter. The Extended Chapter One-Shot description contains time-coded segments for mirrors, refraction, slabs, total internal reflection and optical fibres, spherical surfaces, lens-maker formula and power, prisms, microscopes and telescopes. Metadata for the middle URL was not available in the accessible public listing, so its channel, presenter, date and runtime are not inferred.
 
 ## Research and solution checks
 
