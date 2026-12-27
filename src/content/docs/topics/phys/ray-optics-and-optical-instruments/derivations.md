@@ -171,16 +171,10 @@ $
 \frac{n_l}{v_1}-\frac{n_m}{u}=\frac{n_l-n_m}{R_1}
 $
 
-For the second surface, the intermediate image acts as an object. With the thin-lens approximation, its object distance at the second surface is approximately $-v_1$:
+For the second surface, the intermediate image lies on the image side of that surface in the usual converging-lens construction. It acts as a **virtual object** for the second refraction, with directed object distance $u_2=+v_1$:
 
 $
-\frac{n_m}{v}-\frac{n_l}{-v_1}=\frac{n_m-n_l}{R_2}
-$
-
-That is:
-
-$
-\frac{n_m}{v}+\frac{n_l}{v_1}=\frac{n_m-n_l}{R_2}
+\frac{n_m}{v}-\frac{n_l}{v_1}=\frac{n_m-n_l}{R_2}
 $
 
 Add the two surface equations. The intermediate-image terms cancel:
