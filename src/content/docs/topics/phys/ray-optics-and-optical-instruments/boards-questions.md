@@ -762,10 +762,7 @@ $
 Cancel $h$ to obtain the standard signed-distance form:
 
 $
-\begin{aligned}
-&\boxed{\frac{n_2}{v}-\frac{n_1}{u} \\
-&=\frac{n_2-n_1}{R}}
-\end{aligned}
+\boxed{\frac{n_2}{v}-\frac{n_1}{u}=\frac{n_2-n_1}{R}}
 $
 
 The result is valid for paraxial refraction; $R$ is positive when the centre of curvature lies in the positive direction from the vertex.
