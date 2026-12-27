@@ -180,16 +180,16 @@ $
 Add the two surface equations. The intermediate-image terms cancel:
 
 $
-n_m\left(\frac1v-\frac1u\right)
-=(n_l-n_m)\left(\frac1{R_1}-\frac1{R_2}\right)
+\begin{aligned}
+&n_m\left(\frac1v-\frac1u\right) \\
+&=(n_l-n_m)\left(\frac1{R_1}-\frac1{R_2}\right)
+\end{aligned}
 $
 
 Divide by $n_m$:
 
 $
-\frac1v-\frac1u=
-\left(\frac{n_l}{n_m}-1\right)
-\left(\frac1{R_1}-\frac1{R_2}\right)
+\frac1v-\frac1u= \left(\frac{n_l}{n_m}-1\right) \left(\frac1{R_1}-\frac1{R_2}\right)
 $
 
 The right-hand side is independent of $u$ and $v$; define it as $1/f$:
@@ -203,17 +203,13 @@ $
 Comparing the result of the two spherical refractions with the thin-lens equation:
 
 $
-\frac1f=
-\left(\frac{n_l}{n_m}-1\right)
-\left(\frac1{R_1}-\frac1{R_2}\right)
+\frac1f= \left(\frac{n_l}{n_m}-1\right) \left(\frac1{R_1}-\frac1{R_2}\right)
 $
 
 Hence:
 
 $
-\boxed{\frac1f=
-\left(\frac{n_l}{n_m}-1\right)
-\left(\frac1{R_1}-\frac1{R_2}\right)}
+\boxed{\frac1f= \left(\frac{n_l}{n_m}-1\right) \left(\frac1{R_1}-\frac1{R_2}\right)}
 $
 
 In air, $n_m\approx1$ and $n_l=\mu$:
