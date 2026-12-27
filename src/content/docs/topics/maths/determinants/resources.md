@@ -121,7 +121,7 @@ The original NTA paper and final key were not independently retrieved for these 
 - 2023 Paper 2 · Q12 — [ExamAbhyas chapter archive](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants).
 - 2022 Paper 1 · determinant-defined function/MSQ — [ExamAbhyas chapter archive](https://www.examabhyas.com/pyq/jeeadvanced/mathematics/determinants).
 - 2010 · 11 April · Paper 1 · Q16 — [Compass Learning](https://www.compasslearning.in/pyq/question/29323/jee-advanced-2010-determinants).
-- 2024 Paper 1 · positive-definite quadratic form — [EduRev](https://edurev.in/t/333804/jee-advanced-previous-year-questions-matrices-and-determinants).
+- 2020 Paper 1 · Q2 · inverse/adjugate identity — [EduRev chapterwise archive](https://edurev.in/t/333804/jee-advanced-previous-year-questions-matrices-and-determinants).
 
 These sixteen remain explicitly labelled third-party records. Their mathematical answers were independently checked, but the source attribution alone is not treated as proof of official-paper identity. Matching-list question types found during research were excluded rather than converted into ordinary MCQs or split into ungradable pieces.
 
