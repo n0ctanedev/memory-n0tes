@@ -21,26 +21,22 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 Let $\alpha,\beta\in\mathbb R$ be such that the system
 
 $
-\begin{aligned}
 \begin{cases}
 x+2y+z=5,\\
 2x+y+\alpha z=5,\\
 8x+4y+\beta z=18
 \end{cases}
-\end{aligned}
 $
 
 has no solution. Then $\beta/\alpha$ is equal to:
 
 - [ ] $-4$
-\begin{aligned}
 - [x] $4$
 - [ ] $8$
 - [ ] $-8$
 
 **Explanation:** The coefficient determinant must vanish:
 
-\end{aligned}
 $
 \begin{aligned}
 D&=\begin{vmatrix}1&2&1\\2&1&\alpha\\8&4&\beta\end{vmatrix}\\
@@ -48,7 +44,6 @@ D&=\begin{vmatrix}1&2&1\\2&1&\alpha\\8&4&\beta\end{vmatrix}\\
 &=12\alpha-3\beta.
 \end{aligned}
 $
-\begin{aligned}
 
 Thus $\beta=4\alpha$. The third coefficient row is then four times the second row, but the right-hand side is $18\ne4(5)=20$, so the system is inconsistent. Since the question asks for the quotient, $\alpha\ne0$ is implicit and the keyed value is $4$. **Edge-case note:** as printed, $\alpha=\beta=0$ also gives an inconsistent system, but the requested quotient is undefined there; this does not change the NTA-keyed answer under the quotient's domain.
 </Quiz>
@@ -58,7 +53,6 @@ Thus $\beta=4\alpha$. The third coefficient row is then four times the second ro
 
 If the system
 
-\end{aligned}
 $
 \begin{cases}
 x+y+z=6,\\
@@ -66,7 +60,6 @@ x+2y+5z=10,\\
 2x+3y+\lambda z=\mu
 \end{cases}
 $
-\begin{aligned}
 
 has infinitely many solutions, find $\lambda+\mu$.
 
@@ -77,7 +70,6 @@ has infinitely many solutions, find $\lambda+\mu$.
 
 **Explanation:** For infinitely many solutions, the coefficient rows must be dependent. The determinant is
 
-\end{aligned}
 $
 \begin{vmatrix}
 1&1&1\\
@@ -85,15 +77,12 @@ $
 2&3&\lambda
 \end{vmatrix}=\lambda-6.
 $
-\begin{aligned}
 
 Hence $\lambda=6$. The third coefficient row is then the sum of the first two, so consistency requires $\mu=6+10=16$. Therefore
 
-\end{aligned}
 $
 \boxed{\lambda+\mu=6+16=22}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-2026-apr06-s2-q04" autoNumber={true} autoSubmit={true}>
@@ -101,7 +90,6 @@ $
 
 The sum of all $\theta\in[0,2\pi]$ for which the homogeneous system
 
-\end{aligned}
 $
 \begin{cases}
 x\cos3\theta-8y-12z=0,\\
@@ -109,7 +97,6 @@ x\cos2\theta+3y+3z=0,\\
 x+y+3z=0
 \end{cases}
 $
-\begin{aligned}
 
 has a non-trivial solution is:
 
@@ -120,7 +107,6 @@ has a non-trivial solution is:
 
 **Explanation:** A non-trivial solution requires the coefficient determinant to be zero:
 
-\end{aligned}
 $
 \begin{vmatrix}
 \cos3\theta&-8&-12\\
@@ -128,32 +114,27 @@ $
 1&1&3
 \end{vmatrix}=0.
 $
-\begin{aligned}
 
 Expanding and simplifying gives
 
-\end{aligned}
 $
 \cos3\theta+2\cos2\theta+2=0.
 $
-\begin{aligned}
 
 Let $c=\cos\theta$. Using $\cos3\theta=4c^3-3c$ and $\cos2\theta=2c^2-1$,
 
-\end{aligned}
-$
-4c^3+4c^2-3c=0
-\Rightarrow c(2c-1)(2c+3)=0.
 $
 \begin{aligned}
+4c^3+4c^2-3c=0
+\Rightarrow c(2c-1)(2c+3)=0.
+\end{aligned}
+$
 
 Since $c\in[-1,1]$, $c=0$ or $c=\tfrac12$. In $[0,2\pi]$, the angles are $\pi/2,3\pi/2,\pi/3,5\pi/3$. Their sum is
 
-\end{aligned}
 $
 \boxed{4\pi}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-2026-apr06-s1-q21" autoNumber={true} autoSubmit={true}>
@@ -161,7 +142,6 @@ $
 
 Let
 
-\end{aligned}
 $
 A=\begin{bmatrix}
 -1&1&-1\\
@@ -169,22 +149,21 @@ A=\begin{bmatrix}
 0&0&1
 \end{bmatrix}
 $
-\begin{aligned}
 
 satisfy
 
-\end{aligned}
 $
+\begin{aligned}
 A^2+\alpha\,\operatorname{adj}(\operatorname{adj}A)
 +\beta\,\operatorname{adj}(A)\operatorname{adj}(\operatorname{adj}A)
-=
+&=
 \begin{bmatrix}
 2&-2&2\\
 -2&0&-1\\
 0&0&-1
 \end{bmatrix}.
+\end{aligned}
 $
-\begin{aligned}
 
 Find $(\alpha-\beta)^2$.
 
@@ -193,24 +172,21 @@ Find $(\alpha-\beta)^2$.
 
 **Explanation:** Here $|A|=-1$. For a third-order matrix,
 
-\end{aligned}
 $
 \operatorname{adj}(\operatorname{adj}A)=|A|A=-A
 $
-\begin{aligned}
 
 and
 
-\end{aligned}
-$
-\operatorname{adj}(A)\operatorname{adj}(\operatorname{adj}A)
-=\operatorname{adj}(A)(-A)=I_3
 $
 \begin{aligned}
+\operatorname{adj}(A)\operatorname{adj}(\operatorname{adj}A)
+&=
+\end{aligned}
+$
 
 because $\operatorname{adj}(A)A=|A|I_3=-I_3$. Also
 
-\end{aligned}
 $
 A^2=
 \begin{bmatrix}
@@ -219,15 +195,12 @@ A^2=
 0&0&1
 \end{bmatrix}.
 $
-\begin{aligned}
 
 The given equation becomes $A^2-\alpha A+\beta I_3=B$. Comparing the $(1,2)$ entry gives $-1-\alpha=-2$, so $\alpha=1$. Comparing the $(1,1)$ entry gives $2+\alpha+\beta=2$, so $\beta=-1$. Thus
 
-\end{aligned}
 $
 \boxed{(\alpha-\beta)^2=(1+1)^2=4}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-2022-jul25-s1" autoNumber={true} autoSubmit={true}>
@@ -235,7 +208,6 @@ $
 
 The number of $\theta\in(0,4\pi)$ for which the system
 
-\end{aligned}
 $
 \begin{cases}
 3(\sin3\theta)x-y+z=2,\\
@@ -243,7 +215,6 @@ $
 6x+7y+7z=9
 \end{cases}
 $
-\begin{aligned}
 
 has no solution is:
 
@@ -254,28 +225,24 @@ has no solution is:
 
 **Explanation:** For the system to be inconsistent, the coefficient rows must be dependent. The determinant condition reduces to
 
-\end{aligned}
 $
 \sin3\theta+2\cos2\theta-2=0.
 $
-\begin{aligned}
 
 Put $s=\sin\theta$:
 
-\end{aligned}
-$
-3s-4s^3+2(1-2s^2)-2=0
-\Rightarrow s(2s-1)(2s+3)=0.
 $
 \begin{aligned}
+3s-4s^3+2(1-2s^2)-2=0
+\Rightarrow s(2s-1)(2s+3)=0.
+\end{aligned}
+$
 
 Thus $\sin\theta=0$ or $\sin\theta=\tfrac12$. In the open interval $(0,4\pi)$, these give respectively $3$ and $4$ values, for a total of
 
-\end{aligned}
 $
 \boxed{7}.
 $
-\begin{aligned}
 
 For every such angle, the third coefficient row is the sum of the first row and twice the second; the corresponding right-hand-side sum is $2+2(3)=8\ne9$, so each singular system is indeed inconsistent.
 </Quiz>
@@ -285,7 +252,6 @@ For every such angle, the third coefficient row is the sum of the first row and 
 
 Let $\alpha\beta\ne0$ and
 
-\end{aligned}
 $
 A=\begin{bmatrix}
 \beta&\alpha&3\\
@@ -299,7 +265,6 @@ B=\begin{bmatrix}
 -2\alpha&5&-2\beta
 \end{bmatrix},
 $
-\begin{aligned}
 
 where $B$ is the matrix of cofactors of the entries of $A$. Find $\det(AB)$.
 
@@ -310,30 +275,28 @@ where $B$ is the matrix of cofactors of the entries of $A$. Find $\det(AB)$.
 
 **Explanation:** The cofactor $C_{23}$ of $A$ is $-2\alpha\beta$. Equating it to $B_{23}=-2\alpha$ and using $\alpha\ne0$ gives $\beta=1$. Next,
 
-\end{aligned}
 $
+\begin{aligned}
 C_{13}=\alpha^2+\alpha\beta=3\alpha
 \Rightarrow \alpha+1=3
 \Rightarrow \alpha=2.
+\end{aligned}
 $
-\begin{aligned}
 
 Thus
 
-\end{aligned}
 $
 A=\begin{bmatrix}1&2&3\\2&2&1\\-1&2&4\end{bmatrix}
 $
-\begin{aligned}
 
 and $|A|=6$. Since $B$ is the cofactor matrix, $|B|=|\operatorname{adj}A|=|A|^2$. Therefore
 
-\end{aligned}
-$
-|AB|=|A||B|=6\cdot6^2
-=\boxed{216}.
 $
 \begin{aligned}
+|AB|=|A||B|=6\cdot6^2
+&=
+\end{aligned}
+$
 </Quiz>
 
 <Quiz id="determinants-jee-main-2025-jan24-s1" autoNumber={true} autoSubmit={true}>
@@ -341,24 +304,24 @@ $
 
 Let $A$ be a $3\times3$ matrix such that $X^TAX=0$ for every non-zero column vector $X$. Also,
 
-\end{aligned}
-$
-A\begin{bmatrix}1\\1\\1\end{bmatrix}
-=\begin{bmatrix}1\\4\\-5\end{bmatrix},
-\qquad
-A\begin{bmatrix}1\\2\\1\end{bmatrix}
-=\begin{bmatrix}0\\4\\-8\end{bmatrix}.
 $
 \begin{aligned}
+A\begin{bmatrix}1\\1\\1\end{bmatrix}
+&=
+\qquad
+A\begin{bmatrix}1\\2\\1\end{bmatrix}
+&=
+\end{aligned}
+$
 
 If
 
-\end{aligned}
-$
-\det(\operatorname{adj}(2(A+I)))
-=2^\alpha3^\beta5^\gamma,
 $
 \begin{aligned}
+\det(\operatorname{adj}(2(A+I)))
+&=
+\end{aligned}
+$
 
 find $\alpha^2+\beta^2+\gamma^2$.
 
@@ -367,46 +330,38 @@ find $\alpha^2+\beta^2+\gamma^2$.
 
 **Explanation:** The condition $X^TAX=0$ for every $X$ implies that $A$ is skew-symmetric. Write
 
-\end{aligned}
 $
 A=\begin{bmatrix}
 0&p&q\\-p&0&r\\-q&-r&0
 \end{bmatrix}.
 $
-\begin{aligned}
 
 The two vector equations give $p+q=1$, $-p+r=4$, $-q-r=-5$, $2p+q=0$ and $-q-2r=-8$. Solving gives $p=-1$, $q=2$, $r=3$. Hence
 
-\end{aligned}
 $
 A=\begin{bmatrix}0&-1&2\\1&0&3\\-2&-3&0\end{bmatrix}.
 $
-\begin{aligned}
 
 Now $|2(A+I)|=120$. For a third-order matrix $M$,
 
-\end{aligned}
 $
 |\operatorname{adj}(M)|=|M|^2.
 $
-\begin{aligned}
 
 Therefore
 
-\end{aligned}
-$
-\det(\operatorname{adj}(2(A+I)))=120^2
-=2^6\cdot3^2\cdot5^2.
 $
 \begin{aligned}
+\det(\operatorname{adj}(2(A+I)))=120^2
+&=
+\end{aligned}
+$
 
 Thus $(\alpha,\beta,\gamma)=(6,2,2)$ and
 
-\end{aligned}
 $
 \boxed{36+4+4=44}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-2022-jun27-s1" autoNumber={true} autoSubmit={true}>
@@ -414,7 +369,6 @@ $
 
 The positive value of $|A|$ is required, where
 
-\end{aligned}
 $
 \operatorname{adj}(\operatorname{adj}A)=
 \begin{bmatrix}
@@ -423,46 +377,39 @@ $
 28&-14&14
 \end{bmatrix}.
 $
-\begin{aligned}
 
 [[14]]
 ---
 
 **Explanation:** For a third-order matrix,
 
-\end{aligned}
 $
 \operatorname{adj}(\operatorname{adj}A)=|A|A.
 $
-\begin{aligned}
 
 Taking determinants gives
 
-\end{aligned}
 $
 |\operatorname{adj}(\operatorname{adj}A)|=|A|^4.
 $
-\begin{aligned}
 
 Factor $14$ from each row of the given matrix:
 
-\end{aligned}
 $
+\begin{aligned}
 |\operatorname{adj}(\operatorname{adj}A)|
-=14^3
+&=
 \begin{vmatrix}
 1&2&-1\\-1&1&2\\2&-1&1
 \end{vmatrix}.
+\end{aligned}
 $
-\begin{aligned}
 
 The remaining determinant is $14$, so $|A|^4=14^4$. The positive value is
 
-\end{aligned}
 $
 \boxed{|A|=14}.
 $
-\begin{aligned}
 </Quiz>
 
 ## II · Original JEE Main practice
@@ -479,11 +426,9 @@ Let $A$ be a matrix of order $3$ with $|A|=-3$. Find $|\operatorname{adj}(2A)|$.
 
 **Explanation:** $|2A|=2^3|A|=-24$. For an order-three matrix, $|\operatorname{adj}(M)|=|M|^2$. Hence
 
-\end{aligned}
 $
 |\operatorname{adj}(2A)|=(-24)^2=\boxed{576}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-10" autoNumber={true} autoSubmit={true}>
@@ -491,7 +436,6 @@ $
 
 Evaluate
 
-\end{aligned}
 $
 \begin{vmatrix}
 1&2&3\\
@@ -499,7 +443,6 @@ $
 1&3&5
 \end{vmatrix}.
 $
-\begin{aligned}
 
 - [ ] $-2$
 - [ ] $-1$
@@ -508,12 +451,12 @@ $
 
 **Explanation:** Expanding along the first row,
 
-\end{aligned}
-$
-D=1(25-24)-2(10-8)+3(6-5)
-=1-4+3=0.
 $
 \begin{aligned}
+D=1(25-24)-2(10-8)+3(6-5)
+&=
+\end{aligned}
+$
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-11" autoNumber={true} autoSubmit={true}>
@@ -521,7 +464,6 @@ $
 
 Find all real values of $k$ for which
 
-\end{aligned}
 $
 \begin{vmatrix}
 k&1&1\\
@@ -529,7 +471,6 @@ k&1&1\\
 1&1&k
 \end{vmatrix}=0.
 $
-\begin{aligned}
 
 - [ ] $k=1$ only
 - [ ] $k=-2$ only
@@ -538,19 +479,15 @@ $
 
 **Explanation:** Subtract the first row from the second and third:
 
-\end{aligned}
 $
 D=(k-1)^2(k+2).
 $
-\begin{aligned}
 
 Therefore the determinant is zero precisely when
 
-\end{aligned}
 $
 \boxed{k=1\text{ or }k=-2}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-12" autoNumber={true} autoSubmit={true}>
@@ -565,7 +502,6 @@ Find the area of the triangle with vertices $(0,0)$, $(4,1)$ and $(2,5)$.
 
 **Explanation:**
 
-\end{aligned}
 $
 \begin{aligned}
 \Delta
@@ -580,7 +516,6 @@ $
 $
 \boxed{\Delta=9\text{ square units}}
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-13" autoNumber={true} autoSubmit={true}>
@@ -588,7 +523,6 @@ $
 
 Solve
 
-\end{aligned}
 $
 \begin{cases}
 x+y+z=3,\\
@@ -596,7 +530,6 @@ x+y+z=3,\\
 x+2y-z=2.
 \end{cases}
 $
-\begin{aligned}
 
 - [x] $(1,1,1)$
 - [ ] $(1,2,0)$
@@ -605,13 +538,11 @@ $
 
 **Explanation:** The coefficient matrix has determinant
 
-\end{aligned}
 $
 \begin{vmatrix}
 1&1&1\\2&-1&1\\1&2&-1
 \end{vmatrix}=7\ne0,
 $
-\begin{aligned}
 
 so the system has a unique solution. Substitution of $(1,1,1)$ gives $3,2,2$ respectively, satisfying all three equations. Thus the unique solution is $(1,1,1)$.
 </Quiz>
@@ -628,17 +559,17 @@ If $A$ is a third-order matrix with $|A|=5$, find $|\operatorname{adj}(A^T)|$.
 
 **Explanation:** Transposition does not change a determinant, and
 
-\end{aligned}
 $
+\begin{aligned}
 |\operatorname{adj}(A^T)|
-=|A^T|^{3-1}
-=|A|^2=5^2.
+&=
+&=
+\end{aligned}
 $
 
 $
 \boxed{25}
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-15" autoNumber={true} autoSubmit={true}>
@@ -659,7 +590,6 @@ A determinant has value $-4$. What is its value after the operation $R_2\to R_2+
 
 Evaluate
 
-\end{aligned}
 $
 \begin{vmatrix}
 1&0&2\\
@@ -667,7 +597,6 @@ $
 2&0&1
 \end{vmatrix}.
 $
-\begin{aligned}
 
 - [ ] $12$
 - [x] $-12$
@@ -676,14 +605,14 @@ $
 
 **Explanation:** Expand along column 2:
 
-\end{aligned}
-$
-D=4(-1)^{2+2}
-\begin{vmatrix}1&2\\2&1\end{vmatrix}
-=4(1-4)
-=\boxed{-12}.
 $
 \begin{aligned}
+D=4(-1)^{2+2}
+\begin{vmatrix}1&2\\2&1\end{vmatrix}
+&=
+&=
+\end{aligned}
+$
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-17" autoNumber={true} autoSubmit={true}>
@@ -691,7 +620,6 @@ $
 
 Find $k+m$ if the system
 
-\end{aligned}
 $
 \begin{cases}
 x+2y+z=1,\\
@@ -699,7 +627,6 @@ x+2y+z=1,\\
 3x+6y+kz=m
 \end{cases}
 $
-\begin{aligned}
 
 has infinitely many solutions.
 
@@ -710,11 +637,9 @@ has infinitely many solutions.
 
 **Explanation:** The second coefficient row is twice the first. For the third row also to be dependent, it must be three times the first, so $k=3$. Consistency requires the third right-hand side to be three times the first, so $m=3$. Hence
 
-\end{aligned}
 $
 \boxed{k+m=3+3=6}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-18" autoNumber={true} autoSubmit={true}>
@@ -729,19 +654,15 @@ If $A$ is a third-order matrix with $|A|=2$, find $|\operatorname{adj}(A^2)|$.
 
 **Explanation:** $|A^2|=|A|^2=4$. For an order-three matrix $M$,
 
-\end{aligned}
 $
 |\operatorname{adj}(M)|=|M|^2.
 $
-\begin{aligned}
 
 Therefore
 
-\end{aligned}
 $
 |\operatorname{adj}(A^2)|=4^2=\boxed{16}.
 $
-\begin{aligned}
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-19" autoNumber={true} autoSubmit={true}>
@@ -749,7 +670,6 @@ $
 
 Evaluate
 
-\end{aligned}
 $
 \begin{vmatrix}
 1&1&1\\
@@ -757,7 +677,6 @@ $
 1&9&25
 \end{vmatrix}.
 $
-\begin{aligned}
 
 - [ ] $8$
 - [ ] $12$
@@ -766,12 +685,12 @@ $
 
 **Explanation:** This is a Vandermonde determinant with $a=1$, $b=3$, $c=5$:
 
-\end{aligned}
-$
-D=(b-a)(c-a)(c-b)
-=(2)(4)(2)=\boxed{16}.
 $
 \begin{aligned}
+D=(b-a)(c-a)(c-b)
+&=6}.
+\end{aligned}
+$
 </Quiz>
 
 <Quiz id="determinants-jee-main-original-20" autoNumber={true} autoSubmit={true}>
@@ -779,11 +698,9 @@ $
 
 Let $A$ and $B$ be third-order matrices with $|A|=2$ and $|B|=-3$. Find
 
-\end{aligned}
 $
 |AB^{-1}A^T|.
 $
-\begin{aligned}
 
 - [ ] $-\frac23$
 - [x] $-\frac43$
@@ -792,7 +709,6 @@ $
 
 **Explanation:** Use multiplicativity and $|A^T|=|A|$:
 
-\end{aligned}
 $
 \begin{aligned}
 |AB^{-1}A^T|
