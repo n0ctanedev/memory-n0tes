@@ -77,7 +77,7 @@ Counts below are exact and refer to distinct questions, not subparts or headings
 
 **Official-paper-verified tier — four questions**
 
-- JEE Main 2026 · 2 April · Shift 1 — official paper and NTA final key; the bank preserves the source's quotient-domain caveat (\(\alpha=\beta=0\) makes the printed quotient undefined).
+- JEE Main 2026 · 2 April · Shift 1 — official paper and NTA final key; the bank preserves the source's quotient-domain caveat ($\alpha=\beta=0$ makes the printed quotient undefined).
 - JEE Main 2026 · 8 April · Shift 2 — official paper and NTA final-key mapping; system with infinitely many solutions.
 - JEE Main 2026 · 6 April · Shift 2 — official paper and NTA final-key mapping; homogeneous trigonometric system.
 - JEE Main 2026 · 6 April · Shift 1 — official paper and NTA final-key mapping; adjugate-of-adjugate matrix identity.
@@ -130,10 +130,10 @@ These sixteen remain explicitly labelled third-party records. Their mathematical
 - The previous Main bank's four older-question transcriptions plus twelve original questions did not follow the source-first quota. The replacement now uses the available paper-record tier before any original practice; no original filler remains.
 - The previous Advanced bank moved from four official questions directly to sixteen originals. The replacement uses sixteen separately sourced third-party paper records; no original filler remains.
 - Main and Advanced each contain exactly 20 distinct quiz blocks and one results component. Fill-blank blocks have a blank line before the horizontal-rule separator so Starlight Quiz receives a real horizontal-rule boundary and can hide the explanation until submission.
-- The 2011 Advanced cube-root-of-unity item's keyed count was recomputed as \(2\); the answer marker now matches the algebra.
-- The Main 13 April Shift 1 system's determinant is \(2(a-3)\), not \(-18(a-3)\). The rebuilt explanation now uses the correct determinant.
+- The 2011 Advanced cube-root-of-unity item's keyed count was recomputed as $2$; the answer marker now matches the algebra.
+- The Main 13 April Shift 1 system's determinant is $2(a-3)$, not $-18(a-3)$. The rebuilt explanation now uses the correct determinant.
 - The 2017 Advanced determinant-function question uses the original determinant and its correct key (B and D); its derivative-root count and extremum check are shown.
-- The 2023 Advanced invertible-matrix count \(3780\) was independently checked by counting singular matrices (\(316\)) from \(ad=bc\); no unverified source key is copied blindly.
+- The 2023 Advanced invertible-matrix count $3780$ was independently checked by counting singular matrices ($316$) from $ad=bc$; no unverified source key is copied blindly.
 - Question banks preserve native MCQ, MSQ and numeric-response types where the quiz system can grade them. Matching-list items are excluded with that limitation documented.
 - No separate NEET page, announcement, PWA notification, blog post or extra placeholder page was created.
 - A separate Rule Sheet is unnecessary: determinant properties and conditions are in the overview and formula sheet. The companion derivations page records the reproducible proofs.
