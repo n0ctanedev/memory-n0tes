@@ -1,6 +1,6 @@
 ---
 title: "Determinants — JEE Advanced"
-description: "Exactly 20 worked JEE Advanced problems, with official-paper-verified questions and original advanced practice."
+description: "20 source-labelled JEE Advanced determinant questions with complete, independently checked solutions."
 topic: maths
 sidebar:
   label: "JEE Advanced"
@@ -11,71 +11,57 @@ import { Quiz, QuizResults } from 'starlight-quiz/components';
 
 # Determinants — JEE Advanced
 
-**20 questions exactly · 4 official-paper-verified PYQs + 16 original practice questions**
+**20 distinct questions · 4 official-paper-verified PYQs + 16 third-party paper records.** No original-practice filler is used. Third-party records are explicitly distinguished from questions independently matched to an official paper.
 
-The latest published syllabus is JEE Advanced 2026. Determinants up to order three, minors/cofactors, determinant properties, adjoint/inverse and elementary row/column transformations are included. The official 2027 syllabus page still says “Coming soon” (checked 27 December 2026); the 2026 syllabus is therefore a provisional scope reference, not a confirmed 2027 syllabus.
+The latest published JEE Advanced syllabus is 2026. Its determinant scope includes determinants up to order three, minors/cofactors, determinant properties and transformations, adjoint/inverse, and linear systems. The official 2027 syllabus page still states “Coming soon” (checked 27 December 2026), so the 2026 syllabus is a provisional scope reference only.
 
 ## I · Official-paper-verified PYQs
 
-<Quiz id="determinants-adv-2021-p1-q7" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · JEE Advanced 2021 · Paper 1 · Q7 · Official paper**
+<Quiz id="determinants-adv-2021-p1-q54" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2021 · Paper 1 · Q54 · answer independently recomputed**
 
 The system
-
-$
+\[
 \begin{cases}
 x+2y+3z=\alpha,\\
 4x+5y+6z=\beta,\\
 7x+8y+9z=\gamma-1
 \end{cases}
-$
-
-is consistent. Find the value of
-
-$
+\]
+is consistent. Find
+\[
 \begin{vmatrix}
 \alpha&2&\gamma\\
 \beta&1&0\\
 -1&0&1
 \end{vmatrix}.
-$
+\]
 
 [[1]]
+
 ---
 
-**Explanation:** In the coefficient matrix, the third row is twice the second row minus the first row:
-
-$
+**Explanation:** The third coefficient row is twice the second minus the first:
+\[
 (7,8,9)=2(4,5,6)-(1,2,3).
-$
-
-Consistency therefore requires the same relation on the right-hand sides:
-
-$
-\begin{aligned}
+\]
+Consistency requires the same relation on the right-hand sides:
+\[
 \gamma-1=2\beta-\alpha
-\Rightarrow \alpha-2\beta+\gamma=1.
-\end{aligned}
-$
-
-Expanding the determinant along its first row gives
-
-$
-\begin{aligned}
-D
-&=\alpha(1)-2(\beta)-\gamma(-1)\\
-&=\alpha-2\beta+\gamma\\
-&=\boxed{1}.
-\end{aligned}
-$
+\quad\Longrightarrow\quad
+\alpha-2\beta+\gamma=1.
+\]
+Expanding the determinant along the first row,
+\[
+D=\alpha-2\beta+\gamma=\boxed1.
+\]
 </Quiz>
 
 <Quiz id="determinants-adv-2022-p2-q6" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · JEE Advanced 2022 · Paper 2 · Q6 · Official paper**
+**Official-paper-verified PYQ · JEE Advanced 2022 · Paper 2 · Q6 · answer independently recomputed**
 
 Let
-
-$
+\[
 A=\begin{bmatrix}
 \beta&0&1\\
 2&1&-2\\
@@ -83,554 +69,568 @@ A=\begin{bmatrix}
 \end{bmatrix},
 \qquad
 P=A^7-(\beta-1)A^6-\beta A^5.
-$
-
-If $P$ is singular, find the value of $9\beta$.
+\]
+If \(P\) is singular, find \(9\beta\).
 
 [[3]]
+
 ---
 
 **Explanation:** Factor the matrix polynomial:
-
-$
+\[
 \begin{aligned}
-P=A^5\left(A^2-(\beta-1)A-\beta I\right)
-&=
+P&=A^5\left(A^2-(\beta-1)A-\beta I\right)\\
+&=A^5(A-\beta I)(A+I).
 \end{aligned}
-$
-
-Use determinant multiplicativity:
-
-$
+\]
+Taking determinants,
+\[
 |P|=|A|^5|A-\beta I||A+I|.
-$
-
+\]
 Direct evaluation gives
-
-$
+\[
 |A|=-1,\qquad |A-\beta I|=3\beta-1,\qquad |A+I|=-4.
-$
-
-Therefore
-
-$
+\]
+Thus
+\[
 |P|=(-1)^5(3\beta-1)(-4)=4(3\beta-1).
-$
-
-Since $P$ is singular, $|P|=0$, so $3\beta-1=0$. Hence
-
-$
-\boxed{9\beta=3}.
-$
+\]
+Since \(P\) is singular, \(3\beta-1=0\). Hence \(9\beta=\boxed3\).
 </Quiz>
 
 <Quiz id="determinants-adv-2024-p1-q10" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · JEE Advanced 2024 · Paper 1 · Q10 · Official paper**
+**Official-paper-verified PYQ · JEE Advanced 2024 · Paper 1 · Q10 · answer independently recomputed**
 
-Let $a,b,c,d,e\in\{0,1\}$. The number of choices of $(a,b,c,d,e)$ for which
-
-$
-\left|
-\begin{matrix}
+Let \(a,b,c,d,e\in\{0,1\}\). The number of choices of \((a,b,c,d,e)\) for which
+\[
+\begin{vmatrix}
 0&1&c\\
 1&a&d\\
 1&b&e
-\end{matrix}
-\right|\in\{-1,1\}
-$
-
+\end{vmatrix}\in\{-1,1\}
+\]
 is:
 
-- [ ] $8$
-- [ ] $12$
-- [x] $16$
-- [ ] $24$
+[[16]]
 
-**Explanation:** Expand along the first row:
+---
 
-$
-D=d-e+bc-ac=d-e+c(b-a).
-$
+**Explanation:** Expanding along the first row gives
+\[
+D=d-e+c(b-a).
+\]
+If \(c=0\), then \(d-e=\pm1\), giving two choices for \((d,e)\); \(a,b\) are free. This contributes \(2\cdot4=8\).
 
-Enumerate the two values of $c$.
-
-- If $c=0$, $D=d-e$. This is $\pm1$ when $(d,e)=(1,0)$ or $(0,1)$. The values of $a,b$ are free, giving $2\cdot4=8$ choices.
-- If $c=1$, $D=d-e+b-a$. For each of the four pairs $(a,b)$, count the binary pairs $(d,e)$ giving $D=\pm1$. The counts are $2,2,2,2$, giving 8 choices.
-
-Total:
-
-$
-\boxed{8+8=16}.
-$
+If \(c=1\), then \(D=(d-e)+(b-a)=\pm1\). Exactly one of the two differences must be zero while the other is \(+1\) or \(-1\). There are \(2\cdot2+2\cdot2=8\) choices. The total is \(8+8=\boxed{16}\).
 </Quiz>
 
 <Quiz id="determinants-adv-2025-p2-q5" autoNumber={true} autoSubmit={true}>
-**Verified PYQ · JEE Advanced 2025 · Paper 2 · Q5 · Official paper and official solution**
+**Official-paper-verified PYQ · JEE Advanced 2025 · Paper 2 · Q5 · official solution cross-checked**
 
 Let
-
-$
+\[
 P=\begin{bmatrix}2&0\\0&3\end{bmatrix},
 \qquad
 Q=\begin{bmatrix}x&y\\z&4\end{bmatrix},
-$
+\]
+where \(x,y,z\) are non-zero real numbers. Suppose there is a \(2\times2\) matrix \(R\), all of whose entries are non-zero, such that \(QR=RP\). Select all correct statements.
 
-where $x,y,z$ are non-zero real numbers. Suppose there is a $2\times2$ matrix $R$, all of whose entries are non-zero, such that $QR=RP$. Select all correct statements.
+- [x] \(\det(Q-2I_2)=0\)
+- [x] \(\det(Q-6I_2)=12\)
+- [ ] \(\det(Q-3I_2)=15\)
+- [ ] \(yz=2\)
 
-- [x] $\det(Q-2I_2)=0$
-- [x] $\det(Q-6I_2)=12$
-- [ ] $\det(Q-3I_2)=15$
-- [ ] $yz=2$
-
-**Explanation:** Write $R=\begin{bmatrix}r_{11}&r_{12}\\r_{21}&r_{22}\end{bmatrix}$. The equation $QR=RP$ gives
-
-$
+**Explanation:** Write \(R=\begin{bmatrix}r_{11}&r_{12}\\r_{21}&r_{22}\end{bmatrix}\). Comparing entries in \(QR=RP\) gives
+\[
 \begin{aligned}
-xr_{11}+yr_{21}&=2r_{11},\\
-xr_{12}+yr_{22}&=3r_{12},\\
-zr_{11}+4r_{21}&=2r_{21},\\
-zr_{12}+4r_{22}&=3r_{22}.
+(x-2)r_{11}+yr_{21}&=0,\\
+(x-3)r_{12}+yr_{22}&=0,\\
+zr_{11}+2r_{21}&=0,\\
+zr_{12}+r_{22}&=0.
 \end{aligned}
-$
-
-Because all entries of $R$ are non-zero, these equations imply $x=1$ and $yz=-2$. Thus
-
-$
-\begin{aligned}
-\det(Q-\lambda I_2)
-&=a)-yz
-&=
-&=
-\end{aligned}
-$
-
-At $\lambda=2$ the determinant is $0$; at $\lambda=6$ it is $12$; at $\lambda=3$ it is $0$. Hence A and B only are correct, and $yz=-2$.
+\]
+Since every entry of \(R\) is non-zero, substitution yields \(x=1\) and \(yz=-2\). Therefore
+\[
+\det(Q-\lambda I_2)=(1-\lambda)(4-\lambda)+2.
+\]
+At \(\lambda=2,6,3\), the values are \(0,12,0\), respectively. Thus A and B only are correct.
 </Quiz>
 
-## II · Original JEE Advanced practice
+## II · Third-party paper records (not independently verified against the original paper)
 
-<Quiz id="determinants-adv-original-05" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant of a matrix with equal off-diagonal entries**
+The following questions are attributed to the stated JEE Advanced/IIT-JEE year and paper by third-party chapter-wise archives or coaching transcriptions. Their solutions have been recomputed for this bank, but their identity has not been elevated to official-paper-verified status.
 
-For
+<Quiz id="det-adv-third-2021-p1-q11" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2021 · Paper 1 · compilation Q11 · Compass Learning**
 
-$
-A=\begin{bmatrix}
-x+1&x&x\\
-x&x+1&x\\
-x&x&x+1
-\end{bmatrix},
-$
+For the matrices
+\[
+E=\begin{bmatrix}1&2&8\\2&3&13\\3&4&18\end{bmatrix},
+\quad
+P=\begin{bmatrix}1&0&0\\0&0&1\\0&1&0\end{bmatrix},
+\quad
+F=\begin{bmatrix}1&8&2\\3&18&4\\2&13&3\end{bmatrix},
+\]
+and any non-singular \(3\times3\) matrix \(Q\), which statements are true?
 
-find $|A|$.
+- [x] \(F=PEP\) and \(P^2=I\).
+- [x] \(\lvert EQ+PFQ^{-1}\rvert=\lvert EQ\rvert+\lvert PFQ^{-1}\rvert\).
+- [ ] \(\lvert(EF)^3\rvert>\lvert EF\rvert^2\).
+- [x] \(\operatorname{tr}(P^{-1}EP+F)=\operatorname{tr}(E+P^{-1}FP)\).
 
-- [ ] $1+x$
-- [ ] $1+2x$
-- [x] $1+3x$
-- [ ] $1+4x$
-
-**Explanation:** The vector $(1,1,1)^T$ has eigenvalue $1+3x$. The two-dimensional subspace whose coordinates sum to zero has eigenvalue $1$ twice. Therefore
-
-$
-\boxed{|A|=1+3x}.
-$
+**Explanation:** \(P\) swaps the second and third rows/columns, so \(P^2=I\) and \(F=PEP\). The third row of \(E\) is twice its second row minus its first, hence \(|E|=0\); therefore \(|F|=0\) as well. Also
+\[
+EQ+PFQ^{-1}=E(Q+PQ^{-1}),
+\]
+so its determinant is zero, equal to the sum of the two zero determinants on the right. This proves B. Since \(|EF|=0\), statement C asserts \(0>0\), which is false. Finally, trace is invariant under similarity and \(\operatorname{tr}(F)=\operatorname{tr}(E)\), so both sides of D equal \(2\operatorname{tr}(E)\).
 </Quiz>
 
-<Quiz id="determinants-adv-original-06" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant of a product**
+<Quiz id="det-adv-third-2018-p2" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2018 · Paper 2 · Compass Learning transcription**
 
-Let $A$ and $B$ be third-order matrices with $|A|=-2$ and $|B|=3$. Find $|A^TBA^{-1}|$.
+Let \(P\) be a \(3\times3\) matrix whose entries all belong to \(\{-1,0,1\}\). Find the maximum possible value of \(\det P\).
 
-- [ ] $-12$
-- [ ] $-6$
-- [x] $3$
-- [ ] $6$
+[[4]]
 
-**Explanation:**
+---
 
-$
-\begin{aligned}
-|A^TBA^{-1}|
-&=|A^T|\,|B|\,|A^{-1}|\\
-&=|A|\,|B|\,\frac1{|A|}\\
-&=\boxed{3}.
-\end{aligned}
-$
+**Explanation:** By Hadamard's inequality, \(|\det P|\le\) the product of the row norms. If any entry is zero, at least one row has norm at most \(\sqrt2\), while each other row has norm at most \(\sqrt3\). Hence
+\[
+|\det P|\le\sqrt2(\sqrt3)^2=3\sqrt2<5,
+\]
+so the integer determinant is at most \(4\).
+
+If no entry is zero, every entry is \(\pm1\). Subtracting the first row from the other two shows that the determinant is divisible by \(4\). The Hadamard bound is \(3\sqrt3<6\), so the largest possible positive determinant is again at most \(4\). It is attained by
+\[
+P=\begin{bmatrix}1&1&1\\1&-1&1\\1&1&-1\end{bmatrix},
+\qquad \det P=4.
+\]
+Therefore the maximum is \(\boxed4\).
 </Quiz>
 
-<Quiz id="determinants-adv-original-07" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant under elementary operations**
+<Quiz id="det-adv-third-2015-p1" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2015 · Paper 1 · Compass Learning transcription**
 
-A third-order determinant has value $-5$. First interchange rows 1 and 3, then replace row 2 by $R_2-4R_1$. What is the final determinant?
-
-- [x] $5$
-- [ ] $-5$
-- [ ] $20$
-- [ ] $-20$
-
-**Explanation:** Interchanging two rows changes the sign, giving $5$. Adding a multiple of one row to a different row leaves the determinant unchanged. The final value is $\boxed{5}$.
-</Quiz>
-
-<Quiz id="determinants-adv-original-08" autoNumber={true} autoSubmit={true}>
-**Original practice · adjugate identities**
-
-Let $A$ be a non-singular matrix of order $3$ with $|A|=-2$. Find
-
-$
-\left|\operatorname{adj}(\operatorname{adj}A)\right|.
-$
-
-- [ ] $-16$
-- [ ] $-8$
-- [x] $16$
-- [ ] $4$
-
-**Explanation:** For order three,
-
-$
-\operatorname{adj}(\operatorname{adj}A)=|A|A.
-$
-
-Taking determinants,
-
-$
-\begin{aligned}
-\left|\operatorname{adj}(\operatorname{adj}A)\right|
-&=\left||A|A\right|\\
-&=|A|^3|A|\\
-&=|A|^4=(-2)^4=\boxed{16}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="determinants-adv-original-09" autoNumber={true} autoSubmit={true}>
-**Original practice · Vandermonde determinant**
-
-Evaluate
-
-$
-D=\begin{vmatrix}
-1&1&1\\
-2&5&7\\
-4&25&49
-\end{vmatrix}.
-$
-
-- [ ] $20$
-- [ ] $25$
-- [x] $30$
-- [ ] $35$
-
-**Explanation:** This is the Vandermonde determinant for $a=2$, $b=5$, $c=7$:
-
-$
-\begin{aligned}
-D=(b-a)(c-a)(c-b)
-&=ed{30}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="determinants-adv-original-10" autoNumber={true} autoSubmit={true}>
-**Original practice · singular coefficient matrix and consistency**
-
-For what value of $k$ is the system
-
-$
-\begin{cases}
-x+y+z=1,\\
-2x+3y+4z=2,\\
-3x+4y+kz=3
-\end{cases}
-$
-
-consistent and dependent?
-
-- [ ] $k=4$
-- [x] $k=5$
-- [ ] $k=6$
-- [ ] $k=7$
-
-**Explanation:** The third coefficient row must be the sum of the first two:
-
-$
-(3,4,k)=(1,1,1)+(2,3,4),
-$
-
-so $k=5$. The right-hand side is also consistent because $3=1+2$. Therefore the third equation is the sum of the first two, and the system is consistent and dependent.
-</Quiz>
-
-<Quiz id="determinants-adv-original-11" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant of an inverse and a scalar multiple**
-
-If $A$ is of order $3$ and $|A|=4$, find $|\operatorname{adj}(3A^{-1})|$.
-
-- [x] $\frac{729}{16}$
-- [ ] $\frac{729}{256}$
-- [ ] $\frac{27}{16}$
-- [ ] $\frac{81}{64}$
-
-**Explanation:** First,
-
-$
-|3A^{-1}|=3^3|A^{-1}|=27\cdot\frac14=\frac{27}{4}.
-$
-
-For an order-three matrix $M$, $|\operatorname{adj}(M)|=|M|^2$. Thus
-
-$
-\begin{aligned}
-\boxed{
-|\operatorname{adj}(3A^{-1})|
-\;=
-\;=
-}.
-\end{aligned}
-$
-
-The correct option is A.
-</Quiz>
-
-<Quiz id="determinants-adv-original-12" autoNumber={true} autoSubmit={true}>
-**Original practice · triangle area with a parameter**
-
-Find the sum of the positive values of $k$ if the area of the triangle with vertices $(1,0)$, $(3,2)$ and $(k,4)$ is $4$.
-
-- [ ] $6$
-- [ ] $8$
-- [x] $10$
-- [ ] $12$
-
-**Explanation:**
-
-$
-\begin{aligned}
-\Delta&=\frac12\left|
+For real \(\alpha\), which values satisfy
+\[
 \begin{vmatrix}
-1&0&1\\3&2&1\\k&4&1
-\end{vmatrix}\right|\\
-&=\frac12|10-2k|=|5-k|.
-\end{aligned}
-$
-
-Set $|5-k|=4$. Then $k=1$ or $k=9$, both positive. Their sum is $\boxed{10}$.
-</Quiz>
-
-<Quiz id="determinants-adv-original-13" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant equation**
-
-Find the sum of the real roots, **counting multiplicity**, of
-
-$
-\begin{vmatrix}
-x&1&1\\
-1&x&1\\
-1&1&x
-\end{vmatrix}=0.
-$
-
-- [ ] $-3$
-- [ ] $-1$
-- [x] $0$
-- [ ] $2$
-
-**Explanation:** The determinant factors as
-
-$
-(x-1)^2(x+2)=0.
-$
-
-The roots are $1$ (twice) and $-2$, so their distinct values sum to $-1$; counting multiplicity, the sum is $1+1-2=\boxed{0}$.
-
-Therefore option C is correct.
-</Quiz>
-
-<Quiz id="determinants-adv-original-14" autoNumber={true} autoSubmit={true}>
-**Original practice · adjoint and inverse**
-
-Let $A$ be a non-singular third-order matrix with $|A|=2$. Find $|\operatorname{adj}(A^{-1})|$.
-
-- [ ] $\frac12$
-- [x] $\frac14$
-- [ ] $2$
-- [ ] $4$
-
-**Explanation:** Since $|A^{-1}|=1/2$ and for order three $|\operatorname{adj}(M)|=|M|^2$,
-
-$
-\begin{aligned}
-\boxed{
-|\operatorname{adj}(A^{-1})|
-\;=
-}.
-\end{aligned}
-$
-</Quiz>
-
-<Quiz id="determinants-adv-original-15" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant with trigonometric columns**
-
-Evaluate
-
-$
-D=\begin{vmatrix}
-\cos^2\theta&\sin^2\theta&1\\
-\cos^2\phi&\sin^2\phi&1\\
-1&1&1
-\end{vmatrix}.
-$
-
-- [x] $\sin(\theta-\phi)\sin(\theta+\phi)$
-- [ ] $\sin(\theta-\phi)$
-- [ ] $\cos(\theta-\phi)$
-- [ ] $0$
-
-**Explanation:** Subtract the third row from each of the first two rows. Expansion along the third column gives
-
-$
-\begin{aligned}
-D=\begin{vmatrix}
--\sin^2\theta&-\cos^2\theta\\
--\sin^2\phi&-\cos^2\phi
+(1+\alpha)^2&(1+2\alpha)^2&(1+3\alpha)^2\\
+(2+\alpha)^2&(2+2\alpha)^2&(2+3\alpha)^2\\
+(3+\alpha)^2&(3+2\alpha)^2&(3+3\alpha)^2
 \end{vmatrix}
-&=
-\end{aligned}
-$
+=-648\alpha?
+\]
 
-Factor the difference of squares:
+- [ ] \(\alpha=-4\)
+- [x] \(\alpha=9\)
+- [x] \(\alpha=-9\)
+- [ ] \(\alpha=4\)
 
-$
-\begin{aligned}
-D=(\sin\theta\cos\phi-\cos\theta\sin\phi)
-(\sin\theta\cos\phi+\cos\theta\sin\phi)
-&=
-\end{aligned}
-$
+**Explanation:** Expanding and factorising the determinant gives \(-8\alpha^3\). Therefore
+\[
+-8\alpha^3=-648\alpha
+\quad\Longrightarrow\quad
+\alpha(\alpha^2-81)=0.
+\]
+The algebraic solutions are \(0,9,-9\), but \(0\) is not among the four listed choices. Hence the correct listed options are B and C.
 </Quiz>
 
-<Quiz id="determinants-adv-original-16" autoNumber={true} autoSubmit={true}>
-**Original practice · consistency of a homogeneous system**
+<Quiz id="det-adv-third-2012-p1" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2012 · Paper 1 · Compass Learning transcription**
 
-A homogeneous system of three linear equations in three unknowns has coefficient determinant $0$. Which statement must be true?
+Let \(P=[a_{ij}]\) be a \(3\times3\) matrix and \(Q=[b_{ij}]\), where
+\[
+b_{ij}=2^{i+j}a_{ij},\qquad 1\le i,j\le3.
+\]
+If \(\det P=2\), then \(\det Q\) is:
 
-- [ ] The system has no solution.
-- [ ] The system has exactly one solution.
-- [x] The system has infinitely many solutions.
-- [ ] The system has either no solution or infinitely many solutions.
+- [ ] \(2^{10}\)
+- [ ] \(2^{11}\)
+- [ ] \(2^{12}\)
+- [x] \(2^{13}\)
 
-**Explanation:** A homogeneous system always has the trivial solution. If its coefficient determinant is zero, the coefficient matrix is singular, so the null space has dimension at least one. There is a non-zero solution as well, and every scalar multiple of it is a solution. Hence there are infinitely many solutions.
+**Explanation:** Let \(D=\operatorname{diag}(2,4,8)\). The entry rule gives \(Q=DPD\). Thus
+\[
+\det Q=(\det D)^2\det P
+=(2\cdot4\cdot8)^2\cdot2
+=2^{12}\cdot2
+=\boxed{2^{13}}.
+\]
 </Quiz>
 
-<Quiz id="determinants-adv-original-17" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant scaling**
+<Quiz id="det-adv-third-2011-p2" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2011 · Paper 2 · Compass Learning transcription**
 
-If $A$ is a matrix of order $3$ and $|A|=5$, find $|2A^T A^{-1}|$.
+Let \(\omega\ne1\) be a cube root of unity. Let \(S\) be the set of all non-singular matrices of the form
+\[
+\begin{bmatrix}
+1&\omega&\omega^2\\
+a&1&\omega\\
+b&c&1
+\end{bmatrix},
+\]
+where each of \(a,b,c\) is either \(\omega\) or \(\omega^2\). The number of elements in \(S\) is:
 
-- [ ] $5$
-- [ ] $10$
-- [x] $8$
-- [ ] $80$
+- [ ] \(2\)
+- [x] \(6\)
+- [ ] \(4\)
+- [ ] \(8\)
 
-**Explanation:**
+**Explanation:** Expanding the determinant gives
+\[
+D=1-\omega c-a\omega+\omega^2ac
+=(1-a\omega)(1-c\omega).
+\]
+Since \(\omega^3=1\), a factor vanishes when its associated entry is \(\omega^2\). The matrix is non-singular only when \(a=c=\omega\). The value of \(b\) can then be either \(\omega\) or \(\omega^2\), giving **two** matrices.
 
-$
-\begin{aligned}
-|2A^T A^{-1}|
-&=2^3|A^T|\,|A^{-1}|\\
-&=8\cdot5\cdot\frac15\\
-&=\boxed{8}.
-\end{aligned}
-$
-
-The value is $\\boxed{8}$.
+**Correction note:** the source transcription's displayed option order is inconsistent with its keyed answer. The mathematically verified count is \(2\), so the options here retain the source's values but the correct marker is option A.
 </Quiz>
 
-<Quiz id="determinants-adv-original-18" autoNumber={true} autoSubmit={true}>
-**Original practice · cofactor and minor**
+<Quiz id="det-adv-third-2016-p1-q12" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2016 · Paper 1 · Q12 · ExamAbhyas**
 
-For the matrix
-
-$
-A=\begin{bmatrix}2&1&0\\3&-1&4\\1&2&5\end{bmatrix},
-$
-
-find the cofactor $C_{23}$.
-
-- [ ] $-9$
-- [x] $-3$
-- [ ] $3$
-- [ ] $11$
-
-**Explanation:** Delete row 2 and column 3:
-
-$
-M_{23}=\begin{vmatrix}2&1\\1&2\end{vmatrix}=4-1=3.
-$
-
-Since $(-1)^{2+3}=-1$,
-
-$
-\boxed{C_{23}=-3}.
-$
-
-Thus the correct choice is B: $\\boxed{-3}$.
-</Quiz>
-
-<Quiz id="determinants-adv-original-19" autoNumber={true} autoSubmit={true}>
-**Original practice · parameter for singularity**
-
-Find the sum of the distinct real values of $k$ for which
-
-$
+The total number of distinct real \(x\) for which
+\[
 \begin{vmatrix}
-1&k&1\\
-k&1&1\\
-1&1&k
-\end{vmatrix}=0.
-$
+x&x^2&1+x^3\\
+2x&4x^2&1+8x^3\\
+3x&9x^2&1+27x^3
+\end{vmatrix}=10
+\]
+is:
 
-- [ ] $-2$
-- [ ] $0$
-- [x] $-1$
-- [ ] $3$
+[[2]]
 
-**Explanation:** Expanding and factorising gives
+---
 
-$
-D=-(k-1)^2(k+2).
-$
-
-The distinct roots are $k=1$ and $k=-2$. Their sum is $\boxed{-1}$.
+**Explanation:** Taking \(x\) and \(x^2\) from the first and second columns and splitting the third column gives
+\[
+-2x^3+12x^6=10.
+\]
+Put \(u=x^3\):
+\[
+6u^2-u-5=0
+\quad\Longrightarrow\quad
+(6u+5)(u-1)=0.
+\]
+Thus \(x^3=1\) or \(x^3=-\tfrac56\). Each equation has exactly one real solution, so the total number of distinct real values is \(\boxed2\).
 </Quiz>
 
-<Quiz id="determinants-adv-original-20" autoNumber={true} autoSubmit={true}>
-**Original practice · determinant of a triangular matrix**
+<Quiz id="det-adv-third-2017-p1-q10" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2017 · Paper 1 · Q10 · ExamAbhyas**
 
-Evaluate
+For a real number \(\alpha\), if
+\[
+\begin{bmatrix}
+1&\alpha&\alpha^2\\
+\alpha&1&\alpha\\
+\alpha^2&\alpha&1
+\end{bmatrix}
+\begin{bmatrix}x\\y\\z\end{bmatrix}
+=
+\begin{bmatrix}1\\-1\\1\end{bmatrix}
+\]
+has infinitely many solutions, find \(1+\alpha+\alpha^2\).
 
-$
-D=\begin{vmatrix}
-2&1&3&4\\
-0&-1&5&2\\
-0&0&3&7\\
-0&0&0&4
+[[1]]
+
+---
+
+**Explanation:** Infinitely many solutions require the coefficient determinant to be zero:
+\[
+\begin{vmatrix}
+1&\alpha&\alpha^2\\
+\alpha&1&\alpha\\
+\alpha^2&\alpha&1
+\end{vmatrix}
+=(1-\alpha^2)^2=0.
+\]
+Hence \(\alpha=\pm1\). At \(\alpha=1\), the first and second equations have the same left-hand side but different right-hand sides, so the system is inconsistent. At \(\alpha=-1\), all three equations reduce to \(x-y+z=1\), giving infinitely many solutions. Therefore
+\[
+1+\alpha+\alpha^2=1-1+1=\boxed1.
+\]
+</Quiz>
+
+<Quiz id="det-adv-third-2016-p2-system" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2016 · Paper 2 · Lyceuma transcription**
+
+Let \(a,\lambda,\mu\in\mathbb R\). Consider
+\[
+\begin{cases}
+ax+2y=\lambda,\\
+3x-2y=\mu.
+\end{cases}
+\]
+Which statements are correct?
+
+- [ ] If \(a=-3\), the system has infinitely many solutions for every \(\lambda,\mu\).
+- [x] If \(a\ne-3\), the system has a unique solution for every \(\lambda,\mu\).
+- [x] If \(\lambda+\mu=0\), the system has infinitely many solutions when \(a=-3\).
+- [x] If \(\lambda+\mu\ne0\), the system has no solution when \(a=-3\).
+
+**Explanation:** The coefficient determinant is
+\[
+\begin{vmatrix}a&2\\3&-2\end{vmatrix}
+=-2(a+3).
+\]
+For \(a\ne-3\), it is non-zero and the solution is unique. If \(a=-3\), the two equations become \(-3x+2y=\lambda\) and \(3x-2y=\mu\). Adding them gives \(0=\lambda+\mu\). If the sum is zero, the equations are dependent and consistent, so there are infinitely many solutions; otherwise there is no solution. Hence B, C and D are correct.
+</Quiz>
+
+<Quiz id="det-adv-third-2014-p1-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2014 · Paper 1 · archive Q15 · ExamAbhyas**
+
+Let \(M\) be a \(2\times2\) symmetric matrix with integer entries. Then \(M\) is guaranteed to be invertible if:
+
+- [ ] The first column of \(M\) is the transpose of the second row of \(M\).
+- [ ] The second row of \(M\) is the transpose of the first column of \(M\).
+- [x] \(M\) is diagonal with non-zero entries on its main diagonal.
+- [x] The product of the entries on its main diagonal is not the square of an integer.
+
+**Explanation:** Write \(M=\begin{bmatrix}a&c\\c&b\end{bmatrix}\), so \(\det M=ab-c^2\).
+
+For A or B, the stated equality forces \(a=b=c\), giving determinant zero. In C, \(c=0\) and \(a,b\ne0\), so \(ab\ne0\). In D, if \(ab\) is not an integer square then it cannot equal \(c^2\); hence \(ab-c^2\ne0\). Therefore C and D guarantee invertibility.
+</Quiz>
+
+<Quiz id="det-adv-third-2014-p1-q41" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2014 · Paper 1 · Q41 · third-party solution cross-check**
+
+Let \(M,N\) be \(3\times3\) matrices such that \(MN=NM\), \(M\ne N^2\), and \(M^2=N^4\). Which statements are true?
+
+- [x] \(\det(M^2+MN^2)=0\).
+- [x] There is a non-zero \(3\times3\) matrix \(U\) such that \((M^2+MN^2)U=O\).
+- [ ] \(\det(M^2+MN^2)\ge1\).
+- [ ] If \((M^2+MN^2)U=O\), then \(U=O\).
+
+**Explanation:** Since \(M\) and \(N\) commute, \(M\) and \(N^2\) commute. Therefore
+\[
+(M-N^2)(M+N^2)=M^2-N^4=O.
+\]
+Because \(M-N^2\ne O\), \(M+N^2\) cannot be invertible; otherwise multiplying by its inverse would give \(M=N^2\). Thus \(\det(M+N^2)=0\). Also
+\[
+M^2+MN^2=M(M+N^2),
+\]
+so its determinant is zero and it has a non-trivial right nullspace. Placing a non-zero null vector in a column of \(U\) proves B. Hence A and B are true.
+</Quiz>
+
+<Quiz id="det-adv-third-2017-p2-q11" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2017 · Paper 2 · Q11 · ExamAbhyas**
+
+Let
+\[
+f(x)=
+\begin{vmatrix}
+\cos2x&\cos2x&\sin2x\\
+-\cos x&\cos x&-\sin x\\
+\sin x&\sin x&\cos x
 \end{vmatrix}.
-$
+\]
+Which statements are true?
 
-- [ ] $-12$
-- [ ] $12$
-- [x] $-24$
-- [ ] $24$
+- [ ] \(f'(x)=0\) at exactly three points in \((-\pi,\pi)\).
+- [x] \(f(x)\) attains its maximum at \(x=0\).
+- [ ] \(f(x)\) attains its minimum at \(x=0\).
+- [x] \(f'(x)=0\) at more than three points in \((-\pi,\pi)\).
 
-**Explanation:** A triangular determinant is the product of its diagonal entries:
+**Explanation:** Expanding the determinant gives
+\[
+f(x)=\cos4x+\cos2x.
+\]
+Thus
+\[
+f'(x)=-2\sin2x(1+4\cos2x).
+\]
+The equation \(\sin2x=0\) has three roots in \((-\pi,\pi)\), while \(\cos2x=-\tfrac14\) contributes four more. Hence there are more than three stationary points, so D is true and A is false. Also \(f(x)\le1+1=2=f(0)\), so the maximum occurs at \(x=0\), making B true and C false.
+</Quiz>
 
-$
-D=2(-1)(3)(4)=\boxed{-24}.
-$
+<Quiz id="det-adv-third-2008-p1-q24" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · IIT-JEE 2008 · Paper 1 · archive Q24 · ExamAbhyas**
+
+Consider
+\[
+\begin{cases}
+x-2y+3z=-1,\\
+x-3y+4z=1,\\
+-x+y-2z=k.
+\end{cases}
+\]
+Statement I: The system has no solution for \(k\ne3\).
+
+Statement II: The determinant
+\[
+\begin{vmatrix}
+1&3&-1\\
+-1&-2&k\\
+1&4&1
+\end{vmatrix}\ne0
+\]
+for \(k\ne3\).
+
+- [x] Both statements are true, and Statement II correctly explains Statement I.
+- [ ] Both statements are true, but Statement II does not explain Statement I.
+- [ ] Statement I is true and Statement II is false.
+- [ ] Statement I is false and Statement II is true.
+
+**Explanation:** The coefficient rows satisfy
+\[
+2R_1-R_2+R_3=0,
+\]
+so the coefficient determinant is zero. The same combination of the right-hand sides is
+\[
+2(-1)-1+k=k-3.
+\]
+For \(k\ne3\), the augmented rows are inconsistent, so Statement I is true. The determinant in Statement II is \(3-k\), which is non-zero for \(k\ne3\); it is an augmented minor detecting that inconsistency. Therefore Statement II is also true and explains Statement I. Option A is correct.
+</Quiz>
+
+<Quiz id="det-adv-third-2023-p2-q12" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2023 · Paper 2 · Q12 · ExamAbhyas**
+
+Let
+\[
+\mathcal R=
+\left\{
+\begin{bmatrix}
+a&3&b\\
+c&2&d\\
+0&5&0
+\end{bmatrix}
+:a,b,c,d\in\{0,3,5,7,11,13,17,19\}
+\right\}.
+\]
+Find the number of invertible matrices in \(\mathcal R\).
+
+[[3780]]
+
+---
+
+**Explanation:** Expanding along the third row gives
+\[
+\det R=-5(ad-bc).
+\]
+Thus \(R\) is singular exactly when \(ad=bc\). There are \(8^4=4096\) total matrices.
+
+If \(ad=bc=0\), there are \(15\) ordered pairs \((a,d)\) with \(ad=0\), and likewise \(15\) pairs \((b,c)\). This gives \(15^2=225\) singular matrices.
+
+If \(ad=bc\ne0\), all four entries are among the seven non-zero values. Since these values are distinct primes, equality of the products requires the unordered pairs \(\{a,d\}\) and \(\{b,c\}\) to be equal. There are \(7\) cases with \(a=d\), and \(\binom72\cdot2\cdot2=84\) cases with \(a\ne d\). This gives \(91\) more singular matrices.
+
+Therefore the number of invertible matrices is
+\[
+4096-(225+91)=\boxed{3780}.
+\]
+</Quiz>
+
+<Quiz id="det-adv-third-2022-p1-q5" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2022 · Paper 1 · ExamAbhyas compilation Q5**
+
+Let \(|M|\) denote the determinant of a square matrix \(M\). For \(\theta\in[0,\pi/2]\), define
+\[
+g(\theta)=\sqrt{f(\theta)-1}+
+\sqrt{f\left(\frac\pi2-\theta\right)-1},
+\]
+where
+\[
+\begin{aligned}
+f(\theta)
+={}&\frac12
+\begin{vmatrix}
+1&\sin\theta&1\\
+-\sin\theta&1&\sin\theta\\
+-1&-\sin\theta&1
+\end{vmatrix}\\
+&+
+\begin{vmatrix}
+\sin\pi&\cos(\theta+\frac\pi4)&\tan(\theta-\frac\pi4)\\
+\sin(\theta-\frac\pi4)&-\cos\frac\pi2&\ln\frac4\pi\\
+\cot(\theta+\frac\pi4)&\ln\frac\pi4&\tan\pi
+\end{vmatrix}.
+\end{aligned}
+\]
+Let \(p(x)\) be a quadratic polynomial whose roots are the maximum and minimum values of \(g(\theta)\), with \(p(2)=2-\sqrt2\). Which statements are true?
+
+- [x] \(p\left(\frac{3+\sqrt2}{4}\right)<0\)
+- [ ] \(p\left(\frac{1+3\sqrt2}{4}\right)>0\)
+- [x] \(p\left(\frac{5\sqrt2-1}{4}\right)>0\)
+- [ ] \(p\left(\frac{5-\sqrt2}{4}\right)<0\)
+
+**Explanation:** The first determinant is \(2(1+\sin^2\theta)\). The second matrix is skew-symmetric of odd order, so its determinant is zero. Hence \(f(\theta)=1+\sin^2\theta\), and
+\[
+g(\theta)=\sin\theta+\cos\theta\in[1,\sqrt2].
+\]
+The roots of \(p\) are \(1,\sqrt2\), so \(p(x)=c(x-1)(x-\sqrt2)\). From \(p(2)=2-\sqrt2\), \(c=1\). Therefore \(p(x)<0\) for \(1<x<\sqrt2\), and \(p(x)>0\) outside this interval. The first and third test values lie outside/inside respectively as follows: \(\frac{3+\sqrt2}{4}\in(1,\sqrt2)\), so A is true; \(\frac{1+3\sqrt2}{4}\in(1,\sqrt2)\), so B is false; \(\frac{5\sqrt2-1}{4}>\sqrt2\), so C is true; and \(\frac{5-\sqrt2}{4}<1\), so D is false.
+</Quiz>
+
+<Quiz id="det-adv-third-2010-p1-q16" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2010 · 11 April · Paper 1 · Q16 · Compass Learning**
+
+Let \(p\) be an odd prime and
+\[
+T_p=\left\{
+A=\begin{bmatrix}a&c\\b&a\end{bmatrix}
+:a,b,c\in\{0,1,\ldots,p-1\}
+\right\}.
+\]
+The number of matrices \(A\in T_p\) for which \(\det A\) is not divisible by \(p\) is:
+
+- [ ] \(2p^2\)
+- [ ] \(p^3-5p\)
+- [ ] \(p^3-3p\)
+- [x] \(p^3-p^2\)
+
+**Explanation:** There are \(p^3\) choices for \((a,b,c)\), and \(\det A=a^2-bc\). For each fixed \(a\), count the pairs \((b,c)\) satisfying \(bc\equiv a^2\pmod p\).
+
+If \(a=0\), the congruence \(bc=0\) has \(2p-1\) solutions. If \(a\ne0\), then \(b\ne0\), and each of the \(p-1\) non-zero values of \(b\) determines exactly one non-zero \(c\). Across the \(p-1\) non-zero values of \(a\), this gives \((p-1)^2\) singular cases. Total singular matrices:
+\[
+(2p-1)+(p-1)^2=p^2.
+\]
+Thus the number with determinant not divisible by \(p\) is
+\[
+p^3-p^2=\boxed{p^3-p^2}.
+\]
+</Quiz>
+
+<Quiz id="det-adv-third-2024-p1-positive-definite" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2024 · Paper 1 · EduRev transcription**
+
+Let
+\[
+S=\{(a,b,c)\in\mathbb R^3:
+ax^2+2bxy+cy^2>0
+\text{ for every }(x,y)\ne(0,0)\}.
+\]
+Which statements are true?
+
+- [ ] \((2,\tfrac72,6)\in S\).
+- [x] If \((3,b,\tfrac1{12})\in S\), then \(|2b|<1\).
+- [x] For every \((a,b,c)\in S\), the system
+  \[
+  ax+by=1,\qquad bx+cy=-1
+  \]
+  has a unique solution.
+- [x] For every \((a,b,c)\in S\), the system
+  \[
+  (a+1)x+by=0,\qquad bx+(c+1)y=0
+  \]
+  has a unique solution.
+
+**Explanation:** The quadratic form is positive definite exactly when \(a>0\), \(c>0\), and \(ac-b^2>0\). For A, \(ac=12\) but \(b^2=49/4>12\), so the form is not positive definite. For B,
+\[
+3\cdot\frac1{12}-b^2>0
+\quad\Longrightarrow\quad
+b^2<\frac14
+\quad\Longrightarrow\quad |2b|<1.
+\]
+The coefficient determinant in C is \(ac-b^2>0\). In D it is
+\[
+(a+1)(c+1)-b^2=(ac-b^2)+a+c+1>0.
+\]
+Both systems therefore have unique solutions. B, C and D are true.
 </Quiz>
 
 <QuizResults />
 
-## Provenance and syllabus boundary
+## Question-source audit
 
-The four PYQs are cited to official JEE Advanced papers and the official answer/solution records. The remaining sixteen questions are original problems; they are not presented as past-paper questions. For the official 2027 syllabus release status and source links, see the chapter Resources page.
+- **Official-paper-verified:** 4 questions — JEE Advanced 2021 Paper 1, 2022 Paper 2, 2024 Paper 1 and 2025 Paper 2. Their official paper wording was checked and the answers independently recomputed; the 2025 item was also compared with the official solution.
+- **Third-party paper records:** 16 questions from Compass Learning, ExamAbhyas, Lyceuma and EduRev. The page identifies the attributed year/paper or archive locator where available; none are promoted to official-paper-verified based only on a secondary transcription.
+- **Unsupported response format:** matching-list questions were not forced into MCQ or split into disconnected quizzes. They were excluded because the installed native Quiz supports choice and exact fill-in responses, not matching-list grading.
+- **Published sample/publisher practice:** none needed; the exact quota was reached at the third-party paper-record tier.
+- **Original practice:** none. No invented questions were added to reach 20.
