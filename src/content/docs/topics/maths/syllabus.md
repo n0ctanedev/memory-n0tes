@@ -15,7 +15,7 @@ sidebar:
 |---|---|---|---|
 | [Relations and Functions](/topics/maths/relations-and-functions/) | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
-| Matrices | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
+| [Matrices](/topics/maths/matrices/) | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
 | [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
 | [Applications of Derivatives](/topics/maths/applications-of-derivatives/) | Included; Unit III (35 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |

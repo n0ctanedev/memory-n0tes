@@ -1,0 +1,386 @@
+---
+title: "Matrices — General MCQ"
+description: "Exactly 25 native objective questions on real matrices, with answer keys and checked explanations."
+sidebar:
+  label: "General MCQ"
+  order: 2
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Matrices — General MCQ
+
+**25 questions exactly · 3 Government of Odisha workbook MCQs + 22 original practice questions**
+
+This bank progresses from notation and matrix types to algebra, product order, transpose, symmetry and invertibility. The three workbook-sourced items are labelled at question level; the remaining items are independently authored practice, not PYQs.
+
+## A · Government of Odisha Class XII Mathematics Workbook (2022)
+
+<Quiz id="matrices-workbook-mcq-01" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Chapter 4 · Group A Q1**
+
+For
+$
+R_\theta=\begin{bmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{bmatrix},
+$
+the product $R_\alpha R_\beta$ is:
+
+- [x] $R_{\alpha+\beta}$
+- [ ] $R_{\alpha\beta}$
+- [ ] $R_{\alpha-\beta}$
+- [ ] $R_\alpha+R_\beta$
+
+**Explanation:** Multiply the matrices. The top row becomes $(\cos\alpha\cos\beta-\sin\alpha\sin\beta,\ \cos\alpha\sin\beta+\sin\alpha\cos\beta)$, which is $(\cos(\alpha+\beta),\sin(\alpha+\beta))$. The lower row gives the corresponding negative-sine form. Therefore the product is $R_{\alpha+\beta}$.
+</Quiz>
+
+<Quiz id="matrices-workbook-mcq-02" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Chapter 4 · Group A Q3**
+
+If $A$ is a real symmetric matrix and $A^{-1}$ exists, then $A^{-1}$ is:
+
+- [x] Symmetric
+- [ ] Skew-symmetric
+- [ ] Diagonal in every case
+- [ ] The zero matrix
+
+**Explanation:** From $A^T=A$, use $(A^{-1})^T=(A^T)^{-1}=A^{-1}$. Thus the inverse is symmetric. It need not be diagonal.
+</Quiz>
+
+<Quiz id="matrices-workbook-mcq-03" autoNumber={true} autoSubmit={true}>
+**Government of Odisha Workbook · Chapter 4 · Group A Q10**
+
+For
+$
+A=\begin{bmatrix}1&0\\\frac12&1\end{bmatrix},
+$
+which is $A^{100}$?
+
+- [x] $\begin{bmatrix}1&0\\50&1\end{bmatrix}$
+- [ ] $\begin{bmatrix}1&0\\100&1\end{bmatrix}$
+- [ ] $\begin{bmatrix}100&0\\50&1\end{bmatrix}$
+- [ ] $\begin{bmatrix}1&50\\0&1\end{bmatrix}$
+
+**Explanation:** Write $A=I+N$, where $N=\begin{bmatrix}0&0\\1/2&0\end{bmatrix}$ and $N^2=O$. Hence $(I+N)^{100}=I+100N$, giving the first matrix.
+</Quiz>
+
+## B · Original practice — not PYQs
+
+<Quiz id="matrices-general-04" autoNumber={true} autoSubmit={true}>
+**Original practice — matrix order**
+
+The matrix
+$
+A=\begin{bmatrix}2&0&1&-3\\4&5&-2&1\\0&7&1&6\end{bmatrix}
+$
+has:
+
+- [ ] Order $4\times3$ and 7 entries
+- [x] Order $3\times4$ and 12 entries
+- [ ] Order $3\times4$ and 7 entries
+- [ ] Order $4\times3$ and 12 entries
+
+**Explanation:** There are three rows and four columns. Thus the order is $3\times4$, and the number of entries is $3\cdot4=12$.
+</Quiz>
+
+<Quiz id="matrices-general-05" autoNumber={true} autoSubmit={true}>
+**Original practice — identify matrix types**
+
+Which statement is always true?
+
+- [ ] Every diagonal matrix is a scalar matrix.
+- [x] Every identity matrix is a diagonal matrix.
+- [ ] Every square matrix is a diagonal matrix.
+- [ ] Every rectangular matrix is a zero matrix.
+
+**Explanation:** An identity matrix has 1 on the main diagonal and 0 elsewhere, so it is diagonal. A diagonal matrix can have unequal diagonal entries, so it need not be scalar.
+</Quiz>
+
+<Quiz id="matrices-general-06" autoNumber={true} autoSubmit={true}>
+**Original practice — equality of matrices**
+
+If
+$
+\begin{aligned}
+\begin{bmatrix}x+2&2y\\3z-1&4\end{bmatrix}
+&=\begin{bmatrix}7&-8\\11&4\end{bmatrix},
+\end{aligned}
+$
+then $x+y+z$ equals:
+
+- [ ] 0
+- [ ] 2
+- [ ] 4
+- [x] 5
+
+**Explanation:** Corresponding entries give $x=5$, $y=-4$, and $z=4$. Thus $x+y+z=5-4+4=5$.
+</Quiz>
+
+<Quiz id="matrices-general-07" autoNumber={true} autoSubmit={true}>
+**Original practice — addition condition**
+
+Let $A$ be $2\times3$ and $B$ be $3\times2$. Which operation is defined?
+
+- [x] $A+A$
+- [ ] $A+B$
+- [ ] $B+B^T$
+- [ ] $A^T+A$
+
+**Explanation:** Addition requires identical orders. Only $A+A$ is guaranteed: both summands are $2\times3$. The other pairs have different orders.
+</Quiz>
+
+<Quiz id="matrices-general-08" autoNumber={true} autoSubmit={true}>
+**Original practice — scalar multiplication**
+
+For
+$
+A=\begin{bmatrix}-1&2\\0&3\end{bmatrix},
+$
+the matrix $3A-2A$ is:
+
+- [ ] $\begin{bmatrix}-3&6\\0&9\end{bmatrix}$
+- [x] $\begin{bmatrix}-1&2\\0&3\end{bmatrix}$
+- [ ] $\begin{bmatrix}-5&10\\0&15\end{bmatrix}$
+- [ ] $O_2$
+
+**Explanation:** $3A-2A=(3-2)A=A$.
+</Quiz>
+
+<Quiz id="matrices-general-09" autoNumber={true} autoSubmit={true}>
+**Original practice — conformability**
+
+If $A$ is $4\times2$ and $B$ is $2\times5$, the order of $AB$ is:
+
+- [ ] $2\times2$
+- [x] $4\times5$
+- [ ] $3\times4$
+- [ ] The product is undefined
+
+**Explanation:** The inner dimensions are both 2, so multiplication is defined. The outer dimensions give the product order $4\times5$.
+</Quiz>
+
+<Quiz id="matrices-general-10" autoNumber={true} autoSubmit={true}>
+**Original practice — calculate a product**
+
+For
+$
+A=\begin{bmatrix}2&1\\-1&3\end{bmatrix},
+\quad B=\begin{bmatrix}1&4\\2&0\end{bmatrix},
+$
+the product $AB$ is:
+
+- [ ] $\begin{bmatrix}4&7\\5&-4\end{bmatrix}$
+- [x] $\begin{bmatrix}4&8\\5&-4\end{bmatrix}$
+- [ ] $\begin{bmatrix}4&2\\-1&12\end{bmatrix}$
+- [ ] $\begin{bmatrix}2&4\\6&12\end{bmatrix}$
+
+**Explanation:** Row-by-column multiplication gives entries $2(1)+1(2)=4$, $2(4)+1(0)=8$, $(-1)(1)+3(2)=5$, and $(-1)(4)+3(0)=-4$. Thus $AB=\begin{bmatrix}4&8\\5&-4\end{bmatrix}$.
+</Quiz>
+
+<Quiz id="matrices-general-11" autoNumber={true} autoSubmit={true}>
+**Original practice — identity matrix**
+
+For every $3\times2$ matrix $A$, which is the right-identity product that returns $A$?
+
+- [ ] $I_3A$
+- [ ] $I_2A$
+- [x] $AI_2$
+- [ ] $AI_3$
+
+**Explanation:** The right identity must have order equal to the number of columns of $A$. Thus $AI_2=A$.
+</Quiz>
+
+<Quiz id="matrices-general-12" autoNumber={true} autoSubmit={true}>
+**Original practice — transpose**
+
+If $A$ is $2\times5$, the order of $A^T$ is:
+
+- [ ] $2\times5$
+- [x] $5\times2$
+- [ ] $2\times2$
+- [ ] $5\times5$
+
+**Explanation:** Transposition interchanges rows and columns, so the order changes from $2\times5$ to $5\times2$.
+</Quiz>
+
+<Quiz id="matrices-general-13" autoNumber={true} autoSubmit={true}>
+**Original practice — transpose of a product**
+
+For compatible matrices $A$ and $B$, which identity is correct?
+
+- [ ] $(AB)^T=A^TB^T$
+- [x] $(AB)^T=B^TA^T$
+- [ ] $(AB)^T=AB$
+- [ ] $(AB)^T=A^{-1}B^{-1}$
+
+**Explanation:** Transposing a product reverses the factor order. This follows from the definition of transpose.
+</Quiz>
+
+<Quiz id="matrices-general-14" autoNumber={true} autoSubmit={true}>
+**Original practice — symmetric matrix**
+
+Which matrix is symmetric?
+
+- [ ] $\begin{bmatrix}1&2\\0&1\end{bmatrix}$
+- [x] $\begin{bmatrix}3&-2\\-2&5\end{bmatrix}$
+- [ ] $\begin{bmatrix}0&4\\-4&0\end{bmatrix}$
+- [ ] $\begin{bmatrix}1&0&2\\0&1&0\end{bmatrix}$
+
+**Explanation:** A square matrix is symmetric when corresponding off-diagonal entries match. Only the second matrix equals its transpose.
+</Quiz>
+
+<Quiz id="matrices-general-15" autoNumber={true} autoSubmit={true}>
+**Original practice — skew-symmetric diagonal**
+
+If a real square matrix $A$ is skew-symmetric, its diagonal entries are:
+
+- [ ] All 1
+- [ ] Equal but arbitrary
+- [x] All 0
+- [ ] All non-zero
+
+**Explanation:** $A^T=-A$ gives $a_{ii}=-a_{ii}$, so $2a_{ii}=0$. Since entries are real, $a_{ii}=0$.
+</Quiz>
+
+<Quiz id="matrices-general-16" autoNumber={true} autoSubmit={true}>
+**Original practice — symmetric/skew-symmetric overlap**
+
+A real square matrix that is both symmetric and skew-symmetric must be:
+
+- [ ] An identity matrix
+- [ ] A diagonal matrix with non-zero diagonal
+- [x] The zero matrix
+- [ ] Any scalar matrix
+
+**Explanation:** $A^T=A$ and $A^T=-A$ imply $A=-A$, hence $2A=O$ and $A=O$.
+</Quiz>
+
+<Quiz id="matrices-general-17" autoNumber={true} autoSubmit={true}>
+**Original practice — non-commutativity**
+
+For
+$
+A=\begin{bmatrix}1&0\\0&2\end{bmatrix},\quad
+B=\begin{bmatrix}0&1\\1&0\end{bmatrix},
+$
+which statement is correct?
+
+- [ ] $AB=BA$
+- [x] $AB\ne BA$
+- [ ] $AB=O$
+- [ ] $BA=I_2$
+
+**Explanation:** $AB=\begin{bmatrix}0&1\\2&0\end{bmatrix}$, whereas $BA=\begin{bmatrix}0&2\\1&0\end{bmatrix}$. They are unequal.
+</Quiz>
+
+<Quiz id="matrices-general-18" autoNumber={true} autoSubmit={true}>
+**Original practice — zero product**
+
+Which statement about matrix multiplication is true?
+
+- [ ] $AB=O$ always implies $A=O$ or $B=O$.
+- [x] Non-zero $2\times2$ matrices can have product $O$.
+- [ ] $AB=BA$ for every pair of square matrices.
+- [ ] A product of two non-zero matrices is always invertible.
+
+**Explanation:** For example, $A=\begin{bmatrix}1&-1\\0&0\end{bmatrix}$ and $B=\begin{bmatrix}1&0\\1&0\end{bmatrix}$ are both non-zero, but $AB=O$.
+</Quiz>
+
+<Quiz id="matrices-general-19" autoNumber={true} autoSubmit={true}>
+**Original practice — solve from matrix equality**
+
+If
+$
+\begin{aligned}
+\begin{bmatrix}p+q&p-q\\2p&3q\end{bmatrix}
+&=\begin{bmatrix}8&2\\10&9\end{bmatrix},
+\end{aligned}
+$
+the system is:
+
+- [ ] $p=3,q=5$
+- [ ] $p=4,q=4$
+- [x] $p=5,q=3$
+- [ ] $p=3,q=4$
+
+**Explanation:** The first two entries give $p+q=8$ and $p-q=2$, so $p=5$ and $q=3$. The third requires $2p=10$ and the fourth requires $3q=9$, both satisfied.
+</Quiz>
+
+<Quiz id="matrices-general-20" autoNumber={true} autoSubmit={true}>
+**Original practice — infer an order**
+
+If $A$ is $2\times3$, and both $A^TB$ and $BA^T$ are defined, what is the order of $B$?
+
+- [ ] $3\times2$
+- [x] $2\times3$
+- [ ] $3\times3$
+- [ ] $2\times2$
+
+**Explanation:** Write $B$ as $r\times s$. For $A^TB$, $(3\times2)(r\times s)$ requires $r=2$. For $BA^T$, $(2\times s)(3\times2)$ requires $s=3$. Thus $B$ is $2\times3$.
+</Quiz>
+
+<Quiz id="matrices-general-21" autoNumber={true} autoSubmit={true}>
+**Original practice — inverse definition**
+
+For a square matrix $A$, a matrix $B$ is $A^{-1}$ precisely when:
+
+- [ ] $AB=O$
+- [ ] $A+B=I$
+- [x] $AB=BA=I$
+- [ ] $A=B$
+
+**Explanation:** Both products must equal the identity of the same order. The two-sided condition is part of the definition.
+</Quiz>
+
+<Quiz id="matrices-general-22" autoNumber={true} autoSubmit={true}>
+**Original practice — uniqueness of inverse**
+
+If $B$ and $C$ are both inverses of $A$, which chain proves $B=C$?
+
+- [ ] $B=BA=A$
+- [x] $B=B(AC)=(BA)C=C$
+- [ ] $B=AB=AC=C$
+- [ ] $B=C$ only if $A$ is symmetric
+
+**Explanation:** Since $AC=I$ and $BA=I$, associativity gives $B=B(AC)=(BA)C=C$. Therefore an existing inverse is unique.
+</Quiz>
+
+<Quiz id="matrices-general-23" autoNumber={true} autoSubmit={true}>
+**Original practice — inverse of a symmetric matrix**
+
+Suppose $A$ is symmetric and invertible. Which equation is the key step to show that $A^{-1}$ is symmetric?
+
+- [ ] $(A^{-1})^T=A$
+- [x] $(A^{-1})^T=(A^T)^{-1}$
+- [ ] $(A^{-1})^T=-A^{-1}$
+- [ ] $A^{-1}=A^T$
+
+**Explanation:** Transposing the inverse gives $(A^{-1})^T=(A^T)^{-1}$. Since $A^T=A$, this becomes $(A^{-1})^T=A^{-1}$.
+</Quiz>
+
+<Quiz id="matrices-general-24" autoNumber={true} autoSubmit={true}>
+**Original practice — row-by-column product**
+
+For the row matrix $R=\begin{bmatrix}2&-1&3\end{bmatrix}$ and column matrix $C=\begin{bmatrix}4\\0\\-2\end{bmatrix}$, the product $RC$ equals:
+
+- [ ] $8+0-6$
+- [x] $2$
+- [ ] $5$
+- [ ] The product is undefined
+
+**Explanation:** The product is the scalar $2(4)+(-1)(0)+3(-2)=8-6=2$.
+</Quiz>
+
+<Quiz id="matrices-general-25" autoNumber={true} autoSubmit={true}>
+**Original practice — construct a skew-symmetric matrix**
+
+For real $x,y,z$, which matrix is skew-symmetric?
+
+- [ ] $\begin{bmatrix}x&y\\-y&z\end{bmatrix}$
+- [x] $\begin{bmatrix}0&x&y\\-x&0&z\\-y&-z&0\end{bmatrix}$
+- [ ] $\begin{bmatrix}0&x&y\\x&0&z\\y&z&0\end{bmatrix}$
+- [ ] $\begin{bmatrix}x&0&0\\0&y&0\\0&0&z\end{bmatrix}$
+
+**Explanation:** The diagonal entries must be zero and each entry below the diagonal must be the negative of its reflected entry above the diagonal. Only the second matrix satisfies both conditions.
+</Quiz>
+
+<QuizResults />

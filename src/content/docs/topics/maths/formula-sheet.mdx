@@ -20,6 +20,10 @@ tags:
   - "Onto function"
   - "Conditional probability"
   - "Bayes theorem"
+  - "Matrices"
+  - "Transpose"
+  - "Symmetric matrix"
+  - "Matrix multiplication"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
@@ -39,6 +43,39 @@ For a clean, vertically listed reference of **derivatives and antiderivatives on
 - **Fixed sum $S$:** maximum product $\boxed{P_{\max}=S^2/4}$, attained when both positive numbers are $S/2$.
 
 [Full Applications of Derivatives formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/)
+
+## Matrices
+
+- **Order and entries:** an $m\times n$ matrix has $mn$ entries; the first dimension counts rows and the second counts columns.
+- **Equality:** same order and $a_{ij}=b_{ij}$ for every corresponding entry.
+- **Addition / subtraction:** defined only for matrices of equal order; $(A\pm B)_{ij}=a_{ij}\pm b_{ij}$.
+- **Scalar multiplication:** $kA=[ka_{ij}]$.
+
+{/* formula-result */}
+$
+\boxed{A=[a_{ij}]_{m\times n}}
+$
+
+{/* formula-result */}
+$
+\boxed{AB\text{ exists iff }(\text{columns of }A)=(\text{rows of }B)}
+$
+
+{/* formula-result */}
+$
+\boxed{(m\times n)(n\times p)=m\times p}
+$
+
+{/* formula-result */}
+$
+\boxed{(AB)^T=B^TA^T}
+$
+
+- **Symmetric:** $A^T=A$.
+- **Skew-symmetric:** $A^T=-A$; for a real skew-symmetric matrix, all diagonal entries are zero.
+- **Inverse:** $AA^{-1}=A^{-1}A=I_n$; if it exists, the inverse is unique.
+
+[Full Matrices formula sheet](/topics/maths/matrices/formula-sheet/)
 
 ## Integrals
 

@@ -1,0 +1,471 @@
+---
+title: "Matrices"
+description: "Class XII real matrices: types, equality, operations, multiplication, transpose, symmetric and skew-symmetric matrices, and invertibility."
+topic: maths
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Matrices"
+  - "Matrix order"
+  - "Matrix elements"
+  - "Row matrix"
+  - "Column matrix"
+  - "Square matrix"
+  - "Zero matrix"
+  - "Identity matrix"
+  - "Diagonal matrix"
+  - "Scalar matrix"
+  - "Equality of matrices"
+  - "Matrix addition"
+  - "Scalar multiplication"
+  - "Matrix multiplication"
+  - "Transpose"
+  - "Symmetric matrix"
+  - "Skew-symmetric matrix"
+  - "Invertible matrix"
+  - "Non-commutative multiplication"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import matrixDimensionsSvg from './assets/matrix-product-dimensions.svg?raw';
+
+# Matrices
+
+<small>Elements of Mathematics · Class XII · Chapter 4 · Odisha CHSE</small>
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="maths-matrices-revision">
+    <TabItem label="Quick Revision">
+      <div class="not-content">
+        <iframe class="revision-video-embed" width="100%"
+          src="https://www.youtube-nocookie.com/embed/--Z-6XHFX00"
+          title="Matrices Rapid Revision — Class 12 Maths — Kuldeep Sir, Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin" allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 15 December 2026 · 17 minutes</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot">
+      <div class="not-content">
+        <iframe class="revision-video-embed" width="100%"
+          src="https://www.youtube-nocookie.com/embed/IGRkeEuYIdM"
+          title="Matrices Class 12 One Shot — Kuldeep Sir, Next Toppers"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin" allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 12 June 2025 · Runtime not listed</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+<Callout tone="note" title="CHSE scope and marks">
+  Matrices is part of **Unit II — Algebra**, which carries **10 marks jointly with Determinants**. CHSE does not assign those 10 marks to Matrices alone. These core notes cover the M3 real-matrix syllabus. Determinant evaluation, minors, cofactors and adjoint-based inverse calculations belong to the separate Determinants chapter.
+</Callout>
+
+## Chapter map
+
+- [Matrix, order and entries](#matrix-order-and-entries)
+- [Types of matrices](#types-of-matrices)
+- [Equality of matrices](#equality-of-matrices)
+- [Addition and subtraction](#addition-and-subtraction)
+- [Scalar multiplication](#scalar-multiplication)
+- [Multiplication of matrices](#multiplication-of-matrices)
+- [Transpose](#transpose)
+- [Symmetric and skew-symmetric matrices](#symmetric-and-skew-symmetric-matrices)
+- [Invertible matrices and uniqueness](#invertible-matrices-and-uniqueness)
+- [Worked examples](#worked-examples)
+- [Common traps](#common-traps)
+- [JEE-only extension](#jee-only-extension)
+
+## Matrix, order and entries
+
+A **matrix** is a rectangular arrangement of numbers in rows and columns, enclosed in brackets. In the CHSE chapter, every entry is real.
+
+If a matrix has $m$ rows and $n$ columns, its **order** is $m\times n$. The first number counts rows; the second counts columns.
+
+{/* reference-formula */}
+$
+\boxed{A=[a_{ij}]_{m\times n}}
+$
+
+Here $a_{ij}$ is the entry in the $i^{\text{th}}$ row and $j^{\text{th}}$ column. The row index comes first.
+
+For example,
+$
+A=\begin{bmatrix}2&-1&0\\4&3&5\end{bmatrix}
+$
+has order $2\times3$, $a_{12}=-1$, and $a_{23}=5$.
+
+An $m\times n$ matrix has $mn$ entries. Its order is not the number of entries in one row or column.
+
+## Types of matrices
+
+| Type | Definition | Example |
+|---|---|---|
+| Row matrix | Exactly one row | $\begin{bmatrix}2&0&-3\end{bmatrix}$ |
+| Column matrix | Exactly one column | $\begin{bmatrix}2\\0\\-3\end{bmatrix}$ |
+| Rectangular matrix | Number of rows differs from columns | $\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}$ |
+| Square matrix | Same number of rows and columns | $\begin{bmatrix}1&2\\3&4\end{bmatrix}$ |
+| Zero / null matrix | Every entry is zero | $O_{2\times3}=\begin{bmatrix}0&0&0\\0&0&0\end{bmatrix}$ |
+| Diagonal matrix | Square; every off-diagonal entry is zero | $\begin{bmatrix}2&0&0\\0&-1&0\\0&0&4\end{bmatrix}$ |
+| Scalar matrix | Diagonal matrix with equal diagonal entries | $3I_2=\begin{bmatrix}3&0\\0&3\end{bmatrix}$ |
+| Identity / unit matrix | Diagonal entries are 1; all other entries are 0 | $I_3=\begin{bmatrix}1&0&0\\0&1&0\\0&0&1\end{bmatrix}$ |
+
+A diagonal matrix is always square. Every scalar matrix is diagonal, but a diagonal matrix need not be scalar. The identity matrix is the scalar matrix with diagonal entry 1.
+
+**Notation:** $O_{m\times n}$ makes the order of a zero matrix explicit. $I_n$ denotes the identity matrix of order $n\times n$.
+
+## Equality of matrices
+
+Two matrices $A=[a_{ij}]$ and $B=[b_{ij}]$ are equal precisely when they have the same order and every corresponding pair of entries is equal.
+
+{/* reference-formula */}
+$
+\boxed{A=B\iff\text{same order and }a_{ij}=b_{ij}\text{ for every }i,j}
+$
+
+**Example.** If
+$
+\begin{aligned}
+\begin{bmatrix}x+1&2y\\3&z-2\end{bmatrix}
+&=\begin{bmatrix}4&-6\\3&5\end{bmatrix},
+\end{aligned}
+$
+then $x+1=4$, $2y=-6$, and $z-2=5$. Hence $x=3$, $y=-3$, and $z=7$.
+
+Do not compare entries until the orders are known to be the same.
+
+## Addition and subtraction
+
+Addition and subtraction are defined **only for matrices of the same order**. Operate entry by entry:
+
+{/* reference-formula */}
+$
+\boxed{(A\pm B)_{ij}=a_{ij}\pm b_{ij}}
+$
+
+For example,
+$
+A=\begin{bmatrix}1&-2\\3&4\end{bmatrix},\qquad
+B=\begin{bmatrix}5&1\\-1&2\end{bmatrix}
+$
+gives
+$
+A+B=\begin{bmatrix}6&-1\\2&6\end{bmatrix},\qquad
+A-B=\begin{bmatrix}-4&-3\\4&2\end{bmatrix}.
+$
+
+For matrices of one fixed order, addition is commutative and associative. The zero matrix is the additive identity, and $-A=[-a_{ij}]$ is the additive inverse:
+
+{/* reference-formula */}
+$
+\boxed{A+B=B+A,\quad (A+B)+C=A+(B+C),\quad A+O=A,\quad A+(-A)=O}
+$
+
+Subtraction is not commutative in general.
+
+## Scalar multiplication
+
+For a real scalar $k$, multiply every entry by $k$:
+
+{/* reference-formula */}
+$
+\boxed{kA=[ka_{ij}]}
+$
+
+For example,
+$
+\begin{aligned}
+-2\begin{bmatrix}1&-3\\0&4\end{bmatrix}
+&=\begin{bmatrix}-2&6\\0&-8\end{bmatrix}.
+\end{aligned}
+$
+
+The distributive and associative laws are:
+
+{/* reference-formula */}
+$
+\boxed{k(A+B)=kA+kB,\quad (k+\ell)A=kA+\ell A,\quad k(\ell A)=(k\ell)A}
+$
+
+Also $1A=A$ and $0A=O$.
+
+## Multiplication of matrices
+
+Matrix multiplication is based on **row-by-column products**. It is defined only when the number of columns of the first matrix equals the number of rows of the second.
+
+If $A$ is $m\times n$ and $B$ is $n\times p$, then $AB$ exists and has order $m\times p$.
+
+<ThemeSvg svg={matrixDimensionsSvg} label="Matrix multiplication dimensions: an m by n matrix times an n by p matrix gives an m by p product; the inner dimensions must match." />
+
+For $C=AB$:
+
+{/* reference-formula */}
+$
+\boxed{c_{ij}=\sum_{k=1}^{n}a_{ik}b_{kj}}
+$
+
+Take row $i$ of $A$, column $j$ of $B$, multiply corresponding entries, and add the products.
+
+### Worked multiplication
+
+Let
+$
+A=\begin{bmatrix}1&2&3\\0&1&2\end{bmatrix},\qquad
+B=\begin{bmatrix}1&0\\2&1\\3&2\end{bmatrix}.
+$
+The orders are $2\times3$ and $3\times2$. The inner dimensions match, so $AB$ exists and has order $2\times2$.
+
+$
+\begin{aligned}
+AB&=\begin{bmatrix}
+1(1)+2(2)+3(3)&1(0)+2(1)+3(2)\\
+0(1)+1(2)+2(3)&0(0)+1(1)+2(2)
+\end{bmatrix}\\
+&=\begin{bmatrix}14&8\\8&5\end{bmatrix}.
+\end{aligned}
+$
+
+### Properties of multiplication
+
+For compatible matrices, multiplication is associative and distributive:
+
+{/* reference-formula */}
+$
+\boxed{A(BC)=(AB)C,\quad A(B+C)=AB+AC,\quad (A+B)C=AC+BC}
+$
+
+The identity and zero properties are:
+
+{/* reference-formula */}
+$
+\boxed{AI_n=A,\quad I_mA=A,\quad AO=O,\quad OA=O}
+$
+
+Choose dimensions so that each product exists.
+
+Matrix multiplication is **not commutative in general**. Even when both $AB$ and $BA$ exist, their values and even their orders may differ.
+
+**Example.** Let
+$
+A=\begin{bmatrix}1&-1\\0&2\end{bmatrix},\qquad
+B=\begin{bmatrix}0&3\\4&-2\end{bmatrix}.
+$
+Then
+$
+AB=\begin{bmatrix}-4&5\\8&-4\end{bmatrix},\qquad
+BA=\begin{bmatrix}0&6\\4&-8\end{bmatrix}.
+$
+Therefore $AB\ne BA$.
+
+### A zero product does not force a zero factor
+
+For ordinary real numbers, a product is zero only if at least one factor is zero. **Do not transfer that cancellation rule to matrices.** Non-zero matrices of order $2\times2$ can have a zero product:
+
+$
+A=\begin{bmatrix}1&-1\\0&0\end{bmatrix},\qquad
+B=\begin{bmatrix}1&0\\1&0\end{bmatrix}.
+$
+Both $A\ne O$ and $B\ne O$, but
+$
+AB=\begin{bmatrix}1-1&0\\0&0\end{bmatrix}=O_2.
+$
+
+This order-2 example is within the CHSE syllabus.
+
+Similarly, $AB=AC$ does **not** imply $B=C$ unless additional conditions are known. Cancellation is not automatic for matrices.
+
+## Transpose
+
+The **transpose** of $A$, written $A^T$, is obtained by interchanging rows and columns. The entry in row $i$, column $j$ of $A$ becomes the entry in row $j$, column $i$ of $A^T$.
+
+If $A$ has order $m\times n$, then $A^T$ has order $n\times m$.
+
+{/* reference-formula */}
+$
+\boxed{(A^T)_{ij}=a_{ji}}
+$
+
+For example,
+$
+A=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}
+\quad\Longrightarrow\quad
+A^T=\begin{bmatrix}1&4\\2&5\\3&6\end{bmatrix}.
+$
+
+Useful properties:
+
+{/* reference-formula */}
+$
+\boxed{(A^T)^T=A,\quad (A+B)^T=A^T+B^T,\quad (kA)^T=kA^T}
+$
+
+For a defined product:
+
+{/* reference-formula */}
+$
+\boxed{(AB)^T=B^TA^T}
+$
+
+The order of factors reverses under transpose.
+
+## Symmetric and skew-symmetric matrices
+
+These definitions apply to **square matrices**.
+
+### Symmetric matrix
+
+A square matrix $A$ is symmetric when:
+
+{/* reference-formula */}
+$
+\boxed{A^T=A}
+$
+
+The entries mirror each other across the main diagonal: $a_{ij}=a_{ji}$. Diagonal entries can be any real numbers.
+
+Example:
+$
+\begin{bmatrix}2&-1&4\\-1&3&0\\4&0&5\end{bmatrix}
+$
+is symmetric.
+
+### Skew-symmetric matrix
+
+A square matrix $A$ is skew-symmetric when:
+
+{/* reference-formula */}
+$
+\boxed{A^T=-A}
+$
+
+Thus $a_{ij}=-a_{ji}$. Each diagonal entry satisfies $a_{ii}=-a_{ii}$, so over the real numbers every diagonal entry is zero.
+
+Example:
+$
+\begin{bmatrix}0&3&-2\\-3&0&4\\2&-4&0\end{bmatrix}
+$
+is skew-symmetric.
+
+**Fast test:** check the diagonal first. A real skew-symmetric matrix must have a zero diagonal; then check that entries on opposite sides of the diagonal are negatives of each other.
+
+A matrix that is both symmetric and skew-symmetric must be the zero matrix, because $A=A^T=-A$ implies $2A=O$.
+
+## Invertible matrices and uniqueness
+
+A square matrix $A$ of order $n$ is **invertible** if there is a matrix $B$ of the same order such that
+$
+AB=BA=I_n.
+$
+Such a matrix $B$ is the inverse of $A$, written $A^{-1}$.
+
+{/* reference-formula */}
+$
+\boxed{AA^{-1}=A^{-1}A=I_n}
+$
+
+### Why the inverse is unique
+
+Suppose $B$ and $C$ are both inverses of $A$. Then
+$
+AB=BA=I_n,\qquad AC=CA=I_n.
+$
+Using associativity,
+$
+\begin{aligned}
+B&=BI_n\\
+&=B(AC)\\
+&=(BA)C\\
+&=I_nC\\
+&=C.
+\end{aligned}
+$
+Hence $B=C$. Therefore, **if an inverse exists, it is unique**. This proof uses only the identity and associativity properties of matrix multiplication; it does not assume a determinant formula.
+
+<Callout tone="tip" title="Keep the two chapters separate">
+  In the CHSE sequence, Matrices introduces invertibility and uniqueness. Determinants is the separate chapter that develops minors, cofactors, adjoint and determinant-based inverse calculations. Do not silently import that method into this core section.
+</Callout>
+
+## Worked examples
+
+### Example 1 — identify order and entries
+
+For
+$
+A=\begin{bmatrix}3&0&-2\\5&1&4\\-1&2&7\end{bmatrix},
+$
+there are three rows and three columns, so $A$ is of order $3\times3$. It is square, and $a_{31}=-1$, $a_{23}=4$.
+
+### Example 2 — determine a matrix from equality
+
+If
+$
+\begin{aligned}
+\begin{bmatrix}2x&y-1\\3z&4\end{bmatrix}
+&=\begin{bmatrix}6&2\\-9&4\end{bmatrix},
+\end{aligned}
+$
+then $2x=6$, $y-1=2$, and $3z=-9$. Therefore $x=3$, $y=3$, and $z=-3$.
+
+### Example 3 — find a scalar multiple and a sum
+
+Let
+$
+A=\begin{bmatrix}1&-2\\3&0\end{bmatrix},\qquad
+B=\begin{bmatrix}2&1\\-1&4\end{bmatrix}.
+$
+Then
+$
+\begin{aligned}
+2A-B=
+\begin{bmatrix}2&-4\\6&0\end{bmatrix}
+-\begin{bmatrix}2&1\\-1&4\end{bmatrix}
+&=\begin{bmatrix}0&-5\\7&-4\end{bmatrix}.
+\end{aligned}
+$
+
+### Example 4 — test symmetry
+
+Let
+$
+A=\begin{bmatrix}2&3&-1\\1&0&4\\5&-2&6\end{bmatrix}.
+$
+Then
+$
+A^T=\begin{bmatrix}2&1&5\\3&0&-2\\-1&4&6\end{bmatrix}.
+$
+Since $A^T\ne A$ and $A^T\ne-A$, the matrix is neither symmetric nor skew-symmetric.
+
+## Common traps
+
+- The order of $AB$ is determined by the **outer** dimensions; the inner dimensions must match.
+- $AB$ may exist while $BA$ does not.
+- If both products exist, they can still have different orders or values.
+- A row matrix and a column matrix are not interchangeable; transposition changes the order.
+- Symmetric and skew-symmetric matrices must be square.
+- A real skew-symmetric matrix has zero diagonal entries.
+- Do not infer $B=C$ from $AB=AC$, or $A=O$ from $AB=O$.
+- An inverse is defined only for square matrices and is unique if it exists.
+
+## JEE-only extension
+
+<Callout tone="warning" title="Entrance extension — not CHSE M3 core">
+  JEE Main 2027 combines matrices and determinants, including matrix methods for simultaneous linear equations and the adjoint/inverse connection. The latest published JEE Advanced 2026 syllabus additionally includes elementary row/column transformations and expanded determinant/inverse work. The JEE Advanced 2027 syllabus was not yet published at the audit date. These extensions are kept separate from the CHSE notes above.
+</Callout>
+
+For any real square matrix $A$, a useful JEE Advanced identity splits it into its symmetric and skew-symmetric parts:
+
+$
+A=\frac{A+A^T}{2}+\frac{A-A^T}{2}.
+$
+
+The first summand is symmetric and the second is skew-symmetric. This representation is unique.
+
+JEE-only matrix topics include elementary row/column transformations, inverse/adjoint techniques, and matrix methods for simultaneous linear equations. Use the [JEE Main bank](/topics/maths/matrices/jee-mains/) and [JEE Advanced bank](/topics/maths/matrices/jee-advanced/) for worked entrance practice.
