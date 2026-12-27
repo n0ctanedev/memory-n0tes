@@ -175,9 +175,11 @@ Find the critical angle for light travelling from glass with $n_g=3/2$ into wate
 Since $n_g>n_w$, critical-angle refraction is possible from glass to water.
 
 $
-\sin C=\frac{n_w}{n_g}
-=\frac{4/3}{3/2}
-=\frac89
+\begin{aligned}
+\sin C&=\frac{n_w}{n_g} \\
+&=\frac{4/3}{3/2} \\
+&=\frac89
+\end{aligned}
 $
 
 $
@@ -201,8 +203,7 @@ $
 The individual powers are:
 
 $
-P_1=\frac1{0.20}=+5\,\mathrm D,\qquad
-P_2=\frac1{-1.00}=-1\,\mathrm D
+P_1=\frac1{0.20}=+5\,\mathrm D,\qquad P_2=\frac1{-1.00}=-1\,\mathrm D
 $
 
 Hence:
@@ -269,8 +270,10 @@ $
 $
 
 $
-\frac1v=-\frac1{18}+\frac1{27}
-=-\frac1{54}
+\begin{aligned}
+\frac1v&=-\frac1{18}+\frac1{27} \\
+&=-\frac1{54}
+\end{aligned}
 $
 
 $
@@ -316,8 +319,10 @@ $
 $
 
 $
-\frac1v=\frac1{15}+\frac1{12}
-=\frac{3}{20}
+\begin{aligned}
+\frac1v&=\frac1{15}+\frac1{12} \\
+&=\frac{3}{20}
+\end{aligned}
 $
 
 $
@@ -327,9 +332,11 @@ $
 Magnification:
 
 $
-m=-\frac vu
-=-\frac{20/3}{-12}
-=\frac59\approx0.556
+\begin{aligned}
+m&=-\frac vu \\
+&=-\frac{20/3}{-12} \\
+&=\frac59\approx0.556
+\end{aligned}
 $
 
 Image height:
@@ -361,9 +368,11 @@ $
 For the replacement liquid:
 
 $
-d_{\mathrm{app}}=\frac{d_{\mathrm{real}}}{\mu}
-=\frac{12.5}{1.63}
-\approx7.67\,\mathrm{cm}
+\begin{aligned}
+d_{\mathrm{app}}&=\frac{d_{\mathrm{real}}}{\mu} \\
+&=\frac{12.5}{1.63} \\
+&\approx7.67\,\mathrm{cm}
+\end{aligned}
 $
 
 The apparent position changes from $9.4\,\mathrm{cm}$ to $7.67\,\mathrm{cm}$ below the surface.
@@ -399,8 +408,10 @@ $
 $
 
 $
-\frac1v=\frac1{20}-\frac1{30}
-=\frac1{60}
+\begin{aligned}
+\frac1v&=\frac1{20}-\frac1{30} \\
+&=\frac1{60}
+\end{aligned}
 $
 
 $
@@ -432,13 +443,17 @@ $
 Use the paraxial spherical-refraction relation:
 
 $
-\frac{n_2}{v}-\frac{n_1}{u}
-=\frac{n_2-n_1}{R}
+\begin{aligned}
+&\frac{n_2}{v}-\frac{n_1}{u} \\
+&=\frac{n_2-n_1}{R}
+\end{aligned}
 $
 
 $
-\frac{1.5}{v}-\frac1{-60}
-=\frac{0.5}{20}
+\begin{aligned}
+&\frac{1.5}{v}-\frac1{-60} \\
+&=\frac{0.5}{20}
+\end{aligned}
 $
 
 $
@@ -446,8 +461,10 @@ $
 $
 
 $
-\frac{1.5}{v}=\frac1{40}-\frac1{60}
-=\frac1{120}
+\begin{aligned}
+\frac{1.5}{v}&=\frac1{40}-\frac1{60} \\
+&=\frac1{120}
+\end{aligned}
 $
 
 $
@@ -457,8 +474,10 @@ $
 The lateral magnification at a refracting spherical surface is:
 
 $
-m=\frac{n_1v}{n_2u}
-=\frac{1(180)}{1.5(-60)}=-2
+\begin{aligned}
+m&=\frac{n_1v}{n_2u} \\
+&=\frac{1(180)}{1.5(-60)}=-2
+\end{aligned}
 $
 
 $
@@ -482,9 +501,11 @@ $
 $
 
 $
-\frac1F=\frac1{30}-\frac1{20}
-=\frac{2-3}{60}
-=-\frac1{60}
+\begin{aligned}
+\frac1F&=\frac1{30}-\frac1{20} \\
+&=\frac{2-3}{60} \\
+&=-\frac1{60}
+\end{aligned}
 $
 
 $
@@ -504,8 +525,7 @@ A prism has refractive index $\mu=\sqrt3$. Its angle of minimum deviation equals
 At minimum deviation:
 
 $
-\mu=\frac{\sin\left(\frac{A+\delta_m}{2}\right)}
-{\sin(A/2)}
+\mu=\frac{\sin\left(\frac{A+\delta_m}{2}\right)} {\sin(A/2)}
 $
 
 Given $\delta_m=A$:
@@ -587,8 +607,10 @@ $
 Substitute:
 
 $
-|M_\infty|=\frac{40}{2}\times\frac{25}{4}
-=20\times6.25
+\begin{aligned}
+|M_\infty|&=\frac{40}{2}\times\frac{25}{4} \\
+&=20\times6.25
+\end{aligned}
 $
 
 $
@@ -608,8 +630,10 @@ An astronomical refracting telescope has objective focal length $100\,\mathrm{cm
 For normal adjustment:
 
 $
-M=-\frac{f_o}{f_e}
-=-\frac{100}{5}
+\begin{aligned}
+M&=-\frac{f_o}{f_e} \\
+&=-\frac{100}{5}
+\end{aligned}
 $
 
 $
@@ -723,23 +747,25 @@ $
 For directed Cartesian distances:
 
 $
-\alpha\approx-\frac h u,\qquad
-\beta\approx\frac h v,\qquad
-\gamma\approx\frac h R
+\alpha\approx-\frac h u,\qquad \beta\approx\frac h v,\qquad \gamma\approx\frac h R
 $
 
 Substitute:
 
 $
--n_1\frac h u+n_2\frac h v
-=(n_2-n_1)\frac h R
+\begin{aligned}
+&-n_1\frac h u+n_2\frac h v \\
+&=(n_2-n_1)\frac h R
+\end{aligned}
 $
 
 Cancel $h$ to obtain the standard signed-distance form:
 
 $
-\boxed{\frac{n_2}{v}-\frac{n_1}{u}
-=\frac{n_2-n_1}{R}}
+\begin{aligned}
+&\boxed{\frac{n_2}{v}-\frac{n_1}{u} \\
+&=\frac{n_2-n_1}{R}}
+\end{aligned}
 $
 
 The result is valid for paraxial refraction; $R$ is positive when the centre of curvature lies in the positive direction from the vertex.
@@ -757,32 +783,37 @@ Let the radii of the first and second surfaces be $R_1$ and $R_2$. Let an object
 For the first surface, light travels from $n_m$ into $n_l$:
 
 $
-\frac{n_l}{v_1}-\frac{n_m}{u}
-=\frac{n_l-n_m}{R_1}
-\qquad (1)
+\begin{aligned}
+&\frac{n_l}{v_1}-\frac{n_m}{u} \\
+&=\frac{n_l-n_m}{R_1} \qquad (1)
+\end{aligned}
 $
 
 For the second surface, the intermediate image lies to the right of the second surface and acts as a virtual object. Its directed object distance is $+v_1$:
 
 $
-\frac{n_m}{v}-\frac{n_l}{v_1}
-=\frac{n_m-n_l}{R_2}
-\qquad (2)
+\begin{aligned}
+&\frac{n_m}{v}-\frac{n_l}{v_1} \\
+&=\frac{n_m-n_l}{R_2} \qquad (2)
+\end{aligned}
 $
 
 Add equations (1) and (2). The intermediate-image terms cancel:
 
 $
-n_m\left(\frac1v-\frac1u\right)
-=(n_l-n_m)\left(\frac1{R_1}-\frac1{R_2}\right)
+\begin{aligned}
+&n_m\left(\frac1v-\frac1u\right) \\
+&=(n_l-n_m)\left(\frac1{R_1}-\frac1{R_2}\right)
+\end{aligned}
 $
 
 Divide by $n_m$:
 
 $
-\frac1v-\frac1u
-=\left(\frac{n_l}{n_m}-1\right)
-\left(\frac1{R_1}-\frac1{R_2}\right)
+\begin{aligned}
+&\frac1v-\frac1u \\
+&=\left(\frac{n_l}{n_m}-1\right) \left(\frac1{R_1}-\frac1{R_2}\right)
+\end{aligned}
 $
 
 The right side depends only on the lens and its surrounding medium. Define it as $1/f$:
@@ -804,22 +835,22 @@ Obtain the lens-maker's formula for a thin lens in air. State the sign of the ra
 From refraction at the first spherical surface:
 
 $
-\frac{n_l}{v_1}-\frac1u=\frac{n_l-1}{R_1}
-\qquad (1)
+\frac{n_l}{v_1}-\frac1u=\frac{n_l-1}{R_1} \qquad (1)
 $
 
 At the second surface:
 
 $
-\frac1v-\frac{n_l}{v_1}=\frac{1-n_l}{R_2}
-\qquad (2)
+\frac1v-\frac{n_l}{v_1}=\frac{1-n_l}{R_2} \qquad (2)
 $
 
 Add equations (1) and (2):
 
 $
-\frac1v-\frac1u
-=(n_l-1)\left(\frac1{R_1}-\frac1{R_2}\right)
+\begin{aligned}
+&\frac1v-\frac1u \\
+&=(n_l-1)\left(\frac1{R_1}-\frac1{R_2}\right)
+\end{aligned}
 $
 
 Compare this with the thin-lens equation:
@@ -831,8 +862,7 @@ $
 Therefore:
 
 $
-\boxed{\frac1f=(\mu-1)
-\left(\frac1{R_1}-\frac1{R_2}\right)}
+\boxed{\frac1f=(\mu-1) \left(\frac1{R_1}-\frac1{R_2}\right)}
 $
 
 For a symmetric biconvex lens with light travelling from left to right, the first centre of curvature is to the right of the first vertex and the second centre is to the left of the second vertex. Hence:
@@ -856,15 +886,13 @@ Let an object at distance $u$ form an intermediate image at distance $v_1$ due t
 For the first lens:
 
 $
-\frac1{v_1}-\frac1u=\frac1{f_1}
-\qquad (1)
+\frac1{v_1}-\frac1u=\frac1{f_1} \qquad (1)
 $
 
 Since the lenses are in contact, the intermediate image is a virtual object for the second lens, with directed object distance $+v_1$:
 
 $
-\frac1v-\frac1{v_1}=\frac1{f_2}
-\qquad (2)
+\frac1v-\frac1{v_1}=\frac1{f_2} \qquad (2)
 $
 
 Add equations (1) and (2):
@@ -906,8 +934,7 @@ Let $i$ and $e$ be the angles of incidence and emergence, and $r_1$ and $r_2$ th
 From prism geometry:
 
 $
-A=r_1+r_2
-\qquad (1)
+A=r_1+r_2 \qquad (1)
 $
 
 The total deviation is the sum of deviations at both faces:
@@ -919,8 +946,7 @@ $
 Using equation (1):
 
 $
-\delta=i+e-A
-\qquad (2)
+\delta=i+e-A \qquad (2)
 $
 
 At minimum deviation the path is symmetric:
@@ -950,9 +976,7 @@ $
 Substitute $i=(A+\delta_m)/2$ and $r_1=A/2$:
 
 $
-\boxed{\mu=
-\frac{\sin\left(\frac{A+\delta_m}{2}\right)}
-{\sin(A/2)}}
+\boxed{\mu= \frac{\sin\left(\frac{A+\delta_m}{2}\right)} {\sin(A/2)}}
 $
 
 This is the exact minimum-deviation relation for a prism in air.
@@ -984,8 +1008,10 @@ $
 Angular magnifying power:
 
 $
-M_\infty=\frac\beta\alpha
-=\frac{h/f}{h/D}
+\begin{aligned}
+M_\infty&=\frac\beta\alpha \\
+&=\frac{h/f}{h/D}
+\end{aligned}
 $
 
 $
@@ -1060,8 +1086,7 @@ $
 $
 
 $
-\boxed{|M_\infty|\approx
-\frac L{f_o}\frac D{f_e}}
+\boxed{|M_\infty|\approx \frac L{f_o}\frac D{f_e}}
 $
 
 Both lenses invert their respective image orientations only once in the optical sequence: the objective creates an inverted real intermediate image and the eyepiece magnifies it without another real-image inversion. Therefore the final image remains inverted relative to the original object. The formula is an approximation; exact placement can be found by solving the two lens equations consecutively.
@@ -1095,8 +1120,10 @@ is the angle subtended by the image at the eyepiece. The negative sign represent
 Angular magnifying power:
 
 $
-M=\frac\beta\alpha
-=\frac{-h/f_e}{h/f_o}
+\begin{aligned}
+M&=\frac\beta\alpha \\
+&=\frac{-h/f_e}{h/f_o}
+\end{aligned}
 $
 
 $
