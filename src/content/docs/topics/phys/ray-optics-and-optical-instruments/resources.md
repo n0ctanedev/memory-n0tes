@@ -69,7 +69,7 @@ The [JEE Main bank](/topics/phys/ray-optics-and-optical-instruments/jee-mains/) 
 
 The [NEET bank](/topics/phys/ray-optics-and-optical-instruments/neet/) contains **20 date/year-labelled paper records from NEET 2017–2026**, including the 21 June 2026 re-examination. The source question pages are linked individually and working is independently recalculated. These are third-party transcriptions, not a claim that all 20 have been checked against the original NTA booklets.
 
-**2026 paper handling:** NTA cancelled the NEET UG examination held on 3 May 2026 and conducted a re-examination on 21 June 2026. This bank includes the June re-examination record and excludes questions unique to the cancelled 3 May sitting. See the [NTA public notices](https://nta.ac.in/).
+**2026 paper handling:** NTA cancelled the NEET UG examination held on 3 May 2026 and conducted a re-examination on 21 June 2026. This bank includes the June re-examination record and excludes questions unique to the cancelled 3 May sitting. See the [NTA notice dated 12 May 2026 cancelling the 3 May examination](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/05/202605122066418251.pdf) and the [NTA notice dated 15 May 2026 scheduling the re-examination for 21 June 2026](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/05/20260515960654684.pdf).
 
 ## JEE Advanced question bank
 
