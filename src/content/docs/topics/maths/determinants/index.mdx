@@ -30,6 +30,8 @@ tags:
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import triangleAreaSvg from './assets/triangle-area-determinant.svg?raw';
 
 # Determinants
 
@@ -280,6 +282,8 @@ x_3&y_3&1
 $
 
 This formula is valid for any three points in the Cartesian plane.
+
+<ThemeSvg svg={triangleAreaSvg} label="Coordinate triangle showing vertices A, B and C. The determinant gives twice the signed area; the absolute value gives non-negative area, and zero identifies collinear points." />
 
 **Worked example.** Find the area of the triangle with vertices $(1,1)$, $(4,1)$ and $(2,5)$.
 
