@@ -1,0 +1,315 @@
+---
+title: "Matrices — JEE Advanced"
+description: "Exactly 20 worked JEE Advanced questions on matrix transformations, products, inverse, transpose and linear systems."
+topic: maths
+sidebar:
+  label: "JEE Advanced"
+  order: 8
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Matrices — JEE Advanced
+
+**20 questions exactly · 5 official-paper-verified PYQs + 15 original practice questions**
+
+The published JEE Advanced 2026 syllabus is the latest available reference for this bank. It explicitly includes real matrices, matrix algebra, transpose, elementary row/column transformations, diagonal/symmetric/skew-symmetric matrices, inverses and linear equations. The 2027 syllabus had not yet been published at the research date; recheck the scope when it appears.
+
+## A · Official-paper-verified PYQs
+
+<Quiz id="matrices-adv-2026-p1-q3" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2026 · Paper 1 · Q3 · Official paper and final key checked**
+
+Which one of the following matrices can be obtained by performing elementary row transformations on the $3\times3$ identity matrix?
+
+- [ ] $\begin{bmatrix}1&1&1\\1&1&1\\1&1&1\end{bmatrix}$
+- [x] $\begin{bmatrix}1&1&1\\2&3&4\\1&2&1\end{bmatrix}$
+- [ ] $\begin{bmatrix}1&1&1\\2&3&4\\2&5&8\end{bmatrix}$
+- [ ] $\begin{bmatrix}1&1&1\\-1&1&2\\0&2&3\end{bmatrix}$
+
+**Explanation:** Every elementary row transformation is invertible, so a matrix obtained from $I_3$ by such transformations must be invertible. The determinants of options A, C and D are zero. Option B has determinant $-2$, which is non-zero. Therefore B is the only possible matrix. The selected option agrees with the official final key.
+</Quiz>
+
+<Quiz id="matrices-adv-2026-p1-q8" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2026 · Paper 1 · Q8 · Official paper and final key checked**
+
+Let
+$$M=\begin{bmatrix}2&-1\\1&0\end{bmatrix},\quad
+M^{26}=\begin{bmatrix}p&q\\r&s\end{bmatrix},\quad
+\sum_{k=1}^{26}M^k=\begin{bmatrix}a&b\\c&d\end{bmatrix}.$$
+Select all correct statements.
+
+- [x] There exists an invertible real matrix $N$ such that $MN=N\begin{bmatrix}1&1\\0&1\end{bmatrix}$.
+- [ ] $a=378$.
+- [x] For every pair of integers $m,n$, there is a unique pair of integers $x,y$ satisfying $px+qy=m$ and $rx+sy=n$.
+- [x] For every positive real $t$, the system $(a+t)x+by=1$, $cx+(d+t)y=-1$ has a unique solution.
+
+**Explanation:** Write $M=I+K$, where
+$$K=\begin{bmatrix}1&-1\\1&-1\end{bmatrix},\qquad K^2=O.$$
+Thus $M^k=I+kK$, so
+$$M^{26}=\begin{bmatrix}27&-26\\26&-25\end{bmatrix},\qquad
+\sum_{k=1}^{26}M^k=\begin{bmatrix}377&-351\\351&-325\end{bmatrix}.$$
+Therefore $a=377$, not 378, so B is false. The characteristic polynomial of $M$ is $(\lambda-1)^2$, and $M$ is a non-identity Jordan block, hence similar to $\begin{bmatrix}1&1\\0&1\end{bmatrix}$; A is true. Also $\det(M^{26})=1$, so its inverse has integer entries and the integer solution in C is unique. Finally, the determinant of the coefficient matrix in D is
+$$(377+t)(t-325)+351^2=(t+26)^2>0,$$
+for $t>0$. D is true. The correct set is A, C and D.
+</Quiz>
+
+<Quiz id="matrices-adv-2025-p1-q4" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2025 · Paper 1 · Q4 · Official paper and final key checked**
+
+Let
+$$P=\begin{bmatrix}2&0&0\\0&2&0\\0&0&3\end{bmatrix}.$$
+The matrix $Q$ is a $3\times3$ invertible matrix with integer entries satisfying $Q^{-1}=Q^T$ and $PQ=QP$. How many such matrices $Q$ are possible?
+
+- [ ] 8
+- [ ] 24
+- [x] 16
+- [ ] 32
+
+**Explanation:** Since $Q^{-1}=Q^T$, the integer matrix $Q$ is orthogonal. Its columns are integer unit vectors and hence each column has exactly one non-zero entry, equal to $1$ or $-1$; thus $Q$ is a signed permutation matrix. The commutation relation with $P=\operatorname{diag}(2,2,3)$ forces the third coordinate axis (the eigenspace for eigenvalue 3) to remain separate from the first two coordinates. In the first two coordinates there are $2^2\cdot2!=8$ signed permutations; the third coordinate contributes an independent sign, giving $8\cdot2=16$. The official final key marks option C.
+</Quiz>
+
+<Quiz id="matrices-adv-2023-p2-q5" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2023 · Paper 2 · Q5 · Official paper checked; answer independently verified**
+
+Let $M=(a_{ij})$ be a $3\times3$ matrix, where $i,j\in\{1,2,3\}$ and
+$$a_{ij}=\begin{cases}1,&\text{if }j+1\text{ is divisible by }i,\\0,&\text{otherwise.}\end{cases}$$
+Select all correct statements.
+
+- [ ] $M$ is invertible.
+- [x] $-1$ is an eigenvalue of $M$.
+- [x] The equation $MX=0$ has a non-zero solution.
+- [ ] $M-2I_3$ is invertible.
+
+**Explanation:** The matrix is
+$$M=\begin{bmatrix}1&1&1\\1&0&1\\0&1&0\end{bmatrix}.$$
+Its characteristic polynomial is
+$$\det(\lambda I-M)=\lambda(\lambda-2)(\lambda+1).$$
+Hence $-1$ and $2$ are eigenvalues and $0$ is also an eigenvalue. Therefore $M$ is singular, so A is false and its null space contains a non-zero vector, making C true. Since $-1$ is an eigenvalue, B is true. Since $2$ is an eigenvalue, $M-2I_3$ is singular, so D is false. The correct set is B and C.
+</Quiz>
+
+<Quiz id="matrices-adv-2021-p1-q11" autoNumber={true} autoSubmit={true}>
+**Verified PYQ · JEE Advanced 2021 · Paper 1 · Q11 · Official paper checked; answer independently verified**
+
+Let
+$$E=\begin{bmatrix}1&2&3\\2&3&4\\8&13&18\end{bmatrix},\quad
+P=\begin{bmatrix}1&0&0\\0&0&1\\0&1&0\end{bmatrix},\quad
+F=\begin{bmatrix}1&3&2\\8&18&13\\2&4&3\end{bmatrix}.$$
+Let $Q$ be any nonsingular $3\times3$ matrix. Select all correct statements.
+
+- [x] $F=PEP$ and $P^2=I_3$.
+- [x] $|EQ+PFQ^{-1}|=|EQ|+|PFQ^{-1}|$.
+- [ ] $|(EF)^3|>|EF|^2$.
+- [x] The sum of diagonal entries of $P^{-1}EP+F$ equals that of $E+P^{-1}FP$.
+
+**Explanation:** $P$ swaps coordinates 2 and 3, so $P^2=I_3$ and direct multiplication gives $PEP=F$; A is true. The third row of $E$ is $2$ times row 1 plus $3$ times row 2, so $\det E=0$. Because $F=PEP$, $\det F=0$ as well. Therefore $\det(EQ)=0$, $\det(PFQ^{-1})=0$, and their sum has determinant zero because $EQ+PFQ^{-1}=E(Q+PQ^{-1})$; B is true. Since $\det(EF)=0$, both $|(EF)^3|$ and $|EF|^2$ are zero, so the strict inequality in C is false. Finally, $P^{-1}EP=F$ and $P^{-1}FP=E$, so both matrices in D have trace $2\operatorname{tr}(E)=2\operatorname{tr}(F)$; D is true. The correct set is A, B and D.
+</Quiz>
+
+## B · Original practice — not a PYQ
+
+<Quiz id="matrices-adv-06" autoNumber={true} autoSubmit={true}>
+**Original practice — symmetric/skew-symmetric decomposition**
+
+For
+$$A=\begin{bmatrix}2&5\\-1&4\end{bmatrix},$$
+its unique decomposition $A=S+K$, where $S$ is symmetric and $K$ is skew-symmetric, is:
+
+- [x] $S=\begin{bmatrix}2&2\\2&4\end{bmatrix},\ K=\begin{bmatrix}0&3\\-3&0\end{bmatrix}$
+- [ ] $S=\begin{bmatrix}2&5\\5&4\end{bmatrix},\ K=O$
+- [ ] $S=O,\ K=A$
+- [ ] $S=\begin{bmatrix}2&3\\3&4\end{bmatrix},\ K=\begin{bmatrix}0&2\\-2&0\end{bmatrix}$
+
+**Explanation:** $S=(A+A^T)/2$ and $K=(A-A^T)/2$. Here $A^T=\begin{bmatrix}2&-1\\5&4\end{bmatrix}$, giving the first pair. Their sum is exactly $A$.
+</Quiz>
+
+<Quiz id="matrices-adv-07" autoNumber={true} autoSubmit={true}>
+**Original practice — product of symmetric matrices**
+
+Let $A$ and $B$ be real symmetric matrices of the same order. Which condition is equivalent to $AB$ being symmetric?
+
+- [ ] $A+B=O$
+- [x] $AB=BA$
+- [ ] $A^2=B^2$
+- [ ] $A$ and $B$ are both invertible
+
+**Explanation:** $(AB)^T=B^TA^T=BA$. Thus $(AB)^T=AB$ if and only if $BA=AB$.
+</Quiz>
+
+<Quiz id="matrices-adv-08" autoNumber={true} autoSubmit={true}>
+**Original practice — product of skew-symmetric and symmetric matrices**
+
+Let $A$ be symmetric and $B$ be skew-symmetric. Which is always skew-symmetric?
+
+- [ ] $AB-BA$
+- [x] $AB+BA$
+- [ ] $A+B$
+- [ ] $A^2+B^2$
+
+**Explanation:** $(AB+BA)^T=B^TA^T+A^TB^T=(-B)A+A(-B)=-(BA+AB)=-(AB+BA)$. Therefore it is skew-symmetric.
+</Quiz>
+
+<Quiz id="matrices-adv-09" autoNumber={true} autoSubmit={true}>
+**Original practice — nilpotent perturbation**
+
+Let $N=\begin{bmatrix}0&1&1\\0&0&0\\0&0&0\end{bmatrix}$. Which expression equals $(I_3+N)^n$ for every positive integer $n$?
+
+- [ ] $I_3+nN+n^2N^2$
+- [x] $I_3+nN$
+- [ ] $nI_3+N$
+- [ ] $I_3+N^n$
+
+**Explanation:** Direct multiplication gives $N^2=O$. The binomial expansion therefore has no terms beyond the linear term: $(I+N)^n=I+nN$.
+</Quiz>
+
+<Quiz id="matrices-adv-10" autoNumber={true} autoSubmit={true}>
+**Original practice — elementary row transformations**
+
+Which elementary row operation leaves the determinant unchanged?
+
+- [ ] Interchanging two rows.
+- [ ] Multiplying one row by a non-zero scalar.
+- [ ] Replacing a row by three times that row.
+- [x] Adding a multiple of one row to another row.
+
+**Explanation:** Replacing $R_i$ by $R_i+kR_j$ leaves the determinant unchanged. Interchanging rows changes its sign, while multiplying a row by a scalar multiplies the determinant by that scalar.
+</Quiz>
+
+<Quiz id="matrices-adv-11" autoNumber={true} autoSubmit={true}>
+**Original practice — solve a matrix equation**
+
+Find the unique matrix $X$ satisfying
+$$\begin{bmatrix}1&1\\0&1\end{bmatrix}X
+=\begin{bmatrix}3&1\\2&4\end{bmatrix}.$$
+
+- [x] $X=\begin{bmatrix}1&-3\\2&4\end{bmatrix}$
+- [ ] $X=\begin{bmatrix}3&1\\2&4\end{bmatrix}$
+- [ ] $X=\begin{bmatrix}1&3\\2&4\end{bmatrix}$
+- [ ] $X=\begin{bmatrix}3&-3\\2&4\end{bmatrix}$
+
+**Explanation:** The inverse of the coefficient matrix is $\begin{bmatrix}1&-1\\0&1\end{bmatrix}$. Left-multiplying the right-hand side gives $X=\begin{bmatrix}1&-3\\2&4\end{bmatrix}$.
+</Quiz>
+
+<Quiz id="matrices-adv-12" autoNumber={true} autoSubmit={true}>
+**Original practice — inverse from elementary operations**
+
+For
+$$A=\begin{bmatrix}1&2\\3&5\end{bmatrix},$$
+which is the inverse of $A$?
+
+- [x] $\begin{bmatrix}-5&2\\3&-1\end{bmatrix}$
+- [ ] $\begin{bmatrix}5&-2\\-3&1\end{bmatrix}$
+- [ ] $\begin{bmatrix}-1&2\\3&-5\end{bmatrix}$
+- [ ] $\begin{bmatrix}1&-2\\-3&5\end{bmatrix}$
+
+**Explanation:** $\det A=5-6=-1$. The inverse is $(-1)^{-1}\begin{bmatrix}5&-2\\-3&1\end{bmatrix}=\begin{bmatrix}-5&2\\3&-1\end{bmatrix}$.
+</Quiz>
+
+<Quiz id="matrices-adv-13" autoNumber={true} autoSubmit={true}>
+**Original practice — transpose and inverse**
+
+If $A$ is invertible, which identity is always valid?
+
+- [ ] $(A^{-1})^T=A$
+- [x] $(A^{-1})^T=(A^T)^{-1}$
+- [ ] $(A^T)^{-1}=A^T$
+- [ ] $(A^{-1})^T=-A^{-1}$
+
+**Explanation:** Transpose both sides of $AA^{-1}=A^{-1}A=I$. Since $(AB)^T=B^TA^T$, the matrix $(A^{-1})^T$ is the two-sided inverse of $A^T$.
+</Quiz>
+
+<Quiz id="matrices-adv-14" autoNumber={true} autoSubmit={true}>
+**Original practice — commute with a diagonal matrix**
+
+Let $D=\operatorname{diag}(1,2,3)$ and let $X=(x_{ij})$ be a real $3\times3$ matrix. If $DX=XD$, then which must be true?
+
+- [x] $X$ is diagonal.
+- [ ] $X$ is symmetric.
+- [ ] $X$ is skew-symmetric.
+- [ ] $X$ is the identity matrix.
+
+**Explanation:** The $(i,j)$ entry of $DX=XD$ gives $(d_i-d_j)x_{ij}=0$. Since the three diagonal entries of $D$ are distinct, $x_{ij}=0$ whenever $i\ne j$. Thus $X$ is diagonal; its diagonal entries are unrestricted.
+</Quiz>
+
+<Quiz id="matrices-adv-15" autoNumber={true} autoSubmit={true}>
+**Original practice — inverse of a block diagonal matrix**
+
+Suppose $A$ and $B$ are invertible square matrices. The inverse of
+$$M=\begin{bmatrix}A&O\\O&B\end{bmatrix}$$
+is:
+
+- [x] $\begin{bmatrix}A^{-1}&O\\O&B^{-1}\end{bmatrix}$
+- [ ] $\begin{bmatrix}B^{-1}&O\\O&A^{-1}\end{bmatrix}$
+- [ ] $\begin{bmatrix}A&O\\O&B\end{bmatrix}$
+- [ ] $\begin{bmatrix}A^{-1}&O\\B^{-1}&O\end{bmatrix}$
+
+**Explanation:** Multiplying the proposed block diagonal matrix by $M$ in either order gives $\begin{bmatrix}I&O\\O&I\end{bmatrix}$, so it is the inverse.
+</Quiz>
+
+<Quiz id="matrices-adv-16" autoNumber={true} autoSubmit={true}>
+**Original practice — involutory matrix**
+
+Which matrix is a non-identity involutory matrix (that is, $A^2=I$)?
+
+- [ ] $\begin{bmatrix}1&1\\0&1\end{bmatrix}$
+- [x] $\begin{bmatrix}1&0\\0&-1\end{bmatrix}$
+- [ ] $\begin{bmatrix}0&1\\0&0\end{bmatrix}$
+- [ ] $\begin{bmatrix}2&0\\0&1\end{bmatrix}$
+
+**Explanation:** Squaring $\operatorname{diag}(1,-1)$ gives $\operatorname{diag}(1,1)=I_2$, while the matrix is not itself the identity.
+</Quiz>
+
+<Quiz id="matrices-adv-17" autoNumber={true} autoSubmit={true}>
+**Original practice — symmetric Gram-type product**
+
+For any real matrix $A$ (not necessarily square), which matrix is always symmetric?
+
+- [ ] $AA^T$ is skew-symmetric.
+- [x] $A^TA$ is symmetric.
+- [ ] $A^TA=I$ for every $A$.
+- [ ] $A^T=-A$ for every $A$.
+
+**Explanation:** $(A^TA)^T=A^T(A^T)^T=A^TA$. Its order is the number of columns of $A$, so it is square and symmetric for every real $A$.
+</Quiz>
+
+<Quiz id="matrices-adv-18" autoNumber={true} autoSubmit={true}>
+**Original practice — uniqueness of inverse**
+
+Suppose $B$ and $C$ are both two-sided inverses of $A$. Which equality chain proves their equality?
+
+- [ ] $B=BA=A$
+- [x] $B=B(AC)=(BA)C=C$
+- [ ] $B=AB=AC=C$
+- [ ] $B=C$ only if $A$ is symmetric
+
+**Explanation:** Since $AC=I$ and $BA=I$, associativity gives $B=B(AC)=(BA)C=C$. Thus an inverse, when it exists, is unique.
+</Quiz>
+
+<Quiz id="matrices-adv-19" autoNumber={true} autoSubmit={true}>
+**Original practice — solve a simultaneous system using a matrix inverse**
+
+The system
+$$2x+y=5,\qquad x+y=3$$
+has solution:
+
+- [ ] $(x,y)=(1,3)$
+- [x] $(x,y)=(2,1)$
+- [ ] $(x,y)=(3,-1)$
+- [ ] $(x,y)=(1,2)$
+
+**Explanation:** In matrix form $\begin{bmatrix}2&1\\1&1\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}5\\3\end{bmatrix}$. The coefficient matrix has determinant 1 and inverse $\begin{bmatrix}1&-1\\-1&2\end{bmatrix}$. Multiplication gives $(x,y)=(2,1)$.
+</Quiz>
+
+<Quiz id="matrices-adv-20" autoNumber={true} autoSubmit={true}>
+**Original practice — scalar multiple of the identity**
+
+Let $A$ be a real $3\times3$ matrix and suppose $AX=XA$ for every real $3\times3$ matrix $X$. Which conclusion is necessary?
+
+- [ ] $A$ is diagonal.
+- [ ] $A$ is symmetric.
+- [x] $A=\lambda I_3$ for some real scalar $\lambda$.
+- [ ] $A=O$.
+
+**Explanation:** Commuting with every diagonal matrix first forces $A$ to be diagonal. Commuting with each elementary matrix $E_{ij}$ then forces all diagonal entries of $A$ to be equal. Hence $A=\lambda I_3$.
+</Quiz>
+
+<QuizResults />
