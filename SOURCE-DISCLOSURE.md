@@ -96,6 +96,8 @@ These archives are used to discover question identities, locate paper scans and 
 - **Gyan2U:** third-party JEE Main chapter archive, used as a question locator: https://gyan2u.com/answer-keys/jee-main/chapters/chemistry/aldehydes-ketones-and-carboxylic-acids.
 - **NEET Master Academy:** third-party NEET question transcription archive; the reported NTA-final-key status does not make the question wording an official NTA paper: https://www.neetmaster.academy/neet-previous-year-papers.
 - **Next Toppers - 12th Science — Tapur Ma'am, C8 complete chapter one-shot:** public Hindi lesson: https://www.youtube.com/watch?v=tfM6-iEd6Ac.
+- **C8 Rapid Revision 1:** maintainer-supplied YouTube URL embedded in the chapter overview; title/channel metadata not independently verified: https://youtu.be/r8e5NTkQaw0?si=1rrfc4pxuKapf0fF.
+- **C8 Rapid Revision 2:** maintainer-supplied YouTube URL embedded in the chapter overview; title/channel metadata not independently verified: https://youtu.be/ivf9km8xnAY?si=n0EPCID0qZCDG3ct.
 
 ## Educators and revision-video references
 
