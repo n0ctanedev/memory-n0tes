@@ -47,10 +47,19 @@ jobs:
               sheet.save(root / f'contact-{batch_start//20+1:02d}.jpg', quality=88)
           print(f'Created {len(pages)} page thumbnails in {(len(pages)+19)//20} contact sheets.')
           PY
+      - name: Download and render official Odisha CHSE Mathematics workbook
+        run: |
+          mkdir -p /tmp/chse-workbook
+          curl --fail --location --retry 4 --retry-all-errors 'https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf' --output /tmp/chse-workbook/workbook.pdf
+          file /tmp/chse-workbook/workbook.pdf
+          pdfinfo /tmp/chse-workbook/workbook.pdf | tee /tmp/chse-workbook/pdfinfo.txt
+          sha256sum /tmp/chse-workbook/workbook.pdf | tee /tmp/chse-workbook/sha256.txt
+          pdftotext -layout -enc UTF-8 /tmp/chse-workbook/workbook.pdf /tmp/chse-workbook/workbook.txt
+          pdftoppm -f 75 -l 105 -jpeg -jpegopt quality=84 -r 150 /tmp/chse-workbook/workbook.pdf /tmp/chse-workbook/ch5
       - name: Upload inspection artifact
         uses: actions/upload-artifact@v4
         with:
           name: elements-part-1-inspection
-          path: /tmp/elements-part-1/
+          path: /tmp/elements-part-1/\n          /tmp/chse-workbook/
           if-no-files-found: error
           retention-days: 1
