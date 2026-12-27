@@ -16,14 +16,12 @@ These proofs support the chapter's standard results. Every sign and row/column o
 Start with
 
 $
-\begin{aligned}
 D=
 \begin{vmatrix}
 a&b&c\\
 d&e&f\\
 g&h&i
 \end{vmatrix}.
-\end{aligned}
 $
 
 Using the permutation definition of the determinant,
@@ -69,7 +67,6 @@ $
 For an order-three determinant this produces
 
 $
-\begin{aligned}
 \boxed{
 \begin{bmatrix}
 +&-&+\\
@@ -77,7 +74,6 @@ $
 +&-&+
 \end{bmatrix}
 }.
-\end{aligned}
 $
 
 ## 3. Derivation of the adjugate identity
@@ -93,7 +89,7 @@ Consider the $(i,j)$ entry of $A\operatorname{adj}(A)$:
 $
 \begin{aligned}
 (A\operatorname{adj}A)_{ij}
-&=\sum_{k=1}^{n}a_{ik}C_{jk}.
+&=
 \end{aligned}
 $
 
@@ -173,7 +169,6 @@ $
 The magnitude of their two-dimensional determinant is the area of the parallelogram they span:
 
 $
-\begin{aligned}
 P=
 \left|
 \begin{vmatrix}
@@ -181,7 +176,6 @@ x_2-x_1&y_2-y_1\\
 x_3-x_1&y_3-y_1
 \end{vmatrix}
 \right|.
-\end{aligned}
 $
 
 A triangle formed by the same two side vectors is half of that parallelogram, so
@@ -216,7 +210,6 @@ $
 Therefore
 
 $
-\begin{aligned}
 \boxed{
 \Delta ABC=
 \frac12\left|
@@ -227,7 +220,6 @@ x_3&y_3&1
 \end{vmatrix}
 \right|
 }.
-\end{aligned}
 $
 
 The area is zero exactly when the two side vectors are parallel, which is equivalent to the three points being collinear.
