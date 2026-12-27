@@ -49,12 +49,14 @@ Anything that does not support one or more Class XII chapters should be omitted.
 
 C6–C10 remain separate Class XII chapters and must follow the ordinary repository standards.
 
-### Current chapter queue — 26 December 2026
+### Current chapter queue — 27 December 2026
 
 - **C6 — Haloalkanes and Haloarenes:** merged into `main` through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74).
 - **C7 — Alcohols, Phenols and Ethers:** merged into `main` through [PR #91](https://github.com/n0ctanedev/memory-n0tes/pull/91).
-- **Next chapter: C8 — Aldehydes, Ketones and Carboxylic Acids.** Its focused work is on `chapter/chem-aldehydes-ketones-carboxylic-acids`; open a PR against `main` and leave it unmerged for maintainer review.
-- Do not create an announcement or PWA push for C6, C7 or C8 unless the maintainer requests that specific notification.
+- **C8 — Aldehydes, Ketones and Carboxylic Acids:** merged into `main` through [PR #93](https://github.com/n0ctanedev/memory-n0tes/pull/93); its C7/C8 revision-video placement correction is merged through [PR #98](https://github.com/n0ctanedev/memory-n0tes/pull/98).
+- **C9 — Amines:** active on `chapter/chem-amines`; open the focused PR against `main` and leave it unmerged for maintainer review.
+- **Next chapter after C9: C10 — Biomolecules.**
+- Do not create a chapter announcement or PWA push for C9 unless the maintainer requests that specific notification.
 
 
 - C6–C9: CHSE-centred notes; distinct JEE Main, NEET and JEE Advanced session mapping; complete applicable Board/General MCQ/entrance banks; useful Rule Sheet where appropriate.

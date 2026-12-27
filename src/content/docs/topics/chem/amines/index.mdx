@@ -1,0 +1,285 @@
+---
+title: "Amines"
+description: "Class XII amine nomenclature, classification, preparation, properties, identification tests and diazonium-salt chemistry."
+topic: chem
+tags:
+  - "Amines"
+  - "Primary amines"
+  - "Secondary amines"
+  - "Tertiary amines"
+  - "Amine nomenclature"
+  - "Basicity of amines"
+  - "Gabriel synthesis"
+  - "Hofmann bromamide"
+  - "Carbylamine test"
+  - "Hinsberg test"
+  - "Nitrous acid"
+  - "Aniline"
+  - "Diazonium salts"
+  - "Diazotisation"
+  - "Azo coupling"
+  - "Sandmeyer reaction"
+  - "Organic nitrogen compounds"
+  - "CHSE Chemistry"
+  - "JEE Chemistry"
+  - "NEET Chemistry"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Amines
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="chem-amines-revision">
+    <TabItem label="Quick Revision">
+    </TabItem>
+    <TabItem label="Chapter One-Shot">
+      <p><strong>Chapter One-Shot</strong> · <a href="https://youtu.be/wc0_IIyLqTc" target="_blank" rel="noopener noreferrer">Open on YouTube</a></p>
+      <div class="not-content">
+        <iframe
+          class="revision-video-embed"
+          width="100%"
+          src="https://www.youtube-nocookie.com/embed/wc0_IIyLqTc"
+          title="Amines Class 12 One Shot — Tapur Ma'am, Next Toppers - 12th Science"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Tapur Ma'am · Published: 26 October 2025 · Runtime: 2:14:19 · Public listing classifies the narration as Hinglish.</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+<Callout title="Syllabus boundary — CHSE first" tone="info">
+  **CHSE Odisha Unit IX · 10 teaching periods · 6 theory marks.** The Board core is amine nomenclature, classification, structure, preparation, physical and chemical properties, uses, identification of primary/secondary/tertiary amines, and preparation, reactions and synthetic importance of diazonium salts. Comparative basicity is treated in the wider JEE Main 2027 and NEET UG 2026 scope. JEE Advanced notes refer to the latest published **2026** syllabus only; its 2027 syllabus has not yet been released.
+</Callout>
+
+## 1. What amines are
+
+Amines are derivatives of ammonia, $\ce{NH3}$, in which one, two or three hydrogen atoms are replaced by carbon-containing groups. The nitrogen atom has a lone pair and is normally trigonal pyramidal.
+
+| Class | General structure | Carbon groups attached directly to N | Example |
+|---|---|---:|---|
+| Primary (1°) | $\ce{RNH2}$ | 1 | $\ce{CH3NH2}$ |
+| Secondary (2°) | $\ce{R2NH}$ | 2 | $\ce{(CH3)2NH}$ |
+| Tertiary (3°) | $\ce{R3N}$ | 3 | $\ce{(CH3)3N}$ |
+
+**Classification counts the carbon groups attached directly to nitrogen, not the degree of the carbon skeleton.** In tert-butylamine, $\ce{(CH3)3CNH2}$, nitrogen is bonded to one carbon, so it is a primary amine.
+
+- **Aliphatic amine:** nitrogen is bonded to an alkyl group, for example ethylamine, $\ce{C2H5NH2}$.
+- **Aromatic amine:** nitrogen is bonded directly to an aromatic ring, for example aniline, $\ce{C6H5NH2}$.
+- **Arylalkyl amine:** nitrogen is bonded to an alkyl carbon attached to an aromatic ring, for example benzylamine, $\ce{C6H5CH2NH2}$. Benzylamine is an aliphatic amine, not an aromatic amine.
+
+### Structure and bonding
+
+Nitrogen has three sigma bonds and one lone pair. Counting the lone pair as an electron domain gives an approximately tetrahedral electron-pair arrangement; the molecular shape is **trigonal pyramidal**. Lone-pair repulsion compresses the bond angle below the ideal tetrahedral angle.
+
+In aniline, the nitrogen lone pair overlaps with the benzene pi system. Delocalisation makes the lone pair less available for protonation than in a comparable aliphatic amine. This is the key structural reason aniline is a weaker base.
+
+## 2. Nomenclature
+
+### IUPAC patterns
+
+1. Choose the longest carbon chain attached to the amino group and replace the terminal e of the parent alkane with the suffix **-amine**.
+2. Number the chain to give the carbon bearing the amino group the lowest possible locant.
+3. For secondary and tertiary amines, use the longest N-bound chain as the parent; mark other groups attached to nitrogen with the prefix N-.
+4. When a higher-priority functional group is present, the amino group is named as a substituent.
+
+| Structure | IUPAC name | Common name |
+|---|---|---|
+| $\ce{CH3NH2}$ | Methanamine | Methylamine |
+| $\ce{CH3CH2NH2}$ | Ethanamine | Ethylamine |
+| $\ce{CH3CH(NH2)CH3}$ | Propan-2-amine | Isopropylamine |
+| $\ce{CH3CH2NHCH3}$ | N-Methylethanamine | Ethylmethylamine |
+| $\ce{(CH3)3N}$ | N,N-Dimethylmethanamine | Trimethylamine |
+| $\ce{C6H5NH2}$ | Benzenamine | Aniline |
+| $\ce{C6H5CH2NH2}$ | Phenylmethanamine | Benzylamine |
+
+For substituted aromatic amines, the ring carbon attached to the amino group is position 1. Thus 2-, 3- and 4-substitution corresponds to ortho, meta and para substitution.
+
+## 3. Preparation of amines
+
+### Core preparation routes
+
+| Route | Reaction skeleton | Key result and limitation |
+|---|---|---|
+| Ammonolysis of a haloalkane | $\ce{R-X + 2NH3 -> RNH2 + NH4X}$ | Further alkylation can produce 2°, 3° amines and quaternary ammonium salts. Excess ammonia favours the 1° product but does not guarantee a pure product. |
+| Reduction of a nitro compound | $\ce{RNO2 ->[Sn/HCl\ or\ Fe/HCl] RNH2}$ | Converts the nitro group to an amino group; neutralise the ammonium salt during work-up to obtain the free amine. |
+| Reduction of a nitrile | $\ce{RCN ->[LiAlH4][H2O] RCH2NH2}$ | Retains the nitrile carbon. The product contains that carbon as the methylene carbon attached to nitrogen. |
+| Reduction of an amide | $\ce{RCONH2 ->[LiAlH4] RCH2NH2}$ | Retains the carbonyl carbon in the carbon chain. |
+| Hofmann bromamide degradation | $\ce{RCONH2 ->[Br2/NaOH,\ heat] RNH2}$ | A primary amide gives a primary amine with one carbon fewer. |
+
+The balanced overall Hofmann bromamide equation is:
+
+$\ce{RCONH2 + Br2 + 4NaOH -> RNH2 + Na2CO3 + 2NaBr + 2H2O}$
+
+**Outline of the rearrangement:** the amide nitrogen is brominated to an N-bromoamide; base promotes rearrangement with migration of the carbon group from the carbonyl carbon to nitrogen, giving an isocyanate. Hydrolysis produces a carbamic acid, which loses $\ce{CO2}$ to give the primary amine.
+
+$\ce{RCONH2 ->[Br2/OH^-] RCONHBr ->[OH^-] RNCO ->[H2O] RNHCOOH -> RNH2 + CO2}$
+
+The amide must be a primary amide. Do not confuse the carbon-count change: nitrile reduction retains the nitrile carbon, whereas Hofmann degradation removes the carbonyl carbon.
+
+### Gabriel phthalimide synthesis — entrance extension
+
+Potassium phthalimide reacts with a suitable **primary alkyl halide** by nucleophilic substitution. Hydrolysis or hydrazinolysis then releases the primary aliphatic amine.
+
+- It is useful for preparing a primary alkylamine while avoiding the over-alkylation mixture of ammonolysis.
+- It does not directly prepare aromatic amines from aryl halides because an ordinary aryl C–X bond does not undergo the required SN2 displacement.
+- It does not directly produce secondary or tertiary amines.
+
+## 4. Physical properties
+
+- Lower aliphatic amines are gases or volatile liquids with a characteristic fishy smell; higher members are liquids or solids.
+- Lower amines are water-soluble because nitrogen can accept hydrogen bonds from water, while primary and secondary amines can also donate N–H hydrogen bonds. Solubility generally decreases as the hydrophobic carbon chain grows.
+- Primary and secondary amines can form intermolecular hydrogen bonds with one another. Tertiary amines have no N–H bond and cannot donate an N–H hydrogen bond.
+- For comparable molar masses, amines generally boil above hydrocarbons because of polarity and hydrogen bonding, but below comparable alcohols because O–H hydrogen bonding is stronger.
+- Do not apply a universal boiling-point order to unrelated amines without accounting for molar mass, branching and hydrogen bonding.
+
+## 5. Basic character
+
+The nitrogen lone pair accepts a proton:
+
+$\ce{R3N + H+ <=> R3NH+}$
+
+Basic strength depends on lone-pair availability and on the stability and solvation of the conjugate acid.
+
+### Factors affecting basicity
+
+- **Inductive effect:** alkyl groups donate electron density through the +I effect and usually increase basicity relative to ammonia.
+- **Resonance:** in aniline, the nitrogen lone pair is delocalised into the ring, so it is less available for protonation. Aniline is less basic than ammonia and ordinary aliphatic amines.
+- **Substituent effects:** electron-withdrawing groups such as nitro generally decrease aromatic amine basicity; electron-donating groups can increase it, with the magnitude depending on position and the combined inductive/resonance effects.
+- **Solvation and steric effects:** in water, the stability of the protonated amine matters. The usual aqueous order for the methylamine series is $\ce{(CH3)2NH > CH3NH2 > (CH3)3N > NH3}$. Do not transfer this aqueous order to the gas phase.
+
+A useful qualitative aqueous comparison is:
+
+$\ce{C6H5NH2 < NH3 < CH3NH2}$
+
+This section supplies the comparative basicity detail required in the applicable JEE Main 2027 and NEET UG 2026 unit. The Board syllabus names amine properties and structure but does not prescribe this detailed comparative order in its Unit IX wording.
+
+## 6. Chemical reactions and identification
+
+### Salt formation
+
+$\ce{RNH2 + HCl -> [RNH3]+Cl-}$
+
+Amines react with acids to form ammonium salts. Treatment with a suitable base liberates the free amine.
+
+### Alkylation
+
+Amines act as nucleophiles towards haloalkanes. Repeated alkylation can proceed from a primary amine to secondary and tertiary amines and finally to a quaternary ammonium salt. This is why ammonolysis can give a mixture.
+
+### Acylation
+
+Primary and secondary amines react with acid chlorides or acid anhydrides to give amides. Tertiary amines lack an N–H bond and do not undergo ordinary N-acylation under the same conditions.
+
+$\ce{RNH2 + R'COCl -> R'CONHR + HCl}$
+
+Acylation reduces the availability of the nitrogen lone pair by delocalising it towards the carbonyl group. Protection of aniline as an amide can moderate ring activation before a controlled electrophilic substitution.
+
+### Carbylamine test — primary amines only
+
+$\ce{RNH2 + CHCl3 + 3KOH ->[alc.,\ heat] RNC + 3KCl + 3H2O}$
+
+A foul-smelling isocyanide is formed. The test is positive for **primary aliphatic and primary aromatic amines**; secondary and tertiary amines do not give this reaction.
+
+Do not confuse the product $\ce{R-NC}$ (isocyanide) with $\ce{R-CN}$ (nitrile).
+
+### Hinsberg test — distinguishing 1°, 2° and 3° amines
+
+The reagent is benzenesulphonyl chloride, $\ce{C6H5SO2Cl}$, in aqueous alkali.
+
+| Amine | Behaviour in alkali | After acidification |
+|---|---|---|
+| 1° | Forms a sulphonamide with an N–H bond; deprotonation makes it soluble as a salt | Reprecipitates as the neutral sulphonamide |
+| 2° | Forms a sulphonamide without an N–H bond; it is insoluble in alkali | Remains insoluble |
+| 3° | Does not form the corresponding sulphonamide because no N–H is available for the normal reaction | Dissolves in dilute acid as an ammonium salt |
+
+The separation relies on sulphonamide formation and whether the product retains an acidic N–H bond.
+
+### Reaction with nitrous acid
+
+Nitrous acid is generated in situ from sodium nitrite and a mineral acid.
+
+| Amine class | Typical response | Diagnostic point |
+|---|---|---|
+| 1° aliphatic | Initially forms an unstable diazonium intermediate, which decomposes | Alcohol formation with evolution of nitrogen |
+| 1° aromatic | Forms a comparatively stable aryl diazonium salt at 0–5 °C | Salt can be isolated cold and used in substitution/coupling |
+| 2° | Forms an N-nitrosamine | Nitroso product; no primary-amine diazotisation behaviour |
+| 3° aliphatic | Forms a salt under ordinary conditions | No nitrogen evolution characteristic of 1° aliphatic amines |
+| 3° aromatic | May undergo ring nitrosation under suitable conditions | Do not generalise the aliphatic response to tertiary aromatic amines |
+
+### Electrophilic substitution of aniline
+
+The amino group strongly activates the benzene ring and directs electrophiles mainly to ortho and para positions.
+
+- **Bromination:** bromine water gives 2,4,6-tribromoaniline as a white precipitate under the usual aqueous conditions.
+- **Nitration:** the strongly acidic nitrating mixture protonates the amino group to anilinium, which is deactivating and meta-directing. A mixture can result. Acetylation to acetanilide protects and moderates the amino group before controlled nitration; hydrolysis then regenerates the amine.
+- **Sulphonation:** heating aniline with fuming sulphuric acid gives sulphanilic acid after the characteristic rearrangement; its zwitterionic nature explains its limited solubility.
+
+## 7. Diazonium salts
+
+Aryl diazonium salts are valuable synthetic intermediates because the diazonium group can be replaced by several groups or used to form azo compounds.
+
+### Preparation — diazotisation
+
+$\ce{C6H5NH2 + NaNO2 + 2HCl ->[273-278\ K] C6H5N2+Cl- + NaCl + 2H2O}$
+
+- Use a primary aromatic amine, sodium nitrite and aqueous mineral acid.
+- Maintain **273–278 K (0–5 °C)**. Higher temperatures favour decomposition of the diazonium salt.
+- Aliphatic diazonium salts are much less stable and generally decompose rapidly, releasing nitrogen.
+
+### Reactions of benzenediazonium chloride
+
+| Reagent / conditions | Product | Transformation |
+|---|---|---|
+| $\ce{CuCl/HCl}$ | $\ce{C6H5Cl}$ | Sandmeyer chlorination |
+| $\ce{CuBr/HBr}$ | $\ce{C6H5Br}$ | Sandmeyer bromination |
+| $\ce{CuCN/KCN}$ | $\ce{C6H5CN}$ | Sandmeyer cyanation |
+| $\ce{KI}$ | $\ce{C6H5I}$ | Iodide replacement |
+| $\ce{HBF4}$, then heat | $\ce{C6H5F}$ | Balz–Schiemann fluorination |
+| $\ce{H3PO2}$ | $\ce{C6H6}$ | Replacement by hydrogen |
+| Warm water | $\ce{C6H5OH}$ | Hydrolysis to phenol |
+| Phenol or aniline under controlled pH | Azo compound | Azo coupling |
+
+### Azo coupling
+
+An aryl diazonium ion acts as an electrophile and couples with an activated aromatic ring. Phenol is commonly coupled in mildly alkaline medium, while aniline is coupled in weakly acidic or near-neutral conditions. The product contains the chromophoric $\ce{-N=N-}$ linkage and is often intensely coloured.
+
+## 8. Uses of amines and diazonium salts
+
+Amines are important both as final products and as intermediates in synthesis.
+
+| Compound / class | Representative use |
+|---|---|
+| **Aniline and substituted aromatic amines** | Starting materials/intermediates for dyes, pigments, pharmaceuticals and rubber-processing chemicals. |
+| **Aliphatic amines** | Building blocks in the manufacture of medicines, agrochemicals, solvents and other fine chemicals. |
+| **Diamines** | Hexamethylenediamine reacts with adipic acid to manufacture Nylon-6,6; other diamines are used in polyamides and curing agents. |
+| **Aryl diazonium salts** | Versatile intermediates for preparing aryl chlorides, bromides, iodides, fluorides, nitriles, phenols and azo dyes. |
+| **Azo compounds** | Coloured products used as dyes and indicators; the $\ce{-N=N-}$ group is the characteristic chromophore. |
+
+The exact application depends on the amine's structure and the downstream product. For Board answers, give a compound/class and one relevant use rather than claiming every amine has the same application.
+
+## 9. Examination scope checkpoint
+
+| Examination | Applicable scope |
+|---|---|
+| **CHSE Odisha Unit IX** | Nomenclature, classification, structure, preparation, physical and chemical properties, uses, identification of 1°/2°/3° amines, diazonium-salt preparation/reactions and synthetic importance. |
+| **JEE Main 2027 · Unit 18** | Nitrogen-containing organic compounds, amine nomenclature/classification/structure/basic character, preparation/reactions/uses, identification and diazonium salts. |
+| **NEET UG 2026 · Unit 18** | Amine nomenclature/classification/structure/basic character, 1°/2°/3° identification, preparation, properties and reactions. |
+| **JEE Advanced 2026 reference** | The latest published syllabus is used provisionally: amine preparation, nitrous-acid chemistry, diazonium substitutions and azo coupling. Re-map only when the official 2027 syllabus is published. |
+
+## 10. Quick self-check
+
+- Classify an amine by the number of carbon groups directly attached to nitrogen.
+- Benzylamine is aliphatic; aniline is aromatic.
+- Gabriel synthesis prepares primary alkylamines, not arylamines from aryl halides.
+- Nitrile reduction retains its carbon; Hofmann degradation removes one carbon.
+- Only primary amines give the carbylamine test.
+- In the Hinsberg test, check whether the sulphonamide retains an N–H bond.
+- Prepare aryl diazonium salts cold at 0–5 °C.
+- State the reagent, temperature/medium and product in every diazonium conversion.
+
+**Practice:** [CHSE written-response bank](/topics/chem/amines/boards-questions/) · [General MCQ](/topics/chem/amines/general-mcq/) · [Applicable entrance banks](/topics/chem/amines/jee-mains/). Use the [Rule Sheet](/topics/chem/amines/rule-sheet/) for last-minute recall.
