@@ -7,14 +7,14 @@ sidebar:
   order: 4
 tags:
   - "Organic chemistry"
-  - "Named reactions"
-  - "Wöhler synthesis"
+  - "Gabriel synthesis"
+  - "Hofmann bromamide degradation"
+  - "Gattermann reaction"
+  - "Balz-Schiemann reaction"
   - "Finkelstein reaction"
   - "Swarts reaction"
   - "Sandmeyer reaction"
   - "Wurtz reaction"
-  - "Fittig reaction"
-  - "Wurtz-Fittig reaction"
   - "Williamson ether synthesis"
   - "Kolbe-Schmitt reaction"
   - "Reimer-Tiemann reaction"
@@ -25,7 +25,7 @@ tags:
   - "Cannizzaro reaction"
   - "Haloform reaction"
   - "Clemmensen reduction"
-  - "Wolff-Kishner reduction"
+  - "Hell-Volhard-Zelinsky reaction"
 ---
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
@@ -46,8 +46,9 @@ This sheet is updated only when a Class XII chapter is researched. Entries remai
 | Transformation family | Named reaction(s) currently recorded |
 |---|---|
 | Thermal rearrangement / synthesis | Wöhler synthesis of urea |
+| Primary amine synthesis | Gabriel phthalimide synthesis, Hofmann bromamide degradation |
+| Diazonium substitution | Sandmeyer, Gattermann, Balz–Schiemann |
 | Halogen exchange | Finkelstein, Swarts |
-| Diazonium substitution | Sandmeyer |
 | Sodium-mediated coupling | Wurtz, Fittig, Wurtz–Fittig |
 | Carbonyls and carboxylic acids | Rosenmund, Stephen, Etard, aldol, Cannizzaro, haloform, Clemmensen, Wolff–Kishner, HVZ |
 
@@ -126,6 +127,28 @@ This sheet is updated only when a Class XII chapter is researched. Entries remai
 
 **Source provenance:** NCERT Class XII Chemistry Part II, Chapter 12; official CHSE Chemistry Question Bank 2023, Unit VIII (including named-conversion/reagent prompts); official JEE Main 2027 Unit 17 and NEET UG 2026 Unit 17; official JEE Advanced 2026 syllabus as a provisional Advanced reference. See the [C8 source and resource record](/topics/chem/aldehydes-ketones-and-carboxylic-acids/resources/).
 
+## Class XII — Amines (C9)
+
+<Callout title="CHSE boundary" tone="note">
+  CHSE Unit IX explicitly includes amine preparation and diazonium-salt preparation, reactions and synthetic importance. The named transformations below are retained as source-checked reaction references; the exact entrance-exam extension must still be read from each examination's published syllabus.
+</Callout>
+
+| Name | Reaction skeleton / example | Word definition |
+|---|---|---|
+| **Gabriel phthalimide synthesis** | $\ce{C6H4(CO)2NK + R-X -> C6H4(CO)2NR ->[hydrolysis\ or\ hydrazinolysis] RNH2}$ | Preparation of a primary aliphatic amine by alkylating potassium phthalimide with a suitable primary alkyl halide, then cleaving the phthalimide protecting group. It does not directly prepare arylamines from aryl halides or secondary/tertiary amines. |
+| **Hofmann bromamide degradation** (Hofmann rearrangement) | $\ce{RCONH2 + Br2 + 4NaOH -> RNH2 + Na2CO3 + 2NaBr + 2H2O}$ | Conversion of a primary amide into a primary amine with one fewer carbon atom; the carbonyl carbon is removed during the rearrangement and hydrolysis sequence. |
+| **Gattermann reaction** | $\ce{ArN2+Cl- ->[Cu/HCl] ArCl + N2}$ (or $\ce{Cu/HBr}$ for Ar–Br) | Replacement of an aryl diazonium group by chlorine or bromine using copper powder and the corresponding hydrogen halide. Distinguish it from Sandmeyer, which uses a cuprous salt such as $\ce{CuCl}$ or $\ce{CuBr}$. |
+| **Balz–Schiemann reaction** | $\ce{ArN2+Cl- ->[HBF4] ArN2+BF4- ->[\Delta] ArF + BF3 + N2}$ | Preparation of an aryl fluoride by converting an aryl diazonium salt into its tetrafluoroborate and heating the isolated salt to release nitrogen. |
+
+**Conditions and limitations**
+
+- Gabriel synthesis uses a primary alkyl halide suited to $S_N2$ displacement. Aryl halides and strongly hindered tertiary halides are unsuitable.
+- Hofmann bromamide degradation requires a primary amide and removes the carbonyl carbon; do not confuse it with LiAlH4 reduction, which retains that carbon.
+- Gattermann uses copper powder with HCl/HBr; Sandmeyer uses cuprous salts. Both replace the diazonium group and release nitrogen.
+- Balz–Schiemann uses $\ce{HBF4}$ to form the diazonium tetrafluoroborate before heating; it is not a direct fluoride displacement using aqueous HF.
+
+**Source provenance:** NCERT Class XII Chemistry Part II, Chapter 9, “Amines”; official CHSE Odisha Chemistry Question Bank 2023, Unit IX; original JEE Advanced question papers cited in the [C9 source and resource record](/topics/chem/amines/resources/). C9-specific entries are limited to the four transformations above; Sandmeyer remains catalogued under C6 and is cross-referenced in the chapter notes rather than duplicated here.
+
 ## Not separate named-reaction entries
 
 The following are important, but they are not counted as extra named transformations in this catalogue:
@@ -135,7 +158,7 @@ The following are important, but they are not counted as extra named transformat
 - Grignard reagent formation: preparation of an organomagnesium reagent; the reagent is not itself a named reaction.
 - A named reagent or test: record it in the Organic Cheatsheet or the relevant chapter, not as a named-reaction entry.
 
-Future chapter contributions are intentionally absent until their textbook and syllabus source audits are complete.
+Future chapter contributions are added only after their textbook and syllabus source audits are complete.
 
 ## Incremental source log
 
@@ -146,4 +169,5 @@ Future chapter contributions are intentionally absent until their textbook and s
 | C6 — Haloalkanes and Haloarenes | 6 named transformations: Finkelstein, Swarts, Sandmeyer, Wurtz, Fittig and Wurtz–Fittig |
 | C7 — Alcohols, Phenols and Ethers | 3 named transformations: Williamson ether synthesis, Kolbe–Schmitt reaction and Reimer–Tiemann reaction |
 | C8 — Aldehydes, Ketones and Carboxylic Acids | 9 named transformations: Rosenmund, Stephen, Etard, aldol, Cannizzaro, haloform, Clemmensen, Wolff–Kishner and HVZ |
+| C9 — Amines | 4 named transformations: Gabriel phthalimide synthesis, Hofmann bromamide degradation, Gattermann reaction and Balz–Schiemann reaction; Sandmeyer is cross-referenced from C6 rather than duplicated |
 

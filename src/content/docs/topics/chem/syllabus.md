@@ -21,7 +21,7 @@ sidebar:
 | Haloalkanes and Haloarenes | 6 | Included — Unit 16, Organic Compounds Containing Halogens | Included — Unit 16 |
 | Alcohols, Phenols and Ethers | 6 | Included — Unit 17, Organic Compounds Containing Oxygen | Included — Unit 17 |
 | Aldehydes, Ketones and Carboxylic Acids | 8 | Included — Unit 17 | Included — Unit 17 |
-| Amines | 6 | Included — Unit 18, Organic Compounds Containing Nitrogen | Included — Unit 18 |
+| [Amines](/topics/chem/amines/) | 6 | Included — Unit 18, Organic Compounds Containing Nitrogen | Included — Unit 18 |
 | Biomolecules | 7 | Included — Unit 19 | Included — Unit 19 |
 
 The chapter marks above are from the CHSE Class XII table and total 70. JEE Main/NEET official chapter-wise marks are **Not officially specified**.
