@@ -14,7 +14,7 @@
   <path d="M510 120L540 210L670 210L800 210"/>
   <path d="M510 300L540 210"/>
 </g>
-<g fill="none" stroke="var(--n0ct-muted)" stroke-width="2" stroke-dasharray="6 6">
+<g fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="6 6">
   <path d="M225 280V210"/>
   <path d="M670 70V350"/>
   <path d="M540 210H800"/>
@@ -23,12 +23,12 @@
   <circle cx="225" cy="280" r="5"/><circle cx="670" cy="210" r="5"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
-  <text x="220" y="42" text-anchor="middle" font-size="21" font-weight="650">Compound microscope</text>
-  <text x="110" y="325" text-anchor="middle">Objective</text><text x="330" y="325" text-anchor="middle">Eyepiece</text>
-  <text x="225" y="305" text-anchor="middle">Intermediate image</text>
-  <text x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Astronomical telescope</text>
-  <text x="540" y="325" text-anchor="middle">Objective</text><text x="800" y="325" text-anchor="middle">Eyepiece</text>
-  <text x="670" y="380" text-anchor="middle">Common focal plane</text>
-  <text x="450" y="427" text-anchor="middle" font-size="15" fill="var(--n0ct-muted)">Schematic only — not to scale</text>
+  <text fill="var(--n0ct-text-primary)" x="220" y="42" text-anchor="middle" font-size="21" font-weight="650">Compound microscope</text>
+  <text fill="var(--n0ct-text-primary)" x="110" y="325" text-anchor="middle">Objective</text><text fill="var(--n0ct-text-primary)" x="330" y="325" text-anchor="middle">Eyepiece</text>
+  <text fill="var(--n0ct-text-primary)" x="225" y="305" text-anchor="middle">Intermediate image</text>
+  <text fill="var(--n0ct-text-primary)" x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Astronomical telescope</text>
+  <text fill="var(--n0ct-text-primary)" x="540" y="325" text-anchor="middle">Objective</text><text fill="var(--n0ct-text-primary)" x="800" y="325" text-anchor="middle">Eyepiece</text>
+  <text fill="var(--n0ct-text-primary)" x="670" y="380" text-anchor="middle">Common focal plane</text>
+  <text x="450" y="427" text-anchor="middle" font-size="15" fill="var(--n0ct-text-muted)">Schematic only — not to scale</text>
 </g>
 </svg>
