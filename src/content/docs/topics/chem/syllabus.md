@@ -168,6 +168,8 @@ This is not a separate CHSE Class XII chapter, carries no Class XII marks, and i
 
 ### C8. Aldehydes, Ketones and Carboxylic Acids
 
+**Memory N0ctane chapter:** [Aldehydes, Ketones and Carboxylic Acids](/topics/chem/aldehydes-ketones-and-carboxylic-acids/)
+
 **CHSE Odisha**
 - Aldehydes/ketones: nomenclature and carbonyl-group nature; preparation; physical/chemical properties; nucleophilic-addition mechanism; alpha-hydrogen reactivity; uses.
 - Carboxylic acids: nomenclature, acidity, preparation, physical/chemical properties and uses.
@@ -221,7 +223,7 @@ The following JEE Main/NEET units appear in the entrance syllabi but are not CHS
 
 ## 5.4 Organic Chemistry cross-chapter reference sheets
 
-These two Chemistry-root pages support revision across C6–C9. They are **reference aids, not additional CHSE chapters**, and do not create new syllabus scope:
+These two Chemistry-root pages support revision across C6–C10. They are **reference aids, not additional CHSE chapters**, and do not create new syllabus scope:
 
 - [Organic Chemistry Cheatsheet](/topics/chem/organic-cheatsheet/) — organised by concept (reagents, transformations, mechanisms, orders, tests and selectivity), not by chapter. It grows incrementally as each Organic chapter is researched.
 - [Named Reactions Sheet](/topics/chem/named-reactions/) — a source-checked catalogue of named organic transformations. Each entry retains its chapter/source provenance and defining conditions.
