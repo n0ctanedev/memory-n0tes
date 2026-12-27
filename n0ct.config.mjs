@@ -174,6 +174,17 @@ const config = {
       showRotateIndicator: true,
       announcements: [
         {
+          id: 'science-update-2026-12-27-physics-organic-maths',
+          content: 'New on Memory N0tes: four Physics chapters, Organic Chemistry C7–C8, Maths Linear Programming and 3D Geometry, plus stronger question-bank rules and visual fixes.',
+          variant: 'tip',
+          dismissible: true,
+          link: {
+            text: 'Read the December 27 update',
+            href: '/blog/physics-organic-chemistry-and-maths-update-2026-12-27/',
+          },
+          endDate: '2027-01-03',
+        },
+        {
           id: 'science-update-2026-12-20-december-roundup',
           content: 'Memory N0tes has added more Physics, Chemistry and Biology chapters, expanded Organic Chemistry references, and improved question sourcing and Biology diagram checks.',
           variant: 'tip',
