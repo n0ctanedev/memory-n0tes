@@ -30,14 +30,14 @@
   <circle cx="390" cy="270" r="6"/><circle cx="610" cy="270" r="6"/><circle cx="500" cy="80" r="5"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
-  <text x="500" y="116" text-anchor="middle" font-weight="650">A = 60°</text>
-  <text x="120" y="340">Incident ray</text>
-  <text x="760" y="340">Emergent ray</text>
-  <text x="315" y="238" text-anchor="end">i = 50°</text>
-  <text x="430" y="245">r₁ = 30°</text>
-  <text x="570" y="245" text-anchor="end">r₂ = 30°</text>
-  <text x="680" y="238">e = 50°</text>
-  <text x="500" y="414" text-anchor="middle" font-size="20" font-weight="700">Internal ray is parallel to the prism base</text>
+  <text x="500" y="116" text-anchor="middle" font-weight="650" fill="var(--n0ct-text-primary)">A = 60°</text>
+  <text x="120" y="340" fill="var(--n0ct-text-primary)">Incident ray</text>
+  <text x="760" y="340" fill="var(--n0ct-text-primary)">Emergent ray</text>
+  <text x="315" y="238" text-anchor="end" fill="var(--n0ct-text-primary)">i = 50°</text>
+  <text x="430" y="245" fill="var(--n0ct-text-primary)">r₁ = 30°</text>
+  <text x="570" y="245" text-anchor="end" fill="var(--n0ct-text-primary)">r₂ = 30°</text>
+  <text x="680" y="238" fill="var(--n0ct-text-primary)">e = 50°</text>
+  <text x="500" y="414" text-anchor="middle" font-size="20" font-weight="700" fill="var(--n0ct-text-primary)">Internal ray is parallel to the prism base</text>
   <text x="500" y="446" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="17">i = e; r₁ = r₂ = A/2; δₘ = i + e − A = 40°</text>
   <text x="500" y="474" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">The net deviation is towards the base of the prism.</text>
 </g>

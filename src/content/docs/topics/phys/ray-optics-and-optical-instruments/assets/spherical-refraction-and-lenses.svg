@@ -8,8 +8,8 @@
   <path d="M35 250H520M580 250H1065"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="22" font-weight="700">
-  <text x="270" y="42" text-anchor="middle">Spherical refracting surface</text>
-  <text x="825" y="42" text-anchor="middle">Converging biconvex lens</text>
+  <text x="270" y="42" text-anchor="middle" fill="var(--n0ct-text-primary)">Spherical refracting surface</text>
+  <text x="825" y="42" text-anchor="middle" fill="var(--n0ct-text-primary)">Converging biconvex lens</text>
 </g>
 <!-- Left: sphere centre C=(360,250), radius 80, vertex P=(280,250). -->
 <path d="M297.5 200A80 80 0 0 0 297.5 300" fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="8" stroke-linecap="round"/>
@@ -30,8 +30,8 @@
   <circle cx="282.54" cy="230" r="4"/><circle cx="282.54" cy="270" r="4"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
-  <text x="75" y="155">Rarer medium: n₁ = 1.0</text><text x="380" y="155">Denser medium: n₂ = 1.5</text>
-  <text x="276" y="278">P</text><text x="360" y="278">C</text><text x="325" y="238">R</text><text x="520" y="278" text-anchor="middle">I</text>
+  <text x="75" y="155" fill="var(--n0ct-text-primary)">Rarer medium: n₁ = 1.0</text><text x="380" y="155" fill="var(--n0ct-text-primary)">Denser medium: n₂ = 1.5</text>
+  <text x="276" y="278" fill="var(--n0ct-text-primary)">P</text><text x="360" y="278" fill="var(--n0ct-text-primary)">C</text><text x="325" y="238" fill="var(--n0ct-text-primary)">R</text><text x="520" y="278" text-anchor="middle" fill="var(--n0ct-text-primary)">I</text>
   <text x="270" y="430" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Rays meet the interface, bend towards its normal, then converge.</text>
 </g>
 <!-- Right: true double-curved biconvex lens; its two surfaces meet at the upper/lower vertices. -->
@@ -55,7 +55,7 @@
   <circle cx="676" cy="320" r="4"/><circle cx="768" cy="304.7" r="4"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
-  <text x="720" y="278" text-anchor="middle">O</text><text x="915" y="278" text-anchor="middle">F</text>
+  <text x="720" y="278" text-anchor="middle" fill="var(--n0ct-text-primary)">O</text><text x="915" y="278" text-anchor="middle" fill="var(--n0ct-text-primary)">F</text>
   <text x="720" y="430" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Optical centre</text>
   <text x="915" y="430" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="16">Principal focus</text>
   <text x="720" y="442" text-anchor="middle" fill="var(--n0ct-text-muted)" font-size="15">Parallel rays converge after refraction.</text>
