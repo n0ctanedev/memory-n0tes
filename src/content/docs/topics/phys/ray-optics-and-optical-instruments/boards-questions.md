@@ -702,28 +702,22 @@ Consider a spherical interface separating medium 1 of refractive index $n_1$ fro
 
 Let $\alpha$, $\beta$ and $\gamma$ be the small angles made with the axis by the incident ray, refracted ray and surface normal. For paraxial rays, $\sin x\approx x$ (with angles in radians).
 
-The incidence and refraction angles are approximately:
+For the usual left-to-right geometry, the incidence and refraction angles are approximately:
 
 $
-i\approx\gamma-\alpha,\qquad r\approx\gamma-\beta
+i\approx\alpha+\gamma,\qquad r\approx\gamma-\beta
 $
 
-Snell's law:
+Using Snell's law and the paraxial approximation:
 
 $
-n_1\sin i=n_2\sin r
-$
-
-Using the small-angle approximation:
-
-$
-n_1(\gamma-\alpha)=n_2(\gamma-\beta)
+n_1(\alpha+\gamma)=n_2(\gamma-\beta)
 $
 
 Rearrange:
 
 $
-n_2\beta-n_1\alpha=(n_2-n_1)\gamma
+n_1\alpha+n_2\beta=(n_2-n_1)\gamma
 $
 
 For directed Cartesian distances:
@@ -737,11 +731,11 @@ $
 Substitute:
 
 $
-n_2\frac h v-n_1\left(-\frac h u\right)
+-n_1\frac h u+n_2\frac h v
 =(n_2-n_1)\frac h R
 $
 
-The directed sign for the incident angle is carried by the object distance. Cancelling $h$ and writing the standard signed-distance form gives:
+Cancel $h$ to obtain the standard signed-distance form:
 
 $
 \boxed{\frac{n_2}{v}-\frac{n_1}{u}
