@@ -41,7 +41,7 @@ The sign depends on the position of the element.
 
 ### 3 - Find a minor in a third-order determinant
 
-**Adapted from the Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, Group C, Q1–Q2**
+**Original CHSE-style practice — not a PYQ**
 
 **Question.** Find the minor $M_{23}$ of the element in row 2, column 3 of
 
@@ -62,7 +62,7 @@ $
 
 ### 4 - Find the corresponding cofactor
 
-**Adapted from the Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, Group C, Q1–Q2**
+**Original CHSE-style practice — not a PYQ**
 
 **Question.** For the determinant in Question 3, find the cofactor $C_{23}$.
 
@@ -78,7 +78,7 @@ $
 
 ### 5 - Evaluate a determinant of order two
 
-**Elements of Mathematics, Class XII (2017) · Chapter 5, Exercise 5(a), Q1(i) · Practice, not a PYQ**
+**Original CHSE-style practice — not a PYQ**
 
 **Question.** Evaluate
 
@@ -98,7 +98,7 @@ $
 
 ### 6 - State the determinant test for collinearity
 
-**Elements of Mathematics, Class XII (2017) · Chapter 5, Exercise 5(a), Q13 · Practice, not a PYQ**
+**Original CHSE-style practice — not a PYQ**
 
 **Question.** State the determinant condition for three points $(x_1,y_1)$, $(x_2,y_2)$ and $(x_3,y_3)$ to be collinear.
 
@@ -206,10 +206,20 @@ D={}&224(888\cdot116-105\cdot999)\\
 \end{aligned}
 $
 
-The three bracketed differences are $-17{,}973$, $-17{,}220$ and $-7{,}521$, respectively. Thus
+The three bracketed minors are
 
 $
-D=224(-17{,}973)-777(-17{,}220)+32(-7{,}521)=0.
+\begin{aligned}
+888\cdot116-105\cdot999&=-1887,\\
+735\cdot116-105\cdot812&=0,\\
+735\cdot999-888\cdot812&=13209.
+\end{aligned}
+$
+
+Therefore
+
+$
+D=224(-1887)-777(0)+32(13209)=0.
 $
 
 $
@@ -351,7 +361,7 @@ $
 
 ### 8 - Use a row relation to evaluate a determinant
 
-**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, Group C, Q5 · Practice, not a PYQ**
+**Original CHSE-style practice — not a PYQ**
 
 **Question.** Evaluate
 
@@ -415,7 +425,7 @@ $
 
 ### 10 - Obtain the collinearity condition from area
 
-**Elements of Mathematics, Class XII (2017) · Chapter 5, Section 5.7 · Practice, not a PYQ**
+**Original CHSE-style practice — not a PYQ**
 
 **Question.** Explain why the determinant condition for three collinear points is zero.
 
@@ -719,68 +729,92 @@ $
 \boxed{\Delta=6\text{ square units}}
 $
 
-### 9 - Verify the adjoint identity for a matrix
+### 9 - Find the parameter for a dependent consistent system
 
-**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, adjoint identity and inverse section · Practice, not a PYQ**
+**Original CHSE-style practice — not a PYQ**
 
-**Question.** For $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$, verify that $A\operatorname{adj}(A)=|A|I_2$.
-
-**Solution.** From Question 6,
+**Question.** Find $k$ and $m$ if the system
 
 $
-\operatorname{adj}(A)=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}.
+\begin{cases}
+x+2y+z=4,\\
+2x+4y+2z=8,\\
+3x+6y+kz=m
+\end{cases}
 $
 
-Also $|A|=4-6=-2$. Now multiply:
+has infinitely many solutions.
+
+**Solution.** The first two equations are dependent. For the third equation to be a multiple of the first, its coefficient row must be three times the first row:
+
+$
+(3,6,k)=3(1,2,1),
+$
+
+so $k=3$. The constants must obey the same relation:
+
+$
+m=3(4)=12.
+$
+
+All three equations then represent the same plane, so there are infinitely many solutions.
+
+$
+\boxed{k=3,\quad m=12}
+$
+
+### 10 - Evaluate a third-order determinant using row operations
+
+**Original CHSE-style practice — not a PYQ**
+
+**Question.** Evaluate
+
+$
+D=\begin{vmatrix}
+1&2&3\\
+2&5&8\\
+1&3&4
+\end{vmatrix}
+$
+
+using elementary row operations.
+
+**Solution.** Apply operations that do not change the determinant:
+
+$
+R_2\to R_2-2R_1,
+\qquad
+R_3\to R_3-R_1.
+$
+
+Then
 
 $
 \begin{aligned}
-A\operatorname{adj}(A)
-&=\begin{bmatrix}1&2\\3&4\end{bmatrix}
-\begin{bmatrix}4&-2\\-3&1\end{bmatrix}\\
-&=\begin{bmatrix}4-6&-2+2\\12-12&-6+4\end{bmatrix}\\
-&=\begin{bmatrix}-2&0\\0&-2\end{bmatrix}
-=-2I_2.
+D
+&=\begin{vmatrix}
+1&2&3\\
+0&1&2\\
+0&1&1
+\end{vmatrix}\\
+&=1\begin{vmatrix}1&2\\1&1\end{vmatrix}\\
+&=1(1-2)=-1.
 \end{aligned}
 $
 
-Thus $A\operatorname{adj}(A)=|A|I_2$ is verified.
-
-### 10 - Solve a system and verify its unique solution
-
-**Elements of Mathematics, Class XII (2017) · Chapter 5, Sections 5.8–5.9 · Practice, not a PYQ**
-
-**Question.** Solve $x+y+z=6$, $2x-y+z=3$ and $x+2y-z=2$, and explain why the solution is unique.
-
-**Solution.** The coefficient matrix is
-
 $
-A=\begin{bmatrix}1&1&1\\2&-1&1\\1&2&-1\end{bmatrix}.
+\boxed{D=-1}
 $
 
-Its determinant is $|A|=7\ne0$, so $A$ is invertible and the solution is unique. Using the inverse method,
-
-$
-X=A^{-1}B
-=\begin{bmatrix}1\\2\\3\end{bmatrix}.
-$
-
-Check in the original equations:
-
-$
-1+2+3=6,\quad
-2(1)-2+3=3,\quad
-1+2(2)-3=2.
-$
-
-All equations are satisfied. Therefore $\boxed{(x,y,z)=(1,2,3)}$ is the unique solution.
+## Source-count audit
 
 ## Source-count audit
 
 | Source tier | Selected questions |
 |---|---:|
-| Elements of Mathematics, Class XII (2017), determinant chapter | 7 |
-| Government of Odisha Class XII Mathematics Workbook (2022), Chapter 5 | 23 |
+| Elements of Mathematics, Class XII (2017), Chapter 5 | 9 |
+| Government of Odisha Class XII Mathematics Workbook (2022), Chapter 5 | 13 |
+| Original CHSE-style practice for distinct written-response skills | 8 |
 | Verified annual CHSE Board-paper PYQs located in the reviewed public source set | 0 |
 | **Total** | **30** |
 
