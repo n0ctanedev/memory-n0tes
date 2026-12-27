@@ -450,6 +450,373 @@ $
 \boxed{D'=D}.
 $
 
+## 5 Marks
+
+### 1 - Find the parameter for which a system has no solution
+
+**Elements of Mathematics, Class XII (2017) · Chapter 5, determinant exercises, Q21 · Practice, not a PYQ**
+
+**Question.** Find the value of $\lambda$ for which
+
+$
+\begin{cases}
+x+y+z=6,\\
+4x+\lambda y-\lambda z=0,\\
+3x+2y-4z=-5
+\end{cases}
+$
+
+does not possess a solution.
+
+**Solution.** The coefficient determinant is
+
+$
+D=\begin{vmatrix}
+1&1&1\\
+4&\lambda&-\lambda\\
+3&2&-4
+\end{vmatrix}
+=8(3-\lambda).
+$
+
+For inconsistency, the coefficient rows must be dependent, so $D=0$ and $\lambda=3$.
+
+At $\lambda=3$, the second coefficient row is the sum of the first and third coefficient rows:
+
+$
+(4,3,-3)=(1,1,1)+(3,2,-4).
+$
+
+But the corresponding right-hand sides do not obey the same relation:
+
+$
+0\ne6+(-5)=1.
+$
+
+Subtracting the first and third equations from the second therefore gives a contradiction. Hence the system is inconsistent precisely when
+
+$
+\boxed{\lambda=3}.
+$
+
+### 2 - Find the product of a matrix and its adjoint
+
+**Elements of Mathematics, Class XII (2017) · Chapter 5, determinant exercises, Q22 · Practice, not a PYQ**
+
+**Question.** If $A$ is a $3\times3$ matrix and $|A|=2$, find $A\,\operatorname{adj}(A)$.
+
+**Solution.** For every square matrix,
+
+$
+A\operatorname{adj}(A)=|A|I.
+$
+
+Here $|A|=2$ and the identity matrix has order three. Thus
+
+$
+\boxed{
+A\operatorname{adj}(A)
+=2I_3
+=\begin{bmatrix}2&0&0\\0&2&0\\0&0&2\end{bmatrix}
+}
+$
+
+### 3 - Find the inverse of a second-order matrix
+
+**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, adjoint/inverse exercises · Practice, not a PYQ**
+
+**Question.** Find the inverse of
+
+$
+A=\begin{bmatrix}2&1\\5&3\end{bmatrix}.
+$
+
+**Solution.** First calculate the determinant:
+
+$
+|A|=2(3)-1(5)=1\ne0.
+$
+
+The cofactor matrix is
+
+$
+C=\begin{bmatrix}3&-5\\-1&2\end{bmatrix},
+$
+
+so the adjoint is
+
+$
+\operatorname{adj}(A)=C^T
+=\begin{bmatrix}3&-1\\-5&2\end{bmatrix}.
+$
+
+Therefore
+
+$
+\boxed{
+A^{-1}=\frac{1}{|A|}\operatorname{adj}(A)
+=\begin{bmatrix}3&-1\\-5&2\end{bmatrix}
+}.
+$
+
+### 4 - Solve two simultaneous equations by the inverse method
+
+**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, inverse-matrix method · Practice, not a PYQ**
+
+**Question.** Solve $2x+y=5$ and $x+2y=4$ using the inverse of the coefficient matrix.
+
+**Solution.** Write $AX=B$, where
+
+$
+A=\begin{bmatrix}2&1\\1&2\end{bmatrix},
+\quad X=\begin{bmatrix}x\\y\end{bmatrix},
+\quad B=\begin{bmatrix}5\\4\end{bmatrix}.
+$
+
+The determinant and inverse are
+
+$
+|A|=4-1=3,
+\qquad
+A^{-1}=\frac13\begin{bmatrix}2&-1\\-1&2\end{bmatrix}.
+$
+
+Hence
+
+$
+\begin{aligned}
+X&=A^{-1}B\\
+&=\frac13\begin{bmatrix}2&-1\\-1&2\end{bmatrix}
+\begin{bmatrix}5\\4\end{bmatrix}
+=\frac13\begin{bmatrix}6\\3\end{bmatrix}
+=\begin{bmatrix}2\\1\end{bmatrix}.
+\end{aligned}
+$
+
+$
+\boxed{x=2,\quad y=1}
+$
+
+### 5 - Solve three simultaneous equations by the inverse method
+
+**Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, inverse-matrix method · Practice, not a PYQ**
+
+**Question.** Solve
+
+$
+\begin{cases}
+x+y+z=6,\\
+2x-y+z=3,\\
+x+2y-z=2
+\end{cases}
+$
+
+using the inverse matrix.
+
+**Solution.** Write $AX=B$:
+
+$
+A=\begin{bmatrix}1&1&1\\2&-1&1\\1&2&-1\end{bmatrix},
+\quad B=\begin{bmatrix}6\\3\\2\end{bmatrix}.
+$
+
+The determinant is $|A|=7\ne0$. The cofactor matrix and adjoint are
+
+$
+C=\begin{bmatrix}
+-1&3&5\\
+3&-2&-1\\
+2&1&-3
+\end{bmatrix},
+\qquad
+\operatorname{adj}(A)=
+\begin{bmatrix}
+-1&3&2\\
+3&-2&1\\
+5&-1&-3
+\end{bmatrix}.
+$
+
+Therefore
+
+$
+\begin{aligned}
+X&=A^{-1}B=\frac17\operatorname{adj}(A)B\\
+&=\frac17
+\begin{bmatrix}
+-1&3&2\\3&-2&1\\5&-1&-3
+\end{bmatrix}
+\begin{bmatrix}6\\3\\2\end{bmatrix}\\
+&=\frac17\begin{bmatrix}7\\14\\21\end{bmatrix}
+=\begin{bmatrix}1\\2\\3\end{bmatrix}.
+\end{aligned}
+$
+
+Thus $\boxed{x=1,\ y=2,\ z=3}$. Substitution verifies all three equations.
+
+### 6 - Find the adjoint of a third-order matrix
+
+**Adapted from the Government of Odisha Class XII Mathematics Workbook (2022) · Chapter 5, cofactor/adjoint practice · Practice, not a PYQ**
+
+**Question.** Find the cofactor matrix and adjoint of
+
+$
+A=\begin{bmatrix}
+1&0&2\\
+2&1&3\\
+0&1&1
+\end{bmatrix}.
+$
+
+**Solution.** Calculate the nine signed minors:
+
+$
+C=
+\begin{bmatrix}
+-2&-2&2\\
+2&1&-1\\
+-2&1&1
+\end{bmatrix}.
+$
+
+The adjoint is the transpose of the cofactor matrix:
+
+$
+\boxed{
+\operatorname{adj}(A)=C^T=
+\begin{bmatrix}
+-2&2&-2\\
+-2&1&1\\
+2&-1&1
+\end{bmatrix}
+}.
+$
+
+As a check, $|A|=2$ and $A\operatorname{adj}(A)=2I_3$.
+
+### 7 - Distinguish an inconsistent system from a dependent system
+
+**Elements of Mathematics, Class XII (2017) · Chapter 5, Section 5.8 · Practice, not a PYQ**
+
+**Question.** Explain the difference between an inconsistent system and a consistent dependent system, using one example of each.
+
+**Solution.** An inconsistent system has no solution. For example,
+
+$
+x+y=2,\qquad 2x+2y=5.
+$
+
+The left-hand side of the second equation is twice the first, but its right-hand side is not. Subtraction gives $0=1$, so no solution exists.
+
+A consistent dependent system has infinitely many solutions. For example,
+
+$
+x+y=2,\qquad 2x+2y=4.
+$
+
+The second equation is exactly twice the first, so both represent the same line and every point on that line is a solution.
+
+### 8 - Evaluate a triangle area from coordinates
+
+**Elements of Mathematics, Class XII (2017) · Chapter 5, Section 5.7 · Practice, not a PYQ**
+
+**Question.** Find the area of the triangle with vertices $(1,1)$, $(4,1)$ and $(2,5)$.
+
+**Solution.** Use the coordinate determinant:
+
+$
+\begin{aligned}
+\Delta
+&=\frac12\left|
+\begin{vmatrix}1&1&1\\4&1&1\\2&5&1\end{vmatrix}
+\right|\\
+&=\frac12|1(1-5)-1(4-2)+1(20-2)|\\
+&=\frac12|-4-2+18|\\
+&=\frac12(12).
+\end{aligned}
+$
+
+$
+\boxed{\Delta=6\text{ square units}}
+$
+
+### 9 - Find the parameter for a dependent consistent system
+
+**Original CHSE-style practice — not a PYQ**
+
+**Question.** Find $k$ and $m$ if the system
+
+$
+\begin{cases}
+x+2y+z=4,\\
+2x+4y+2z=8,\\
+3x+6y+kz=m
+\end{cases}
+$
+
+has infinitely many solutions.
+
+**Solution.** The first two equations are dependent. For the third equation to be a multiple of the first, its coefficient row must be three times the first row:
+
+$
+(3,6,k)=3(1,2,1),
+$
+
+so $k=3$. The constants must obey the same relation:
+
+$
+m=3(4)=12.
+$
+
+All three equations then represent the same plane, so there are infinitely many solutions.
+
+$
+\boxed{k=3,\quad m=12}
+$
+
+### 10 - Evaluate a third-order determinant using row operations
+
+**Original CHSE-style practice — not a PYQ**
+
+**Question.** Evaluate
+
+$
+D=\begin{vmatrix}
+1&2&3\\
+2&5&8\\
+1&3&4
+\end{vmatrix}
+$
+
+using elementary row operations.
+
+**Solution.** Apply operations that do not change the determinant:
+
+$
+R_2\to R_2-2R_1,
+\qquad
+R_3\to R_3-R_1.
+$
+
+Then
+
+$
+\begin{aligned}
+D
+&=\begin{vmatrix}
+1&2&3\\
+0&1&2\\
+0&1&1
+\end{vmatrix}\\
+&=1\begin{vmatrix}1&2\\1&1\end{vmatrix}\\
+&=1(1-2)=-1.
+\end{aligned}
+$
+
+$
+\boxed{D=-1}
+$
+
 ## Source-count audit
 
 | Source tier | Selected questions |
