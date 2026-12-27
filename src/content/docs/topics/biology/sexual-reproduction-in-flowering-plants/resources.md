@@ -98,9 +98,9 @@ The NEET bank is a selected 20-question practice set, not a complete archive of 
 | Slot | Video | Channel / presenter | Language and coverage record |
 |---|---|---|---|
 | Quick Revision | Not embedded | — | A short, chapter-wide Hindi recap from the Biology/PW-first source family was not independently confirmed in the listings checked for this release. The tab is left empty rather than filling it with an unverified channel or a long one-shot. |
-| Chapter One-Shot | [Sexual Reproduction in Flowering Plants — NCERT + diagrams + PYQs](https://www.youtube.com/watch?v=lW8hbdNGhBE) | NCERT Wallah (Physics Wallah) · Aarushi Tuli Ma'am | Public NCERT Wallah channel post identifies it as a complete NCERT-based one-shot. The channel's public student posts use Hindi; exact runtime is not listed in the accessible video metadata. |
+| Chapter One-Shot | Not embedded | — | A full-chapter Hindi candidate from the official NCERT Wallah channel was found, but the public listing did not independently establish the spoken language of the actual lecture. It remains unembedded until Hindi narration can be verified. |
 
-Public listings: [NCERT Wallah verified YouTube video](https://www.youtube.com/watch?v=lW8hbdNGhBE) · [official NCERT Wallah Telegram post](https://t.me/s/pwncertwallah?before=3391). The video is an additional revision aid; the notes and official syllabus remain authoritative for CHSE scope.
+Search record: [NCERT Wallah public one-shot listing](https://www.youtube.com/watch?v=lW8hbdNGhBE) · [official NCERT Wallah Telegram post](https://t.me/s/pwncertwallah?before=3391). The post establishes channel family and full-chapter coverage, but not audio language. No unsupported video claim is made.
 
 ## Scientific figure provenance and visual audit
 
