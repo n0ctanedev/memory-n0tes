@@ -137,8 +137,13 @@ flowchart TB
 </figure>
 
 <figure>
-  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/2265.png" alt="NCERT seed diagrams including a grass embryo with scutellum, coleoptile and coleorhiza." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
-  <figcaption>Monocot embryo and seed structure · NCERT Fig. 1.15. Scutellum is the single cotyledon; coleoptile encloses the plumule and coleorhiza encloses the radicle.</figcaption>
+  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/2195.png" alt="NCERT labelled grass embryo showing scutellum, plumule, coleoptile, radicle and coleorhiza." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
+  <figcaption>Grass embryo · NCERT Fig. 1.14(b). Scutellum is the single cotyledon; coleoptile encloses the plumule and coleorhiza encloses the radicle.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/2265.png" alt="NCERT figure showing seed structure and fruit examples, including a false fruit." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
+  <figcaption>Seed structure and fruit examples · NCERT Fig. 1.15.</figcaption>
 </figure>
 
 ## Special modes — keep the outcomes separate
