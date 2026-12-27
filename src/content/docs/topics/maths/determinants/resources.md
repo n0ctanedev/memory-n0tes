@@ -11,7 +11,7 @@ sidebar:
 
 ## Syllabus and examination boundary
 
-The governing Board reference is the [Council of Higher Secondary Education Odisha — Mathematics syllabus, 2023–24](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf).
+The governing Board reference is the latest Mathematics syllabus currently listed on the [CHSE Odisha syllabus index](https://chseodisha.nic.in/syllabus/) as **MATHEMATICS (RATIONALISED 2023)**. That index entry links to the [Council-hosted Mathematics syllabus PDF (headed 2023–24)](https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf). The syllabus index was checked on 27 December 2026; no later Mathematics-specific syllabus entry was listed there.
 
 - Determinants is **M4** in Class XII Mathematics and carries **19 teaching periods** in the syllabus.
 - It is part of **Unit II — Algebra**, which carries **10 marks jointly with Matrices**. The Council does not allocate those marks chapter by chapter; 10 marks must not be advertised as a guaranteed Determinants question.
