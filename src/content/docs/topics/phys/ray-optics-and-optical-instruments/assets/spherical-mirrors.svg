@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">Concave and convex spherical mirror ray behaviour</title>
+<desc id="desc">Two side-by-side principal-axis diagrams. Parallel rays converge at the real focus of a concave mirror and diverge as though from the virtual focus of a convex mirror.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-primary-500)"/></marker>
+</defs>
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2">
+  <path d="M35 165H420M480 165H865"/>
+  <path d="M35 165H420M480 165H865" stroke-dasharray="5 6"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="20" font-weight="650">
+  <text x="225" y="40" text-anchor="middle">Concave mirror</text>
+  <text x="675" y="40" text-anchor="middle">Convex mirror</text>
+</g>
+<g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="6" stroke-linecap="round">
+  <path d="M370 75Q425 165 370 255"/>
+  <path d="M530 75Q475 165 530 255"/>
+</g>
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)">
+  <path d="M55 95H360L195 165"/>
+  <path d="M55 165H360L195 165"/>
+  <path d="M55 235H360L195 165"/>
+  <path d="M845 95H540L680 165"/>
+  <path d="M845 165H540"/>
+  <path d="M845 235H540L680 165"/>
+</g>
+<g fill="none" stroke="var(--n0ct-muted)" stroke-width="2.5" stroke-dasharray="7 6">
+  <path d="M680 165L845 95"/>
+  <path d="M680 165L845 235"/>
+</g>
+<g fill="var(--n0ct-accent-500)">
+  <circle cx="195" cy="165" r="6"/>
+  <circle cx="315" cy="165" r="5"/>
+  <circle cx="680" cy="165" r="6"/>
+  <circle cx="585" cy="165" r="5"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="17">
+  <text x="190" y="193">F</text><text x="309" y="193">C</text><text x="359" y="290">P</text>
+  <text x="674" y="193">F</text><text x="580" y="193">P</text><text x="548" y="290">C</text>
+  <text x="210" y="330" text-anchor="middle" fill="var(--n0ct-muted)">Reflected rays meet at F</text>
+  <text x="675" y="330" text-anchor="middle" fill="var(--n0ct-muted)">Backward extensions meet at F</text>
+  <text x="450" y="395" text-anchor="middle" font-size="15" fill="var(--n0ct-muted)">Paraxial rays parallel to the principal axis</text>
+</g>
+</svg>
