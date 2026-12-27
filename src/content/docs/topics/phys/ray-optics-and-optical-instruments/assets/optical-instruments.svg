@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-labelledby="title desc">
+<title id="title">Compound microscope and astronomical refracting telescope</title>
+<desc id="desc">Two schematic optical instruments. A compound microscope shows an objective forming a real inverted intermediate image followed by an eyepiece. An astronomical telescope shows a long focal length objective and a short focal length eyepiece in normal adjustment.</desc>
+<g fill="none" stroke="var(--n0ct-border)" stroke-width="2">
+  <path d="M35 210H420M480 210H865"/>
+</g>
+<g fill="none" stroke="var(--n0ct-secondary-500)" stroke-width="6" stroke-linecap="round">
+  <path d="M110 135Q130 210 110 285M330 135Q350 210 330 285"/>
+  <path d="M540 135Q560 210 540 285M800 135Q820 210 800 285"/>
+</g>
+<g fill="none" stroke="var(--n0ct-primary-500)" stroke-width="3.5" stroke-linecap="round">
+  <path d="M60 150L110 150L225 280L330 210"/>
+  <path d="M60 270L110 270L225 280L330 210"/>
+  <path d="M510 120L540 210L670 210L800 210"/>
+  <path d="M510 300L540 210"/>
+</g>
+<g fill="none" stroke="var(--n0ct-muted)" stroke-width="2" stroke-dasharray="6 6">
+  <path d="M225 280V210"/>
+  <path d="M670 70V350"/>
+  <path d="M540 210H800"/>
+</g>
+<g fill="var(--n0ct-accent-500)">
+  <circle cx="225" cy="280" r="5"/><circle cx="670" cy="210" r="5"/>
+</g>
+<g fill="var(--n0ct-text-primary)" font-family="system-ui,sans-serif" font-size="18">
+  <text x="220" y="42" text-anchor="middle" font-size="21" font-weight="650">Compound microscope</text>
+  <text x="110" y="325" text-anchor="middle">Objective</text><text x="330" y="325" text-anchor="middle">Eyepiece</text>
+  <text x="225" y="305" text-anchor="middle">Intermediate image</text>
+  <text x="670" y="42" text-anchor="middle" font-size="21" font-weight="650">Astronomical telescope</text>
+  <text x="540" y="325" text-anchor="middle">Objective</text><text x="800" y="325" text-anchor="middle">Eyepiece</text>
+  <text x="670" y="380" text-anchor="middle">Common focal plane</text>
+  <text x="450" y="427" text-anchor="middle" font-size="15" fill="var(--n0ct-muted)">Schematic only — not to scale</text>
+</g>
+</svg>
