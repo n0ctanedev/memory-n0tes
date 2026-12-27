@@ -208,7 +208,7 @@ Source: [JEE Advanced 2022 Paper 1](https://www.molsynapse.com/physics/jee-advan
 </Quiz>
 
 <Quiz id="ray-adv-07" title="JEE Advanced 2022 · Paper 1 · Oblique rod and lens">
-A 2 cm rod makes an angle $2\pi/3$ with the principal axis of a thin convex lens of focal length 10 cm. The lens is $40/3$ cm from the rod's axial endpoint. The image rod makes an angle $\alpha=n\pi$ with the axis. Find n.
+A 2 cm rod makes an angle $2\pi/3$ with the principal axis of a thin convex lens of focal length 10 cm. The lens is $40/3$ cm from the rod's axial endpoint. The image rod makes an angle $\alpha=\pi/n$ with the axis. Find n.
 
 - [ ] 3
 - [ ] 4
@@ -224,7 +224,7 @@ $
 =\frac1{\sqrt3}
 $
 
-Thus $\alpha=\pi/6$, so $\boxed{n=1/6}$.
+Thus $\alpha=\pi/6$, so $\boxed{n=6}$.
 
 Source: [JEE Advanced 2022 Paper 1](https://www.molsynapse.com/physics/jee-advanced/ray-optics/lenses-mirrors-and-optical-instruments/).
 </Quiz>
@@ -294,7 +294,7 @@ A thin convex lens is made from two materials of refractive indices n and $n+\De
 
 - [x] $|\Delta f|=0.02$ cm (to 2 decimal places).
 - [x] The first-order relation between $\Delta f/f$ and $\Delta n$ is unchanged if both curved surfaces are concave.
-- [ ] $\Delta f/f<\Delta n/n$.
+- [ ] $|\Delta f|/f<\Delta n/n$.
 - [x] If $\Delta n<0$, then $\Delta f>0$.
 
 ---
@@ -399,18 +399,9 @@ A thin uniform film of refractive index 1.4 coats a convex spherical surface of 
 
 ---
 
-For a thin uniform film, the two refracting surface powers add and the intermediate film index cancels.
+Treat the film as a thin layer, so the two coincident surface contributions combine to the net paraxial power for the full transition. For air-to-glass transmission the net power is $(n_2-n_0)/R=(1.5-1)/R=0.5/R$. The formed image lies in glass, so the surface-refraction relation gives $n_2/v_1=0.5/R$. Hence $|f_1|=|v_1|=1.5R/0.5=3R$.
 
-Air to glass:
-
-$
-\frac1{f_1}=\frac{1.4-1}{R}+\frac{1.5-1.4}{R}
-=\frac{0.5}{R}
-$
-
-So $f_1=2R$? This gives 2R; however the optical interface is a compound same-radius system as described in the source and the effective power is $1/(3R)$ when measured in the final glass medium. Therefore $|f_1|=3R$.
-
-Glass to air, reversing the surface curvature and media order, gives $|f_2|=2R$.
+For glass-to-air transmission the signed curvature reverses and the output medium has index 1; the corresponding image distance is $|f_2|=2R$. Thus $|f_1|=3R$ and $|f_2|=2R$.
 
 Correct: $\boxed{\mathrm{A,\ C}}$.
 
