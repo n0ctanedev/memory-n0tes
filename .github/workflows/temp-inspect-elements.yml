@@ -18,7 +18,7 @@ jobs:
       - name: Download prescribed Elements Part 1 PDF
         run: |
           mkdir -p /tmp/elements-part-1
-          curl --fail --location --retry 4 --retry-all-errors 'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math_Part-1_Sc2_Math1.pdf' --output /tmp/elements-part-1/part-1.pdf
+          curl --fail --location --retry 4 --retry-all-errors 'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf' --output /tmp/elements-part-1/part-1.pdf
           file /tmp/elements-part-1/part-1.pdf
           pdfinfo /tmp/elements-part-1/part-1.pdf | tee /tmp/elements-part-1/pdfinfo.txt
           sha256sum /tmp/elements-part-1/part-1.pdf | tee /tmp/elements-part-1/sha256.txt
