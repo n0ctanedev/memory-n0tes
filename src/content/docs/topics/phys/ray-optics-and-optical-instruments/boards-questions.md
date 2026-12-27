@@ -762,17 +762,10 @@ $
 \qquad (1)
 $
 
-For the second surface, light travels from $n_l$ to $n_m$. Since the lens is thin, the intermediate image distance measured from the second surface is approximately $-v_1$:
+For the second surface, the intermediate image lies to the right of the second surface and acts as a virtual object. Its directed object distance is $+v_1$:
 
 $
-\frac{n_m}{v}-\frac{n_l}{-v_1}
-=\frac{n_m-n_l}{R_2}
-$
-
-Therefore:
-
-$
-\frac{n_m}{v}+\frac{n_l}{v_1}
+\frac{n_m}{v}-\frac{n_l}{v_1}
 =\frac{n_m-n_l}{R_2}
 \qquad (2)
 $
