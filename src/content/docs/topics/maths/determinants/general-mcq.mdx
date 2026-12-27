@@ -108,10 +108,17 @@ $
 - [x] $0$
 - [ ] $2$
 
-**Explanation:** Put $t=\tan^2\theta$ and use $\cot^2\theta=1/t$, $\csc^2\theta=(1+t)/t$ and $\sec^2\theta=1+t$. Expanding and collecting terms gives
+**Explanation:** Put $t=\tan^2\theta$ and use $\cot^2\theta=1/t$, $\csc^2\theta=(1+t)/t$ and $\sec^2\theta=1+t$. Expanding along the first row gives
 
 $
-D=\frac{1-t^2}{5t}-\frac{1-t^2}{5t}=0.
+\begin{aligned}
+D
+&=\frac{(t+1)(5t+6)}{5t}
+-\frac{(t+1)(6t+5)}{5t}
++\frac{t^2-1}{5t}\\
+&=\frac{(t+1)(1-t)+t^2-1}{5t}\\
+&=\frac{1-t^2+t^2-1}{5t}=0.
+\end{aligned}
 $
 
 Therefore the determinant is zero.
