@@ -1,0 +1,607 @@
+---
+title: "Ray Optics and Optical Instruments"
+description: "Complete Class XII Physics notes for CHSE Odisha: reflection, refraction, mirrors, lenses, prisms, total internal reflection, optical fibres, microscopes and telescopes."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Ray optics"
+  - "Optical instruments"
+  - "Reflection"
+  - "Spherical mirrors"
+  - "Mirror formula"
+  - "Refraction"
+  - "Snell's law"
+  - "Total internal reflection"
+  - "Optical fibre"
+  - "Spherical refraction"
+  - "Thin lenses"
+  - "Lens maker formula"
+  - "Lens combinations"
+  - "Prism"
+  - "Minimum deviation"
+  - "Simple microscope"
+  - "Compound microscope"
+  - "Astronomical telescope"
+  - "Magnifying power"
+  - "Cartesian sign convention"
+topic: phys
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import mirrorSvg from './assets/spherical-mirrors.svg?raw';
+import refractionSvg from './assets/refraction-and-tir.svg?raw';
+import lensSvg from './assets/spherical-refraction-and-lenses.svg?raw';
+import prismSvg from './assets/prism-minimum-deviation.svg?raw';
+import instrumentsSvg from './assets/optical-instruments.svg?raw';
+
+# Ray Optics and Optical Instruments
+
+Ray optics treats light as straight-line rays when the dimensions involved are much larger than the wavelength. This model explains image formation by mirrors and lenses, bending at interfaces, total internal reflection, prisms and the working of optical instruments.
+
+## Chapter map
+
+- [CHSE Odisha scope and exam boundaries](#chse-odisha-scope-and-exam-boundaries)
+- [Conventions before solving](#conventions-before-solving)
+- [Reflection by spherical mirrors](#reflection-by-spherical-mirrors)
+- [Refraction at plane surfaces](#refraction-at-plane-surfaces)
+- [Total internal reflection and optical fibres](#total-internal-reflection-and-optical-fibres)
+- [Refraction at spherical surfaces and thin lenses](#refraction-at-spherical-surfaces-and-thin-lenses)
+- [Prisms](#prisms)
+- [Optical instruments](#optical-instruments)
+- [Worked examples](#worked-examples)
+- [Common errors](#common-errors)
+- [Rapid revision](#rapid-revision)
+
+## CHSE Odisha scope and exam boundaries
+
+The CHSE Odisha +2 Physics syllabus places Ray Optics and Optical Instruments in chapter P9. Its prescribed content is:
+
+1. Reflection and spherical mirrors; mirror formula.
+2. Refraction, total internal reflection and optical fibres.
+3. Refraction at spherical surfaces; lenses and the thin-lens formula.
+4. Lens-maker's formula; magnification and power of a lens; combinations of thin lenses in contact.
+5. Refraction through a prism.
+6. Microscopes and astronomical telescopes (reflecting and refracting) and their magnifying powers.
+
+The chapter belongs to the combined Optics unit. The official CHSE document allocates 18 marks to the combined optics unit, not to P9 alone. Do not treat 18 as the weightage of this chapter.
+
+**Entrance-exam overlap:** JEE Main 2027 and NEET UG 2026 also prescribe mirrors, refraction, lenses, total internal reflection, prisms and optical instruments. JEE Advanced 2026 explicitly includes reflection/refraction, curved surfaces, total internal reflection, prism deviation/dispersion and thin-lens combinations, but does not list microscopes or telescopes. The JEE Advanced page for 2027 had not published its syllabus at the time of this audit; its bank is therefore identified as a 2026-syllabus reference.
+
+<Callout tone="tip" title="What is and is not being tested here">
+  The main notes follow the complete CHSE P9 scope. Do not import scattering of sunlight, the human eye/defects of vision, resolving power or other topics from neighbouring textbook discussions merely because they appear in some older question collections. Such content is not part of the P9 list checked here.
+</Callout>
+
+## Conventions before solving
+
+### Cartesian sign convention
+
+Take the direction of incident light as positive. Measure every axial distance from the pole of a mirror, the optical centre of a thin lens, or the vertex of a refracting spherical surface.
+
+- Distances measured along incident light are positive; distances measured opposite to it are negative.
+- Heights above the principal axis are positive; heights below it are negative.
+- Radii of curvature are positive when the centre of curvature lies in the positive direction from the surface vertex and negative when it lies in the negative direction.
+- Angles of incidence and refraction are measured from the normal, never from the surface.
+
+For the usual left-to-right setup, a real object on the left has $u<0$. A real image on the right has $v>0$. The sign of $f$ depends on the optical element: a concave mirror has $f<0$, a convex mirror $f>0$; a convex converging lens has $f>0$, a concave diverging lens $f<0$.
+
+### Do not interchange the mirror and lens equations
+
+For a spherical mirror:
+
+$
+\frac{1}{v}+\frac{1}{u}=\frac{1}{f}
+$
+
+For a thin lens:
+
+$
+\frac{1}{v}-\frac{1}{u}=\frac{1}{f}
+$
+
+The sign difference is not optional. It comes from the distinct geometry of reflection and refraction.
+
+## Reflection by spherical mirrors
+
+A spherical mirror is a part of a hollow sphere. Its reflecting surface may be inward-curved (concave) or outward-curved (convex).
+
+### Important terms
+
+- **Pole (P):** geometric centre of the reflecting surface.
+- **Centre of curvature (C):** centre of the sphere of which the mirror is a part.
+- **Radius of curvature (R):** distance $PC$.
+- **Principal axis:** straight line through P and C.
+- **Principal focus (F):** point on the principal axis where paraxial rays parallel to the axis converge after reflection, or appear to diverge from.
+- **Focal length (f):** distance $PF$.
+
+For a spherical mirror under the paraxial approximation, $f=R/2$. The approximation matters: rays far from the axis do not all meet at exactly one point (spherical aberration).
+
+<ThemeSvg svg={mirrorSvg} />
+
+### Standard rays for drawing mirror images
+
+1. A ray parallel to the principal axis reflects through F for a concave mirror, or appears to come from F for a convex mirror.
+2. A ray through C (or directed towards C for a convex mirror) strikes the mirror normally and retraces its path.
+3. A ray through F (or directed towards F for a convex mirror) reflects parallel to the principal axis.
+4. A ray incident at P reflects with angle of reflection equal to angle of incidence.
+
+Two correctly drawn rays locate the image. Draw a third ray as a check, not as decoration.
+
+### Mirror equation and magnification
+
+The mirror equation relates object distance, image distance and focal length:
+
+$
+\frac{1}{v}+\frac{1}{u}=\frac{1}{f}
+$
+
+Linear magnification is signed:
+
+$
+m=\frac{h'}{h}=-\frac{v}{u}
+$
+
+- $m<0$: image is inverted.
+- $m>0$: image is erect.
+- $|m|>1$: image is enlarged.
+- $|m|<1$: image is diminished.
+
+### Image-formation summary
+
+| Mirror and object position | Image position | Nature and size |
+|---|---|---|
+| Concave, at infinity | At F | Real, inverted, highly diminished |
+| Concave, beyond C | Between C and F | Real, inverted, diminished |
+| Concave, at C | At C | Real, inverted, same size |
+| Concave, between C and F | Beyond C | Real, inverted, enlarged |
+| Concave, at F | At infinity | Real, inverted, highly enlarged in the limiting case |
+| Concave, between F and P | Behind mirror | Virtual, erect, enlarged |
+| Convex, any finite real object position | Between P and F behind mirror | Virtual, erect, diminished |
+
+<Callout tone="note" title="Paraxial limitation">
+  Mirror formulae and $f=R/2$ are used for paraxial rays: rays close to the principal axis and making small angles with it. A diagram drawn with very wide-angle rays may not agree exactly with the paraxial formula.
+</Callout>
+
+## Refraction at plane surfaces
+
+Refraction is the change in direction of light when it crosses an interface because its speed changes. Frequency remains unchanged across a stationary interface; speed and wavelength change.
+
+### Refractive index
+
+Absolute refractive index of a medium:
+
+$
+n=\frac{c}{v}
+$
+
+Here $c$ is the speed of light in vacuum and $v$ is its speed in the medium. For light of a specified wavelength, a larger refractive index means a smaller phase speed.
+
+Relative refractive index of medium 2 with respect to medium 1:
+
+$
+n_{21}=\frac{n_2}{n_1}=\frac{v_1}{v_2}
+$
+
+### Snell's law
+
+For light travelling from medium 1 to medium 2:
+
+$
+n_1\sin i=n_2\sin r
+$
+
+- If $n_2>n_1$, the refracted ray bends towards the normal.
+- If $n_2<n_1$, it bends away from the normal.
+- At normal incidence, $i=r=0$; the ray does not change direction, although its speed and wavelength change.
+
+The path of a refracted ray is reversible: if the direction of travel is reversed, the ray retraces the same path.
+
+### Apparent depth near normal incidence
+
+For a plane interface viewed approximately normally from medium 1 into an object in medium 2:
+
+$
+\frac{\text{real depth}}{\text{apparent depth}}=\frac{n_2}{n_1}
+$
+
+Therefore,
+
+$
+\text{apparent depth}=\text{real depth}\times\frac{n_1}{n_2}
+$
+
+This relation assumes a plane interface and near-normal viewing. Do not apply it to strongly oblique rays without using Snell's law.
+
+### Parallel-sided glass slab
+
+For a slab with parallel faces, the emergent ray is parallel to the incident ray (provided the outside medium is the same on both sides). The ray is shifted sideways; it is not deviated permanently.
+
+If slab thickness is $t$, angle of incidence is $i$, and refraction angle is $r$, lateral displacement is:
+
+$
+d=t\frac{\sin(i-r)}{\cos r}
+$
+
+At normal incidence, $i=r=0$, so lateral displacement is zero. At oblique incidence, the displacement is generally non-zero.
+
+<ThemeSvg svg={refractionSvg} />
+
+## Total internal reflection and optical fibres
+
+Total internal reflection (TIR) occurs only when both conditions hold:
+
+1. Light travels from an optically denser medium to an optically rarer medium ($n_1>n_2$).
+2. The angle of incidence in the denser medium exceeds the critical angle $C$.
+
+At the critical angle, the refracted ray grazes the interface ($r=90^\circ$). Snell's law gives:
+
+$
+\sin C=\frac{n_2}{n_1}
+$
+
+For a medium-to-air interface, $\sin C=1/n$.
+
+- If $i<C$, a refracted ray emerges.
+- If $i=C$, the refracted ray travels along the interface.
+- If $i>C$, total internal reflection occurs.
+
+### Optical fibre
+
+An optical fibre has a high-index core surrounded by lower-index cladding. A ray launched into the core within the fibre's acceptance range can undergo repeated total internal reflections at the core–cladding boundary and travel along the fibre.
+
+**Conditions and purpose:**
+- $n_{\text{core}}>n_{\text{cladding}}$.
+- The internal incidence angle at the boundary must remain greater than the critical angle.
+- The cladding helps confine the optical signal and reduces leakage.
+- Optical fibres transmit light/signals over long distances; they are used in communications and medical endoscopy.
+
+Do not confuse the fibre's guiding mechanism with ordinary reflection from a silvered mirror. TIR is a boundary phenomenon between media and requires the two conditions above.
+
+## Refraction at spherical surfaces and thin lenses
+
+### Refraction at one spherical surface
+
+For paraxial refraction from medium $n_1$ to medium $n_2$ at a spherical interface of radius $R$:
+
+$
+\frac{n_2}{v}-\frac{n_1}{u}=\frac{n_2-n_1}{R}
+$
+
+All distances use the Cartesian convention measured from the surface vertex. This is the starting point for the thin-lens formula and lens-maker relation.
+
+### Lenses and their principal terms
+
+A lens is a transparent refracting medium bounded by two surfaces, at least one of which is curved. A thin lens has thickness small compared with the radii of curvature and the distances of interest.
+
+- A **convex lens** is thicker at the centre than at the edges in air; it is converging and has positive focal length.
+- A **concave lens** is thinner at the centre than at the edges in air; it is diverging and has negative focal length.
+- **Optical centre:** point on the principal axis through which a paraxial ray passes with negligible angular deviation for a thin lens.
+- **Principal foci:** points on the axis associated with parallel incident or emergent rays.
+
+### Thin-lens equation
+
+$
+\frac{1}{v}-\frac{1}{u}=\frac{1}{f}
+$
+
+Linear magnification:
+
+$
+m=\frac{h'}{h}=\frac{v}{u}
+$
+
+Unlike a mirror, a thin lens has no minus sign in this Cartesian magnification expression.
+
+### Lens-maker's formula
+
+For a thin lens of refractive index $n_l$ in a surrounding medium of refractive index $n_m$:
+
+$
+\frac{1}{f}=\left(\frac{n_l}{n_m}-1\right)\left(\frac{1}{R_1}-\frac{1}{R_2}\right)
+$
+
+In air, $n_m\approx1$, so:
+
+$
+\frac{1}{f}=(\mu-1)\left(\frac{1}{R_1}-\frac{1}{R_2}\right)
+$
+
+For a biconvex lens with light travelling left to right, $R_1>0$ and $R_2<0$. Keep the sign of the second radius; do not insert two positive magnitudes into the signed formula.
+
+<ThemeSvg svg={lensSvg} />
+
+### Power of a lens
+
+Power is the reciprocal of focal length measured in metres:
+
+$
+P=\frac{1}{f(\mathrm m)}
+$
+
+The SI unit is the dioptre (D). A converging lens has positive power; a diverging lens has negative power.
+
+For focal length in centimetres:
+
+$
+P(\mathrm D)=\frac{100}{f(\mathrm{cm})}
+$
+
+### Thin lenses in contact
+
+For thin lenses in contact with coincident principal axes, their powers add:
+
+$
+P_{\mathrm{eq}}=P_1+P_2+\cdots+P_n
+$
+
+Equivalently,
+
+$
+\frac{1}{F}=\frac{1}{f_1}+\frac{1}{f_2}+\cdots+\frac{1}{f_n}
+$
+
+Use signed focal lengths. A convex and concave lens can cancel if their powers are equal in magnitude and opposite in sign.
+
+## Prisms
+
+A prism is a transparent refracting medium bounded by two plane refracting faces inclined at an angle $A$, called the angle of prism.
+
+At the first face, the ray bends towards the normal on entering a denser prism. At the second face, it bends away from the normal on emerging into a rarer medium. The overall change in direction is the angle of deviation $\delta$.
+
+### Prism geometry
+
+For the internal refraction angles $r_1$ and $r_2$:
+
+$
+A=r_1+r_2
+$
+
+For incidence $i$ and emergence $e$:
+
+$
+\delta=i+e-A
+$
+
+### Minimum deviation
+
+As the angle of incidence changes, the deviation first decreases, reaches a minimum, then increases. At minimum deviation the path is symmetric:
+
+$
+i=e,\qquad r_1=r_2=\frac A2
+$
+
+The refractive index of the prism relative to the surrounding medium is:
+
+$
+\mu=\frac{\sin\left(\frac{A+\delta_m}{2}\right)}{\sin\left(\frac A2\right)}
+$
+
+Use degrees consistently when working with degree-based angles.
+
+<ThemeSvg svg={prismSvg} />
+
+For a thin prism and small angles in radians:
+
+$
+\delta\approx(\mu-1)A
+$
+
+This is a small-angle approximation, not the exact prism equation. The deviation grows with prism angle and with the refractive index relative to the surrounding medium.
+
+## Optical instruments
+
+An optical instrument uses mirrors and/or lenses to form an image that can be viewed conveniently. Magnifying power is an angular ratio:
+
+$
+M=\frac{\text{angle subtended by final image at the eye}}{\text{angle subtended by the object at the unaided eye at the near point}}
+$
+
+Here $D$ denotes the least distance of distinct vision, conventionally $25\,\mathrm{cm}$ for a normal eye in these formulae.
+
+### Simple microscope (magnifying glass)
+
+A simple microscope is a single convex lens of short focal length. The object is placed within its focal length, producing a virtual, erect and magnified image.
+
+- Final image at infinity (relaxed eye):
+
+$
+M_\infty=\frac Df
+$
+
+- Final image at the near point:
+
+$
+M_D=1+\frac Df
+$
+
+A smaller focal length gives greater angular magnification. The instrument does not create a real enlarged image on a screen in these normal magnifying configurations.
+
+### Compound microscope
+
+A compound microscope uses:
+- an **objective lens** of very short focal length, placed close to the object; and
+- an **eyepiece** acting as a simple microscope.
+
+The objective forms a real, inverted, enlarged intermediate image. The eyepiece magnifies this intermediate image, producing a final virtual image. The final image is inverted relative to the original object.
+
+For tube length $L$ (approximate separation between the objective's image focal region and the eyepiece in the standard long-tube approximation):
+
+- Final image at infinity:
+
+$
+M_\infty\approx\frac L{f_o}\frac D{f_e}
+$
+
+- Final image at the near point:
+
+$
+M_D\approx\frac L{f_o}\left(1+\frac D{f_e}\right)
+$
+
+The magnitude is shown; the final image is inverted. These expressions use the standard textbook approximation that the objective's linear magnification magnitude is $L/f_o$. For exact numerical image placement, solve the objective and eyepiece lens equations sequentially.
+
+### Astronomical refracting telescope
+
+A refracting astronomical telescope uses a long-focal-length objective and a short-focal-length eyepiece. The objective forms a real, inverted, diminished image of a distant object near its focal plane. The eyepiece magnifies this image.
+
+For normal adjustment (final image at infinity):
+
+$
+|M|=\frac{f_o}{f_e}
+$
+
+The angular magnification is negative in the usual sign convention because the final image is inverted:
+
+$
+M=-\frac{f_o}{f_e}
+$
+
+The tube length is:
+
+$
+L=f_o+f_e
+$
+
+For final image at the near point, the magnitude is:
+
+$
+|M_D|=\frac{f_o}{f_e}\left(1+\frac{f_e}{D}\right)
+$
+
+### Astronomical reflecting telescope
+
+A reflecting telescope uses a concave primary mirror as its objective. A small secondary mirror directs the converging beam towards the eyepiece. It avoids chromatic aberration at the objective because reflection does not depend on wavelength in the way refraction does. Large mirrors can be supported from behind, making large collecting apertures practical.
+
+<ThemeSvg svg={instrumentsSvg} />
+
+### Refracting vs reflecting telescope
+
+| Refracting telescope | Reflecting telescope |
+|---|---|
+| Objective is a convex lens | Objective is a concave mirror |
+| Can suffer chromatic aberration | No objective-lens chromatic aberration |
+| Large objective lenses are harder to support | Large primary mirrors can be supported from behind |
+| Lens surfaces can absorb light | Mirror coatings can be renewed/replaced |
+| Often has a longer tube for comparable focal lengths | Optical folding can make the instrument more compact |
+
+## Worked examples
+
+### Example 1 — spherical mirror
+
+A concave mirror has focal length $-15\,\mathrm{cm}$. An object is placed $30\,\mathrm{cm}$ in front of it. Find image distance and magnification.
+
+**Step 1: assign signs.** For a real object to the left, $u=-30\,\mathrm{cm}$. For a concave mirror, $f=-15\,\mathrm{cm}$.
+
+**Step 2: use the mirror equation.**
+
+$
+\frac1v+\frac1{-30}=\frac1{-15}
+$
+
+$
+\frac1v=-\frac1{15}+\frac1{30}=-\frac1{30}
+$
+
+Thus $v=-30\,\mathrm{cm}$.
+
+**Step 3: magnification.**
+
+$
+m=-\frac vu=-\frac{-30}{-30}=-1
+$
+
+The image is real, inverted and the same size as the object, formed at C.
+
+### Example 2 — refraction through a plane surface
+
+A coin is $12\,\mathrm{cm}$ below the surface of water ($n_w=4/3$). It is viewed nearly normally from air. Find its apparent depth.
+
+$
+d_{\mathrm{app}}=12\times\frac{1}{4/3}=9\,\mathrm{cm}
+$
+
+The coin appears $9\,\mathrm{cm}$ below the surface, i.e. $3\,\mathrm{cm}$ shallower than its real position.
+
+### Example 3 — critical angle
+
+Find the critical angle for light travelling from glass of refractive index $1.5$ to air.
+
+$
+\sin C=\frac{1}{1.5}=\frac23
+$
+
+$
+C=\sin^{-1}\left(\frac23\right)\approx41.8^\circ
+$
+
+TIR occurs only for incidence greater than $41.8^\circ$, measured inside the glass.
+
+### Example 4 — lens in a surrounding medium
+
+A thin symmetric biconvex glass lens has $\mu_l=1.5$ and radii $R_1=+20\,\mathrm{cm}$ and $R_2=-20\,\mathrm{cm}$. Find its focal length in air.
+
+$
+\frac1f=(1.5-1)\left(\frac1{20}-\frac1{-20}\right)
+$
+
+$
+\frac1f=0.5(0.1)=0.05\,\mathrm{cm}^{-1}
+$
+
+So $f=20\,\mathrm{cm}$ and the lens is converging.
+
+### Example 5 — prism at minimum deviation
+
+A prism has $A=60^\circ$ and minimum deviation $\delta_m=40^\circ$. Find its refractive index relative to air.
+
+$
+\mu=\frac{\sin 50^\circ}{\sin30^\circ}
+=2\sin50^\circ\approx1.532
+$
+
+At minimum deviation, $i=e=50^\circ$ and $r_1=r_2=30^\circ$.
+
+### Example 6 — astronomical telescope
+
+An astronomical telescope has objective focal length $100\,\mathrm{cm}$ and eyepiece focal length $5\,\mathrm{cm}$. Find its normal-adjustment magnifying power and tube length.
+
+$
+|M|=\frac{100}{5}=20
+$
+
+$
+L=100+5=105\,\mathrm{cm}
+$
+
+The final image is inverted, so signed $M=-20$.
+
+## Common errors
+
+1. **Using one formula for mirrors and lenses:** mirror equation has $+1/u$; lens equation has $-1/u$.
+2. **Ignoring the sign of $R_2$:** for a biconvex lens with light travelling left to right, $R_2$ is negative.
+3. **Using absolute refractive indices at an interface:** use the ratio $n_2/n_1$ or Snell's law with both indices.
+4. **Applying TIR from rarer to denser medium:** TIR is possible only from denser to rarer.
+5. **Saying TIR happens at $i=C$:** at $i=C$, the refracted ray grazes the surface; TIR requires $i>C$.
+6. **Confusing actual and apparent depth:** the observer's medium belongs in the numerator of the apparent-depth expression.
+7. **Adding focal lengths of contact lenses:** add powers, or add reciprocals of signed focal lengths.
+8. **Using prism minimum-deviation symmetry at every incidence:** $i=e$ and $r_1=r_2$ hold only at minimum deviation.
+9. **Dropping the sign of telescope magnification:** the magnitude is $f_o/f_e$, but the image is inverted.
+10. **Using the near-point microscope formula when the final image is at infinity:** use the condition stated in the question.
+
+## Rapid revision
+
+- Mirror: $1/v+1/u=1/f$, $m=-v/u$, $f=R/2$.
+- Refraction: $n_1\sin i=n_2\sin r$; frequency remains unchanged.
+- Plane interface: apparent depth $=$ real depth $\times n_{\mathrm{observer}}/n_{\mathrm{object}}$ (near normal).
+- TIR: denser to rarer and $i>C$; $\sin C=n_2/n_1$.
+- Spherical surface: $n_2/v-n_1/u=(n_2-n_1)/R$.
+- Lens: $1/v-1/u=1/f$, $m=v/u$.
+- Lens maker: $1/f=(n_l/n_m-1)(1/R_1-1/R_2)$.
+- Contact lenses: $P_{\mathrm{eq}}=\sum P_i$.
+- Prism: $A=r_1+r_2$, $\delta=i+e-A$; at minimum deviation $i=e$, $r_1=r_2=A/2$.
+- Microscope: objective gives the first real inverted image; eyepiece magnifies it.
+- Telescope in normal adjustment: $M=-f_o/f_e$, $L=f_o+f_e$.
+
+For equations in one place, use the [chapter Formula Sheet](/topics/phys/ray-optics-and-optical-instruments/formula-sheet/). For full proof steps, use [Derivations](/topics/phys/ray-optics-and-optical-instruments/derivations/).
