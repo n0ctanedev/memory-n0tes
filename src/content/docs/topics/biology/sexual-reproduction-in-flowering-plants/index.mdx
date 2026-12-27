@@ -14,7 +14,7 @@ tags:
   - Male gametophyte
   - Megasporogenesis
   - Embryo sac
-  - Megagametogenesis
+  - Microgametogenesis
   - Pollination
   - Outbreeding devices
   - Pollen-pistil interaction
@@ -27,23 +27,21 @@ tags:
   - Polyembryony
 ---
 
-import { Tabs, TabItem, Callout } from '@astrojs/starlight/components';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
 # Sexual Reproduction in Flowering Plants
 
 <Tabs syncKey="biology-srfp-revision">
   <TabItem label="Quick Revision">
-    No short Hindi-language recap was independently verified for this chapter. The search gap is recorded in [Resources](./resources/).
   </TabItem>
   <TabItem label="Chapter One-Shot">
-    <div class="revision-video-embed">
-      <iframe src="https://www.youtube-nocookie.com/embed/lW8hbdNGhBE" title="Sexual Reproduction in Flowering Plants — NCERT Wallah one-shot by Aarushi Tuli Ma'am" width="100%" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </div>
-    <p>NCERT Wallah · Aarushi Tuli Ma'am · Published: 21 September 2025 · Hindi instruction supported by the educator's public Hindi-language channel context; runtime not listed in the accessible listing.</p>
+    <iframe class="revision-video-embed" src="https://www.youtube-nocookie.com/embed/lW8hbdNGhBE" title="Sexual Reproduction in Flowering Plants — NCERT Wallah one-shot by Aarushi Tuli Ma'am" width="100%" height="auto" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <p>NCERT Wallah · Aarushi Tuli Ma'am · Published: 21 September 2025 · Runtime not listed.</p>
   </TabItem>
 </Tabs>
 
-<Callout variant="info" title="Syllabus and exam scope">
+<Callout tone="info" title="Syllabus and exam scope">
   This chapter is **Botany B1** in the CHSE Odisha Biology syllabus and is also included in NEET UG Biology. The CHSE Unit VI Botany allocation is **5 marks shared within the unit**, not a guaranteed five marks for this chapter alone. JEE has no Biology paper, so no JEE bank or JEE-only extension is made.
 </Callout>
 
@@ -118,11 +116,11 @@ A pollen grain is the immature male gametophyte at the time it is shed.
 Most angiosperms shed pollen at the **two-celled stage** (vegetative cell + generative cell). In some species the generative cell divides before pollen shedding, so the pollen is released at the **three-celled stage** (one vegetative cell + two male gametes). A pollen grain is not the same thing as a male gamete.
 
 <figure>
-  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/1893.png" alt="NCERT diagram of a mature embryo sac showing its cells and nuclei." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
-  <figcaption>This image is the female gametophyte figure; the two-cell and three-cell pollen-grain forms are described in the text and shown in the dedicated process sheet.</figcaption>
+  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/1642.png" alt="NCERT diagram showing pollen-grain development from the microspore, including the vegetative cell, generative cell and later two male gametes." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
+  <figcaption>Pollen development · NCERT Fig. 1.5(b). A two-celled pollen grain has a vegetative cell and a generative cell; the generative cell later forms two male gametes.</figcaption>
 </figure>
 
-**Pollen viability** varies greatly among species. In cereals such as rice and wheat it may last only about 30 minutes after release, whereas in some members of Rosaceae, Leguminosae and Solanaceae it may last for months. Viable pollen can be preserved for long periods in liquid nitrogen at $-196^\\circ\\text{C}$; such stored pollen is used in pollen banks and plant-breeding programmes.
+**Pollen viability** varies greatly among species. In cereals such as rice and wheat it may last only about 30 minutes after release, whereas in some members of Rosaceae, Leguminosae and Solanaceae it may last for months. Viable pollen can be preserved for long periods in liquid nitrogen at $-196^\circ\text{C}$; such stored pollen is used in pollen banks and plant-breeding programmes.
 
 ### 2.4 Development of the male gametophyte
 
@@ -347,8 +345,8 @@ A dicot embryo typically passes through proembryo, globular and heart-shaped sta
 </figure>
 
 <figure>
-  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/2265.png" alt="NCERT diagram comparing seed structures and a monocot grass embryo with scutellum, coleoptile and coleorhiza." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
-  <figcaption>Seed structure and monocot embryo · NCERT Fig. 1.15. Study the monocot embryo labels alongside the dicot figure.</figcaption>
+  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/2195.png" alt="NCERT labelled grass embryo showing the scutellum, plumule, coleoptile, radicle and coleorhiza." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
+  <figcaption>Grass embryo · NCERT Fig. 1.14(b). Study the scutellum, coleoptile and coleorhiza alongside the dicot figure.</figcaption>
 </figure>
 
 ### 8.3 Seed formation
@@ -362,6 +360,12 @@ After fertilisation, the ovule develops into a **seed**.
 - Persistent nucellus in the seed is called **perisperm** (e.g. black pepper and beet).
 
 **Seed germination** requires suitable moisture, oxygen and temperature. Dormancy delays germination until conditions are favourable.
+
+<figure>
+  <img src="https://philoid.com/assets/ncert/2026/lebo101/OEBPS/Images/2265.png" alt="NCERT figure showing seed structure and examples of fruit development, including false fruit." loading="lazy" style="max-width:100%;max-height:min(70vh,760px);height:auto;object-fit:contain" />
+  <figcaption>Seed structure and fruit examples · NCERT Fig. 1.15. Retain the distinctions between seed parts and accessory fruit structures.</figcaption>
+</figure>
+
 
 ### 8.4 Fruit formation
 
