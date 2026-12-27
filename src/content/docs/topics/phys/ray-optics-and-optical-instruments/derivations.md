@@ -133,19 +133,25 @@ $
 n_1\sin i=n_2\sin r
 $
 
-At the surface, the small angles are related by $i\approx\gamma-\alpha$ and $r\approx\gamma-\beta$ for the usual orientation. Therefore:
+At the surface, for the usual left-to-right orientation, the angle of incidence is the sum of the incident-ray inclination and the normal inclination, while the refracted-ray angle is their difference:
 
 $
-n_1(\gamma-\alpha)=n_2(\gamma-\beta)
+i\approx\alpha+\gamma,\qquad r\approx\gamma-\beta
+$
+
+Snell's law then gives:
+
+$
+n_1(\alpha+\gamma)=n_2(\gamma-\beta)
 $
 
 Rearranging:
 
 $
-n_2\beta-n_1\alpha=(n_2-n_1)\gamma
+n_2\beta+n_1\alpha=(n_2-n_1)\gamma
 $
 
-For small angles, $\alpha\approx h/(-u)$, $\beta\approx h/v$ and $\gamma\approx h/R$ when the geometry is taken with directed Cartesian distances. Substituting the directed-distance forms and cancelling the common height gives:
+For directed distances, $\alpha\approx-h/u$, $\beta\approx h/v$ and $\gamma\approx h/R$. Substituting these expressions and cancelling the common height gives:
 
 $
 \boxed{\frac{n_2}{v}-\frac{n_1}{u}=\frac{n_2-n_1}{R}}
@@ -242,10 +248,10 @@ $
 \frac1{v_1}-\frac1u=\frac1{f_1}
 $
 
-Second lens:
+Second lens: the intermediate image is a virtual object to the second lens, so its directed object distance is $u_2=+v_1$:
 
 $
-\frac1v-\frac1{-v_1}=\frac1{f_2}
+\frac1v-\frac1{v_1}=\frac1{f_2}
 $
 
 Add:
