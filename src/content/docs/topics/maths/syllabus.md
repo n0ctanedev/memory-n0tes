@@ -16,7 +16,7 @@ sidebar:
 | [Relations and Functions](/topics/maths/relations-and-functions/) | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
 | Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
 | [Matrices](/topics/maths/matrices/) | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
-| Determinants | Included; Unit II (10 marks shared) | Included — Unit 3. | Not included. |
+| [Determinants](/topics/maths/determinants/) | Included; Unit II (10 marks shared with Matrices); 19 teaching periods | Included — Unit 3. | Not included. |
 | [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
 | [Applications of Derivatives](/topics/maths/applications-of-derivatives/) | Included; Unit III (35 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |
 | [Integrals](/topics/maths/integrals/) | Included; Unit III (35 marks shared) | Included — Unit 8, Integral Calculus. | Not included. |
@@ -83,7 +83,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 
 ### M4. Determinants
 
-**CHSE Odisha**
+**CHSE Odisha — 19 teaching periods**
 - Determinants of square matrices up to order 3 × 3.
 - Minors, cofactors and area of a triangle using determinants.
 - Adjoint and inverse of a square matrix.
@@ -94,7 +94,14 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Unit 3: determinants and matrices of order 2 and 3; evaluation; area of triangles; adjoint and inverse; consistency and simultaneous linear equations in two or three variables.
 - No separate official chapter weightage.
 
-**NEET UG 2026:** Not applicable.
+**JEE Advanced 2026 — latest published syllabus reference**
+- Determinants up to order 3; minors and cofactors; properties and evaluation.
+- Adjoint and inverse of a square matrix; elementary row and column transformations.
+- Systems of linear equations and their consistency.
+- **Entrance extension:** advanced row/column simplification and additional determinant/adjugate identities are separated from the CHSE core in the overview and formula sheet.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 27 December 2026. The 2026 list is a provisional reference, not confirmed 2027 scope.
+
+**NEET UG 2026:** Not applicable — NEET has no Mathematics paper.
 
 ### M5. Continuity and Differentiability
 
