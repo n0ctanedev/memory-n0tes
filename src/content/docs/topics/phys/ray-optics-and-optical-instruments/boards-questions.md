@@ -811,7 +811,7 @@ $
 At the second surface:
 
 $
-\frac1v+\frac{n_l}{v_1}=\frac{1-n_l}{R_2}
+\frac1v-\frac{n_l}{v_1}=\frac{1-n_l}{R_2}
 \qquad (2)
 $
 
