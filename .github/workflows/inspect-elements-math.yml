@@ -14,24 +14,26 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Download branch archive
-        run: |
-          set -euxo pipefail
-          mkdir source
-          curl --fail --location --retry 4 --retry-all-errors \
-            'https://github.com/n0ctanedev/memory-n0tes/archive/refs/heads/research/inverse-trig-elements-source.tar.gz' \
-            --output source.tar.gz
-          tar -xzf source.tar.gz --strip-components=1 -C source
+      - name: Configure Git SHA-256 object format
+        run: git config --global init.defaultObjectFormat sha256
+      - name: Checkout branch
+        uses: actions/checkout@v4
+        with:
+          ref: research/inverse-trig-elements-source
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22.22.0
-      - name: Install locked dependencies
-        working-directory: source
-        run: npm ci
+          node-version: 22.23.4
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Install Chromium for Mermaid browser validation
+        run: npx playwright install --with-deps chromium
+      - name: Validate Biology Mermaid diagrams
+        run: npm run check:mermaid
       - name: Run all repository checks
-        working-directory: source
         run: npm run check
       - name: Build production site
-        working-directory: source
         run: npm run build
+        env:
+          SITE_URL: https://n0ctanedev.github.io
+          BASE_PATH: /memory-n0tes
