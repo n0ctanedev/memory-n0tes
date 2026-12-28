@@ -11,9 +11,9 @@
       .curve-c{stroke:var(--n0ct-accent);stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
       .asymptote{stroke:var(--n0ct-text-muted);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
       .panel{fill:var(--n0ct-surface);fill-opacity:.12;stroke:var(--n0ct-text-muted);stroke-opacity:.28;stroke-width:1}
-      .title{font:600 16px inherit;fill:var(--n0ct-text-primary)}
-      .label{font:12px inherit;fill:var(--n0ct-text-muted)}
-      .tag{font:11px inherit;fill:var(--n0ct-text-muted)}
+      .title{font-family:inherit;font-size:16px;font-weight:600;fill:var(--n0ct-text-primary)}
+      .label{font-family:inherit;font-size:12px;fill:var(--n0ct-text-muted)}
+      .tag{font-family:inherit;font-size:11px;fill:var(--n0ct-text-muted)}
     </style>
   </defs>
   <g transform="translate(10 10)">
