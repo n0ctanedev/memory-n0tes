@@ -4,8 +4,6 @@ on:
   push:
     branches:
       - research/inverse-trig-elements-source
-    paths:
-      - .github/workflows/inspect-elements-math.yml
 
 permissions:
   contents: read
