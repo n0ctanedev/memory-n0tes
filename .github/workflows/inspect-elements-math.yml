@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout branch
         uses: actions/checkout@v4
+        with:
+          ref: research/inverse-trig-elements-source
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
