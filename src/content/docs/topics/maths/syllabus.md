@@ -20,7 +20,7 @@ sidebar:
 | [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
 | [Applications of Derivatives](/topics/maths/applications-of-derivatives/) | Included; Unit III (35 marks shared) | Included — Unit 7, Applications of Derivatives. | Not included. |
 | [Integrals](/topics/maths/integrals/) | Included; Unit III (35 marks shared) | Included — Unit 8, Integral Calculus. | Not included. |
-| Applications of the Integrals | Included; Unit III (35 marks shared) | Included — Unit 8, area under curves. | Not included. |
+| [Applications of the Integrals](/topics/maths/applications-of-integrals/) | Included; Unit III (35 marks shared) | Included — Unit 8, area under curves. | Not included. |
 | Differential Equations | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 9, Differential Equations. | Not included. |
 | [Vectors](/topics/maths/vector-algebra/) | Included; Unit IV (14 marks shared with Three-Dimensional Geometry) | Included — Unit 12, Vector Algebra. | Not included. |
 | Three-Dimensional Geometry | Included; Unit IV (14 marks shared) | Partial — included in Unit 11; JEE additionally specifies space-coordinate distance/section tools and broader line methods. Skew lines and shortest distance are also CHSE-prescribed. | Not included. |
