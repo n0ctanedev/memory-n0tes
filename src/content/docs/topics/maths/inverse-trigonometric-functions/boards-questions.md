@@ -103,7 +103,7 @@ The questions are restated from the inspected Odisha State Bureau *Elements of M
 
 **Question.** If $\theta=\cos^{-1}x+\sin^{-1}x-\tan^{-1}x$ for $x\ge0$, find the smallest interval containing every value of $\theta$.
 
-**Answer / working.** The complementary identity gives $\cos^{-1}x+\sin^{-1}x=\pi/2$. For $x\ge0$, $\tan^{-1}x\in[0,\pi/2)$. Thus $\theta=\pi/2-\tan^{-1}x\in(0,\pi/2]$. The value $\pi/2$ occurs at $x=0$, while $0$ is only approached as $x\to\infty$. The interval is $\boxed{(0,\pi/2]}$.
+**Answer / working.** Because both inverse sine and inverse cosine are defined, $x\in[0,1]$. The complementary identity gives $\cos^{-1}x+\sin^{-1}x=\pi/2$, so $\theta=\pi/2-\tan^{-1}x\in[\pi/4,\pi/2]$. Among the supplied choices, the smallest interval containing this full range is $\boxed{(0,\pi/2]}$.
 
 ### 12 - A sum of squared secant and cosecant values
 
