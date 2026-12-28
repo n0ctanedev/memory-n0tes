@@ -14,7 +14,7 @@ sidebar:
 | CHSE Class XII chapter | CHSE Odisha status / official weightage | JEE Main 2027 | NEET UG 2026 |
 |---|---|---|---|
 | [Relations and Functions](/topics/maths/relations-and-functions/) | Included; Unit I (8 marks shared with Inverse Trigonometric Functions) | Partial — relations/functions are included; JEE additionally specifies sets, composition and “into” functions. | Not included — NEET has no Mathematics paper. |
-| Inverse Trigonometric Functions | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
+| [Inverse Trigonometric Functions](/topics/maths/inverse-trigonometric-functions/) | Included; Unit I (8 marks shared) | Included — Unit 14, Trigonometry. | Not included. |
 | [Matrices](/topics/maths/matrices/) | Included; Unit II (10 marks shared with Determinants) | Included — Unit 3, Matrices and Determinants. | Not included. |
 | [Determinants](/topics/maths/determinants/) | Included; Unit II (10 marks shared with Matrices); 19 teaching periods | Included — Unit 3. | Not included. |
 | [Continuity and Differentiability](/topics/maths/continuity-and-differentiability/) | Included; Unit III (35 marks shared across five calculus chapters) | Included — Unit 7, Limit, Continuity and Differentiability. | Not included. |
@@ -62,7 +62,7 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Unit 14: trigonometric identities and functions; inverse trigonometric functions and their properties.
 - **Entrance extension:** broader trigonometric-function/identity scope beyond the CHSE chapter's stated inverse-trigonometric focus.
 
-**JEE Advanced 2026 (latest published on 26 December 2026):** includes broader three-dimensional line and plane geometry, including plane equations, point-to-plane distance and angles involving planes. These topics are kept in a separate Advanced extension. The official 2027 syllabus page was still marked “Coming soon” at the audit date; recheck before the next exam cycle.
+**JEE Advanced 2026 (latest published on 28 December 2026):** inverse trigonometric functions (principal value only) and their elementary properties. The official 2027 syllabus page was still marked “Coming soon” at the audit date; recheck when it is published.
 
 **NEET UG 2026:** Not applicable.
 
