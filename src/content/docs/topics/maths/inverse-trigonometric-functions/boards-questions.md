@@ -129,7 +129,7 @@ The questions are restated from the inspected Odisha State Bureau *Elements of M
 
 **Question.** Decide whether $\cos^{-1}(4/5)+\tan^{-1}(2/3)=\tan^{-1}(17/6)$ is true or false. Justify.
 
-**Answer / working.** True. Let $A=\cos^{-1}(4/5)$, so $\sin A=3/5$, and $B=\tan^{-1}(2/3)$. Both angles are acute. Then $\tan(A+B)=\frac{3/5+2/3}{1-(3/5)(2/3)}=17/6$. Since $A+B<\pi/2$, its principal inverse tangent is exactly $A+B$.
+**Answer / working.** True. Let $A=\cos^{-1}(4/5)$, so $\sin A=3/5$, and $B=\tan^{-1}(2/3)$. Both angles are acute. Then $\tan(A+B)=\frac{3/4+2/3}{1-(3/4)(2/3)}=\frac{17/12}{1/2}=17/6$. Since $A+B<\pi/2$, its principal inverse tangent is exactly $A+B$.
 
 ### 3 - An arctangent–arccotangent sum
 
