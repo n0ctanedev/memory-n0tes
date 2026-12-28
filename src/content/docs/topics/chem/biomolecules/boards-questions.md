@@ -11,7 +11,7 @@ sidebar:
 
 **30 questions exactly · CHSE Chemistry Question Bank 2023, Unit X: 20 Group C prompts + 10 Group D long-answer prompts.**
 
-The 2-, 3- and 5-mark sections are suggested answer-depth groupings, not official per-question allocations. The source is an official CHSE practice bank, not an annual Board examination paper. See [Resources](../resources/) for the source audit.
+The 2-, 3- and 5-mark sections are suggested answer-depth groupings, not official per-question allocations. The source is an official CHSE practice bank, not an annual Board examination paper. See [Resources](./resources.md) for the source audit.
 
 ## Quick navigation
 
