@@ -363,14 +363,18 @@ For $k\in\mathbb Z$ and $x$ in the indicated interval:
 
 {/* reference-formula */}
 $
-\boxed{\sin^{-1}(\sin x)=(-1)^k(x-k\pi),\quad
-k\pi-\frac\pi2\le x\le k\pi+\frac\pi2}
+\boxed{\begin{aligned}
+\sin^{-1}(\sin x)&=(-1)^k(x-k\pi),\\
+k\pi-\frac\pi2&\le x\le k\pi+\frac\pi2
+\end{aligned}}
 $
 
 {/* reference-formula */}
 $
-\boxed{\tan^{-1}(\tan x)=x-k\pi,\quad
-k\pi-\frac\pi2<x<k\pi+\frac\pi2}
+\boxed{\begin{aligned}
+\tan^{-1}(\tan x)&=x-k\pi,\\
+k\pi-\frac\pi2&<x<k\pi+\frac\pi2
+\end{aligned}}
 $
 
 {/* reference-formula */}
@@ -393,15 +397,13 @@ These are branch-reduction rules, not identities that remove the need to check t
 
 Let $A=\tan^{-1}x$ and $B=\tan^{-1}y$. Then $A,B\in(-\pi/2,\pi/2)$ and
 $
-\tan(A+B)=\frac{x+y}{1-xy},
-\qquad 1-xy\ne0.
+\tan(A+B)=\frac{x+y}{1-xy},\quad 1-xy\ne0.
 $
 When $1-xy>0$, the sum lies in $(-\pi/2,\pi/2)$ and the inverse-tangent formula applies without a $\pi$ correction. When $1-xy<0$, determine the quadrant of $A+B$ before selecting the principal value. In particular, for $x,y>0$ and $xy>1$, add $\pi$ to the principal arctangent of the quotient; for $x,y<0$ and $xy>1$, subtract $\pi$.
 
 Similarly,
 $
-\tan(A-B)=\frac{x-y}{1+xy},
-\qquad 1+xy\ne0.
+\tan(A-B)=\frac{x-y}{1+xy},\quad 1+xy\ne0.
 $
 Do not suppress the quadrant check when $1+xy<0$.
 
@@ -409,13 +411,11 @@ Do not suppress the quadrant check when $1+xy<0$.
 
 For $0\le x\le1$:
 $
-\tan\left(\frac12\sin^{-1}x\right)
-=\frac{x}{1+\sqrt{1-x^2}}.
+\tan\left(\frac12\sin^{-1}x\right)=\frac{x}{1+\sqrt{1-x^2}}.
 $
 For $-1<x\le1$:
 $
-\tan\left(\frac12\cos^{-1}x\right)
-=\sqrt{\frac{1-x}{1+x}}.
+\tan\left(\frac12\cos^{-1}x\right)=\sqrt{\frac{1-x}{1+x}}.
 $
 
 ### Equation strategy
