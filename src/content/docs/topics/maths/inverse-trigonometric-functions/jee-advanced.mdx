@@ -193,36 +193,17 @@ Evaluate $\cot\left(\sum_{n=1}^{23}\cot^{-1}\left(1+\sum_{k=1}^{n}2k\right)\righ
 **Explanation:** Since $\sum_{k=1}^n2k=n(n+1)$, the nth term is $\cot^{-1}(1+n(n+1))=\tan^{-1}(1/[1+n(n+1)])$. But $\tan^{-1}(1/[1+n(n+1)])=\tan^{-1}(n+1)-\tan^{-1}n$. Summing from 1 to 23 telescopes to $\tan^{-1}24-\tan^{-1}1=\tan^{-1}(23/25)$. The question asks for the cotangent of this sum, so the answer is $\boxed{25/23}$.
 </Quiz>
 
-<Quiz id="math-itf-adv-2013-p2-q14" autoNumber={true} autoSubmit={true}>
-**Third-party paper record · JEE Advanced 2013 · Paper 2 · Q14 · single-correct coded option · restated**
+<Quiz id="math-itf-adv-pw-2025-dpp9-q06" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q6**
 
-Match List I with List II and select the correct code.
+If $\cos^{-1}(4x^3-3x)=a+b\cos^{-1}x$ for $-1<x<-1/2$, find $[a+b+4]$, where $[\,\cdot\,]$ denotes the greatest integer function.
 
-**List I**
+- [x] A. $0$
+- [ ] B. $1$
+- [ ] C. $2$
+- [ ] D. $3$
 
-- **P.** $\left(\frac{1}{y^2}\left(\frac{\cos(\tan^{-1}y)+y\sin(\tan^{-1}y)}{\cot(\sin^{-1}y)+\tan(\sin^{-1}y)}\right)^2+y^4\right)^{1/2}$ takes the value:
-- **Q.** If $\cos x+\cos y+\cos z=0=\sin x+\sin y+\sin z$, find a possible value of $\cos\frac{x-y}{2}$.
-- **R.** If $\cos(\frac\pi4-x)\cos2x+\sin x\sin2x\sec x=\cos x\sin2x\sec x+\cos(\frac\pi4+x)\cos2x$, find a possible value of $\sec x$.
-- **S.** If $\cot(\sin^{-1}\sqrt{1-x^2})=\sin(\tan^{-1}(x\sqrt6))$, $x\ne0$, find a possible value of $x$.
-
-**List II**
-
-(1) $\frac12\sqrt{\frac53}$; (2) $\sqrt2$; (3) $\frac12$; (4) $1$.
-
-- [ ] A. P–4, Q–3, R–1, S–2
-- [x] B. P–4, Q–3, R–2, S–1
-- [ ] C. P–3, Q–4, R–2, S–1
-- [ ] D. P–3, Q–4, R–1, S–2
-
-**Explanation:** For P, $\cos(\tan^{-1}y)=1/\sqrt{1+y^2}$ and $\sin(\tan^{-1}y)=y/\sqrt{1+y^2}$, so the numerator is $\sqrt{1+y^2}$. Also $\cot(\sin^{-1}y)+\tan(\sin^{-1}y)=1/(y\sqrt{1-y^2})$. Their ratio is $y\sqrt{(1+y^2)(1-y^2)}=y\sqrt{1-y^4}$. Its square divided by $y^2$ is $1-y^4$; adding $y^4$ and taking the square root gives $1$ (entry 4).
-
-For Q, square and add the two sum equations to obtain $2+2\cos(x-y)=1$, so $\cos(x-y)=-1/2$. Therefore $2\cos^2((x-y)/2)=1/2$, giving the listed value $1/2$ (entry 3).
-
-For R, collect terms:
-$\cos2x[\cos(\pi/4-x)-\cos(\pi/4+x)]=\sin2x\sec x(\cos x-\sin x)$.
-The bracket is $\sqrt2\sin x$ and $\sin2x\sec x=2\sin x$. After factoring, the admissible nontrivial value is $x=\pi/4$, hence $\sec x=\sqrt2$ (entry 2).
-
-For S, the left side is $|x|/\sqrt{1-x^2}$ and the right side is $x\sqrt6/\sqrt{1+6x^2}$. The left side is positive, so $x>0$. Cancel $x$ and square: $1+6x^2=6(1-x^2)$, giving $x^2=5/12$ and $x=\frac12\sqrt{5/3}$ (entry 1). The matching is P–4, Q–3, R–2, S–1: option B.
+**Explanation:** Put $\theta=\cos^{-1}x$. Since $-1<x<-1/2$, $2\pi/3<\theta<\pi$, so $2\pi<3\theta<3\pi$. The triple-angle identity gives $4x^3-3x=\cos3\theta$. On this interval, the principal inverse cosine is $\cos^{-1}(\cos3\theta)=3\theta-2\pi$. Thus $a=-2\pi$ and $b=3$. Therefore $[a+b+4]=[7-2\pi]=[0.7168\ldots]=\boxed0$.
 </Quiz>
 
 <Quiz id="math-itf-adv-2008-p1-q15" autoNumber={true} autoSubmit={true}>
