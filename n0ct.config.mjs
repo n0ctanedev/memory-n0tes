@@ -128,7 +128,8 @@ const chemistry = [
   ["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],
   ["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],
   ["aldehydes-ketones-and-carboxylic-acids","Aldehydes, Ketones and Carboxylic Acids"],
-  ["amines","Amines"]
+  ["amines","Amines"],
+  ["biomolecules","Biomolecules"]
 ];
 /** @type {Array<[string, string]>} */
 const biology = [

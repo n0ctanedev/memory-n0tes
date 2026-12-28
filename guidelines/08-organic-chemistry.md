@@ -49,23 +49,20 @@ Anything that does not support one or more Class XII chapters should be omitted.
 
 C6–C10 remain separate Class XII chapters and must follow the ordinary repository standards.
 
-### Current chapter queue — 27 December 2026
+### Current chapter queue — 28 December 2026
 
-- **C6 — Haloalkanes and Haloarenes:** merged into `main` through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74).
-- **C7 — Alcohols, Phenols and Ethers:** merged into `main` through [PR #91](https://github.com/n0ctanedev/memory-n0tes/pull/91).
-- **C8 — Aldehydes, Ketones and Carboxylic Acids:** merged into `main` through [PR #93](https://github.com/n0ctanedev/memory-n0tes/pull/93); its C7/C8 revision-video placement correction is merged through [PR #98](https://github.com/n0ctanedev/memory-n0tes/pull/98).
-- **C9 — Amines:** active on `chapter/chem-amines`; open the focused PR against `main` and leave it unmerged for maintainer review.
-- **Next chapter after C9: C10 — Biomolecules.**
-- Do not create a chapter announcement or PWA push for C9 unless the maintainer requests that specific notification.
+- **C6 — Haloalkanes and Haloarenes:** merged through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74).
+- **C7 — Alcohols, Phenols and Ethers:** merged through [PR #91](https://github.com/n0ctanedev/memory-n0tes/pull/91).
+- **C8 — Aldehydes, Ketones and Carboxylic Acids:** merged through [PR #93](https://github.com/n0ctanedev/memory-n0tes/pull/93); video correction through [PR #98](https://github.com/n0ctanedev/memory-n0tes/pull/98).
+- **C9 — Amines:** merged through [PR #103](https://github.com/n0ctanedev/memory-n0tes/pull/103).
+- **C10 — Biomolecules:** active on `chapter/chem-biomolecules`; open the focused PR against `main` and leave unmerged.
 
+C10 remains biochemical. Follow the full CHSE Unit X boundary and separate JEE Main 2027, NEET UG 2026 and provisional JEE Advanced 2026 mapping. Do not force a reaction Rule Sheet or update shared Named Reactions/Organic Cheatsheet pages.
 
-- C6–C9: CHSE-centred notes; distinct JEE Main, NEET and JEE Advanced session mapping; complete applicable Board/General MCQ/entrance banks; useful Rule Sheet where appropriate.
-- C10 Biomolecules: retain its own biochemical content and applicable exam boundaries; do not force an Organic Reaction Rule Sheet if it adds no value.
-- CHSE Class XII scope comes from the regular +2 Science subject-specific Chemistry syllabus, not the vocational BFC PCMB document.
-- JEE Main 2027 and NEET UG 2026 are separate current reference sessions. JEE Advanced 2026 is provisional until its 2027 syllabus is officially released.
-- Keep CHSE content in the main learning sequence. Only verified exam-specific additions go in a final section introduced by N0ctane `Callout tone="warning"`.
-- Never use one examination's syllabus as a substitute for another.
-
+- C10 covers carbohydrates, proteins, enzymes, vitamins, elementary hormones and nucleic acids; do not import fatty acids/lipids into CHSE core merely because they occur in NCERT.
+- Preserve quotas: 25 General MCQ, 30 Board written responses, 20 each JEE Main/JEE Advanced/NEET. Keep CHSE practice, third-party records and published Exemplar practice distinct.
+- Never invent paper metadata, response options or official-key provenance. Exclude/document unsupported image/matching items.
+- No C10 announcement, blog post, PWA push or deployment unless separately requested.
 ## 4. Class XII notes and reactions
 
 - Use NCERT terminology and treatment while respecting the CHSE syllabus.

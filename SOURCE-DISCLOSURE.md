@@ -133,3 +133,16 @@ These sources were used for the Molecular Basis of Inheritance (Botany) draft. T
 - Keep individual study pages free of unnecessary publisher branding as a layout choice, while maintaining useful source acknowledgements here and chapter references in resources.md.
 
 Update this disclosure when sources are actually adopted or the source set changes.
+
+
+## Biomolecules — C10 sources
+
+- **CHSE Odisha regular Class XII Chemistry, Unit X:** 12 periods / 7 theory marks. Official syllabus: https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf.
+- **CHSE Chemistry Question Bank 2023, Unit X:** official practice bank, not annual Board paper: https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf.
+- **NCERT Class XII Chemistry 2026–27 reprint, Chapter 3 — Biomolecules:** https://ncert.nic.in/textbook/pdf/kebt103.pdf.
+- **NCERT Class XII Chemistry Exemplar, Unit 14 — Biomolecules:** published practice, not PYQs: https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep514.pdf.
+- **NTA JEE Main 2027 Chemistry, Unit 19:** https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
+- **NTA/NMC NEET UG 2026 Chemistry, Unit 19:** https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf.
+- **JEE Advanced 2026 syllabus:** provisional reference until 2027 syllabus release: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
+- **MolSynapse:** secondary JEE Main paper records, not independently checked against every original NTA booklet: https://www.molsynapse.com/pyq/jee-main/biomolecules/.
+- **PrepWiser and linked archives:** third-party NEET Biomolecules transcriptions: https://prepwiser.in/neet/pyq-pdfs/chemistry/PrepWiser_Biomolecules_NEET-PYQs.pdf.

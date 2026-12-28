@@ -227,23 +227,27 @@ Work one module at a time. Each Class XII chapter gets a focused PR. Do not mix 
 
 Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shallow prerequisite section only.
 
-### Current workstream status — 27 December 2026
+### Current workstream status — 28 December 2026
 
 - **C6 — Haloalkanes and Haloarenes:** merged through [PR #74](https://github.com/n0ctanedev/memory-n0tes/pull/74).
 - **C7 — Alcohols, Phenols and Ethers:** merged through [PR #91](https://github.com/n0ctanedev/memory-n0tes/pull/91).
-- **C8 — Aldehydes, Ketones and Carboxylic Acids:** merged through [PR #93](https://github.com/n0ctanedev/memory-n0tes/pull/93). Its video-slot follow-up was corrected in [PR #98](https://github.com/n0ctanedev/memory-n0tes/pull/98).
-- **C9 — Amines:** active workstream on `chapter/chem-amines`, based on the current `main` commit. The focused C9 PR is to be opened against `main` and left unmerged for maintainer review.
-- C9 deliverables in this workstream:
-  - CHSE Unit IX notes with the exact 6-theory-mark / 10-period boundary; separately mapped JEE Main 2027 Unit 18, NEET UG 2026 Unit 18 and provisional JEE Advanced 2026 references; plus a focused Rule Sheet.
-  - General MCQ: exactly 25 (10 complete official CHSE Chemistry Question Bank items + 15 NCERT Exemplar Type-I items).
-  - Board written-response bank: exactly 30 (20 CHSE Question Bank Group C prompts + 4 Group D prompts + 6 NCERT Exemplar written prompts), in suggested 2-/3-/5-mark answer-depth sections.
-  - JEE Main: exactly 20 (15 third-party paper records, not official-paper-verified + 5 NCERT Exemplar Type-II published-practice items).
-  - JEE Advanced: exactly 20 (12 original-IIT-paper-verified PYQs, including 2026 Paper 2 Chemistry Q8 + 5 third-party paper records + 3 NCERT Exemplar Type-II items); 2026 syllabus is provisional until the 2027 syllabus is published.
-  - NEET: exactly 20 (13 third-party paper records + 7 NCERT Exemplar published-practice items).
-  - C9 source/resource ledger, four new source-checked named-reaction entries, cumulative Organic Cheatsheet update, and Chemistry sidebar/index/syllabus registration.
-- Provenance remains separated: CHSE Question Bank entries are not labelled as annual Board PYQs; NTA/JEE secondary transcriptions remain third-party records; IIT-paper-verified Advanced questions have original paper locators; NCERT Exemplar items are published practice, not PYQs. The C9 Quick Revision slot remains empty because no approved, verified short Hindi chapter recap was found; the eligible Next Toppers one-shot is retained.
-- **Release gate:** inspect the PR's CI checks and production build; record only results confirmed by their actual exit/status. Do not publish an announcement/blog, modify PWA Chapter Updates, push notifications or deploy as part of ordinary chapter work.
-- **Maintainer instruction:** open the C9 pull request against `main` and do not merge it. C10 Biomolecules is next after C9.
+- **C8 — Aldehydes, Ketones and Carboxylic Acids:** merged through [PR #93](https://github.com/n0ctanedev/memory-n0tes/pull/93); video correction through [PR #98](https://github.com/n0ctanedev/memory-n0tes/pull/98).
+- **C9 — Amines:** merged through [PR #103](https://github.com/n0ctanedev/memory-n0tes/pull/103).
+- **C10 — Biomolecules:** active on `chapter/chem-biomolecules`; open a focused PR against `main` and leave unmerged.
+
+### C10 deliverables and boundaries
+
+- CHSE Unit X notes: 12 periods / 7 theory marks; carbohydrates, amino acids/proteins, enzymes, vitamins, elementary hormones and nucleic acids.
+- Separate JEE Main 2027 Unit 19, NEET UG 2026 Unit 19 and provisional JEE Advanced 2026 mapping.
+- General MCQ: exactly 25 (23 defensible CHSE Group A items + 2 NCERT Exemplar Type-I practice).
+- Board bank: exactly 30 worked responses (20 CHSE Group C + 10 Group D); mark groupings are editorial.
+- JEE Main: exactly 20 (10 third-party paper records + 10 NCERT Exemplar practice).
+- JEE Advanced: exactly 20 (1 third-party 2016 record + 19 NCERT Exemplar practice).
+- NEET: exactly 20 (10 third-party paper records + 10 NCERT Exemplar practice).
+- Update the C10 source audit and chapter navigation. Do not force a Rule Sheet or change the shared Named Reactions/Organic Cheatsheet references.
+- Third-party records are not described as officially paper-verified. Excluded CHSE items and source defects are documented in C10 resources.
+- No blog, Chapter Update, PWA push, or deployment during ordinary chapter generation.
+- **Maintainer instruction:** open the PR against `main` and do not merge it.
 ## 9. Per-task workflow
 
 1. Read this plan, \`guidelines/08-organic-chemistry.md\`, root/agent guidelines and relevant generic guidelines.
