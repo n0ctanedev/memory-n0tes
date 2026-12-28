@@ -60,8 +60,10 @@ C6–C10 remain separate Class XII chapters and must follow the ordinary reposit
 C10 remains biochemical. Follow the full CHSE Unit X boundary and separate JEE Main 2027, NEET UG 2026 and provisional JEE Advanced 2026 mapping. Do not force a reaction Rule Sheet or update shared Named Reactions/Organic Cheatsheet pages.
 
 - C10 covers carbohydrates, proteins, enzymes, vitamins, elementary hormones and nucleic acids; do not import fatty acids/lipids into CHSE core merely because they occur in NCERT.
-- Preserve quotas: 25 General MCQ, 30 Board written responses, 20 each JEE Main/JEE Advanced/NEET. Keep CHSE practice, third-party records and published Exemplar practice distinct.
-- Never invent paper metadata, response options or official-key provenance. Exclude/document unsupported image/matching items.
+- Preserve exact quotas: 25 General MCQ, 30 Board written responses and 20 each JEE Main/JEE Advanced/NEET. Keep CHSE question-bank practice, third-party paper records and published Exemplar practice visibly distinct.
+- JEE Main and NEET each use 20 third-party paper records; JEE Advanced uses 9 third-party records plus 11 published NCERT Exemplar questions. Do not label any secondary archive item as an officially verified PYQ.
+- Keep the exact archive item locator, source date/session and direct source URL in each Quiz. Never turn archive-local NEET question numbers into original NTA question numbers.
+- Exclude/document unsupported matching, image-dependent or cancelled-session items. Do not invent missing figures, options or answer-key provenance.
 - No C10 announcement, blog post, PWA push or deployment unless separately requested.
 ## 4. Class XII notes and reactions
 

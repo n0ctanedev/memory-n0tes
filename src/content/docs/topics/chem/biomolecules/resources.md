@@ -1,6 +1,6 @@
 ---
 title: "Biomolecules — Resources"
-description: "Official syllabus mapping, textbook references, question provenance, revision-video audit and exclusions for C10."
+description: "Syllabus mapping, textbook references, exact question-bank allocations, archive audits and source provenance for C10."
 topic: chem
 sidebar:
   label: "Resources"
@@ -11,58 +11,79 @@ sidebar:
 
 ## Governing syllabus and textbook
 
-- **CHSE Odisha regular +2 Science Chemistry, Unit X:** [official syllabus](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf), 12 teaching periods and 7 theory marks. Scope: carbohydrates (aldoses/ketoses, glucose/fructose, D–L configuration, sucrose/lactose/maltose, starch/cellulose/glycogen); elementary amino acids, peptide bonds/polypeptides; protein structures, denaturation and enzymes; vitamin classification/functions; elementary hormones without structure; DNA/RNA.
+- **CHSE Odisha regular +2 Science Chemistry, Unit X:** [official syllabus](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf), 12 teaching periods and 7 theory marks. Scope: carbohydrates (aldoses/ketoses, glucose/fructose, D–L configuration, sucrose/lactose/maltose, starch/cellulose/glycogen); elementary amino acids, peptide bonds/polypeptides; qualitative protein structures, denaturation and enzymes; vitamin classification/functions; elementary hormones without structure; DNA/RNA.
 - **NCERT Class XII Chemistry, 2026–27 reprint, Chapter 3:** [official PDF](https://ncert.nic.in/textbook/pdf/kebt103.pdf).
-- **NCERT Class XII Chemistry Exemplar, Unit 14:** [official PDF](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep514.pdf). These are published practice questions, not PYQs.
+- **NCERT Class XII Chemistry Exemplar, Unit 14:** [official PDF](https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep514.pdf). Questions are published practice, not PYQs.
 - **CHSE Chemistry Question Bank 2023, Unit X:** [official practice bank](https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf), not an annual Board examination paper.
 - **JEE Main 2027 Chemistry, Unit 19:** [official NTA syllabus](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf).
 - **NEET UG 2026 Chemistry, Unit 19:** [official NTA/NMC syllabus](https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf).
-- **JEE Advanced 2026 Chemistry:** [official brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Provisional until the 2027 syllabus is released. It lists carbohydrate classification, glucose/sucrose, oxidation/reduction, glycoside formation and hydrolysis of sucrose/maltose/lactose, anomers, amino acids/peptide linkage, primary/secondary protein structure, fibrous/globular proteins and DNA/RNA chemical composition/structure.
+- **JEE Advanced 2026 Chemistry:** [official brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Provisional until the 2027 syllabus is released. The Biomolecules scope includes carbohydrate classification, glucose/sucrose, oxidation/reduction, glycoside formation and disaccharide hydrolysis, anomers, amino acids/peptide linkage, protein structures and DNA/RNA composition/structure.
 
 ## CHSE boundary
 
-Lipids occur in NCERT but are not named in CHSE Unit X; they are not Board requirements here. Hormone structures are excluded by Board wording. D/L configuration is distinguished from optical rotation because D-fructose is laevorotatory.
+Lipids occur in NCERT but are not named in CHSE Unit X; they are not made Board requirements here. Hormone structures are excluded by Board wording. D/L configuration is distinguished from optical rotation because D-fructose is laevorotatory.
 
-## Question-bank audit
+## Exact question-bank audit
 
-| Page | Exact count | Allocation |
+| Page | Exact count | Selected source tiers |
 |---|---:|---|
-| General MCQ | 25 | 23 valid CHSE Group A items + 2 NCERT Exemplar Type-I items |
-| Boards Questions | 30 | 20 CHSE Group C prompts + 10 Group D prompts |
-| JEE Main | 20 | 10 third-party paper records + 10 NCERT Exemplar practice |
-| JEE Advanced | 20 | 1 third-party 2016 record + 19 NCERT Exemplar practice |
-| NEET | 20 | 10 third-party paper records + 10 NCERT Exemplar practice |
+| General MCQ | 25 | 23 defensible CHSE Chemistry Question Bank Group A items + 2 NCERT Exemplar published-practice items |
+| Boards Questions | 30 | 20 CHSE Question Bank Group C prompts + 10 Group D prompts |
+| JEE Main | 20 | 20 third-party paper records |
+| JEE Advanced | 20 | 9 third-party paper records + 11 NCERT Exemplar published-practice items |
+| NEET | 20 | 20 third-party NEET/AIPMT archive records |
+
+### Source-tier counts
+
+| Bank | Official-paper-verified | Third-party paper records | Published sample/practice | Original practice |
+|---|---:|---:|---:|---:|
+| General MCQ | 0 annual Board papers; 23 official CHSE practice-bank items | 0 | 2 NCERT Exemplar | 0 |
+| Boards Questions | 0 annual Board papers; 30 CHSE question-bank prompts | 0 | 0 | 0 |
+| JEE Main | 0 | 20 | 0 | 0 |
+| JEE Advanced | 0 | 9 | 11 NCERT Exemplar | 0 |
+| NEET | 0 | 20 | 0 | 0 |
+
+The archive counts below are pool sizes, not the number selected into these pages:
+- **JEE Main:** MolSynapse’s Biomolecules archive lists 213 questions from 2002–2026, updated 6 December 2026. Only 20 eligible, distinct, syllabus-relevant, text-representable items are used. The remaining pool is not appended after the quota.
+- **NEET/AIPMT:** NEET Coaching’s Biomolecules archive lists 48 questions from 2006–2026, updated 23 November 2026. This bank selects 20 distinct records; archive Q-locators are local archive numbers, not invented NTA question numbers.
+- **JEE Advanced:** MolSynapse’s Biomolecules archive lists 26 questions from 2007–2026, updated 20 November 2026. Nine non-image-dependent, relevant, response-compatible records are selected; 11 remaining slots use NCERT Exemplar published practice.
 
 ### General MCQ exclusions
+
 - CHSE Group A Q7 uses an outdated urine-testing framing for diabetes and is not reused.
 - CHSE Group A Q10 says pepsin directly breaks proteins into free amino acids. Pepsin is an endopeptidase and initially produces peptides; the item is excluded.
-- The remaining 23 are retained with scientific nuance, including that most enzymes are proteins but catalytic RNAs also exist.
+- The remaining 23 are retained with scientific nuance, including the ribozyme exception to “most enzymes are proteins”.
 
 ### Board written-response selection
-- The bank uses 20 distinct Group C prompts in suggested 2-/3-mark depths and 10 Group D long prompts for 5-mark depth. The allocation is editorial, not a past-paper mark claim.
+
+- 20 distinct Group C prompts are placed under suggested 2-/3-mark answer depths, and 10 Group D prompts under suggested 5-mark depth. These are editorial groupings, not asserted annual-paper mark allocations.
 - Lipid content, over-detailed hormone classification/structure and advanced amino-acid structural catalogues are not promoted into CHSE requirements.
-- A Group C vitamin-matching item with an erroneous B-vitamin/scurvy key is excluded.
+- A Group C vitamin-matching item with an erroneous key is excluded.
 
-### Entrance paper-record caveat
-Secondary archives provide paper/shift transcriptions but do not establish independent inspection of every original NTA/IIT booklet. These are labelled **third-party paper records**, never officially paper-verified PYQs. NCERT Exemplar items are a separate published-practice tier. The JEE Advanced 2016 invert-sugar item is a secondary transcript; its answer is recomputed from the supplied rotations.
+### JEE Main and NEET paper-record provenance
 
-Used question archives:
-- JEE Main amino acids: [MolSynapse](https://www.molsynapse.com/pyq/jee-main/biomolecules/amino-acids-and-peptides/).
-- Carbohydrates: [MolSynapse](https://www.molsynapse.com/pyq/jee-main/biomolecules/carbohydrates-classification-and-structure/).
-- Proteins/enzymes: [MolSynapse](https://www.molsynapse.com/pyq/jee-main/biomolecules/proteins-and-enzymes/).
-- Nucleic acids: [MolSynapse](https://www.molsynapse.com/pyq/jee-main/biomolecules/nucleic-acids/).
-- Vitamins/hormones: [MolSynapse](https://www.molsynapse.com/pyq/jee-main/biomolecules/vitamins-and-hormones/).
-- NEET: [PrepWiser](https://prepwiser.in/neet/pyq-pdfs/chemistry/PrepWiser_Biomolecules_NEET-PYQs.pdf), [SolvePYQ](https://www.solvepyq.com/neet/q/neet-ug-2023-q158-biomolecules), [LumiPrep](https://www.lumiprep.com/past-papers/neet/2018/q/53), plus individual Quiz sources.
-- JEE Advanced 2016 invert-sugar record: [secondary transcript](https://www.premierguru.in/jee-advanced/papers/2016-paper-2/question-30).
+Every selected entrance item is labelled **third-party paper record (not official-paper-verified)**, with its date/session or archive question locator and its source link inside the Quiz. No secondary archive’s answer-key claim is presented as NTA confirmation. The original NTA paper and final key were not independently inspected for these entries.
 
-Image-dependent, ambiguous, unsupported matching-only and incorrectly transcribed questions were excluded where native Quiz cannot preserve their format. No options were invented to disguise a missing-figure item.
+- JEE Main discovery archive: [MolSynapse Biomolecules](https://www.molsynapse.com/pyq/jee-main/biomolecules/), including question-level links in every Quiz. Question selection spans carbohydrate structure/reactions, disaccharides, amino acids, protein/enzymes and nucleic acids.
+- NEET discovery archive: [NEET Coaching Biomolecules 2006–2026](https://neetcoaching.com/neet/pyq/chemistry/biomolecules/). The Q1–Q48 locator shown in each Quiz is the local archive position, not a fabricated original paper number. Re-NEET, NEET and historical AIPMT records retain their separate year/session labels. The cancelled 3 May 2026 NEET sitting is not used; image-based and unsupported matching items are excluded.
 
-## Revision videos
+### JEE Advanced selection and visual audit
 
-Both tabs use **Next Toppers - 12th Science**. Public listings classify narration as Hinglish; missing metadata is not guessed.
+- Discovery archive: [MolSynapse JEE Advanced Biomolecules](https://www.molsynapse.com/pyq/jee-advanced/biomolecules/), 26 records spanning 2007–2026.
+- Selected third-party records: JEE Advanced 2012 Paper 1 aldohexose stereoisomer count; 2026 Paper 2 sugar statements; 2019 Paper 1 carbohydrate statements; 2007 Paper 2 Fehling’s test; 2016 Paper 2 invert sugar; 2025 Paper 2 octasaccharide hydrolysis; 2012 Paper 1 peptide side-chain charge table; 2011 Paper 1 decapeptide hydrolysis; 2024 Paper 2 DNA strand-separation energy.
+- The 2024 DNA item is an **adapted third-party record**: the strand sequence shown in the source figure is transcribed into plain text from the archive’s own worked solution, without changing its bases or numerical conditions.
+- Figure-dependent Haworth/Fischer, peptide-structure, matching and other source-visual items are not rewritten as guessed choices. The source archive was visually inspected; the selected items are those whose complete data and response type can be preserved within the installed Quiz.
+
+### NCERT Exemplar practice
+
+The 2 General MCQ, 11 JEE Advanced and 0 JEE Main/NEET Exemplar questions are clearly labelled as NCERT Exemplar published practice, not PYQs. Only the question subsets required to fill the exact quota after higher tiers are used. The 11 JEE Advanced practice questions stay within the current published Advanced Biomolecules boundary.
+
+## Revision-video audit
+
+Both tabs use **Next Toppers - 12th Science**. Public listings classify narration as Hinglish; missing metadata is left unknown.
 - **Quick Revision:** [Biomolecules rapid revision](https://www.youtube.com/watch?v=udrCo3R9XaE), published 15 February 2025. Educator/runtime not listed in inspected metadata.
 - **Chapter One-Shot:** [Biomolecules one-shot](https://www.youtube.com/watch?v=qew8jac0z7g), published 2 November 2025; Tapur Ma'am; listed runtime 1:59:43.
 
 ## Organic reference sheets
 
-C10 adds no named organic transformation or reagent/reaction-family catalogue. Named Reactions and Organic Cheatsheet remain unchanged; no forced reaction Rule Sheet is created.
+C10 adds no named organic transformation or new reagent/reaction-family catalogue. Named Reactions and Organic Cheatsheet remain unchanged; no forced reaction Rule Sheet is created.

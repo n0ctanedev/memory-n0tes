@@ -235,18 +235,19 @@ Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shall
 - **C9 — Amines:** merged through [PR #103](https://github.com/n0ctanedev/memory-n0tes/pull/103).
 - **C10 — Biomolecules:** active on `chapter/chem-biomolecules`; open a focused PR against `main` and leave unmerged.
 
-### C10 deliverables and boundaries
+### C10 deliverables and source boundaries
 
 - CHSE Unit X notes: 12 periods / 7 theory marks; carbohydrates, amino acids/proteins, enzymes, vitamins, elementary hormones and nucleic acids.
 - Separate JEE Main 2027 Unit 19, NEET UG 2026 Unit 19 and provisional JEE Advanced 2026 mapping.
-- General MCQ: exactly 25 (23 defensible CHSE Group A items + 2 NCERT Exemplar Type-I practice).
+- General MCQ: exactly 25 (23 defensible CHSE Group A items + 2 NCERT Exemplar published-practice items).
 - Board bank: exactly 30 worked responses (20 CHSE Group C + 10 Group D); mark groupings are editorial.
-- JEE Main: exactly 20 (10 third-party paper records + 10 NCERT Exemplar practice).
-- JEE Advanced: exactly 20 (1 third-party 2016 record + 19 NCERT Exemplar practice).
-- NEET: exactly 20 (10 third-party paper records + 10 NCERT Exemplar practice).
+- JEE Main: exactly 20 third-party paper records; original NTA papers were not independently inspected.
+- JEE Advanced: exactly 20 (9 third-party paper records + 11 NCERT Exemplar published-practice items); the 2026 syllabus map remains provisional for 2027.
+- NEET: exactly 20 third-party NEET/AIPMT paper records; original NTA booklets were not independently inspected.
+- Archive item locators must not be presented as original paper question numbers. Preserve year/session metadata and source URLs in each Quiz.
 - Update the C10 source audit and chapter navigation. Do not force a Rule Sheet or change the shared Named Reactions/Organic Cheatsheet references.
-- Third-party records are not described as officially paper-verified. Excluded CHSE items and source defects are documented in C10 resources.
-- No blog, Chapter Update, PWA push, or deployment during ordinary chapter generation.
+- Excluded CHSE questions, unsupported question formats, archive pool sizes, source-tier counts and visual audits are documented in C10 resources.
+- No blog, Chapter Update, PWA push, or deployment during ordinary content generation.
 - **Maintainer instruction:** open the PR against `main` and do not merge it.
 ## 9. Per-task workflow
 

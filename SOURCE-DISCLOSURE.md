@@ -138,11 +138,14 @@ Update this disclosure when sources are actually adopted or the source set chang
 ## Biomolecules — C10 sources
 
 - **CHSE Odisha regular Class XII Chemistry, Unit X:** 12 periods / 7 theory marks. Official syllabus: https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf.
-- **CHSE Chemistry Question Bank 2023, Unit X:** official practice bank, not annual Board paper: https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf.
+- **CHSE Chemistry Question Bank 2023, Unit X:** official practice bank, not an annual Board paper: https://chseodisha.nic.in/sites/default/files/2023-10/Chemistry%20Qn%20Bank.pdf.
 - **NCERT Class XII Chemistry 2026–27 reprint, Chapter 3 — Biomolecules:** https://ncert.nic.in/textbook/pdf/kebt103.pdf.
 - **NCERT Class XII Chemistry Exemplar, Unit 14 — Biomolecules:** published practice, not PYQs: https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep514.pdf.
 - **NTA JEE Main 2027 Chemistry, Unit 19:** https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
 - **NTA/NMC NEET UG 2026 Chemistry, Unit 19:** https://cdnbbs.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf.
-- **JEE Advanced 2026 syllabus:** provisional reference until 2027 syllabus release: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
-- **MolSynapse:** secondary JEE Main paper records, not independently checked against every original NTA booklet: https://www.molsynapse.com/pyq/jee-main/biomolecules/.
-- **PrepWiser and linked archives:** third-party NEET Biomolecules transcriptions: https://prepwiser.in/neet/pyq-pdfs/chemistry/PrepWiser_Biomolecules_NEET-PYQs.pdf.
+- **JEE Advanced 2026 Chemistry syllabus:** provisional reference until 2027 syllabus release: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
+- **MolSynapse JEE Main Biomolecules archive:** 213 archive records listed from 2002–2026, updated 6 December 2026; 20 individual records selected for the exact quota. https://www.molsynapse.com/pyq/jee-main/biomolecules/.
+- **NEET Coaching Biomolecules archive:** 48 archive records labelled NEET/AIPMT 2006–2026, updated 23 November 2026; 20 individual archive items selected. https://neetcoaching.com/neet/pyq/chemistry/biomolecules/.
+- **MolSynapse JEE Advanced Biomolecules archive:** 26 records listed from 2007–2026, updated 20 November 2026; 9 supported third-party records selected, plus 11 NCERT Exemplar practice items. https://www.molsynapse.com/pyq/jee-advanced/biomolecules/.
+
+The 20 JEE Main, 20 NEET and 9 JEE Advanced past-paper records are third-party transcriptions. Original NTA/IIT paper booklets were not independently inspected; no record is described as official-paper-verified. Every selected item carries its own source locator/link on the question page.
