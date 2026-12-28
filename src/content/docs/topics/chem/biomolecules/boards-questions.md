@@ -143,7 +143,7 @@ Hormones are chemical messengers released by endocrine glands/specialised cells.
 
 ### 1 - Explain mutarotation
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q1**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q5**
 
 What is mutarotation?
 
@@ -155,7 +155,7 @@ Mutarotation is the change in specific optical rotation of a sugar solution unti
 
 ### 2 - Classify carbohydrates
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q2**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q11**
 
 Classify carbohydrates with one example of each.
 
@@ -167,7 +167,7 @@ Monosaccharides cannot be hydrolysed further (glucose); oligosaccharides yield 2
 
 ### 3 - Glycine zwitterion
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q3**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q13**
 
 What is a zwitterion? Show glycine's zwitterionic form.
 
@@ -179,7 +179,7 @@ A zwitterion has positive and negative formal charges within one molecule with b
 
 ### 4 - Peptide-bond formation
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q4**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q14**
 
 How is a peptide bond formed between two α-amino acids?
 
@@ -191,7 +191,7 @@ The carboxyl group of one reacts with the amino group of another. Water is elimi
 
 ### 5 - Fibrous vs globular proteins
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q6**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q15**
 
 Distinguish fibrous and globular proteins with examples.
 
@@ -203,7 +203,7 @@ Fibrous proteins are elongated and commonly structural (keratin, collagen). Glob
 
 ### 6 - Define enzymes with examples
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q10**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q16**
 
 What are enzymes? Give examples.
 
@@ -215,7 +215,7 @@ Enzymes are biological catalysts that accelerate reactions by lowering activatio
 
 ### 7 - Compare DNA and RNA
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q12**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q19**
 
 Write three differences between DNA and RNA.
 
@@ -227,7 +227,7 @@ DNA contains deoxyribose, uses thymine and is usually double-stranded. RNA conta
 
 ### 8 - Vitamins classification
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q17**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q22**
 
 Classify vitamins and state their functions.
 
@@ -239,7 +239,7 @@ Fat-soluble A, D, E, K support vision, bone mineralisation, antioxidant protecti
 
 ### 9 - Classify proteins by shape
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q18**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q25**
 
 Classify proteins by shape and give examples.
 
@@ -251,7 +251,7 @@ Fibrous proteins are elongated and commonly structural (keratin, collagen). Glob
 
 ### 10 - Amphoteric amino acids
 
-**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q26**
+**CHSE Chemistry Question Bank 2023 · Unit X · Group C · Q30**
 
 Why are amino acids amphoteric?
 
