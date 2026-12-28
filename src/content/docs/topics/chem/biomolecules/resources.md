@@ -81,9 +81,9 @@ The 2 General MCQ, 10 JEE Advanced and 0 JEE Main/NEET Exemplar questions are cl
 
 ## Revision-video audit
 
-Both tabs use **Next Toppers - 12th Science**. Public listings classify narration as Hinglish; missing metadata is left unknown.
-- **Quick Revision:** [Biomolecules rapid revision](https://www.youtube.com/watch?v=udrCo3R9XaE), published 15 February 2025. Educator/runtime not listed in inspected metadata.
-- **Chapter One-Shot:** [Biomolecules one-shot](https://www.youtube.com/watch?v=qew8jac0z7g), published 2 November 2025; Tapur Ma'am; listed runtime 1:59:43.
+The source search prioritised official PW channels. A suitable public PW one-shot was available, so the chapter-length slot uses **NCERT Wallah**. No suitable public PW rapid-revision video was verified in the searched results; **Next Toppers - 12th Science** is used as the quick-revision fallback. Public metadata classifies both selected lectures as Hinglish.
+- **Quick Revision — fallback:** [Biomolecules Class 12 Rapid Revision](https://www.youtube.com/watch?v=udrCo3R9XaE), Next Toppers - 12th Science, published 15 February 2025, listed runtime about 26 minutes. Educator credit is not listed in inspected metadata.
+- **Chapter One-Shot — PW:** [Biomolecules One Shot | Chemistry | Class 12th Boards](https://www.youtube.com/watch?v=kFxwfHcyY4M), NCERT Wallah, published 3 February 2025, listed runtime about 3 hours 6 minutes. Presenter credit is not listed in inspected metadata.
 
 ## Organic reference sheets
 

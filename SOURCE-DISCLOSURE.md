@@ -149,3 +149,9 @@ Update this disclosure when sources are actually adopted or the source set chang
 - **MolSynapse JEE Advanced Biomolecules archive:** 26 records listed from 2007–2026, updated 20 November 2026; 10 supported third-party records selected, plus 10 NCERT Exemplar practice items. https://www.molsynapse.com/pyq/jee-advanced/biomolecules/.
 
 The 20 JEE Main, 20 NEET and 9 JEE Advanced past-paper records are third-party transcriptions. Original NTA/IIT paper booklets were not independently inspected; no record is described as official-paper-verified. Every selected item carries its own source locator/link on the question page.
+
+
+### Biomolecules revision videos
+
+- **NCERT Wallah (Physics Wallah) — Biomolecules One Shot | Chemistry | Class 12th Boards:** public video, published 3 February 2025; used for the chapter-length revision slot: https://www.youtube.com/watch?v=kFxwfHcyY4M.
+- **Next Toppers - 12th Science — Biomolecules Class 12 Rapid Revision:** public video, published 15 February 2025; used as the quick-revision fallback after no suitable public PW rapid-revision candidate was verified in the searched results: https://www.youtube.com/watch?v=udrCo3R9XaE.
