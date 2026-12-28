@@ -1,0 +1,58 @@
+name: Temporary Elements textbook inspection
+
+on:
+  push:
+    branches:
+      - research/inverse-trig-elements-source
+    paths:
+      - .github/workflows/inspect-elements-math.yml
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+      - name: Download and inspect Elements Part 1
+        run: |
+          set -euxo pipefail
+          mkdir -p output/pages
+          curl --fail --location --retry 4 --retry-all-errors \
+            'https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math%20Part-1_Sc2_Math1.pdf' \
+            --output output/elements-math-part-1.pdf
+          file output/elements-math-part-1.pdf | tee output/file.txt
+          pdfinfo output/elements-math-part-1.pdf | tee output/pdfinfo.txt
+          sha256sum output/elements-math-part-1.pdf | tee output/sha256.txt
+          pdftotext -layout -enc UTF-8 output/elements-math-part-1.pdf output/part1-layout.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          text = Path("output/part1-layout.txt").read_text(errors="replace")
+          pages = text.split("\\f")
+          needles = ("inverse trigon", "principal value", "sin-1", "sin⁻¹", "exercise 2")
+          hits = []
+          for i, page in enumerate(pages, 1):
+              low = page.lower()
+              if any(n in low for n in needles):
+                  hits.append(i)
+          with open("output/page-index.txt", "w") as f:
+              f.write(f"Extracted pages: {len(pages)}\\n")
+              f.write(f"Matching PDF pages: {hits}\\n")
+              for i in hits:
+                  f.write(f"\\n===== PDF PAGE {i} =====\\n")
+                  f.write(pages[i-1][:5000])
+          print(Path("output/page-index.txt").read_text())
+          PY
+          # Render the likely Chapter 2 span as a low-resolution visual index.
+          pdftoppm -f 35 -l 100 -r 85 -jpeg -jpegopt quality=72 \
+            output/elements-math-part-1.pdf output/pages/page >/dev/null 2>&1
+      - name: Upload inspected source and page images
+        uses: actions/upload-artifact@v4
+        with:
+          name: elements-math-part-1-inspection
+          path: output/
+          retention-days: 2
