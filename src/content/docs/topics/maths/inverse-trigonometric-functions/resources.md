@@ -99,14 +99,16 @@ Selected record sequence: 2026 Q1–Q9 (8 April, 6 April, 5 April, 28 January, 2
 
 | Tier | Selected | Source allocation |
 |---|---:|---|
-| Official-paper-verified PYQs | 1 | JEE Advanced 2026 Paper 1, Q20 — original IIT-hosted paper and official final key inspected. |
-| Third-party paper records | 11 | Supported question formats from the Pareeksha chapter-wise past-question archive; each question retains its year and paper locator and remains a secondary paper record unless independently matched. |
-| Published sample / publisher practice | 8 | Elements of Mathematics, Class XII, Exercise 2 selected questions; labelled as textbook/published practice, not PYQs. |
+| Official-paper-verified PYQs | 1 | JEE Advanced 2026 Paper 1, Q4 — original IIT-hosted question paper and official final key inspected. |
+| Third-party paper records | 14 | Pareeksha chapter archive: 2025, 2024, 2023 (Papers 1 and 2), 2022, 2021, 2018 (Paper 1 and two Paper 2 items), 2015, 2014, 2013 (Papers 1 and 2), and 2008. Each is labelled with year, paper and question locator; they remain secondary records unless independently matched to the original IIT paper. |
+| Published sample / publisher practice | 5 | Physics Wallah, *Lakshya JEE 2025*, Maths DPP 9: Q1, Q3, Q4, Q8 and Q10. These are publisher practice items, not PYQs. |
 | Original practice | 0 | No filler. |
 
-Secondary discovery pool: [Pareeksha — JEE Advanced Inverse Trigonometric Functions, chapter-wise questions (2007–2026)](https://pareeksha.in/books/jee-adv-pyq-maths/11). Matching-column items were not used because the installed Quiz integration cannot preserve that response format. One 2018 record that evaluates the function at a point excluded from its stated domain was not selected. The remaining used paper records are explicitly labelled by tier.
+Secondary discovery pool: [Pareeksha — JEE Advanced Inverse Trigonometric Functions, chapter-wise questions (2007–2026)](https://pareeksha.in/books/jee-adv-pyq-maths/11). Fifteen supported-format paper records were available in the audited archive; the 2007 Paper 2 item was an actual match-columns response and was not used because the installed Quiz integration cannot preserve that response format. The 2018 Paper 2 item about $f_n$ is retained: statements A and B are false precisely because $f_n$ is defined only on $(0,\infty)$, so evaluating $f_n(0)$ or $f'_n(0)$ is undefined. The item preserves that domain trap rather than silently evaluating outside the domain.
 
-Official verification: [JEE Advanced 2026 Paper 1](https://jeeadv.ac.in/archive.html) and [2026 Information Brochure / final key archive](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Only the one question directly checked against the official paper and final key is marked official-paper-verified.
+Published practice source: [Physics Wallah — Lakshya JEE 2025, Maths DPP 9: Inverse Trigonometric Functions](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/3cf09f6f-74b5-4ba4-b70e-927d2e88d3f7.pdf). The selected questions are Q1, Q3, Q4, Q8 and Q10; the source answer key and page images were checked, and the written explanations were derived independently.
+
+Official verification: [JEE Advanced official archive](https://jeeadv.ac.in/archive.html) and [2026 Information Brochure](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Only the one question directly checked against the original official paper and final key is marked official-paper-verified.
 
 ## Asset and validation record
 
