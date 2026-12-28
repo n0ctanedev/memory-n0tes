@@ -146,6 +146,6 @@ Update this disclosure when sources are actually adopted or the source set chang
 - **JEE Advanced 2026 Chemistry syllabus:** provisional reference until 2027 syllabus release: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
 - **MolSynapse JEE Main Biomolecules archive:** 213 archive records listed from 2002–2026, updated 6 December 2026; 20 individual records selected for the exact quota. https://www.molsynapse.com/pyq/jee-main/biomolecules/.
 - **NEET Coaching Biomolecules archive:** 48 archive records labelled NEET/AIPMT 2006–2026, updated 23 November 2026; 20 individual archive items selected. https://neetcoaching.com/neet/pyq/chemistry/biomolecules/.
-- **MolSynapse JEE Advanced Biomolecules archive:** 26 records listed from 2007–2026, updated 20 November 2026; 9 supported third-party records selected, plus 11 NCERT Exemplar practice items. https://www.molsynapse.com/pyq/jee-advanced/biomolecules/.
+- **MolSynapse JEE Advanced Biomolecules archive:** 26 records listed from 2007–2026, updated 20 November 2026; 10 supported third-party records selected, plus 10 NCERT Exemplar practice items. https://www.molsynapse.com/pyq/jee-advanced/biomolecules/.
 
 The 20 JEE Main, 20 NEET and 9 JEE Advanced past-paper records are third-party transcriptions. Original NTA/IIT paper booklets were not independently inspected; no record is described as official-paper-verified. Every selected item carries its own source locator/link on the question page.

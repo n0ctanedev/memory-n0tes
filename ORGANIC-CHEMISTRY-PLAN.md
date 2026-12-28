@@ -1,7 +1,7 @@
 # Memory N0tes — Organic Chemistry Long-Term Plan
 
 > **Status:** Maintainer-approved working plan  
-> **Last updated:** 20 December 2026  
+> **Last updated:** 28 December 2026  
 > **Scope:** One compact Class XI prerequisite note plus five Class XII Chemistry chapters  
 > **Companion rules:** \`guidelines/08-organic-chemistry.md\`  
 > **Source of truth:** This document governs the Organic Chemistry workstream. Update it whenever the maintainer changes the scope or an official Class XII syllabus changes.
@@ -242,7 +242,7 @@ Hydrocarbons is not a separate PR or folder. It is included in item 1 as a shall
 - General MCQ: exactly 25 (23 defensible CHSE Group A items + 2 NCERT Exemplar published-practice items).
 - Board bank: exactly 30 worked responses (20 CHSE Group C + 10 Group D); mark groupings are editorial.
 - JEE Main: exactly 20 third-party paper records; original NTA papers were not independently inspected.
-- JEE Advanced: exactly 20 (9 third-party paper records + 11 NCERT Exemplar published-practice items); the 2026 syllabus map remains provisional for 2027.
+- JEE Advanced: exactly 20 (10 third-party paper records + 10 NCERT Exemplar published-practice items); the 2026 syllabus map remains provisional for 2027.
 - NEET: exactly 20 third-party NEET/AIPMT paper records; original NTA booklets were not independently inspected.
 - Archive item locators must not be presented as original paper question numbers. Preserve year/session metadata and source URLs in each Quiz.
 - Update the C10 source audit and chapter navigation. Do not force a Rule Sheet or change the shared Named Reactions/Organic Cheatsheet references.

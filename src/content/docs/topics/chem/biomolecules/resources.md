@@ -30,7 +30,7 @@ Lipids occur in NCERT but are not named in CHSE Unit X; they are not made Board 
 | General MCQ | 25 | 23 defensible CHSE Chemistry Question Bank Group A items + 2 NCERT Exemplar published-practice items |
 | Boards Questions | 30 | 20 CHSE Question Bank Group C prompts + 10 Group D prompts |
 | JEE Main | 20 | 20 third-party paper records |
-| JEE Advanced | 20 | 9 third-party paper records + 11 NCERT Exemplar published-practice items |
+| JEE Advanced | 20 | 10 third-party paper records + 10 NCERT Exemplar published-practice items |
 | NEET | 20 | 20 third-party NEET/AIPMT archive records |
 
 ### Source-tier counts
@@ -40,13 +40,13 @@ Lipids occur in NCERT but are not named in CHSE Unit X; they are not made Board 
 | General MCQ | 0 annual Board papers; 23 official CHSE practice-bank items | 0 | 2 NCERT Exemplar | 0 |
 | Boards Questions | 0 annual Board papers; 30 CHSE question-bank prompts | 0 | 0 | 0 |
 | JEE Main | 0 | 20 | 0 | 0 |
-| JEE Advanced | 0 | 9 | 11 NCERT Exemplar | 0 |
+| JEE Advanced | 0 | 10 | 10 NCERT Exemplar | 0 |
 | NEET | 0 | 20 | 0 | 0 |
 
 The archive counts below are pool sizes, not the number selected into these pages:
-- **JEE Main:** MolSynapse’s Biomolecules archive lists 213 questions from 2002–2026, updated 6 December 2026. Only 20 eligible, distinct, syllabus-relevant, text-representable items are used. The remaining pool is not appended after the quota.
+- **JEE Main:** MolSynapse’s Biomolecules archive lists 213 questions from 2002–2026, updated 24 December 2026. Only 20 eligible, distinct, syllabus-relevant, text-representable items are used. The remaining pool is not appended after the quota.
 - **NEET/AIPMT:** NEET Coaching’s Biomolecules archive lists 48 questions from 2006–2026, updated 23 November 2026. This bank selects 20 distinct records; archive Q-locators are local archive numbers, not invented NTA question numbers.
-- **JEE Advanced:** MolSynapse’s Biomolecules archive lists 26 questions from 2007–2026, updated 20 November 2026. Nine non-image-dependent, relevant, response-compatible records are selected; 11 remaining slots use NCERT Exemplar published practice.
+- **JEE Advanced:** MolSynapse’s Biomolecules archive lists 26 questions from 2007–2026, updated 20 November 2026. Ten non-image-dependent, relevant, response-compatible records are selected; 10 remaining slots use NCERT Exemplar published practice.
 
 ### General MCQ exclusions
 
@@ -72,7 +72,7 @@ Every selected entrance item is labelled **third-party paper record (not officia
 - Discovery archive: [MolSynapse JEE Advanced Biomolecules](https://www.molsynapse.com/pyq/jee-advanced/biomolecules/), 26 records spanning 2007–2026.
 - Selected third-party records: JEE Advanced 2012 Paper 1 aldohexose stereoisomer count; 2026 Paper 2 sugar statements; 2019 Paper 1 carbohydrate statements; 2007 Paper 2 Fehling’s test; 2016 Paper 2 invert sugar; 2025 Paper 2 octasaccharide hydrolysis; 2012 Paper 1 peptide side-chain charge table; 2011 Paper 1 decapeptide hydrolysis; 2024 Paper 2 DNA strand-separation energy.
 - The 2024 DNA item is an **adapted third-party record**: the strand sequence shown in the source figure is transcribed into plain text from the archive’s own worked solution, without changing its bases or numerical conditions.
-- Figure-dependent Haworth/Fischer, peptide-structure, matching and other source-visual items are not rewritten as guessed choices. The source archive was visually inspected; the selected items are those whose complete data and response type can be preserved within the installed Quiz.
+- Figure-dependent Haworth/Fischer and molecular-structure questions are not rewritten as guessed choices. The archive items excluded for this limitation include JEE Advanced 2018 Paper 2 (β-L-glucopyranose structures), 2015 Paper 1 (D/L-glucose structures), 2011 Paper 2 (carbohydrate structure), 2024 Paper 2 (reaction-product structures), 2022 Paper 2 (glucose/base isomer product structures), 2021 Paper 1 (HNO₃-oxidation substrate structures), 2023 Paper 2 (disaccharide structure choices), 2010 Paper 1 (disaccharide ring/linkage structures), 2009 Paper 2 (sugar X/Y structures), 2008 Paper 2 (cellulose triacetate structure), 2026 Paper 2 (sucralose structure), 2020 Paper 2 (peptide structure) and 2014 Paper 1 (large peptide structure). The 2010 Paper 1 lysine-form question also depends on a displayed structure. The 2026 amino-acid/caprolactam copolymer problem is excluded as synthetic-polymer content outside this Biomolecules bank’s published Advanced scope. The source archive was visually inspected; selected items are those whose complete data and response type can be preserved within the installed Quiz.
 
 ### NCERT Exemplar practice
 
