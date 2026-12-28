@@ -1,0 +1,286 @@
+---
+title: "Inverse Trigonometric Functions — JEE Main"
+description: "Exactly 20 recent JEE Main 2025–2026 paper-labelled third-party records with independently worked solutions."
+topic: maths
+sidebar:
+  label: "JEE Main"
+  order: 6
+tags:
+  - "JEE Main inverse trigonometric functions"
+  - "JEE Main principal values"
+  - "JEE Main inverse trigonometric PYQ"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Inverse Trigonometric Functions — JEE Main
+
+**20 questions exactly · 20 third-party paper records · 0 official-paper-verified in this audit · 0 original fillers.**
+
+<Callout tone="warning" title="Question provenance">
+  The questions are from the MAT-Q chapter-wise archive and retain its year, date, shift and item number. MAT-Q explicitly states that it is independent and not affiliated with NTA. These are therefore labelled **third-party paper records**, not independently verified against the original NTA PDFs. The solutions below are worked independently. This page does not claim that MAT-Q's answer key is an official NTA key.
+</Callout>
+
+The bank follows JEE Main 2027 Unit 14, which includes inverse trigonometric functions and their properties. Broader trigonometry is not used as a reason to expand the CHSE M2 core. See the [source ledger](/topics/maths/inverse-trigonometric-functions/resources/).
+
+## A · 2026 paper records
+
+<Quiz id="math-itf-main-2026-08apr-q01" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 8 April · Q1 · restated**
+
+Let $\alpha=3\sin^{-1}(6/11)$ and $\beta=3\cos^{-1}(4/9)$, with inverse trigonometric functions taking principal values. Statement I: $\cos(\alpha+\beta)>0$. Statement II: $\cos\alpha<0$. Select the correct option.
+
+- [x] A. Both statements are true
+- [ ] B. Both statements are false
+- [ ] C. I is true and II is false
+- [ ] D. I is false and II is true
+
+**Explanation:** Since $1/2<6/11<\sqrt3/2$, $\pi/6<\sin^{-1}(6/11)<\pi/3$, so $\pi/2<\alpha<\pi$ and $\cos\alpha<0$. Also $0<\cos^{-1}(4/9)<\pi/2$ and $4/9<1/2$ imply $\pi/3<\cos^{-1}(4/9)<\pi/2$, hence $\pi<\beta<3\pi/2$. For the sign of $\cos(\alpha+\beta)$, use triple-angle values: $\cos\alpha=-23\sqrt{85}/1331$, $\sin\alpha=1314/1331$, $\cos\beta=-716/729$, and $\sin\beta=-17\sqrt{65}/729$. Thus $\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta>0$ because both terms are positive. Both statements are true.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-06apr-m-q02" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 6 April · Morning Shift · Q2 · restated**
+
+Let $0<\alpha<1$, $\beta=1/(3\alpha)$, and $\tan^{-1}(1-\alpha)+\tan^{-1}(1-\beta)=\pi/4$. Find $6(\alpha+\beta)$.
+
+- [ ] A. $6$
+- [x] B. $7$
+- [ ] C. $8$
+- [ ] D. $9$
+
+**Explanation:** The sum is $\pi/4$, so its tangent is $1$: $\frac{2-\alpha-\beta}{1-(1-\alpha)(1-\beta)}=1$. Simplifying gives $2-2(\alpha+\beta)+\alpha\beta=0$. Since $\alpha\beta=1/3$, $\alpha+\beta=7/6$, hence $6(\alpha+\beta)=\boxed7$. The given sum fixes the correct tangent branch.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-06apr-e-q03" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 6 April · Evening Shift · Q3 · restated**
+
+If $\sin(\tan^{-1}(x\sqrt2))=\cot(\sin^{-1}\sqrt{1-x^2})$, where $x\in(0,1)$, find $x$.
+
+- [x] A. $1/2$
+- [ ] B. $1/3$
+- [ ] C. $2/3$
+- [ ] D. $5/8$
+
+**Explanation:** For $A=\tan^{-1}(x\sqrt2)$, $\sin A=\frac{x\sqrt2}{\sqrt{1+2x^2}}$. If $B=\sin^{-1}\sqrt{1-x^2}$, then $\cos B=x$ and $\cot B=x/\sqrt{1-x^2}$. Equating and cancelling $x>0$ gives $\frac{\sqrt2}{\sqrt{1+2x^2}}=\frac1{\sqrt{1-x^2}}$. Squaring: $2-2x^2=1+2x^2$, so $x^2=1/4$ and $x=\boxed{1/2}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-05apr-m-q04" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 5 April · Morning Shift · Q4 · restated**
+
+If $\frac\pi4+\sum_{p=1}^{11}\tan^{-1}\left(\frac{2^{p-1}}{1+2^{2p-1}}\right)=\alpha$, find $\tan\alpha$.
+
+Enter: [[2048]]
+
+---
+
+**Explanation:** Use $\tan(A-B)=\frac{\tan A-\tan B}{1+\tan A\tan B}$. For each $p$, $\tan^{-1}\frac{2^{p-1}}{1+2^{2p-1}}=\tan^{-1}(2^p)-\tan^{-1}(2^{p-1})$, because the angle difference is positive and below $\pi/2$. The sum telescopes to $\tan^{-1}(2^{11})-\tan^{-1}1$. Adding $\pi/4=\tan^{-1}1$ leaves $\alpha=\tan^{-1}(2^{11})$. Hence $\tan\alpha=\boxed{2048}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-28jan-m-q05" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 28 January · Morning Shift · Q5 · restated**
+
+Let $k=\tan\left(\frac\pi4+\frac12\cos^{-1}\frac23\right)+\tan\left(\frac12\sin^{-1}\frac23\right)$. Find the number of real solutions of $\sin^{-1}(kx-1)=\sin^{-1}x-\cos^{-1}x$.
+
+Enter: [[1]]
+
+---
+
+**Explanation:** Put $A=\cos^{-1}(2/3)$ and $B=\sin^{-1}(2/3)$. The half-angle formula gives $\tan(A/2)=1/\sqrt5$ and $\tan(B/2)=(3-\sqrt5)/2$. Therefore $\tan(\pi/4+A/2)=(3+\sqrt5)/2$, so $k=3$. The domain of the left side gives $0\le x\le2/3$. Write $t=\sin^{-1}x$; the right side is $2t-\pi/2$, which must be in the principal range, so the sine operation is reversible. Taking sine gives $3x-1=-\cos2t=2x^2-1$. Thus $x(2x-3)=0$, and only $x=0$ lies in the domain. It satisfies the original equation, so there is exactly $\boxed1$ solution.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-28jan-e-q06" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 28 January · Evening Shift · Q6 · restated**
+
+Considering principal values, evaluate $\tan\left(2\sin^{-1}\frac2{\sqrt{13}}-2\cos^{-1}\frac3{\sqrt{10}}\right)$.
+
+- [x] A. $33/56$
+- [ ] B. $-33/56$
+- [ ] C. $-16/63$
+- [ ] D. $16/63$
+
+**Explanation:** Let $A=\sin^{-1}(2/\sqrt{13})$; then $\tan A=2/3$, so $\tan2A=\frac{4/3}{1-4/9}=12/5$. Let $B=\cos^{-1}(3/\sqrt{10})$; then $\tan B=1/3$, so $\tan2B=3/4$. Therefore $\tan(2A-2B)=\frac{12/5-3/4}{1+(12/5)(3/4)}=\boxed{33/56}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-24jan-e-q07" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 24 January · Evening Shift · Q7 · restated**
+
+The domain of $f(x)=\sin^{-1}\left(\frac1{x^2-2x-2}\right)$ is $(-\infty,\alpha]\cup[\beta,\gamma]\cup[\delta,\infty)$. Find $\alpha+\beta+\gamma+\delta$.
+
+- [x] A. $4$
+- [ ] B. $2$
+- [ ] C. $5$
+- [ ] D. $3$
+
+**Explanation:** For the inverse sine to be real, $\left|\frac1{x^2-2x-2}\right|\le1$, equivalently $|x^2-2x-2|\ge1$. Write the quadratic as $(x-1)^2-3$. Thus $(x-1)^2-3\ge1$ gives $x\le-1$ or $x\ge3$; and $(x-1)^2-3\le-1$ gives $1-\sqrt2\le x\le1+\sqrt2$. Therefore $(\alpha,\beta,\gamma,\delta)=(-1,1-\sqrt2,1+\sqrt2,3)$ and the sum is $\boxed4$.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-22jan-m-q08" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 22 January · Morning Shift · Q8 · restated**
+
+How many solutions does $\tan^{-1}(4x)+\tan^{-1}(6x)=\pi/6$ have in $-1/(2\sqrt6)<x<1/(2\sqrt6)$?
+
+- [ ] A. $2$
+- [ ] B. $0$
+- [ ] C. $3$
+- [x] D. $1$
+
+**Explanation:** The function $F(x)=\tan^{-1}(4x)+\tan^{-1}(6x)$ is strictly increasing because $F'(x)=4/(1+16x^2)+6/(1+36x^2)>0$. At the lower and upper endpoints its limiting values are $-\pi/2$ and $\pi/2$, respectively. Hence the horizontal level $\pi/6$ is crossed exactly once.
+</Quiz>
+
+<Quiz id="math-itf-main-2026-21jan-q09" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2026 · 21 January · Q9 · restated**
+
+The domain of $f(x)=\cos^{-1}\left(\frac{2x-5}{11-3x}\right)+\sin^{-1}(2x^2-3x+1)$ is $[\alpha,\beta]$. Find $\alpha+2\beta$.
+
+- [ ] A. $5$
+- [ ] B. $2$
+- [x] C. $3$
+- [ ] D. $1$
+
+**Explanation:** For the inverse sine, $-1\le2x^2-3x+1\le1$. The lower inequality is always true because $2x^2-3x+2>0$; the upper inequality gives $x(2x-3)\le0$, so $x\in[0,3/2]$. For the inverse cosine, $|(2x-5)/(11-3x)|\le1$, which gives $5x^2-46x+96\ge0$, i.e. $x\le16/5$ or $x\ge6$ (with $x\ne11/3$). Intersecting gives the domain $[0,3/2]$. Thus $\alpha+2\beta=0+3=\boxed3$.
+</Quiz>
+
+## B · 2025 paper records
+
+<Quiz id="math-itf-main-2025-08apr-q10" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 8 April · Q10 · restated**
+
+Evaluate $\cot^{-1}\left(\frac{\sqrt{1+\tan^2 2}-1}{\tan2}\right)-\cot^{-1}\left(\frac{\sqrt{1+\tan^2(1/2)}+1}{\tan(1/2)}\right)$.
+
+- [ ] A. $\pi-3/2$
+- [ ] B. $\pi+5/2$
+- [x] C. $\pi-5/4$
+- [ ] D. $\pi+3/2$
+
+**Explanation:** Since $2$ lies in quadrant II, $\sqrt{1+\tan^22}=|\sec2|=-\sec2$. The first argument becomes $-(1+\cos2)/\sin2=-\cot1$, whose principal cotangent inverse is $\pi-1$. Since $1/2$ lies in quadrant I, the second argument is $(1+\cos(1/2))/\sin(1/2)=\cot(1/4)$, whose principal inverse is $1/4$. The difference is $\boxed{\pi-5/4}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-04apr-m-q11" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 4 April · Morning Shift · Q11 · restated**
+
+For $-1/2<x<1/\sqrt2$, simplify the principal value $\sin^{-1}\left(\frac{\sqrt3}{2}x+\frac12\sqrt{1-x^2}\right)$.
+
+- [ ] A. $-5\pi/6-\sin^{-1}x$
+- [ ] B. $5\pi/6-\sin^{-1}x$
+- [x] C. $\pi/6+\sin^{-1}x$
+- [ ] D. $\pi/4+\sin^{-1}x$
+
+**Explanation:** Let $\theta=\sin^{-1}x$. The given interval makes $-\pi/6<\theta<\pi/4$, and $\sqrt{1-x^2}=\cos\theta$. The argument becomes $\frac{\sqrt3}{2}\sin\theta+\frac12\cos\theta=\sin(\theta+\pi/6)$. Since $0<\theta+\pi/6<5\pi/12<\pi/2$, the outer inverse sine returns that angle: $\boxed{\pi/6+\sin^{-1}x}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-04apr-e-q12" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 4 April · Evening Shift · Q12 · restated**
+
+Find the sum $\cot^{-1}(7/4)+\cot^{-1}(19/4)+\cot^{-1}(39/4)+\cot^{-1}(67/4)+\cdots$.
+
+- [ ] A. $\frac\pi2+\cot^{-1}(1/2)$
+- [ ] B. $\frac\pi2-\cot^{-1}(1/2)$
+- [x] C. $\frac\pi2-\tan^{-1}(1/2)$
+- [ ] D. $\frac\pi2+\tan^{-1}(1/2)$
+
+**Explanation:** The general term is $\cot^{-1}(n^2+3/4)=\tan^{-1}\frac1{n^2+3/4}$ for $n\ge1$. It equals $\tan^{-1}\frac1{n-1/2}-\tan^{-1}\frac1{n+1/2}$, by the tangent-difference formula. The series telescopes to $\tan^{-1}2$. Since $\tan^{-1}2=\pi/2-\tan^{-1}(1/2)$, option C is correct.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-02apr-e-q13" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 2 April · Evening Shift · Q13 · restated**
+
+If $y=\cos\left(\frac\pi3+\cos^{-1}(x/2)\right)$, find $(x-y)^2+3y^2$.
+
+Enter: [[3]]
+
+---
+
+**Explanation:** Put $\theta=\cos^{-1}(x/2)$, so $x=2\cos\theta$. Then $y=\cos(\pi/3+\theta)=\frac12\cos\theta-\frac{\sqrt3}{2}\sin\theta$. Therefore $x-y=\frac32\cos\theta+\frac{\sqrt3}{2}\sin\theta$. Squaring and adding $3y^2$ cancels the mixed terms and gives $\frac{12}{4}(\cos^2\theta+\sin^2\theta)=\boxed3$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-29jan-m-q14" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 29 January · Morning Shift · Q14 · restated**
+
+Let $S=\{x:\cos^{-1}x=\pi+\sin^{-1}x+\sin^{-1}(2x+1)\}$. Find $\sum_{x\in S}(2x-1)^2$.
+
+Enter: [[5]]
+
+---
+
+**Explanation:** The domains give $x\in[-1,0]$. Use $\cos^{-1}x=\pi/2-\sin^{-1}x$. The equation becomes $\sin^{-1}(2x+1)=-\pi/2-2\sin^{-1}x$. Both sides are in $[-\pi/2,\pi/2]$ for any solution, so taking sine is reversible: $2x+1=-\cos(2\sin^{-1}x)=2x^2-1$. Thus $x^2-x-1=0$; only $x=(1-\sqrt5)/2$ is in $[-1,0]$. Consequently $(2x-1)^2=5$ and the required sum is $\boxed5$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-28jan-m-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 28 January · Morning Shift · Q15 · restated**
+
+Evaluate $\cos\left(\sin^{-1}\frac35+\sin^{-1}\frac5{13}+\sin^{-1}\frac{33}{65}\right)$.
+
+- [ ] A. $33/65$
+- [ ] B. $1$
+- [ ] C. $32/65$
+- [x] D. $0$
+
+**Explanation:** Let $A=\sin^{-1}(3/5)$ and $B=\sin^{-1}(5/13)$. Then $\cos(A+B)=\frac{4}{5}\frac{12}{13}-\frac35\frac5{13}=33/65$ and $\sin(A+B)=56/65$. For $C=\sin^{-1}(33/65)$, $\cos C=56/65$. Thus $\cos(A+B+C)=(33/65)(56/65)-(56/65)(33/65)=\boxed0$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-28jan-e-q16" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 28 January · Evening Shift · Q16 · restated**
+
+Let $[x]$ be the greatest integer not exceeding $x$. Find the domain of $f(x)=\sec^{-1}(2[x]+1)$.
+
+- [x] A. $(-\infty,\infty)$
+- [ ] B. $(-\infty,\infty)\setminus\{0\}$
+- [ ] C. $(-\infty,-1]\cup[0,\infty)$
+- [ ] D. $(-\infty,-1]\cup[1,\infty)$
+
+**Explanation:** For every real $x$, $[x]=n$ is an integer. Then $2n+1$ is an odd integer and can never lie strictly between $-1$ and $1$; it is always at most $-1$ or at least $1$. This is precisely the domain of inverse secant. Hence every real $x$ is allowed.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-24jan-m-q17" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 24 January · Morning Shift · Q17 · restated**
+
+Given $\alpha\le\beta$, $\alpha+\beta=8$ and $\sec^2(\tan^{-1}\alpha)+\cosec^2(\cot^{-1}\beta)=36$, find $\alpha^2+\beta$.
+
+Enter: [[14]]
+
+---
+
+**Explanation:** Use $\sec^2(\tan^{-1}\alpha)=1+\alpha^2$ and $\cosec^2(\cot^{-1}\beta)=1+\beta^2$. Thus $\alpha^2+\beta^2=34$. Since $(\alpha+\beta)^2=64$, $2\alpha\beta=30$ and $\alpha\beta=15$. The numbers are roots of $t^2-8t+15=0$, namely $3$ and $5$. With $\alpha\le\beta$, $(\alpha,\beta)=(3,5)$, so $\alpha^2+\beta=9+5=\boxed{14}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-24jan-e-q18" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 24 January · Evening Shift · Q18 · restated**
+
+For $\alpha>\beta>\gamma>0$, evaluate $\cot^{-1}\left(\beta+\frac{1+\beta^2}{\alpha-\beta}\right)+\cot^{-1}\left(\gamma+\frac{1+\gamma^2}{\beta-\gamma}\right)+\cot^{-1}\left(\alpha+\frac{1+\alpha^2}{\gamma-\alpha}\right)$.
+
+- [ ] A. $3\pi$
+- [ ] B. $\frac\pi2-(\alpha+\beta+\gamma)$
+- [x] C. $\pi$
+- [ ] D. $0$
+
+**Explanation:** Let $A=\tan^{-1}\alpha$, $B=\tan^{-1}\beta$, $C=\tan^{-1}\gamma$, so $A>B>C>0$. The first two cotangent arguments simplify to $\cot(A-B)$ and $\cot(B-C)$; their inverse cotangents are $A-B$ and $B-C$. The third argument is $-\cot(A-C)$, so its principal inverse cotangent is $\pi-(A-C)$. Adding gives $(A-B)+(B-C)+\pi-A+C=\boxed\pi$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-23jan-m-q19" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 23 January · Morning Shift · Q19 · restated**
+
+For $\pi/2\le x\le3\pi/4$, simplify $\cos^{-1}\left(\frac{12}{13}\cos x+\frac5{13}\sin x\right)$.
+
+- [ ] A. $x+\tan^{-1}(5/12)$
+- [ ] B. $x-\tan^{-1}(4/3)$
+- [ ] C. $x+\tan^{-1}(4/5)$
+- [x] D. $x-\tan^{-1}(5/12)$
+
+**Explanation:** Let $\phi=\tan^{-1}(5/12)$, so $\cos\phi=12/13$ and $\sin\phi=5/13$. The argument is $\cos(x-\phi)$. Because $x\in[\pi/2,3\pi/4]$, $x-\phi\in[0,\pi]$. Thus the principal inverse cosine returns $\boxed{x-\tan^{-1}(5/12)}$.
+</Quiz>
+
+<Quiz id="math-itf-main-2025-22jan-m-q20" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Main 2025 · 22 January · Morning Shift · Q20 · restated**
+
+Using principal values, find the sum of the maximum and minimum values of $16\left((\sec^{-1}x)^2+(\cosec^{-1}x)^2\right)$ over its real domain.
+
+- [ ] A. $24\pi^2$
+- [ ] B. $18\pi^2$
+- [x] C. $22\pi^2$
+- [ ] D. $31\pi^2$
+
+**Explanation:** On the common domain $|x|\ge1$, put $A=\sec^{-1}x$ and $B=\cosec^{-1}x$. The principal branches satisfy $A+B=\pi/2$. The expression is $16[(A+B)^2-2AB]=4\pi^2-32AB$. For $x\le-1$, $A\in(\pi/2,\pi]$ and $B=\pi/2-A<0$, so $AB$ is smallest at $x=-1$, where $AB=-\pi^2/2$ and the expression is $20\pi^2$ (maximum). For $x\ge1$, $A\in[0,\pi/2)$ and $AB=A(\pi/2-A)$ is largest at $A=\pi/4$ (that is, $x=\sqrt2$), giving $AB=\pi^2/16$ and minimum $2\pi^2$. Their sum is $\boxed{22\pi^2}$.
+</Quiz>
+
+<QuizResults />

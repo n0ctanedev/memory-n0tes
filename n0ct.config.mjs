@@ -96,6 +96,7 @@ const subjectTopic = (label, id, icon, slug, chapters, formulaSheet = true) => {
 /** @type {Array<[string, string]>} */
 const maths = [
   ["relations-and-functions","Relations and Functions"],
+  ["inverse-trigonometric-functions","Inverse Trigonometric Functions"],
   ["matrices","Matrices"],
   ["determinants","Determinants"],
   ["continuity-and-differentiability","Continuity and Differentiability"],

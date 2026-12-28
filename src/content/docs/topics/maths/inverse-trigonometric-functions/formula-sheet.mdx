@@ -1,0 +1,214 @@
+---
+title: "Inverse Trigonometric Functions — Formula Sheet"
+description: "Principal branches, inverse compositions, parity, reciprocal and complementary identities."
+topic: maths
+sidebar:
+  label: "Formula Sheet"
+  order: 2
+tags:
+  - "Inverse trigonometric functions"
+  - "Principal-value domains"
+  - "Principal-value ranges"
+  - "Inverse composition"
+  - "Complementary identities"
+  - "Parity identities"
+  - "Reciprocal identities"
+  - "Arcsine"
+  - "Arccosine"
+  - "Arctangent"
+  - "Arccotangent"
+  - "Arcsecant"
+  - "Arccosecant"
+  - "Principal value reduction"
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Inverse Trigonometric Functions — Formula Sheet
+
+**CHSE core first.** The intervals printed beside each identity are part of the formula. Entrance-only reductions are separated at the end.
+
+## Principal domains and ranges
+
+| Function | Domain | Principal range |
+|---|---|---|
+| $\sin^{-1}x$ | $[-1,1]$ | $[-\pi/2,\pi/2]$ |
+| $\cos^{-1}x$ | $[-1,1]$ | $[0,\pi]$ |
+| $\tan^{-1}x$ | $\mathbb R$ | $(-\pi/2,\pi/2)$ |
+| $\cot^{-1}x$ | $\mathbb R$ | $(0,\pi)$ |
+| $\sec^{-1}x$ | $|x|\ge1$ | $[0,\pi]\setminus\{\pi/2\}$ |
+| $\cosec^{-1}x$ | $|x|\ge1$ | $[-\pi/2,\pi/2]\setminus\{0\}$ |
+
+## Composition
+
+{/* formula-result */}
+$
+\boxed{\sin(\sin^{-1}x)=x,\quad |x|\le1}
+$
+
+{/* formula-result */}
+$
+\boxed{\cos(\cos^{-1}x)=x,\quad |x|\le1}
+$
+
+{/* formula-result */}
+$
+\boxed{\tan(\tan^{-1}x)=x,\quad x\in\mathbb R}
+$
+
+{/* formula-result */}
+$
+\boxed{\cot(\cot^{-1}x)=x,\quad x\in\mathbb R}
+$
+
+{/* formula-result */}
+$
+\boxed{\sec(\sec^{-1}x)=x,\quad |x|\ge1}
+$
+
+{/* formula-result */}
+$
+\boxed{\cosec(\cosec^{-1}x)=x,\quad |x|\ge1}
+$
+
+## Complementary identities
+
+{/* formula-result */}
+$
+\boxed{\sin^{-1}x+\cos^{-1}x=\frac\pi2,\quad |x|\le1}
+$
+
+{/* formula-result */}
+$
+\boxed{\tan^{-1}x+\cot^{-1}x=\frac\pi2,\quad x\in\mathbb R}
+$
+
+{/* formula-result */}
+$
+\boxed{\sec^{-1}x+\cosec^{-1}x=\frac\pi2,\quad |x|\ge1}
+$
+
+## Parity / negative input
+
+{/* formula-result */}
+$
+\boxed{\sin^{-1}(-x)=-\sin^{-1}x,\quad |x|\le1}
+$
+
+{/* formula-result */}
+$
+\boxed{\cos^{-1}(-x)=\pi-\cos^{-1}x,\quad |x|\le1}
+$
+
+{/* formula-result */}
+$
+\boxed{\tan^{-1}(-x)=-\tan^{-1}x}
+$
+
+{/* formula-result */}
+$
+\boxed{\cot^{-1}(-x)=\pi-\cot^{-1}x}
+$
+
+{/* formula-result */}
+$
+\boxed{\sec^{-1}(-x)=\pi-\sec^{-1}x,\quad |x|\ge1}
+$
+
+{/* formula-result */}
+$
+\boxed{\cosec^{-1}(-x)=-\cosec^{-1}x,\quad |x|\ge1}
+$
+
+## Reciprocal identities
+
+{/* formula-result */}
+$
+\boxed{\sin^{-1}\left(\frac1x\right)=\cosec^{-1}x,\quad |x|\ge1}
+$
+
+{/* formula-result */}
+$
+\boxed{\cos^{-1}\left(\frac1x\right)=\sec^{-1}x,\quad |x|\ge1}
+$
+
+{/* formula-result */}
+$
+\boxed{\tan^{-1}\left(\frac1x\right)=
+\begin{cases}
+\cot^{-1}x,&x>0,\\
+\cot^{-1}x-\pi,&x<0.
+\end{cases}}
+$
+
+## Non-negative argument forms
+
+For $0\le x\le1$:
+
+{/* formula-result */}
+$
+\boxed{\sin^{-1}x=\cos^{-1}\sqrt{1-x^2}}
+$
+
+For $0\le x<1$:
+
+{/* formula-result */}
+$
+\boxed{\sin^{-1}x=\tan^{-1}\left(\frac{x}{\sqrt{1-x^2}}\right)}
+$
+
+For $0<x\le1$:
+
+{/* formula-result */}
+$
+\boxed{\sin^{-1}x=\cot^{-1}\left(\frac{\sqrt{1-x^2}}x\right)}
+$
+
+## Quick checks
+
+- $\sin^{-1}(\sin x)=x$ only for $x\in[-\pi/2,\pi/2]$.
+- $\cos^{-1}(\cos x)=x$ only for $x\in[0,\pi]$.
+- $\tan^{-1}(\tan x)=x$ only for $x\in(-\pi/2,\pi/2)$.
+- $\cot^{-1}(\cot x)=x$ only for $x\in(0,\pi)$.
+- $\sec^{-1}$ requires $|x|\ge1$ and never returns $\pi/2$.
+- $\cosec^{-1}$ requires $|x|\ge1$ and never returns $0$.
+
+[Full chapter notes and worked examples](/topics/maths/inverse-trigonometric-functions/)
+
+## JEE-only extension
+
+<Callout tone="warning" title="Entrance extension — not the CHSE formula core">
+  The formulas below are additional JEE practice. They do not expand the CHSE chapter description.
+</Callout>
+
+For $k\in\mathbb Z$:
+
+{/* formula-result */}
+$
+\boxed{\begin{aligned}
+\sin^{-1}(\sin x)&=(-1)^k(x-k\pi),\\
+k\pi-\frac\pi2&\le x\le k\pi+\frac\pi2
+\end{aligned}}
+$
+
+{/* formula-result */}
+$
+\boxed{\begin{aligned}
+\tan^{-1}(\tan x)&=x-k\pi,\\
+k\pi-\frac\pi2&<x<k\pi+\frac\pi2
+\end{aligned}}
+$
+
+{/* formula-result */}
+$
+\boxed{\cot^{-1}(\cot x)=x-k\pi,\quad k\pi<x<(k+1)\pi}
+$
+
+For $A=\tan^{-1}x$ and $B=\tan^{-1}y$:
+
+{/* formula-result */}
+$
+\boxed{\tan(A+B)=\frac{x+y}{1-xy},\quad 1-xy\ne0}
+$
+
+**Quadrant correction is mandatory:** if $1-xy<0$, do not directly equate $A+B$ with the principal arctangent of the quotient. Determine the sign/quadrant of the sum.

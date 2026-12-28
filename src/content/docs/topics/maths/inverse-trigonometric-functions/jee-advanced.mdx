@@ -1,0 +1,291 @@
+---
+title: "Inverse Trigonometric Functions — JEE Advanced"
+description: "Exactly 20 principal-value and inverse-trigonometry questions, with provenance split across an official paper, third-party paper records and published practice."
+topic: maths
+sidebar:
+  label: "JEE Advanced"
+  order: 7
+tags:
+  - "JEE Advanced inverse trigonometric functions"
+  - "JEE Advanced principal values"
+  - "JEE Advanced inverse trigonometric PYQ"
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Inverse Trigonometric Functions — JEE Advanced
+
+**20 distinct native Quiz questions exactly · 1 official-paper-verified + 13 third-party paper records + 6 published publisher-practice items · 0 original fillers.**
+
+<Callout tone="warning" title="Syllabus and provenance boundary">
+  JEE Advanced 2027 syllabus was still marked “Coming soon” when audited on 28 December 2026. This bank uses the latest published 2026 syllabus: inverse trigonometric functions (principal value only) and their elementary properties. Paper records from third-party archives are not presented as official-paper-verified unless the original IIT-hosted paper and its final answer key were checked. Publisher DPP questions are practice, not PYQs.
+</Callout>
+
+The 2026 official item was matched against the IIT-hosted question paper and final key. Other historical questions retain their year/paper locators from the Pareeksha archive and are separately labelled as third-party records. The six publisher-practice questions come from a published PW Lakshya JEE 2025 DPP. Worked explanations are independently written. See the [source ledger](/topics/maths/inverse-trigonometric-functions/resources/).
+
+## A · Official-paper-verified JEE Advanced
+
+<Quiz id="math-itf-adv-2026-p1-q04" autoNumber={true} autoSubmit={true}>
+**Official-paper-verified PYQ · JEE Advanced 2026 · Paper 1 · Q4 (question-paper archive numbering Q20) · restated**
+
+Considering only principal values, evaluate $\cot^{-1}(\cot(-11))+10\sin\left(2\cos^{-1}\frac1{\sqrt2}\right)+10\sin(2\tan^{-1}2)$.
+
+- [ ] A. $3\pi+7$
+- [ ] B. $7$
+- [x] C. $4\pi+7$
+- [ ] D. $3\pi-5$
+
+**Explanation:** The principal range of $\cot^{-1}$ is $(0,\pi)$. Since $-11+4\pi\in(0,\pi)$, $\cot^{-1}(\cot(-11))=4\pi-11$. Also $\cos^{-1}(1/\sqrt2)=\pi/4$, so the second term is $10$. For $\tan\theta=2$, $\sin2\theta=2\tan\theta/(1+\tan^2\theta)=4/5$, so the third term is $8$. Total: $(4\pi-11)+10+8=\boxed{4\pi+7}$.
+</Quiz>
+
+## B · Third-party paper records
+
+<Quiz id="math-itf-adv-2025-p2-q03" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2025 · Paper 2 · Q3 · restated**
+
+Find the total number of real solutions of $\theta=\tan^{-1}(2\tan\theta)-\frac12\sin^{-1}\left(\frac{6\tan\theta}{9+\tan^2\theta}\right)$. The inverse-sine and inverse-tangent use their standard principal ranges.
+
+- [ ] A. 1
+- [ ] B. 2
+- [x] C. 3
+- [ ] D. 5
+
+**Explanation:** Put $t=\tan\theta$ and $\phi=\tan^{-1}(t/3)$. Then $\sin2\phi=6t/(9+t^2)$. The complete right-hand side is always in $(-\pi/2,\pi/2)$, so any solution must have $\theta=\tan^{-1}t$. If $|t|\le3$, then $2\phi\in[-\pi/2,\pi/2]$ and $\frac12\sin^{-1}(\sin2\phi)=\phi$. The equation becomes $\tan^{-1}t=\tan^{-1}(2t)-\tan^{-1}(t/3)$. Taking tangents, $t=5t/(3+2t^2)$, giving $t=0,\pm1$. If $t>3$, the half inverse-sine is $\pi/2-\phi$, and if $t<-3$, it is $-\pi/2-\phi$. In either case the tangent of the right-hand side simplifies to $(2t^2-3)/(7t)$. Equating it to $\tan\theta=t$ gives $5t^2=-3$, which has no real solution. The three solutions correspond to $t=0,1,-1$, so the answer is $\boxed3$.
+</Quiz>
+
+<Quiz id="math-itf-adv-2024-p2-q03" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2024 · Paper 2 · Q3 · restated**
+
+Considering principal values, evaluate $\tan\left(\sin^{-1}\frac35-2\cos^{-1}\frac2{\sqrt5}\right)$.
+
+- [ ] A. $7/24$
+- [x] B. $-7/24$
+- [ ] C. $-5/24$
+- [ ] D. $5/24$
+
+**Explanation:** Let $A=\sin^{-1}(3/5)$ and $B=\cos^{-1}(2/\sqrt5)$. Both are acute. Hence $\tan A=3/4$ and $\tan B=1/2$. Therefore $\tan2B=\frac{2(1/2)}{1-(1/2)^2}=4/3$. Now $\tan(A-2B)=\frac{3/4-4/3}{1+(3/4)(4/3)}=\frac{-7/12}{2}=\boxed{-7/24}$. The angle is negative acute, confirming the sign.
+</Quiz>
+
+<Quiz id="math-itf-adv-2023-p1-q04" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2023 · Paper 1 · Q4 · restated**
+
+Let $\tan^{-1}x\in(-\pi/2,\pi/2)$. Find the number of real solutions of $\sqrt{1+\cos2x}=\sqrt2\tan^{-1}(\tan x)$ in $(-3\pi/2,-\pi/2)\cup(-\pi/2,\pi/2)\cup(\pi/2,3\pi/2)$.
+
+Enter: [[3]]
+
+---
+
+**Explanation:** Since $\sqrt{1+\cos2x}=\sqrt2|\cos x|$, the equation becomes $|\cos x|=\tan^{-1}(\tan x)$. Both sides have period $\pi$, so each of the three length-$\pi$ intervals contributes the same number of solutions. On $(-\pi/2,\pi/2)$, the right side is $x$ and cosine is positive. A solution requires $x>0$ and $\cos x=x$. The function $\cos x-x$ decreases strictly from $1$ to $-\pi/2$, so it has exactly one zero. Translating by $\pm\pi$ gives one solution in each other interval. Total $\boxed3$.
+</Quiz>
+
+<Quiz id="math-itf-adv-2023-p2-q04" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2023 · Paper 2 · Q4 · restated**
+
+Let $\cot^{-1}y\in(0,\pi)$ and $\tan^{-1}y\in(-\pi/2,\pi/2)$. Find the sum of all solutions of $\tan^{-1}\left(\frac{6y}{9-y^2}\right)+\cot^{-1}\left(\frac{9-y^2}{6y}\right)=\frac{2\pi}{3}$, for $0<|y|<3$.
+
+- [ ] A. $2\sqrt3-3$
+- [ ] B. $3-2\sqrt3$
+- [x] C. $4\sqrt3-6$
+- [ ] D. $6-4\sqrt3$
+
+**Explanation:** Put $u=6y/(9-y^2)$. Since $0<|y|<3$, the denominator is positive and $u$ has the sign of $y$. For $u>0$, $\cot^{-1}(1/u)=\tan^{-1}u$, so $2\tan^{-1}u=2\pi/3$ and $u=\sqrt3$. This gives $y=\sqrt3$. For $u<0$, $\cot^{-1}(1/u)=\pi+\tan^{-1}u$, so $\pi+2\tan^{-1}u=2\pi/3$, giving $u=-1/\sqrt3$ and the admissible root $y=3\sqrt3-6$. Their sum is $\boxed{4\sqrt3-6}$.
+</Quiz>
+
+<Quiz id="math-itf-adv-2022-p1-q05" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2022 · Paper 1 · Q5 · numerical response · restated**
+
+Considering principal values, evaluate $\frac32\cos^{-1}\sqrt{\frac2{2+\pi^2}}+\frac14\sin^{-1}\frac{2\sqrt2\pi}{2+\pi^2}+\tan^{-1}\frac{\sqrt2}{\pi}$. Enter the answer to two decimal places.
+
+Enter: [[2.36]]
+
+---
+
+**Explanation:** Let $\alpha=\tan^{-1}(\pi/\sqrt2)$. Then $\cos\alpha=\sqrt{2/(2+\pi^2)}$, so the first inverse cosine equals $\alpha$. Also $\sin2\alpha=2\sqrt2\pi/(2+\pi^2)$. Since $\tan\alpha>1$, $2\alpha>\pi/2$ and the principal value is $\sin^{-1}(\sin2\alpha)=\pi-2\alpha$. The last term is $\pi/2-\alpha$. The expression becomes $\frac32\alpha+\frac14(\pi-2\alpha)+\frac\pi2-\alpha=3\pi/4\approx\boxed{2.36}$.
+</Quiz>
+
+<Quiz id="math-itf-adv-2021-p1-q06" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2021 · Paper 1 · multiple-correct · restated**
+
+For $x>0$ and positive integer $n$, let $S_n(x)=\sum_{k=1}^n\cot^{-1}\left(\frac{1+k(k+1)x^2}{x}\right)$, with $\cot^{-1}$ taking values in $(0,\pi)$. Select every true statement.
+
+- [x] A. $S_{10}(x)=\frac\pi2-\tan^{-1}\left(\frac{1+11x^2}{10x}\right)$ for all $x>0$
+- [x] B. $\lim_{n\to\infty}\cot(S_n(x))=x$ for all $x>0$
+- [ ] C. The equation $S_3(x)=\pi/4$ has a positive real root
+- [ ] D. $\tan(S_n(x))\le1/2$ for every $n\ge1$ and $x>0$
+
+**Explanation:** For $x>0$, each summand equals $\tan^{-1}((k+1)x)-\tan^{-1}(kx)$ by the tangent-difference identity. The sum telescopes: $S_n(x)=\tan^{-1}((n+1)x)-\tan^{-1}x$, hence $\tan S_n=nx/[1+(n+1)x^2]$. For $n=10$, the reciprocal tangent identity gives statement A. Also $\cot S_n=[1+(n+1)x^2]/(nx)\to x$, so B is true. For C, $S_3=\pi/4$ would require $3x=1+4x^2$, whose discriminant is negative. For D, take $n=2,x=1/\sqrt3$: $\tan S_2=1/\sqrt3>1/2$. Thus only A and B are true.
+</Quiz>
+
+<Quiz id="math-itf-adv-2018-p1-q07" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2018 · Paper 1 · numerical response · restated**
+
+How many real solutions in $(-1/2,1/2)$ does the equation $\sin^{-1}\left(\sum_{i=1}^{\infty}x^{i+1}-x\sum_{i=1}^{\infty}(x/2)^i\right)=\frac\pi2-\cos^{-1}\left(\sum_{i=1}^{\infty}(-x/2)^i-\sum_{i=1}^{\infty}(-x)^i\right)$ have?
+
+Enter: [[2]]
+
+---
+
+**Explanation:** Use $\pi/2-\cos^{-1}B=\sin^{-1}B$. Since both inverse sines are principal, the equation is equivalent to $A=B$. For $|x|<1/2$, geometric-series sums give $A=x^2/[(1-x)(2-x)]$ and $B=x/[(1+x)(2+x)]$. Cross-multiplication gives $x=0$ or $x^3+2x^2+5x-2=0$. The cubic is strictly increasing because its derivative $3x^2+4x+5$ is always positive; its values at $0$ and $1/2$ have opposite signs, so it has exactly one root in $(0,1/2)$. Thus there are two solutions in total.
+</Quiz>
+
+<Quiz id="math-itf-adv-2018-p2-q09" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2018 · Paper 2 · Q9 · multiple-correct · restated**
+
+For positive integer $n$, define $f_n:(0,\infty)\to\mathbb R$ by $f_n(x)=\sum_{j=1}^{n}\tan^{-1}\left(\frac{1}{1+(x+j)(x+j-1)}\right)$. Which statements are true?
+
+- [ ] A. $\sum_{j=1}^{5}\tan^2(f_j(0))=55$
+- [ ] B. $\sum_{j=1}^{10}(1+f_j'(0))\sec^2(f_j(0))=10$
+- [ ] C. For fixed $n$, $\lim_{x\to\infty}\tan(f_n(x))=1/n$
+- [x] D. For fixed $n$, $\lim_{x\to\infty}\sec^2(f_n(x))=1$
+
+**Explanation:** The stated domain is the open interval $(0,\infty)$, so $f_j(0)$ and $f'_j(0)$ do not exist; A and B are false. Use $1=(x+j)-(x+j-1)$ in each term to write the summand as $\tan^{-1}(x+j)-\tan^{-1}(x+j-1)$. The series telescopes to $f_n(x)=\tan^{-1}(x+n)-\tan^{-1}x$, so $\tan f_n(x)=n/[1+x(x+n)]\to0$. Thus C is false and $\sec^2f_n=1+\tan^2f_n\to1$, making D true.
+</Quiz>
+
+<Quiz id="math-itf-adv-2018-p2-q10" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2018 · Paper 2 · Q10 · single-correct coded option · restated**
+
+Let $E_1=\{x\in\mathbb R:x\ne1,\ x/(x-1)>0\}$ and $E_2=\{x\in E_1:\sin^{-1}(\ln(x/(x-1)))\text{ is real}\}$. Define $f(x)=\ln(x/(x-1))$ on $E_1$ and $g(x)=\sin^{-1}(f(x))$ on $E_2$. Which coded statement about ranges/domains is correct?
+
+- [x] A. $P\to4,\ Q\to2,\ R\to1,\ S\to1$
+- [ ] B. $P\to3,\ Q\to3,\ R\to6,\ S\to5$
+- [ ] C. $P\to4,\ Q\to2,\ R\to1,\ S\to6$
+- [ ] D. $P\to4,\ Q\to3,\ R\to6,\ S\to5$
+
+**Explanation:** Write $u=x/(x-1)=1+1/(x-1)$. Then $u>0$ exactly for $x<0$ or $x>1$. As $x$ ranges over these intervals, $\ln u$ takes every non-zero real value, so the range of $f$ is $(-\infty,0)\cup(0,\infty)$ (entry 4). The range of $g$ contains $(0,1)$ (entry 2). The domain of $f$ contains the set in entry 1, and the domain of $g$ is exactly $(-\infty,1/(1-e)]\cup[e/(e-1),\infty)$, also entry 1. Hence P→4, Q→2, R→1, S→1.
+</Quiz>
+
+<Quiz id="math-itf-adv-2015-p2-q11" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2015 · Paper 2 · multiple-correct · restated**
+
+Let $\alpha=3\sin^{-1}(6/11)$ and $\beta=3\cos^{-1}(4/9)$, with principal inverse values. Which statements are true?
+
+- [ ] A. $\cos\beta>0$
+- [x] B. $\sin\beta<0$
+- [x] C. $\cos(\alpha+\beta)>0$
+- [x] D. $\cos\alpha<0$
+
+**Explanation:** Because $1/2<6/11<1/\sqrt2$ and inverse sine is increasing, $\pi/6<\sin^{-1}(6/11)<\pi/4$. Thus $\pi/2<\alpha<3\pi/4$, so $\cos\alpha<0$. Also $0<4/9<1/2$ and inverse cosine is decreasing, so $\pi/3<\cos^{-1}(4/9)<\pi/2$; hence $\pi<\beta<3\pi/2$, where sine and cosine are both negative. Therefore A is false and B true. Finally $3\pi/2<\alpha+\beta<9\pi/4$, an interval on which cosine is positive, so C is true.
+</Quiz>
+
+<Quiz id="math-itf-adv-2014-p1-q12" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2014 · Paper 1 · numerical response · restated**
+
+Let $f:[0,4\pi]\to[0,\pi]$ be $f(x)=\cos^{-1}(\cos x)$. How many points $x\in[0,4\pi]$ satisfy $f(x)=(10-x)/10$?
+
+Enter: [[3]]
+
+---
+
+**Explanation:** On successive intervals, the principal-value zigzag is $f(x)=x$ on $[0,\pi]$, $2\pi-x$ on $[\pi,2\pi]$, $x-2\pi$ on $[2\pi,3\pi]$, and $4\pi-x$ on $[3\pi,4\pi]$. Equating each piece to $1-x/10$ gives three admissible intersections: $10/11$, $10(2\pi-1)/9$, and $10(2\pi+1)/11$. The fourth algebraic intersection lies beyond $4\pi$. Hence the count is $\boxed3$.
+</Quiz>
+
+<Quiz id="math-itf-adv-2013-p1-q13" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · JEE Advanced 2013 · Paper 1 · Q13 · restated**
+
+Evaluate $\cot\left(\sum_{n=1}^{23}\cot^{-1}\left(1+\sum_{k=1}^{n}2k\right)\right)$.
+
+- [ ] A. $23/25$
+- [x] B. $25/23$
+- [ ] C. $23/24$
+- [ ] D. $24/23$
+
+**Explanation:** Since $\sum_{k=1}^n2k=n(n+1)$, the nth term is $\cot^{-1}(1+n(n+1))=\tan^{-1}(1/[1+n(n+1)])$. But $\tan^{-1}(1/[1+n(n+1)])=\tan^{-1}(n+1)-\tan^{-1}n$. Summing from 1 to 23 telescopes to $\tan^{-1}24-\tan^{-1}1=\tan^{-1}(23/25)$. The question asks for the cotangent of this sum, so the answer is $\boxed{25/23}$.
+</Quiz>
+
+
+
+<Quiz id="math-itf-adv-2008-p1-q15" autoNumber={true} autoSubmit={true}>
+**Third-party paper record · IIT-JEE 2008 · Paper 1 · Q15 · restated**
+
+For $0<x<1$, evaluate $\sqrt{1+x^2}\left[\{x\cos(\cot^{-1}x)+\sin(\cot^{-1}x)\}^2-1\right]^{1/2}$.
+
+- [ ] A. $\frac{x}{\sqrt{1+x^2}}$
+- [ ] B. $x$
+- [x] C. $x\sqrt{1+x^2}$
+- [ ] D. $\sqrt{1+x^2}$
+
+**Explanation:** Let $\theta=\cot^{-1}x$. Since $0<x<1$, $\theta$ is acute. A right triangle gives $\cos\theta=x/\sqrt{1+x^2}$ and $\sin\theta=1/\sqrt{1+x^2}$. Therefore $x\cos\theta+\sin\theta=(1+x^2)/\sqrt{1+x^2}=\sqrt{1+x^2}$. Squaring, subtracting 1 and taking the positive square root gives $x$. Multiplication by the leading $\sqrt{1+x^2}$ gives $\boxed{x\sqrt{1+x^2}}$.
+</Quiz>
+
+## C · Published publisher practice
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q06" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q6**
+
+If $\cos^{-1}(4x^3-3x)=a+b\cos^{-1}x$ for $-1<x<-1/2$, find $[a+b+4]$, where $[\,\cdot\,]$ denotes the greatest integer function.
+
+- [x] A. $0$
+- [ ] B. $1$
+- [ ] C. $2$
+- [ ] D. $3$
+
+**Explanation:** Put $\theta=\cos^{-1}x$. Since $-1<x<-1/2$, $2\pi/3<\theta<\pi$, so $2\pi<3\theta<3\pi$. The triple-angle identity gives $4x^3-3x=\cos3\theta$. On this interval, the principal inverse cosine is $\cos^{-1}(\cos3\theta)=3\theta-2\pi$. Thus $a=-2\pi$ and $b=3$. Therefore $[a+b+4]=[7-2\pi]=[0.7168\ldots]=\boxed0$.
+</Quiz>
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q01" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q1 · restated**
+
+How many real solutions does $\cos^{-1}\left(\frac{1-x^2}{1+x^2}\right)=\sin^{-1}x$ have?
+
+- [ ] A. 1
+- [x] B. 2
+- [ ] C. 3
+- [ ] D. 4
+
+**Explanation:** The right side belongs to $[-\pi/2,\pi/2]$, while the left side belongs to $[0,\pi]$, so any solution has $x\in[0,1]$. Put $x=\sin\theta$, $\theta\in[0,\pi/2]$. Equality of the angles implies $\cos\theta=(1-\sin^2\theta)/(1+\sin^2\theta)=\cos^2\theta/(1+\sin^2\theta)$. At $\theta=0$ and $\theta=\pi/2$, the original equation holds. For an interior angle, division by $\cos\theta>0$ gives $1+\sin^2\theta=\cos\theta$, impossible because the left side is greater than 1 and the right side is less than 1. Thus there are exactly $\boxed2$ solutions.
+</Quiz>
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q03" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q3 · restated**
+
+For $-1\le x\le-1/2$, express $\sin^{-1}(3x-4x^3)$ in terms of $\sin^{-1}x$.
+
+- [ ] A. $3\sin^{-1}x$
+- [ ] B. $\pi-3\sin^{-1}x$
+- [x] C. $-\pi-3\sin^{-1}x$
+- [ ] D. $\pi+3\sin^{-1}x$
+
+**Explanation:** Let $\theta=\sin^{-1}x$. Since $x\in[-1,-1/2]$, $\theta\in[-\pi/2,-\pi/6]$ and hence $3\theta\in[-3\pi/2,-\pi/2]$. The triple-angle identity gives $3x-4x^3=\sin3\theta$. On this interval, the principal inverse sine is $-\pi-3\theta$. Therefore the answer is $\boxed{-\pi-3\sin^{-1}x}$.
+</Quiz>
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q04" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q4 · restated**
+
+If $\left|\cos^{-1}\left(\frac{1-x^2}{1+x^2}\right)\right|<\pi/3$, find the set of possible $x$.
+
+- [ ] A. $[-1/\sqrt3,1/\sqrt3]$
+- [x] B. $(-1/\sqrt3,1/\sqrt3)$
+- [ ] C. $(0,1/\sqrt3)$
+- [ ] D. No real $x$
+
+**Explanation:** The inverse cosine always lies in $[0,\pi]$, so the absolute-value bars do not change it. Since $\cos^{-1}u<\pi/3$ is equivalent to $u>1/2$, solve $(1-x^2)/(1+x^2)>1/2$. This gives $2-2x^2>1+x^2$, or $3x^2<1$. Hence $\boxed{-1/\sqrt3<x<1/\sqrt3}$.
+</Quiz>
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q08" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q8 · restated**
+
+For which interval of $x$ is $\sin^{-1}\left(\frac{4x}{x^2+4}\right)+2\tan^{-1}(-x/2)$ independent of $x$?
+
+- [ ] A. $[-3,4]$
+- [x] B. $[-2,2]$
+- [ ] C. $[-1,1]$
+- [ ] D. $[1,\infty)$
+
+**Explanation:** Put $t=\tan^{-1}(x/2)$, so $t\in(-\pi/2,\pi/2)$. Then $4x/(x^2+4)=\sin2t$, and the expression is $\sin^{-1}(\sin2t)-2t$. This is identically zero exactly when $2t$ stays in the principal inverse-sine interval $[-\pi/2,\pi/2]$, that is $|t|\le\pi/4$. Since tangent is increasing there, this is equivalent to $|x/2|\le1$, or $\boxed{-2\le x\le2}$.
+</Quiz>
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q10" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q10 · restated**
+
+Given $(x-1)(x^2+1)>0$, evaluate $\sin\left(\frac12\tan^{-1}\frac{2x}{1-x^2}-\tan^{-1}x\right)$.
+
+- [ ] A. 1
+- [ ] B. $1/\sqrt2$
+- [x] C. −1
+- [ ] D. None of these
+
+**Explanation:** Since $x^2+1>0$, the condition gives $x>1$. Put $A=\tan^{-1}x$, so $\pi/4<A<\pi/2$. The double-angle identity gives $\tan2A=2x/(1-x^2)$, but $2A\in(\pi/2,\pi)$, so its principal inverse tangent is $2A-\pi$. The angle inside sine is therefore $\frac12(2A-\pi)-A=-\pi/2$. Its sine is $\boxed{-1}$.
+</Quiz>
+
+<QuizResults />
