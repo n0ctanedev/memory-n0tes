@@ -22,7 +22,7 @@ sidebar:
 | Alcohols, Phenols and Ethers | 6 | Included — Unit 17, Organic Compounds Containing Oxygen | Included — Unit 17 |
 | Aldehydes, Ketones and Carboxylic Acids | 8 | Included — Unit 17 | Included — Unit 17 |
 | [Amines](/topics/chem/amines/) | 6 | Included — Unit 18, Organic Compounds Containing Nitrogen | Included — Unit 18 |
-| Biomolecules | 7 | Included — Unit 19 | Included — Unit 19 |
+| [Biomolecules](/topics/chem/biomolecules/) | 7 | Included — Unit 19 | Included — Unit 19 |
 
 The chapter marks above are from the CHSE Class XII table and total 70. JEE Main/NEET official chapter-wise marks are **Not officially specified**.
 
@@ -213,6 +213,8 @@ This is not a separate CHSE Class XII chapter, carries no Class XII marks, and i
 **NEET UG 2026**
 - Unit 19: carbohydrates, proteins, enzymes, vitamins, nucleic acids and hormones.
 - **NEET-only/expanded topics:** chemical constitution of DNA/RNA and biological functions beyond the brief CHSE “Nucleic Acids: DNA and RNA” statement.
+
+**JEE Advanced 2026 — latest published reference (provisional):** carbohydrate classification; glucose and sucrose; oxidation/reduction; glycoside formation and hydrolysis of sucrose, maltose and lactose; anomers; amino acids/peptide linkage; primary/secondary protein structure; fibrous/globular proteins; DNA/RNA chemical composition and structure. Vitamins, hormones and enzyme action are not separately enumerated in this Advanced Biomolecules line. Re-map when the official 2027 syllabus is released.
 
 ### Chemistry topics in JEE/NEET that are not CHSE Class XII chapters in this map
 
