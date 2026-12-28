@@ -16,13 +16,13 @@ import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
 # Inverse Trigonometric Functions — JEE Advanced
 
-**20 distinct native Quiz questions exactly · 1 official-paper-verified + 14 third-party paper records + 5 published publisher-practice items · 0 original fillers.**
+**20 distinct native Quiz questions exactly · 1 official-paper-verified + 13 third-party paper records + 6 published publisher-practice items · 0 original fillers.**
 
 <Callout tone="warning" title="Syllabus and provenance boundary">
   JEE Advanced 2027 syllabus was still marked “Coming soon” when audited on 28 December 2026. This bank uses the latest published 2026 syllabus: inverse trigonometric functions (principal value only) and their elementary properties. Paper records from third-party archives are not presented as official-paper-verified unless the original IIT-hosted paper and its final answer key were checked. Publisher DPP questions are practice, not PYQs.
 </Callout>
 
-The 2026 official item was matched against the IIT-hosted question paper and final key. Other historical questions retain their year/paper locators from the Pareeksha archive and are separately labelled as third-party records. The last five questions come from a published PW Lakshya JEE 2025 DPP. Worked explanations are independently written. See the [source ledger](/topics/maths/inverse-trigonometric-functions/resources/).
+The 2026 official item was matched against the IIT-hosted question paper and final key. Other historical questions retain their year/paper locators from the Pareeksha archive and are separately labelled as third-party records. The six publisher-practice questions come from a published PW Lakshya JEE 2025 DPP. Worked explanations are independently written. See the [source ledger](/topics/maths/inverse-trigonometric-functions/resources/).
 
 ## A · Official-paper-verified JEE Advanced
 
@@ -193,18 +193,7 @@ Evaluate $\cot\left(\sum_{n=1}^{23}\cot^{-1}\left(1+\sum_{k=1}^{n}2k\right)\righ
 **Explanation:** Since $\sum_{k=1}^n2k=n(n+1)$, the nth term is $\cot^{-1}(1+n(n+1))=\tan^{-1}(1/[1+n(n+1)])$. But $\tan^{-1}(1/[1+n(n+1)])=\tan^{-1}(n+1)-\tan^{-1}n$. Summing from 1 to 23 telescopes to $\tan^{-1}24-\tan^{-1}1=\tan^{-1}(23/25)$. The question asks for the cotangent of this sum, so the answer is $\boxed{25/23}$.
 </Quiz>
 
-<Quiz id="math-itf-adv-pw-2025-dpp9-q06" autoNumber={true} autoSubmit={true}>
-**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q6**
 
-If $\cos^{-1}(4x^3-3x)=a+b\cos^{-1}x$ for $-1<x<-1/2$, find $[a+b+4]$, where $[\,\cdot\,]$ denotes the greatest integer function.
-
-- [x] A. $0$
-- [ ] B. $1$
-- [ ] C. $2$
-- [ ] D. $3$
-
-**Explanation:** Put $\theta=\cos^{-1}x$. Since $-1<x<-1/2$, $2\pi/3<\theta<\pi$, so $2\pi<3\theta<3\pi$. The triple-angle identity gives $4x^3-3x=\cos3\theta$. On this interval, the principal inverse cosine is $\cos^{-1}(\cos3\theta)=3\theta-2\pi$. Thus $a=-2\pi$ and $b=3$. Therefore $[a+b+4]=[7-2\pi]=[0.7168\ldots]=\boxed0$.
-</Quiz>
 
 <Quiz id="math-itf-adv-2008-p1-q15" autoNumber={true} autoSubmit={true}>
 **Third-party paper record · IIT-JEE 2008 · Paper 1 · Q15 · restated**
@@ -220,6 +209,19 @@ For $0<x<1$, evaluate $\sqrt{1+x^2}\left[\{x\cos(\cot^{-1}x)+\sin(\cot^{-1}x)\}^
 </Quiz>
 
 ## C · Published publisher practice
+
+<Quiz id="math-itf-adv-pw-2025-dpp9-q06" autoNumber={true} autoSubmit={true}>
+**Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q6**
+
+If $\cos^{-1}(4x^3-3x)=a+b\cos^{-1}x$ for $-1<x<-1/2$, find $[a+b+4]$, where $[\,\cdot\,]$ denotes the greatest integer function.
+
+- [x] A. $0$
+- [ ] B. $1$
+- [ ] C. $2$
+- [ ] D. $3$
+
+**Explanation:** Put $\theta=\cos^{-1}x$. Since $-1<x<-1/2$, $2\pi/3<\theta<\pi$, so $2\pi<3\theta<3\pi$. The triple-angle identity gives $4x^3-3x=\cos3\theta$. On this interval, the principal inverse cosine is $\cos^{-1}(\cos3\theta)=3\theta-2\pi$. Thus $a=-2\pi$ and $b=3$. Therefore $[a+b+4]=[7-2\pi]=[0.7168\ldots]=\boxed0$.
+</Quiz>
 
 <Quiz id="math-itf-adv-pw-2025-dpp9-q01" autoNumber={true} autoSubmit={true}>
 **Published publisher practice · Physics Wallah, Lakshya JEE 2025 · Maths DPP 9 · Q1 · restated**
