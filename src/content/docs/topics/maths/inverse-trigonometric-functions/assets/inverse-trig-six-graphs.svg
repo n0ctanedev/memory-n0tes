@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 610" role="img" aria-labelledby="title desc">
+  <title id="title">Six principal inverse trigonometric function graphs</title>
+  <desc id="desc">Six panels show the standard principal branches of arcsine, arccosine, arctangent, arccotangent, arcsecant and arccosecant. Domain gaps and asymptotes are shown with dashed lines.</desc>
+  <defs>
+    <marker id="itf-arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0 L6 3.5 L0 7 Z" fill="var(--n0ct-text-muted)"/></marker>
+    <style>
+      .axis{stroke:var(--n0ct-text-muted);stroke-width:1.5;fill:none;marker-end:url(#itf-arrow)}
+      .gridline{stroke:var(--n0ct-text-muted);stroke-opacity:.22;stroke-width:1;stroke-dasharray:3 4}
+      .curve-a{stroke:var(--n0ct-primary);stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .curve-b{stroke:var(--n0ct-secondary);stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .curve-c{stroke:var(--n0ct-accent);stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .asymptote{stroke:var(--n0ct-text-muted);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+      .panel{fill:var(--n0ct-surface);fill-opacity:.12;stroke:var(--n0ct-text-muted);stroke-opacity:.28;stroke-width:1}
+      .title{font:600 16px inherit;fill:var(--n0ct-text-primary)}
+      .label{font:12px inherit;fill:var(--n0ct-text-muted)}
+      .tag{font:11px inherit;fill:var(--n0ct-text-muted)}
+    </style>
+  </defs>
+  <g transform="translate(10 10)">
+    <g transform="translate(0 0)">
+      <rect class="panel" x="0" y="0" width="310" height="285" rx="12"/>
+      <text class="title" x="16" y="24">y = sin⁻¹ x</text>
+      <path class="gridline" d="M40 62 H282 M40 220 H282 M68 40 V250 M254 40 V250"/>
+      <path class="axis" d="M28 141 H290 M160 255 V38"/>
+      <path class="curve-a" d="M68 220 C85 202 97 185 112 169 C128 151 144 141 160 141 C176 141 192 131 208 113 C224 94 238 78 254 62"/>
+      <text class="label" x="47" y="239">−1</text><text class="label" x="250" y="239">1</text>
+      <text class="tag" x="7" y="66">π/2</text><text class="tag" x="7" y="224">−π/2</text>
+      <text class="label" x="236" y="274">domain [−1,1]</text>
+    </g>
+    <g transform="translate(330 0)">
+      <rect class="panel" x="0" y="0" width="310" height="285" rx="12"/>
+      <text class="title" x="16" y="24">y = cos⁻¹ x</text>
+      <path class="gridline" d="M40 62 H282 M40 220 H282 M68 40 V250 M254 40 V250"/>
+      <path class="axis" d="M28 141 H290 M160 255 V38"/>
+      <path class="curve-b" d="M68 62 C84 82 98 101 112 116 C128 132 144 141 160 141 C176 141 192 151 208 169 C224 187 239 204 254 220"/>
+      <text class="label" x="47" y="239">−1</text><text class="label" x="250" y="239">1</text>
+      <text class="tag" x="11" y="65">π</text><text class="tag" x="12" y="224">0</text>
+      <text class="label" x="228" y="274">domain [−1,1]</text>
+    </g>
+    <g transform="translate(660 0)">
+      <rect class="panel" x="0" y="0" width="310" height="285" rx="12"/>
+      <text class="title" x="16" y="24">y = tan⁻¹ x</text>
+      <path class="gridline" d="M40 62 H282 M40 220 H282"/>
+      <path class="axis" d="M28 141 H290 M160 255 V38"/>
+      <path class="asymptote" d="M38 62 H282 M38 220 H282"/>
+      <path class="curve-c" d="M40 207 C62 203 80 193 98 180 C120 164 139 149 160 141 C181 133 200 118 222 102 C240 89 259 78 282 75"/>
+      <text class="tag" x="4" y="65">π/2</text><text class="tag" x="2" y="224">−π/2</text>
+      <text class="label" x="216" y="274">domain ℝ</text>
+    </g>
+    <g transform="translate(0 305)">
+      <rect class="panel" x="0" y="0" width="310" height="285" rx="12"/>
+      <text class="title" x="16" y="24">y = cot⁻¹ x</text>
+      <path class="gridline" d="M40 62 H282 M40 220 H282"/>
+      <path class="axis" d="M28 141 H290 M160 255 V38"/>
+      <path class="asymptote" d="M38 62 H282 M38 220 H282"/>
+      <path class="curve-a" d="M40 75 C62 78 80 89 98 102 C120 118 139 133 160 141 C181 149 200 164 222 180 C240 193 259 203 282 207"/>
+      <text class="tag" x="6" y="65">π</text><text class="tag" x="7" y="224">0</text>
+      <text class="label" x="210" y="274">domain ℝ</text>
+    </g>
+    <g transform="translate(330 305)">
+      <rect class="panel" x="0" y="0" width="310" height="285" rx="12"/>
+      <text class="title" x="16" y="24">y = sec⁻¹ x</text>
+      <path class="gridline" d="M40 62 H282 M40 220 H282 M68 40 V250 M254 40 V250"/>
+      <path class="axis" d="M28 141 H290 M160 255 V38"/>
+      <path class="curve-b" d="M40 195 C52 182 60 170 68 158"/>
+      <path class="curve-b" d="M254 124 C262 111 271 97 282 80"/>
+      <circle cx="68" cy="158" r="3.5" fill="var(--n0ct-secondary)"/>
+      <circle cx="254" cy="124" r="3.5" fill="var(--n0ct-secondary)"/>
+      <text class="tag" x="31" y="65">π</text><text class="tag" x="263" y="58">0</text>
+      <text class="label" x="44" y="239">−1</text><text class="label" x="250" y="239">1</text>
+      <text class="label" x="206" y="274">|x| ≥ 1</text>
+    </g>
+    <g transform="translate(660 305)">
+      <rect class="panel" x="0" y="0" width="310" height="285" rx="12"/>
+      <text class="title" x="16" y="24">y = cosec⁻¹ x</text>
+      <path class="gridline" d="M40 62 H282 M40 220 H282 M68 40 V250 M254 40 V250"/>
+      <path class="axis" d="M28 141 H290 M160 255 V38"/>
+      <path class="curve-c" d="M40 137 C51 132 60 119 68 83"/>
+      <path class="curve-c" d="M254 199 C263 165 272 151 282 145"/>
+      <circle cx="68" cy="83" r="3.5" fill="var(--n0ct-accent)"/>
+      <circle cx="254" cy="199" r="3.5" fill="var(--n0ct-accent)"/>
+      <text class="tag" x="5" y="81">π/2</text><text class="tag" x="5" y="224">−π/2</text>
+      <text class="label" x="44" y="239">−1</text><text class="label" x="250" y="239">1</text>
+      <text class="label" x="206" y="274">|x| ≥ 1</text>
+    </g>
+  </g>
+</svg>
