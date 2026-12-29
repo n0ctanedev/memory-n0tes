@@ -1,0 +1,55 @@
+name: Temporary CHSE Mathematics workbook inspection
+
+on:
+  push:
+    branches:
+      - chapter/maths-differential-equations
+    paths:
+      - .github/workflows/tmp-chse-maths-workbook.yml
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-workbook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+      - name: Download and inspect the Government of Odisha workbook
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/chse-maths
+          URL='https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf'
+          curl --fail --location --retry 4 --retry-all-errors "$URL" --output /tmp/chse-maths/chse-maths-workbook.pdf
+          file /tmp/chse-maths/chse-maths-workbook.pdf | tee /tmp/chse-maths/file.txt
+          pdfinfo /tmp/chse-maths/chse-maths-workbook.pdf | tee /tmp/chse-maths/pdfinfo.txt
+          sha256sum /tmp/chse-maths/chse-maths-workbook.pdf | tee /tmp/chse-maths/sha256.txt
+          pdftotext -layout -enc UTF-8 /tmp/chse-maths/chse-maths-workbook.pdf /tmp/chse-maths/layout.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          pages=Path('/tmp/chse-maths/layout.txt').read_text(errors='replace').split('\f')
+          selected=[]
+          terms=('differential equation','differential equations')
+          for i,page in enumerate(pages,1):
+              low=page.lower()
+              if any(t in low for t in terms) or ('// 157 //' in low) or ('// 158 //' in low) or ('// 159 //' in low) or ('// 160 //' in low) or ('// 161 //' in low) or ('// 162 //' in low):
+                  selected.append(i)
+          Path('/tmp/chse-maths/page-indices.txt').write_text('\n'.join(map(str,selected)))
+          Path('/tmp/chse-maths/selected-pages.txt').write_text('\n\n'.join(f'PDF PAGE {i}\n{pages[i-1]}' for i in selected))
+          print('PDF pages with Differential Equation chapter text:',selected)
+          PY
+          mkdir -p /tmp/chse-maths/rendered
+          while read -r p; do
+            pdftoppm -f "$p" -l "$p" -png -r 130 -singlefile /tmp/chse-maths/chse-maths-workbook.pdf "/tmp/chse-maths/rendered/page-$p" >/dev/null 2>&1 || true
+          done < /tmp/chse-maths/page-indices.txt
+      - name: Upload source and inspected pages
+        uses: actions/upload-artifact@v4
+        with:
+          name: chse-maths-workbook-inspection
+          path: /tmp/chse-maths/
+          if-no-files-found: error
+          retention-days: 2
