@@ -21,6 +21,8 @@ tags:
   - "Initial conditions"
   - "CHSE Mathematics"
   - "JEE Main Unit 9"
+  - "Differential equation formation"
+  - "Elimination of arbitrary constants"
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
@@ -391,6 +393,26 @@ Hence $x=e^y+Ce^{-y}$.
 5. For $y'+Py=Q$, use $e^{\int Pdx}$.
 6. For $x'+P_1x=Q_1$ with differentiation in $y$, use $e^{\int P_1dy}$.
 7. Apply initial conditions after obtaining the general solution.
+
+## JEE Advanced 2026 extension — forming a differential equation
+
+A family containing arbitrary constants can be converted into a differential equation by differentiating with respect to the independent variable and eliminating those constants.
+
+**Worked example.** Form the differential equation of the family $y=ce^{2x}$.
+
+Differentiate once:
+$
+\frac{dy}{dx}=2ce^{2x}.
+$
+
+Since $ce^{2x}=y$, eliminate $c$:
+
+{/* reference-formula */}
+$
+\boxed{\frac{dy}{dx}-2y=0}
+$
+
+The family has one independent arbitrary constant, and the resulting equation is first order. This is a JEE Advanced 2026 syllabus extension, not part of the stated CHSE/JEE Main formation scope.
 
 [Formula Sheet](/topics/maths/differential-equations/formula-sheet/) · [Boards Questions](/topics/maths/differential-equations/boards-questions/) · [JEE Main](/topics/maths/differential-equations/jee-mains/) · [Resources and source audit](/topics/maths/differential-equations/resources/)
 
