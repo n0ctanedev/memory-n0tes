@@ -109,7 +109,7 @@ These items are transcribed or reproduced by educational archives and publishers
 | IIT-JEE 2007 Paper 2 | AC-excited iron-core conducting ring and average levitating force | [PhysicsCircle historical question record](https://physicscircle.in/pyq-electromagnetic-induction-lenzs-law-eddy-currents-and-induced-electric-field) |
 | IIT-JEE 2010 | Series RC bulb brightness as source frequency increases | [Edubull publisher's AC PYQ compilation](https://www.edubull.com/Content/eRepository/SubjectContent/Exercises/02_Alternating_Current_Exercise.pdf#page=20) |
 | IIT-JEE 2011 Paper 2 | Series RC circuit with and without a dielectric in the capacitor | [PracBee question record](https://hive.pracbee.com/jee-advanced/questions/2011/physics/alternating-current/1l2lfejkq) |
-| IIT-JEE 2011 Paper 2 | Series RC impedance and time constant | [PracBee question record](https://hive.pracbee.com/jee-advanced/questions/2011/physics/alternating-current/1l2lfj7op) · [MathonGo paper reprint, p.5](https://cdn-assets.getmarks.app/web_assets/pdfs/engineering/JEE%2BAdvanced/JEE%2BAdvanced%2B2011%2B%28Paper%2B2%29%2BPrevious%2BYer%2BPaper%2Bwith%2BAnswer%2BKeys%2B-%2BMathonGo.pdf#page=5) |
+| IIT-JEE 2011 Paper 2 | Series RC impedance and time constant | [PracBee question record](https://hive.pracbee.com/jee-advanced/questions/2011/physics/alternating-current/1l2lfj7op) |
 
 The 2007 conducting-ring item is cross-topic with electromagnetic induction; it is retained because the original historical question explicitly uses an AC-excited coil and induced ring current. The bank labels its provenance rather than claiming that the source scan was checked on the official exam site.
 
@@ -160,13 +160,13 @@ The chapter includes original, transparent-background, theme-token SVG diagrams 
 - `ac-phasor.svg` — resistor, inductor, capacitor and supply-voltage phasors for an inductive series-LCR condition.
 - `series-lcr.svg` — a single-path AC source, resistor, inductor and capacitor circuit.
 - `ac-generator.svg` — three-dimensional perspective of the N/S pole shoes, rotating armature, projecting shaft, two electrically separate slip rings, stationary carbon brushes and the external load circuit. The armature ends are wired separately to the two rings.
+- `adv-2014-capacitor-switch.svg` — themed reproduction of the changeover-switch, AC source, capacitor, battery and resistor topology from JEE (Advanced) 2014 Paper 1 Q1.
 - `transformer.svg` — two-panel construction diagram matching the supplied reference: step-up transformer above and step-down transformer below, with source, P/S terminals, different turn counts, a shared laminated rectangular core and output load.
 - `jee-adv-2025-ac-waveforms.svg` — five source-matched current-versus-phase plots for JEE (Advanced) 2025 Paper 1 Q15.
 - `adv-rc-switch.svg` — the component topology and branch labels from JEE (Advanced) 2023 Paper 1 Physics Q3, based on the original official-paper figure. The official scan remains the source of truth.
 - `main-resonance-response.svg` — a schematic current-versus-angular-frequency resonance curve used for the original JEE Main graphical practice item.
-- `adv-series-lcr-phasor-practice.svg` — an original 3–4–5 voltage-phasor triangle used for the original JEE Advanced graphical practice item.
 
-No image-dependent JEE Main/NEET stem was reconstructed without a usable source figure. The custom diagrams are original schematics, not claimed as NCERT or examination artwork. Responsive fit, text contrast and palette-token usage were checked against the SVG source.
+No image-dependent JEE Main/NEET stem was reconstructed without a usable source figure. The project-made SVGs are themed redraws of the cited question diagrams or the geometry explicitly described in the chapter; they are not represented as source-native scans. Responsive fit, text contrast and palette-token usage were checked against the SVG source.
 
 ## 10. Completion and scope checklist
 
