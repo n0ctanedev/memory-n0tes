@@ -51,11 +51,11 @@ A series LCR circuit has \(L=1\,\mu\mathrm H\), \(C=1\,\mu\mathrm F\) and \(R=1\
 - [ ] (D) For \(\omega\gg10^6\,\mathrm{rad\,s^{-1}}\), the circuit behaves like a capacitor.
 
 **Working:** The resonance angular frequency is
-\[
+$
 \omega_0=\frac{1}{\sqrt{LC}}
 =\frac{1}{\sqrt{10^{-6}\times10^{-6}}}
 =10^6\,\mathrm{rad\,s^{-1}}.
-\]
+$
 It does not contain \(R\), so (B) is true and (A) is false. As \(\omega\to0\), \(X_C=1/(\omega C)\to\infty\), making the current tend to zero; (C) is true. At very high frequency \(X_L=\omega L\) dominates, so the circuit is inductive rather than capacitive; (D) is false.
 
 **Source:** [Official JEE (Advanced) 2017 Paper 1 · Q6, paper page 8](https://jeeadv.ac.in/past_qps/2017_1.pdf#page=8). The official paper includes the answer key: (B) and (C).
@@ -65,11 +65,11 @@ It does not contain \(R\), so (B) is true and (A) is false. As \(\omega\to0\), \
 **JEE (Advanced) 2017 · Paper 2 · Physics · Q9 · Multiple correct**
 
 Three terminals have instantaneous potentials
-\[
+$
 V_X=V_0\sin\omega t,\quad
 V_Y=V_0\sin\left(\omega t+\frac{2\pi}{3}\right),\quad
 V_Z=V_0\sin\left(\omega t+\frac{4\pi}{3}\right).
-\]
+$
 An ideal RMS-reading voltmeter is connected first between X and Y and then between Y and Z. Which statements are correct?
 
 - [x] (A) \(V_{XY,\mathrm{rms}}=V_0\sqrt{3/2}\).
@@ -93,14 +93,14 @@ Two branches are connected by a central wire carrying current \(I\). The left br
 - [x] (D) \(\tau=(2L/R)\ln2\).
 
 **Working:** The two opposing branch currents have magnitudes
-\[
+$
 i_L=\frac VR\left(1-e^{-tR/L}\right),\qquad
 i_{2L}=\frac VR\left(1-e^{-tR/(2L)}\right).
-\]
+$
 Their difference in the middle wire is
-\[
+$
 |I|=\frac VR\left(e^{-tR/(2L)}-e^{-tR/L}\right).
-\]
+$
 Differentiating and setting \(d|I|/dt=0\) gives \(e^{-tR/(2L)}=1/2\), so \(\tau=(2L/R)\ln2\). At that instant the two exponentials are \(1/2\) and \(1/4\), giving \(I_{\max}=V/(4R)\). Correct statements: (B) and (D).
 
 **Source:** [Official JEE (Advanced) 2018 Paper 1 · Q4, paper page 3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page=3). Values and switching topology follow the official diagram; the result is independently derived.
@@ -117,10 +117,10 @@ A circular coil of radius \(R\) and \(N\) turns has negligible resistance. It ha
 - [ ] (D) \(4\pi NQB_0R^2\)
 
 **Working:** The magnetic torque magnitude is \(\tau_m=NIAB_0=NI\pi R^2B_0\). The angular impulse is
-\[
+$
 \Delta L=\int\tau_m\,dt
 =N\pi R^2B_0\int I\,dt.
-\]
+$
 The magnitude of the total charge passing through the coil is \(\int I\,dt=Q\). Therefore \(\Delta L=\pi NQB_0R^2\), option (B).
 
 **Source:** [Official JEE (Advanced) 2020 Paper 1 · Q4](https://jeeadv.ac.in/past_qps/2020_1_English.pdf#page=3). The circuit and options are from the official paper; the impulse is independently derived.
@@ -136,20 +136,20 @@ Enter the capacitance in \(\mu\mathrm F\): [[100]]
 ---
 
 **Working:** The lamp is resistive, so
-\[
+$
 R=\frac{V_R^2}{P}=\frac{100^2}{500}=20\,\Omega,\qquad
 I=\frac{V_R}{R}=5\,\mathrm A.
-\]
+$
 The resistor and capacitor voltages are perpendicular in the phasor diagram:
-\[
+$
 V_C=\sqrt{200^2-100^2}=100\sqrt3\,\mathrm V.
-\]
+$
 Hence \(X_C=V_C/I=20\sqrt3\,\Omega\), and
-\[
+$
 C=\frac1{2\pi fX_C}
 =\frac1{2000\pi\sqrt3}\,\mathrm F
 \approx100\,\mu\mathrm F
-\]
+$
 using the approximation supplied in the question.
 
 **Source:** [Official JEE (Advanced) 2021 Paper 2 · Q11](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=6). This is one item from the paper's shared lamp–capacitor stem; its linked companion is not counted as a second question.
@@ -165,13 +165,13 @@ Enter the current in mA: [[4]]
 ---
 
 **Working:** The induced emf magnitude is \(\mathcal E=A\beta=0.04\) V. The constant emf establishes a capacitor voltage \(V_C=\mathcal E\); the maximum LC current follows from energy conversion:
-\[
+$
 \frac12CV_C^2=\frac12LI_{\max}^2
 \quad\Rightarrow\quad
 I_{\max}=\mathcal E\sqrt{\frac CL}
 =0.04\sqrt{\frac{10^{-3}}{0.1}}
 =0.004\,\mathrm A=4\,\mathrm{mA}.
-\]
+$
 
 **Source:** [Official JEE (Advanced) 2022 Paper 1 · Q7](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=11). The original parameter values and numerical response are retained; the energy calculation is independently checked.
 </Quiz>
@@ -193,14 +193,14 @@ In the circuit shown, the capacitor \(C\) is initially uncharged and the key \(K
 The top branch has a \(15\) V cell and a resistor \(R\). Its current from left to right is \((15-6)/R=9/R\). Kirchhoff's current law gives \(9/R=1+2=3\), hence \(R=3\,\Omega\) and (A) is true.
 
 After closing the key, the capacitor sees the Thevenin resistance of the three upper branches in parallel, in series with the lower \(3\,\Omega\) resistor:
-\[
+$
 R_{\mathrm{th}}=3\parallel1\parallel3=0.6\,\Omega,\qquad
 R_{\mathrm{total}}=3.6\,\Omega.
-\]
+$
 Thus \(\tau=R_{\mathrm{total}}C=(3.6)(2\,\mu\mathrm F)=7.2\,\mu\mathrm s\). The initial capacitor-branch current is \(6/3.6=5/3\) A, so at one time constant,
-\[
+$
 i(\tau)=\frac53e^{-1}=\frac53(0.36)=0.6\,\mathrm A.
-\]
+$
 At steady state, \(Q_\infty=CV=(2\,\mu\mathrm F)(6\,\mathrm V)=12\,\mu\mathrm C\). All four statements are correct.
 
 **Source:** [Official JEE (Advanced) 2023 Paper 1 · Physics · Q3 · PDF page 13](https://jeeadv.ac.in/past_qps/2023_1_English.pdf#page=13). The original circuit was checked against the official paper image. The answer is independently derived; no official final-answer-key verification is claimed.
@@ -266,11 +266,11 @@ Match:
 - [ ] (D) P→2, Q→5, R→3, S→4
 
 **Working:** An inductor current cannot jump, so \(I_1=0\). At steady state the inductor acts as a short, giving \(I_2=20/5=4\) A. The free LC angular frequency is \(\omega_0=1/\sqrt{LC}=2000\,\mathrm{rad\,s^{-1}}=2\) krad/s. The inductor's stored energy becomes capacitor energy:
-\[
+$
 \frac12LI_2^2=\frac12C_0V_0^2
 \quad\Rightarrow\quad
 V_0=I_2\sqrt{\frac{L}{C_0}}=200\,\mathrm V.
-\]
+$
 The mapping is P→1, Q→3, R→2, S→5.
 
 **Source:** [Official JEE (Advanced) 2024 Paper 1 · Q17](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf#page=18). The answer is independently derived from the printed values.
@@ -313,15 +313,15 @@ A capacitor \(C\) and a long coil with \(N\) turns per unit length, cross-sectio
 - [ ] (D) \(\sqrt{\dfrac{2}{3LC}}\)
 
 **Working:** The smaller coil has the same self-inductance as the larger coil:
-\[
+$
 L_2=\mu_0(2N)^2\frac S2\frac d2=L.
-\]
+$
 The mutual inductance is \(M=L/2\). Since the smaller coil is short-circuited and its resistance is neglected, its induced current reduces the effective inductance seen by the outer circuit to
-\[
+$
 L_{\mathrm{eff}}=L-\frac{M^2}{L_2}
 =L-\frac{(L/2)^2}{L}
 =\frac{3L}{4}.
-\]
+$
 Thus \(\omega_0=1/\sqrt{L_{\mathrm{eff}}C}=2/\sqrt{3LC}\), option (C).
 
 **Source and official key:** [JEE (Advanced) 2026 final Paper 1 solutions · Q2](https://jeeadv.ac.in/documents/p1_solutions_final.pdf#page=13). The official final key gives (C); the derivation is shown above.
@@ -355,11 +355,11 @@ A capacitor \(C\) is first fully charged to voltage \(V\) through a resistor. Th
 - [x] (D) The instantaneous current can attain \(V\sqrt{C/L}\).
 
 **Working:** Initially the capacitor is fully charged and the current is zero, so the energy is electric, not magnetic. In an ideal LC circuit, the charge and current oscillate and energy continually transfers between the capacitor and inductor. At maximum current,
-\[
+$
 \frac12CV^2=\frac12LI_{\max}^2
 \quad\Rightarrow\quad
 I_{\max}=V\sqrt{\frac CL}.
-\]
+$
 Hence (D).
 
 **Third-party source:** [PracBee · IIT-JEE 2006 · LC switching record](https://hive.pracbee.com/jee-advanced/questions/2006/physics/alternating-current/mguoq5ri). This is a third-party transcription, not an official-paper scan.
@@ -424,9 +424,9 @@ Enter the time constant in ms: [[4]]
 ---
 
 **Working:** For a series RC circuit,
-\[
+$
 Z^2=R^2+\frac{1}{\omega^2C^2}.
-\]
+$
 Using \(Z^2=1.25R^2\) gives \(1/(\omega^2C^2)=0.25R^2\), so \(\omega RC=2\). Thus \(RC=2/500=0.004\) s \(=4\) ms.
 
 **Third-party source:** [PracBee · IIT-JEE 2011 Paper 2 · RC time-constant question](https://hive.pracbee.com/jee-advanced/questions/2011/physics/alternating-current/1l2lfj7op). The source is a question archive transcription; exact question numbering differs between publisher reprints, so no question number is asserted.
@@ -444,15 +444,15 @@ Enter \(X_L\) in \(\Omega\) (round to 2 decimal places): [[1.73]]
 ---
 
 **Working:** At the instant source voltage is maximum, the instantaneous drops satisfy
-\[
+$
 V_R=I_mR\cos\phi,\qquad V_L=I_mX_L\sin\phi,
-\]
+$
 where \(\tan\phi=X_L/R\). Therefore
-\[
+$
 \frac{V_L}{V_R}
 =\frac{X_L}{R}\tan\phi
 =\left(\frac{X_L}{R}\right)^2.
-\]
+$
 Since \(V_L/V_R=3/4\), \(X_L/R=\sqrt{3/4}=\sqrt3/2\). For \(R=2\,\Omega\), \(X_L=\sqrt3\,\Omega\approx1.73\,\Omega\).
 
 **Published test source:** [Allen · Target JEE (Advanced) 2019 Paper 2 · Q3, PDF page 10](https://dlp.allen.ac.in/aiot/pdf/test01/JEE-ADVANCED-Paper-2-English.pdf#page=10). This is an Allen institute test question, not an actual JEE Advanced examination PYQ.
@@ -468,9 +468,9 @@ Enter the current in A: [[0.25]]
 ---
 
 **Working:** For an ideal inductor, \(\Delta i=(1/L)\int v(t)\,dt\). Up to \(0.25\) s, the net volt-second area is
-\[
+$
 (1)(0.1)+(-1)(0.1)+(1)(0.05)=0.05\,\mathrm{V\,s}.
-\]
+$
 Thus \(i=0.05/0.2=0.25\) A.
 
 **Published test source:** [Allen · Target JEE (Advanced) 2019 Paper 2 · Q5, PDF page 10](https://dlp.allen.ac.in/aiot/pdf/test01/JEE-ADVANCED-Paper-2-English.pdf#page=10). This is an Allen institute test question, not an actual JEE Advanced examination PYQ.
