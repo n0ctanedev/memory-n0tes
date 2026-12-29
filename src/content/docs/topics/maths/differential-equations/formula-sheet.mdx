@@ -1,0 +1,97 @@
+---
+title: "Differential Equations — Formula Sheet"
+description: "Compact CHSE and JEE Main first-order differential-equation methods and integrating-factor results."
+sidebar:
+  label: "Formula Sheet"
+  order: 2
+tags:
+  - "Order"
+  - "Degree"
+  - "Separable equations"
+  - "Homogeneous equations"
+  - "Substitution y=vx"
+  - "First-order linear equations"
+  - "Integrating factor"
+  - "Linear equation in x(y)"
+  - "General solution"
+  - "Particular solution"
+---
+
+# Differential Equations — Formula Sheet
+
+**Notation:** $y=y(x)$ unless the independent variable is explicitly $y$. $C$ denotes an arbitrary constant. Keep each equation in the correct dependent/independent-variable form before applying the method.
+
+## Order and degree
+
+- **Order:** order of the highest derivative present.
+- **Degree:** exponent of the highest-order derivative after making the equation polynomial in derivatives. If it cannot be expressed polynomially in derivatives, degree is not defined.
+
+## Separable equations
+
+For $dy/dx=f(x)g(y)$:
+
+{/* formula-result */}
+$
+\boxed{\frac{dy}{g(y)}=f(x)\,dx}
+$
+
+{/* formula-result */}
+$
+\boxed{\int\frac{dy}{g(y)}=\int f(x)\,dx+C}
+$
+
+Check any factors divided out in separation against the original equation.
+
+## Homogeneous first-order equations
+
+When $dy/dx=F(y/x)$, use $y=vx$:
+
+{/* formula-result */}
+$
+\boxed{y=vx,\qquad \frac{dy}{dx}=v+x\frac{dv}{dx}}
+$
+
+When $dx/dy=G(x/y)$, use $x=vy$:
+
+{/* formula-result */}
+$
+\boxed{x=vy,\qquad \frac{dx}{dy}=v+y\frac{dv}{dy}}
+$
+
+The substitution converts the equation to one in $v$ and the independent variable; separate and integrate, then restore $v=y/x$ or $v=x/y$.
+
+## First-order linear equation in y(x)
+
+For $y'+P(x)y=Q(x)$:
+
+{/* formula-result */}
+$
+\boxed{\mathrm{IF}=e^{\int P(x)\,dx}}
+$
+
+{/* formula-result */}
+$
+\boxed{y\,\mathrm{IF}=\int Q(x)\,\mathrm{IF}\,dx+C}
+$
+
+If the original equation is $a(x)y'+b(x)y=c(x)$ with $a(x)\ne0$, divide through by $a(x)$ first.
+
+## First-order linear equation in x(y)
+
+For $dx/dy+P_1(y)x=Q_1(y)$:
+
+{/* formula-result */}
+$
+\boxed{\mathrm{IF}=e^{\int P_1(y)\,dy}}
+$
+
+{/* formula-result */}
+$
+\boxed{x\,\mathrm{IF}=\int Q_1(y)\,\mathrm{IF}\,dy+C}
+$
+
+## General and particular solutions
+
+A general solution of an $n$th-order DE normally contains $n$ independent arbitrary constants. Apply given initial/boundary conditions to obtain a particular solution; check it in the original DE.
+
+[Full chapter notes](/topics/maths/differential-equations/) · [Worked derivations](/topics/maths/differential-equations/derivations/)

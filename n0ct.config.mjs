@@ -103,6 +103,7 @@ const maths = [
   ["applications-of-derivatives","Applications of Derivatives"],
   ["integrals","Integrals"],
   ["applications-of-integrals","Applications of the Integrals"],
+  ["differential-equations","Differential Equations"],
   ["vector-algebra","Vector Algebra"],
   ["3d-geometry","Three-Dimensional Geometry"],
   ["linear-programming","Linear Programming"],
