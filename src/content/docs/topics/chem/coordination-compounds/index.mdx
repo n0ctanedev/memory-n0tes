@@ -8,6 +8,9 @@ tags:
   - "Coordination compounds"
   - "Coordination entity"
   - "Ligands"
+  - "Denticity"
+  - "Chelation"
+  - "Ambidentate ligands"
   - "Coordination number"
   - "Werner theory"
   - "IUPAC nomenclature"
@@ -61,6 +64,7 @@ import crystalFieldSplittingSvg from './assets/crystal-field-splitting.svg?raw';
 - [Coordination entities and terminology](#coordination-entities-and-terminology)
 - [Werner's theory](#werners-coordination-theory)
 - [Ligands, denticity and coordination number](#ligands-denticity-and-coordination-number)
+- [Illustrated ligand reference sheet](/topics/chem/coordination-compounds/ligand-sheet/)
 - [IUPAC nomenclature](#iupac-nomenclature)
 - [Isomerism](#isomerism)
 - [Shapes and bonding: VBT](#shapes-and-bonding-valence-bond-theory)
@@ -163,20 +167,48 @@ $\boxed{\mathrm{Ag^+ + Cl^- \rightarrow AgCl(s)}}$
 
 A ligand forms a coordinate bond through a **donor atom** containing an available lone pair. The donor atom count controls coordination number.
 
-### Common ligands and accepted names
+<Callout tone="warning" title="Denticity detail is an entrance extension">
+  The CHSE C5 outline names ligands and coordination number. Denticity and chelation are explicitly listed in JEE Main 2027 and NEET UG 2026; use the denticity values and multidentate examples below as additional entrance preparation.
+</Callout>
 
-| Formula | Ligand name | Charge | Donor atom(s) / note |
-|---|---|---:|---|
-| $\mathrm{NH_3}$ | ammine | 0 | N; monodentate |
-| $\mathrm{H_2O}$ | aqua | 0 | O; monodentate |
-| $\mathrm{CO}$ | carbonyl | 0 | C; monodentate |
-| $\mathrm{NO}$ | nitrosyl | formal description depends on bonding | N; bonding/electron counting needs care |
-| $\mathrm{Cl^-}$ | chlorido | −1 | Cl; monodentate |
-| $\mathrm{F^-}$ | fluorido | −1 | F; monodentate |
-| $\mathrm{OH^-}$ | hydroxido | −1 | O; monodentate |
-| $\mathrm{CN^-}$ | cyanido | −1 | C-bound form; monodentate |
-| $\mathrm{C_2O_4^{2-}}$ | oxalato | −2 | two O donor atoms; bidentate |
-| $\mathrm{en}$ | ethane-1,2-diamine | 0 | two N donor atoms; bidentate |
+### Common ligands: charge, denticity and donor notes
+
+The charge shown is that of one ligand unit. Denticity counts donor atoms attached simultaneously to the same metal centre.
+
+| Ligand | Charge | Denticity | Special notes |
+|---|---:|---:|---|
+| $\ce{NH3}$ · ammine | $0$ | 1 | N donor; neutral monodentate ligand. |
+| $\ce{H2O}$ · aqua | $0$ | 1 | O donor; neutral monodentate ligand. |
+| $\ce{CO}$ · carbonyl | $0$ | 1 | C donor; strong-field $\pi$-acceptor. |
+| $\ce{NO}$ · nitrosyl | Bonding-dependent | 1 | N donor; formal description depends on linear/bent bonding mode. |
+| $\ce{C5H5N}$ · pyridine (py) | $0$ | 1 | Ring-N donor; neutral aromatic ligand. |
+| $\ce{P(C6H5)3}$ · triphenylphosphane (PPh$_3$) | $0$ | 1 | P donor; bulky phosphine ligand. |
+| $\ce{F^-}$ · fluorido | $-1$ | 1 | F donor; halido ligand. |
+| $\ce{Cl^-}$ · chlorido | $-1$ | 1 | Cl donor; can also bridge metal centres as $\mu$-chlorido. |
+| $\ce{Br^-}$ · bromido | $-1$ | 1 | Br donor; halido ligand. |
+| $\ce{I^-}$ · iodido | $-1$ | 1 | I donor; weak-field halido ligand. |
+| $\ce{OH^-}$ · hydroxido | $-1$ | 1 | O donor. |
+| $\ce{CN^-}$ · cyanido | $-1$ | 1 | Usually C-bound; strong-field ligand. |
+| $\ce{NO2^-}$ · nitro / nitrito | $-1$ | 1 at a time | Ambidentate: N-bound nitro or O-bound nitrito. |
+| $\ce{SCN^-}$ · thiocyanato / isothiocyanato | $-1$ | 1 at a time | Ambidentate: S-bound thiocyanato or N-bound isothiocyanato. |
+| $\ce{C2O4^{2-}}$ · oxalato (ox) | $-2$ | 2 | Two O donors; classic bidentate chelator. |
+| $\ce{H2NCH2CH2NH2}$ · ethane-1,2-diamine (en) | $0$ | 2 | Two N donors; neutral bidentate chelator. |
+| $\ce{H2NCH2COO^-}$ · glycinato (gly) | $-1$ | 2 | N,O donor set; bidentate chelator. |
+| dien · diethylenetriamine | $0$ | 3 | Three N donors; tridentate chelator. |
+| trien · triethylenetetramine | $0$ | 4 | Four N donors; tetradentate chelator. |
+| $\ce{EDTA^{4-}}$ · ethylenediaminetetraacetato | $-4$ | 6 | Two N and four O donors; hexadentate chelator. |
+| $\ce{acac^-}$ · acetylacetonato | $-1$ | 2 | Two O donors; bidentate chelator. |
+| $\ce{C12H8N2}$ · 1,10-phenanthroline (phen) | $0$ | 2 | Two ring-N donors; rigid aromatic chelator. |
+| $\ce{CH3COO^-}$ · acetato | $-1$ | 1 or 2 | O donor(s); terminal, chelating or bridging modes occur. |
+| $\ce{CO3^{2-}}$ · carbonato | $-2$ | 1 or 2 | O donor(s); denticity depends on coordination mode. |
+| $\ce{SO4^{2-}}$ · sulfato | $-2$ | 1 or 2 | O donor(s); may coordinate terminally or bridge. |
+
+<Callout tone="note" title="Do not mix the classification axes">
+  - For ambidentate $\ce{NO2^-}$ and $\ce{SCN^-}$, the donor atoms are alternatives. Each ligand normally attaches through one donor atom at a time; it is not bidentate just because two donor atoms are possible.
+  - Acetato, carbonato and sulfato have mode-dependent denticity. Count the atoms actually coordinated in the complex shown.
+</Callout>
+
+[Open the illustrated Ligand Reference Sheet](/topics/chem/coordination-compounds/ligand-sheet/).
 
 ### Classification by donor atoms
 

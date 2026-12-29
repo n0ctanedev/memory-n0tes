@@ -3,7 +3,7 @@ title: "Coordination Compounds — Resources"
 description: "Official syllabus references, question-source audit, paper provenance and revision-resource checks for Chemistry C5."
 sidebar:
   label: "Resources"
-  order: 8
+  order: 9
 ---
 
 # Coordination Compounds · Source and resource record
@@ -93,3 +93,11 @@ The archive's final-key references are secondary claims only. Original NTA quest
 - Third-party JEE/NEET archives are labelled as third-party paper records even when they report an official answer key. An item is upgraded to official-paper-verified only after the original official paper is inspected and the question identity is matched.
 - The 2026 JEE Advanced Paper 2 Q13 is the only item in this bank upgraded by matching the official IIT-hosted question booklet.
 - Recheck NTA, NMC, CHSE and JEE Advanced official publications before applying the map to a future examination session.
+
+
+## Ligand-reference sources and structural illustrations
+
+- **IUPAC Brief Guide to Inorganic Nomenclature, section 2 — Complexes:** [IUPAC guide](https://iupac.qmul.ac.uk/BriefGuide/inorganic.html). Used to cross-check retained ligand names, additive nomenclature and donor-atom conventions.
+- **Department of Education, Delhi — Class XII Chemistry Support Material 2026–27:** [official support-material PDF](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Chemistry.pdf). Supplementary cross-check for ligand examples and the structures of en, dien and EDTA; it is not a CHSE syllabus authority.
+- The new ligand illustrations are original, transparent-canvas ThemeSvg drawings of condensed chain structures. Donor atoms are highlighted; drawings show connectivity and donor sets, not metal–ligand bond geometry.
+- The reference page separates charge, denticity, donor atom, chelation, ambidentate linkage and bridging. Denticity/chelation details beyond the CHSE C5 wording are marked as entrance extensions.

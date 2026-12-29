@@ -88,3 +88,19 @@ The source search prioritised official PW channels. A suitable public PW one-sho
 ## Organic reference sheets
 
 C10 adds no named organic transformation or new reagent/reaction-family catalogue. Named Reactions and Organic Cheatsheet remain unchanged; no forced reaction Rule Sheet is created.
+
+
+## Original molecular-structure diagrams
+
+Six original theme-aware SVGs have been added to `biomolecules/assets/`. Each is a labelled educational schematic, not a copied textbook plate.
+
+| Figure | Scientific details represented | NCERT / syllabus reference |
+|---|---|---|
+| D-glucose and D-fructose Fischer projections | C-1 aldehyde vs C-2 ketone; D-series stereocentre configurations | NCERT 2026–27 reprint, Chapter 3, Fig. 3.1; CHSE Unit X |
+| α/β-D-glucopyranose | Six-membered pyranose; C-1 anomeric OH down/up relative to $\ce{CH2OH}$ | NCERT 2026–27 reprint, Chapter 3, Fig. 3.4 |
+| Maltose, lactose and sucrose | $\alpha(1\rightarrow4)$, $\beta(1\rightarrow4)$ and $\alpha(1\rightarrow2)\beta$ linkages | NCERT 2026–27 reprint, Chapter 3, Figs. 3.6–3.7 |
+| Polysaccharide architecture | α(1→4) chains, α(1→6) branch points and β(1→4) cellulose chain | NCERT 2026–27 reprint, Chapter 3, Figs. 3.8–3.9 and Table 3.2 |
+| Amino acid and peptide linkage | Zwitterionic α-amino acid; $\ce{-CO-NH-}$ peptide linkage | NCERT protein section; CHSE Unit X |
+| Nucleotide and DNA base pairing | Base–sugar–phosphate; antiparallel strands; A–T (2) and G–C (3) H-bonds | NCERT Nucleic Acids section; CHSE Unit X |
+
+The drawings use transparent canvases and N0ctane semantic palette tokens, with accessible SVG titles/descriptions and theme-aware text. The CHSE Board scope remains unchanged: this work does not add NCERT-only lipid content or hormone structures.
