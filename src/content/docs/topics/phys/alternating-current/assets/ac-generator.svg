@@ -32,17 +32,17 @@
   <polygon class="pole-top" points="42,165 90,116 300,116 255,165"/>
   <polygon class="pole-side" points="255,165 300,116 300,373 255,420"/>
   <rect class="pole-face" x="42" y="165" width="213" height="255"/>
-  <text class="pole-letter" x="148" y="305" text-anchor="middle">N</text>
-  <text class="label" x="148" y="454" text-anchor="middle">North pole</text>
+  <text class="pole-letter" x="148" y="305" text-anchor="middle" fill="var(--n0ct-text-primary)">N</text>
+  <text class="label" x="148" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">North pole</text>
 
   <polygon class="pole-top" points="705,165 750,116 920,116 875,165"/>
   <polygon class="pole-side" points="875,165 920,116 920,373 875,420"/>
   <rect class="pole-face" x="705" y="165" width="170" height="255"/>
-  <text class="pole-letter" x="790" y="305" text-anchor="middle">S</text>
-  <text class="label" x="790" y="454" text-anchor="middle">South pole</text>
+  <text class="pole-letter" x="790" y="305" text-anchor="middle" fill="var(--n0ct-text-primary)">S</text>
+  <text class="label" x="790" y="454" text-anchor="middle" fill="var(--n0ct-text-primary)">South pole</text>
 
   <!-- Field direction is from N to S through the air gap. -->
-  <text class="label" x="480" y="142" text-anchor="middle">Magnetic field B</text>
+  <text class="label" x="480" y="142" text-anchor="middle" fill="var(--n0ct-text-primary)">Magnetic field B</text>
   <path class="field" d="M280 205H690M280 265H690M280 325H690M280 385H690"/>
 
   <!-- Armature: a rectangular coil drawn with front and rear sides separated in depth. -->
@@ -50,11 +50,11 @@
   <path class="coil" d="M405 190L450 383L630 338L585 148Z"/>
   <path class="coil" d="M405 190L585 148M450 383L630 338"/>
   <path class="coil-back" d="M390 194L435 387L615 342L570 152"/>
-  <text class="label" x="510" y="244" text-anchor="middle">Rotating</text>
-  <text class="label" x="510" y="267" text-anchor="middle">armature coil</text>
-  <text class="muted" x="510" y="289" text-anchor="middle">(N turns)</text>
+  <text class="label" x="510" y="244" text-anchor="middle" fill="var(--n0ct-text-primary)">Rotating</text>
+  <text class="label" x="510" y="267" text-anchor="middle" fill="var(--n0ct-text-primary)">armature coil</text>
+  <text class="muted" x="510" y="289" text-anchor="middle" fill="var(--n0ct-text-muted)">(N turns)</text>
   <path class="motion" d="M365 176C330 152 300 190 312 225"/>
-  <text class="muted" x="305" y="158">Rotation</text>
+  <text class="muted" x="305" y="158" fill="var(--n0ct-text-muted)">Rotation</text>
 
   <!-- The shaft carries two electrically separate slip-ring cylinders. -->
   <path class="shaft" d="M450 383L270 525"/>
@@ -82,23 +82,23 @@
   <rect class="brush" x="407" y="421" width="30" height="24" rx="3" transform="rotate(-38 422 433)"/>
   <rect class="brush" x="340" y="474" width="30" height="24" rx="3" transform="rotate(-38 355 486)"/>
   <path class="leader" d="M458 405L435 425"/>
-  <text class="label" x="466" y="399">Fixed carbon</text>
-  <text class="label" x="466" y="421">brushes</text>
+  <text class="label" x="466" y="399" fill="var(--n0ct-text-primary)">Fixed carbon</text>
+  <text class="label" x="466" y="421" fill="var(--n0ct-text-primary)">brushes</text>
   <path class="leader" d="M250 465L313 486"/>
-  <text class="label" x="108" y="462">Slip rings</text>
-  <text class="muted" x="108" y="482">(insulated from each other)</text>
+  <text class="label" x="108" y="462" fill="var(--n0ct-text-primary)">Slip rings</text>
+  <text class="muted" x="108" y="482" fill="var(--n0ct-text-muted)">(insulated from each other)</text>
   <path class="leader" d="M260 501L285 512"/>
-  <text class="muted" x="108" y="518">Rotating shaft</text>
+  <text class="muted" x="108" y="518" fill="var(--n0ct-text-muted)">Rotating shaft</text>
 
   <!-- Brush leads form a closed external AC circuit through a load. -->
   <path class="wire" d="M430 426L565 328L795 328V354"/>
   <path class="load" d="M795 354L781 366L809 380L781 394L809 408L781 422L795 434"/>
   <path class="wire" d="M795 434V520H375L362 495"/>
   <circle class="node" cx="430" cy="426" r="4"/>
-  <text class="label" x="825" y="387">R</text>
-  <text class="label" x="825" y="410">External load</text>
-  <text class="muted" x="610" y="548">AC output circuit</text>
+  <text class="label" x="825" y="387" fill="var(--n0ct-text-primary)">R</text>
+  <text class="label" x="825" y="410" fill="var(--n0ct-text-primary)">External load</text>
+  <text class="muted" x="610" y="548" fill="var(--n0ct-text-muted)">AC output circuit</text>
   <path class="leader" d="M710 535L795 520"/>
 
-  <text class="muted" x="42" y="583">The coil and slip rings rotate together; the carbon brushes remain stationary.</text>
+  <text class="muted" x="42" y="583" fill="var(--n0ct-text-muted)">The coil and slip rings rotate together; the carbon brushes remain stationary.</text>
 </svg>
