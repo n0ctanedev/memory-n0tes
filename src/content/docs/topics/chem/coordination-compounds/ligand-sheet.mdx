@@ -1,6 +1,6 @@
 ---
 title: "Ligand Reference Sheet"
-description: "Illustrated reference to ligand charge, donor atoms, denticity, chelation, ambidentate and bridging coordination modes."
+description: "Mind map, ligand-charge-denticity master table, classification guides and donor-marked chemical structures."
 topic: chem
 sidebar:
   label: "Ligand Reference"
@@ -40,178 +40,243 @@ import ambidentateSvg from './assets/ligand-ambidentate.svg?raw';
 
 # Ligand Reference Sheet
 
-A **ligand** is an ion or molecule that donates one or more electron pairs to a central atom/ion through donor atom(s). Ligands act as Lewis bases; the metal centre acts as a Lewis acid.
+A **ligand** is an atom, ion or molecule that donates an electron pair to a central atom/ion. The atom directly attached to the metal is the **donor atom**.
 
-<Callout tone="note" title="Read the table correctly">
-  Charge belongs to one free ligand unit. Denticity counts the donor atoms actually attached simultaneously to one metal centre. A ligand's possible donor atoms are not automatically all used.
+<Callout tone="note" title="One ligand, several independent properties">
+  Charge, denticity, donor-atom identity, coordination behaviour and ligand-field strength describe different things. A ligand can be neutral, bidentate, N-donor, chelating and strong-field at the same time.
 </Callout>
 
-## Classification map
+## 1. Ligand classification — mind map
 
 ```mermaid
-flowchart TD
-  L["Ligand: lone-pair donor"] --> C["By charge"]
-  L --> D["By denticity"]
-  L --> A["By donor atom"]
-  L --> M["By coordination mode"]
-  L --> S["By ligand-field strength"]
-  C --> C1["Anionic"]
-  C --> C2["Neutral"]
-  C --> C3["Cationic"]
-  D --> D1["Monodentate: 1 donor"]
-  D --> D2["Bidentate: 2 donors"]
-  D --> D3["Tridentate: 3 donors"]
-  D --> D4["Tetradentate: 4 donors"]
-  D --> D5["Polydentate: multiple donors"]
-  A --> A1["C donor"]
-  A --> A2["N donor"]
-  A --> A3["O donor"]
-  A --> A4["S or P donor"]
-  A --> A5["Halide donor"]
-  M --> M1["Terminal"]
-  M --> M2["Chelating"]
-  M --> M3["Ambidentate"]
-  M --> M4["Bridging: mu"]
-  S --> S1["Weak-field"]
-  S --> S2["Strong-field"]
+mindmap
+  root((Ligands))
+    By charge
+      Anionic
+      Neutral
+      Cationic
+    By denticity
+      Monodentate
+      Bidentate
+      Tridentate
+      Tetradentate
+      Polydentate
+    By donor atom
+      Carbon donor
+      Nitrogen donor
+      Oxygen donor
+      Sulfur donor
+      Phosphorus donor
+      Halide donor
+    By coordination behaviour
+      Terminal
+      Chelating
+      Ambidentate
+      Bridging
+    By ligand-field strength
+      Weak field
+      Strong field
 ```
 
-The branches are **independent classification bases**: one ligand can be neutral, bidentate, N-donor, chelating and strong-field at the same time.
+The branches are **separate ways to classify the same ligand**. For example, ethane-1,2-diamine (en) is neutral by charge, bidentate by denticity, N-donor by donor atom and chelating by coordination behaviour.
 
-## 1. Classification by charge
+## 2. Master table — ligand, charge and denticity
 
-- **Anionic:** carries a negative charge, e.g. $\ce{Cl^-}$, $\ce{CN^-}$, $\ce{OH^-}$, $\ce{C2O4^{2-}}$ and $\ce{EDTA^{4-}}$.
-- **Neutral:** net charge zero, e.g. $\ce{NH3}$, $\ce{H2O}$, $\ce{CO}$, pyridine and en.
-- **Cationic:** less common in introductory examples; identify the actual charge and bonding mode rather than assuming every ligand is neutral or anionic.
+| Ligand | Charge | Usual denticity | Donor atom(s) | Quick identification |
+|---|---:|---:|---|---|
+| Ammine, $\ce{NH3}$ | 0 | 1 | N | Neutral; lone pair on N |
+| Aqua, $\ce{H2O}$ | 0 | 1 | O | Neutral; lone pair on O |
+| Carbonyl, $\ce{CO}$ | 0 | 1 | C | Coordinates through carbon |
+| Pyridine, py | 0 | 1 | N | Ring nitrogen |
+| Triphenylphosphane, $\ce{PPh3}$ | 0 | 1 | P | Phosphorus lone pair |
+| Fluorido, $\ce{F^-}$ | −1 | 1 | F | Halide donor |
+| Chlorido, $\ce{Cl^-}$ | −1 | 1 | Cl | Halide donor |
+| Bromido, $\ce{Br^-}$ | −1 | 1 | Br | Halide donor |
+| Iodido, $\ce{I^-}$ | −1 | 1 | I | Halide donor |
+| Hydroxido, $\ce{OH^-}$ | −1 | 1 | O | Oxygen donor |
+| Cyanido, $\ce{CN^-}$ | −1 | 1 | C | C-bound in the cyanido linkage |
+| Nitrite, $\ce{NO2^-}$ | −1 | 1 | N **or** O | Ambidentate; one site binds at a time |
+| Thiocyanate, $\ce{SCN^-}$ | −1 | 1 | S **or** N | Ambidentate; one site binds at a time |
+| Ethane-1,2-diamine, en | 0 | 2 | N, N | Two amine nitrogen atoms |
+| Oxalato, $\ce{C2O4^{2-}}$ | −2 | 2 | O, O | One oxygen donor from each carboxylate group |
+| Glycinato, gly | −1 | 2 | N, O | Amine N and carboxylate O |
+| Acetylacetonato, acac | −1 | 2 | O, O | Two oxygen donors |
+| 2,2′-Bipyridine, bipy | 0 | 2 | N, N | One ring N from each pyridine ring |
+| 1,10-Phenanthroline, phen | 0 | 2 | N, N | Two ring nitrogen atoms |
+| Diethylenetriamine, dien | 0 | 3 | N, N, N | Three amine nitrogen atoms |
+| Triethylenetetramine, trien | 0 | 4 | N, N, N, N | Four amine nitrogen atoms |
+| EDTA, $\ce{EDTA^{4-}}$ | −4 | 6 | 2 N, 4 O | Two amine N and four carboxylate O |
 
-## 2. Classification by denticity
-
-Denticity is the number of donor atoms from one ligand that attach simultaneously to the **same** metal centre.
-
-| Denticity | Name | Examples | Donor set |
-|---:|---|---|---|
-| 1 | Monodentate / unidentate | $\ce{NH3}$, $\ce{H2O}$, $\ce{Cl^-}$, $\ce{CN^-}$ | N; O; Cl; C |
-| 2 | Bidentate | en, oxalato, glycinato, acac, phen | N,N; O,O; N,O; O,O; N,N |
-| 3 | Tridentate | dien | N,N,N |
-| 4 | Tetradentate | trien | N,N,N,N |
-| 6 | Hexadentate | $\ce{EDTA^{4-}}$ | N$_2$O$_4$ |
-| 5 or more | Polydentate | General class | Multiple donor atoms |
-
-### Common chain chelators
-
-#### Ethane-1,2-diamine (en): neutral bidentate
-
-<ThemeSvg svg={enSvg} label="Ethane-1,2-diamine chain structure with its two nitrogen donor atoms highlighted." />
-
-$\ce{H2N-CH2-CH2-NH2}$ uses both nitrogen atoms to chelate one metal centre.
-
-#### Oxalato: dianionic bidentate
-
-<ThemeSvg svg={oxalatoSvg} label="Oxalate structure with two terminal oxygen donor atoms highlighted." />
-
-$\ce{C2O4^{2-}}$ coordinates through two O atoms; ligand charge $=-2$.
-
-#### Diethylenetriamine (dien): neutral tridentate
-
-<ThemeSvg svg={dienSvg} label="Diethylenetriamine chain with three nitrogen donor atoms highlighted." />
-
-$\ce{H2N-CH2-CH2-NH-CH2-CH2-NH2}$ has three nitrogen donors.
-
-#### Triethylenetetramine (trien): neutral tetradentate
-
-<ThemeSvg svg={trienSvg} label="Triethylenetetramine chain with four nitrogen donor atoms highlighted." />
-
-$\ce{H2N-CH2-CH2-NH-CH2-CH2-NH-CH2-CH2-NH2}$ has four nitrogen donors.
-
-#### Glycinato: monoanionic bidentate
-
-<ThemeSvg svg={glycinatoSvg} label="Glycinato structure with nitrogen and carboxylate oxygen donor atoms highlighted." />
-
-$\ce{H2N-CH2-COO^-}$ coordinates through N and O; ligand charge $=-1$.
-
-#### EDTA: hexadentate
-
-<ThemeSvg svg={edtaSvg} label="Ethylenediaminetetraacetate connectivity showing two nitrogen and four oxygen donor sites." />
-
-$\ce{EDTA^{4-}}$ binds through two amine N and four carboxylate O atoms. One fully attached EDTA ligand can contribute six to the coordination number.
-
-<Callout tone="note" title="Count donor atoms, not ligand molecules">
-  Three bidentate en ligands in $\ce{[Co(en)3]^{3+}}$ contribute $3\times2=6$ donor atoms, so CN = 6. One fully bound EDTA ligand can also give CN = 6.
+<Callout tone="note" title="Read denticity from the actual complex">
+  The table gives the usual denticity in the common coordination mode shown. Denticity counts donor atoms from one ligand that are **actually attached simultaneously to the same metal centre**. A ligand may contain other possible donor atoms that are not used in a particular complex. EDTA is commonly hexadentate, but its realised denticity can depend on the metal and complex.
 </Callout>
 
-## 3. Classification by donor atom
+## 3. Classification by charge
 
-The donor atom is the atom that supplies the lone pair to the metal.
+- **Anionic ligands:** carry a negative charge. Examples: $\ce{Cl^-}$, $\ce{OH^-}$, $\ce{CN^-}$, $\ce{C2O4^{2-}}$ and $\ce{EDTA^{4-}}$.
+- **Neutral ligands:** have net charge zero. Examples: $\ce{NH3}$, $\ce{H2O}$, $\ce{CO}$, pyridine, en and dien.
+- **Cationic ligands:** are less common in introductory examples. Assign a formal ligand charge only when the bonding description and nomenclature convention define it; do not infer charge from the metal oxidation state.
 
-| Donor atom | Typical ligand examples |
+The ligand charge is used in the charge-balance calculation. It is **not** the same as the donor atom or the denticity.
+
+## 4. Classification by denticity
+
+Denticity is the number of donor atoms of one ligand that bind simultaneously to **one** metal centre.
+
+| Denticity | Name | Examples | Donor count |
+|---:|---|---|---:|
+| 1 | Monodentate / unidentate | $\ce{NH3}$, $\ce{H2O}$, $\ce{Cl^-}$, $\ce{CN^-}$ | 1 |
+| 2 | Bidentate | en, oxalato, glycinato, acac, bipy, phen | 2 |
+| 3 | Tridentate | dien | 3 |
+| 4 | Tetradentate | trien | 4 |
+| 5 | Pentadentate | A ligand using five donor atoms | 5 |
+| 6 | Hexadentate | EDTA | 6 |
+
+**Polydentate** is the general term for a ligand that coordinates through several donor atoms. Bidentate and higher-denticity ligands can form chelate rings when they bind one metal centre through more than one donor atom.
+
+### Coordination number is not ligand count
+
+- One monodentate ligand contributes one donor atom.
+- One bidentate ligand contributes two donor atoms.
+- Three bidentate en ligands contribute $3\times2=6$ donor atoms.
+
+For $\ce{[Co(en)3]^{3+}}$, there are three ligand molecules but six metal–donor-atom bonds; therefore CN = 6.
+
+## 5. Classification by donor atom
+
+The **donor atom** is the ligand atom directly bonded to the metal. Identify it from the metal–ligand connection, not merely by choosing the most electronegative atom or the atom carrying a formal charge.
+
+| Donor atom | Common examples |
 |---|---|
-| C | $\ce{CO}$ (carbonyl), $\ce{CN^-}$ (cyanido) |
-| N | $\ce{NH3}$ (ammine), en, dien, pyridine |
-| O | $\ce{H2O}$ (aqua), $\ce{OH^-}$ (hydroxido), oxalato, EDTA |
+| C | $\ce{CO}$ (carbonyl), $\ce{CN^-}$ (C-bound cyanido) |
+| N | $\ce{NH3}$ (ammine), en, dien, pyridine, bipy, phen |
+| O | $\ce{H2O}$ (aqua), $\ce{OH^-}$ (hydroxido), oxalato, glycinato, EDTA |
 | S | $\ce{SCN^-}$ when S-bound; thiourea when S-bound |
-| P | $\ce{P(C6H5)3}$ (triphenylphosphane) |
+| P | $\ce{PPh3}$ (triphenylphosphane) |
 | Halide | $\ce{F^-}$, $\ce{Cl^-}$, $\ce{Br^-}$, $\ce{I^-}$ |
 
-A ligand can contain several elements, but only atoms actually bonded to the metal count towards denticity.
+A ligand may contain several different elements, but only the atoms attached to the metal count towards denticity.
 
-## 4. Classification by coordination behaviour
+## 6. Classification by coordination behaviour
+
+### Terminal ligands
+
+A terminal ligand is attached to one metal centre. Most simple monodentate examples, such as ammine, aqua and chlorido, are terminal in their usual introductory complexes.
 
 ### Chelating ligands
 
-A bidentate or polydentate ligand that attaches to one metal through multiple donor atoms forms one or more rings. It is a **chelating ligand**; the ring-containing product is a chelate.
+A **chelating ligand** binds one metal centre through two or more donor atoms and forms one or more rings that include the metal. Examples include en, oxalato, glycinato, dien, trien and EDTA.
 
-- Examples: en, oxalato, glycinato, dien, trien and EDTA.
-- Chelating ligands often show a higher thermodynamic formation stability than comparable monodentate ligand sets. This is the **chelate effect**; the magnitude depends on ligand, metal, solvent and conditions.
+Chelate complexes often have higher thermodynamic formation stability than comparable complexes containing separate monodentate ligands. This is the **chelate effect**; its magnitude depends on the ligand, metal, solvent and conditions.
 
 ### Ambidentate ligands
 
-An ambidentate ligand has two different possible donor atoms but normally coordinates through only **one at a time**. It is monodentate in either linkage mode.
+An **ambidentate ligand** has two different possible donor atoms but normally attaches through only **one at a time**. Therefore, the usual denticity in either linkage mode is 1—not 2.
 
-<ThemeSvg svg={ambidentateSvg} label="Alternative N/O binding modes of nitrite and S/N binding modes of thiocyanate." />
+- $\ce{NO2^-}$ can bind through N (N-bound nitro / nitrito-N) or through O (O-bound nitrito / nitrito-O).
+- $\ce{SCN^-}$ can bind through S (S-bound thiocyanato) or through N (N-bound isothiocyanato).
 
-| Ligand | Donor mode 1 | Alternative donor mode |
-|---|---|---|
-| $\ce{NO2^-}$ | N-bound nitro | O-bound nitrito |
-| $\ce{SCN^-}$ | S-bound thiocyanato | N-bound isothiocyanato |
-
-Changing the donor atom can produce **linkage isomerism**. Do not describe either ligand as bidentate solely because two donor atoms are possible.
+A change in the donor atom gives **linkage isomerism**.
 
 ### Bridging ligands
 
-A bridging ligand connects two or more metal centres and is often marked by the prefix $\mu$.
+A **bridging ligand** connects two or more metal centres. The symbol $\mu$ (mu) is used to show a bridge, as in $\mu$-$\ce{Cl^-}$ or a bridging carboxylato group.
 
-Examples include $\mu$-$\ce{Cl^-}$ and bridging carboxylato groups. Bridging describes the number of metal centres connected; denticity describes donor atoms attached to a given centre. A multidentate ligand can also bridge in a polynuclear complex.
+Bridging and denticity describe different things: bridging counts the metal centres connected, while denticity counts donor atoms attached to a particular metal centre. A ligand may chelate one metal and also bridge to another in a polynuclear complex.
 
-## 5. Ligand-field strength: qualitative order
+## 7. Classification by ligand-field strength
 
 A commonly used simplified spectrochemical order is:
 
 $\ce{I^- < Br^- < Cl^- < F^- < OH^- < H2O < NH3 < en < CN^- < CO}$
 
-Left to right: generally weaker to stronger field. This is a qualitative guide, not a universal numerical scale; splitting also depends on metal identity, oxidation state, geometry and coordination environment.
+Left to right: generally weaker to stronger field. This is a qualitative guide, not a universal numerical scale. Splitting also depends on the metal, oxidation state, geometry and coordination environment.
 
-## 6. Fast coordination calculations
+## 8. Quick coordination calculations
 
-For metal oxidation state $x$, ligand charges $q_i$ and counts $n_i$:
+For metal oxidation state $x$, ligand charges $q_i$ and ligand counts $n_i$:
 
 $\boxed{q_{\mathrm{complex}}=x+\sum_i n_iq_i}$
 
-For donor count / coordination number:
+For coordination number:
 
 $\boxed{\mathrm{CN}=\sum_i n_i d_i}$
 
-where $d_i$ is the denticity **in the particular complex**. For ambidentate, bridging or incompletely bound ligands, count the actual coordination mode.
+Here $d_i$ is the denticity **actually realised in that complex**. For ambidentate, bridging or incompletely bound ligands, count the atoms directly attached to the metal centre being considered.
+
+## 9. Chemical structures — donor atoms marked
+
+**How to read this table:** every **bold atom** is a donor atom in the linkage shown. In the metal-containing examples, $\mathrm{M}$ represents the metal centre and the bond/arrow points to the atom that donates the pair. For ambidentate ligands, the two rows show alternative linkages—only one donor site is used at a time.
+
+| Ligand | Simplified structure / linkage | Donor atom(s) | What to look for |
+|---|---|---|---|
+| Ammine, $\ce{NH3}$ | **N**H₃ | N | The nitrogen atom has the lone pair. |
+| Aqua, $\ce{H2O}$ | H₂**O** | O | Oxygen is directly bonded to the metal. |
+| Carbonyl, $\ce{CO}$ | **C**≡O | C | CO coordinates through carbon, not oxygen. |
+| Hydroxido, $\ce{OH^-}$ | H–**O**⁻ | O | The oxygen atom is the donor. |
+| Halides, $\ce{X^-}$ | **X**⁻ (X = F, Cl, Br, I) | F / Cl / Br / I | The halogen atom itself is attached to M. |
+| Cyanido, $\ce{CN^-}$ | M←**C**≡N | C | In the cyanido linkage, M is bonded to carbon. |
+| Pyridine, py | C₅H₅**N** (ring N) | N | Find the N atom inside the aromatic ring. |
+| Triphenylphosphane, $\ce{PPh3}$ | (C₆H₅)₃**P** | P | Phosphorus donates its lone pair. |
+| Ethane-1,2-diamine, en | H₂**N**–CH₂–CH₂–**N**H₂ | N, N | Both terminal amine nitrogen atoms bind. |
+| Oxalato, $\ce{C2O4^{2-}}$ | ⁻**O**–C(=O)–C(=O)–**O**⁻ | O, O | One O from each carboxylate group binds; carboxylate O atoms are resonance-equivalent. |
+| Glycinato, gly | H₂**N**–CH₂–C(=O)–**O**⁻ | N, O | The amine N and one carboxylate O bind. |
+| Acetylacetonato, acac | CH₃–C(**O⁻**)=CH–C(=**O**)–CH₃ (one resonance form) | O, O | The two oxygen donors form an O,O chelate; the charge is delocalised. |
+| 2,2′-Bipyridine, bipy | two pyridine rings joined at C2–C2′; ring **N**, ring **N** | N, N | One ring N from each joined ring binds. |
+| Diethylenetriamine, dien | H₂**N**–CH₂–CH₂–**NH**–CH₂–CH₂–**NH₂** | N, N, N | All three nitrogen atoms can bind the same metal. |
+| Triethylenetetramine, trien | H₂**N**–CH₂–CH₂–**NH**–CH₂–CH₂–**NH**–CH₂–CH₂–**NH₂** | N, N, N, N | Four nitrogen donors occur along the chain. |
+| EDTA, $\ce{EDTA^{4-}}$ | (⁻**O**OC–CH₂)₂**N**–CH₂–CH₂–**N**(CH₂–CO**O**⁻)₂ | 2 N, 4 O | Two central amine N atoms plus one O from each of four carboxylate groups. |
+| Nitrite: N-bound | M←**N**(=O)–O⁻ | N | The metal–ligand bond ends at nitrogen. |
+| Nitrite: O-bound | M←**O**–N=O | O | The metal–ligand bond ends at oxygen. |
+| Thiocyanate: S-bound | M←**S**–C≡N | S | The metal–ligand bond ends at sulfur. |
+| Thiocyanate: N-bound | M←**N**=C=S | N | The metal–ligand bond ends at nitrogen. |
+
+<Callout tone="tip" title="Fast donor-atom check">
+  Trace the bond from the metal into the ligand. The **first ligand atom directly attached to M is the donor atom**. For a chelator, repeat this check for every metal–donor bond. For an ambidentate ligand, read the written linkage carefully: M–N and M–O (or M–S and M–N) are different modes.
+</Callout>
+
+### Drawn chain structures
+
+The accent circles mark the donor atoms. These drawings show the ligand connectivity before coordination; the donor sites are the atoms that can attach to the metal.
+
+#### Ethane-1,2-diamine (en) — N,N bidentate
+
+<ThemeSvg svg={enSvg} label="Ethane-1,2-diamine chain with both nitrogen donor atoms circled." />
+
+#### Oxalato — O,O bidentate
+
+<ThemeSvg svg={oxalatoSvg} label="Oxalato connectivity with the two coordinating oxygen donor atoms circled." />
+
+#### Glycinato — N,O bidentate
+
+<ThemeSvg svg={glycinatoSvg} label="Glycinato connectivity with its nitrogen and carboxylate oxygen donor atoms circled." />
+
+#### Diethylenetriamine (dien) — N₃ tridentate
+
+<ThemeSvg svg={dienSvg} label="Diethylenetriamine chain with all three nitrogen donor atoms circled." />
+
+#### Triethylenetetramine (trien) — N₄ tetradentate
+
+<ThemeSvg svg={trienSvg} label="Triethylenetetramine chain with all four nitrogen donor atoms circled." />
+
+#### EDTA — N₂O₄ hexadentate
+
+<ThemeSvg svg={edtaSvg} label="EDTA connectivity with two nitrogen and four carboxylate oxygen donor sites circled." />
+
+#### Ambidentate linkages
+
+<ThemeSvg svg={ambidentateSvg} label="Alternative N/O binding modes of nitrite and S/N binding modes of thiocyanate." />
 
 ## Scope boundary
 
 <Callout tone="warning" title="Denticity and chelation: entrance extension">
-  JEE Main 2027 and NEET UG 2026 explicitly list denticity and chelation in Coordination Compounds. The regular CHSE Odisha C5 outline names ligands and coordination number but does not separately list denticity/chelation. Use this structural and calculation detail as entrance preparation, not as additional CHSE Board requirements.
+  JEE Main 2027 and NEET UG 2026 explicitly list denticity and chelation in Coordination Compounds. The regular CHSE Odisha C5 outline names ligands and coordination number but does not separately list denticity/chelation. Use the detailed denticity, chelation and donor-mode material here as entrance preparation, not as additional CHSE Board requirements.
 </Callout>
 
 ## References
 
-- [Coordination Compounds notes](/topics/chem/coordination-compounds/)
+- [Coordination Compounds chapter notes](/topics/chem/coordination-compounds/)
 - [Coordination Compounds Formula Sheet](/topics/chem/coordination-compounds/formula-sheet/)
-- [IUPAC Brief Guide to Inorganic Nomenclature](https://iupac.qmul.ac.uk/BriefGuide/inorganic.html)
-- [CHSE Odisha Chemistry syllabus](https://chseodisha.nic.in/sites/default/files/SYllabus/Chemistry%20CHSE%202023.pdf)
-- [Department of Education, Delhi — Chemistry Support Material 2026–27](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Chemistry.pdf)
+- [IUPAC — Principles of Chemical Nomenclature: donor atoms, denticity and bridging ligands](https://iupac.org/wp-content/uploads/2021/12/Principles_Leigh2011-compressed.pdf)
+- [Department of Education, Delhi — Class XII Chemistry Support Material 2026–27](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Chemistry.pdf)
+- [CHSE Odisha Chemistry syllabus](/topics/chem/syllabus/)
