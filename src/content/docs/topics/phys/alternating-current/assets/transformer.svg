@@ -16,6 +16,7 @@
     .title{fill:var(--n0ct-primary);font:700 21px var(--sl-font,sans-serif)}
     .muted{fill:var(--n0ct-text-muted);font:14px var(--sl-font,sans-serif)}
     .terminal{fill:var(--n0ct-secondary);stroke:var(--n0ct-border);stroke-width:1.5}
+    .leader{fill:none;stroke:var(--n0ct-text-muted);stroke-width:1.5}
   </style>
 
   <!-- (a) Step-up transformer -->
@@ -37,7 +38,7 @@
   <path class="s-coil" d="M636 112C675 112 675 128 636 128S597 144 636 144S675 160 636 160S597 176 636 176S675 192 636 192S597 208 636 208S675 224 636 224S597 240 636 240S675 256 636 256S597 272 636 272"/>
 
   <!-- AC source, primary terminals P -->
-  <path class="wire" d="M285 120H250V147M285 240H250V213"/>
+  <path class="wire" d="M324 120H285H250V147M324 240H285H250V213"/>
   <circle class="wire" cx="250" cy="180" r="28"/>
   <path class="wire" d="M234 180C239 164 245 164 250 180S261 196 266 180"/>
   <circle class="terminal" cx="285" cy="120" r="5"/><circle class="terminal" cx="285" cy="240" r="5"/>
@@ -47,7 +48,7 @@
   <text class="muted" x="210" y="305" text-anchor="middle">few turns (Np)</text>
 
   <!-- Secondary winding connects to output load and terminals S -->
-  <path class="wire" d="M675 112H730V145M675 272H730V245"/>
+  <path class="wire" d="M636 112H675H730V145M636 272H675H730V245"/>
   <circle class="terminal" cx="675" cy="112" r="5"/><circle class="terminal" cx="675" cy="272" r="5"/>
   <path class="wire" d="M730 145V157L718 167L742 179L718 191L742 203L730 213V245"/>
   <text class="muted" x="681" y="103">S</text><text class="muted" x="681" y="292">S</text>
@@ -75,7 +76,7 @@
   <!-- Secondary winding: 4 turns -->
   <path class="s-coil" d="M636 510C675 510 675 530 636 530S597 550 636 550S675 570 636 570S597 590 636 590S675 610 636 610"/>
 
-  <path class="wire" d="M285 486H250V525M285 655H250V629"/>
+  <path class="wire" d="M324 486H285H250V525M324 655H285H250V629"/>
   <circle class="wire" cx="250" cy="590" r="28"/>
   <path class="wire" d="M234 590C239 574 245 574 250 590S261 606 266 590"/>
   <circle class="terminal" cx="285" cy="486" r="5"/><circle class="terminal" cx="285" cy="655" r="5"/>
@@ -84,7 +85,7 @@
   <text class="label" x="210" y="700" text-anchor="middle">Primary</text>
   <text class="muted" x="210" y="720" text-anchor="middle">more turns (Np)</text>
 
-  <path class="wire" d="M675 510H730V535M675 610H730V635"/>
+  <path class="wire" d="M636 510H675H730V535M636 610H675H730V635"/>
   <circle class="terminal" cx="675" cy="510" r="5"/><circle class="terminal" cx="675" cy="610" r="5"/>
   <path class="wire" d="M730 535V547L718 557L742 569L718 581L742 593L730 605V635"/>
   <text class="muted" x="681" y="501">S</text><text class="muted" x="681" y="630">S</text>
