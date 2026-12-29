@@ -276,7 +276,7 @@ The CHSE Biology subject-specific table allocates marks to the Botany/Zoology un
 
 # 7. Overview-link maintenance
 
-The chapter-wise tables in each subject's `syllabus.md` are the single source of truth for overview links. The 28 December 2026 repository-tree audit verified that every existing chapter overview (`index.mdx`) is linked in its matching subject map; syllabus topics without a matching overview remain plain text. Do not maintain a separate chapter-link inventory. Whenever a chapter overview is added, update its corresponding subject-map row in the same change set and verify that the repository path resolves.
+The chapter-wise tables in each subject's `syllabus.md` are the single source of truth for chapter-overview links. The 29 December 2026 repository-tree audit linked the existing Chemistry C6–C8 overview folders and the new C5 Coordination Compounds folder in the corresponding Chemistry chapter rows, and linked the existing Mathematics Three-Dimensional Geometry overview. The Chemistry subject overview card and manual sidebar include C5; Physics and Biology chapter-overview rows were already linked. Class XI Organic Foundations remains linked in its separate prerequisite section. Syllabus topics without a matching overview folder (for example, d- and f-Block Elements) remain plain text; do not create dead links. Do not maintain a duplicate chapter-link inventory in this root file. Whenever a chapter overview is added, update its corresponding subject-map row in the same change set and verify that the repository path resolves.
 
 ---
 
@@ -286,7 +286,7 @@ The chapter-wise tables in each subject's `syllabus.md` are the single source of
 2. Keep the main Notes and Formula Sheet sequence within CHSE scope. Put JEE/NEET-only content in a clearly labelled final section with the required warning callout.
 3. For a question bank, confirm that the chapter/topic is in the target examination syllabus and retain the exact examination/session tag.
 4. For Mathematics Boards Questions, prefer direct Elements / CHSE Odisha Class XII textbook questions, but also use verified official CHSE question banks, actual CHSE Board papers/PYQs and Odisha Government CHSE-pattern workbooks/question banks when they fit the current chapter scope; preserve provenance and never mislabel workbook practice as a PYQ.
-5. For every new overview, update its existing row in this file with a link to the actual overview path.
+5. For every new chapter overview, link its actual path in the matching row of that subject's `syllabus.md`, add its `DocCard` to the matching subject `index.mdx`, and add the curated sidebar entry in `n0ct.config.mjs` when that subject uses a manual chapter list. Do not duplicate chapter links in this root file.
 6. When official syllabi change, update this shared source register/session record, the affected subject-root syllabus, chapter tables, detailed topics and any affected Notes/Formula Sheets/question banks. Record the commit or audit date.
 7. Never infer chapter-wise marks from unit marks. Never present estimates as official. If a historical estimate is later added, state paper years, sample size, counting rules and source papers.
 8. If a source's wording is incomplete, inconsistent or visually ambiguous, preserve the limitation in this file and do not silently fill gaps from coaching material.
