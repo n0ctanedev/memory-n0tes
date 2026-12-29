@@ -15,6 +15,9 @@ tags:
   - "CFSE"
   - "Magnetic moment"
   - "Ligands"
+  - "Denticity"
+  - "Chelation"
+  - "Ambidentate ligands"
   - "Isomerism"
 ---
 
@@ -26,6 +29,22 @@ tags:
 - **Neutral salt:** $\boxed{\sum q_{\mathrm{cations}}+\sum q_{\mathrm{anions}}=0}$.
 - **Coordination number:** $\boxed{\mathrm{CN}=\text{number of directly bonded donor atoms}}$, not the number of ligand molecules.
 - For one metal, three bidentate ligands give $\boxed{\mathrm{CN}=3\times2=6}$.
+
+### Ligand charge and denticity recall
+
+The charge examples support complex-charge calculations. Denticity and chelation are entrance-only details beyond the CHSE C5 outline.
+
+| Ligand | Charge | Denticity | Donor note |
+|---|---:|---:|---|
+| $\ce{NH3}$, $\ce{H2O}$, $\ce{CO}$ | $0$ | 1 | N, O, C respectively |
+| $\ce{Cl^-}$, $\ce{F^-}$, $\ce{OH^-}$, $\ce{CN^-}$ | $-1$ | 1 | Cl, F, O, C respectively |
+| $\ce{NO2^-}$, $\ce{SCN^-}$ | $-1$ | 1 at a time | Ambidentate; alternative donor atoms |
+| en | $0$ | 2 | N,N chelator |
+| $\ce{C2O4^{2-}}$ | $-2$ | 2 | O,O chelator |
+| dien / trien | $0$ | 3 / 4 | N$_3$ / N$_4$ chelators |
+| $\ce{EDTA^{4-}}$ | $-4$ | 6 | N$_2$O$_4$ chelator |
+
+[Full ligand structures and classifications](/topics/chem/coordination-compounds/ligand-sheet/).
 
 ## Werner valencies
 

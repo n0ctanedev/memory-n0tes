@@ -229,3 +229,8 @@ These two Chemistry-root pages support revision across C6–C10. They are **refe
 
 - [Organic Chemistry Cheatsheet](/topics/chem/organic-cheatsheet/) — organised by concept (reagents, transformations, mechanisms, orders, tests and selectivity), not by chapter. It grows incrementally as each Organic chapter is researched.
 - [Named Reactions Sheet](/topics/chem/named-reactions/) — a source-checked catalogue of named organic transformations. Each entry retains its chapter/source provenance and defining conditions.
+
+
+## 5.5 Coordination Compounds — ligand reference aid
+
+The [Ligand Reference Sheet](/topics/chem/coordination-compounds/ligand-sheet/) is a supplementary C5 study aid covering ligand charge, donor atoms, denticity, ambidentate and bridging behaviour, chelation and structural sketches. It is not an additional chapter and does not expand the CHSE Unit V syllabus. Denticity and chelation are identified as JEE Main 2027 / NEET UG 2026 extensions because those examination syllabi name them explicitly.

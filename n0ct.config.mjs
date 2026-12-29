@@ -38,6 +38,7 @@ const chapter = (subject, slug, title, middlePage = subject === 'biology' ? 'dia
   add('', 'Overview');
   add('general-mcq', 'General MCQ');
   add('formula-sheet', 'Formula Sheet');
+  add('ligand-sheet', 'Ligand Reference Sheet');
   add('rule-sheet', 'Rule Sheet');
   add(middlePage, middlePage === 'diagrams-and-processes' ? 'Diagrams & Processes' : 'Derivations');
   add('boards-questions', 'Boards Questions');

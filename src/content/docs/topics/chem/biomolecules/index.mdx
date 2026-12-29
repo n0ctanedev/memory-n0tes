@@ -27,6 +27,13 @@ tags:
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import monosaccharideFischerSvg from './assets/monosaccharide-fischer.svg?raw';
+import glucoseAnomersSvg from './assets/glucose-anomers.svg?raw';
+import disaccharideLinkagesSvg from './assets/disaccharide-linkages.svg?raw';
+import polysaccharideArchitectureSvg from './assets/polysaccharide-architecture.svg?raw';
+import aminoAcidPeptideSvg from './assets/amino-acid-peptide.svg?raw';
+import nucleotideDnaSvg from './assets/nucleotide-dna.svg?raw';
 
 # C10. Biomolecules
 
@@ -83,10 +90,20 @@ $\ce{CHO-(CHOH)4-CH2OH}$
 
 The open-chain aldehyde explains mild oxidation by bromine water to gluconic acid, reduction to the corresponding alditol, and oxime formation with hydroxylamine. In water, glucose exists mainly as cyclic hemiacetal forms. The C-5 hydroxyl reacts intramolecularly with the C-1 aldehyde group to form a six-membered pyranose ring. C-1 becomes the **anomeric carbon**.
 
+### Fischer structures of glucose and fructose
+
+<ThemeSvg svg={monosaccharideFischerSvg} label="Fischer projections of D-glucose and D-fructose, showing carbonyl positions and stereochemistry." />
+
+The open-chain structures show the aldehyde at C-1 in glucose and the ketone at C-2 in fructose. The OH pattern is right–left–right–right for D-glucose (C2 to C5) and left–right–right for D-fructose (C3 to C5).
+
 ### α/β anomers and mutarotation
 Anomers are cyclic monosaccharides that differ only at the anomeric carbon. For D-glucopyranose, the α-anomer has anomeric OH opposite to the $CH_2OH$ group (trans); the β-anomer has it on the same side (cis).
 
 Pure α- and β-D-glucose interconvert in water through the small open-chain fraction. The specific optical rotation changes until the equilibrium value is reached; this is **mutarotation**.
+
+<ThemeSvg svg={glucoseAnomersSvg} label="Haworth projections of alpha-D-glucopyranose and beta-D-glucopyranose; the anomeric hydroxyl orientation differs." />
+
+For D-glucopyranose, $\ce{CH2OH}$ is above the ring. The anomeric OH is below the ring in the α-anomer (trans to $\ce{CH2OH}$) and above the ring in the β-anomer (cis to $\ce{CH2OH}$).
 
 Do not confuse anomers with epimers. D-glucose/D-mannose differ at C-2; D-glucose/D-galactose differ at C-4.
 
@@ -106,6 +123,10 @@ Sucrose is non-reducing because both anomeric carbons participate in its linkage
 
 Hydrolysis: sucrose → glucose + fructose; maltose → two glucose units; lactose → galactose + glucose. Sucrose is dextrorotatory, but its hydrolysis mixture is laevorotatory because fructose's negative rotation has greater magnitude than glucose's positive rotation. This inversion gives **invert sugar**.
 
+<ThemeSvg svg={disaccharideLinkagesSvg} label="Schematic structures of maltose, lactose and sucrose with glycosidic linkage positions." />
+
+The essential linkage patterns are maltose $\alpha(1\rightarrow4)$, lactose $\beta(1\rightarrow4)$ and sucrose $\alpha(1\rightarrow2)\beta$. Sucrose joins both anomeric carbons, so neither is free.
+
 ### Polysaccharides
 | Polymer | Linkage pattern | Role/structure |
 |---|---|---|
@@ -115,6 +136,10 @@ Hydrolysis: sucrose → glucose + fructose; maltose → two glucose units; lacto
 | Cellulose | β(1→4) glucose links | Linear structural polymer of plant cell walls |
 
 Starch is the principal plant storage carbohydrate and contains amylose and amylopectin. Glycogen is stored in animals, especially liver and muscle. Cellulose chains associate through extensive hydrogen bonding; humans lack cellulase and cannot digest cellulose as a glucose source. Starch/glycogen use α linkages; cellulose uses β(1→4), changing chain geometry and function.
+
+<ThemeSvg svg={polysaccharideArchitectureSvg} label="Schematic chain architectures of amylose, amylopectin, glycogen and cellulose with their linkages." />
+
+The chain diagrams compare topology: amylose is largely unbranched, amylopectin has α(1→6) branches, glycogen is more densely branched, and cellulose is an unbranched β(1→4) chain.
 
 ## 2. Amino acids and proteins
 
@@ -137,6 +162,8 @@ The carboxyl group of one amino acid reacts with the amino group of another. Los
 $\ce{-COOH + H2N- -> -CO-NH- + H2O}$
 
 A dipeptide has two residues and one peptide bond; a polypeptide contains many residues. The **N-terminus** has the free amino group and the **C-terminus** the free carboxyl group. The peptide bond has partial double-bond character due to resonance, is approximately planar and restricts rotation around C–N.
+
+<ThemeSvg svg={aminoAcidPeptideSvg} label="General alpha-amino acid zwitterion and condensation between amino acids to form a peptide linkage." />
 
 ### Levels of protein structure
 | Level | Meaning | Main stabilising feature |
@@ -213,6 +240,10 @@ The base attaches to the sugar's 1′ carbon by a β-N-glycosidic bond. Purines 
 | Main role | Long-term storage/transmission of hereditary information | Gene expression, protein synthesis and regulatory roles |
 
 In the common DNA double helix, A pairs with T through **two** hydrogen bonds and G pairs with C through **three**. The strands run antiparallel (one 5′→3′, the other 3′→5′).
+
+<ThemeSvg svg={nucleotideDnaSvg} label="Nucleotide components and antiparallel DNA base pairing; A–T has two and G–C has three hydrogen bonds." />
+
+A nucleotide contains a nitrogenous base, pentose sugar and phosphate. The base attaches at sugar C-1′; the backbone is joined through 3′–5′ phosphodiester links. The diagram is a connectivity schematic, not a scale drawing.
 
 - **mRNA:** carries coding information from DNA to ribosomes.
 - **tRNA:** brings amino acids during translation.

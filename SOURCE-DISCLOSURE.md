@@ -189,3 +189,6 @@ The 20 JEE Main, 20 NEET and 9 JEE Advanced past-paper records are third-party t
 - **JEE Advanced 2027 syllabus status:** official syllabus page displayed “Coming soon” on 29 December 2026: https://jeeadv.ac.in/syllabus.html. The 2026 brochure is provisional only: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
 - **Next Toppers - 12th Science — Differential Equations Quick Revision / One-Shot:** Kuldeep Sir, Hindi instruction; videos are listed on the chapter resources page.
 - **Aback Jobs — JEE Main Differential Equations paper archive:** third-party question locator only; it is independent of NTA/IIT. The 20 selected chapter records remain labelled not independently verified against original NTA booklets: https://abackjobs.com/exams/jee-main/maths/differential-equations.
+
+
+- **C5 Ligand Reference Sheet supplement:** IUPAC [Brief Guide to Inorganic Nomenclature, section 2](https://iupac.qmul.ac.uk/BriefGuide/inorganic.html), used for additive ligand naming and donor-atom conventions; Department of Education, Delhi [Class XII Chemistry Support Material 2026–27](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Chemistry.pdf), supplementary examples and structural diagrams for en, dien and EDTA. The Delhi support material is supplementary, not a CHSE syllabus authority.

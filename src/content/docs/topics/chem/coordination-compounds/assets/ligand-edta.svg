@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-labelledby="edta-title edta-desc"><title id="edta-title">EDTA4 minus</title><desc id="edta-desc">Two tertiary nitrogen centres joined by an ethylene bridge; each nitrogen bears two carboxymethyl arms, giving N2O4 donors.</desc><g fill="none" stroke="var(--n0ct-border)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M330 250 H440 H550"/>
+ <path d="M330 250 L245 150 L155 105 M330 250 L245 350 L155 395"/>
+ <path d="M550 250 L635 150 L725 105 M550 250 L635 350 L725 395"/>
+ <path d="M155 105 L80 55 M155 395 L80 445 M725 105 L800 55 M725 395 L800 445"/>
+ </g>
+ <g font-family="inherit" fill="var(--n0ct-text-primary)" font-size="29" text-anchor="middle"><text x="330" y="262" fill="var(--n0ct-accent)">N</text><text x="550" y="262" fill="var(--n0ct-accent)">N</text><text x="440" y="225">CH₂–CH₂</text><text x="245" y="137">CH₂</text><text x="245" y="386">CH₂</text><text x="635" y="137">CH₂</text><text x="635" y="386">CH₂</text><text x="80" y="48" fill="var(--n0ct-accent)">⁻OOC</text><text x="80" y="478" fill="var(--n0ct-accent)">⁻OOC</text><text x="840" y="48" fill="var(--n0ct-accent)">COO⁻</text><text x="840" y="478" fill="var(--n0ct-accent)">COO⁻</text></g>
+ <g fill="none" stroke="var(--n0ct-accent)" stroke-width="2.5"><circle cx="330" cy="250" r="44"/><circle cx="550" cy="250" r="44"/><circle cx="80" cy="55" r="54"/><circle cx="80" cy="445" r="54"/><circle cx="840" cy="55" r="54"/><circle cx="840" cy="445" r="54"/></g>
+ <g font-family="inherit" fill="var(--n0ct-text-muted)" font-size="21" text-anchor="middle"><text x="460" y="512">N₂O₄ donor set · hexadentate · charge −4</text></g></svg>
