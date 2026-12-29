@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-labelledby="adv-rc-title adv-rc-desc">
+  <title id="adv-rc-title">JEE Advanced 2023 RC switching circuit</title>
+  <desc id="adv-rc-desc">Four parallel branches connect left and right rails: a 15 volt source and resistor R on top; a 5 volt source and one ohm resistor second; a three ohm resistor with current I one pointing left third; and an initially uncharged two microfarad capacitor in series with three ohms on the bottom. Key K opens or closes the lower branch on the left rail.</desc>
+  <defs>
+    <marker id="adv-rc-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.4"/></marker>
+  </defs>
+  <style>
+    .wire{stroke:var(--n0ct-text-primary);stroke-width:2.3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .res{stroke:var(--n0ct-accent);stroke-width:2.7;fill:none;stroke-linejoin:round}
+    .cell{stroke:var(--n0ct-secondary);stroke-width:2.5}
+    .capacitor{stroke:var(--n0ct-primary);stroke-width:3;fill:none}
+    .muted{fill:var(--n0ct-text-muted);font:13px var(--sl-font,sans-serif)}
+    .label{fill:var(--n0ct-text-primary);font:15px var(--sl-font,sans-serif)}
+    .arrow{stroke:var(--n0ct-text-primary);stroke-width:1.8;fill:none;marker-end:url(#adv-rc-arrow)}
+  </style>
+  <path class="wire" d="M150 45V206M150 258V320M610 45V320"/>
+  <path class="wire" d="M150 72H220M254 72H330M410 72H610"/>
+  <path class="cell" d="M230 62V82M244 55V89"/>
+  <path class="res" d="M330 72L340 58L350 86L360 58L370 86L380 58L390 86L400 58L410 72"/>
+  <text class="label" x="237" y="43" text-anchor="middle" fill="var(--n0ct-text-primary)">15 V</text>
+  <text class="label" x="372" y="44" text-anchor="middle" fill="var(--n0ct-text-primary)">R</text>
+  <path class="wire" d="M150 137H220M254 137H360M445 137H610"/>
+  <path class="cell" d="M230 120V154M244 127V147"/>
+  <path class="res" d="M360 137L370 123L380 151L390 123L400 151L410 123L420 151L430 123L440 137"/>
+  <text class="label" x="237" y="108" text-anchor="middle" fill="var(--n0ct-text-primary)">5 V</text>
+  <text class="label" x="402" y="108" text-anchor="middle" fill="var(--n0ct-text-primary)">1 Ω</text>
+  <path class="wire" d="M150 202H360M445 202H610"/>
+  <path class="res" d="M360 202L370 188L380 216L390 188L400 216L410 188L420 216L430 188L440 202"/>
+  <path class="arrow" d="M330 182H270"/>
+  <text class="label" x="300" y="169" text-anchor="middle" fill="var(--n0ct-text-primary)">I₁</text>
+  <text class="label" x="402" y="176" text-anchor="middle" fill="var(--n0ct-text-primary)">3 Ω</text>
+  <path class="wire" d="M150 320H225M285 320H370M455 320H610"/>
+  <path class="capacitor" d="M245 300V340M263 300V340"/>
+  <path class="res" d="M370 320L380 306L390 334L400 306L410 334L420 306L430 334L440 306L450 320"/>
+  <text class="label" x="254" y="286" text-anchor="middle" fill="var(--n0ct-text-primary)">C = 2 μF</text>
+  <text class="label" x="410" y="286" text-anchor="middle" fill="var(--n0ct-text-primary)">3 Ω</text>
+  <path class="wire" d="M150 206L145 220M150 258L145 245"/>
+  <path class="wire" d="M145 220L170 238"/>
+  <text class="label" x="112" y="242" text-anchor="middle" fill="var(--n0ct-text-primary)">K</text>
+</svg>

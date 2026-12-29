@@ -1,0 +1,545 @@
+---
+title: "Coordination Compounds"
+description: "Class XII Chemistry notes on coordination entities, Werner's theory, IUPAC nomenclature, bonding, isomerism, colour, magnetism and applications."
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - "Coordination compounds"
+  - "Coordination entity"
+  - "Ligands"
+  - "Coordination number"
+  - "Werner theory"
+  - "IUPAC nomenclature"
+  - "Isomerism"
+  - "VBT"
+  - "CFT"
+  - "Crystal field splitting"
+  - "Magnetic moment"
+  - "CHSE Odisha"
+  - "JEE Main"
+  - "JEE Advanced"
+  - "NEET"
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import crystalFieldSplittingSvg from './assets/crystal-field-splitting.svg?raw';
+
+# 5 · Coordination Compounds
+
+<small>NCERT Chemistry Part I · Class XII · Chapter 5 · CHSE C5</small>
+
+<Tabs syncKey="coordination-compounds-revision">
+  <TabItem label="Quick Revision">
+    <iframe class="revision-video-embed" src="https://www.youtube-nocookie.com/embed/F7GkhROlZsw" title="Coordination Compounds — Quick Revision" width="100%" loading="lazy" allowFullScreen />
+    Next Toppers · Educator not listed · Published: not listed
+  </TabItem>
+  <TabItem label="Chapter One-Shot">
+    <iframe class="revision-video-embed" src="https://www.youtube-nocookie.com/embed/EszE3aP4yIM" title="Coordination Compounds — Chapter One-Shot" width="100%" loading="lazy" allowFullScreen />
+    Channel / educator / publication date: not listed
+  </TabItem>
+</Tabs>
+
+## Syllabus and examination boundary
+
+**CHSE Odisha, regular +2 Science Chemistry, C5:** 12 teaching periods and 7 theory marks. Prescribed coverage: introduction; ligands and coordination number; colour, magnetic properties and shapes; IUPAC nomenclature of mononuclear coordination compounds; Werner's theory, VBT and CFT; structure and stereoisomerism; and importance in qualitative analysis, extraction of metals and biological systems.
+
+**JEE Main 2027, Unit 12:** coordination compounds; Werner's theory; ligands, coordination number and denticity; chelation; nomenclature of mononuclear complexes; isomerism; bonding; VBT/CFT; colour and magnetic properties.
+
+**NEET UG 2026, Unit 12:** coordination compounds; ligands, coordination number and denticity; chelation; nomenclature; isomerism; VBT/CFT; colour and magnetic properties.
+
+**JEE Advanced 2026, latest published reference:** the above foundations plus advanced stereoisomer counting, quantitative CFT/CFSE, spin-only moments, detailed ligand-field effects and metal carbonyls. The official JEE Advanced 2027 syllabus was not published at the 29 December 2026 audit; do not treat this 2026 list as confirmed 2027 coverage.
+
+<Callout tone="note" title="How this chapter is divided">
+  The main notes follow the CHSE C5 sequence. Denticity and chelation are tagged as entrance extensions where they go beyond the Board wording. Metal carbonyls and advanced stability/CFSE material are isolated at the end under the warning callout. A topic's presence in a question bank does not, by itself, change the Board syllabus.
+</Callout>
+
+## Chapter map
+
+- [Coordination entities and terminology](#coordination-entities-and-terminology)
+- [Werner's theory](#werners-coordination-theory)
+- [Ligands, denticity and coordination number](#ligands-denticity-and-coordination-number)
+- [IUPAC nomenclature](#iupac-nomenclature)
+- [Isomerism](#isomerism)
+- [Shapes and bonding: VBT](#shapes-and-bonding-valence-bond-theory)
+- [Crystal Field Theory](#crystal-field-theory)
+- [Colour and magnetic properties](#colour-and-magnetic-properties)
+- [Importance and applications](#importance-and-applications)
+- [Entrance-exam extensions](#entrance-exam-extensions)
+
+## Coordination entities and terminology
+
+A **coordination compound** contains a central metal atom/ion bonded to surrounding ions or molecules (ligands) through coordinate bonds. The metal accepts a lone pair from each donor atom; the donor atom supplies both bonding electrons.
+
+
+$\boxed{\text{Coordination entity}=[\text{central metal}+\text{attached ligands}]}$
+
+
+- **Coordination entity / sphere:** the metal and ligands written inside square brackets.
+- **Counter-ion:** an ion outside the square brackets; balances the charge of the coordination entity.
+- **Central atom/ion:** the metal centre to which donor atoms are attached.
+- **Ligand:** an ion or molecule with at least one donor atom that donates an electron pair.
+- **Coordination number (CN):** total number of donor atoms directly bonded to the central metal, not necessarily the number of ligand molecules.
+- **Oxidation state (OS):** formal oxidation number assigned to the central metal by charge balance.
+- **Coordination sphere:** the bracketed entity, not the entire salt.
+
+### Coordination compound vs double salt
+
+| Feature | Double salt | Coordination compound |
+|---|---|---|
+| In solid | Crystallises as one salt | Contains a defined coordination entity |
+| On dissolution | Produces the simple constituent ions | Retains the complex ion; counter-ions dissociate |
+| Identity test | Constituent ions can be detected in solution | Ligand-bound metal behaves as a complex ion |
+| Example | Mohr's salt, $\mathrm{FeSO_4\cdot(NH_4)_2SO_4\cdot6H_2O}$ | $\mathrm{K_4[Fe(CN)_6]}$ |
+
+For example:
+
+
+$\mathrm{[Co(NH_3)_6]Cl_3 \rightarrow [Co(NH_3)_6]^{3+}+3Cl^-}$
+
+
+The six ammonia ligands remain attached to cobalt in the complex cation; the three chloride counter-ions separate in dilute aqueous solution.
+
+Do not confuse the complex ion with the salt:
+
+- Complex ion: $\mathrm{[Co(NH_3)_6]^{3+}}$
+- Coordination compound: $\mathrm{[Co(NH_3)_6]Cl_3}$
+
+### Charge-balance method
+
+Let the oxidation state of the metal be $x$. Add the metal charge and all ligand charges to obtain the charge on the bracket.
+
+
+$\boxed{x+\sum(\text{ligand charges})=\text{charge of complex}}$
+
+
+Examples:
+
+
+$\begin{aligned} \mathrm{[Fe(CN)_6]^{4-}} &: x+6(-1)=-4 \Rightarrow x=+2\\ \mathrm{[Co(NH_3)_5Cl]^{2+}} &: x+5(0)-1=+2 \Rightarrow x=+3\\ \mathrm{[Cr(H_2O)_4Cl_2]^+} &: x+4(0)-2=+1 \Rightarrow x=+3\\ \mathrm{[Ni(CO)_4]} &: x+4(0)=0 \Rightarrow x=0 \end{aligned}$
+
+
+Neutral ligands contribute zero charge. Do not assign their formal oxidation state to the metal.
+
+## Werner's coordination theory
+
+Alfred Werner proposed that metals in coordination compounds exhibit two types of valency.
+
+| Werner term | Modern interpretation | Key property |
+|---|---|---|
+| Primary valency | Oxidation state | Ionisable; usually satisfied by anions |
+| Secondary valency | Coordination number | Non-ionisable; satisfied by ligands; directional |
+
+**Postulates**
+
+1. A metal exhibits a fixed number of primary valencies in a given oxidation state.
+2. It also exhibits a fixed number of secondary valencies (coordination number) in a given complex.
+3. Primary valencies are generally ionisable and non-directional; secondary valencies are non-ionisable and directional.
+4. Secondary valencies are directed towards definite positions in space and determine geometry.
+5. A ligand inside the coordination sphere satisfies a secondary valency. A counter-ion outside the sphere can satisfy primary valency.
+
+### Werner's cobalt(III) chlorido-ammine series
+
+The empirical composition is $\mathrm{CoCl_3\cdot 6NH_3}$. It gives different numbers of free chloride ions depending on how many chlorides are inside the coordination sphere.
+
+| Complex | Free $\mathrm{Cl^-}$ per formula unit | AgCl with excess $\mathrm{AgNO_3}$ | CN |
+|---|---:|---:|---:|
+| $\mathrm{[Co(NH_3)_6]Cl_3}$ | 3 | 3 mol | 6 |
+| $\mathrm{[Co(NH_3)_5Cl]Cl_2}$ | 2 | 2 mol | 6 |
+| $\mathrm{[Co(NH_3)_4Cl_2]Cl}$ | 1 | 1 mol | 6 |
+| $\mathrm{[Co(NH_3)_3Cl_3]}$ | 0 | 0 mol | 6 |
+
+Each has primary valency 3 (Co(III)) and secondary valency 6. The chloride ions outside the brackets are ionisable; coordinated chloride is not precipitated immediately as free $\mathrm{AgCl}$.
+
+
+$\boxed{\mathrm{Ag^+ + Cl^- \rightarrow AgCl(s)}}$
+
+
+**Use:** the number of moles of AgCl formed by excess silver nitrate reveals the number of free chloride ions per formula unit, not the total number of chloride atoms in the compound.
+
+## Ligands, denticity and coordination number
+
+A ligand forms a coordinate bond through a **donor atom** containing an available lone pair. The donor atom count controls coordination number.
+
+### Common ligands and accepted names
+
+| Formula | Ligand name | Charge | Donor atom(s) / note |
+|---|---|---:|---|
+| $\mathrm{NH_3}$ | ammine | 0 | N; monodentate |
+| $\mathrm{H_2O}$ | aqua | 0 | O; monodentate |
+| $\mathrm{CO}$ | carbonyl | 0 | C; monodentate |
+| $\mathrm{NO}$ | nitrosyl | formal description depends on bonding | N; bonding/electron counting needs care |
+| $\mathrm{Cl^-}$ | chlorido | −1 | Cl; monodentate |
+| $\mathrm{F^-}$ | fluorido | −1 | F; monodentate |
+| $\mathrm{OH^-}$ | hydroxido | −1 | O; monodentate |
+| $\mathrm{CN^-}$ | cyanido | −1 | C-bound form; monodentate |
+| $\mathrm{C_2O_4^{2-}}$ | oxalato | −2 | two O donor atoms; bidentate |
+| $\mathrm{en}$ | ethane-1,2-diamine | 0 | two N donor atoms; bidentate |
+
+### Classification by donor atoms
+
+- **Monodentate:** attaches through one donor atom. Examples: $\mathrm{NH_3}$, $\mathrm{H_2O}$, $\mathrm{Cl^-}$, $\mathrm{CN^-}$.
+- **Bidentate:** attaches through two donor atoms. Examples: ethane-1,2-diamine ($\mathrm{en}$) and oxalato ($\mathrm{ox^{2-}}$).
+- **Polydentate:** attaches through several donor atoms. EDTA can bind through two N and four O atoms and is hexadentate.
+- **Ambidentate:** has two possible donor atoms but normally coordinates through only one at a time. Examples: $\mathrm{NO_2^-}$ (N-bound nitro / O-bound nitrito) and $\mathrm{SCN^-}$ (S-bound thiocyanato / N-bound isothiocyanato).
+
+**Denticity** is the number of donor atoms from one ligand that attach to the same metal centre. A bidentate ligand contributes two to CN; three bidentate ligands contribute CN $=6$.
+
+### Coordination number: count donor atoms, not ligand molecules
+
+| Complex | Ligand count | Donor-atom count | CN |
+|---|---:|---:|---:|
+| $\mathrm{[Co(NH_3)_6]^{3+}}$ | 6 | 6 | 6 |
+| $\mathrm{[PtCl_2(NH_3)_2]}$ | 4 | 4 | 4 |
+| $\mathrm{[Co(en)_3]^{3+}}$ | 3 | $3\times2$ | 6 |
+| $\mathrm{[Ni(ox)_2(H_2O)_2]^{2-}}$ | 4 | $2\times2+2\times1$ | 6 |
+| $\mathrm{[Co(en)_2Cl_2]^+}$ | 4 | $2\times2+2$ | 6 |
+
+<Callout tone="note" title="Entrance extension · denticity and chelation">
+  Denticity is the number of donor atoms from one ligand attached to one metal centre. A polydentate ligand may attach through several donor atoms and form one or more rings; such a ligand is called a **chelating ligand**. $\mathrm{EDTA^{4-}}$ can bind through two nitrogen and four oxygen donor atoms (hexadentate); ethane-1,2-diamine (en) and oxalate are bidentate. Chelation often increases thermodynamic stability relative to comparable monodentate complexes (the chelate effect). Denticity and chelation are named in JEE Main 2027 and NEET UG 2026, but are beyond the regular CHSE C5 wording.
+</Callout>
+
+## IUPAC nomenclature
+
+Name the cation first and the anion second. For a complex ion, name ligands alphabetically, then the metal, then its oxidation state in Roman numerals.
+
+### Rules
+
+1. Write the cation name first, then the anion name (as for ordinary salts).
+2. Within a coordination entity, list ligand names in alphabetical order. Ignore multiplicative prefixes when alphabetising.
+3. Use di-, tri-, tetra-, penta-, hexa- for simple ligand names.
+4. For ligand names that already contain a numerical prefix or are polydentate, use bis-, tris-, tetrakis- and place the ligand name in parentheses.
+5. Anionic ligand names generally end in **-ido**: chlorido, cyanido, hydroxido.
+6. Neutral ligand names with retained forms include **ammine** ($\mathrm{NH_3}$), **aqua** ($\mathrm{H_2O}$), **carbonyl** ($\mathrm{CO}$) and **nitrosyl** ($\mathrm{NO}$).
+7. For a cationic or neutral complex, use the ordinary metal name. For an anionic complex, the metal name ends in **-ate**; use established forms such as ferrate, cuprate, argentate, aurate and plumbate.
+8. State the metal oxidation number in Roman numerals in parentheses immediately after the metal name.
+9. Name the complex cation before the complex anion. Do not insert spaces within a multi-ligand complex name.
+
+### Worked nomenclature
+
+| Formula | Naming logic | IUPAC name |
+|---|---|---|
+| $\mathrm{[Co(NH_3)_6]Cl_3}$ | six ammine; Co = +3 | hexaamminecobalt(III) chloride |
+| $\mathrm{K_4[Fe(CN)_6]}$ | six cyanido; Fe = +2; complex anion | potassium hexacyanidoferrate(II) |
+| $\mathrm{[Pt(NH_3)_2Cl_2]}$ | two ammine + two chlorido; Pt = +2 | diamminedichloridoplatinum(II) |
+| $\mathrm{[Co(en)_3]Cl_3}$ | three bidentate en; Co = +3 | tris(ethane-1,2-diamine)cobalt(III) chloride |
+| $\mathrm{Na_3[Co(NO_2)_6]}$ | six cyanido? no: six nitrito/nitro ligands; Co = +3 | sodium hexanitrocobaltate(III) (legacy name; modern donor-mode name should specify nitro-N) |
+| $\mathrm{[Ag(H_2O)_2][Ag(CN)_2]}$ | complex cation first; anionic silver complex uses argentate | diaquasilver(I) dicyanidoargentate(I) |
+
+**Avoid an ambiguous shortcut:** the name nitro/nitrito identifies which atom of an ambidentate ligand is attached. A formula should make the donor atom explicit where needed, e.g. $\mathrm{NO_2-N}$ versus $\mathrm{ONO-O}$; use the donor-specific form required by the question's nomenclature convention.
+
+### Writing a formula from a name
+
+- Put the coordination entity in square brackets.
+- Order ligand symbols according to the formula convention used for the question; preserve the named donor mode.
+- Calculate the metal oxidation state and total bracket charge.
+- Add counter-ions outside the brackets in the smallest whole-number ratio that makes the compound neutral.
+- Check both the ligand count and donor-atom count.
+
+Example: tetraamminechloridocobalt(III) chloride has $\mathrm{Co^{3+}}$, four neutral $\mathrm{NH_3}$, one coordinated $\mathrm{Cl^-}$, giving bracket charge $+2$. Two outside chloride ions balance it:
+
+
+$\boxed{\mathrm{[Co(NH_3)_4Cl]Cl_2}}$
+
+
+## Isomerism
+
+Isomers have the same overall chemical composition but differ in connectivity or spatial arrangement.
+
+### Structural isomerism
+
+| Type | What changes? | Illustrative pair |
+|---|---|---|
+| Ionisation | A coordinated anion and a counter-ion exchange positions | $\mathrm{[Co(NH_3)_5Br]SO_4}$ / $\mathrm{[Co(NH_3)_5SO_4]Br}$ |
+| Solvate / hydrate | Solvent molecules are inside or outside the coordination sphere | $\mathrm{[Cr(H_2O)_6]Cl_3}$ / $\mathrm{[Cr(H_2O)_5Cl]Cl_2\cdot H_2O}$ |
+| Linkage | An ambidentate ligand attaches through a different donor atom | N-bound nitro / O-bound nitrito |
+| Coordination | Ligands are redistributed between complex cation and complex anion | $\mathrm{[Co(NH_3)_6][Cr(CN)_6]}$ / $\mathrm{[Cr(NH_3)_6][Co(CN)_6]}$ |
+
+**Identification:** ionisation isomerism is tested by the ion released in solution; linkage isomerism changes the ligand's donor atom; solvate isomerism changes whether a solvent molecule is coordinated; coordination isomerism requires both a complex cation and a complex anion.
+
+### Geometrical isomerism
+
+**Square-planar coordination number 4**
+
+$\mathrm{[MA_2B_2]}$ has two arrangements:
+
+- **cis:** like ligands adjacent, $90^\circ$ apart.
+- **trans:** like ligands opposite, $180^\circ$ apart.
+
+A square-planar $\mathrm{[MA_2BC]}$ can also show geometrical alternatives depending on which ligand is trans to A.
+
+Tetrahedral $\mathrm{[MA_2B_2]}$ does not show cis/trans isomerism because all four positions are geometrically equivalent.
+
+**Octahedral coordination number 6**
+
+- $\mathrm{[MA_4B_2]}$: cis and trans.
+- $\mathrm{[MA_3B_3]}$: fac and mer.
+  - **fac:** the three identical ligands occupy one triangular face; all three are mutually cis.
+  - **mer:** the three identical ligands lie along a meridian; one like pair is trans.
+- A complex containing chelating ligands can have more complicated geometrical arrangements.
+
+### Optical isomerism
+
+Optical isomers (enantiomers) are non-superimposable mirror images. A chiral complex lacks the relevant symmetry plane or centre of inversion.
+
+- Octahedral $\mathrm{[M(en)_3]^{n+}}$ has two mirror-image arrangements, designated $\Delta$ and $\Lambda$.
+- The **cis** form of $\mathrm{[M(en)_2X_2]}$ can be optically active; the trans form has symmetry and is optically inactive for the usual ideal octahedral case.
+- Tetrahedral $\mathrm{[MABCD]}$ can be chiral if all four ligands differ.
+- A molecule with a plane of symmetry is achiral even if its formula appears complex.
+
+<Callout tone="note" title="Counting isomers carefully">
+  Separate structural changes (ionisation, solvate, linkage, coordination) from spatial changes (geometrical, optical). Do not multiply counts until you have shown that the choices are independent and that no two counted arrangements are identical by symmetry.
+</Callout>
+
+## Shapes and bonding: Valence Bond Theory
+
+The geometry is primarily linked to the coordination number and the electronic/ligand-field situation.
+
+| Coordination number | Common shape | Bonding description used in elementary VBT |
+|---:|---|---|
+| 2 | Linear | $sp$ |
+| 4 | Tetrahedral | $sp^3$ |
+| 4 | Square planar | $dsp^2$ |
+| 6 | Octahedral | $d^2sp^3$ (inner-orbital) or $sp^3d^2$ (outer-orbital) |
+
+### VBT approach
+
+1. Determine metal oxidation state.
+2. Write the $d^n$ configuration of that ion.
+3. Classify the ligand as weak- or strong-field at the level required.
+4. Decide whether pairing occurs before hybrid orbitals are formed.
+5. Assign hybridisation, geometry and unpaired-electron count.
+
+| Complex | Metal-ion configuration | VBT picture | Geometry / magnetism |
+|---|---|---|---|
+| $\mathrm{[Ni(CN)_4]^{2-}}$ | Ni(II), $d^8$ | $dsp^2$ | square planar, diamagnetic |
+| $\mathrm{[NiCl_4]^{2-}}$ | Ni(II), $d^8$ | $sp^3$ | tetrahedral, paramagnetic (2 unpaired) |
+| $\mathrm{[Ni(CO)_4]}$ | Ni(0), $d^{10}$ | $sp^3$ | tetrahedral, diamagnetic |
+| $\mathrm{[Fe(CN)_6]^{4-}}$ | Fe(II), $d^6$ | $d^2sp^3$ | octahedral, low-spin, diamagnetic |
+| $\mathrm{[FeF_6]^{3-}}$ | Fe(III), $d^5$ | $sp^3d^2$ | octahedral, high-spin, 5 unpaired |
+| $\mathrm{[Co(NH_3)_6]^{3+}}$ | Co(III), $d^6$ | $d^2sp^3$ | octahedral, low-spin, diamagnetic |
+| $\mathrm{[CoF_6]^{3-}}$ | Co(III), $d^6$ | $sp^3d^2$ | octahedral, high-spin, 4 unpaired |
+
+**Limitations of VBT**
+
+- It does not quantitatively explain the colour or electronic spectra of complexes.
+- It does not give a reliable numerical measure of ligand-field splitting.
+- It cannot independently predict the spectrochemical series or accurately account for all magnetic behaviour.
+- It treats bonding with a hybrid-orbital picture and omits the detailed orbital-energy splitting developed by CFT.
+
+## Crystal Field Theory
+
+CFT models ligands as point charges or dipoles whose electrostatic field interacts with the metal $d$-orbitals. In a free gaseous metal ion, the five $d$-orbitals are degenerate. A ligand field removes that degeneracy.
+
+<ThemeSvg svg={crystalFieldSplittingSvg} />
+
+### Octahedral field
+
+Six ligands approach along the Cartesian axes. The orbitals directed more strongly towards the ligands, $d_{x^2-y^2}$ and $d_{z^2}$, experience greater repulsion and form the higher-energy $e_g$ set. The other three form the lower $t_{2g}$ set.
+
+
+$\boxed{t_{2g}:\ -0.4\Delta_o \quad\quad e_g:\ +0.6\Delta_o}$
+
+
+The barycentre is conserved:
+
+
+$3(-0.4\Delta_o)+2(+0.6\Delta_o)=0$
+
+
+Here $\Delta_o$ is the octahedral crystal-field splitting energy.
+
+### Tetrahedral field
+
+Four ligands approach between the axes. The relative order is reversed:
+
+
+$\boxed{e:\ -0.6\Delta_t \quad\quad t_2:\ +0.4\Delta_t}$
+
+
+
+$\boxed{\Delta_t \approx \frac49\Delta_o}$
+
+
+Tetrahedral splitting is usually smaller than octahedral splitting for comparable metal/ligand combinations; most tetrahedral complexes are high spin.
+
+### High spin and low spin
+
+Compare splitting energy $\Delta$ with pairing energy $P$:
+
+- **Weak-field case:** $\Delta_o<P$; electrons occupy higher orbitals before pairing where possible, giving high-spin complexes.
+- **Strong-field case:** $\Delta_o>P$; electrons pair in the lower set before occupying the higher set, giving low-spin complexes.
+
+This distinction is most relevant for octahedral $d^4$–$d^7$ configurations. It is not a universal shortcut for every $d^n$ ion or geometry.
+
+| $d^n$ | Octahedral weak field | Unpaired e⁻ | Octahedral strong field | Unpaired e⁻ |
+|---:|---|---:|---|---:|
+| $d^1$ | $t_{2g}^1$ | 1 | $t_{2g}^1$ | 1 |
+| $d^2$ | $t_{2g}^2$ | 2 | $t_{2g}^2$ | 2 |
+| $d^3$ | $t_{2g}^3$ | 3 | $t_{2g}^3$ | 3 |
+| $d^4$ | $t_{2g}^3e_g^1$ | 4 | $t_{2g}^4$ | 2 |
+| $d^5$ | $t_{2g}^3e_g^2$ | 5 | $t_{2g}^5$ | 1 |
+| $d^6$ | $t_{2g}^4e_g^2$ | 4 | $t_{2g}^6$ | 0 |
+| $d^7$ | $t_{2g}^5e_g^2$ | 3 | $t_{2g}^6e_g^1$ | 1 |
+| $d^8$ | $t_{2g}^6e_g^2$ | 2 | $t_{2g}^6e_g^2$ | 2 |
+| $d^9$ | $t_{2g}^6e_g^3$ | 1 | $t_{2g}^6e_g^3$ | 1 |
+| $d^{10}$ | $t_{2g}^6e_g^4$ | 0 | $t_{2g}^6e_g^4$ | 0 |
+
+### Crystal-field stabilisation energy
+
+For an octahedral field:
+
+
+$\boxed{\mathrm{CFSE}_{oct}=(-0.4n_{t_{2g}}+0.6n_{e_g})\Delta_o}$
+
+
+For a tetrahedral field:
+
+
+$\boxed{\mathrm{CFSE}_{tet}=(-0.6n_e+0.4n_{t_2})\Delta_t}$
+
+
+The expressions give the orbital contribution relative to the barycentre. Add pairing-energy terms only when the question explicitly asks for total energy relative to a chosen reference and the reference pairing convention is clear.
+
+**Worked check:** octahedral low-spin $d^6$ has $t_{2g}^6e_g^0$:
+
+
+$\mathrm{CFSE}=6(-0.4\Delta_o)=-2.4\Delta_o$
+
+
+High-spin octahedral $d^6$ has $t_{2g}^4e_g^2$:
+
+
+$\mathrm{CFSE}=[4(-0.4)+2(0.6)]\Delta_o=-0.4\Delta_o$
+
+
+The actual preference also depends on the pairing-energy cost.
+
+## Colour and magnetic properties
+
+### Colour
+
+A photon can promote a $d$-electron from a lower-energy set to a higher-energy set. The absorbed energy corresponds to the splitting energy:
+
+
+$\boxed{\Delta E=h\nu=\frac{hc}{\lambda}}$
+
+
+- The colour observed is generally complementary to the colour absorbed.
+- A stronger field gives a larger splitting and therefore a higher-energy (shorter-wavelength) absorbed photon for comparable transitions.
+- Complexes with $d^0$ or $d^{10}$ configurations do not show ordinary $d$-$d$ transitions and are often colourless.
+- Some $d^0/d^{10}$ compounds are coloured because of **charge-transfer transitions**; do not claim all are necessarily colourless.
+- Colour also depends on metal oxidation state, geometry, ligand identity and the transitions that are allowed.
+
+### Magnetic behaviour
+
+- **Diamagnetic:** all electrons are paired; weakly repelled by a magnetic field.
+- **Paramagnetic:** one or more unpaired electrons; attracted by a magnetic field.
+
+Spin-only magnetic moment:
+
+
+$\boxed{\mu_s=\sqrt{n(n+2)}\ \mathrm{BM}}$
+
+
+where $n$ is the number of unpaired electrons and BM is the Bohr magneton.
+
+| Unpaired electrons $n$ | $\mu_s$ (BM, approx.) |
+|---:|---:|
+| 0 | 0 |
+| 1 | 1.73 |
+| 2 | 2.83 |
+| 3 | 3.87 |
+| 4 | 4.90 |
+| 5 | 5.92 |
+
+**Worked check:** $\mathrm{[CoF_6]^{3-}}$ contains Co(III), $d^6$. Fluoride is weak field, so the octahedral complex is high spin with four unpaired electrons.
+
+
+$\mu_s=\sqrt{4(4+2)}=\sqrt{24}=4.90\ \mathrm{BM}$
+
+
+## Importance and applications
+
+- **Biological oxygen transport:** haemoglobin contains an Fe coordination environment that binds oxygen reversibly; myoglobin stores oxygen in muscle.
+- **Photosynthesis:** chlorophyll contains Mg at its central coordination site.
+- **Vitamin B$_{12}$:** contains cobalt in a coordination environment and is essential for key metabolic processes.
+- **Medicine:** cisplatin, $\mathrm{cis-[Pt(NH_3)_2Cl_2]}$, is an anticancer coordination compound. Its trans isomer does not have the same clinical activity.
+- **Qualitative analysis:** characteristic complex formation and colour changes help identify metal ions; e.g. deep-blue tetraamminecopper(II) forms in excess ammonia.
+- **Metal extraction:** cyanide complexes are used in the leaching of gold and silver; the metal is later recovered from the complex.
+- **Analytical chemistry:** complex formation and EDTA complexometric titrations are used to determine metal-ion concentrations and water hardness. EDTA's chelating role is an entrance extension relative to the CHSE C5 wording.
+
+## Entrance-exam extensions
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  The following material is included as additional preparation for JEE/NEET. It is not prescribed for the CHSE Board examination. Use the current target examination syllabus before treating any extension as examinable.
+</Callout>
+
+### Denticity and chelate effect
+
+- Denticity counts how many donor atoms of one ligand attach to a single central metal.
+- EDTA$^{4-}$ can bind through six donor atoms; $\mathrm{en}$ and oxalate are bidentate.
+- Chelation forms one or more rings and often raises complex stability through favourable entropy and the multidentate binding arrangement.
+- An ambidentate ligand has alternative donor atoms but coordinates through one at a time; it must not be confused with a bidentate ligand.
+
+### Advanced metal carbonyls
+
+Metal carbonyls contain CO ligands coordinated to a metal. The bonding is **synergic**:
+
+1. CO donates a carbon lone pair to an available metal orbital ($\sigma$-donation).
+2. A filled metal $d$-orbital donates electron density into an empty CO $\pi^*$ orbital ($\pi$-backbonding).
+3. The two interactions reinforce one another. Backbonding strengthens M–C interaction but weakens the C–O bond (lower C–O bond order, longer C–O bond and lower C–O stretching frequency relative to less backbonded CO).
+
+Examples to recognise: $\mathrm{Ni(CO)_4}$ (tetrahedral), $\mathrm{Fe(CO)_5}$ (trigonal bipyramidal), and $\mathrm{Cr(CO)_6}$ (octahedral).
+
+### Stability constants and ligand-field comparisons
+
+For a stepwise formation sequence:
+
+
+$\mathrm{M+L \rightleftharpoons ML},\quad K_1=\frac{[ML]}{[M][L]}$
+
+
+
+$\mathrm{ML+L \rightleftharpoons ML_2},\quad K_2=\frac{[ML_2]}{[ML][L]}$
+
+
+The overall formation constant for $\mathrm{ML_n}$ is:
+
+
+$\boxed{\beta_n=K_1K_2\cdots K_n}$
+
+
+A larger formation constant indicates a more stable complex under the stated conditions. Do not compare constants measured at different temperatures, ionic strengths or standard-state conventions without qualification.
+
+### JEE Advanced CFT extension
+
+- Compare ligand-field splitting using the spectrochemical series; stronger-field ligands generally increase $\Delta_o$ for a comparable metal/oxidation state/geometry.
+- Oxidation state and the metal's identity also affect splitting; do not rank two unrelated complexes from ligand strength alone.
+- For an octahedral field, $t_{2g}$ is lower and $e_g$ is higher; tetrahedral order is reversed and $\Delta_t\approx4\Delta_o/9$.
+- Advanced questions may combine CFSE, high/low spin, geometry, magnetic moment and optical absorption. The absorbed photon has energy $hc/\lambda$; a larger transition energy corresponds to a shorter absorbed wavelength.
+
+## Last-minute checkpoints
+
+- CN = donor-atom count, not ligand count.
+- Oxidation state is found by charge balance; counter-ions are outside square brackets.
+- Primary valency is ionisable; secondary valency is the coordination number and is directional.
+- $\mathrm{en}$ and oxalate are bidentate; EDTA is hexadentate; $\mathrm{NO_2^-}$ and $\mathrm{SCN^-}$ are ambidentate.
+- Cation is named before anion; ligands are alphabetised; anionic complex metal names end in -ate.
+- Square-planar $\mathrm{[MA_2B_2]}$ and octahedral $\mathrm{[MA_4B_2]}$ show cis/trans; octahedral $\mathrm{[MA_3B_3]}$ shows fac/mer.
+- VBT gives a useful geometry/hybridisation model; CFT explains splitting, spin state and $d$-$d$ transitions.
+- $\mu_s=\sqrt{n(n+2)}$ BM; determine $n$ from the actual ligand field, not from $d^n$ alone.
+- The observed colour is complementary to the absorbed colour.
+- Separate ordinary $d$-$d$ colour from charge-transfer colour.
+
+## Chapter resources and practice
+
+- [General MCQ](/topics/chem/coordination-compounds/general-mcq/)
+- [CHSE Boards Questions](/topics/chem/coordination-compounds/boards-questions/)
+- [JEE Main](/topics/chem/coordination-compounds/jee-mains/)
+- [JEE Advanced](/topics/chem/coordination-compounds/jee-advanced/)
+- [NEET](/topics/chem/coordination-compounds/neet/)
+- [Chapter Formula Sheet](/topics/chem/coordination-compounds/formula-sheet/)
+- [Source register and revision-video details](/topics/chem/coordination-compounds/resources/)

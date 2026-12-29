@@ -17,10 +17,10 @@ sidebar:
 | [Electrochemistry](/topics/chem/electrochemistry/) | 9 | Included — Unit 7, Redox Reactions and Electrochemistry | Included — Unit 7 |
 | [Chemical Kinetics](/topics/chem/chemical-kinetics/) | 7 | Included — Unit 8 | Included — Unit 8 |
 | d- and f-Block Elements | 7 | Included — Unit 11 | Included — Unit 11 |
-| Coordination Compounds | 7 | Included — Unit 12 | Included — Unit 12 |
-| Haloalkanes and Haloarenes | 6 | Included — Unit 16, Organic Compounds Containing Halogens | Included — Unit 16 |
-| Alcohols, Phenols and Ethers | 6 | Included — Unit 17, Organic Compounds Containing Oxygen | Included — Unit 17 |
-| Aldehydes, Ketones and Carboxylic Acids | 8 | Included — Unit 17 | Included — Unit 17 |
+| [Coordination Compounds](/topics/chem/coordination-compounds/) | 7 | Included — Unit 12 | Included — Unit 12 |
+| [Haloalkanes and Haloarenes](/topics/chem/haloalkanes-and-haloarenes/) | 6 | Included — Unit 16, Organic Compounds Containing Halogens | Included — Unit 16 |
+| [Alcohols, Phenols and Ethers](/topics/chem/alcohols-phenols-and-ethers/) | 6 | Included — Unit 17, Organic Compounds Containing Oxygen | Included — Unit 17 |
+| [Aldehydes, Ketones and Carboxylic Acids](/topics/chem/aldehydes-ketones-and-carboxylic-acids/) | 8 | Included — Unit 17 | Included — Unit 17 |
 | [Amines](/topics/chem/amines/) | 6 | Included — Unit 18, Organic Compounds Containing Nitrogen | Included — Unit 18 |
 | [Biomolecules](/topics/chem/biomolecules/) | 7 | Included — Unit 19 | Included — Unit 19 |
 

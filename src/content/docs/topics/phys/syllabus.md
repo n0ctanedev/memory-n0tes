@@ -19,7 +19,7 @@ sidebar:
 | [Moving Charges and Magnetism](/topics/phys/moving-charges-and-magnetism/) | Included; combined group III+IV = 17 marks shared with Chapters 5–7 | Included — Unit 13 | Included — Unit 13 |
 | [Magnetism and Matter](/topics/phys/magnetism-and-matter/) | Included; same 17-mark combined group | Included — Unit 13 | Included — Unit 13 |
 | [Electromagnetic Induction](/topics/phys/electromagnetic-induction/) | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
-| Alternating Current | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
+| [Alternating Current](/topics/phys/alternating-current/) | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | Electromagnetic Waves | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
 | [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) | Included; same 18-mark combined group | Included — Unit 16, Optics | Included — Unit 16, Optics |
 | Wave Optics | Included; same 18-mark combined group | Included — Unit 16 | Included — Unit 16 |
@@ -151,6 +151,8 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 - **NEET addition:** eddy currents are specified in the entrance syllabus but not separately named in the CHSE chapter description.
 
 ### P7. Alternating Current
+
+**Chapter notes:** [Alternating Current](/topics/phys/alternating-current/).
 
 **CHSE Odisha**
 - Alternating current; peak and RMS voltage/current.

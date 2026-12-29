@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-labelledby="series-lcr-title series-lcr-desc">
+  <title id="series-lcr-title">Series LCR circuit</title>
+  <desc id="series-lcr-desc">An AC source, resistor, inductor and capacitor form one closed series loop. The same current flows through every element.</desc>
+  <style>
+    .wire{stroke:var(--n0ct-text-primary);stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .component{stroke:var(--n0ct-accent);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .source{stroke:var(--n0ct-secondary);stroke-width:2.6;fill:none}
+    .txt{fill:var(--n0ct-text-primary);font:16px var(--sl-font,sans-serif)}
+    .muted{fill:var(--n0ct-text-muted);font:13px var(--sl-font,sans-serif)}
+  </style>
+  <path class="wire" d="M115 62H220M300 62H370M450 62H520V112M520 138V185H115V155M115 93V62"/>
+  <path class="component" d="M220 62L230 48L240 76L250 48L260 76L270 48L280 76L290 48L300 62"/>
+  <path class="component" d="M370 62C370 40 390 40 390 62C390 84 410 84 410 62C410 40 430 40 430 62C430 84 450 84 450 62"/>
+  <path class="component" d="M490 112H550M490 138H550"/>
+  <circle class="source" cx="115" cy="124" r="31"/>
+  <path class="source" d="M95 124C102 108 110 108 117 124S132 140 139 124"/>
+  <text class="txt" x="260" y="30" text-anchor="middle" fill="var(--n0ct-text-primary)">R</text>
+  <text class="txt" x="410" y="30" text-anchor="middle" fill="var(--n0ct-text-primary)">L</text>
+  <text class="txt" x="560" y="131" fill="var(--n0ct-text-primary)">C</text>
+  <text class="txt" x="61" y="129" text-anchor="end" fill="var(--n0ct-text-primary)">AC</text>
+  <text class="muted" x="336" y="223" text-anchor="middle" fill="var(--n0ct-text-muted)">Single current path: I flows through R, L and C</text>
+  <path class="wire" d="M182 185H230"/>
+  <path d="M230 185l-10 -6v12z" fill="var(--n0ct-text-primary)"/>
+</svg>

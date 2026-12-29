@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="adv-ph-title adv-ph-desc">
+  <title id="adv-ph-title">Series LCR phasor resultant with 3-4-5 voltage triangle</title>
+  <desc id="adv-ph-desc">The resistor voltage and current are horizontal to the right with magnitude three units. The net reactive voltage is vertical upward with magnitude four units. The supply-voltage resultant is the diagonal with magnitude five units. The phase angle is between current and supply voltage.</desc>
+  <defs>
+    <marker id="adv-ph-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.4"/></marker>
+  </defs>
+  <style>
+    .axis{stroke:var(--n0ct-text-muted);stroke-width:1.4;fill:none}
+    .vr{stroke:var(--n0ct-accent);stroke-width:3.5;fill:none;marker-end:url(#adv-ph-arrow)}
+    .reactive{stroke:var(--n0ct-secondary);stroke-width:3.5;fill:none;marker-end:url(#adv-ph-arrow)}
+    .supply{stroke:var(--n0ct-primary);stroke-width:4;fill:none;marker-end:url(#adv-ph-arrow)}
+    .guide{stroke:var(--n0ct-border);stroke-width:1.4;stroke-dasharray:6 5;fill:none}
+  </style>
+  <path class="axis" d="M90 320H650M120 350V38"/>
+  <circle cx="120" cy="320" r="4" fill="var(--n0ct-text-primary)"/>
+  <path class="vr" d="M120 320H300"/>
+  <path class="reactive" d="M300 320V80"/>
+  <path class="supply" d="M120 320L300 80"/>
+  <path class="guide" d="M300 80H120M300 80V320"/>
+  <path class="axis" d="M205 320A85 85 0 0 0 171 252"/>
+  <text x="166" y="349" fill="var(--n0ct-text-primary)" font-size="17">Vᵣ = 3 units</text>
+  <text x="320" y="105" fill="var(--n0ct-text-primary)" font-size="17">Vₗ − V꜀ = 4 units</text>
+  <text x="150" y="182" fill="var(--n0ct-text-primary)" font-size="17">V = 5 units</text>
+  <text x="180" y="280" fill="var(--n0ct-text-primary)" font-size="17">φ</text>
+  <text x="96" y="42" fill="var(--n0ct-text-primary)" font-size="16">Net reactive voltage</text>
+  <text x="652" y="342" fill="var(--n0ct-text-primary)" font-size="16">I, Vᵣ</text>
+  <text x="120" y="375" fill="var(--n0ct-text-muted)" font-size="13">Net inductive case: supply voltage leads current</text>
+</svg>

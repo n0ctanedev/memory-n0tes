@@ -117,6 +117,7 @@ const physics = [
   ["moving-charges-and-magnetism","Moving Charges and Magnetism"],
   ["magnetism-and-matter","Magnetism and Matter"],
   ["electromagnetic-induction","Electromagnetic Induction"],
+  ["alternating-current","Alternating Current"],
   ["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],
   ["atoms-and-nuclei","Atoms and Nuclei"],
   ["semiconductor-electronics","Semiconductor Electronics"]
@@ -127,6 +128,7 @@ const chemistry = [
   ["solutions","Solutions"],
   ["chemical-kinetics","Chemical Kinetics"],
   ["electrochemistry","Electrochemistry"],
+  ["coordination-compounds","Coordination Compounds"],
   ["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],
   ["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],
   ["aldehydes-ketones-and-carboxylic-acids","Aldehydes, Ketones and Carboxylic Acids"],

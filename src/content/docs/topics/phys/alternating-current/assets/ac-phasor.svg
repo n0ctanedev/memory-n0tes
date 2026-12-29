@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="ac-phasor-title ac-phasor-desc">
+  <title id="ac-phasor-title">Series LCR voltage phasor diagram</title>
+  <desc id="ac-phasor-desc">Current and resistor voltage point right. The inductor voltage points up from the resistor endpoint, the capacitor voltage points down from the inductor endpoint, and the supply voltage is the resultant diagonal. The diagram shows an inductive net circuit.</desc>
+  <defs>
+    <marker id="ac-ph-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.4"/></marker>
+  </defs>
+  <style>
+    .axis{stroke:var(--n0ct-text-muted);stroke-width:1.3;fill:none}
+    .vr{stroke:var(--n0ct-accent);stroke-width:3.4;fill:none;marker-end:url(#ac-ph-arrow)}
+    .vl{stroke:var(--n0ct-secondary);stroke-width:3.4;fill:none;marker-end:url(#ac-ph-arrow)}
+    .vc{stroke:var(--n0ct-primary);stroke-width:3.4;fill:none;marker-end:url(#ac-ph-arrow)}
+    .vnet{stroke:var(--n0ct-text-primary);stroke-width:3.5;fill:none;marker-end:url(#ac-ph-arrow)}
+    .dash{stroke:var(--n0ct-border);stroke-width:1.2;stroke-dasharray:5 5;fill:none}
+    .txt{fill:var(--n0ct-text-primary);font:14px var(--sl-font,sans-serif)}
+    .muted{fill:var(--n0ct-text-muted);font:12px var(--sl-font,sans-serif)}
+  </style>
+  <path class="axis" d="M85 300H650M125 335V36"/>
+  <circle cx="125" cy="300" r="3.5" fill="var(--n0ct-text-primary)"/>
+  <path class="vr" d="M125 300H455"/>
+  <path class="vl" d="M455 300V110"/>
+  <path class="vc" d="M455 110V190"/>
+  <path class="vnet" d="M125 300L455 190"/>
+  <path class="dash" d="M455 190H125M455 190V300"/>
+  <path class="axis" d="M205 300A80 80 0 0 0 201 275"/>
+  <text class="txt" x="285" y="324" fill="var(--n0ct-text-primary)">Vᵣ = IR · I</text>
+  <text class="txt" x="473" y="111" fill="var(--n0ct-text-primary)">Vₗ = IXₗ</text>
+  <text class="txt" x="473" y="194" fill="var(--n0ct-text-primary)">V꜀ = IX꜀</text>
+  <text class="txt" x="280" y="226" fill="var(--n0ct-text-primary)">V (supply)</text>
+  <text class="txt" x="188" y="274" fill="var(--n0ct-text-primary)">φ</text>
+  <text class="muted" x="132" y="355" fill="var(--n0ct-text-muted)">Current is the horizontal reference</text>
+  <text class="muted" x="580" y="355" fill="var(--n0ct-text-muted)">Xₗ &gt; X꜀</text>
+</svg>
