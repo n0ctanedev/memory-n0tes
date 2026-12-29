@@ -155,3 +155,15 @@ The 20 JEE Main, 20 NEET and 9 JEE Advanced past-paper records are third-party t
 
 - **NCERT Wallah (Physics Wallah) — Biomolecules One Shot | Chemistry | Class 12th Boards:** public video, published 3 February 2025; used for the chapter-length revision slot: https://www.youtube.com/watch?v=kFxwfHcyY4M.
 - **Next Toppers - 12th Science — Biomolecules Class 12 Rapid Revision:** public video, published 15 February 2025; used as the quick-revision fallback after no suitable public PW rapid-revision candidate was verified in the searched results: https://www.youtube.com/watch?v=udrCo3R9XaE.
+
+
+## Mathematics — Differential Equations (M9) sources
+
+- **CHSE Odisha Class XII Mathematics syllabus, 2023 rationalised** — Differential Equations M9; 12 teaching periods, Unit III: https://chseodisha.nic.in/wp-content/uploads/2024/11/Mathematics-CHSE-2023-F.pdf.
+- **NTA JEE Main 2027 Paper 1 Mathematics syllabus, Unit 9:** https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf.
+- **Elements of Mathematics, Class XII, 2017 edition, Chapter 11 — Differential Equations:** maintainer-specified Part 2 scan, ISBN 978-81-8005-397-9, PDF SHA-256 `96fd99cd963783324c9f02a96f37b1b40c43abfbd82317a38fce5657b448630c`; exercise locators are recorded in the chapter resources ledger.
+- **Government of Odisha Class XII Mathematics Workbook-cum-Question Bank (2022), Chapter 10:** https://stsc.odisha.gov.in/sites/default/files/2022-03/3_Class_XII_Mathematics_CHSE_Workbook.pdf.
+- **NCERT Exemplar Class XII Mathematics, Chapter 9:** published practice source, not an annual Board PYQ: https://www.ncert.nic.in/exemplar-problems.php.
+- **JEE Advanced 2027 syllabus status:** official syllabus page displayed “Coming soon” on 29 December 2026: https://jeeadv.ac.in/syllabus.html. The 2026 brochure is provisional only: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf.
+- **Next Toppers - 12th Science — Differential Equations Quick Revision / One-Shot:** Kuldeep Sir, Hindi instruction; videos are listed on the chapter resources page.
+- **Aback Jobs — JEE Main Differential Equations paper archive:** third-party question locator only; it is independent of NTA/IIT. The 20 selected chapter records remain labelled not independently verified against original NTA booklets: https://abackjobs.com/exams/jee-main/maths/differential-equations.
