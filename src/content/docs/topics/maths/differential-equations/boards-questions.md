@@ -18,7 +18,7 @@ sidebar:
 
 ## 2 Marks
 
-### 1 - Determine the order and degree of $\displaystyle y\sec^2x\,dx+\tan x\,dy=0$
+### 1 - Classify the order and degree
 
 Determine the order and degree of $\displaystyle y\sec^2x\,dx+\tan x\,dy=0$.
 
@@ -28,7 +28,7 @@ Determine the order and degree of $\displaystyle y\sec^2x\,dx+\tan x\,dy=0$.
 
 Divide by $dx$ and rearrange: $dy/dx=-y\sec^2x/\tan x$. The highest derivative is $y'$ (order 1), and it occurs to the first power (degree 1).
 
-### 2 - Find the order and degree of $\displaystyle ay''=[1+(y')^2]^{3/2}$, where $a\ne0$
+### 2 - Classify the order and degree after clearing a radical
 
 Find the order and degree of $\displaystyle ay''=[1+(y')^2]^{3/2}$, where $a\ne0$.
 
@@ -38,7 +38,7 @@ Find the order and degree of $\displaystyle ay''=[1+(y')^2]^{3/2}$, where $a\ne0
 
 Square both sides: $a^2(y'')^2=[1+(y')^2]^3$. The highest derivative is $y''$, so the order is 2; its power is 2, so the degree is 2.
 
-### 3 - Determine the order and degree of $\displaystyle \tan^{-1}\sqrt{y'}=x$
+### 3 - Classify an inverse-trigonometric derivative equation
 
 Determine the order and degree of $\displaystyle \tan^{-1}\sqrt{y'}=x$.
 
@@ -48,7 +48,7 @@ Determine the order and degree of $\displaystyle \tan^{-1}\sqrt{y'}=x$.
 
 Taking tangent gives $\sqrt{y'}=\tan x$, and squaring gives $y'=\tan^2x$. The highest derivative is first order and appears to power 1. Order 1, degree 1.
 
-### 4 - Find the order and degree of $\displaystyle \ln(y'')=y$
+### 4 - Classify a logarithmic derivative equation
 
 Find the order and degree of $\displaystyle \ln(y'')=y$.
 
@@ -58,7 +58,7 @@ Find the order and degree of $\displaystyle \ln(y'')=y$.
 
 Exponentiate: $y''=e^y$. The highest derivative is $y''$ and its power is 1. Order 2, degree 1.
 
-### 5 - Find the order and degree of $\displaystyle y''=\frac{3y+y'}{\sqrt{y''}}$
+### 5 - Find degree after removing a derivative radical
 
 Find the order and degree of $\displaystyle y''=\frac{3y+y'}{\sqrt{y''}}$.
 
@@ -68,7 +68,7 @@ Find the order and degree of $\displaystyle y''=\frac{3y+y'}{\sqrt{y''}}$.
 
 Multiply by $\sqrt{y''}$ and square: $(y'')^3=(3y+y')^2$. The highest derivative is second order and its power is 3. Order 2, degree 3.
 
-### 6 - State the order and degree of $\displaystyle e^{y'}=x^2$
+### 6 - Identify when the degree is undefined
 
 State the order and degree of $\displaystyle e^{y'}=x^2$.
 
@@ -78,7 +78,7 @@ State the order and degree of $\displaystyle e^{y'}=x^2$.
 
 The highest derivative is $y'$, so the order is 1. It occurs inside an exponential, and the equation cannot be made polynomial in derivatives. The degree is not defined.
 
-### 7 - Solve $\displaystyle \frac{dy}{dx}=\frac{e^{2x}+1}{e^x}$
+### 7 - Integrate an exponential expression
 
 Solve $\displaystyle \frac{dy}{dx}=\frac{e^{2x}+1}{e^x}$.
 
@@ -88,7 +88,7 @@ Solve $\displaystyle \frac{dy}{dx}=\frac{e^{2x}+1}{e^x}$.
 
 Simplify the right side: $e^x+e^{-x}$. Integrating, $y=\int(e^x+e^{-x})dx=e^x-e^{-x}+C$.
 
-### 8 - Solve $\displaystyle \frac{dy}{dx}=x\cos x$
+### 8 - Integrate a product using parts
 
 Solve $\displaystyle \frac{dy}{dx}=x\cos x$.
 
@@ -98,7 +98,7 @@ Solve $\displaystyle \frac{dy}{dx}=x\cos x$.
 
 Integrate by parts: $y=\int x\cos x\,dx=x\sin x-\int\sin x\,dx=x\sin x+\cos x+C$.
 
-### 9 - Solve $\displaystyle \frac{dy}{dx}=\frac{1}{x^2-7x+12}$
+### 9 - Integrate a rational function by partial fractions
 
 Solve $\displaystyle \frac{dy}{dx}=\frac{1}{x^2-7x+12}$.
 
@@ -108,7 +108,7 @@ Solve $\displaystyle \frac{dy}{dx}=\frac{1}{x^2-7x+12}$.
 
 Factor and split: $1/[(x-3)(x-4)]=-1/(x-3)+1/(x-4)$. Integrating gives $y=\ln|x-4|-\ln|x-3|+C=\ln\left|\frac{x-4}{x-3}\right|+C$.
 
-### 10 - Solve $\displaystyle \frac{dy}{du}=\frac{u+1}{\sqrt{3u^2+6u+5}}$
+### 10 - Integrate a derivative of a quadratic radical
 
 Solve $\displaystyle \frac{dy}{du}=\frac{u+1}{\sqrt{3u^2+6u+5}}$.
 
@@ -120,7 +120,7 @@ Let $w=3u^2+6u+5$, so $dw=6(u+1)du$. Then $y=\frac16\int w^{-1/2}dw=\frac13\sqrt
 
 ## 3 Marks
 
-### 1 - Solve $\displaystyle (x^2+3x+2)\,dy-dx=0$
+### 1 - Integrate a rational function of x
 
 Solve $\displaystyle (x^2+3x+2)\,dy-dx=0$.
 
@@ -130,7 +130,7 @@ Solve $\displaystyle (x^2+3x+2)\,dy-dx=0$.
 
 Rearrange: $dy/dx=1/[(x+1)(x+2)]$. Partial fractions give $1/(x+1)-1/(x+2)$. Hence $y=\ln|x+1|-\ln|x+2|+C=\ln\left|\frac{x+1}{x+2}\right|+C$.
 
-### 2 - Solve $\displaystyle \frac{dy}{dt}=\frac{\sin^{-1}t\,e^{\sin^{-1}t}}{\sqrt{1-t^2}}$
+### 2 - Integrate an inverse-sine composite
 
 Solve $\displaystyle \frac{dy}{dt}=\frac{\sin^{-1}t\,e^{\sin^{-1}t}}{\sqrt{1-t^2}}$.
 
@@ -140,7 +140,7 @@ Solve $\displaystyle \frac{dy}{dt}=\frac{\sin^{-1}t\,e^{\sin^{-1}t}}{\sqrt{1-t^2
 
 Put $u=\sin^{-1}t$, so $du=dt/\sqrt{1-t^2}$. Then $y=\int ue^u du=e^u(u-1)+C=e^{\sin^{-1}t}(\sin^{-1}t-1)+C$.
 
-### 3 - Solve $\displaystyle \frac{dy}{dx}=y+2$
+### 3 - Solve a separable linear equation
 
 Solve $\displaystyle \frac{dy}{dx}=y+2$.
 
@@ -150,7 +150,7 @@ Solve $\displaystyle \frac{dy}{dx}=y+2$.
 
 Separate: $dy/(y+2)=dx$. Integrate to obtain $\ln|y+2|=x+C$. Therefore $y+2=Ce^x$ after absorbing sign into the arbitrary constant.
 
-### 4 - Solve $\displaystyle \frac{dy}{dt}=\sqrt{1-y^2}$
+### 4 - Solve an equation with a square-root factor
 
 Solve $\displaystyle \frac{dy}{dt}=\sqrt{1-y^2}$.
 
@@ -160,7 +160,7 @@ Solve $\displaystyle \frac{dy}{dt}=\sqrt{1-y^2}$.
 
 Separate: $dy/\sqrt{1-y^2}=dt$. Integration gives $\sin^{-1}y=t+C$, on intervals where the separation is valid. The constant solutions $y=\pm1$ can also be checked directly.
 
-### 5 - Solve $\displaystyle \frac{dy}{dz}=\sec y$
+### 5 - Solve a cosine-form separable equation
 
 Solve $\displaystyle \frac{dy}{dz}=\sec y$.
 
@@ -170,7 +170,7 @@ Solve $\displaystyle \frac{dy}{dz}=\sec y$.
 
 Rearrange: $\cos y\,dy=dz$. Integrating gives $\sin y=z+C$.
 
-### 6 - Solve $\displaystyle \frac{dy}{dx}=e^y$
+### 6 - Solve an exponential separable equation
 
 Solve $\displaystyle \frac{dy}{dx}=e^y$.
 
@@ -180,7 +180,7 @@ Solve $\displaystyle \frac{dy}{dx}=e^y$.
 
 Separate: $e^{-y}dy=dx$. Integrate: $-e^{-y}=x+C$, or $e^{-y}+x=C_1$ after renaming the constant.
 
-### 7 - Solve $\displaystyle \frac{dy}{dx}=(x^2+1)(y^2+1)$
+### 7 - Solve a product of two quadratic factors
 
 Solve $\displaystyle \frac{dy}{dx}=(x^2+1)(y^2+1)$.
 
@@ -190,7 +190,7 @@ Solve $\displaystyle \frac{dy}{dx}=(x^2+1)(y^2+1)$.
 
 Separate: $dy/(1+y^2)=(1+x^2)dx$. Integrate: $\tan^{-1}y=x+x^3/3+C$.
 
-### 8 - Solve $\displaystyle \frac{dy}{dt}=e^{2t+3y}$
+### 8 - Solve an exponential separable equation
 
 Solve $\displaystyle \frac{dy}{dt}=e^{2t+3y}$.
 
@@ -200,7 +200,7 @@ Solve $\displaystyle \frac{dy}{dt}=e^{2t+3y}$.
 
 Separate: $e^{-3y}dy=e^{2t}dt$. Integrating gives $-e^{-3y}/3=e^{2t}/2+C$. Multiplying and absorbing constants yields $2e^{-3y}+3e^{2t}=C_1$.
 
-### 9 - Solve $\displaystyle \frac{dy}{dz}=\frac{\sqrt{1-y^2}}{\sqrt{1-z^2}}$
+### 9 - Integrate two inverse-square-root factors
 
 Solve $\displaystyle \frac{dy}{dz}=\frac{\sqrt{1-y^2}}{\sqrt{1-z^2}}$.
 
@@ -210,7 +210,7 @@ Solve $\displaystyle \frac{dy}{dz}=\frac{\sqrt{1-y^2}}{\sqrt{1-z^2}}$.
 
 Separate: $dy/\sqrt{1-y^2}=dz/\sqrt{1-z^2}$. Integrating both sides gives $\sin^{-1}y=\sin^{-1}z+C$.
 
-### 10 - Solve $\displaystyle \frac{dy}{dx}=\frac{x\ln x}{3y^2+4y}$ for $x>0$
+### 10 - Solve a separable equation with logarithm
 
 Solve $\displaystyle \frac{dy}{dx}=\frac{x\ln x}{3y^2+4y}$ for $x>0$.
 
@@ -222,7 +222,7 @@ Separate: $(3y^2+4y)dy=x\ln x\,dx$. Integrate: $y^3+2y^2=\frac{x^2}{2}\ln x-\fra
 
 ## 5 Marks
 
-### 1 - Solve $\displaystyle y'+y=e^{-x}$
+### 1 - Solve a first-order linear equation
 
 Solve $\displaystyle y'+y=e^{-x}$.
 
@@ -232,7 +232,7 @@ Solve $\displaystyle y'+y=e^{-x}$.
 
 Here $P=1$, so IF $=e^x$. Multiplying gives $(e^xy)'=1$. Integrating: $e^xy=x+C$. Hence $y=e^{-x}(x+C)$.
 
-### 2 - Solve $\displaystyle (x^2-1)y'+2xy=1$
+### 2 - Solve a linear equation with quadratic coefficient
 
 Solve $\displaystyle (x^2-1)y'+2xy=1$.
 
@@ -242,7 +242,7 @@ Solve $\displaystyle (x^2-1)y'+2xy=1$.
 
 Divide by $x^2-1$: $y'+\frac{2x}{x^2-1}y=\frac1{x^2-1}$. IF $=e^{\int 2x/(x^2-1)dx}=x^2-1$ on a suitable interval. Then $[(x^2-1)y]'=1$, so $(x^2-1)y=x+C$ and $y=(x+C)/(x^2-1)$.
 
-### 3 - Solve $\displaystyle (1-x^2)y'+2xy=x\sqrt{1-x^2}$
+### 3 - Solve a linear equation with a square-root coefficient
 
 Solve $\displaystyle (1-x^2)y'+2xy=x\sqrt{1-x^2}$.
 
@@ -252,7 +252,7 @@ Solve $\displaystyle (1-x^2)y'+2xy=x\sqrt{1-x^2}$.
 
 Normalize: $y'+\frac{2x}{1-x^2}y=\frac{x}{\sqrt{1-x^2}}$. IF $=1/(1-x^2)$. Thus $\left(\frac{y}{1-x^2}\right)'=\frac{x}{(1-x^2)^{3/2}}$. Integrate: $y/(1-x^2)=1/\sqrt{1-x^2}+C$, hence $y=\sqrt{1-x^2}+C(1-x^2)$ on $|x|<1$.
 
-### 4 - Solve $\displaystyle (1+x^2)y'+2xy=\cos x$
+### 4 - Solve a linear equation with trigonometric forcing
 
 Solve $\displaystyle (1+x^2)y'+2xy=\cos x$.
 
@@ -262,7 +262,7 @@ Solve $\displaystyle (1+x^2)y'+2xy=\cos x$.
 
 Normalize: $y'+\frac{2x}{1+x^2}y=\frac{\cos x}{1+x^2}$. IF $=1+x^2$. Therefore $[(1+x^2)y]'=\cos x$. Integrate: $(1+x^2)y=\sin x+C$, so $y=(\sin x+C)/(1+x^2)$.
 
-### 5 - Solve $\displaystyle y'+\frac{y}{x}=x^2$, given $y(1)=1$
+### 5 - Apply an initial condition to a linear equation
 
 Solve $\displaystyle y'+\frac{y}{x}=x^2$, given $y(1)=1$.
 
@@ -272,7 +272,7 @@ Solve $\displaystyle y'+\frac{y}{x}=x^2$, given $y(1)=1$.
 
 Here IF $=e^{\int1/x\,dx}=x$ for $x>0$. Then $(xy)'=x^3$. Integrate: $xy=x^4/4+C$. From $y(1)=1$, $C=3/4$. Thus $y=x^3/4+3/(4x)$.
 
-### 6 - Solve $\displaystyle y'+2y\tan x=\sin x$, given $y(\pi/3)=0$
+### 6 - Solve a linear equation with a trigonometric integrating factor
 
 Solve $\displaystyle y'+2y\tan x=\sin x$, given $y(\pi/3)=0$.
 
@@ -282,7 +282,7 @@ Solve $\displaystyle y'+2y\tan x=\sin x$, given $y(\pi/3)=0$.
 
 IF $=e^{\int2\tan x\,dx}=\sec^2x$. Multiplying gives $(y\sec^2x)'=\sin x\sec^2x=(\sec x)'$. Hence $y\sec^2x=\sec x+C$, or $y=\cos x+C\cos^2x$. At $x=\pi/3$, $0=1/2+C/4$, so $C=-2$ and $y=\cos x-2\cos^2x$.
 
-### 7 - Solve $\displaystyle (x+y)\,dy+(x-y)\,dx=0$
+### 7 - Solve a homogeneous equation using y = vx
 
 Solve $\displaystyle (x+y)\,dy+(x-y)\,dx=0$.
 
@@ -292,7 +292,7 @@ Solve $\displaystyle (x+y)\,dy+(x-y)\,dx=0$.
 
 Write $dy/dx=(y-x)/(x+y)$. Put $y=vx$, so $v+xv'= (v-1)/(v+1)$ and $xv'=-(1+v^2)/(1+v)$. Separate: $(1+v)/(1+v^2)dv=-dx/x$. Integrating gives $\frac12\ln(1+v^2)+\tan^{-1}v=-\ln|x|+C$. Substitute $v=y/x$ and simplify: $\frac12\ln(x^2+y^2)+\tan^{-1}(y/x)=C_1$ on a chosen branch.
 
-### 8 - Solve $\displaystyle \frac{dy}{dx}=\frac12\left(\frac yx+\frac{y^2}{x^2}\right)$
+### 8 - Solve a homogeneous equation with a quadratic ratio
 
 Solve $\displaystyle \frac{dy}{dx}=\frac12\left(\frac yx+\frac{y^2}{x^2}\right)$.
 
@@ -302,7 +302,7 @@ Solve $\displaystyle \frac{dy}{dx}=\frac12\left(\frac yx+\frac{y^2}{x^2}\right)$
 
 Put $y=vx$, so $dy/dx=v+xv'$. Then $xv'=\frac12v(v-1)$. Separate: $2/[v(v-1)]dv=dx/x$. Partial fractions give $2[-1/v+1/(v-1)]dv=dx/x$. Integrating and exponentiating gives $[(v-1)/v]^2=Cx$. Substitute $v=y/x$: $[(y-x)/y]^2=Cx$.
 
-### 9 - Solve $\displaystyle (x^2-y^2)\,dx+2xy\,dy=0$
+### 9 - Solve a homogeneous differential form
 
 Solve $\displaystyle (x^2-y^2)\,dx+2xy\,dy=0$.
 
@@ -312,7 +312,7 @@ Solve $\displaystyle (x^2-y^2)\,dx+2xy\,dy=0$.
 
 Write $dy/dx=(y^2-x^2)/(2xy)$. Put $y=vx$: $v+xv'=(v^2-1)/(2v)$, hence $xv'=-(1+v^2)/(2v)$. Separate: $2v/(1+v^2)dv=-dx/x$. Integrate: $\ln(1+v^2)=-\ln|x|+C$. Thus $x(1+v^2)=C_1$, giving $x^2+y^2=C_1x$.
 
-### 10 - Solve $\displaystyle x\frac{dy}{dx}+\sqrt{x^2+y^2}=y$, taking $x>0$
+### 10 - Solve a homogeneous equation with a radical term
 
 Solve $\displaystyle x\frac{dy}{dx}+\sqrt{x^2+y^2}=y$, taking $x>0$.
 
