@@ -62,7 +62,7 @@
 
   <!-- Coil ends are separately wired to the two rings. -->
   <path class="lead" d="M450 383L420 416L390 438"/>
-  <path class="lead" d="M630 338L560 392L470 465L430 496"/>
+  <path class="lead" d="M630 338L560 392L470 465L390 510L356 496"/>
 
   <!-- Ring 1 cylinder and ring 2 cylinder, both fixed to the rotating shaft. -->
   <g transform="translate(389 443) rotate(-38)">
