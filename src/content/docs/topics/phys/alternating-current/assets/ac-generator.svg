@@ -1,107 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="acgen-title acgen-desc">
-  <title id="acgen-title">Simple AC generator in three-dimensional perspective</title>
-  <desc id="acgen-desc">A rectangular armature coil rotates between the north and south pole faces of a magnet. A projecting shaft carries two separate slip rings. Stationary carbon brushes touch the rings and connect through an external load, completing the AC output circuit.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="acgen-title acgen-desc">
+  <title id="acgen-title">Simple AC generator — perspective construction</title>
+  <desc id="acgen-desc">A rectangular armature coil rotates in the air gap between the N and S pole pieces. Its two terminals connect separately to two insulated slip rings mounted on the projecting shaft. Fixed carbon brushes press against the rings and connect to an external load.</desc>
   <defs>
-    <marker id="acg-field-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6Z" fill="var(--n0ct-accent)"/></marker>
-    <marker id="acg-rotation-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6Z" fill="var(--n0ct-secondary)"/></marker>
-    <linearGradient id="acg-metal" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="var(--n0ct-surface)"/><stop offset="1" stop-color="var(--n0ct-highlight)"/></linearGradient>
+    <marker id="acg-field-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="var(--n0ct-accent)"/></marker>
+    <marker id="acg-motion-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="var(--n0ct-secondary)"/></marker>
   </defs>
   <style>
-    .magnet-top{fill:var(--n0ct-highlight);stroke:var(--n0ct-border);stroke-width:2.5}
-    .magnet-face{fill:var(--n0ct-surface);stroke:var(--n0ct-border);stroke-width:2.5}
-    .magnet-side{fill:var(--n0ct-secondary);fill-opacity:.22;stroke:var(--n0ct-border);stroke-width:2.5}
-    .pole-letter{fill:var(--n0ct-text-primary);font:700 26px var(--sl-font,sans-serif)}
-    .field{stroke:var(--n0ct-accent);stroke-width:2.4;fill:none;marker-end:url(#acg-field-arrow)}
-    .coil-back{stroke:var(--n0ct-text-muted);stroke-width:5;stroke-dasharray:8 7;fill:none;opacity:.8}
-    .coil-front{stroke:var(--n0ct-primary);stroke-width:8;stroke-linecap:round;stroke-linejoin:round;fill:none}
-    .turn{stroke:var(--n0ct-accent);stroke-width:3;fill:none;opacity:.85}
-    .shaft{stroke:var(--n0ct-text-muted);stroke-width:18;stroke-linecap:round;fill:none}
-    .shaft-highlight{stroke:var(--n0ct-surface);stroke-width:4;stroke-linecap:round;fill:none}
-    .ring{stroke:var(--n0ct-secondary);stroke-width:8;fill:var(--n0ct-surface)}
-    .ring-edge{stroke:var(--n0ct-accent);stroke-width:3;fill:none}
+    .pole-face{fill:var(--n0ct-surface);stroke:var(--n0ct-border);stroke-width:2.5}
+    .pole-top{fill:var(--n0ct-highlight);stroke:var(--n0ct-border);stroke-width:2.5}
+    .pole-side{fill:var(--n0ct-secondary);fill-opacity:.24;stroke:var(--n0ct-border);stroke-width:2.5}
+    .pole-letter{fill:var(--n0ct-text-primary);font:700 27px var(--sl-font,sans-serif)}
+    .field{fill:none;stroke:var(--n0ct-accent);stroke-width:2.4;marker-end:url(#acg-field-arrow)}
+    .coil{fill:none;stroke:var(--n0ct-primary);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+    .coil-back{fill:none;stroke:var(--n0ct-text-muted);stroke-width:3;stroke-dasharray:7 5}
+    .lead{fill:none;stroke:var(--n0ct-primary);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+    .shaft{fill:none;stroke:var(--n0ct-text-muted);stroke-width:15;stroke-linecap:round}
+    .shaft-highlight{fill:none;stroke:var(--n0ct-surface);stroke-width:3;stroke-linecap:round}
+    .ring-body{fill:var(--n0ct-secondary);fill-opacity:.24;stroke:var(--n0ct-secondary);stroke-width:4}
+    .ring-face{fill:var(--n0ct-surface);stroke:var(--n0ct-accent);stroke-width:3}
     .brush{fill:var(--n0ct-primary);stroke:var(--n0ct-border);stroke-width:2}
-    .wire{stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
-    .load{stroke:var(--n0ct-text-primary);stroke-width:3;fill:none;stroke-linejoin:round}
-    .rotation{stroke:var(--n0ct-secondary);stroke-width:3;stroke-dasharray:7 5;fill:none;marker-end:url(#acg-rotation-arrow)}
+    .wire{fill:none;stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .load{fill:none;stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linejoin:round}
+    .motion{fill:none;stroke:var(--n0ct-secondary);stroke-width:2.7;stroke-dasharray:7 5;marker-end:url(#acg-motion-arrow)}
     .label{fill:var(--n0ct-text-primary);font:17px var(--sl-font,sans-serif)}
     .muted{fill:var(--n0ct-text-muted);font:14px var(--sl-font,sans-serif)}
-    .leader{stroke:var(--n0ct-text-muted);stroke-width:1.6;fill:none}
-    .junction{fill:var(--n0ct-accent)}
+    .leader{fill:none;stroke:var(--n0ct-text-muted);stroke-width:1.5}
+    .node{fill:var(--n0ct-accent)}
   </style>
 
-  <!-- Opposing three-dimensional pole shoes -->
-  <polygon class="magnet-top" points="54,185 112,130 320,130 270,185"/>
-  <polygon class="magnet-side" points="270,185 320,130 320,365 270,420"/>
-  <rect class="magnet-face" x="54" y="185" width="216" height="235" rx="2"/>
-  <text class="pole-letter" x="162" y="315" text-anchor="middle">N</text>
-  <text class="label" x="162" y="450" text-anchor="middle">North pole</text>
+  <!-- Pole shoes shown as front faces with top and side depth planes. -->
+  <polygon class="pole-top" points="42,165 90,116 300,116 255,165"/>
+  <polygon class="pole-side" points="255,165 300,116 300,373 255,420"/>
+  <rect class="pole-face" x="42" y="165" width="213" height="255"/>
+  <text class="pole-letter" x="148" y="305" text-anchor="middle">N</text>
+  <text class="label" x="148" y="454" text-anchor="middle">North pole</text>
 
-  <polygon class="magnet-top" points="690,185 740,130 925,130 875,185"/>
-  <polygon class="magnet-side" points="875,185 925,130 925,365 875,420"/>
-  <rect class="magnet-face" x="690" y="185" width="185" height="235" rx="2"/>
-  <text class="pole-letter" x="782" y="315" text-anchor="middle">S</text>
-  <text class="label" x="782" y="450" text-anchor="middle">South pole</text>
+  <polygon class="pole-top" points="705,165 750,116 920,116 875,165"/>
+  <polygon class="pole-side" points="875,165 920,116 920,373 875,420"/>
+  <rect class="pole-face" x="705" y="165" width="170" height="255"/>
+  <text class="pole-letter" x="790" y="305" text-anchor="middle">S</text>
+  <text class="label" x="790" y="454" text-anchor="middle">South pole</text>
 
-  <!-- Magnetic field across the air gap -->
-  <text class="label" x="480" y="160" text-anchor="middle">Uniform magnetic field B</text>
-  <path class="field" d="M300 220H660M300 275H660M300 330H660"/>
-  <path class="field" d="M300 385H660"/>
+  <!-- Field direction is from N to S through the air gap. -->
+  <text class="label" x="480" y="142" text-anchor="middle">Magnetic field B</text>
+  <path class="field" d="M280 205H690M280 265H690M280 325H690M280 385H690"/>
 
-  <!-- Rotating armature coil, with depth and multiple turns -->
-  <path class="coil-back" d="M392 215L560 175L604 344L433 390Z"/>
-  <path class="turn" d="M405 219L573 179L617 348L446 394Z"/>
-  <path class="turn" d="M379 211L547 171L591 340L420 386Z"/>
-  <path class="coil-front" d="M392 215L433 390L604 344L560 175"/>
-  <path class="coil-front" d="M392 215L560 175"/>
-  <path class="coil-front" d="M433 390L604 344"/>
-  <text class="label" x="495" y="255" text-anchor="middle">Rotating</text>
-  <text class="label" x="495" y="278" text-anchor="middle">armature coil</text>
-  <text class="muted" x="495" y="299" text-anchor="middle">(N turns)</text>
+  <!-- Armature: a rectangular coil drawn with front and rear sides separated in depth. -->
+  <path class="coil-back" d="M405 190L585 148L630 338L450 383Z"/>
+  <path class="coil" d="M405 190L450 383L630 338L585 148Z"/>
+  <path class="coil" d="M405 190L585 148M450 383L630 338"/>
+  <path class="coil-back" d="M390 194L435 387L615 342L570 152"/>
+  <text class="label" x="510" y="244" text-anchor="middle">Rotating</text>
+  <text class="label" x="510" y="267" text-anchor="middle">armature coil</text>
+  <text class="muted" x="510" y="289" text-anchor="middle">(N turns)</text>
+  <path class="motion" d="M365 176C330 152 300 190 312 225"/>
+  <text class="muted" x="305" y="158">Rotation</text>
 
-  <!-- Axle projects towards the viewer/front -->
-  <path class="shaft" d="M518 355L326 505"/>
-  <path class="shaft-highlight" d="M518 350L326 500"/>
-  <path class="rotation" d="M382 180C332 174 300 204 307 242"/>
-  <text class="muted" x="294" y="171">Rotation</text>
-  <text class="label" x="270" y="550">Axle / shaft</text>
-  <path class="leader" d="M354 532L330 510"/>
+  <!-- The shaft carries two electrically separate slip-ring cylinders. -->
+  <path class="shaft" d="M450 383L270 525"/>
+  <path class="shaft-highlight" d="M450 383L270 525"/>
 
-  <!-- Two insulated, electrically separate slip-ring cylinders on the axle -->
-  <g transform="translate(414 435) rotate(-38)">
-    <rect x="-34" y="-17" width="68" height="34" rx="5" class="ring"/>
-    <ellipse cx="-34" cy="0" rx="10" ry="17" class="ring-edge"/>
-    <ellipse cx="34" cy="0" rx="10" ry="17" class="ring-edge"/>
-    <path d="M-10 -16V16M0 -16V16M10 -16V16" class="ring-edge" opacity=".65"/>
+  <!-- Coil ends are separately wired to the two rings. -->
+  <path class="lead" d="M450 383L420 416L390 438"/>
+  <path class="lead" d="M630 338L560 392L470 465L430 496"/>
+
+  <!-- Ring 1 cylinder and ring 2 cylinder, both fixed to the rotating shaft. -->
+  <g transform="translate(389 443) rotate(-38)">
+    <rect class="ring-body" x="-34" y="-18" width="68" height="36" rx="5"/>
+    <ellipse class="ring-face" cx="-34" cy="0" rx="11" ry="18"/>
+    <ellipse class="ring-face" cx="34" cy="0" rx="11" ry="18"/>
+    <path d="M-10 -17V17M0 -17V17M10 -17V17" stroke="var(--n0ct-accent)" stroke-width="2" fill="none"/>
   </g>
-  <g transform="translate(356 480) rotate(-38)">
-    <rect x="-34" y="-17" width="68" height="34" rx="5" class="ring"/>
-    <ellipse cx="-34" cy="0" rx="10" ry="17" class="ring-edge"/>
-    <ellipse cx="34" cy="0" rx="10" ry="17" class="ring-edge"/>
-    <path d="M-10 -16V16M0 -16V16M10 -16V16" class="ring-edge" opacity=".65"/>
+  <g transform="translate(322 496) rotate(-38)">
+    <rect class="ring-body" x="-34" y="-18" width="68" height="36" rx="5"/>
+    <ellipse class="ring-face" cx="-34" cy="0" rx="11" ry="18"/>
+    <ellipse class="ring-face" cx="34" cy="0" rx="11" ry="18"/>
+    <path d="M-10 -17V17M0 -17V17M10 -17V17" stroke="var(--n0ct-accent)" stroke-width="2" fill="none"/>
   </g>
-  <path class="leader" d="M477 430L447 425"/>
-  <text class="label" x="486" y="425">Slip ring 1</text>
-  <path class="leader" d="M424 486L390 480"/>
-  <text class="label" x="434" y="493">Slip ring 2</text>
-  <text class="muted" x="490" y="515">Insulating gap between rings</text>
 
-  <!-- Stationary carbon brushes touch each ring at its outer rim -->
-  <rect class="brush" x="440" y="392" width="38" height="24" rx="3" transform="rotate(-38 459 404)"/>
-  <rect class="brush" x="384" y="449" width="38" height="24" rx="3" transform="rotate(-38 403 461)"/>
-  <path class="leader" d="M487 370L467 397"/>
-  <text class="label" x="494" y="365">Fixed carbon</text>
-  <text class="label" x="494" y="386">brushes</text>
+  <!-- Stationary brushes make sliding contact with the two separate rings. -->
+  <rect class="brush" x="407" y="421" width="30" height="24" rx="3" transform="rotate(-38 422 433)"/>
+  <rect class="brush" x="340" y="474" width="30" height="24" rx="3" transform="rotate(-38 355 486)"/>
+  <path class="leader" d="M458 405L435 425"/>
+  <text class="label" x="466" y="399">Fixed carbon</text>
+  <text class="label" x="466" y="421">brushes</text>
+  <path class="leader" d="M250 465L313 486"/>
+  <text class="label" x="108" y="462">Slip rings</text>
+  <text class="muted" x="108" y="482">(insulated from each other)</text>
+  <path class="leader" d="M260 501L285 512"/>
+  <text class="muted" x="108" y="518">Rotating shaft</text>
 
-  <!-- Brushes lead to an external load, completing the output circuit -->
-  <path class="wire" d="M470 402L620 320L760 320V352"/>
-  <path class="load" d="M760 352L746 365L774 379L746 393L774 407L746 421L774 435L760 448"/>
-  <path class="wire" d="M760 448V510H418L412 468"/>
-  <path class="wire" d="M403 468L403 505L388 518"/>
-  <path class="wire" d="M388 518H620"/>
-  <circle class="junction" cx="470" cy="402" r="4"/>
-  <text class="label" x="800" y="384">R</text>
-  <text class="label" x="800" y="408">Load</text>
-  <text class="muted" x="620" y="545">External AC circuit</text>
-  <path class="leader" d="M715 535L760 510"/>
-  <text class="muted" x="55" y="595">Mechanical rotation → induced emf → alternating output at the brushes</text>
+  <!-- Brush leads form a closed external AC circuit through a load. -->
+  <path class="wire" d="M430 426L565 328L795 328V354"/>
+  <path class="load" d="M795 354L781 366L809 380L781 394L809 408L781 422L795 434"/>
+  <path class="wire" d="M795 434V520H375L362 495"/>
+  <circle class="node" cx="430" cy="426" r="4"/>
+  <text class="label" x="825" y="387">R</text>
+  <text class="label" x="825" y="410">External load</text>
+  <text class="muted" x="610" y="548">AC output circuit</text>
+  <path class="leader" d="M710 535L795 520"/>
+
+  <text class="muted" x="42" y="583">The coil and slip rings rotate together; the carbon brushes remain stationary.</text>
 </svg>
