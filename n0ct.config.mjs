@@ -116,6 +116,7 @@ const physics = [
   ["moving-charges-and-magnetism","Moving Charges and Magnetism"],
   ["magnetism-and-matter","Magnetism and Matter"],
   ["electromagnetic-induction","Electromagnetic Induction"],
+  ["alternating-current","Alternating Current"],
   ["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],
   ["atoms-and-nuclei","Atoms and Nuclei"],
   ["semiconductor-electronics","Semiconductor Electronics"]

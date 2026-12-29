@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="transformer-title transformer-desc">
+  <title id="transformer-title">Transformer construction</title>
+  <desc id="transformer-desc">Primary and secondary windings are magnetically coupled through a shared laminated soft-iron core. The primary is connected to an AC supply and the secondary to a load.</desc>
+  <defs>
+    <marker id="transformer-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.3"/></marker>
+  </defs>
+  <style>
+    .core{stroke:var(--n0ct-text-muted);stroke-width:10;fill:none;stroke-linejoin:round}
+    .primary{stroke:var(--n0ct-accent);stroke-width:3.7;fill:none}
+    .secondary{stroke:var(--n0ct-secondary);stroke-width:3.7;fill:none}
+    .wire{stroke:var(--n0ct-text-primary);stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .flux{stroke:var(--n0ct-text-muted);stroke-width:1.6;stroke-dasharray:5 5;fill:none;marker-end:url(#transformer-arrow)}
+    .txt{fill:var(--n0ct-text-primary);font:15px var(--sl-font,sans-serif)}
+    .muted{fill:var(--n0ct-text-muted);font:12px var(--sl-font,sans-serif)}
+  </style>
+  <path class="core" d="M270 52H490V274H270Z"/>
+  <path class="core" d="M300 82H460V244H300Z"/>
+  <path class="primary" d="M218 95c-30 0-30 25 0 25s30 25 0 25s-30 25 0 25s30 25 0 25s-30 25 0 25s30 25 0 25"/>
+  <path class="secondary" d="M542 95c30 0 30 25 0 25s-30 25 0 25s30 25 0 25s30 25 0 25s30 25 0 25s30 25 0 25"/>
+  <path class="wire" d="M218 95H116V130M218 245H116V210"/>
+  <circle class="wire" cx="116" cy="170" r="28"/>
+  <path class="wire" d="M98 170c6-14 12-14 18 0s12 14 18 0"/>
+  <path class="wire" d="M542 95H644V130M542 245H644V210"/>
+  <path class="wire" d="M644 130V145l-11 9 22 11-22 11 11 9v15"/>
+  <path class="flux" d="M318 108H442M318 148H442M318 188H442M318 228H442"/>
+  <text class="txt" x="116" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)">AC input</text>
+  <text class="txt" x="644" y="48" text-anchor="middle" fill="var(--n0ct-text-primary)">load</text>
+  <text class="txt" x="218" y="75" text-anchor="middle" fill="var(--n0ct-text-primary)">primary</text>
+  <text class="txt" x="542" y="75" text-anchor="middle" fill="var(--n0ct-text-primary)">secondary</text>
+  <text class="muted" x="380" y="154" text-anchor="middle" fill="var(--n0ct-text-muted)">changing</text>
+  <text class="muted" x="380" y="174" text-anchor="middle" fill="var(--n0ct-text-muted)">magnetic flux</text>
+  <text class="muted" x="380" y="302" text-anchor="middle" fill="var(--n0ct-text-muted)">laminated soft-magnetic core</text>
+</svg>

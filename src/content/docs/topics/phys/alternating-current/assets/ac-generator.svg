@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="acgen-title acgen-desc">
+  <title id="acgen-title">Simple AC generator</title>
+  <desc id="acgen-desc">A rectangular rotating coil is placed between north and south magnetic poles. Its two ends connect to separate slip rings contacted by stationary carbon brushes, which connect to an external AC load.</desc>
+  <defs>
+    <marker id="acgen-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.3"/></marker>
+  </defs>
+  <style>
+    .pole{stroke:var(--n0ct-border);stroke-width:2.4;fill:var(--n0ct-highlight)}
+    .coil{stroke:var(--n0ct-accent);stroke-width:4;fill:none;stroke-linejoin:round}
+    .wire{stroke:var(--n0ct-text-primary);stroke-width:2.3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .field{stroke:var(--n0ct-text-muted);stroke-width:1.7;fill:none;stroke-dasharray:6 5;marker-end:url(#acgen-arrow)}
+    .ring{stroke:var(--n0ct-secondary);stroke-width:4;fill:none}
+    .brush{stroke:var(--n0ct-primary);stroke-width:7;stroke-linecap:round}
+    .txt{fill:var(--n0ct-text-primary);font:15px var(--sl-font,sans-serif)}
+    .muted{fill:var(--n0ct-text-muted);font:12px var(--sl-font,sans-serif)}
+  </style>
+  <rect class="pole" x="48" y="85" width="112" height="184" rx="12"/>
+  <rect class="pole" x="600" y="85" width="112" height="184" rx="12"/>
+  <text class="txt" x="104" y="180" text-anchor="middle" fill="var(--n0ct-text-primary)">N</text>
+  <text class="txt" x="656" y="180" text-anchor="middle" fill="var(--n0ct-text-primary)">S</text>
+  <path class="field" d="M174 125H580M174 175H580M174 225H580"/>
+  <text class="muted" x="375" y="105" text-anchor="middle" fill="var(--n0ct-text-muted)">magnetic field B</text>
+  <path class="coil" d="M290 125H470V230H290Z"/>
+  <path class="wire" d="M290 125V72H337M470 230V284H423"/>
+  <text class="txt" x="380" y="169" text-anchor="middle" fill="var(--n0ct-text-primary)">rotating</text>
+  <text class="txt" x="380" y="190" text-anchor="middle" fill="var(--n0ct-text-primary)">coil (N turns)</text>
+  <path class="wire" d="M337 72V248M423 248V284"/>
+  <circle class="ring" cx="355" cy="276" r="22"/>
+  <circle class="ring" cx="405" cy="276" r="22"/>
+  <path class="brush" d="M333 300V323M427 300V323"/>
+  <text class="muted" x="380" y="253" text-anchor="middle" fill="var(--n0ct-text-muted)">slip rings</text>
+  <text class="muted" x="308" y="327" text-anchor="end" fill="var(--n0ct-text-muted)">brush</text>
+  <text class="muted" x="452" y="327" fill="var(--n0ct-text-muted)">brush</text>
+  <path class="wire" d="M333 323H230V343M427 323H530V343"/>
+  <text class="txt" x="380" y="354" text-anchor="middle" fill="var(--n0ct-text-primary)">external AC circuit</text>
+</svg>

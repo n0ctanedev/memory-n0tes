@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-labelledby="ac-wave-title ac-wave-desc">
+  <title id="ac-wave-title">Sinusoidal alternating voltage</title>
+  <desc id="ac-wave-desc">One complete sine-wave cycle with its positive peak at one quarter period, negative peak at three quarters of a period and zero crossings at the start, half period and full period.</desc>
+  <style>
+    .axis{stroke:var(--n0ct-text-muted);stroke-width:1.5;fill:none}
+    .wave{stroke:var(--n0ct-accent);stroke-width:3.2;fill:none;stroke-linecap:round}
+    .guide{stroke:var(--n0ct-border);stroke-width:1.1;stroke-dasharray:5 5}
+    .label{fill:var(--n0ct-text-primary);font:14px var(--sl-font,sans-serif)}
+    .muted{fill:var(--n0ct-text-muted);font:12px var(--sl-font,sans-serif)}
+  </style>
+  <path class="axis" d="M62 128H710M90 224V25"/>
+  <path class="guide" d="M90 58H670M90 198H670"/>
+  <path class="guide" d="M235 48V210M380 48V210M525 48V210"/>
+  <path class="wave" d="M90 128 C130 128 195 58 235 58 C275 58 340 128 380 128 C420 128 485 198 525 198 C565 198 630 128 670 128"/>
+  <text class="label" x="35" y="44" fill="var(--n0ct-text-primary)">v</text>
+  <text class="label" x="694" y="151" fill="var(--n0ct-text-primary)">t</text>
+  <text class="muted" x="98" y="48" fill="var(--n0ct-text-muted)">+Vₘ</text>
+  <text class="muted" x="98" y="215" fill="var(--n0ct-text-muted)">−Vₘ</text>
+  <text class="muted" x="90" y="246" text-anchor="middle" fill="var(--n0ct-text-muted)">0</text>
+  <text class="muted" x="235" y="246" text-anchor="middle" fill="var(--n0ct-text-muted)">T/4</text>
+  <text class="muted" x="380" y="246" text-anchor="middle" fill="var(--n0ct-text-muted)">T/2</text>
+  <text class="muted" x="525" y="246" text-anchor="middle" fill="var(--n0ct-text-muted)">3T/4</text>
+  <text class="muted" x="670" y="246" text-anchor="middle" fill="var(--n0ct-text-muted)">T</text>
+  <text class="muted" x="235" y="43" text-anchor="middle" fill="var(--n0ct-text-muted)">positive peak</text>
+  <text class="muted" x="525" y="220" text-anchor="middle" fill="var(--n0ct-text-muted)">negative peak</text>
+</svg>

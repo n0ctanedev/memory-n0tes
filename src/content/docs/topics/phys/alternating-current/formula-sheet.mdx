@@ -1,0 +1,227 @@
+---
+title: "Alternating Current — Formula Sheet"
+description: "Peak and RMS values, reactance, impedance, resonance, AC power, generator emf and transformer ratios with conditions."
+topic: phys
+sidebar:
+  label: "Formula Sheet"
+  order: 3
+tags:
+  - Physics
+  - Alternating Current
+  - RMS Value
+  - Peak Value
+  - Angular Frequency
+  - Reactance
+  - Inductive Reactance
+  - Capacitive Reactance
+  - Impedance
+  - Series LCR Circuit
+  - Resonance
+  - Power Factor
+  - Wattless Current
+  - AC Power
+  - AC Generator
+  - Transformer
+  - Turns Ratio
+  - JEE Main
+  - JEE Advanced
+  - NEET
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Alternating Current — Formula Sheet
+
+Use RMS values for quoted AC meter and mains values unless the question explicitly gives peak values. All formulae below use SI units unless marked otherwise.
+
+## Sinusoidal AC
+
+For $v=V_m\sin(\omega t+\phi_v)$ and $i=I_m\sin(\omega t+\phi_i)$:
+
+- $V_m$, $I_m$: peak values.
+- $f$: frequency (Hz); $T$: period (s); $\omega$: angular frequency (rad s$^{-1}$).
+
+{/* formula-result */}
+$
+\boxed{T=\frac1f,\qquad \omega=2\pi f=\frac{2\pi}{T}}
+$
+
+## Peak and RMS
+
+For a pure sinusoid over one complete cycle:
+
+{/* formula-result */}
+$
+\boxed{V=\frac{V_m}{\sqrt2},\qquad I=\frac{I_m}{\sqrt2}}
+$
+
+Reverse conversion:
+
+{/* formula-result */}
+$
+\boxed{V_m=\sqrt2\,V,\qquad I_m=\sqrt2\,I}
+$
+
+Mean value over a full sine-wave cycle is zero; the mean over one positive half-cycle is $2V_m/\pi$ (or $2I_m/\pi$).
+
+## Pure resistor, inductor and capacitor
+
+### Resistor
+
+For a pure resistor:
+
+{/* formula-result */}
+$
+\boxed{Z=R,\qquad I=\frac VR,\qquad \phi=0}
+$
+
+Current and voltage are in phase.
+
+### Inductor
+
+For an ideal inductor:
+
+{/* formula-result */}
+$
+\boxed{X_L=\omega L=2\pi fL}
+$
+
+{/* formula-result */}
+$
+\boxed{I=\frac{V}{X_L},\qquad \text{current lags voltage by }90^\circ}
+$
+
+### Capacitor
+
+For an ideal capacitor:
+
+{/* formula-result */}
+$
+\boxed{X_C=\frac1{\omega C}=\frac1{2\pi fC}}
+$
+
+{/* formula-result */}
+$
+\boxed{I=\frac{V}{X_C},\qquad \text{current leads voltage by }90^\circ}
+$
+
+## Series LCR circuit
+
+For series $R$, $L$, $C$ carrying the same RMS current:
+
+- $X_L=\omega L$
+- $X_C=1/(\omega C)$
+- The net reactance is $X_L-X_C$.
+
+{/* formula-result */}
+$
+\boxed{Z=\sqrt{R^2+(X_L-X_C)^2}}
+$
+
+{/* formula-result */}
+$
+\boxed{I=\frac VZ}
+$
+
+{/* formula-result */}
+$
+\boxed{\tan\phi=\frac{X_L-X_C}{R},\qquad \cos\phi=\frac RZ}
+$
+
+Sign condition: $\phi>0$ is net inductive (voltage leads); $\phi<0$ is net capacitive (current leads). At resonance $\phi=0$.
+
+## Resonance
+
+Condition:
+
+$
+X_L=X_C
+$
+
+{/* formula-result */}
+$
+\boxed{\omega_0=\frac1{\sqrt{LC}},\qquad f_0=\frac1{2\pi\sqrt{LC}}}
+$
+
+At resonance in a series LCR circuit:
+
+{/* formula-result */}
+$
+\boxed{Z=R,\qquad I_{\max}=\frac VR,\qquad \cos\phi=1}
+$
+
+The inductor and capacitor voltage phasors are equal in magnitude and opposite in direction; neither must be zero.
+
+## AC power
+
+For RMS voltage and RMS current, with $\phi$ the voltage lead over current:
+
+{/* formula-result */}
+$
+\boxed{P=VI\cos\phi}
+$
+
+For a series LCR circuit:
+
+{/* formula-result */}
+$
+\boxed{P=I^2R=\frac{V^2R}{Z^2}}
+$
+
+Pure ideal inductor or capacitor: $\cos\phi=0$, so average power is zero (wattless current).
+
+## AC generator
+
+For an $N$-turn coil of area $A$ rotating at constant angular speed $\omega$ in a uniform field $B$:
+
+$
+\Phi_B=BA\cos\omega t\quad\text{(per turn)},\qquad N\Phi_B=NBA\cos\omega t
+$
+
+{/* formula-result */}
+$
+\boxed{\mathcal E=\mathcal E_m\sin\omega t,\qquad \mathcal E_m=NBA\omega}
+$
+
+The output is alternating because the coil's polarity reverses every half-turn.
+
+## Ideal transformer
+
+Primary and secondary turn counts: $N_p$, $N_s$. RMS voltages and currents: $V_p$, $V_s$, $I_p$, $I_s$.
+
+{/* formula-result */}
+$
+\boxed{\frac{V_s}{V_p}=\frac{N_s}{N_p}}
+$
+
+{/* formula-result */}
+$
+\boxed{\frac{I_s}{I_p}=\frac{N_p}{N_s}}
+$
+
+{/* formula-result */}
+$
+\boxed{V_pI_p=V_sI_s\quad\text{(ideal transformer)}}
+$
+
+Step-up: $N_s>N_p$. Step-down: $N_s<N_p$. Frequency is unchanged. A transformer requires changing magnetic flux and cannot sustain secondary emf from steady DC.
+
+## Units and quick checks
+
+| Quantity | SI unit |
+|---|---|
+| Voltage, emf | V |
+| Current | A |
+| Frequency | Hz |
+| Angular frequency | rad s$^{-1}$ |
+| Resistance, reactance, impedance | $\Omega$ |
+| Inductance | H |
+| Capacitance | F |
+| Power | W |
+
+- Reactances and resistance are impedances in ohms; do not add their magnitudes arithmetically in series LCR.
+- Peak values and RMS values differ by $\sqrt2$ only for sinusoidal waveforms.
+- In a transformer, voltage ratio follows turns ratio, while current ratio is inverse.
+- A transformer does not change frequency.
+
+**Detailed reference:** [Alternating Current notes](./) · [Derivations](./derivations/)
