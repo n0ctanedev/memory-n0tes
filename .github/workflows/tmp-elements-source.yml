@@ -1,0 +1,74 @@
+name: Temporary Elements textbook source inspection
+
+on:
+  push:
+    branches:
+      - chapter/maths-differential-equations
+    paths:
+      - .github/workflows/tmp-elements-source.yml
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-elements-part-2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install PDF inspection tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+      - name: Download and inspect the maintainer-specified textbook
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/elements
+          URL='https://raw.githubusercontent.com/Itzzakb/Books-pdf/main/+2%202nd%20yr%20science/2nd%20Year_Math%20Part-2_Sc2_Math2.pdf'
+          curl --fail --location --retry 4 --retry-all-errors "$URL" --output /tmp/elements/elements-part-2.pdf
+          file /tmp/elements/elements-part-2.pdf | tee /tmp/elements/file.txt
+          pdfinfo /tmp/elements/elements-part-2.pdf | tee /tmp/elements/pdfinfo.txt
+          sha256sum /tmp/elements/elements-part-2.pdf | tee /tmp/elements/sha256.txt
+          pdftotext -layout -enc UTF-8 /tmp/elements/elements-part-2.pdf /tmp/elements/layout.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          text = Path('/tmp/elements/layout.txt').read_text(errors='replace')
+          pages = text.split('\f')
+          out = []
+          for i, page in enumerate(pages, 1):
+              low = page.lower()
+              if any(term in low for term in ('differential equations', 'differential equation', 'exercise 9', 'exercise 10', 'exercise 11')):
+                  compact = ' '.join(page.split())
+                  out.append(f'PDF PAGE {i}: {compact[:1800]}')
+          Path('/tmp/elements/page-map.txt').write_text('\n\n'.join(out))
+          print('TEXT PAGES:', len(pages))
+          print('\n'.join(out) if out else 'NO MATCHING TEXT PAGES; likely scanned or heading not text-indexed.')
+          PY
+          # Render cover/title, contents-like opening pages and text-identified chapter/exercise pages.
+          mkdir -p /tmp/elements/rendered
+          for p in 1 2 3 4 5 6 7 8 9 10; do
+            pdftoppm -f "$p" -l "$p" -png -r 95 -singlefile /tmp/elements/elements-part-2.pdf "/tmp/elements/rendered/page-$p" >/dev/null 2>&1 || true
+          done
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, subprocess
+          info = Path('/tmp/elements/pdfinfo.txt').read_text()
+          m = re.search(r'^Pages:\s+(\d+)', info, re.M)
+          total = int(m.group(1)) if m else 0
+          text = Path('/tmp/elements/layout.txt').read_text(errors='replace').split('\f')
+          targets = set()
+          for i, page in enumerate(text, 1):
+              low = page.lower()
+              if any(term in low for term in ('differential equations', 'differential equation', 'exercise 9', 'exercise 10', 'exercise 11')):
+                  targets.update(range(max(1, i-1), min(total, i+1)+1))
+          # Keep a compact, explicit high-resolution page set for visual verification.
+          for p in sorted(targets):
+              subprocess.run(['pdftoppm','-f',str(p),'-l',str(p),'-png','-r','150','-singlefile','/tmp/elements/elements-part-2.pdf',f'/tmp/elements/rendered/page-{p}'],check=False,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+          print('RENDERED TARGET PDF PAGES:', sorted(targets))
+          PY
+      - name: Upload source PDF and inspection material
+        uses: actions/upload-artifact@v4
+        with:
+          name: elements-math-part-2-inspection
+          path: /tmp/elements/
+          if-no-files-found: error
+          retention-days: 2
