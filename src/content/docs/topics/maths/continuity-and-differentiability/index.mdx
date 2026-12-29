@@ -1,6 +1,6 @@
 ---
 title: "Continuity and Differentiability"
-description: "Class XII Mathematics notes on continuity, differentiability and the derivative methods prescribed by Odisha CHSE, with a separate JEE Main extension."
+description: "Class XII Mathematics notes on continuity and differentiability, with separate JEE Main and JEE Advanced 2026 extensions."
 sidebar:
   label: "Overview"
   order: 1
@@ -11,8 +11,7 @@ tags:
   - "Algebra of continuous functions"
   - "Differentiability"
   - "Derivative from first principles"
-  - "Left derivative"
-  - "Right derivative"
+  - "Function graphs"
   - "Chain rule"
   - "Product rule"
   - "Quotient rule"
@@ -22,8 +21,10 @@ tags:
   - "Parametric differentiation"
   - "Second-order derivatives"
   - "Limits"
-  - "Real-valued functions"
-  - "Function graphs"
+  - "L'Hospital rule"
+  - "Rolle's theorem"
+  - "Lagrange mean value theorem"
+  - "JEE Advanced calculus"
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
@@ -693,3 +694,36 @@ Starting from $y=f(x)$:
 When using a transformation, change the graph but keep track of the domain: a horizontal or vertical shift does not automatically make an undefined point valid.
 
 [Return to the CHSE notes](#chse-scope-and-learning-route)
+
+## JEE Advanced 2026 extension — limit and mean-value theorems
+
+<Callout tone="warning" title="Not CHSE / JEE Main 2027 core">
+  The following topics appear in the latest published JEE Advanced 2026 syllabus. They are not part of the CHSE Board core or the JEE Main 2027 chapter scope. The JEE Advanced 2027 syllabus was still marked “Coming soon” on 29 December 2026; recheck when it is published.
+</Callout>
+
+### L’Hospital’s rule
+
+For a limit of the indeterminate form $0/0$ or $\infty/\infty$, the numerator and denominator must be differentiable in a deleted neighbourhood of the point and $g'(x)\ne0$ there. If the derivative quotient has a limit (finite or infinite), the original quotient has the same limit:
+
+{/* reference-formula */}
+$\boxed{\lim_{x\to a}\frac{f(x)}{g(x)}=\lim_{x\to a}\frac{f'(x)}{g'(x)}}$
+
+Do not apply the rule to other indeterminate forms without first transforming them into $0/0$ or $\infty/\infty$.
+
+### Rolle’s theorem
+
+If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$ and $f(a)=f(b)$, then at least one $c\in(a,b)$ satisfies:
+
+{/* reference-formula */}
+$\boxed{f'(c)=0}$
+
+Geometrically, the tangent is horizontal at at least one interior point.
+
+### Lagrange’s mean value theorem
+
+If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then at least one $c\in(a,b)$ satisfies:
+
+{/* reference-formula */}
+$\boxed{f'(c)=\frac{f(b)-f(a)}{b-a}}$
+
+The tangent at $x=c$ is parallel to the secant through $(a,f(a))$ and $(b,f(b))$. Rolle’s theorem is the special case $f(a)=f(b)$.
