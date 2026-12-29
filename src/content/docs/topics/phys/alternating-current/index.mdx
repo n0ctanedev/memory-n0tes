@@ -75,3 +75,563 @@ import transformer from './assets/transformer.svg?raw';
 <Callout tone="note" title="CHSE syllabus checkpoint">
   **CHSE Odisha · Class XII Physics · P7: Alternating Current.** The prescribed core includes alternating current, peak and RMS values, reactance and impedance, series LCR circuit (phasors only), resonance, AC power, power factor, wattless current, AC generator and transformer. This chapter's normal sequence is restricted to that scope. The official CHSE allocation of 17 marks is shared by the whole Units III–IV group; it is not an individual Alternating Current mark prediction.
 </Callout>
+
+## 1. Alternating voltage and current
+
+An **alternating current (AC)** is a current whose magnitude changes with time and whose direction reverses periodically. An AC voltage similarly reverses its polarity.
+
+A sinusoidal source is written as
+
+$
+v(t)=V_m\sin(\omega t+\phi_v)
+$
+
+$
+i(t)=I_m\sin(\omega t+\phi_i)
+$
+
+- $V_m$, $I_m$: peak (maximum) voltage and current.
+- $f$: frequency in hertz (Hz), the number of complete cycles per second.
+- $T$: period, the time for one complete cycle.
+- $\omega$: angular frequency in rad s$^{-1}$.
+- $\phi_v$, $\phi_i$: initial phases; their difference determines the relative phase.
+
+Reference relations:
+
+{/* reference-formula */}
+$
+\boxed{T=\frac1f,\qquad \omega=2\pi f=\frac{2\pi}{T}}
+$
+
+The phase difference is $\phi=\phi_v-\phi_i$ when the voltage phase is measured relative to the current. Keep this convention fixed: $\phi>0$ means **voltage leads current**; $\phi<0$ means voltage lags current.
+
+<ThemeSvg svg={acWave} />
+
+One cycle takes $T$. The waveform returns to the same value and direction after a period; its positive and negative half-cycles have opposite signs.
+
+### Peak and instantaneous values
+
+The instantaneous value is the value at a particular instant, such as $v=V_m\sin\omega t$. It is not generally equal to the peak value. At $\omega t=\pi/2$, $v=+V_m$; at $3\pi/2$, $v=-V_m$; at $0,\pi,2\pi$, the instantaneous value is zero.
+
+The waveform's frequency determines how rapidly it repeats, not its amplitude. Doubling $f$ doubles $\omega$ but does not by itself double $V_m$ or $I_m$.
+
+## 2. Peak, mean and RMS values
+
+### Mean value over a complete cycle
+
+For a pure sine wave, the positive half-cycle area is equal in magnitude to the negative half-cycle area. Therefore the algebraic mean over one complete cycle is zero:
+
+$
+I_{mean}=\frac1T\int_0^T I_m\sin\omega t\,dt=0
+$
+
+The same is true for voltage. This is why an ordinary average-reading meter cannot be used as the RMS-reading AC voltmeter without suitable conversion/calibration.
+
+Over one positive half-cycle only, the mean current is
+
+$
+I_{half}=\frac{1}{\pi}\int_0^\pi I_m\sin\theta\,d\theta=\frac{2I_m}{\pi}
+$
+
+This half-cycle mean is not the RMS value.
+
+### RMS value
+
+The **root-mean-square (RMS) value** of an alternating current is the square root of the mean of the square of its instantaneous value over one complete cycle. It equals the steady DC current that would produce the same average heating effect in a resistor.
+
+$
+I_{rms}=\sqrt{\frac1T\int_0^T i^2(t)\,dt}
+$
+
+For $i=I_m\sin\omega t$, the mean of $\sin^2\omega t$ over a cycle is $1/2$. Hence
+
+$
+I_{rms}=\sqrt{I_m^2\left(\frac12\right)}
+$
+
+{/* reference-formula */}
+$
+\boxed{I_{rms}=\frac{I_m}{\sqrt2}=0.707\,I_m}
+$
+
+Similarly,
+
+{/* reference-formula */}
+$
+\boxed{V_{rms}=\frac{V_m}{\sqrt2}=0.707\,V_m}
+$
+
+Equivalently, $I_m=\sqrt2\,I_{rms}$ and $V_m=\sqrt2\,V_{rms}$.
+
+<Callout tone="tip" title="What an AC voltmeter reads">
+  An AC voltmeter calibrated for a sinusoidal supply reads the RMS value. A displayed 220 V is therefore 220 V RMS, not 220 V peak. Its peak value is $220\sqrt2\approx311$ V.
+</Callout>
+
+For a periodic non-sinusoidal current, the RMS definition remains valid but the factor $1/\sqrt2$ is not generally valid. Square the actual waveform, average over the complete period, then take the square root.
+
+## 3. Pure resistive circuit
+
+For a resistor $R$ connected to $v=V_m\sin\omega t$, Ohm's law gives
+
+$
+i=\frac vR=\frac{V_m}{R}\sin\omega t
+$
+
+Therefore $I_m=V_m/R$ and the current and voltage are **in phase** ($\phi=0$).
+
+- The current is zero whenever the voltage is zero.
+- Both reach positive and negative maxima at the same instants.
+- The impedance of a pure resistor is $Z=R$.
+- The average power is non-zero because current and voltage have the same sign at every instant except their zero crossings.
+
+$
+P_{avg}=V_{rms}I_{rms}=I_{rms}^2R
+$
+
+The voltage and current are in phase; there is no energy-storage phase lag.
+
+## 4. Pure inductive circuit
+
+An ideal inductor of inductance $L$ opposes a change in current. Its instantaneous voltage-current relation is
+
+$
+v=L\frac{di}{dt}
+$
+
+If $v=V_m\sin\omega t$, integration gives
+
+$
+i=-\frac{V_m}{\omega L}\cos\omega t =\frac{V_m}{\omega L}\sin\left(\omega t-\frac\pi2\right)
+$
+
+Thus **current lags voltage by $90^\circ$** (equivalently, voltage leads current by $90^\circ$).
+
+The inductive reactance is
+
+{/* reference-formula */}
+$
+\boxed{X_L=\omega L=2\pi fL}
+$
+
+It is measured in ohms and increases linearly with frequency and inductance.
+
+$
+I_m=\frac{V_m}{X_L},\qquad I_{rms}=\frac{V_{rms}}{X_L}
+$
+
+A pure ideal inductor stores magnetic energy during part of a cycle and returns it to the source during another part. Its average power over a complete cycle is zero; it does not consume net energy in the ideal model.
+
+## 5. Pure capacitive circuit
+
+For a capacitor $C$, charge and current are related by $q=Cv$ and $i=dq/dt$. Therefore
+
+$
+i=C\frac{dv}{dt}
+$
+
+With $v=V_m\sin\omega t$,
+
+$
+i=\omega CV_m\cos\omega t =I_m\sin\left(\omega t+\frac\pi2\right)
+$
+
+Thus **current leads voltage by $90^\circ$** (equivalently, voltage lags current by $90^\circ$).
+
+The capacitive reactance is
+
+{/* reference-formula */}
+$
+\boxed{X_C=\frac1{\omega C}=\frac1{2\pi fC}}
+$
+
+It is measured in ohms and decreases as frequency or capacitance increases.
+
+$
+I_m=\frac{V_m}{X_C},\qquad I_{rms}=\frac{V_{rms}}{X_C}
+$
+
+An ideal capacitor stores energy in its electric field and returns it to the source. Its average power over a complete cycle is zero.
+
+### Phase relationships at a glance
+
+| Element | Reactance / opposition | Phase relation |
+|---|---|---|
+| Pure resistor $R$ | $Z=R$ | $V$ and $I$ in phase |
+| Pure inductor $L$ | $X_L=\omega L$ | $I$ lags $V$ by $90^\circ$ |
+| Pure capacitor $C$ | $X_C=1/(\omega C)$ | $I$ leads $V$ by $90^\circ$ |
+
+## 6. Series LCR circuit
+
+A series LCR circuit contains a resistor $R$, inductor $L$ and capacitor $C$ in the same current path. The same instantaneous current and RMS current pass through all three components, while their voltage drops have different phases.
+
+<ThemeSvg svg={seriesLcr} />
+
+The supply voltage is the phasor sum of the component voltages, not their arithmetic sum. Take current $I$ as the horizontal reference:
+
+- $V_R=IR$ is in phase with current.
+- $V_L=IX_L$ leads current by $90^\circ$.
+- $V_C=IX_C$ lags current by $90^\circ$.
+
+The net reactive voltage is $I(X_L-X_C)$. The right-triangle phasor diagram gives
+
+<ThemeSvg svg={acPhasor} />
+
+$
+V^2=V_R^2+(V_L-V_C)^2
+$
+
+Divide by $I^2$ and use $V=IZ$:
+
+{/* reference-formula */}
+$
+\boxed{Z=\sqrt{R^2+(X_L-X_C)^2}}
+$
+
+where $Z$ is the impedance in ohms. The RMS current is
+
+{/* reference-formula */}
+$
+\boxed{I=\frac VZ=\frac{V}{\sqrt{R^2+(\omega L-1/\omega C)^2}}}
+$
+
+The phase relation is
+
+{/* reference-formula */}
+$
+\boxed{\tan\phi=\frac{X_L-X_C}{R}}
+$
+
+- If $X_L>X_C$, the circuit is net inductive: voltage leads current; current lags.
+- If $X_C>X_L$, the circuit is net capacitive: current leads voltage.
+- If $X_L=X_C$, the circuit is at resonance: voltage and current are in phase.
+
+For a series circuit, the power factor is $R/Z=|\cos\phi|$; the sign of the phase identifies whether the net circuit is inductive or capacitive. Do not assign a negative value to the ordinary magnitude of power factor.
+
+## 7. Resonance in a series LCR circuit
+
+**Series resonance** occurs when the inductive and capacitive reactances are equal:
+
+$
+X_L=X_C
+$
+
+$
+\omega_0L=\frac1{\omega_0C}
+$
+
+So,
+
+{/* reference-formula */}
+$
+\boxed{\omega_0=\frac1{\sqrt{LC}},\qquad f_0=\frac1{2\pi\sqrt{LC}}}
+$
+
+At resonance:
+
+- Net reactance is zero: $X_L-X_C=0$.
+- Impedance is minimum: $Z=R$.
+- Current is maximum: $I=V/R$.
+- Current and supply voltage are in phase: $\phi=0$.
+- Power factor is unity.
+- The inductor and capacitor voltage phasors are equal and opposite; their algebraic phasor sum is zero.
+
+**Important:** resonance does not mean that $V_L$ and $V_C$ are individually zero. They can each be large but cancel in the supply-voltage phasor sum.
+
+For a fixed $L$ and $C$, the resonant frequency is independent of the series resistance $R$ in the ideal series-LCR model. Resistance controls the peak current and the sharpness of the resonance response.
+
+### Frequency behaviour
+
+- Below resonance, $X_C>X_L$; the circuit is capacitive and current leads voltage.
+- At resonance, $X_C=X_L$; impedance is $R$ and current is maximum.
+- Above resonance, $X_L>X_C$; the circuit is inductive and current lags voltage.
+
+## 8. Power in an AC circuit
+
+The instantaneous power is
+
+$
+p(t)=v(t)i(t)
+$
+
+Let $v=V_m\sin\omega t$ and $i=I_m\sin(\omega t-\phi)$, where positive $\phi$ means voltage leads current. Using the product-to-sum identity, the average over a complete cycle is
+
+$
+P=V_{rms}I_{rms}\cos\phi
+$
+
+For a series LCR circuit, $\cos\phi=R/Z$:
+
+{/* reference-formula */}
+$
+\boxed{P=VI\cos\phi=I^2R=\frac{V^2R}{Z^2}}
+$
+
+Here $V$ and $I$ are RMS values; the last two forms apply to a series LCR circuit with resistance $R$ and impedance $Z$.
+
+### Power factor
+
+The **power factor** is the cosine of the phase angle between supply voltage and current:
+
+$
+\cos\phi=\frac{R}{Z}
+$
+
+For an ideal series LCR circuit it lies from 0 to 1 in magnitude. At resonance it is unity. A low power factor means a larger current is required to transmit the same average real power at a given RMS voltage.
+
+### Wattless current
+
+For a pure inductor or pure capacitor, $\phi=\pm90^\circ$, so $\cos\phi=0$ and the average power is zero. Such current is called **wattless current** in the ideal circuit model. The current is not zero; energy is alternately stored and returned. Real components have resistance and therefore dissipate some energy.
+
+The instantaneous power may be positive during one part of the cycle and negative during another. A negative instantaneous value means energy is temporarily returned to the source. The net average power for a passive circuit is non-negative.
+
+### Choke coil
+
+A choke coil is an inductor with high inductance and low resistance. In series with an AC load it limits current through inductive reactance while reducing resistive energy loss compared with a large series resistor. This is the working principle; actual lamp ballast designs vary.
+
+## 9. AC generator
+
+An **AC generator** converts mechanical energy into electrical energy by electromagnetic induction. A coil of $N$ turns and area $A$ rotates at constant angular speed $\omega$ in a uniform magnetic field $B$.
+
+<ThemeSvg svg={acGenerator} />
+
+The flux through one turn is
+
+$
+\Phi_B=BA\cos\omega t.
+$
+
+The flux linkage of all $N$ turns is $N\Phi_B=NBA\cos\omega t$. By Faraday's law,
+
+$
+\mathcal E=-\frac{d(N\Phi_B)}{dt} =NBA\omega\sin\omega t
+$
+
+Therefore,
+
+{/* reference-formula */}
+$
+\boxed{\mathcal E=\mathcal E_m\sin\omega t,\qquad \mathcal E_m=NBA\omega}
+$
+
+- The coil is the armature; it rotates in the magnetic field.
+- Slip rings rotate with the coil and maintain separate connections to its two ends.
+- Carbon brushes remain stationary and make sliding electrical contact with the rings.
+- The polarity reverses every half-turn, so the output is alternating.
+
+The output frequency is the rotation frequency for a simple two-pole, single-cycle-per-revolution arrangement. For a multi-pole generator, use the pole-pair relation specified in the question; do not assume every machine has one electrical cycle per mechanical revolution.
+
+The generator's peak emf increases with the number of turns, magnetic field, coil area and angular speed. The supplied electrical energy comes from the mechanical work done to rotate the coil against the electromagnetic reaction.
+
+## 10. Transformer
+
+A **transformer** transfers alternating electrical energy between two circuits by mutual induction. It changes the voltage/current level without changing the frequency.
+
+<ThemeSvg svg={transformer} />
+
+- The primary winding is connected to the AC source.
+- The secondary winding is connected to the load.
+- Alternating primary current produces a changing magnetic flux in the laminated soft-iron core.
+- The changing flux links the secondary winding and induces emf in it.
+
+For an ideal transformer, both windings link the same changing core flux. From Faraday's law,
+
+$
+\frac{V_s}{V_p}=\frac{N_s}{N_p}
+$
+
+The ideal current ratio follows from power conservation:
+
+{/* reference-formula */}
+$
+\boxed{\frac{V_s}{V_p}=\frac{N_s}{N_p},\qquad \frac{I_s}{I_p}=\frac{N_p}{N_s}}
+$
+
+$
+V_pI_p=V_sI_s
+$
+
+- **Step-up transformer:** $N_s>N_p$, so $V_s>V_p$ and $I_s<I_p$ for an ideal transformer.
+- **Step-down transformer:** $N_s<N_p$, so $V_s<V_p$ and $I_s>I_p$.
+- A transformer requires changing flux. A steady DC source cannot sustain a secondary emf after the switching transient.
+- A real transformer has copper loss, core (hysteresis and eddy-current) loss, leakage flux and heating; therefore output power is less than input power.
+
+Power transmission uses a high voltage to reduce line current for a given power. Since line loss is $I^2R$, reducing the current reduces resistive loss. A step-down transformer then provides a lower voltage at the receiving end.
+
+## 11. Worked examples
+
+### Example 1 — peak to RMS
+
+A sinusoidal current has peak value $14.14$ A. Find its RMS value.
+
+$
+I=\frac{I_m}{\sqrt2}=\frac{14.14}{1.414}=10\text{ A}
+$
+
+### Example 2 — inductive reactance
+
+An inductor of $0.20$ H is connected to a $50$ Hz supply. Find its reactance.
+
+$
+X_L=2\pi fL=2\pi(50)(0.20)=20\pi\approx62.8\ \Omega
+$
+
+### Example 3 — capacitive reactance
+
+A $100\,\mu$F capacitor is connected to a $50$ Hz supply.
+
+$
+X_C=\frac1{2\pi fC} =\frac1{2\pi(50)(100\times10^{-6})} \approx31.8\ \Omega
+$
+
+### Example 4 — series LCR current
+
+A series circuit has $R=30\,\Omega$, $X_L=50\,\Omega$, $X_C=10\,\Omega$ and $V=200$ V RMS. Find $Z$, $I$ and $\phi$.
+
+$
+Z=\sqrt{30^2+(50-10)^2}=50\ \Omega
+$
+
+$
+I=\frac{200}{50}=4\text{ A},\qquad \tan\phi=\frac{40}{30}=\frac43
+$
+
+$
+\phi\approx53.1^\circ
+$
+
+The circuit is inductive: the supply voltage leads the current by approximately $53.1^\circ$.
+
+### Example 5 — resonance
+
+For $L=0.10$ H and $C=25\,\mu$F,
+
+$
+f_0=\frac1{2\pi\sqrt{LC}} =\frac1{2\pi\sqrt{0.10\times25\times10^{-6}}} \approx100.7\text{ Hz}
+$
+
+At this frequency, $X_L=X_C$ and $Z=R$.
+
+### Example 6 — ideal transformer
+
+An ideal transformer has $N_p=1000$ turns and $N_s=100$ turns. The primary is at $220$ V RMS and the secondary supplies a $44\,\Omega$ resistor.
+
+$
+V_s=220\left(\frac{100}{1000}\right)=22\text{ V}
+$
+
+$
+I_s=\frac{22}{44}=0.5\text{ A},\qquad P_s=V_sI_s=11\text{ W}
+$
+
+$
+I_p=\frac{P_s}{V_p}=\frac{11}{220}=0.05\text{ A}
+$
+
+The transformer is step-down; the primary current is lower than the secondary current.
+
+## 12. Common errors and quick revision
+
+| Common mistake | Correct check |
+|---|---|
+| Treating a quoted AC meter value as peak | A normal AC meter gives RMS value. |
+| Using $I_m/2$ as the RMS current | Use $I_m/\sqrt2$ for a sine wave. |
+| Saying current lags in a capacitor | Capacitor current leads voltage by $90^\circ$. |
+| Saying current leads in an inductor | Inductor current lags voltage by $90^\circ$. |
+| Adding $V_R+V_L+V_C$ arithmetically | Use phasors; $V^2=V_R^2+(V_L-V_C)^2$. |
+| Using $X_L-X_C$ with the wrong sign | Compare the magnitudes first; the sign tells whether the circuit is inductive or capacitive. |
+| Setting $V_L=V_C=0$ at resonance | Their phasors cancel; each voltage may be non-zero. |
+| Assuming wattless means no current | The current is non-zero; average power is zero only for the ideal pure reactance. |
+| Applying transformer ratios in the wrong direction | Voltage ratio follows turns ratio; current ratio is inverse for an ideal transformer. |
+| Claiming a transformer works on steady DC | A sustained secondary emf requires changing flux. |
+
+### One-minute recall
+
+- Sine wave: $v=V_m\sin\omega t$, $i=I_m\sin(\omega t-\phi)$.
+- RMS: $V=V_m/\sqrt2$, $I=I_m/\sqrt2$.
+- Inductor: $X_L=\omega L$; current lags voltage by $90^\circ$.
+- Capacitor: $X_C=1/(\omega C)$; current leads voltage by $90^\circ$.
+- Series LCR: $Z=\sqrt{R^2+(X_L-X_C)^2}$.
+- Resonance: $\omega_0=1/\sqrt{LC}$, $Z=R$, $I$ maximum, power factor unity.
+- Average power: $P=VI\cos\phi$.
+- AC generator: $\mathcal E_m=NBA\omega$.
+- Ideal transformer: $V_s/V_p=N_s/N_p$ and $I_s/I_p=N_p/N_s$.
+
+**Next pages:** [Formula Sheet](/topics/phys/alternating-current/formula-sheet/) · [Derivations](/topics/phys/alternating-current/derivations/) · [Boards Questions](/topics/phys/alternating-current/boards-questions/) · [General MCQ](/topics/phys/alternating-current/general-mcq/) · [JEE Main](/topics/phys/alternating-current/jee-mains/) · [JEE Advanced](/topics/phys/alternating-current/jee-advanced/) · [NEET](/topics/phys/alternating-current/neet/) · [Resources](/topics/phys/alternating-current/resources/)
+
+## 13. JEE Advanced extension (provisional)
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus · JEE Advanced mapping is provisional">
+  The latest JEE Advanced syllabus available on 29 December 2026 is the 2026 syllabus. It includes RC, LR, LC and series LCR circuits with DC and AC sources. The official 2027 syllabus page had not yet published the 2027 syllabus. The material below is therefore a verified 2026-syllabus extension for preparation, not a claim that the 2027 syllabus is confirmed. It is kept after all CHSE material.
+</Callout>
+
+### RC circuit with a DC source
+
+For a resistor $R$ and capacitor $C$ in series connected to an ideal DC emf $E$, the capacitor is initially uncharged and the switch closes at $t=0$.
+
+$
+E= iR+\frac qC,\qquad i=\frac{dq}{dt}
+$
+
+The charging solution is
+
+$
+q(t)=CE\left(1-e^{-t/RC}\right),\qquad i(t)=\frac ER e^{-t/RC}
+$
+
+During discharge from initial charge $Q_0$,
+
+$
+q(t)=Q_0e^{-t/RC},\qquad |i(t)|=\frac{Q_0}{RC}e^{-t/RC}
+$
+
+The time constant is $\tau=RC$. At $t=\tau$, a charging capacitor has reached $1-e^{-1}\approx63.2\%$ of its final charge; during discharge, $36.8\%$ of its initial charge remains.
+
+### LR circuit with a DC source
+
+For an ideal series resistor and inductor connected to a DC source $E$,
+
+$
+L\frac{di}{dt}+Ri=E
+$
+
+With initial current zero,
+
+$
+i(t)=\frac ER\left(1-e^{-tR/L}\right)
+$
+
+When the source is removed and the inductor discharges through $R$,
+
+$
+i(t)=I_0e^{-tR/L}
+$
+
+The LR time constant is $\tau=L/R$. An inductor opposes a rapid change in current; it does not permanently block a steady DC current.
+
+### Ideal LC oscillation
+
+For an ideal LC circuit with no resistance, charge and current oscillate:
+
+$
+q(t)=Q_m\cos(\omega_0t+\delta),\qquad \omega_0=\frac1{\sqrt{LC}}
+$
+
+$
+i(t)=\frac{dq}{dt}=-\omega_0Q_m\sin(\omega_0t+\delta)
+$
+
+Energy is exchanged between the capacitor's electric field and the inductor's magnetic field:
+
+$
+U_C=\frac{q^2}{2C},\qquad U_L=\frac12Li^2
+$
+
+$
+U_C+U_L=\frac{Q_m^2}{2C}=\text{constant}
+$
+
+The ideal model neglects resistance and radiation. Real circuits lose energy, so free oscillations are damped.
+
+### JEE Advanced series LCR response
+
+For a sinusoidal source, the steady-state equations in the CHSE section remain valid. The Advanced bank additionally uses transient RC/LR/LC switching and may combine these with energy conservation. Follow the initial conditions, switch positions and source timing in each problem before applying a steady-state impedance formula.
