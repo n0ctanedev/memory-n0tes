@@ -79,25 +79,25 @@ Exact response: [[13/12]]
 <Quiz id="de-jee-main-2026-05-apr-s2-q25">
 **Third-party paper record · JEE Main 2026 · 5 April · Shift 2 · Q25** · [Question locator](https://abackjobs.com/exams/jee-main/2026/5-april/shift-2/maths/q25)
 
-The function $y$ satisfies $\sqrt{\tan x}\,dy=(\sec^3x-\tan^{3/2}x\,y)dx$ and $y(\pi/4)=6\sqrt2/5$. If $y(\pi/3)=4\alpha/5$, find $\alpha$. Enter the exact expression.
+The function $y$ satisfies $\sqrt{\tan x}\,dy=(\sec^3x-\tan^{3/2}x\,y)dx$ and $y(\pi/4)=6\sqrt2/5$. If $y(\pi/3)=4\alpha/5$, find $\alpha^4$.
 
-Exact response: [[7*sqrt(3)/2]]
+Exact response: [[48]]
 
 ---
 
-**Worked solution:** Rearrange to $y'+y\tan x=\sec^3x/\sqrt{\tan x}$. The integrating factor is $\sec x$, so $(y\sec x)'=\sec^4x/\sqrt{\tan x}$. Put $t=\sqrt{\tan x}$; then the integral is $2t+2t^5/5$. At $x=\pi/4$, $t=1$ and $y\sec x=12/5$, so the integration constant is zero. At $x=\pi/3$, $t=\sqrt3$ and $y\sec x=28\sqrt3/5$. Since $\sec(\pi/3)=2$, $y(\pi/3)=14\sqrt3/5=4\alpha/5$. Thus $\alpha=7\sqrt3/2$.
+**Worked solution:** Rearrange to $y'+y\tan x=\sec^3x/\sqrt{\tan x}$. The integrating factor is $\sec x$, so $(y\sec x)'=\sec^4x/\sqrt{\tan x}$. Put $t=\tan x$, so $dt=\sec^2x\,dx$. Then $y\sec x=\int(t^{-1/2}+t^{3/2})dt=2\sqrt t+\frac25t^{5/2}+C$. At $x=\pi/4$, $t=1$ and $y\sec x=12/5$, so $C=0$. At $x=\pi/3$, $t=\sqrt3$ and $2y=2\cdot3^{1/4}+\frac25\cdot3^{5/4}=\frac{16}{5}3^{1/4}$. Thus $y=\frac85 3^{1/4}$, so $\alpha=2\cdot3^{1/4}$ and $\alpha^4=48.
 </Quiz>
 
 <Quiz id="de-jee-main-2026-06-apr-s1-q25">
 **Third-party paper record · JEE Main 2026 · 6 April · Shift 1 · Q25** · [Question locator](https://abackjobs.com/exams/jee-main/2026/6-april/shift-1/maths/q25)
 
-The function satisfies $(x^2-x\sqrt{x^2-1})\,dy+(y(x-\sqrt{x^2-1})-x)\,dx=0$ and $y(1)=1$. Find $\lfloor y(\sqrt5)\sqrt5\rfloor$.
+The function satisfies $(x^2-x\sqrt{x^2-1})\,dy+(y(x-\sqrt{x^2-1})-x)\,dx=0$ and $y(1)=1$. Find the greatest integer less than $y(\sqrt5)$.
 
 Exact response: [[3]]
 
 ---
 
-**Worked solution:** Rearrange and multiply by $x$ to identify the product derivative: $d(xy)=(x^2+x\sqrt{x^2-1})dx$. Hence $xy=\int x^2dx+\int x\sqrt{x^2-1}dx+C=x^3/3+(x^2-1)^{3/2}/3+C$. The condition $y(1)=1$ gives $C=2/3$. At $x=\sqrt5$, $xy\sqrt5=5y=\big(5\sqrt5+8\big)/3$; the requested floor of $y\sqrt5$ is $3$.
+**Worked solution:** Rearrange and multiply by $x$ to identify the product derivative: $d(xy)=(x^2+x\sqrt{x^2-1})dx$. Hence $xy=\int x^2dx+\int x\sqrt{x^2-1}dx+C=x^3/3+(x^2-1)^{3/2}/3+C$. The condition $y(1)=1$ gives $C=2/3$. At $x=\sqrt5$, $y(\sqrt5)=\frac1{\sqrt5}\left(\frac{5\sqrt5}{3}+\frac83+\frac23\right)=\frac{5+2\sqrt5}{3}\approx3.157$. The greatest integer less than this is $3$.
 </Quiz>
 
 <Quiz id="de-jee-main-2026-08-apr-s2-q17">
