@@ -10,6 +10,7 @@ topic: phys
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
 import advRcCircuitSvg from './assets/adv-rc-switch.svg?raw';
+import adv2014SwitchSvg from './assets/adv-2014-capacitor-switch.svg?raw';
 import acWaveforms2025 from './assets/jee-adv-2025-ac-waveforms.svg?raw';
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
@@ -28,7 +29,9 @@ All twenty entries have a traceable paper or publisher source. Official-paper qu
 <Quiz id="ac-adv-2014-p1-q1-capacitor-switch" autoNumber={true} autoSubmit={true}>
 **JEE (Advanced) 2014 · Paper 1 · Physics · Q1 · Multiple correct**
 
-At $t=0$, terminal A is connected to B and an AC current $I(t)=I_0\cos\omega t$, with $I_0=1\,\mathrm A$ and $\omega=500\,\mathrm{rad\,s^{-1}}$, starts in the indicated direction. At $t=7\pi/(6\omega)$, the switch is moved from B to D; the circuit then contains a $50$ V ideal battery, a $10\,\Omega$ resistor and a $20\,\mu\mathrm F$ capacitor. Which statements are correct?
+At $t=0$, terminal A is connected to B and an AC current $I(t)=I_0\cos\omega t$, with $I_0=1\,\mathrm A$ and $\omega=500\,\mathrm{rad\,s^{-1}}$, starts in the indicated direction. At $t=7\pi/(6\omega)$, the switch is moved from B to D. The circuit then contains a $50$ V ideal battery, a $10\,\Omega$ resistor and a $20\,\mu\mathrm F$ capacitor. Which statements are correct?
+
+<ThemeSvg svg={adv2014SwitchSvg} />
 
 - [ ] (A) The maximum magnitude of the capacitor charge before switching is $1\times10^{-3}\,\mathrm C$.
 - [ ] (B) Immediately before switching, the current in the indicated left-hand section is clockwise.
