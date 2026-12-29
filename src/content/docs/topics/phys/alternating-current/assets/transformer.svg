@@ -21,16 +21,16 @@
 
   <!-- (a) Step-up transformer -->
   <rect class="panel" x="18" y="18" width="884" height="360" rx="12"/>
-  <text class="title" x="44" y="55">(a) Step-up transformer</text>
-  <text class="muted" x="875" y="55" text-anchor="end">Np &lt; Ns · output voltage increases</text>
+  <text class="title" x="44" y="55" fill="var(--n0ct-text-primary)">(a) Step-up transformer</text>
+  <text class="muted" x="875" y="55" text-anchor="end" fill="var(--n0ct-text-muted)">Np &lt; Ns · output voltage increases</text>
 
   <!-- Shared laminated core: several nested rectangular laminations -->
   <rect class="core" x="330" y="90" width="300" height="218" rx="3"/>
   <rect class="core-inner" x="344" y="104" width="272" height="190"/>
   <rect class="core-inner" x="356" y="116" width="248" height="166"/>
   <path class="flux" d="M372 140H590V255H372V140"/>
-  <text class="muted" x="480" y="205" text-anchor="middle">Alternating</text>
-  <text class="muted" x="480" y="224" text-anchor="middle">magnetic flux</text>
+  <text class="muted" x="480" y="205" text-anchor="middle" fill="var(--n0ct-text-muted)">Alternating</text>
+  <text class="muted" x="480" y="224" text-anchor="middle" fill="var(--n0ct-text-muted)">magnetic flux</text>
 
   <!-- Primary winding: 4 turns -->
   <path class="p-coil" d="M324 120C285 120 285 140 324 140S363 160 324 160S285 180 324 180S363 200 324 200S285 220 324 220S363 240 324 240"/>
@@ -42,34 +42,34 @@
   <circle class="wire" cx="250" cy="180" r="28"/>
   <path class="wire" d="M234 180C239 164 245 164 250 180S261 196 266 180"/>
   <circle class="terminal" cx="285" cy="120" r="5"/><circle class="terminal" cx="285" cy="240" r="5"/>
-  <text class="label" x="225" y="92" text-anchor="middle">AC source</text>
-  <text class="muted" x="290" y="111">P</text><text class="muted" x="290" y="259">P</text>
-  <text class="label" x="210" y="285" text-anchor="middle">Primary</text>
-  <text class="muted" x="210" y="305" text-anchor="middle">few turns (Np)</text>
+  <text class="label" x="225" y="92" text-anchor="middle" fill="var(--n0ct-text-primary)">AC source</text>
+  <text class="muted" x="290" y="111" fill="var(--n0ct-text-muted)">P</text><text class="muted" x="290" y="259" fill="var(--n0ct-text-muted)">P</text>
+  <text class="label" x="210" y="285" text-anchor="middle" fill="var(--n0ct-text-primary)">Primary</text>
+  <text class="muted" x="210" y="305" text-anchor="middle" fill="var(--n0ct-text-muted)">few turns (Np)</text>
 
   <!-- Secondary winding connects to output load and terminals S -->
   <path class="wire" d="M636 112H675H730V145M636 272H675H730V245"/>
   <circle class="terminal" cx="675" cy="112" r="5"/><circle class="terminal" cx="675" cy="272" r="5"/>
   <path class="wire" d="M730 145V157L718 167L742 179L718 191L742 203L730 213V245"/>
-  <text class="muted" x="681" y="103">S</text><text class="muted" x="681" y="292">S</text>
-  <text class="label" x="775" y="188">Load R</text>
-  <text class="muted" x="775" y="210">output</text>
-  <text class="label" x="690" y="305" text-anchor="middle">Secondary</text>
-  <text class="muted" x="690" y="325" text-anchor="middle">more turns (Ns)</text>
+  <text class="muted" x="681" y="103" fill="var(--n0ct-text-muted)">S</text><text class="muted" x="681" y="292" fill="var(--n0ct-text-muted)">S</text>
+  <text class="label" x="775" y="188" fill="var(--n0ct-text-primary)">Load R</text>
+  <text class="muted" x="775" y="210" fill="var(--n0ct-text-muted)">output</text>
+  <text class="label" x="690" y="305" text-anchor="middle" fill="var(--n0ct-text-primary)">Secondary</text>
+  <text class="muted" x="690" y="325" text-anchor="middle" fill="var(--n0ct-text-muted)">more turns (Ns)</text>
   <path class="leader" d="M480 311V344"/>
-  <text class="muted" x="480" y="363" text-anchor="middle">Laminated soft-iron core</text>
+  <text class="muted" x="480" y="363" text-anchor="middle" fill="var(--n0ct-text-muted)">Laminated soft-iron core</text>
 
   <!-- (b) Step-down transformer -->
   <rect class="panel" x="18" y="398" width="884" height="374" rx="12"/>
-  <text class="title" x="44" y="437">(b) Step-down transformer</text>
-  <text class="muted" x="875" y="437" text-anchor="end">Np &gt; Ns · output voltage decreases</text>
+  <text class="title" x="44" y="437" fill="var(--n0ct-text-primary)">(b) Step-down transformer</text>
+  <text class="muted" x="875" y="437" text-anchor="end" fill="var(--n0ct-text-muted)">Np &gt; Ns · output voltage decreases</text>
 
   <rect class="core" x="330" y="475" width="300" height="218" rx="3"/>
   <rect class="core-inner" x="344" y="489" width="272" height="190"/>
   <rect class="core-inner" x="356" y="501" width="248" height="166"/>
   <path class="flux" d="M372 525H590V640H372V525"/>
-  <text class="muted" x="480" y="590" text-anchor="middle">Alternating</text>
-  <text class="muted" x="480" y="609" text-anchor="middle">magnetic flux</text>
+  <text class="muted" x="480" y="590" text-anchor="middle" fill="var(--n0ct-text-muted)">Alternating</text>
+  <text class="muted" x="480" y="609" text-anchor="middle" fill="var(--n0ct-text-muted)">magnetic flux</text>
 
   <!-- Primary winding: 8 turns -->
   <path class="p-coil" d="M324 486C285 486 285 499 324 499S363 512 324 512S285 525 324 525S363 538 324 538S285 551 324 551S363 564 324 564S285 577 324 577S363 590 324 590S285 603 324 603S363 616 324 616S285 629 324 629S363 642 324 642S285 655 324 655"/>
@@ -80,18 +80,18 @@
   <circle class="wire" cx="250" cy="590" r="28"/>
   <path class="wire" d="M234 590C239 574 245 574 250 590S261 606 266 590"/>
   <circle class="terminal" cx="285" cy="486" r="5"/><circle class="terminal" cx="285" cy="655" r="5"/>
-  <text class="label" x="225" y="458" text-anchor="middle">AC source</text>
-  <text class="muted" x="290" y="478">P</text><text class="muted" x="290" y="675">P</text>
-  <text class="label" x="210" y="700" text-anchor="middle">Primary</text>
-  <text class="muted" x="210" y="720" text-anchor="middle">more turns (Np)</text>
+  <text class="label" x="225" y="458" text-anchor="middle" fill="var(--n0ct-text-primary)">AC source</text>
+  <text class="muted" x="290" y="478" fill="var(--n0ct-text-muted)">P</text><text class="muted" x="290" y="675" fill="var(--n0ct-text-muted)">P</text>
+  <text class="label" x="210" y="700" text-anchor="middle" fill="var(--n0ct-text-primary)">Primary</text>
+  <text class="muted" x="210" y="720" text-anchor="middle" fill="var(--n0ct-text-muted)">more turns (Np)</text>
 
   <path class="wire" d="M636 510H675H730V535M636 610H675H730V635"/>
   <circle class="terminal" cx="675" cy="510" r="5"/><circle class="terminal" cx="675" cy="610" r="5"/>
   <path class="wire" d="M730 535V547L718 557L742 569L718 581L742 593L730 605V635"/>
-  <text class="muted" x="681" y="501">S</text><text class="muted" x="681" y="630">S</text>
-  <text class="label" x="775" y="580">Load R</text>
-  <text class="muted" x="775" y="602">output</text>
-  <text class="label" x="690" y="680" text-anchor="middle">Secondary</text>
-  <text class="muted" x="690" y="700" text-anchor="middle">fewer turns (Ns)</text>
-  <text class="muted" x="480" y="748" text-anchor="middle">Both windings share the same laminated magnetic core</text>
+  <text class="muted" x="681" y="501" fill="var(--n0ct-text-muted)">S</text><text class="muted" x="681" y="630" fill="var(--n0ct-text-muted)">S</text>
+  <text class="label" x="775" y="580" fill="var(--n0ct-text-primary)">Load R</text>
+  <text class="muted" x="775" y="602" fill="var(--n0ct-text-muted)">output</text>
+  <text class="label" x="690" y="680" text-anchor="middle" fill="var(--n0ct-text-primary)">Secondary</text>
+  <text class="muted" x="690" y="700" text-anchor="middle" fill="var(--n0ct-text-muted)">fewer turns (Ns)</text>
+  <text class="muted" x="480" y="748" text-anchor="middle" fill="var(--n0ct-text-muted)">Both windings share the same laminated magnetic core</text>
 </svg>
