@@ -36,7 +36,7 @@ The final warning section of the Notes keeps Advanced-level formation constants 
 | General MCQ | 25 | 15 workbook MCQ prompts plus 10 workbook written-response prompts adapted to single-answer MCQs. Every item is source-located and answer-checked; no unsourced original fillers. |
 | Boards Questions | 30 | 10 × 2-mark style, 10 × 3-mark style and 10 × 5-mark style. Written responses are independently worded from NCERT and the SCSTRTI workbook. 0 annual CHSE PYQs verified. Section marks are suggested answer depth, not claimed official marks. |
 | JEE Main | 20 | Third-party transcriptions/paper scans and archive locators from 2025–2026. The original NTA booklet was not independently inspected for every item; all 20 remain third-party paper records. Answers are recomputed. |
-| JEE Advanced | 20 | 1 official-paper-verified question (2026 Paper 2, Q13) plus 19 third-party archive records. Other original IIT paper booklets were not inspected for each individual record; secondary archive labels remain explicit. |
+| JEE Advanced | 20 | 3 official-paper-verified questions (2026 Paper 2 Q13, 2016 Paper 1 Q22 and 2024 Paper 1 Q11) plus 17 third-party archive records. Other original IIT paper booklets were not inspected for each individual record; secondary archive labels remain explicit. |
 | NEET | 20 | 18 third-party paper records from 2021–2026 plus 2 published NCERT Exemplar questions. 0 original NTA question booklets independently verified. |
 
 ### General MCQ — selected item map
@@ -81,12 +81,10 @@ The archive's final-key references are secondary claims only. Original NTA quest
 
 ## Revision video record
 
-| Slot | Candidate located | Decision |
+| Slot | Maintainer-supplied video | Record |
 |---|---|---|
-| Quick Revision | [Next Toppers — Coordination Compounds rapid revision](https://www.youtube.com/watch?v=F7GkhROlZsw), public listing dated 6 February 2025, runtime listed around 34 minutes | Not embedded: the public listing did not verify the spoken language. |
-| Chapter One-Shot | [Next Toppers — Coordination Compounds one-shot](https://www.youtube.com/watch?v=HjW525Oqb_g), public listing dated 24 August 2025 | Not embedded: the public listing did not verify the spoken language or runtime. |
-
-The repository requires spoken Hindi for embedded Chemistry revision resources. Channel/title language is not treated as proof of narration language. Both video tabs are therefore omitted until a reliable public source verifies spoken Hindi and full-chapter coverage.
+| Quick Revision | [YouTube — Coordination Compounds rapid revision](https://youtu.be/F7GkhROlZsw?si=T1VaNEuNTRnrz5C-) | Embedded as supplied. Channel, educator, publication date, runtime and spoken-language metadata are not independently listed here. |
+| Chapter One-Shot | [YouTube — Coordination Compounds one-shot](https://youtu.be/EszE3aP4yIM?si=MbhcuSxHkAF6lMnx) | Embedded as supplied. Channel, educator, publication date, runtime and spoken-language metadata are not independently listed here. |
 
 ## Source integrity
 
