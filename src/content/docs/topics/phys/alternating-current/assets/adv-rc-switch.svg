@@ -15,7 +15,7 @@
   </style>
   <path class="wire" d="M150 45V206M150 258V320M610 45V320"/>
   <path class="wire" d="M150 72H220M254 72H330M410 72H610"/>
-  <path class="cell" d="M230 55V89M244 62V82"/>
+  <path class="cell" d="M230 62V82M244 55V89"/>
   <path class="res" d="M330 72L340 58L350 86L360 58L370 86L380 58L390 86L400 58L410 72"/>
   <text class="label" x="237" y="43" text-anchor="middle" fill="var(--n0ct-text-primary)">15 V</text>
   <text class="label" x="372" y="44" text-anchor="middle" fill="var(--n0ct-text-primary)">R</text>
