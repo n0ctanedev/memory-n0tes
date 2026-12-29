@@ -1,0 +1,399 @@
+---
+title: "Differential Equations"
+description: "CHSE Class XII Mathematics notes on first-order differential equations: separable, homogeneous and linear methods."
+sidebar:
+  label: "Overview"
+  order: 1
+topic: maths
+tags:
+  - "Differential equations"
+  - "Ordinary differential equations"
+  - "Order"
+  - "Degree"
+  - "General solution"
+  - "Particular solution"
+  - "Variable separable"
+  - "Homogeneous differential equations"
+  - "Substitution y=vx"
+  - "Linear differential equations"
+  - "Integrating factor"
+  - "Linear equation in x(y)"
+  - "Initial conditions"
+  - "CHSE Mathematics"
+  - "JEE Main Unit 9"
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Differential Equations
+
+<small>Elements of Mathematics · Class XII · Chapter 11 · Odisha CHSE</small>
+
+<div class="revision-video-tabs">
+  <Tabs syncKey="differential-equations-revision-video">
+    <TabItem label="Quick Revision · 25 min">
+      <div class="not-content">
+        <iframe class="revision-video-embed" width="100%" src="https://www.youtube-nocookie.com/embed/FU4OVw05BCc" title="Differential Equations Class 12 Rapid Revision by Kuldeep Sir — Next Toppers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 1 February 2026</small>
+    </TabItem>
+    <TabItem label="Chapter One-Shot · 3 h 8 min">
+      <div class="not-content">
+        <iframe class="revision-video-embed" width="100%" src="https://www.youtube-nocookie.com/embed/ridiz1JFyYM" title="Differential Equations Class 12 One Shot by Kuldeep Sir — Next Toppers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      </div>
+      <small>Next Toppers - 12th Science · Kuldeep Sir · Published: 11 October 2025</small>
+    </TabItem>
+  </Tabs>
+</div>
+
+## CHSE syllabus scope
+
+The CHSE Class XII syllabus includes the definition, order and degree of a differential equation; general and particular solutions; variable-separable equations; first-order, first-degree homogeneous equations; and first-order linear equations in both forms:
+
+- $\dfrac{dy}{dx}+P(x)y=Q(x)$;
+- $\dfrac{dx}{dy}+P_1(y)x=Q_1(y)$.
+
+The chapter is part of **Unit III — Calculus**, which carries 35 marks collectively across five chapters. Those 35 marks are not a separate Differential Equations allocation. The CHSE syllabus assigns 12 teaching periods to this chapter.
+
+**JEE Main 2027** includes ordinary differential equations, order and degree, separation of variables, homogeneous equations and first-order linear equations in Unit 9. Do not use the broader Elements textbook as permission to expand the CHSE core.
+
+## Chapter map
+
+- [What a differential equation describes](#what-a-differential-equation-describes)
+- [Order and degree](#order-and-degree)
+- [General and particular solutions](#general-and-particular-solutions)
+- [Recognising the method](#recognising-the-method)
+- [Variable-separable equations](#variable-separable-equations)
+- [Homogeneous first-order equations](#homogeneous-first-order-equations)
+- [First-order linear equations in y(x)](#first-order-linear-equations-in-yx)
+- [Linear equations in x(y)](#linear-equations-in-xy)
+- [Method selection and common errors](#method-selection-and-common-errors)
+- [Rapid revision](#rapid-revision)
+
+## What a differential equation describes
+
+A **differential equation (DE)** is an equation involving an unknown function and one or more of its derivatives. In this chapter the unknown is usually $y$ as a function of $x$, and the equation is an **ordinary** differential equation because it uses derivatives with respect to one independent variable.
+
+A relation such as $y=Ce^x$ is a family of curves. Differentiating gives $dy/dx=Ce^x$; eliminating $C$ produces $dy/dx=y$. The differential equation describes the whole family without naming one particular member.
+
+A DE is **not** solved by integrating every term blindly. First identify its type and choose the method that matches its structure.
+
+## Order and degree
+
+### Order
+
+The **order** is the order of the highest derivative present after the equation is expressed in its derivative form.
+
+- $\dfrac{dy}{dx}+y=x$ has order 1.
+- $\dfrac{d^2y}{dx^2}+3\dfrac{dy}{dx}+y=0$ has order 2.
+- $\dfrac{d^3y}{dx^3}+y=0$ has order 3.
+
+The order does not depend on the powers of the derivatives.
+
+### Degree
+
+The **degree** is the power of the highest-order derivative after the equation has been made a polynomial in its derivatives, with no radicals, fractions or transcendental functions involving derivatives.
+
+**Procedure**
+
+1. Identify the highest-order derivative.
+2. Remove derivative-containing radicals or fractional powers by valid algebraic operations.
+3. Check that the resulting equation is polynomial in the derivatives.
+4. Read the exponent of the highest-order derivative. If the equation cannot be expressed as such a polynomial, the degree is **not defined**.
+
+Examples:
+
+| Differential equation | Polynomial form / reason | Order | Degree |
+|---|---|---:|---:|
+| $y''+3y'+y=0$ | Already polynomial; highest derivative is $y''$ | 2 | 1 |
+| $(y'')^2+(y')^3=0$ | Highest derivative squared | 2 | 2 |
+| $y''=\sqrt{1+(y')^2}$ | Square both sides: $(y'')^2=1+(y')^2$ | 2 | 2 |
+| $e^{y'}=x$ | Derivative occurs in an exponential; not polynomial in derivatives | 1 | Not defined |
+| $\sin(y'')+y=0$ | Highest derivative is inside a trigonometric function | 2 | Not defined |
+
+For $\ln(y'')=y$, exponentiate to get $y''=e^y$: order 2, degree 1. Always check whether the algebraic transformation is legitimate on the original equation's domain.
+
+<Callout tone="note">
+**Do not confuse order with degree.** Order is about which derivative is highest; degree is its power only after the required polynomial form has been obtained.
+</Callout>
+
+## General and particular solutions
+
+A **solution** is a function that satisfies the differential equation on an interval.
+
+A **general solution** contains the required number of independent arbitrary constants for the order of the equation. A first-order DE normally has one arbitrary constant; a second-order DE normally has two.
+
+A **particular solution** is obtained by fixing the arbitrary constant(s), usually from initial or boundary conditions.
+
+**Example.** Solve $dy/dx=2x$.
+
+Separate and integrate:
+
+$
+\begin{aligned}
+\frac{dy}{dx}&=2x,\\
+dy&=2x\,dx,\\
+y&=x^2+C.
+\end{aligned}
+$
+
+This is the general solution. If $y(1)=5$, then $5=1+C$, so $C=4$ and the particular solution is $y=x^2+4$.
+
+A proposed solution must be checked by substitution or differentiation. An expression containing an arbitrary constant is not automatically a solution.
+
+## Recognising the method
+
+| Visible structure | First method to try |
+|---|---|
+| $\dfrac{dy}{dx}=f(x)g(y)$ | Separate variables |
+| $\dfrac{dy}{dx}=F(y/x)$, or a homogeneous ratio of equal-degree terms | Put $y=vx$ |
+| $\dfrac{dy}{dx}+P(x)y=Q(x)$ | First-order linear equation; integrating factor |
+| $\dfrac{dx}{dy}+P_1(y)x=Q_1(y)$ | Treat $x$ as the dependent variable |
+| Initial condition such as $y(a)=b$ | First find the general solution, then determine $C$ |
+
+## Variable-separable equations
+
+A first-order equation is **variable-separable** when its variables can be rearranged into the form
+
+$
+\frac{dy}{dx}=f(x)g(y).
+$
+
+Move every $y$-dependent factor beside $dy$ and every $x$-dependent factor beside $dx$.
+
+{/* reference-formula */}
+$
+\boxed{\frac{dy}{g(y)}=f(x)\,dx}
+$
+
+Integrate both sides:
+
+{/* reference-formula */}
+$
+\boxed{\int\frac{dy}{g(y)}=\int f(x)\,dx+C}
+$
+
+Keep the constant on one side only. Check any divisions: values excluded while separating may need to be tested separately in the original equation.
+
+### Worked example 1 — a product of functions
+
+Solve $\dfrac{dy}{dx}=(1+x^2)(1+y^2)$.
+
+$
+\begin{aligned}
+\frac{dy}{1+y^2}&=(1+x^2)\,dx,\\
+\int\frac{dy}{1+y^2}&=\int(1+x^2)\,dx,\\
+\tan^{-1}y&=x+\frac{x^3}{3}+C.
+\end{aligned}
+$
+
+The relation is the general solution. It may be left in inverse-trigonometric form; converting to $y=\tan(\cdots)$ can introduce branch restrictions.
+
+### Worked example 2 — a linear equation disguised as separable
+
+Solve $dy/dx=y+2$.
+
+$
+\begin{aligned}
+\frac{dy}{y+2}&=dx,\\
+\ln|y+2|&=x+C,\\
+y+2&=Ae^x.
+\end{aligned}
+$
+
+The non-zero constant $A$ absorbs the sign and exponential of the integration constant. The constant solution $y=-2$ is also included by $A=0$.
+
+### Worked example 3 — partial fractions
+
+Solve $\dfrac{dy}{dx}=\dfrac{1}{(x-1)(x-2)}$.
+
+$
+\begin{aligned}
+\frac{1}{(x-1)(x-2)}
+&=-\frac{1}{x-1}+\frac{1}{x-2},\\
+y&=-\ln|x-1|+\ln|x-2|+C.
+\end{aligned}
+$
+
+So $y=\ln\left|\dfrac{x-2}{x-1}\right|+C$, on an interval not crossing $x=1$ or $x=2$.
+
+## Homogeneous first-order equations
+
+A first-order, first-degree equation is homogeneous when it can be written as
+
+$
+\frac{dy}{dx}=F\left(\frac yx\right),
+$
+
+or when the numerator and denominator of a rational expression in $x,y$ are homogeneous functions of the same degree.
+
+Use the substitution
+
+{/* reference-formula */}
+$
+\boxed{y=vx,\qquad \frac{dy}{dx}=v+x\frac{dv}{dx}}
+$
+
+Here $v$ is a function of $x$. Replace $y/x$ by $v$, substitute the derivative, separate $v$ and $x$, and integrate. Finally replace $v$ by $y/x$.
+
+### Worked example — a homogeneous ratio
+
+Solve
+
+$
+\frac{dy}{dx}=\frac{x+y}{x-y}.
+$
+
+Put $y=vx$. Then
+
+$
+\begin{aligned}
+v+x\frac{dv}{dx}&=\frac{1+v}{1-v},\\
+x\frac{dv}{dx}&=\frac{1+v-v+v^2}{1-v}-v
+=\frac{1+v^2}{1-v}.
+\end{aligned}
+$
+
+Separate:
+
+$
+\frac{1-v}{1+v^2}\,dv=\frac{dx}{x}.
+$
+
+Integrate each term:
+
+$
+\tan^{-1}v-\frac12\ln(1+v^2)=\ln|x|+C.
+$
+
+Substitute $v=y/x$. The result is an implicit general solution; keep the logarithm domains consistent with the interval of the solution.
+
+**Alternative substitution.** If it is more convenient to treat $x$ as a function of $y$, put $x=vy$ and use $dx/dy=v+y\,dv/dy$. This is useful when the differential equation is naturally expressed in terms of $dx/dy$.
+
+## First-order linear equations in y(x)
+
+The standard form is
+
+$
+\frac{dy}{dx}+P(x)y=Q(x),
+$
+
+where $P$ and $Q$ are known functions of $x$ (constants are allowed).
+
+### Integrating factor
+
+The **integrating factor (IF)** is
+
+{/* reference-formula */}
+$
+\boxed{\mathrm{IF}=e^{\int P(x)\,dx}}
+$
+
+Multiply the complete equation by the IF. The left-hand side becomes the derivative of the product $y\times\mathrm{IF}$:
+
+$
+\begin{aligned}
+\mathrm{IF}\,\frac{dy}{dx}+P(x)\,\mathrm{IF}\,y
+&=Q(x)\,\mathrm{IF},\\
+\frac{d}{dx}(y\,\mathrm{IF})
+&=Q(x)\,\mathrm{IF}.
+\end{aligned}
+$
+
+Therefore:
+
+{/* reference-formula */}
+$
+\boxed{y\,\mathrm{IF}=\int Q(x)\,\mathrm{IF}\,dx+C}
+$
+
+### Worked example — solve and apply a condition
+
+Solve $y'+2y=e^x$, given $y(0)=1$.
+
+Here $P=2$, so $\mathrm{IF}=e^{2x}$.
+
+$
+\begin{aligned}
+e^{2x}y'+2e^{2x}y&=e^{3x},\\
+\frac{d}{dx}(e^{2x}y)&=e^{3x},\\
+e^{2x}y&=\frac13e^{3x}+C,\\
+y&=\frac13e^x+Ce^{-2x}.
+\end{aligned}
+$
+
+Use $y(0)=1$: $1=1/3+C$, so $C=2/3$. The particular solution is $y=\frac13e^x+\frac23e^{-2x}$.
+
+**Critical check:** the coefficient of $y$ must be read only after the coefficient of $dy/dx$ has been made 1. If the original equation is $a(x)y'+b(x)y=c(x)$, divide the entire equation by $a(x)$ first.
+
+## Linear equations in x(y)
+
+Some prescribed questions are given in the form
+
+$
+\frac{dx}{dy}+P_1(y)x=Q_1(y).
+$
+
+Treat $x$ as the dependent variable and $y$ as the independent variable. The method is identical; the integrating factor is a function of $y$.
+
+{/* reference-formula */}
+$
+\boxed{\mathrm{IF}=e^{\int P_1(y)\,dy}}
+$
+
+{/* reference-formula */}
+$
+\boxed{x\,\mathrm{IF}=\int Q_1(y)\,\mathrm{IF}\,dy+C}
+$
+
+**Worked example.** Solve $\dfrac{dx}{dy}+x=2e^y$.
+
+Here $P_1=1$ and $\mathrm{IF}=e^y$.
+
+$
+\begin{aligned}
+e^y\frac{dx}{dy}+e^yx&=2e^{2y},\\
+\frac{d}{dy}(xe^y)&=2e^{2y},\\
+xe^y&=e^{2y}+C.
+\end{aligned}
+$
+
+Hence $x=e^y+Ce^{-y}$.
+
+## Method selection and common errors
+
+| Check | Correct practice |
+|---|---|
+| The equation is separable | Separate first, integrate both sides, and check factors divided out |
+| The equation is homogeneous | Use $y=vx$ (or $x=vy$ when $x(y)$ is natural) |
+| The equation is linear | Normalize the derivative coefficient to 1 before finding the IF |
+| Initial value is supplied | Substitute into the general solution only after integration |
+| Degree is requested | First make a polynomial in derivatives; if impossible, degree is undefined |
+
+**Common errors to avoid**
+
+- Calling a DE's highest derivative power its order; order and degree are different.
+- Declaring a degree when a derivative appears inside $\sin$, $\exp$ or another non-polynomial function.
+- Forgetting the integration constant, or writing several arbitrary constants where one can be combined.
+- Using $y=vx$ without differentiating it: $dy/dx=v+x,dv/dx$.
+- Applying the integrating factor to only one term instead of the entire normalized equation.
+- Using $e^{\int Q\,dx}$ as the integrating factor; it is $e^{\int P\,dx}$.
+- Losing absolute values in logarithmic integrals or forgetting the interval restrictions.
+- Dividing by an expression that can be zero without checking the excluded solution in the original equation.
+
+## Rapid revision
+
+1. Find order from the highest derivative.
+2. Find degree only after making the equation polynomial in derivatives.
+3. Separate variables when the factors in $x$ and $y$ can be isolated.
+4. For homogeneous first-order equations, substitute $y=vx$.
+5. For $y'+Py=Q$, use $e^{\int Pdx}$.
+6. For $x'+P_1x=Q_1$ with differentiation in $y$, use $e^{\int P_1dy}$.
+7. Apply initial conditions after obtaining the general solution.
+
+[Formula Sheet](/topics/maths/differential-equations/formula-sheet/) · [Boards Questions](/topics/maths/differential-equations/boards-questions/) · [JEE Main](/topics/maths/differential-equations/jee-mains/) · [Resources and source audit](/topics/maths/differential-equations/resources/)
+
+<Callout tone="warning">
+**Provisional JEE Advanced extension — not confirmed for the 2027 examination.** The official JEE Advanced 2027 syllabus page still displayed “Coming soon” at the 29 December 2026 source check. The 2026 syllabus may be used only as a provisional reference. Its ordinary differential-equations scope includes forming a differential equation by eliminating arbitrary constants from a given family of curves, in addition to first-order differential-equation methods. Do not treat this extension as confirmed JEE Advanced 2027 content; no JEE Advanced question bank is included in this chapter.
+</Callout>
