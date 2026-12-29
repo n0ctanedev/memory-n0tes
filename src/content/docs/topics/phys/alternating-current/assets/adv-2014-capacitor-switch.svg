@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="sw-title sw-desc">
+  <title id="sw-title">JEE Advanced 2014 capacitor switching circuit</title>
+  <desc id="sw-desc">An AC source on the left feeds a capacitor through a changeover switch at terminal A, initially connected to B. Terminal D connects the capacitor to an ideal 50 volt battery and a 10 ohm resistor. The left branch current direction is indicated at the top wire.</desc>
+  <style>
+    .wire{fill:none;stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .source{fill:var(--n0ct-surface);stroke:var(--n0ct-primary);stroke-width:3}
+    .component{fill:none;stroke:var(--n0ct-accent);stroke-width:3;stroke-linecap:round}
+    .contact{fill:var(--n0ct-text-primary)}
+    .switch{fill:none;stroke:var(--n0ct-primary);stroke-width:4;stroke-linecap:round}
+    .label{fill:var(--n0ct-text-primary);font:18px var(--sl-font,sans-serif)}
+    .muted{fill:var(--n0ct-text-muted);font:15px var(--sl-font,sans-serif)}
+    .arrow{fill:none;stroke:var(--n0ct-secondary);stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+
+  <!-- AC branch and top wire with the initial current direction. -->
+  <path class="wire" d="M130 82H292M366 82H610V282H566"/>
+  <path class="wire" d="M130 282H610"/>
+  <path class="wire" d="M130 82V145M130 235V282"/>
+  <circle class="source" cx="130" cy="190" r="45"/>
+  <path class="component" d="M104 190C113 164 122 164 130 190S147 216 156 190"/>
+  <path class="arrow" d="M170 82H238M228 74L238 82L228 90"/>
+  <text class="muted" x="200" y="58" text-anchor="middle" fill="var(--n0ct-text-muted)">I(t)</text>
+
+  <!-- Changeover switch: A is shown connected to B. -->
+  <circle class="contact" cx="292" cy="82" r="7"/>
+  <circle class="contact" cx="366" cy="82" r="7"/>
+  <circle class="contact" cx="330" cy="140" r="7"/>
+  <path class="switch" d="M330 140L297 89"/>
+  <text class="label" x="274" y="67" fill="var(--n0ct-text-primary)">B</text>
+  <text class="label" x="376" y="67" fill="var(--n0ct-text-primary)">D</text>
+  <text class="label" x="342" y="145" fill="var(--n0ct-text-primary)">A</text>
+
+  <!-- Capacitor in the shared central branch. -->
+  <path class="wire" d="M330 147V190"/>
+  <path class="component" d="M308 190H352M308 203H352"/>
+  <path class="wire" d="M330 203V282"/>
+  <text class="label" x="365" y="204" fill="var(--n0ct-text-primary)">C = 20 μF</text>
+
+  <!-- Ideal 50 V battery and 10 ohm resistor in the right-hand branch. -->
+  <path class="wire" d="M610 112V169M610 225V282"/>
+  <path class="component" d="M589 169H631M598 225H622"/>
+  <text class="label" x="644" y="205" fill="var(--n0ct-text-primary)">50 V</text>
+  <path class="component" d="M566 282L556 270L544 294L532 270L520 294L508 270L496 282"/>
+  <path class="wire" d="M496 282H330"/>
+  <text class="label" x="530" y="326" text-anchor="middle" fill="var(--n0ct-text-primary)">R = 10 Ω</text>
+
+  <text class="muted" x="130" y="338" text-anchor="middle" fill="var(--n0ct-text-muted)">AC source</text>
+  <text class="muted" x="448" y="27" text-anchor="middle" fill="var(--n0ct-text-muted)">Switch from B to D at t = 7π / 6ω</text>
+</svg>

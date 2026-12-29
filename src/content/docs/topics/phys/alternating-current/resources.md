@@ -77,13 +77,63 @@ The chapter-wise paper records are from the [AcceleratePhysics JEE Main Alternat
 
 ## 6. JEE Advanced question-bank provenance
 
-**20 questions exactly · 1 official-paper-verified stem + 2 third-party historical records + 17 original practice questions.**
+**20 questions exactly · 12 official-paper questions + 6 third-party historical IIT-JEE records + 2 Allen published test questions + 0 original practice.**
 
-- **Official paper:** JEE (Advanced) 2023, Paper 1, Physics Q3, printed page 3/9 (PDF page 13). The original [official paper PDF](https://jeeadv.ac.in/past_qps/2023_1_English.pdf#page=13) and circuit were visually checked. The four options and source topology are preserved; the answers were derived from the circuit. No official final-answer-key verification is claimed.
-- **Third-party historical records:** IIT-JEE 2011, Paper 2, Q11 and IIT-JEE 2010, Paper 1, Q12, from [PYQBox's AC archive](https://www.pyqbox.com/iit-jee/alternating-current/). They are labelled third-party records, not official-paper-verified.
-- **Original practice:** 17 questions on RC charging/discharging, LR transients, ideal LC energy transfer, steady-state LCR and power-factor applications. One of these is an original phasor-geometry problem with a plotted series-LCR resultant; it is not presented as a past-paper question. All are labelled original, not PYQs.
+The bank is sourced only from real examination papers, third-party historical-paper transcriptions and published Allen test material. It contains **no custom/original practice questions**. Official-paper questions link directly to the JEE Advanced paper; the 2026 item links to the official final solutions PDF, which includes the question and answer key. Where an official final key is not linked, the working in the bank is independently derived and does not claim to be official-key-verified.
 
-The Advanced extension uses only the latest published 2026 syllabus reference pending publication of the official 2027 syllabus. Diagram-dependent historical questions that could not be reconstructed faithfully, and matching-format questions unsupported by the current Quiz response type, were not converted into artificial MCQs.
+### Official JEE (Advanced) papers — 12 questions
+
+| Year / paper | Question | Source | Verification treatment |
+|---|---|---|---|
+| 2014 Paper 1 | Q1 — AC current charging a capacitor before switching to a battery/resistor circuit | [Official paper PDF, p.1](https://jeeadv.ac.in/past_qps/2014_1.pdf#page=1) | Original paper/options and answer record checked; results recomputed. |
+| 2017 Paper 1 | Q6 — Series LCR resonance and frequency behaviour | [Official paper PDF, p.8](https://jeeadv.ac.in/past_qps/2017_1.pdf#page=8) | Official paper includes answers (B) and (C); independently checked. |
+| 2017 Paper 2 | Q9 — RMS voltage between three phase-shifted sinusoidal terminals | [Official paper PDF, p.8](https://jeeadv.ac.in/past_qps/2017_2.pdf#page=8) | Official paper source and historical answer (A), (D) checked; derivation repeated. |
+| 2018 Paper 1 | Q4 — Opposing RL branches and current maximum in a central wire | [Official paper PDF, p.3](https://jeeadv.ac.in/past_qps/2018_1.pdf#page=3) | Circuit, values and options checked against original; result independently derived. |
+| 2020 Paper 1 | Q4 — Angular momentum of a charged circular coil discharging in a magnetic field | [Official paper PDF, p.3](https://jeeadv.ac.in/past_qps/2020_1_English.pdf#page=3) | Diagram, values and choices checked against original; impulse independently derived. |
+| 2021 Paper 2 | Q11 — Series lamp-capacitor circuit, RMS voltages and capacitance | [Official paper PDF, p.6](https://jeeadv.ac.in/past_qps/2021_2_English.pdf#page=6) | One item from a linked shared stem; companion subpart is not counted again. Numerical result follows the approximation printed in the question. |
+| 2022 Paper 1 | Q7 — Induced emf driving an ideal LC circuit | [Official paper PDF, p.11](https://jeeadv.ac.in/past_qps/2022_1_English.pdf#page=11) | Circuit values and numerical response checked against the official paper; energy calculation independently checked. |
+| 2023 Paper 1 | Q3 — RC switching network | [Official paper PDF, p.13](https://jeeadv.ac.in/past_qps/2023_1_English.pdf#page=13) | Original circuit visually checked; all four statements independently derived. No official final-key verification is claimed. |
+| 2023 Paper 1 | Q16 — Series LCR current, quality factor, bandwidth and peak power | [Official paper PDF, p.19](https://jeeadv.ac.in/past_qps/2023_1_English.pdf#page=19) | Matching data and choices checked; values independently recomputed. |
+| 2024 Paper 1 | Q17 — RL switching followed by LC oscillation | [Official paper PDF, p.18](https://jeeadv.ac.in/documents/JEEAdv2024_Paper1_English.pdf#page=18) | Original switching sequence and values retained; mapping independently derived. |
+| 2025 Paper 1 | Q15 — Match electrical loads to AC current waveforms | [Official paper PDF, printed p.12 / PDF p.21](https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=21) | Five waveform shapes and the official matching answer (A) checked against the paper. A themed SVG redraw is used to keep the plots legible. |
+| 2026 Paper 1 | Q2 — Coupled long and shorted solenoids in a capacitor circuit | [Official final solutions PDF, Q2](https://jeeadv.ac.in/documents/p1_solutions_final.pdf#page=13) | Official final key gives (C); mutual-inductance and effective-inductance derivation independently checked. |
+
+### Third-party historical IIT-JEE paper records — 6 questions
+
+These items are transcribed or reproduced by educational archives and publishers. They are included as **third-party paper records — not official-paper-scan-verified**. Their answer reasoning has been checked independently.
+
+| Claimed year / paper | Topic | Source |
+|---|---|---|
+| IIT-JEE 2006 | RC charging: capacitor charge at one and two time constants | [PracBee historical question record](https://hive.pracbee.com/jee-advanced/questions/2006/physics/alternating-current/mguoq4h4) |
+| IIT-JEE 2006 | LC switching: maximum current from the initially charged capacitor | [PracBee historical question record](https://hive.pracbee.com/jee-advanced/questions/2006/physics/alternating-current/mguoq5ri) |
+| IIT-JEE 2007 Paper 2 | AC-excited iron-core conducting ring and average levitating force | [PhysicsCircle historical question record](https://physicscircle.in/pyq-electromagnetic-induction-lenzs-law-eddy-currents-and-induced-electric-field) |
+| IIT-JEE 2010 | Series RC bulb brightness as source frequency increases | [Edubull publisher's AC PYQ compilation](https://www.edubull.com/Content/eRepository/SubjectContent/Exercises/02_Alternating_Current_Exercise.pdf#page=20) |
+| IIT-JEE 2011 Paper 2 | Series RC circuit with and without a dielectric in the capacitor | [PracBee question record](https://hive.pracbee.com/jee-advanced/questions/2011/physics/alternating-current/1l2lfejkq) |
+| IIT-JEE 2011 Paper 2 | Series RC impedance and time constant | [PracBee question record](https://hive.pracbee.com/jee-advanced/questions/2011/physics/alternating-current/1l2lfj7op) |
+
+The 2007 conducting-ring item is cross-topic with electromagnetic induction; it is retained because the original historical question explicitly uses an AC-excited coil and induced ring current. The bank labels its provenance rather than claiming that the source scan was checked on the official exam site.
+
+### Published Allen test questions — 2 questions
+
+These are **publisher test/sample questions**, not past-paper questions from an actual JEE Advanced sitting.
+
+| Source | Question | Source |
+|---|---|---|
+| Allen Target JEE (Advanced) 2019 Paper 2 | Q3 — Series LR circuit instantaneous voltage drops and inductive reactance | [Allen published test PDF, p.10](https://dlp.allen.ac.in/aiot/pdf/test01/JEE-ADVANCED-Paper-2-English.pdf#page=10) |
+| Allen Target JEE (Advanced) 2019 Paper 2 | Q5 — Piecewise square-wave voltage applied to an ideal inductor | [Allen published test PDF, p.10](https://dlp.allen.ac.in/aiot/pdf/test01/JEE-ADVANCED-Paper-2-English.pdf#page=10) |
+
+### Quota and authenticity audit
+
+| Tier | Count |
+|---|---:|
+| Official JEE (Advanced) papers | 12 |
+| Third-party historical IIT-JEE records | 6 |
+| Allen published test questions | 2 |
+| Original/custom practice | **0** |
+| **Total** | **20** |
+
+Question formats are kept faithful to the source: multi-correct choices remain multi-correct Quiz items, numerical-response questions use fill-in answers, and matching-list problems preserve the printed lists and answer mappings. The 2021 linked lamp/capacitor subpart is counted as a single stem. No fabricated year, session, shift, paper number, answer key, diagram or past-paper label is introduced.
+
 
 ## 7. NEET question-bank provenance
 
@@ -109,13 +159,14 @@ The chapter includes original, transparent-background, theme-token SVG diagrams 
 - `ac-wave.svg` — one full sinusoidal cycle with zero crossings and quarter-period markers.
 - `ac-phasor.svg` — resistor, inductor, capacitor and supply-voltage phasors for an inductive series-LCR condition.
 - `series-lcr.svg` — a single-path AC source, resistor, inductor and capacitor circuit.
-- `ac-generator.svg` — rotating coil, field direction, slip rings and stationary brushes.
-- `transformer.svg` — primary/secondary windings and shared laminated core.
+- `ac-generator.svg` — three-dimensional perspective of the N/S pole shoes, rotating armature, projecting shaft, two electrically separate slip rings, stationary carbon brushes and the external load circuit. The armature ends are wired separately to the two rings.
+- `adv-2014-capacitor-switch.svg` — themed reproduction of the changeover-switch, AC source, capacitor, battery and resistor topology from JEE (Advanced) 2014 Paper 1 Q1.
+- `transformer.svg` — two-panel construction diagram matching the supplied reference: step-up transformer above and step-down transformer below, with source, P/S terminals, different turn counts, a shared laminated rectangular core and output load.
+- `jee-adv-2025-ac-waveforms.svg` — five source-matched current-versus-phase plots for JEE (Advanced) 2025 Paper 1 Q15.
 - `adv-rc-switch.svg` — the component topology and branch labels from JEE (Advanced) 2023 Paper 1 Physics Q3, based on the original official-paper figure. The official scan remains the source of truth.
 - `main-resonance-response.svg` — a schematic current-versus-angular-frequency resonance curve used for the original JEE Main graphical practice item.
-- `adv-series-lcr-phasor-practice.svg` — an original 3–4–5 voltage-phasor triangle used for the original JEE Advanced graphical practice item.
 
-No image-dependent JEE Main/NEET stem was reconstructed without a usable source figure. The custom diagrams are original schematics, not claimed as NCERT or examination artwork. Responsive fit, text contrast and palette-token usage were checked against the SVG source.
+No image-dependent JEE Main/NEET stem was reconstructed without a usable source figure. The project-made SVGs are themed redraws of the cited question diagrams or the geometry explicitly described in the chapter; they are not represented as source-native scans. Responsive fit, text contrast and palette-token usage were checked against the SVG source.
 
 ## 10. Completion and scope checklist
 
@@ -126,7 +177,7 @@ No image-dependent JEE Main/NEET stem was reconstructed without a usable source 
 - [x] General MCQ: 25 native Quiz blocks, with source tiers and original practice separated.
 - [x] Boards Questions: 30 numbered worked responses, including a source-labelled 2025 CHSE PYQ.
 - [x] JEE Main: 20 questions with third-party paper provenance and checked answers.
-- [x] JEE Advanced: 20 questions with official, third-party and original tiers separated.
+- [x] JEE Advanced: 20 sourced questions (12 official-paper, 6 third-party historical and 2 Allen test); zero original/custom practice.
 - [x] NEET: 20 questions with third-party and original tiers separated.
 - [x] Both maintainer-supplied revision videos embedded; metadata is not invented.
 - [x] Theme-aware visual assets created and source/diagram decisions recorded.
