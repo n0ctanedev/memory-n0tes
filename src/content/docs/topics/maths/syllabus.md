@@ -79,6 +79,13 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Unit 3: matrices and matrix algebra; types; determinants of order 2 and 3; adjoint and inverse; consistency and simultaneous linear equations in two or three variables.
 - **JEE-only emphasis:** the complete JEE unit combines matrix and determinant coverage; check the linked Determinants entry as well.
 
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Real rectangular matrices; equality, addition, scalar and matrix products, and transpose.
+- Elementary row and column transformations; determinants up to order 3; adjoint and inverse; symmetric and skew-symmetric matrices and their properties; systems of two or three linear equations.
+- Matrix/determinant overlap is intentional: use the companion M4 entry for determinant-specific treatment.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
+
 **NEET UG 2026:** Not applicable.
 
 ### M4. Determinants
@@ -118,6 +125,12 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Derivatives of sums, differences, products and quotients; trigonometric, inverse trigonometric, logarithmic, exponential, composite and implicit functions; derivatives up to order two.
 - **JEE-only/expanded scope:** limits and simple-function graphs are explicitly listed in the JEE unit and are not separately detailed in the CHSE Class XII chapter text.
 
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Differential calculus includes limits, continuity and derivatives of algebraic, trigonometric, inverse-trigonometric, exponential and logarithmic functions; sums, differences, products, quotients and the chain rule.
+- The 2026 syllabus also lists L’Hospital’s rule for function limits. Keep this JEE-only limit method separate from the CHSE core.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
+
 **NEET UG 2026:** Not applicable.
 
 ### M6. Applications of Derivatives
@@ -131,6 +144,11 @@ Chapter names without links have no overview file in this repository snapshot. L
 **JEE Main 2027**
 - Unit 7: rates of change; monotonic increasing/decreasing functions; maxima and minima of functions of one variable.
 - Included. Do not classify these as JEE-only merely because a problem is difficult.
+
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Differential calculus also includes tangent and normal, increasing/decreasing functions, second-order derivatives, maxima/minima, Rolle’s theorem and Lagrange’s mean value theorem. See M5 for limits and derivative rules.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
 
 **NEET UG 2026:** Not applicable.
 
@@ -149,6 +167,12 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Definite integrals, Fundamental Theorem of Calculus and their properties.
 - Included. Compare the precise standard forms before classifying any formula as an extension.
 
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Integral calculus includes integration as the inverse process of differentiation; standard indefinite integrals; definite integrals as limits of sums and their properties; and the Fundamental Theorem of Integral Calculus.
+- Methods listed include integration by parts, partial fractions and substitution. This overlaps the CHSE methods; classify broader practice by the actual method, not difficulty.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
+
 **NEET UG 2026:** Not applicable.
 
 ### M8. Applications of the Integrals
@@ -159,6 +183,11 @@ Chapter names without links have no overview file in this repository snapshot. L
 **JEE Main 2027**
 - Unit 8 includes areas of regions bounded by simple curves in standard forms.
 - Included; preserve the CHSE standard-form restriction in Board Notes and separately label any verified broader entrance method.
+
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Applications of definite integrals include finding areas of regions bounded by simple curves. Preserve the exact curve and standard-form scope stated in the examination syllabus.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
 
 **NEET UG 2026:** Not applicable.
 
@@ -173,6 +202,12 @@ Chapter names without links have no overview file in this repository snapshot. L
 **JEE Main 2027**
 - Unit 9: ordinary differential equations, order and degree; separation of variables; homogeneous and first-order linear differential equations.
 - Included in the official 2027 Paper 1 syllabus.
+
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Ordinary differential equations: formation by eliminating arbitrary constants from a family of curves; solution of first-order, first-degree homogeneous equations; separation of variables; and first-order linear equations.
+- Formation is an extension to the CHSE/JEE Main outline documented in this chapter. No JEE Advanced question bank is currently included.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
 
 **NEET UG 2026:** Not applicable.
 
@@ -190,6 +225,12 @@ Chapter names without links have no overview file in this repository snapshot. L
 - Unit 12: vectors and scalars; vector addition; components in two and three dimensions; scalar and vector products.
 - Included. JEE's component/vector-space wording is broader than the brief CHSE unit outline; verify exact topic relevance before placing extra methods in the Board section.
 
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Vector addition; scalar (dot) product; vector (cross) product; scalar and vector triple products and their geometric interpretations.
+- Scalar and vector triple products are entrance extensions beyond the CHSE vector-product outline.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
+
 **NEET UG 2026:** Not applicable.
 
 ### M11. Three-Dimensional Geometry
@@ -205,6 +246,12 @@ Chapter names without links have no overview file in this repository snapshot. L
 **JEE Main 2027**
 - Unit 11: coordinates of points in space; distance and section formula; direction ratios and direction cosines; angle between intersecting lines; equation of a line; skew lines and shortest distance between them.
 - JEE Main Unit 11 includes space coordinates, distance and section formula, direction ratios/cosines, intersecting-line angles, skew lines and shortest distance. The skew-line and shortest-distance topics are also expressly in the CHSE 2023 Class XII Mathematics syllabus; do not label them JEE-only.
+
+
+**JEE Advanced 2026 — latest published syllabus reference**
+- Three-dimensional analytical geometry includes points in space, distance, direction ratios/cosines, line equations, skew lines, shortest distance, equations of planes, point-to-plane distance, angles between lines, planes and a line with a plane, and coplanarity of lines.
+- Plane-related material is an Advanced extension; it is not part of the CHSE core or the JEE Main 2027 line-geometry scope.
+- **Session boundary:** the official JEE Advanced 2027 syllabus page still displayed “Coming soon” on 29 December 2026; the 2026 list is a reference only, not confirmed 2027 scope.
 
 **NEET UG 2026:** Not applicable.
 
