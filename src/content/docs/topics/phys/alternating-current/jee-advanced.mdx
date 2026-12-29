@@ -1,0 +1,298 @@
+---
+title: "Alternating Current — JEE Advanced"
+description: "20 advanced questions on RC, LR, LC and series LCR circuits, with historical paper records clearly separated from original practice."
+sidebar:
+  label: "JEE Advanced"
+  order: 7
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import advRcCircuitSvg from './assets/adv-rc-switch.svg?raw';
+import advPhasorSvg from './assets/adv-series-lcr-phasor-practice.svg?raw';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Alternating Current — JEE Advanced
+
+**20 questions exactly · 1 official-paper-verified PYQ + 2 third-party historical paper records + 17 original practice questions**
+
+<Callout tone="warning" title="Syllabus status">
+  The latest official JEE Advanced syllabus available on 29 December 2026 is the 2026 syllabus. The official 2027 syllabus page still says it is coming soon. The 2026 scope explicitly includes RC, LR, LC and series LCR circuits with DC and AC sources. The extension in the chapter notes and the original practice below are aligned to those circuit models; this page does not claim a confirmed JEE Advanced 2027 syllabus.
+</Callout>
+
+Historical stems from years before 2013 are labelled IIT-JEE. Both historical records below come from a third-party archive; neither is represented as official-paper-verified here. All original practice questions are identified as such.
+
+## Official-paper-verified PYQ
+
+<Quiz id="ac-adv-2023-p1-q3-rc-switching" autoNumber={true} autoSubmit={true}>
+**JEE (Advanced) 2023 · Paper 1 · Physics · Q3 · Multiple correct**
+
+In the circuit shown, the capacitor $C$ is initially uncharged and the key $K$ is open. In this condition, a current of $1\,\mathrm A$ flows through the $1\,\Omega$ resistor. The key is closed at time $t=t_0$. Which of the following statements are correct? Given $e^{-1}=0.36$.
+
+<ThemeSvg svg={advRcCircuitSvg} />
+
+- [x] (A) The value of the resistance $R$ is $3\,\Omega$.
+- [x] (B) For $t<t_0$, the value of current $I_1$ is $2\,\mathrm A$.
+- [x] (C) At $t=t_0+7.2\,\mu\mathrm s$, the current in the capacitor is $0.6\,\mathrm A$.
+- [x] (D) For $t\to\infty$, the charge on the capacitor is $12\,\mu\mathrm C$.
+
+**Working:** With the key open, the $1\,\Omega$ branch current is $1$ A. The $5$ V cell has its positive terminal on the right, so the potential difference between the right and left rails is $5+1(1)=6$ V. The $3\,\Omega$ branch therefore carries $6/3=2$ A from right to left, so (B) is true.
+
+The top branch has a $15$ V cell and a resistor $R$. Its current from left to right is $(15-6)/R=9/R$. Kirchhoff's current law gives $9/R=1+2=3$, hence $R=3\,\Omega$ and (A) is true.
+
+After closing the key, the capacitor sees the Thevenin resistance of the three upper branches in parallel, in series with the lower $3\,\Omega$ resistor:
+
+$
+R_{th}=3\parallel1\parallel3=0.6\,\Omega, \qquad R_{total}=3.6\,\Omega.
+$
+
+$
+\tau=R_{total}C=(3.6)(2\,\mu\mathrm F)=7.2\,\mu\mathrm s.
+$
+
+The open-circuit voltage across the rails is $6$ V, so the initial capacitor-branch current is $6/3.6=5/3$ A. At one time constant it is
+
+$
+i(\tau)=\frac53e^{-1}=\frac53(0.36)=0.6\,\mathrm A,
+$
+
+which verifies (C). At steady state the capacitor voltage is $6$ V, giving
+
+$
+Q_\infty=CV=(2\,\mu\mathrm F)(6\,\mathrm V)=12\,\mu\mathrm C,
+$
+
+so (D) is also true.
+
+**Source:** [Official JEE (Advanced) 2023 Paper 1 · Physics · Q3 · PDF page 13](https://jeeadv.ac.in/past_qps/2023_1_English.pdf#page=13). The source statement and circuit were checked against the original official paper image. The four answers above were independently derived from the circuit; no official final-answer-key verification is claimed here.
+</Quiz>
+
+## Third-party paper records — not official-paper-verified
+
+<Quiz id="ac-adv-iitjee-2011-p2-q11" autoNumber={true} autoSubmit={true}>
+**IIT-JEE 2011 · 10 April · Paper 2 · Q11**
+
+A series RC circuit is connected to an AC source of angular frequency $500\,\mathrm{rad\,s^{-1}}$. The magnitude of the impedance is $Z=R\sqrt{1.25}$. Find the time constant $RC$ in milliseconds.
+
+Enter the time constant in ms: [[4]]
+
+---
+
+**Working:** For a series RC circuit,
+
+$
+Z=\sqrt{R^2+X_C^2} =R\sqrt{1+\left(\frac1{\omega RC}\right)^2}.
+$
+
+Comparing with $R\sqrt{1.25}$ gives $1/(\omega RC)=0.5$. Thus $RC=2/\omega=2/500=0.004\,\mathrm s=4\,\mathrm{ms}$.
+
+**Third-party paper record — not official-paper-verified. Source:** IIT-JEE 2011, 10 April, Paper 2, Q11. [PYQBox AC question archive](https://www.pyqbox.com/iit-jee/alternating-current/). The stem and result are checked against the archive transcription; no official scan/key verification is claimed.
+</Quiz>
+
+<Quiz id="ac-adv-iitjee-2010-p1-q12" autoNumber={true} autoSubmit={true}>
+**IIT-JEE 2010 · 11 April · Paper 1 · Q12**
+
+A capacitor and an incandescent bulb are connected in series to an AC source of fixed RMS voltage. The source frequency is increased continuously. What happens to the brightness of the bulb?
+
+- [ ] It decreases continuously.
+- [x] It increases.
+- [ ] It remains unchanged.
+- [ ] It first increases and then decreases.
+
+**Working:** For a series RC circuit, $Z=\sqrt{R^2+X_C^2}$ and $X_C=1/(2\pi fC)$. Increasing $f$ decreases $X_C$ and therefore decreases $Z$. The current through the bulb rises, so its power and brightness increase.
+
+**Third-party paper record — not official-paper-verified. Source:** IIT-JEE 2010, 11 April, Paper 1, Q12. [PYQBox AC question archive](https://www.pyqbox.com/iit-jee/alternating-current/). The archive supplies a historical transcription; the reasoning is independently checked.
+</Quiz>
+
+## Original Advanced-level practice — not PYQs
+
+<Quiz id="ac-adv-practice-003" autoNumber={true} autoSubmit={true}>
+A $10\,\mathrm V$ DC source charges an initially uncharged $10\,\mu\mathrm F$ capacitor through a $20\,\mathrm{k}\Omega$ resistor. Find the charge on the capacitor at $t=RC$.
+
+Enter the charge in $\mu\mathrm C$ (round to 1 decimal place): [[63.2]]
+
+---
+
+**Working:** $\tau=RC=(20\times10^3)(10\times10^{-6})=0.2$ s. The final charge is $Q_f=CE=100\,\mu$C. At one time constant, $Q=Q_f(1-e^{-1})=63.2\,\mu$C.
+</Quiz>
+
+<Quiz id="ac-adv-practice-004" autoNumber={true} autoSubmit={true}>
+An initially charged capacitor has charge $80\,\mu\mathrm C$. It discharges through a $50\,\mathrm{k}\Omega$ resistor and a $10\,\mu\mathrm F$ capacitor. Find the remaining charge after $1.0$ s.
+
+Enter the charge in $\mu\mathrm C$ (round to 1 decimal place): [[10.8]]
+
+---
+
+**Working:** $\tau=RC=0.5$ s. Therefore $t=2\tau$ and $q=Q_0e^{-t/\tau}=80e^{-2}=10.83\,\mu$C.
+</Quiz>
+
+<Quiz id="ac-adv-practice-005" autoNumber={true} autoSubmit={true}>
+A $12\,\mathrm V$ DC source is connected at $t=0$ to a series LR circuit with $R=6\,\Omega$ and $L=3\,\mathrm H$. Find the current after $0.5$ s.
+
+Enter the current in A (round to 2 decimal places): [[1.26]]
+
+---
+
+**Working:** $\tau=L/R=0.5$ s. The steady current is $E/R=2$ A. At one time constant, $i=(E/R)(1-e^{-1})=1.264$ A.
+</Quiz>
+
+<Quiz id="ac-adv-practice-006" autoNumber={true} autoSubmit={true}>
+A current of $3\,\mathrm A$ flows in an LR circuit when the DC source is removed and the inductor discharges through $R=4\,\Omega$. If $L=2\,\mathrm H$, find the current after $0.5$ s.
+
+Enter the current in A (round to 2 decimal places): [[1.10]]
+
+---
+
+**Working:** The decay time constant is $\tau=L/R=0.5$ s. Thus $i=I_0e^{-t/\tau}=3e^{-1}=1.104$ A.
+</Quiz>
+
+<Quiz id="ac-adv-practice-007" autoNumber={true} autoSubmit={true}>
+An ideal LC circuit has $L=20\,\mathrm{mH}$ and $C=5\,\mu\mathrm F$. Find its natural frequency.
+
+Enter the frequency in Hz (nearest whole number): [[503]]
+
+---
+
+**Working:** $f_0=1/(2\pi\sqrt{LC})$. Here $LC=10^{-7}\,\mathrm{s^2}$, so $f_0\approx503.3$ Hz.
+</Quiz>
+
+<Quiz id="ac-adv-practice-008" autoNumber={true} autoSubmit={true}>
+An ideal capacitor of capacitance $20\,\mu\mathrm F$ is initially charged to $2\,\mathrm V$ and connected to an inductor of $5\,\mathrm{mH}$. Find the maximum current during the LC oscillation.
+
+Enter the maximum current in A (round to 3 decimal places): [[0.126]]
+
+---
+
+**Working:** Conservation of energy gives $Q_0^2/(2C)=LI_{max}^2/2$. Hence $I_{max}=Q_0/\sqrt{LC}=CV_0/\sqrt{LC}=V_0\sqrt{C/L}$. Substituting gives $2\sqrt{20\times10^{-6}/(5\times10^{-3})}=0.1265$ A.
+</Quiz>
+
+<Quiz id="ac-adv-practice-009" autoNumber={true} autoSubmit={true}>
+In an ideal LC oscillator, the capacitor charge is $q=Q_0/2$ at a particular instant. What fraction of the total energy is stored in the inductor's magnetic field?
+
+- [ ] $1/4$
+- [ ] $1/2$
+- [x] $3/4$
+- [ ] $\sqrt3/2$
+
+**Working:** Capacitor energy fraction is $U_C/U= q^2/Q_0^2=(1/2)^2=1/4$. Total energy is conserved, so the inductor stores the remaining $3/4$.
+</Quiz>
+
+<Quiz id="ac-adv-practice-010" autoNumber={true} autoSubmit={true}>
+A series LCR circuit has $R=10\,\Omega$, $X_L=16\,\Omega$ and $X_C=4\,\Omega$. Find its impedance.
+
+Enter the impedance in ohms (round to 2 decimal places): [[15.62]]
+
+---
+
+**Working:** Net reactance is $12\,\Omega$. Hence $Z=\sqrt{10^2+12^2}=\sqrt{244}=15.62\,\Omega$.
+</Quiz>
+
+<Quiz id="ac-adv-practice-011" autoNumber={true} autoSubmit={true}>
+For the circuit in the preceding problem, find the phase angle between supply voltage and current. Take voltage leading current as positive.
+
+Enter the phase angle in degrees (round to 1 decimal place): [[50.2]]
+
+---
+
+**Working:** $\tan\phi=(X_L-X_C)/R=12/10=1.2$. Thus $\phi=\tan^{-1}(1.2)=50.2^\circ$. The net circuit is inductive.
+</Quiz>
+
+<Quiz id="ac-adv-practice-012" autoNumber={true} autoSubmit={true}>
+A series LCR circuit has $R=15\,\Omega$ and is supplied by $120\,\mathrm V$ RMS. Its power factor is $0.6$ lagging. Find the average power consumed.
+
+Enter the power in W (round to 1 decimal place): [[345.6]]
+
+---
+
+**Working:** For a series LCR circuit, $\cos\phi=R/Z$, so $Z=R/0.6=15/0.6=25\,\Omega$. Hence $I=V/Z=120/25=4.8$ A and $P=VI\cos\phi=120(4.8)(0.6)=345.6$ W.
+
+</Quiz>
+
+<Quiz id="ac-adv-practice-013" autoNumber={true} autoSubmit={true}>
+A series LCR circuit is at resonance. Its source voltage is $100\,\mathrm V$ RMS and its resistance is $10\,\Omega$. Find the RMS voltage across the inductor if $L=0.4\,\mathrm H$ and $C=25\,\mu\mathrm F$.
+
+Enter the voltage in V (nearest whole number): [[1265]]
+
+---
+
+**Working:** At resonance, $I=V/R=10$ A. $\omega_0=1/\sqrt{LC}=1/\sqrt{10^{-5}}=316.23\,\mathrm{rad\,s^{-1}}$. Thus $X_L=\omega_0L=126.49\,\Omega$ and $V_L=IX_L\approx1265$ V. The capacitor voltage has the same magnitude and opposite phasor direction.
+</Quiz>
+
+<Quiz id="ac-adv-original-phasor-practice" autoNumber={true} autoSubmit={true}>
+**Original graphical practice · Series LCR phasor resultant · not a PYQ**
+
+The diagram shows the RMS voltage phasors of a series LCR circuit. Find the power factor and identify the phase relation between the supply voltage and current.
+
+<ThemeSvg svg={advPhasorSvg} />
+
+- [ ] $0.8$ leading; current leads voltage.
+- [x] $0.6$ lagging; current lags voltage.
+- [ ] $0.8$ lagging; current lags voltage.
+- [ ] $0.6$ leading; current leads voltage.
+
+**Explanation:** The phasor triangle has resistor-voltage component $3$ and supply-voltage resultant $5$. Thus $\cos\phi=V_R/V=3/5=0.6$. The net reactive component points upward, so $X_L>X_C$: the circuit is inductive, supply voltage leads and current lags.
+
+</Quiz>
+
+<Quiz id="ac-adv-practice-015" autoNumber={true} autoSubmit={true}>
+An ideal capacitor is connected to a sinusoidal source $v=V_m\sin\omega t$. Which expression gives the current?
+
+- [ ] $i=\omega CV_m\sin\omega t$
+- [x] $i=\omega CV_m\cos\omega t$
+- [ ] $i=(V_m/\omega C)\sin\omega t$
+- [ ] $i=CV_m\sin(\omega t-\pi/2)$
+
+**Working:** $i=C\,dv/dt=\omega CV_m\cos\omega t$. Current leads voltage by $90^\circ$.
+</Quiz>
+
+<Quiz id="ac-adv-practice-016" autoNumber={true} autoSubmit={true}>
+A series RC circuit has $R=30\,\Omega$, $C=100\,\mu\mathrm F$ and is connected to a $50\,\mathrm{Hz}$ source. Find the impedance magnitude.
+
+Enter the impedance in ohms (round to 2 decimal places): [[43.74]]
+
+---
+
+**Working:** $X_C=1/(2\pi fC)=31.83\,\Omega$. Therefore $Z=\sqrt{30^2+31.83^2}=43.74\,\Omega$.
+
+</Quiz>
+
+<Quiz id="ac-adv-practice-017" autoNumber={true} autoSubmit={true}>
+A series LR circuit has $R=12\,\Omega$ and $L=0.08\,\mathrm H$ and is connected to a $50\,\mathrm{Hz}$ source. Find its power factor.
+
+Enter the power factor (round to 3 decimal places): [[0.431]]
+
+---
+
+**Working:** $X_L=2\pi fL=25.13\,\Omega$. Hence $Z=\sqrt{12^2+25.13^2}=27.85\,\Omega$, and $\cos\phi=R/Z=0.431$ (lagging).
+</Quiz>
+
+<Quiz id="ac-adv-practice-018" autoNumber={true} autoSubmit={true}>
+An ideal series LC circuit has $L=0.5\,\mathrm H$ and $C=8\,\mu\mathrm F$. Find its resonant angular frequency.
+
+Enter the angular frequency in rad/s: [[500]]
+
+---
+
+**Working:** $\omega_0=1/\sqrt{LC}=1/\sqrt{0.5(8\times10^{-6})}=500\,\mathrm{rad\,s^{-1}}$.
+</Quiz>
+
+<Quiz id="ac-adv-practice-019" autoNumber={true} autoSubmit={true}>
+A series LCR circuit is driven by a fixed RMS voltage. At resonance the current is $5\,\mathrm A$. If the resistance is reduced by $20\%$ with all other parameters and the source voltage fixed, what is the new resonant current?
+
+Enter the current in A (round to 2 decimal places): [[6.25]]
+
+---
+
+**Working:** At resonance $I=V/R$. Reducing resistance to $0.8R$ increases the current by $1/0.8=1.25$. The new current is $6.25$ A.
+</Quiz>
+
+<QuizResults />
+
+## Scope and provenance
+
+- **Official-paper-verified:** one JEE (Advanced) 2023 Paper 1 Physics question (Q3); the original stem and circuit were checked against the official PDF image. Its answer was independently derived; no official answer-key verification is claimed.
+- **Third-party paper records:** two historical IIT-JEE transcriptions (2011 Paper 2 Q11 and 2010 Paper 1 Q12), both clearly labelled not official-paper-verified.
+- **Original practice:** 17 Advanced-level questions written for this bank. They are not presented as past-paper questions.
+- The bank avoids converting matching-column and figure-dependent historical questions into unsupported single-answer quizzes. A shared-stem 2021 multi-part record was excluded because splitting its linked subparts would break the project's one-question-per-shared-stem rule.
+- The 2026 JEE Advanced syllabus is the latest available mapping at the time of writing. Recheck the official syllabus when the 2027 version is released.
