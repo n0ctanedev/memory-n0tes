@@ -1,0 +1,259 @@
+---
+title: "Differential Equations — JEE Main"
+description: "20 third-party paper records and worked solutions for JEE Main Differential Equations."
+sidebar:
+  label: "JEE Main"
+  order: 6
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+
+# Differential Equations — JEE Main
+
+**20 questions exactly · all are third-party paper records, not independently verified against the original NTA question-booklets.**
+
+Question wording and paper locators were collected from a secondary chapter-wise paper archive. The archive is not the NTA or an IIT source. The solutions below are independently worked, but an independently recomputed answer does not authenticate the paper identity. The source label is therefore kept explicit for every question.
+
+## Third-party paper records — not official-paper-verified
+
+<Quiz id="de-jee-main-2026-02-apr-s1-q17">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Q17** · [Question locator](https://abackjobs.com/exams/jee-main/2026/2-april/shift-1/maths/q17)
+
+A curve $y=f(x)$ passes through $(1,e)$ and satisfies $dy=y(2+\ln x)\,dx$. Find $f(e)$. Enter the exact expression using `e` and parentheses.
+
+Exact response: [[e^(2e)]]
+
+---
+
+**Worked solution:** Separate: $dy/y=(2+\ln x)dx$. Integrate: $\ln y=2x+x\ln x-x+C=x+x\ln x+C$. Using $y(1)=e$ gives $C=0$. At $x=e$, $\ln f(e)=2e$, so $f(e)=e^{2e}$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-02-apr-s1-q20">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 1 · Q20** · [Question locator](https://abackjobs.com/exams/jee-main/2026/2-april/shift-1/maths/q20)
+
+The curve satisfies $(1+\sin x)y'+(y+1)\cos x=0$ and $y(0)=0$. If $y(\alpha)=-\frac12$ for $0<\alpha<\pi$, find $\alpha$. Enter radians as `pi/2`.
+
+Exact response: [[pi/2]]
+
+---
+
+**Worked solution:** The left side is $\frac{d}{dx}[(1+\sin x)(y+1)]$. Therefore $(1+\sin x)(y+1)$ is constant. At $x=0,y=0$ the constant is 1. At $y=-1/2$, $(1+\sin\alpha)/2=1$, so $\sin\alpha=1$ and $\alpha=\pi/2$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-02-apr-s2-q20">
+**Third-party paper record · JEE Main 2026 · 2 April · Shift 2 · Q20** · [Question locator](https://abackjobs.com/exams/jee-main/2026/2-april/shift-2/maths/q20)
+
+For $y>1$, $2y^2\frac{dx}{dy}-2xy+x^2=0$ and $x(e)=e$. Find $x(e^2)$. Enter the exact expression.
+
+Exact response: [[2e^2/3]]
+
+---
+
+**Worked solution:** Put $x=vy$. Then $dx/dy=v+yv'$. Substitution gives $2v+2yv'-2v+v^2=0$, hence $yv'=-v^2/2$. Separate: $dv/v^2=-dy/(2y)$. Integrating gives $1/v=\frac12\ln y+C$. Since $x(e)=e$, $v(e)=1$, so $C=1/2$. Thus $x=2y/(1+\ln y)$ and $x(e^2)=2e^2/3$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-04-apr-s1-q20">
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 1 · Q20** · [Question locator](https://abackjobs.com/exams/jee-main/2026/4-april/shift-1/maths/q20)
+
+The solution of $\frac{dy}{dx}=(1+x+x^2)(1-y+y^2)$ satisfies $y(0)=\frac12$. Find $2y(1)-1$. Enter the exact expression using `sqrt`, `tan` and `pi`.
+
+Exact response: [[sqrt(3)*tan(11*sqrt(3)/12)]]
+
+---
+
+**Worked solution:** Separate: $dy/(y^2-y+1)=(1+x+x^2)dx$. Since $y^2-y+1=(y-1/2)^2+3/4$, the left integral is $2/\sqrt3\tan^{-1}((2y-1)/\sqrt3)$. The right integral is $x+x^2/2+x^3/3+C$. The initial value gives $C=0$. At $x=1$, $\tan^{-1}((2y(1)-1)/\sqrt3)=11\sqrt3/12$, so the requested value is $\sqrt3\tan(11\sqrt3/12)$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-04-apr-s2-q19">
+**Third-party paper record · JEE Main 2026 · 4 April · Shift 2 · Q19** · [Question locator](https://abackjobs.com/exams/jee-main/2026/4-april/shift-2/maths/q19)
+
+Solve the linear equation $y'+P(x)y=2+e^{-2x}$, where $P(x)=\frac{6x^2+(3x^2+2x^3+4)e^{-2x}}{(x^3+2)(2+e^{-2x})}$, and $y(0)=\frac32$. If $y(1)=\alpha(2+e^{-2})$, find $\alpha$.
+
+Exact response: [[13/12]]
+
+---
+
+**Worked solution:** An integrating factor is $I=(x^3+2)/(2+e^{-2x})$, since $I'/I=P(x)$. Multiplying gives $(Iy)'=x^3+2$. Therefore $Iy=x^4/4+2x+C$. At $x=0$, $I(0)=2/3$ and $y(0)=3/2$, so $C=1$. At $x=1$, $I(1)=3/(2+e^{-2})$ and $Iy=1/4+2+1=13/4$. Hence $y(1)=\frac{13}{12}(2+e^{-2})$, so $\alpha=13/12$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-05-apr-s2-q25">
+**Third-party paper record · JEE Main 2026 · 5 April · Shift 2 · Q25** · [Question locator](https://abackjobs.com/exams/jee-main/2026/5-april/shift-2/maths/q25)
+
+The function $y$ satisfies $\sqrt{\tan x}\,dy=(\sec^3x-\tan^{3/2}x\,y)dx$ and $y(\pi/4)=6\sqrt2/5$. If $y(\pi/3)=4\alpha/5$, find $\alpha$. Enter the exact expression.
+
+Exact response: [[7*sqrt(3)/2]]
+
+---
+
+**Worked solution:** Rearrange to $y'+y\tan x=\sec^3x/\sqrt{\tan x}$. The integrating factor is $\sec x$, so $(y\sec x)'=\sec^4x/\sqrt{\tan x}$. Put $t=\sqrt{\tan x}$; then the integral is $2t+2t^5/5$. At $x=\pi/4$, $t=1$ and $y\sec x=12/5$, so the integration constant is zero. At $x=\pi/3$, $t=\sqrt3$ and $y\sec x=28\sqrt3/5$. Since $\sec(\pi/3)=2$, $y(\pi/3)=14\sqrt3/5=4\alpha/5$. Thus $\alpha=7\sqrt3/2$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-06-apr-s1-q25">
+**Third-party paper record · JEE Main 2026 · 6 April · Shift 1 · Q25** · [Question locator](https://abackjobs.com/exams/jee-main/2026/6-april/shift-1/maths/q25)
+
+The function satisfies $(x^2-x\sqrt{x^2-1})\,dy+(y(x-\sqrt{x^2-1})-x)\,dx=0$ and $y(1)=1$. Find $\lfloor y(\sqrt5)\sqrt5\rfloor$.
+
+Exact response: [[3]]
+
+---
+
+**Worked solution:** Rearrange and multiply by $x$ to identify the product derivative: $d(xy)=(x^2+x\sqrt{x^2-1})dx$. Hence $xy=\int x^2dx+\int x\sqrt{x^2-1}dx+C=x^3/3+(x^2-1)^{3/2}/3+C$. The condition $y(1)=1$ gives $C=2/3$. At $x=\sqrt5$, $xy\sqrt5=5y=\big(5\sqrt5+8\big)/3$; the requested floor of $y\sqrt5$ is $3$.
+</Quiz>
+
+<Quiz id="de-jee-main-2026-08-apr-s2-q17">
+**Third-party paper record · JEE Main 2026 · 8 April · Shift 2 · Q17** · [Question locator](https://abackjobs.com/exams/jee-main/2026/8-april/shift-2/maths/q17)
+
+The curve satisfies $x\sqrt{1-x^2}\,dy+(y\sqrt{1-x^2}-x\cos^{-1}x)dx=0$ and $y\to1$ as $x\to1^-$. Find $y(1/2)$. Enter the exact expression.
+
+Exact response: [[3-pi/sqrt(3)]]
+
+---
+
+**Worked solution:** Divide by $x\sqrt{1-x^2}$ to obtain $y'+y/x=\cos^{-1}x/\sqrt{1-x^2}$. The integrating factor is $x$, so $(xy)'=x\cos^{-1}x/\sqrt{1-x^2}$. Integration by parts gives $xy=-x-\sqrt{1-x^2}\cos^{-1}x+C$. The limit condition gives $C=2$. At $x=1/2$, this gives $y=3-\pi/\sqrt3$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-22-jan-s2-q19">
+**Third-party paper record · JEE Main 2025 · 22 January · Shift 2 · Q19** · [Question locator](https://abackjobs.com/exams/jee-main/2025/22-january/shift-2/maths/q19)
+
+Treat $x$ as a function of $y$. It satisfies $(1+y^2)\frac{dx}{dy}+x=2e^{\tan^{-1}y}$ and $x(0)=1$. Find $x(1/\sqrt3)$.
+
+Exact response: [[e^(pi/6)]]
+
+---
+
+**Worked solution:** Normalize: $dx/dy+x/(1+y^2)=2e^{\tan^{-1}y}/(1+y^2)$. The integrating factor is $e^{\tan^{-1}y}$. Thus $(xe^{\tan^{-1}y})'=2e^{2\tan^{-1}y}/(1+y^2)$. Integrate with $u=\tan^{-1}y$: $xe^u=e^{2u}+C$, so $x=e^u+Ce^{-u}$. From $x(0)=1$, $C=0$. At $y=1/\sqrt3$, $u=\pi/6$, hence $x=e^{\pi/6}$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-23-jan-s1-q16">
+**Third-party paper record · JEE Main 2025 · 23 January · Shift 1 · Q16** · [Question locator](https://abackjobs.com/exams/jee-main/2025/23-january/shift-1/maths/q16)
+
+The curve satisfies $2(3+y)e^{2x}dx-(7+e^{2x})dy=0$ and passes through $(0,5)$. Find its $y$-coordinate when $x=\ln2$.
+
+Exact response: [[8]]
+
+---
+
+**Worked solution:** Write $dy/dx=2(y+3)e^{2x}/(7+e^{2x})$. Then $d(y+3)/(y+3)=2e^{2x}dx/(7+e^{2x})$. Integrating gives $y+3=C(7+e^{2x})$. At $(0,5)$, $C=1$. At $x=\ln2$, $e^{2x}=4$, so $y+3=11$ and $y=8$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-23-jan-s2-q19">
+**Third-party paper record · JEE Main 2025 · 23 January · Shift 2 · Q19** · [Question locator](https://abackjobs.com/exams/jee-main/2025/23-january/shift-2/maths/q19)
+
+For $y>0$, $y=(x-y\frac{dx}{dy})\sin(x/y)$ and $x(1)=\pi/2$. Find $\cos(x(2))$. Enter the exact expression.
+
+Exact response: [[2*(ln(2))^2-1]]
+
+---
+
+**Worked solution:** Put $x=vy$, so $dx/dy=v+yv'$. Then $x-yx'=-y^2v'$, and the equation gives $v'=-1/(y\sin v)$. Thus $\sin v\,dv=-dy/y$. Integrating: $\cos v=\ln y+C$. At $y=1$, $v=\pi/2$, so $C=0$. At $y=2$, $\cos v=\ln2$. Since $x(2)=2v$, $\cos(x(2))=\cos2v=2(\ln2)^2-1$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-24-jan-s1-q11">
+**Third-party paper record · JEE Main 2025 · 24 January · Shift 1 · Q11** · [Question locator](https://abackjobs.com/exams/jee-main/2025/24-january/shift-1/maths/q11)
+
+Solve $(xy-5x^2\sqrt{1+x^2})dx+(1+x^2)dy=0$, given $y(0)=0$. Find $y(\sqrt3)$.
+
+Exact response: [[5*sqrt(3)/2]]
+
+---
+
+**Worked solution:** The equation becomes $y'+\frac{x}{1+x^2}y=\frac{5x^2}{\sqrt{1+x^2}}$. The integrating factor is $\sqrt{1+x^2}$. Therefore $(y\sqrt{1+x^2})'=5x^2$. Integrating and applying $y(0)=0$ gives $y\sqrt{1+x^2}=5x^3/3$. At $x=\sqrt3$, $\sqrt{1+x^2}=2$, so $y=5\sqrt3/2$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-24-jan-s2-q3">
+**Third-party paper record · JEE Main 2025 · 24 January · Shift 2 · Q3** · [Question locator](https://abackjobs.com/exams/jee-main/2025/24-january/shift-2/maths/q3)
+
+A function satisfies $x^2f'(x)=2xf(x)+3$ and $f(1)=4$. Find $2f(2)$.
+
+Exact response: [[39]]
+
+---
+
+**Worked solution:** Rearrange: $f'-2f/x=3/x^2$. The integrating factor is $x^{-2}$. Hence $(f/x^2)'=3/x^4$, so $f/x^2=-1/x^3+C$ and $f=-1/x+Cx^2$. From $f(1)=4$, $C=5$. Thus $f(2)=20-1/2=39/2$, and $2f(2)=39$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-28-jan-s2-q23">
+**Third-party paper record · JEE Main 2025 · 28 January · Shift 2 · Q23** · [Question locator](https://abackjobs.com/exams/jee-main/2025/28-january/shift-2/maths/q23)
+
+The function satisfies $\sqrt{4-x^2}\,y'=((\sin^{-1}(x/2))^2-y)\sin^{-1}(x/2)$ and $y(2)=(\pi^2-8)/4$. Find $y(0)^2$.
+
+Exact response: [[4]]
+
+---
+
+**Worked solution:** Put $t=\sin^{-1}(x/2)$, so $dt/dx=1/\sqrt{4-x^2}$. Then $dy/dt=t(t^2-y)$, or $dy/dt+ty=t^3$. The integrating factor is $e^{t^2/2}$. Integration gives $y=t^2-2+Ce^{-t^2/2}$. At $t=\pi/2$, the given value equals $t^2-2$, so $C=0$. At $x=0$, $t=0$ and $y=-2$, hence $y(0)^2=4$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-29-jan-s1-q4">
+**Third-party paper record · JEE Main 2025 · 29 January · Shift 1 · Q4** · [Question locator](https://abackjobs.com/exams/jee-main/2025/29-january/shift-1/maths/q4)
+
+The curve satisfies $\cos x(\ln\cos x)^2dy+(\sin x-3y\sin x\ln\cos x)dx=0$ and $y(\pi/4)=-1/\ln2$. Find $y(\pi/6)$. Enter the exact expression.
+
+Exact response: [[1/(ln(3)-ln(4))]]
+
+---
+
+**Worked solution:** Let $t=\ln\cos x$, so $dt/dx=-\tan x$. The equation becomes $dy/dt+3y/t=1/t^2$. The integrating factor is $t^3$, giving $(t^3y)'=t$ and $y=1/(2t)+C/t^3$. At $x=\pi/4$, $t=-\ln2/2$ and the stated value gives $C=0$. At $x=\pi/6$, $2t=\ln3-\ln4$, so $y=1/(\ln3-\ln4)$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-29-jan-s2-q5">
+**Third-party paper record · JEE Main 2025 · 29 January · Shift 2 · Q5** · [Question locator](https://abackjobs.com/exams/jee-main/2025/29-january/shift-2/maths/q5)
+
+Solve $y'+y\tan x=\frac{2+\sec x}{(1+2\sec x)^2}$, given $y(\pi/3)=\sqrt3/10$. Find $y(\pi/4)$. Enter the exact expression.
+
+Exact response: [[(4-sqrt(2))/14]]
+
+---
+
+**Worked solution:** The integrating factor is $\sec x$. Thus $(y\sec x)'=\frac{1+2\cos x}{(2+\cos x)^2}$. The right side is the derivative of $\sin x/(2+\cos x)$. Hence $y\sec x=\sin x/(2+\cos x)+C$. At $x=\pi/3$, both sides give $y\sec x=\sqrt3/5$, so $C=0$. At $x=\pi/4$, $y=1/(4+\sqrt2)=(4-\sqrt2)/14$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-02-apr-s2-q20">
+**Third-party paper record · JEE Main 2025 · 2 April · Shift 2 · Q20 · Cross-topic integral-equation reduction** · [Question locator](https://abackjobs.com/exams/jee-main/2025/2-april/shift-2/maths/q20)
+
+For $x\ge1$, $10\int_1^x f(t)dt=5xf(x)-x^5-9$ and $f(3)=32$. The integral equation reduces to a first-order differential equation on differentiation. Verify the requested value $f(3)$.
+
+Exact response: [[32]]
+
+---
+
+**Worked solution:** Differentiate: $10f=5f+5xf'-5x^4$, hence $xf'-f=x^4$. Therefore $(f/x)'=x^2$, so $f=x^4/3+Cx$. At $x=1$, the original relation gives $0=5f(1)-10$, so $f(1)=2$ and $C=5/3$. At $x=3$, $f(3)=27+5=32$. This is explicitly a cross-topic integral-equation reduction, not a pure first-order DE stem.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-03-apr-s1-q20">
+**Third-party paper record · JEE Main 2025 · 3 April · Shift 1 · Q20 · Cross-topic auxiliary integral** · [Question locator](https://abackjobs.com/exams/jee-main/2025/3-april/shift-1/maths/q20)
+
+Functions $g$ and $y$ satisfy $\int_0^x g(t)dt=x-\int_0^x tg(t)dt$, $y'-y\tan x=2(x+1)\sec x\,g(x)$ and $y(0)=0$. Find $y(\pi/3)$.
+
+Exact response: [[4*pi/3]]
+
+---
+
+**Worked solution:** Differentiate the integral identity: $g(x)=1-xg(x)$, so $g(x)=1/(1+x)$. Then $y'-y\tan x=2\sec x$. The integrating factor is $\cos x$, so $(y\cos x)'=2$. Using $y(0)=0$ gives $y\cos x=2x$. At $x=\pi/3$, $y=2(\pi/3)/(1/2)=4\pi/3$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-03-apr-s2-q20">
+**Third-party paper record · JEE Main 2025 · 3 April · Shift 2 · Q20** · [Question locator](https://abackjobs.com/exams/jee-main/2025/3-april/shift-2/maths/q20)
+
+Solve $y'+3\tan^2x\,y+3y=\sec^2x$, with $y(0)=\frac13+e^3$. Find $y(\pi/4)$.
+
+Exact response: [[4/3]]
+
+---
+
+**Worked solution:** Combine coefficients: $3\tan^2x+3=3\sec^2x$. The integrating factor is $e^{3\tan x}$. Thus $(ye^{3\tan x})'=\sec^2x e^{3\tan x}$, giving $y=1/3+Ce^{-3\tan x}$. From $y(0)=1/3+e^3$, $C=e^3$. At $x=\pi/4$, $\tan x=1$, so $y=1/3+1=4/3$.
+</Quiz>
+
+<Quiz id="de-jee-main-2025-04-apr-s2-q20">
+**Third-party paper record · JEE Main 2025 · 4 April · Shift 2 · Q20** · [Question locator](https://abackjobs.com/exams/jee-main/2025/4-april/shift-2/maths/q20)
+
+The equation $(7x^4\cot y-e^x\csc y)\frac{dx}{dy}=x^5$ has the initial point $(1,\pi/2)$. Find $\cos y$ when $x=2$. Enter the exact expression.
+
+Exact response: [[(2*e^2-e)/128]]
+
+---
+
+**Worked solution:** Invert and multiply by $-\sin y$: with $u=\cos y$, the equation becomes $du/dx+7u/x=e^x/x^5$. The integrating factor is $x^7$, so $(x^7u)'=x^2e^x$. Hence $x^7u=e^x(x^2-2x+2)+C$. At $(1,\pi/2)$, $u=0$, so $C=-e$. At $x=2$, $u=(2e^2-e)/128$.
+</Quiz>
+
+<QuizResults />
