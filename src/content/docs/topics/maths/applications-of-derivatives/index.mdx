@@ -1,6 +1,6 @@
 ---
 title: "Applications of Derivatives"
-description: "Odisha CHSE Class XII Mathematics notes on rates of change, increasing and decreasing functions, and maxima and minima."
+description: "Odisha CHSE Class XII notes on rates of change, monotonicity and extrema, with a JEE Advanced 2026 tangent/normal extension."
 sidebar:
   label: "Overview"
   order: 1
@@ -20,9 +20,13 @@ tags:
   - "Local minimum"
   - "Absolute extrema"
   - "Optimisation"
+  - "Tangent equation"
+  - "Normal equation"
+  - "JEE Advanced calculus"
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 
 # Applications of Derivatives
 
@@ -273,5 +277,23 @@ $
 | Local minimum | $f'$ changes $-\to+$ | Or $f''(c)>0$ when applicable |
 | Absolute extrema on $[a,b]$ | Compare critical points and both endpoints | Do not omit endpoints |
 | Optimisation | Form one-variable objective, then differentiate | Check admissible boundaries |
+
+## JEE Advanced 2026 extension — tangent and normal
+
+<Callout tone="warning" title="Not CHSE / JEE Main 2027 core">
+  Tangent and normal applications are listed in the latest published JEE Advanced 2026 differential-calculus syllabus. Keep these methods separate from the CHSE core. The JEE Advanced 2027 syllabus was still marked “Coming soon” on 29 December 2026; recheck when it is published.
+</Callout>
+
+At a point $P(a,f(a))$ where $f$ is differentiable, the tangent slope is $f'(a)$:
+
+{/* reference-formula */}
+$\boxed{y-f(a)=f'(a)(x-a)}$
+
+If $f'(a)\ne0$, the normal slope is the negative reciprocal:
+
+{/* reference-formula */}
+$\boxed{y-f(a)=-\frac{1}{f'(a)}(x-a)}$
+
+When $f'(a)=0$, the tangent is horizontal and the normal is the vertical line $x=a$; do not use the reciprocal-slope formula.
 
 [Formula sheet](/topics/maths/applications-of-derivatives/formula-sheet/) · [Derivations](/topics/maths/applications-of-derivatives/derivations/) · [Boards Questions](/topics/maths/applications-of-derivatives/boards-questions/) · [General MCQ](/topics/maths/applications-of-derivatives/general-mcq/) · [Resources](/topics/maths/applications-of-derivatives/resources/)
