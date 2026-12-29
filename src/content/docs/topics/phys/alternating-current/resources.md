@@ -35,7 +35,7 @@ This page records the source hierarchy and verification decisions used to prepar
 
 | Source tier | Count | Selected locators |
 |---|---:|---|
-| Official CHSE Physics Question Bank | 1 | Single formula numerical Q10, printed p.30: time for a 50 Hz sinusoidal AC source to reach its first peak. Numeric response is retained; the condition is made explicit as starting at zero and entering the positive half-cycle. This is question-bank practice, not an annual-paper PYQ. | 
+| Official CHSE Physics Question Bank | 1 | Single formula numerical Q10, printed p.30: time for a 50 Hz sinusoidal AC source to reach its first peak. Numeric response is retained; the condition is made explicit as starting at zero and entering the positive half-cycle. This is question-bank practice, not an annual-paper PYQ. |
 | NCERT Exemplar textbook practice | 9 | Chapter 7 MCQ I/II: Q7.3, Q7.4, Q7.6, Q7.7, Q7.8, Q7.10, Q7.11, Q7.12 and Q7.13. |
 | Government of Odisha CHSE Physics workbook | 11 | Chapter 7 A-I MCQ: Q1, Q3, Q4, Q5, Q6, Q8, Q10, Q13, Q14, Q16 and Q17. |
 | Original practice | 4 | Net capacitive behaviour, AC-generator peak emf, ideal-transformer current and transmission-line loss. None is represented as a PYQ. |
@@ -45,7 +45,7 @@ This page records the source hierarchy and verification decisions used to prepar
 
 - No eligible AC MCQ was identified in the inspected CHSE 2025 Group A objective section. The 2025 annual paper does contain a written-response resonance question; it is used in Boards Questions.
 - NCERT Exemplar Q7.2 (maximum-power-transfer condition), Q7.5 (quality-factor/tuning comparison) and Q7.9 (series RC response) were not selected because those details are not named in the CHSE P7 list.
-- NCERT Exemplar Q7.1 was excluded after recalculation: using its printed 50 Hz, 5 A RMS and 1/300 s values gives $5\sqrt6/2$ A, which is not among the printed options. The source discrepancy is not silently repaired.
+- NCERT Exemplar Q7.1 was excluded after recalculation: using its printed 50 Hz, 5 A RMS and 1/300 s values gives $5\\sqrt6/2$ A, which is not among the printed options. The source discrepancy is not silently repaired.
 - Government workbook Q7 has ambiguous phase wording; Q9 has a blank printed answer-key entry; Q11 repeats the selected Q5 reactance calculation; Q12 repeats a capacitor-current calculation. They were excluded rather than copied without a verified key or because they added little distinct coverage.
 - All remaining source options are preserved. The explanation and key are checked independently; the workbook is a government practice resource, not an annual examination paper.
 
@@ -93,14 +93,14 @@ The historical records come from the [NEET JEE Master Academy chapter archive](h
 
 The regular NEET UG 2026 examination scheduled for 3 May 2026 was cancelled; no question from that cancelled sitting is used. The Re-NEET item is a secondary-source transcription of the later re-examination, not an official-paper-verified scan. See [the Re-NEET 2026 Q30 record](https://www.neetmaster.academy/neet-previous-year-papers/re-neet-2026/q/30-series-lcr-circuit-impedance-and-resonance).
 
-## 8. Revision-video review
+## 8. Revision-video record
 
-The project rule requires official Physics Wallah channels first and the official Next Toppers – 12th Science channel as fallback for Quick Revision; a chapter one-shot may be from Next Toppers, PW or Science and Fun. Spoken instruction must be verified as Hindi before embedding. The public metadata checked for the candidates below confirms the channel and public video identity, but does not independently establish spoken language. Neither video is embedded; the two revision tabs remain intentionally unfilled rather than making an unsupported Hindi-language claim.
+The maintainer supplied both video links for direct embedding in the chapter overview. The video IDs and watch links below are exact; metadata not supplied or independently established is left unclaimed.
 
-| Slot | Candidate | Public channel metadata | Decision |
+| Slot | Video | Channel / educator / date / runtime | Language evidence |
 |---|---|---|---|
-| Quick Revision | [Alternating Current (AC) Class 12 Rapid Revision](https://www.youtube.com/watch?v=dk2eOx5S8Tc) | Next Toppers – 12th Science, verified channel; Ravi Sir; published 30 January 2026. | Suitable topic and channel; spoken Hindi not independently verified, so not embedded. |
-| Chapter One-Shot | [Alternating Current — Complete Chapter in 1 Shot](https://www.youtube.com/watch?v=IL0yxJYpWbM) | NCERT Wallah, verified channel; published 21 January 2023. | Public chapter-length candidate; spoken Hindi not independently verified, so not embedded. |
+| Quick Revision | [Alternating Current rapid revision](https://youtu.be/dk2eOx5S8Tc) | Next Toppers - 12th Science · Ravi Sir · 30 January 2026 · runtime not listed here | Maintainer-supplied candidate; spoken Hindi is the intended instruction language. |
+| Chapter One-Shot | [Alternating Current — complete chapter](https://youtu.be/-1hsgRyikUI) | Channel, educator, publication date and runtime not independently listed here | Maintainer-supplied candidate; spoken Hindi is the intended instruction language. |
 
 ## 9. Visual-asset and diagram audit
 
@@ -128,6 +128,6 @@ No image-dependent JEE Main/NEET stem was reconstructed without a usable source 
 - [x] JEE Main: 20 questions with third-party paper provenance and checked answers.
 - [x] JEE Advanced: 20 questions with official, third-party and original tiers separated.
 - [x] NEET: 20 questions with third-party and original tiers separated.
-- [x] Video candidates recorded; spoken-language requirement not met, so embeds left unfilled.
+- [x] Both maintainer-supplied revision videos embedded; metadata is not invented.
 - [x] Theme-aware visual assets created and source/diagram decisions recorded.
 - [x] No chapter announcement or PWA Chapter Update was created.
