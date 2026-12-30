@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-labelledby="em-fields-title em-fields-desc">
+  <title id="em-fields-title">Mutually perpendicular electric field, magnetic field and propagation</title>
+  <desc id="em-fields-desc">A plane electromagnetic wave travels to the right along positive x. The electric field points upward along positive y, while the magnetic field points out of the page along positive z. All three directions are mutually perpendicular and the fields are shown in phase.</desc>
+  <defs>
+    <marker id="em-x-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="var(--n0ct-accent)" stroke-width="1.2"/>
+    </marker>
+    <marker id="em-y-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="var(--n0ct-primary)" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 240 H675" stroke="var(--n0ct-accent)" stroke-width="3" marker-end="url(#em-x-arrow)"/>
+    <path d="M170 264 V35" stroke="var(--n0ct-primary)" stroke-width="3" marker-end="url(#em-y-arrow)"/>
+    <path d="M170 240 L90 286" stroke="var(--n0ct-secondary)" stroke-width="3"/>
+    <path d="M156 240 H184 M170 226 V254" stroke="var(--n0ct-text-muted)" stroke-width="1.2"/>
+    <circle cx="170" cy="240" r="13" stroke="var(--n0ct-secondary)" stroke-width="2"/>
+    <circle cx="170" cy="240" r="4" fill="var(--n0ct-text-muted)" stroke="none"/>
+    <path d="M340 240 V105" stroke="var(--n0ct-primary)" stroke-width="5" marker-end="url(#em-y-arrow)"/>
+    <path d="M340 240 H470" stroke="var(--n0ct-accent)" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle cx="340" cy="240" r="23" stroke="var(--n0ct-secondary)" stroke-width="4"/>
+    <circle cx="340" cy="240" r="7" fill="var(--n0ct-secondary)" stroke="none"/>
+    <path d="M520 240 H675" stroke="var(--n0ct-accent)" stroke-width="1.5" stroke-dasharray="5 7"/>
+    <path d="M525 228 L538 240 L525 252" stroke="var(--n0ct-accent)" stroke-width="2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" font-size="18">
+    <text fill="var(--n0ct-text-primary)" x="684" y="247">+x</text>
+    <text fill="var(--n0ct-text-primary)" x="185" y="42">+y</text>
+    <text fill="var(--n0ct-text-primary)" x="60" y="302">+z (out of page)</text>
+    <text fill="var(--n0ct-text-primary)" x="190" y="264" font-size="16">origin</text>
+    <text fill="var(--n0ct-text-primary)" x="370" y="112" font-size="19" font-weight="650">E</text>
+    <text fill="var(--n0ct-text-primary)" x="382" y="268" font-size="17">B: ⊙ +z</text>
+    <text fill="var(--n0ct-text-primary)" x="520" y="214" font-size="17">wave travels +x</text>
+    <text x="522" y="285" font-size="15" fill="var(--n0ct-text-muted)">E × B points along +x</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="14">
+    <text fill="var(--n0ct-text-muted)" x="35" y="22">Coordinate directions (one instant)</text>
+    <text fill="var(--n0ct-text-muted)" x="34" y="52">E ⟂ B ⟂ propagation</text>
+  </g>
+</svg>

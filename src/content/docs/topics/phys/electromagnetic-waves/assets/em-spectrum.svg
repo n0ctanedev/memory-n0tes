@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="em-spectrum-title em-spectrum-desc">
+  <title id="em-spectrum-title">Electromagnetic spectrum from radio waves to gamma rays</title>
+  <desc id="em-spectrum-desc">Seven adjoining colour-coded conceptual bands show increasing frequency and photon energy from radio waves through microwaves, infrared, visible, ultraviolet, X-rays and gamma rays. Wavelength decreases in the same direction. Band widths are schematic and do not represent exact numerical ranges.</desc>
+  <defs>
+    <marker id="em-spectrum-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="var(--n0ct-accent)" stroke-width="1.3"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)">
+    <text fill="var(--n0ct-text-primary)" x="32" y="31" font-size="16" font-weight="650">Long wavelength / low frequency</text>
+    <text fill="var(--n0ct-text-primary)" x="928" y="31" text-anchor="end" font-size="16" font-weight="650">Short wavelength / high frequency</text>
+  </g>
+  <g stroke="var(--n0ct-border)" stroke-width="1.4">
+    <rect x="32" y="75" width="146" height="76" rx="8" fill="var(--n0ct-surface-2)"/>
+    <rect x="178" y="75" width="132" height="76" fill="var(--n0ct-surface-3)"/>
+    <rect x="310" y="75" width="132" height="76" fill="var(--n0ct-accent-soft)"/>
+    <rect x="442" y="75" width="100" height="76" fill="var(--n0ct-primary-soft)"/>
+    <rect x="542" y="75" width="132" height="76" fill="var(--n0ct-secondary-soft)"/>
+    <rect x="674" y="75" width="132" height="76" fill="var(--n0ct-warning-soft)"/>
+    <rect x="806" y="75" width="122" height="76" rx="8" fill="var(--n0ct-danger-soft)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="16" font-weight="650">
+    <text fill="var(--n0ct-text-primary)" x="105" y="119">Radio</text>
+    <text fill="var(--n0ct-text-primary)" x="244" y="119">Microwave</text>
+    <text fill="var(--n0ct-text-primary)" x="376" y="119">Infrared</text>
+    <text fill="var(--n0ct-text-primary)" x="492" y="119">Visible</text>
+    <text fill="var(--n0ct-text-primary)" x="608" y="119">Ultraviolet</text>
+    <text fill="var(--n0ct-text-primary)" x="740" y="119">X-ray</text>
+    <text fill="var(--n0ct-text-primary)" x="867" y="119">Gamma</text>
+  </g>
+  <g stroke="var(--n0ct-accent)" stroke-width="2.4" fill="none" marker-end="url(#em-spectrum-arrow)">
+    <path d="M40 195 H920"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="15">
+    <text fill="var(--n0ct-text-muted)" x="40" y="222">Wavelength decreases →</text>
+    <text fill="var(--n0ct-text-muted)" x="920" y="222" text-anchor="end">Frequency and photon energy increase →</text>
+    <text fill="var(--n0ct-text-muted)" x="480" y="267" text-anchor="middle" font-size="13">Schematic order only — boundaries overlap and band widths are not to scale.</text>
+  </g>
+</svg>

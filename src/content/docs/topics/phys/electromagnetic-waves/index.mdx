@@ -1,0 +1,270 @@
+---
+title: "Electromagnetic Waves"
+description: "Displacement current, electromagnetic-wave properties, transverse fields and the electromagnetic spectrum — CHSE Class XII Physics."
+topic: phys
+tags:
+  - Physics
+  - Electromagnetic Waves
+  - Displacement Current
+  - Maxwell's Correction
+  - Electromagnetic Spectrum
+  - Radio Waves
+  - Microwaves
+  - Infrared
+  - Visible Light
+  - Ultraviolet
+  - X-rays
+  - Gamma Rays
+  - Transverse Waves
+  - Speed of Light
+  - Electric Field
+  - Magnetic Field
+  - Radiation Pressure
+  - JEE Main
+  - JEE Advanced
+  - NEET
+sidebar:
+  label: "Overview"
+  order: 1
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import waveAxes from './assets/em-wave-fields.svg?raw';
+import spectrum from './assets/em-spectrum.svg?raw';
+
+# Electromagnetic Waves
+
+**Prerequisite connection:** [Electromagnetic Induction](/topics/phys/electromagnetic-induction/) explains how a changing magnetic flux induces an electric field. This chapter connects changing electric and magnetic fields to waves that can travel through empty space.
+
+## Chapter map
+
+- [Displacement current and Maxwell's correction](#1-displacement-current-and-maxwells-correction)
+- [How electromagnetic waves are produced](#2-how-electromagnetic-waves-are-produced)
+- [Transverse nature and field directions](#3-transverse-nature-and-field-directions)
+- [Characteristics of electromagnetic waves](#4-characteristics-of-electromagnetic-waves)
+- [Electromagnetic spectrum](#5-electromagnetic-spectrum)
+- [Uses of different regions](#6-uses-of-electromagnetic-radiation)
+- [Worked examples](#7-worked-examples)
+- [Common errors and rapid revision](#8-common-errors-and-rapid-revision)
+
+<Callout tone="note" title="CHSE Odisha syllabus checkpoint">
+  **Class XII Physics · P8: Electromagnetic Waves.** The prescribed Board scope is the basic idea of displacement current; qualitative characteristics and transverse nature of electromagnetic waves; the electromagnetic spectrum and its uses. CHSE groups this chapter with Optics in the published 18-mark V+VI allocation. That is a combined group mark allocation, not an individual chapter prediction.
+</Callout>
+
+## 1. Displacement current and Maxwell's correction
+
+### Why Ampere's law needed a correction
+
+For a steady current in a wire, Ampere's circuital law relates the magnetic field around a closed path to the conduction current passing through the surface bounded by that path:
+
+$
+\oint \vec B\cdot d\vec l=\mu_0 I_c
+$
+
+Here $I_c$ is the **conduction current**: charge actually crossing the chosen surface through a conductor.
+
+Consider a capacitor being charged by a battery. Conduction current flows in the connecting wires, but no conduction current crosses the insulating gap between its plates. A surface stretched through the wire therefore seems to enclose current, while a different surface bulging through the capacitor gap encloses no conduction current. The magnetic field cannot depend on which imaginary surface is selected. Maxwell resolved this inconsistency by adding the effect of a changing electric field.
+
+### Displacement current
+
+A changing electric flux produces the magnetic-field effect of a current. Maxwell called this contribution **displacement current**:
+
+$
+\boxed{I_d=\varepsilon_0\frac{d\Phi_E}{dt}}
+$
+
+Here $\Phi_E$ is the electric flux through the surface and $\varepsilon_0$ is the permittivity of free space. For a changing electric field in a material medium, the simple vacuum expression must be replaced with the appropriate electric-displacement formulation; the expression above is the standard vacuum result used in this chapter.
+
+The corrected Ampere–Maxwell law in vacuum is
+
+$
+\boxed{\oint \vec B\cdot d\vec l=\mu_0(I_c+I_d)}
+$
+
+- In a steady-current region, the displacement-current term is zero.
+- Between the charging capacitor plates, there is no conduction current through the gap, but the changing electric field gives a displacement current.
+- In an ideal charging capacitor, the displacement current between the plates equals the conduction current in the connecting wires.
+
+<Callout tone="tip" title="What displacement current is — and is not">
+  It is a term associated with changing electric flux and its magnetic effect. It does **not** mean that electrons travel across the insulating capacitor gap. The changing field links the two sides of the circuit consistently.
+</Callout>
+
+## 2. How electromagnetic waves are produced
+
+A stationary charge produces a static electric field. A steady current produces a magnetic field that is steady in time. Electromagnetic radiation is associated with **accelerated charges**. An oscillating charge produces changing electric and magnetic fields; the coupled disturbance can move outward through space.
+
+The changing electric field is associated with a magnetic field, and a changing magnetic field is associated with an electric field. Once launched, the fields sustain the propagating electromagnetic disturbance; a material medium is not required.
+
+A familiar source is an oscillating charge/current in a transmitting antenna. The antenna drives charges back and forth, producing radio-frequency electromagnetic radiation.
+
+## 3. Transverse nature and field directions
+
+Electromagnetic waves are **transverse**. In a plane wave travelling in the positive $x$ direction in vacuum:
+
+- the electric field oscillates along the $y$ direction;
+- the magnetic field oscillates along the $z$ direction;
+- both fields are perpendicular to the direction of propagation and to each other.
+
+<ThemeSvg svg={waveAxes} />
+
+The right-handed direction check is
+
+$
+\vec E\times\vec B\ \text{points along the direction of propagation.}
+$
+
+For the coordinate directions in the figure, $\hat y\times\hat z=\hat x$. The electric and magnetic fields oscillate **in phase**: their maxima, minima and zero crossings occur together. The fields are not parallel, and neither field points along the direction in which the wave travels.
+
+## 4. Characteristics of electromagnetic waves
+
+1. **No material medium is required.** Electromagnetic waves can propagate through vacuum.
+2. **They are transverse.** The electric and magnetic fields are mutually perpendicular and perpendicular to the propagation direction.
+3. **The fields are in phase.** For a plane wave, the electric and magnetic field magnitudes reach corresponding maxima and minima together.
+4. **They carry energy and momentum.** Radiation can exert pressure on an absorbing or reflecting surface.
+5. **They travel at the speed of light in vacuum.** Their vacuum speed is approximately $3.0\times10^8\,\mathrm{m\,s^{-1}}$.
+6. **They show wave behaviour.** Reflection, refraction, interference, diffraction and polarisation are possible.
+7. **Their frequency is set by the source.** On entering another medium, frequency remains the same while speed and wavelength may change.
+
+For a plane wave travelling in vacuum, the standard field relation is
+
+$
+\boxed{\frac{E_0}{B_0}=c}
+$
+
+$E_0$ and $B_0$ are the electric- and magnetic-field amplitudes. The ratio has the units of speed. Do not confuse the amplitude ratio with the ratio of instantaneous signed components when the fields point along different axes.
+
+The basic wave relations are
+
+$
+\boxed{c=\nu\lambda,\qquad \omega=2\pi\nu,\qquad k=\frac{2\pi}{\lambda}}
+$
+
+Here $\nu$ is frequency, $\lambda$ wavelength, $\omega$ angular frequency and $k$ wave number. In a uniform, transparent medium the propagation speed is $v=1/\sqrt{\mu\varepsilon}$ for a linear isotropic medium; in vacuum it is $c=1/\sqrt{\mu_0\varepsilon_0}$.
+
+### Plane-wave representation
+
+A monochromatic plane wave travelling in the positive $x$ direction may be written as
+
+$
+\vec E=E_0\sin(kx-\omega t)\,\hat y
+$
+
+$
+\vec B=B_0\sin(kx-\omega t)\,\hat z
+$
+
+Both fields have the same phase factor. The form $kx-\omega t$ indicates travel in $+x$; $kx+\omega t$ indicates travel in $-x$.
+
+## 5. Electromagnetic spectrum
+
+The electromagnetic spectrum is the complete range of electromagnetic radiation, arranged by frequency or wavelength. Adjacent regions overlap; their boundaries are not perfectly sharp. All regions are electromagnetic waves and, in vacuum, travel at the same speed. They differ in frequency, wavelength and photon energy.
+
+<ThemeSvg svg={spectrum} />
+
+From **lowest frequency / longest wavelength** to **highest frequency / shortest wavelength**:
+
+$
+\text{Radio}\rightarrow\text{Microwave}\rightarrow\text{Infrared}\rightarrow \text{Visible}\rightarrow\text{Ultraviolet}\rightarrow\text{X-ray}\rightarrow\text{Gamma}
+$
+
+The reverse order applies from lowest wavelength to highest frequency. Photon energy increases with frequency:
+
+$
+E_\gamma=h\nu=\frac{hc}{\lambda}
+$
+
+Visible light is only a narrow part of the spectrum. In the conventional approximate classification used for school-level study, visible wavelengths are about $400$–$700\,\mathrm{nm}$; boundaries vary slightly between references.
+
+## 6. Uses of electromagnetic radiation
+
+| Region | Relative position | Common uses / examples |
+|---|---|---|
+| **Radio waves** | Longest wavelengths; lowest frequencies | Radio and television broadcasting, wireless communication and long-distance signal transmission. |
+| **Microwaves** | Shorter than radio; longer than infrared | Radar, satellite/mobile communication links and microwave ovens. |
+| **Infrared (IR)** | Beyond red light | Thermal imaging, remote controls, heat sensing and infrared spectroscopy. |
+| **Visible light** | The band detected by the human eye | Vision, illumination, photography, optical instruments and optical-fibre communication. |
+| **Ultraviolet (UV)** | Beyond violet light | Fluorescence, sterilisation of suitable surfaces/water and photochemical processes. Much solar UV is absorbed by the atmosphere, especially ozone. |
+| **X-rays** | Short wavelength, high photon energy | Medical imaging, security inspection and X-ray diffraction studies of crystal structure. |
+| **Gamma rays** | Shortest wavelengths; highest-frequency region | Cancer radiotherapy, sterilisation of medical equipment and nuclear/astrophysical studies. |
+
+**Do not learn applications as an exact one-use-per-band rule.** Practical sources and detectors often cover overlapping frequency ranges. The table gives standard textbook examples.
+
+### How atmosphere affects observations
+
+Earth's atmosphere is transparent to much visible light and many radio wavelengths, but it absorbs much of the UV, X-ray and gamma radiation arriving from space. Therefore, X-ray and gamma-ray astronomy generally requires instruments above most of the atmosphere. This also explains why the ozone layer is important for filtering harmful ultraviolet radiation.
+
+## 7. Worked examples
+
+### Example 1 — Wavelength from frequency
+
+An electromagnetic wave in vacuum has frequency $6.0\times10^{14}\,\mathrm{Hz}$. Find its wavelength.
+
+$
+\begin{aligned}
+\lambda&=\frac{c}{\nu}\\
+&=\frac{3.0\times10^8}{6.0\times10^{14}}\\
+&=5.0\times10^{-7}\,\mathrm m
+\end{aligned}
+$
+
+**Answer:** $5.0\times10^{-7}\,\mathrm m=500\,\mathrm{nm}$, in the visible region.
+
+### Example 2 — Magnetic-field amplitude
+
+A plane electromagnetic wave in vacuum has electric-field amplitude $E_0=120\,\mathrm{V\,m^{-1}}$. Find $B_0$.
+
+$
+\begin{aligned}
+B_0&=\frac{E_0}{c} \\
+&=\frac{120}{3.0\times10^8} \\
+&=4.0\times10^{-7}\,\mathrm T
+\end{aligned}
+$
+
+**Answer:** $4.0\times10^{-7}\,\mathrm T$.
+
+### Example 3 — Speed in a non-magnetic dielectric
+
+A wave travels through a non-magnetic medium with relative permittivity $\varepsilon_r=4$. Find its speed, neglecting absorption.
+
+For a non-magnetic medium, $\mu_r\approx1$, so
+
+$
+\begin{aligned}
+v&=\frac{c}{\sqrt{\mu_r\varepsilon_r}} \\
+&=\frac{3.0\times10^8}{\sqrt4} \\
+&=1.5\times10^8\,\mathrm{m\,s^{-1}}
+\end{aligned}
+$
+
+**Answer:** $1.5\times10^8\,\mathrm{m\,s^{-1}}$. Its frequency stays the same on entering the medium; its wavelength becomes half its vacuum value.
+
+## 8. Common errors and rapid revision
+
+| Common error | Correct idea |
+|---|---|
+| Saying electrons cross the capacitor gap as displacement current | No conduction current crosses the ideal gap; the changing electric flux supplies the displacement-current term. |
+| Treating displacement current as a separate stream of charge | It is defined from the rate of change of electric flux. |
+| Drawing $E$, $B$ and propagation in one direction | They are mutually perpendicular. |
+| Saying the induced magnetic field is parallel to $E$ | $E$ and $B$ are at right angles and in phase. |
+| Claiming a medium is necessary | Electromagnetic waves propagate in vacuum. |
+| Saying all spectrum bands have different vacuum speeds | Their vacuum speed is the same; frequency and wavelength differ. |
+| Reversing the spectrum | Radio has the longest wavelength; gamma has the shortest. |
+| Treating visible light as the whole spectrum | Visible light is only a narrow band. |
+| Using $E_0/B_0=c$ in a medium without checking | The ratio is the wave speed in the relevant medium for a plane wave. |
+
+**Rapid recall**
+
+- Maxwell's correction: $I_d=\varepsilon_0\,d\Phi_E/dt$ in vacuum.
+- Corrected Ampere–Maxwell law: conduction plus displacement current.
+- Electromagnetic waves are transverse and do not require a material medium.
+- $E$, $B$ and propagation are mutually perpendicular; $E$ and $B$ are in phase.
+- In vacuum: $E_0/B_0=c$ and $c=\nu\lambda$.
+- Spectrum from long wavelength to short: radio, microwave, IR, visible, UV, X-ray, gamma.
+
+<Callout tone="warning" title="Entrance-exam extension — beyond the stated CHSE qualitative depth">
+  The CHSE Board description asks for the **basic idea** of displacement current and qualitative wave characteristics. For JEE Main 2027 and NEET UG 2026, the official syllabi additionally include the same wave/spectrum unit at the stated school-textbook depth. Some entrance problems extend to field-amplitude calculations, intensity, radiation pressure, photon momentum and displacement-current numericals. Those applications are kept in the separate derivation and exam-practice pages; do not mistake every advanced calculation there for a separately named CHSE Board outcome.
+</Callout>
+
+**Next:** [Formula Sheet](/topics/phys/electromagnetic-waves/formula-sheet/) · [Derivations](/topics/phys/electromagnetic-waves/derivations/) · [Boards Questions](/topics/phys/electromagnetic-waves/boards-questions/) · [JEE Main](/topics/phys/electromagnetic-waves/jee-mains/) · [JEE Advanced](/topics/phys/electromagnetic-waves/jee-advanced/) · [NEET](/topics/phys/electromagnetic-waves/neet/)
