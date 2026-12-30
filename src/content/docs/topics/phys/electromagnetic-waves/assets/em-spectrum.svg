@@ -7,8 +7,8 @@
     </marker>
   </defs>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)">
-    <text x="32" y="31" font-size="16" font-weight="650">Long wavelength / low frequency</text>
-    <text x="928" y="31" text-anchor="end" font-size="16" font-weight="650">Short wavelength / high frequency</text>
+    <text fill="var(--n0ct-text-primary)" x="32" y="31" font-size="16" font-weight="650">Long wavelength / low frequency</text>
+    <text fill="var(--n0ct-text-primary)" x="928" y="31" text-anchor="end" font-size="16" font-weight="650">Short wavelength / high frequency</text>
   </g>
   <g stroke="var(--n0ct-border)" stroke-width="1.4">
     <rect x="32" y="75" width="146" height="76" rx="8" fill="var(--n0ct-surface-2)"/>
@@ -20,20 +20,20 @@
     <rect x="806" y="75" width="122" height="76" rx="8" fill="var(--n0ct-danger-soft)"/>
   </g>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" text-anchor="middle" font-size="16" font-weight="650">
-    <text x="105" y="119">Radio</text>
-    <text x="244" y="119">Microwave</text>
-    <text x="376" y="119">Infrared</text>
-    <text x="492" y="119">Visible</text>
-    <text x="608" y="119">Ultraviolet</text>
-    <text x="740" y="119">X-ray</text>
-    <text x="867" y="119">Gamma</text>
+    <text fill="var(--n0ct-text-primary)" x="105" y="119">Radio</text>
+    <text fill="var(--n0ct-text-primary)" x="244" y="119">Microwave</text>
+    <text fill="var(--n0ct-text-primary)" x="376" y="119">Infrared</text>
+    <text fill="var(--n0ct-text-primary)" x="492" y="119">Visible</text>
+    <text fill="var(--n0ct-text-primary)" x="608" y="119">Ultraviolet</text>
+    <text fill="var(--n0ct-text-primary)" x="740" y="119">X-ray</text>
+    <text fill="var(--n0ct-text-primary)" x="867" y="119">Gamma</text>
   </g>
   <g stroke="var(--n0ct-accent)" stroke-width="2.4" fill="none" marker-end="url(#em-spectrum-arrow)">
     <path d="M40 195 H920"/>
   </g>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="15">
-    <text x="40" y="222">Wavelength decreases →</text>
-    <text x="920" y="222" text-anchor="end">Frequency and photon energy increase →</text>
-    <text x="480" y="267" text-anchor="middle" font-size="13">Schematic order only — boundaries overlap and band widths are not to scale.</text>
+    <text fill="var(--n0ct-text-muted)" x="40" y="222">Wavelength decreases →</text>
+    <text fill="var(--n0ct-text-muted)" x="920" y="222" text-anchor="end">Frequency and photon energy increase →</text>
+    <text fill="var(--n0ct-text-muted)" x="480" y="267" text-anchor="middle" font-size="13">Schematic order only — boundaries overlap and band widths are not to scale.</text>
   </g>
 </svg>
