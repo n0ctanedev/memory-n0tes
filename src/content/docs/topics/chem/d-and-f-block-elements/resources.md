@@ -1,5 +1,6 @@
 ---
 title: "d- and f-Block Elements — Sources and audit"
+description: "Syllabus, textbook, video and question-bank source records with provenance and validation notes."
 sidebar:
   label: "Resources"
   order: 9
