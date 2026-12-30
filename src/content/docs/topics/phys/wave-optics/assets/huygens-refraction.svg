@@ -1,23 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="hre-title hre-desc">
-<title id="hre-title">Huygens construction for refraction</title>
-<desc id="hre-desc">A plane wavefront crosses a horizontal boundary from medium 1 into medium 2. Point A touches first and emits a secondary wavelet of radius v2 times t. Point B takes v1 times t to reach C. The tangent from C to the wavelet gives the refracted wavefront; the refracted ray bends towards the normal when medium 2 is optically denser.</desc>
-<defs><marker id="hre-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-accent)"/></marker></defs>
-<path d="M30 195H730" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<path d="M30 195l15 -10M30 195l15 10M70 195l15 -10M70 195l15 10M110 195l15 -10M110 195l15 10" stroke="var(--n0ct-border)" fill="none"/>
-<path d="M160 35L380 195" stroke="var(--n0ct-border)" stroke-width="3"/>
-<path d="M160 35L160 195" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="5 5"/>
-<path d="M160 195L380 195" stroke="var(--n0ct-accent)" stroke-width="2.5"/>
-<path d="M160 195L380 75" stroke="var(--n0ct-accent)" stroke-width="3"/>
-<path d="M380 195L510 75" stroke="var(--n0ct-text-primary)" stroke-width="2.5"/>
-<path d="M160 195A170 170 0 0 1 380 75" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="5 5"/>
-<path d="M160 195L380 75L510 75" fill="none" stroke="var(--n0ct-border)" stroke-width="1.5"/>
-<path d="M160 195V330" stroke="var(--n0ct-text-primary)" stroke-width="1.5" stroke-dasharray="4 6"/>
-<path d="M380 195V70" stroke="var(--n0ct-text-primary)" stroke-width="1.5" stroke-dasharray="4 6"/>
-<g font-family="var(--sl-font,sans-serif)" font-size="16" fill="var(--n0ct-text-primary)">
-<text x="40" y="28" fill="var(--n0ct-text-primary)">Medium 1: speed v₁, index n₁</text>
-<text x="40" y="230" fill="var(--n0ct-text-primary)">Medium 2: speed v₂, index n₂</text>
-<text x="175" y="186" fill="var(--n0ct-text-primary)">A</text><text x="375" y="213" fill="var(--n0ct-text-primary)">C</text><text x="143" y="31" fill="var(--n0ct-text-primary)">B</text><text x="390" y="66" fill="var(--n0ct-text-primary)">D</text>
-<text x="270" y="165" fill="var(--n0ct-text-primary)">v₂t</text><text x="260" y="215" fill="var(--n0ct-text-muted)">v₁t</text>
-<text x="113" y="130" fill="var(--n0ct-text-primary)">i</text><text x="195" y="220" fill="var(--n0ct-text-primary)">r</text>
+<title id="hre-title">Huygens construction for refraction into an optically denser medium</title>
+<desc id="hre-desc">A plane wavefront AB moves from medium 1 to denser medium 2. B travels to C in medium 1, a distance BC equal to v1 times t. A secondary wavelet centred at A travels more slowly in medium 2, reaching radius AD equal to v2 times t. The tangent CD gives the refracted wavefront; the refracted ray bends towards the normal.</desc>
+<defs>
+  <marker id="hre-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-accent)"/></marker>
+  <clipPath id="hre-lower"><rect x="0" y="195" width="760" height="195"/></clipPath>
+</defs>
+<path d="M35 195H725" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<path d="M55 195l14 -9M55 195l14 9M95 195l14 -9M95 195l14 9M135 195l14 -9M135 195l14 9" stroke="var(--n0ct-border)" stroke-width="2" fill="none"/>
+<g clip-path="url(#hre-lower)">
+  <circle cx="220" cy="195" r="77" fill="none" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="6 5"/>
+</g>
+<path d="M220 195L320 115" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<path d="M320 115L384 195" stroke="var(--n0ct-accent)" stroke-width="2.8" marker-end="url(#hre-arrow)"/>
+<path d="M220 195L256 263" stroke="var(--n0ct-border)" stroke-width="2.2" stroke-dasharray="5 5"/>
+<path d="M384 195L256 263" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<path d="M384 195L452 323" stroke="var(--n0ct-accent)" stroke-width="2.8" marker-end="url(#hre-arrow)"/>
+<path d="M384 195V45" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g font-family="var(--sl-font,sans-serif)" font-size="16">
+  <text x="35" y="30" font-weight="700" fill="var(--n0ct-text-primary)">Medium 1: speed v₁, index n₁</text>
+  <text x="35" y="235" font-weight="700" fill="var(--n0ct-text-primary)">Medium 2: speed v₂, index n₂ &gt; n₁</text>
+  <text x="198" y="220" fill="var(--n0ct-text-primary)">A</text>
+  <text x="324" y="108" fill="var(--n0ct-text-primary)">B</text>
+  <text x="390" y="220" fill="var(--n0ct-text-primary)">C</text>
+  <text x="245" y="280" fill="var(--n0ct-text-primary)">D</text>
+  <text x="285" y="252" fill="var(--n0ct-text-muted)">AD = v₂t</text>
+  <text x="332" y="150" fill="var(--n0ct-text-muted)">BC = v₁t</text>
+  <text x="470" y="315" fill="var(--n0ct-text-primary)">Refracted ray</text>
+  <text x="397" y="75" fill="var(--n0ct-text-muted)">Normal</text>
+  <text x="450" y="182" fill="var(--n0ct-text-muted)">Boundary</text>
 </g>
 </svg>

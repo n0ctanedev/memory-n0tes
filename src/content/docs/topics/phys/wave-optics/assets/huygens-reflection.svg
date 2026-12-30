@@ -1,27 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="hr-title hr-desc">
-<title id="hr-title">Huygens construction for reflection</title>
-<desc id="hr-desc">A plane incident wavefront AB reaches a horizontal reflecting surface at A then B reaches C. A secondary wavelet centred at A has radius AD equal to BC, and tangent CD is the reflected wavefront. Incident and reflected rays make equal angles i and r with the normal.</desc>
+<title id="hr-title">Huygens construction for reflection of a plane wavefront</title>
+<desc id="hr-desc">A plane wavefront AB reaches a horizontal mirror first at A. In the same time that B travels to C, a secondary wavelet centred at A grows to radius AD. The tangent CD is the reflected wavefront. BC and AD have equal lengths, and the rays are normal to their respective wavefronts.</desc>
 <defs>
   <marker id="hr-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-accent)"/></marker>
+  <clipPath id="hr-upper"><rect x="0" y="0" width="760" height="300"/></clipPath>
 </defs>
-<path d="M70 310H700" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<path d="M70 310l15 -10M70 310l15 10M110 310l15 -10M110 310l15 10M150 310l15 -10M150 310l15 10" stroke="var(--n0ct-border)" fill="none"/>
-<path d="M170 100L420 310" stroke="var(--n0ct-accent)" stroke-width="3"/>
-<path d="M170 100L270 310" stroke="var(--n0ct-border)" stroke-width="3" stroke-dasharray="6 6"/>
-<path d="M270 310L620 55" stroke="var(--n0ct-accent)" stroke-width="3"/>
-<path d="M420 310L620 55" stroke="var(--n0ct-border)" stroke-width="2.5"/>
-<path d="M270 310Q270 110 420 110Q570 110 620 55" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="5 6" opacity=".8"/>
-<path d="M270 310L420 160" stroke="var(--n0ct-accent)" stroke-width="2.5" stroke-dasharray="6 5"/>
-<path d="M270 310L420 310" stroke="var(--n0ct-text-muted)" stroke-width="1.5"/>
-<path d="M270 310L270 235" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="4 5"/>
-<path d="M270 310L270 180" stroke="var(--n0ct-text-primary)" stroke-width="1.7" stroke-dasharray="5 5"/>
-<path d="M420 310L420 80" stroke="var(--n0ct-text-primary)" stroke-width="1.7" stroke-dasharray="5 5"/>
-<path d="M255 310A15 15 0 0 1 260 296" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
-<path d="M285 310A15 15 0 0 0 280 296" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
-<g fill="var(--n0ct-text-primary)" font-family="var(--sl-font,sans-serif)" font-size="16">
-<text x="150" y="85" fill="var(--n0ct-text-primary)">Incident wavefront AB</text><text x="443" y="70" fill="var(--n0ct-text-primary)">Reflected wavefront CD</text>
-<text x="245" y="334" fill="var(--n0ct-text-primary)">A</text><text x="410" y="334" fill="var(--n0ct-text-primary)">C</text><text x="153" y="105" fill="var(--n0ct-text-primary)">B</text><text x="424" y="149" fill="var(--n0ct-text-primary)">D</text>
-<text x="277" y="258" fill="var(--n0ct-text-primary)">Normal</text><text x="195" y="275" fill="var(--n0ct-text-primary)">i</text><text x="300" y="278" fill="var(--n0ct-text-primary)">r</text>
-<text x="495" y="345" fill="var(--n0ct-text-muted)">Reflecting plane</text>
+<path d="M55 300H710" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<path d="M70 300l14 -9M70 300l14 9M110 300l14 -9M110 300l14 9M150 300l14 -9M150 300l14 9" stroke="var(--n0ct-border)" stroke-width="2" fill="none"/>
+<g clip-path="url(#hr-upper)">
+  <circle cx="220" cy="300" r="102.45" fill="none" stroke="var(--n0ct-border)" stroke-width="2" stroke-dasharray="6 5"/>
+</g>
+<path d="M220 300L320 220" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
+<path d="M320 220L384 300" stroke="var(--n0ct-accent)" stroke-width="2.8" marker-end="url(#hr-arrow)"/>
+<path d="M220 300L284 220" stroke="var(--n0ct-border)" stroke-width="2.2" stroke-dasharray="5 5"/>
+<path d="M384 300L284 220" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<path d="M220 300L284 220" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M384 300L464 200" stroke="var(--n0ct-accent)" stroke-width="2.8" marker-end="url(#hr-arrow)"/>
+<path d="M384 300V75" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g font-family="var(--sl-font,sans-serif)" font-size="16">
+  <text x="35" y="28" font-weight="700" fill="var(--n0ct-text-primary)">Incident wavefront AB</text>
+  <text x="470" y="175" font-weight="700" fill="var(--n0ct-text-primary)">Reflected ray</text>
+  <text x="430" y="355" fill="var(--n0ct-text-muted)">Plane reflecting surface</text>
+  <text x="197" y="327" fill="var(--n0ct-text-primary)">A</text>
+  <text x="324" y="210" fill="var(--n0ct-text-primary)">B</text>
+  <text x="390" y="325" fill="var(--n0ct-text-primary)">C</text>
+  <text x="270" y="215" fill="var(--n0ct-text-primary)">D</text>
+  <text x="230" y="250" fill="var(--n0ct-text-muted)">AD = vt</text>
+  <text x="339" y="265" fill="var(--n0ct-text-muted)">BC = vt</text>
+  <text x="445" y="65" fill="var(--n0ct-text-primary)">Reflected wavefront CD</text>
+  <text x="398" y="95" fill="var(--n0ct-text-muted)">Normal</text>
 </g>
 </svg>
