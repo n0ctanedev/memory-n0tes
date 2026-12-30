@@ -3,21 +3,21 @@
 <desc id="hre-desc">A plane wavefront crosses a horizontal boundary from medium 1 into medium 2. Point A touches first and emits a secondary wavelet of radius v2 times t. Point B takes v1 times t to reach C. The tangent from C to the wavelet gives the refracted wavefront; the refracted ray bends towards the normal when medium 2 is optically denser.</desc>
 <defs><marker id="hre-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-accent)"/></marker></defs>
 <path d="M30 195H730" stroke="var(--n0ct-text-primary)" stroke-width="3"/>
-<path d="M30 195l15 -10M30 195l15 10M70 195l15 -10M70 195l15 10M110 195l15 -10M110 195l15 10" stroke="var(--n0ct-border-strong)" fill="none"/>
-<path d="M160 35L380 195" stroke="var(--n0ct-border-strong)" stroke-width="3"/>
-<path d="M160 35L160 195" stroke="var(--n0ct-muted)" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M30 195l15 -10M30 195l15 10M70 195l15 -10M70 195l15 10M110 195l15 -10M110 195l15 10" stroke="var(--n0ct-border)" fill="none"/>
+<path d="M160 35L380 195" stroke="var(--n0ct-border)" stroke-width="3"/>
+<path d="M160 35L160 195" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="5 5"/>
 <path d="M160 195L380 195" stroke="var(--n0ct-accent)" stroke-width="2.5"/>
 <path d="M160 195L380 75" stroke="var(--n0ct-accent)" stroke-width="3"/>
 <path d="M380 195L510 75" stroke="var(--n0ct-text-primary)" stroke-width="2.5"/>
-<path d="M160 195A170 170 0 0 1 380 75" fill="none" stroke="var(--n0ct-muted)" stroke-width="2" stroke-dasharray="5 5"/>
-<path d="M160 195L380 75L510 75" fill="none" stroke="var(--n0ct-border-strong)" stroke-width="1.5"/>
+<path d="M160 195A170 170 0 0 1 380 75" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M160 195L380 75L510 75" fill="none" stroke="var(--n0ct-border)" stroke-width="1.5"/>
 <path d="M160 195V330" stroke="var(--n0ct-text-primary)" stroke-width="1.5" stroke-dasharray="4 6"/>
 <path d="M380 195V70" stroke="var(--n0ct-text-primary)" stroke-width="1.5" stroke-dasharray="4 6"/>
-<g font-family="var(--n0ct-font-sans)" font-size="16" fill="var(--n0ct-text-primary)">
-<text x="40" y="28">Medium 1: speed v₁, index n₁</text>
-<text x="40" y="230">Medium 2: speed v₂, index n₂</text>
-<text x="175" y="186">A</text><text x="375" y="213">C</text><text x="143" y="31">B</text><text x="390" y="66">D</text>
-<text x="270" y="165" fill="var(--n0ct-accent)">v₂t</text><text x="260" y="215" fill="var(--n0ct-text-muted)">v₁t</text>
-<text x="113" y="130">i</text><text x="195" y="220">r</text>
+<g font-family="var(--sl-font,sans-serif)" font-size="16" fill="var(--n0ct-text-primary)">
+<text x="40" y="28" fill="var(--n0ct-text-primary)">Medium 1: speed v₁, index n₁</text>
+<text x="40" y="230" fill="var(--n0ct-text-primary)">Medium 2: speed v₂, index n₂</text>
+<text x="175" y="186" fill="var(--n0ct-text-primary)">A</text><text x="375" y="213" fill="var(--n0ct-text-primary)">C</text><text x="143" y="31" fill="var(--n0ct-text-primary)">B</text><text x="390" y="66" fill="var(--n0ct-text-primary)">D</text>
+<text x="270" y="165" fill="var(--n0ct-text-primary)">v₂t</text><text x="260" y="215" fill="var(--n0ct-text-muted)">v₁t</text>
+<text x="113" y="130" fill="var(--n0ct-text-primary)">i</text><text x="195" y="220" fill="var(--n0ct-text-primary)">r</text>
 </g>
 </svg>
