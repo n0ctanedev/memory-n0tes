@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-labelledby="sd-title sd-desc">
+<title id="sd-title">Qualitative single-slit diffraction pattern</title>
+<desc id="sd-desc">A monochromatic plane wave passes through a narrow slit and spreads onto a distant screen. The resulting intensity distribution has a central maximum that is widest and brightest, with narrower weaker secondary maxima on both sides.</desc>
+<defs><marker id="sd-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-accent)"/></marker></defs>
+<g stroke="var(--n0ct-border-strong)" stroke-width="2" fill="none">
+<path d="M30 75H205M30 125H205M30 175H205M30 225H205"/>
+<path d="M210 45V255M210 45L210 105M210 195V255"/>
+<path d="M650 35V275"/>
+</g>
+<path d="M210 105Q400 10 650 150M210 195Q400 290 650 150" fill="none" stroke="var(--n0ct-accent)" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M210 105L650 150M210 195L650 150" stroke="var(--n0ct-border-strong)" stroke-width="1.6"/>
+<path d="M30 150H190" stroke="var(--n0ct-accent)" stroke-width="2.4" marker-end="url(#sd-arrow)"/>
+<path d="M210 105V195" stroke="var(--n0ct-accent)" stroke-width="4"/>
+<g fill="var(--n0ct-text-primary)" font-family="var(--n0ct-font-sans)" font-size="16">
+<text x="35" y="30" font-weight="700">Incident plane wave</text><text x="180" y="285">Slit</text><text x="626" y="18">Screen</text>
+<text x="285" y="65" fill="var(--n0ct-text-muted)">Spreading</text>
+</g>
+<g transform="translate(45 300)">
+<path d="M0 0H330" stroke="var(--n0ct-text-primary)" stroke-width="1.5"/>
+<path d="M165 0V-95" stroke="var(--n0ct-accent)" stroke-width="2.5"/>
+<path d="M0 0Q35 -9 55 -14Q90 -22 110 -16Q130 -10 145 -35Q155 -70 165 -82Q175 -70 185 -35Q200 -10 220 -16Q240 -22 275 -14Q295 -9 330 0" fill="none" stroke="var(--n0ct-accent)" stroke-width="3"/>
+<g fill="var(--n0ct-text-muted)" font-size="13" font-family="var(--n0ct-font-sans)"><text x="130" y="-100">Central</text><text x="25" y="-26">Side maxima</text><text x="223" y="-26">Side maxima</text><text x="0" y="24">Qualitative intensity profile</text></g>
+</g>
+</svg>

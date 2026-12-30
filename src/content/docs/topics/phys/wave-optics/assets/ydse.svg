@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-labelledby="ydse-title ydse-desc">
+<title id="ydse-title">Young's double-slit experiment</title>
+<desc id="ydse-desc">A monochromatic source illuminates two close slits S1 and S2 separated by d. Both coherent waves reach a screen a distance D away. Point P lies a vertical distance y from central point O and the path difference is Delta x. Alternating bright and dark fringes appear on the screen.</desc>
+<defs><marker id="ydse-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="var(--n0ct-accent)"/></marker></defs>
+<circle cx="65" cy="185" r="13" fill="var(--n0ct-accent)"/>
+<path d="M78 185H210" stroke="var(--n0ct-accent)" stroke-width="2.5" marker-end="url(#ydse-arrow)"/>
+<path d="M210 105V265" stroke="var(--n0ct-text-primary)" stroke-width="6"/>
+<path d="M202 169H218M202 201H218" stroke="var(--n0ct-background)" stroke-width="8"/>
+<circle cx="210" cy="169" r="4" fill="var(--n0ct-accent)"/><circle cx="210" cy="201" r="4" fill="var(--n0ct-accent)"/>
+<path d="M210 169L625 185M210 201L625 185" stroke="var(--n0ct-border-strong)" stroke-width="2"/>
+<path d="M210 185H625" stroke="var(--n0ct-muted)" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M650 70V300" stroke="var(--n0ct-text-primary)" stroke-width="7"/>
+<path d="M650 185H625" stroke="var(--n0ct-accent)" stroke-width="5"/>
+<path d="M664 169H676M664 185H676M664 201H676M664 217H676" stroke="var(--n0ct-accent)" stroke-width="4"/>
+<path d="M210 292H650M210 285V299M650 285V299" stroke="var(--n0ct-muted)" stroke-width="1.7"/>
+<path d="M682 185V169M676 169H688M676 185H688" stroke="var(--n0ct-muted)" stroke-width="1.7"/>
+<path d="M210 151V219" stroke="var(--n0ct-muted)" stroke-width="1.4"/>
+<g fill="var(--n0ct-text-primary)" font-family="var(--n0ct-font-sans)" font-size="16">
+<text x="42" y="220">S</text><text x="182" y="150">S₁</text><text x="182" y="225">S₂</text><text x="638" y="55">Screen</text>
+<text x="421" y="315" fill="var(--n0ct-text-muted)">D</text><text x="690" y="180">O</text><text x="690" y="162">P</text><text x="692" y="205">y</text>
+<text x="235" y="130" fill="var(--n0ct-accent)">d</text><text x="340" y="170" fill="var(--n0ct-text-muted)">Path difference Δx</text>
+<text x="34" y="35" font-weight="700">Monochromatic source</text>
+</g>
+</svg>

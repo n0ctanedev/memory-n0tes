@@ -1,0 +1,215 @@
+---
+title: "Wave Optics — Formula Sheet"
+description: "Compact wave-optics relations for wavefronts, reflection/refraction, interference and diffraction, with CHSE and entrance scope separated."
+topic: phys
+sidebar:
+  label: "Formula Sheet"
+  order: 3
+tags:
+  - Wave Optics
+  - Wavefront
+  - Huygens Principle
+  - Wave Speed
+  - Refractive Index
+  - Snell Law
+  - Path Difference
+  - Phase Difference
+  - Coherent Sources
+  - Constructive Interference
+  - Destructive Interference
+  - Young Double Slit Experiment
+  - Fringe Width
+  - Diffraction
+  - Single Slit
+  - Polarisation
+  - Brewster Law
+  - Malus Law
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Wave Optics — Formula Sheet
+
+Use SI units. The CHSE core appears first; entrance-only additions are separated at the end.
+
+## Wavefronts and propagation
+
+Wave speed, frequency and wavelength:
+
+{/* formula-result */}
+$
+\boxed{v=f\lambda}
+$
+
+Phase difference for path difference $\Delta x$:
+
+{/* formula-result */}
+$
+\boxed{\phi=\frac{2\pi}{\lambda}\Delta x}
+$
+
+Distance advanced by a wavefront in time $\Delta t$:
+
+{/* formula-result */}
+$
+\boxed{s=v\Delta t}
+$
+
+## Reflection and refraction
+
+Law of reflection:
+
+{/* formula-result */}
+$
+\boxed{i=r}
+$
+
+Snell's law, with $n_1,v_1$ for the incident medium and $n_2,v_2$ for the refracted medium:
+
+{/* formula-result */}
+$
+\boxed{n_1\sin i=n_2\sin r}
+$
+
+Refractive index and wave speed:
+
+{/* formula-result */}
+$
+\boxed{n=\frac cv}
+$
+
+At a stationary boundary, frequency is unchanged:
+
+{/* formula-result */}
+$
+\boxed{f_1=f_2,\qquad \frac{\lambda_1}{\lambda_2}=\frac{v_1}{v_2}=\frac{n_2}{n_1}}
+$
+
+## Interference
+
+Constructive interference:
+
+{/* formula-result */}
+$
+\boxed{\Delta x=m\lambda,\qquad \phi=2m\pi}
+$
+
+Destructive interference:
+
+{/* formula-result */}
+$
+\boxed{\Delta x=\left(m+\frac12\right)\lambda,\qquad \phi=(2m+1)\pi}
+$
+
+Two coherent waves with individual intensities $I_1,I_2$:
+
+{/* formula-result */}
+$
+\boxed{I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi}
+$
+
+## Young's double-slit experiment — CHSE result
+
+Fringe width, with $D\gg d$:
+
+{/* formula-result */}
+$
+\boxed{\beta=\frac{\lambda D}{d}}
+$
+
+Bright fringe positions from the central bright fringe:
+
+{/* formula-result */}
+$
+\boxed{y_m=m\beta}
+$
+
+Dark fringe positions from the central bright fringe:
+
+{/* formula-result */}
+$
+\boxed{y_m=\left(m+\frac12\right)\beta}
+$
+
+If the full arrangement is immersed in a medium of refractive index $\mu$:
+
+{/* formula-result */}
+$
+\boxed{\beta_{\mathrm{medium}}=\frac{\beta_{\mathrm{air}}}{\mu}}
+$
+
+For white light, the central fringe is white; away from the centre different wavelengths have maxima at different positions.
+
+## Single-slit diffraction — CHSE qualitative result
+
+- A narrow slit produces a broad central maximum with weaker secondary maxima.
+- The central maximum is the widest and brightest; it is approximately twice the width of the neighbouring secondary maxima.
+- Narrower slit width produces greater spreading.
+
+<Callout tone="warning" title="Entrance-exam extension — not CHSE core">
+  The quantitative single-slit minima, Brewster's law, Malus' law and general YDSE extrema below are included for JEE/NEET preparation. They are not additional CHSE Board requirements.
+</Callout>
+
+## Polarisation and Brewster's law — entrance only
+
+Brewster's law:
+
+{/* formula-result */}
+$
+\boxed{\tan i_B=\frac{n_2}{n_1}}
+$
+
+At Brewster incidence:
+
+{/* formula-result */}
+$
+\boxed{i_B+r=90^\circ}
+$
+
+Malus' law for plane-polarised incident light:
+
+{/* formula-result */}
+$
+\boxed{I=I_{\max}\cos^2\theta}
+$
+
+Unpolarised light through an ideal first polariser:
+
+{/* formula-result */}
+$
+\boxed{I_1=\frac{I_0}{2}}
+$
+
+## Quantitative single-slit diffraction — entrance only
+
+Minima for a slit of width $a$:
+
+{/* formula-result */}
+$
+\boxed{a\sin\theta=m\lambda,\qquad m=\pm1,\pm2,\ldots}
+$
+
+Approximate linear width of the central maximum for a distant screen ($D\gg a$, small angles):
+
+{/* formula-result */}
+$
+\boxed{w_0=\frac{2\lambda D}{a}}
+$
+
+## General interference extrema — entrance only
+
+Maximum and minimum intensities:
+
+{/* formula-result */}
+$
+\boxed{I_{\max}=(\sqrt{I_1}+\sqrt{I_2})^2,\qquad I_{\min}=(\sqrt{I_1}-\sqrt{I_2})^2}
+$
+
+Visibility:
+
+{/* formula-result */}
+$
+\boxed{\mathcal V=\frac{2\sqrt{I_1I_2}}{I_1+I_2}}
+$
+
+**Detailed reference:** [Wave Optics notes](/topics/phys/wave-optics/) · [Derivations](/topics/phys/wave-optics/derivations/)

@@ -1,0 +1,443 @@
+---
+title: "Wave Optics"
+description: "Wavefronts, Huygens’ principle, interference, Young’s double-slit experiment and diffraction — CHSE Class XII Physics."
+topic: phys
+sidebar:
+  label: "Overview"
+  order: 1
+tags:
+  - Physics
+  - Wave Optics
+  - Wavefront
+  - Huygens Principle
+  - Reflection of Light
+  - Refraction of Light
+  - Interference
+  - Coherent Sources
+  - Young Double Slit Experiment
+  - Fringe Width
+  - Diffraction
+  - Single Slit
+  - Polarisation
+  - Brewster Law
+  - JEE Main
+  - JEE Advanced
+  - NEET
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import wavefronts from './assets/wavefronts.svg?raw';
+import huygensReflection from './assets/huygens-reflection.svg?raw';
+import huygensRefraction from './assets/huygens-refraction.svg?raw';
+import ydse from './assets/ydse.svg?raw';
+import singleSlit from './assets/single-slit-diffraction.svg?raw';
+
+# Wave Optics
+
+<Tabs syncKey="wave-optics-revision">
+  <TabItem label="Quick Revision">
+    <Callout tone="note" title="Video slot not filled">
+      No public candidate was embedded because the checked official-channel listings did not provide reliable evidence of spoken Hindi for an individual video. The source search and decision are recorded in [Resources](/topics/phys/wave-optics/resources/).
+    </Callout>
+  </TabItem>
+  <TabItem label="Chapter One-Shot">
+    <Callout tone="note" title="Video slot not filled">
+      No public candidate was embedded because the checked official-channel listings did not provide reliable evidence of spoken Hindi for an individual video. The source search and decision are recorded in [Resources](/topics/phys/wave-optics/resources/).
+    </Callout>
+  </TabItem>
+</Tabs>
+
+**Prerequisite:** [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) treats light using rays. Wave Optics explains interference and diffraction, effects that require the wave model.
+
+## Chapter map
+
+- [Wavefronts and rays](#1-wavefronts-and-rays)
+- [Huygens’ principle](#2-huygens-principle)
+- [Reflection using wavefronts](#3-laws-of-reflection-from-huygens-principle)
+- [Refraction using wavefronts](#4-laws-of-refraction-from-huygens-principle)
+- [Interference and coherent sources](#5-interference-and-coherent-sources)
+- [Young’s double-slit experiment](#6-youngs-double-slit-experiment)
+- [Single-slit diffraction](#7-single-slit-diffraction)
+- [Worked examples](#8-worked-examples)
+- [Quick revision and common errors](#9-quick-revision)
+- [JEE/NEET extension](#10-entrance-exam-extension)
+
+<Callout tone="note" title="CHSE Odisha syllabus checkpoint">
+  **Class XII Physics · P10 — Wave Optics.** The CHSE core prescribes wavefronts and Huygens’ principle; reflection and refraction of plane waves with proofs of their laws; coherent sources and sustained interference; Young’s double-slit experiment with the fringe-width expression (**no derivation**); and single-slit diffraction with the width of the central maximum treated qualitatively. The official 18-mark allocation is shared by Electromagnetic Waves, Ray Optics and Wave Optics; it is not a Wave Optics chapter prediction.
+</Callout>
+
+## 1. Wavefronts and rays
+
+A **wavefront** is the locus of all points of a wave that are in the same phase at a given instant. For a monochromatic wave, every point on a wavefront has the same phase.
+
+A **ray** gives the direction in which wave energy propagates. In a homogeneous isotropic medium, a ray is normal (perpendicular) to the wavefront.
+
+<ThemeSvg svg={wavefronts} />
+
+### Types of wavefront
+
+| Source / geometry | Wavefront | Reason |
+|---|---|---|
+| Point source in a uniform medium | Spherical | Equal phase surfaces are spheres centred on the source. |
+| Long line source | Cylindrical | Equal phase surfaces are cylinders around the line. |
+| Very distant source | Plane (approximately) | A small region of a very large sphere is nearly flat. |
+| Point source at the focus of a converging lens, emerging as a parallel beam | Plane | The emerging rays are parallel. |
+
+**Remember:** a wavefront is a surface of constant phase, not a path followed by one particle. Rays show the local normal direction to that surface.
+
+### Phase and path difference
+
+For a monochromatic wave of wavelength $\lambda$, a path difference $\Delta x$ corresponds to phase difference
+
+$
+\phi=\frac{2\pi}{\lambda}\Delta x.
+$
+
+One complete wavelength corresponds to a phase change of $2\pi$; half a wavelength corresponds to $\pi$.
+
+## 2. Huygens’ principle
+
+Huygens’ principle gives a geometrical method for constructing the later position of a wavefront.
+
+1. Every point on a given wavefront acts as a source of secondary wavelets.
+2. The secondary wavelets spread through the medium with the speed of light in that medium.
+3. The forward common envelope (common tangent surface) of these wavelets gives the new wavefront after the chosen time interval.
+
+<ThemeSvg svg={wavefronts} />
+
+The principle explains how a wavefront advances and provides proofs of the laws of reflection and refraction. It does not mean that energy travels equally in every direction in every optical situation; the construction is a geometrical model of wave propagation.
+
+**Useful relation:** in a time interval $\Delta t$, a wavefront advances a distance
+
+$
+s=v\,\Delta t,
+$
+
+where $v$ is the wave speed in the medium.
+
+## 3. Laws of reflection from Huygens’ principle
+
+Consider a plane wavefront incident obliquely on a plane reflecting surface. Point A touches the surface first. During time $\Delta t$, point B reaches point C on the surface; the secondary wavelet originating at A has radius $AD=v\Delta t$. The reflected wavefront is the tangent drawn from C to that wavelet.
+
+<ThemeSvg svg={huygensReflection} />
+
+The right triangles used in the construction have:
+
+- the same hypotenuse $AC$;
+- $AD=BC=v\Delta t$;
+- a right angle at the secondary-wavelet radius.
+
+They are therefore congruent. The corresponding acute angles are equal, so
+
+$
+\boxed{i=r}.
+$
+
+The incident ray, reflected ray and normal lie in the same plane because the construction is made in the plane containing the incident ray and the normal.
+
+**Laws of reflection**
+
+1. The angle of incidence equals the angle of reflection: $i=r$.
+2. The incident ray, reflected ray and normal at the point of incidence lie in one plane.
+
+## 4. Laws of refraction from Huygens’ principle
+
+Let a plane wavefront travel from medium 1 (speed $v_1$, refractive index $n_1$) into medium 2 (speed $v_2$, refractive index $n_2$). Point A reaches the boundary first. In time $\Delta t$, point B reaches C while the secondary wavelet from A travels a distance $AD=v_2\Delta t$ in medium 2.
+
+<ThemeSvg svg={huygensRefraction} />
+
+From the two right triangles,
+
+$
+\sin i=\frac{BC}{AC}=\frac{v_1\Delta t}{AC},
+\qquad
+\sin r=\frac{AD}{AC}=\frac{v_2\Delta t}{AC}.
+$
+
+Dividing,
+
+$
+\frac{\sin i}{\sin r}=\frac{v_1}{v_2}.
+$
+
+Since $n=c/v$,
+
+$
+\frac{v_1}{v_2}=\frac{n_2}{n_1}.
+$
+
+Therefore,
+
+$
+\boxed{n_1\sin i=n_2\sin r}
+$
+
+This is Snell’s law. The frequency is set by the source and remains unchanged at a stationary boundary. The speed and wavelength change:
+
+$
+v=f\lambda,\qquad \frac{\lambda_1}{\lambda_2}=\frac{v_1}{v_2}=\frac{n_2}{n_1}.
+$
+
+- Entering an optically denser medium: speed and wavelength decrease; the ray bends towards the normal.
+- Entering an optically rarer medium: speed and wavelength increase; the ray bends away from the normal.
+- At normal incidence, the direction does not change, although speed and wavelength may change.
+
+## 5. Interference and coherent sources
+
+**Interference** is the redistribution of light intensity produced when two or more coherent light waves superpose. At some positions the waves reinforce; at others they partially or completely cancel.
+
+The principle of superposition states that the resultant electric field is the vector sum of the fields due to the individual waves:
+
+$
+\vec E=\vec E_1+\vec E_2.
+$
+
+For a stable, sustained pattern, the sources should be:
+
+- coherent: same frequency (same wavelength in the same medium);
+- at a constant phase difference;
+- derived from the same source or otherwise phase-locked;
+- of the same state of polarisation for effective visibility;
+- of comparable amplitudes for clearly visible bright and dark fringes.
+
+Two independent lamps, candles or sunlight patches are not coherent sources: their phase difference changes randomly.
+
+### Bright and dark interference
+
+The path difference and phase difference decide whether the waves reinforce or cancel.
+
+| Condition | Path difference | Phase difference | Result |
+|---|---:|---:|---|
+| Constructive interference | $\Delta x=m\lambda$ | $\phi=2m\pi$ | Bright fringe |
+| Destructive interference | $\Delta x=(m+\frac12)\lambda$ | $\phi=(2m+1)\pi$ | Dark fringe |
+
+Here $m=0,1,2,\ldots$ for the usual fringe orders. These are ideal conditions for two coherent sources of equal amplitude; unequal amplitudes produce minima that are not completely dark.
+
+For two coherent waves with individual intensities $I_1$ and $I_2$, the resultant intensity is
+
+$
+I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi.
+$
+
+## 6. Young’s double-slit experiment
+
+Young’s double-slit experiment (YDSE) demonstrates interference of light. A monochromatic source illuminates two narrow slits that act as coherent secondary sources. Their waves overlap on a distant screen and form alternate bright and dark fringes.
+
+<ThemeSvg svg={ydse} />
+
+Let:
+
+- $d$ = separation of the two slits;
+- $D$ = distance from the slit plane to the screen, with $D\gg d$;
+- $\lambda$ = wavelength of light;
+- $y$ = transverse distance of a point from the central axis.
+
+**CHSE prescribed result — fringe width (no derivation required):**
+
+$
+\boxed{\beta=\frac{\lambda D}{d}}
+$
+
+The **fringe width** is the distance between two consecutive bright fringes or two consecutive dark fringes. In an ideal YDSE pattern it is the same for adjacent bright-to-bright and dark-to-dark fringes.
+
+Reference positions:
+
+- Bright fringes: $y_m=m\beta$.
+- Dark fringes: $y_m=(m+\frac12)\beta$ on either side of the centre.
+- Central bright fringe: $m=0$, where the path difference is zero.
+
+### What changes the fringe width?
+
+From $\beta=\lambda D/d$:
+
+| Change | Effect on $\beta$ |
+|---|---|
+| Increase wavelength $\lambda$ | Increases |
+| Increase screen distance $D$ | Increases |
+| Increase slit separation $d$ | Decreases |
+| Immerse the complete arrangement in a medium of refractive index $\mu$ | Becomes $\beta/\mu$ because wavelength becomes $\lambda/\mu$ |
+
+**White light:** the central fringe is white because the path difference there is zero for every wavelength. A few coloured fringes appear on either side; farther out, the patterns overlap.
+
+**Thin transparent plate:** placing a plate in front of one slit changes the optical path and shifts the fringe system, but does not change the fringe width if the plate does not alter the slit separation, screen distance or wavelength in the rest of the apparatus.
+
+## 7. Single-slit diffraction
+
+**Diffraction** is the spreading or bending of a wave when it passes through an aperture or around an obstacle. It is most noticeable when the aperture size is comparable to the wavelength.
+
+<ThemeSvg svg={singleSlit} />
+
+For a narrow single slit:
+
+- a broad, bright **central maximum** appears;
+- weaker secondary maxima occur on both sides;
+- the central maximum is the widest and brightest;
+- the central maximum is approximately twice as wide as each neighbouring secondary maximum in the usual far-field pattern;
+- making the slit narrower increases the spreading.
+
+Diffraction does not contradict straight-line propagation in geometrical optics. The wave description predicts significant spreading when the opening is sufficiently small.
+
+<Callout tone="note" title="CHSE treatment">
+  The CHSE syllabus asks for a qualitative treatment of single-slit diffraction and the width of the central maximum. Do not treat the quantitative minima formula or a full derivation as a prescribed Board requirement.
+</Callout>
+
+## 8. Worked examples
+
+### Example 1 — Fringe width
+
+In a YDSE experiment, $\lambda=600\,\mathrm{nm}$, $D=1.5\,\mathrm m$ and $d=0.30\,\mathrm{mm}$. Find the fringe width.
+
+**Given:** $\lambda=6.0\times10^{-7}\,\mathrm m$, $D=1.5\,\mathrm m$, $d=3.0\times10^{-4}\,\mathrm m$.
+
+$
+\beta=\frac{\lambda D}{d}
+=\frac{6.0\times10^{-7}\times1.5}{3.0\times10^{-4}}
+=3.0\times10^{-3}\,\mathrm m.
+$
+
+**Answer:** $\beta=3.0\,\mathrm{mm}$.
+
+### Example 2 — Position of the fourth dark fringe
+
+If the fringe width is $2.4\,\mathrm{mm}$, find the distance of the fourth dark fringe from the central bright fringe.
+
+The first dark fringe is at $\beta/2$. Therefore the fourth is at
+
+$
+y=\left(3+\frac12\right)\beta
+=3.5(2.4)=8.4\,\mathrm{mm}.
+$
+
+**Answer:** $8.4\,\mathrm{mm}$ on either side of the central maximum.
+
+### Example 3 — Change in experimental geometry
+
+The screen distance is doubled while the slit separation is halved. The wavelength is unchanged.
+
+$
+\frac{\beta'}{\beta}
+=\frac{2D}{d/2}\frac{d}{D}=4.
+$
+
+**Answer:** the new fringe width is four times the original.
+
+### Example 4 — Wavelength in a medium
+
+Light of wavelength $600\,\mathrm{nm}$ in air enters a medium of refractive index $1.5$. Find its wavelength in the medium.
+
+The frequency does not change, so
+
+$
+\lambda_m=\frac{\lambda_0}{\mu}
+=\frac{600}{1.5}=400\,\mathrm{nm}.
+$
+
+**Answer:** $400\,\mathrm{nm}$.
+
+## 9. Quick revision
+
+| Concept | Recall |
+|---|---|
+| Wavefront | Surface of equal phase |
+| Ray | Normal to the wavefront |
+| Huygens | Every wavefront point produces secondary wavelets; forward envelope is the next wavefront |
+| Reflection | $i=r$ |
+| Refraction | $n_1\sin i=n_2\sin r$ |
+| Boundary | Frequency remains constant; speed and wavelength may change |
+| Coherence | Same frequency and constant phase difference |
+| Constructive | $\Delta x=m\lambda$ |
+| Destructive | $\Delta x=(m+\frac12)\lambda$ |
+| YDSE fringe width | $\beta=\lambda D/d$ |
+| Central fringe with white light | White |
+| Diffraction | Spreading at an aperture/edge; central maximum is widest and brightest |
+
+### Common errors
+
+- Do not confuse a wavefront with a ray: a ray is perpendicular to it.
+- Do not claim that frequency changes when light enters a new medium.
+- Do not use ordinary path length in place of optical path length when a plate or medium is inserted.
+- Do not reverse the slit-separation dependence: larger $d$ means smaller $\beta$.
+- Do not call independent lamps coherent.
+- Do not say that the central diffraction maximum is narrower than the secondary maxima.
+- Do not add a YDSE fringe-width derivation to the CHSE core: the syllabus explicitly says the expression only.
+
+## 10. Entrance-exam extension
+
+<Callout tone="warning" title="Outside CHSE Odisha Board syllabus">
+  The following topics are included for entrance preparation. Polarisation and Brewster’s law are explicitly present in JEE Main 2027, NEET UG 2026 and the latest published JEE Advanced 2026 syllabus, but are not separately named in the CHSE 2023 Wave Optics chapter text. The JEE Advanced 2027 syllabus has not yet been published; this mapping is provisional.
+</Callout>
+
+### Polarisation
+
+Unpolarised light contains transverse electric-field vibrations in many planes perpendicular to the direction of propagation. A **plane-polarised** wave has its electric field restricted to one fixed direction perpendicular to propagation.
+
+Polarisation demonstrates the transverse nature of light. A longitudinal wave cannot be polarised in this way.
+
+### Brewster’s law
+
+At the Brewster angle $i_B$, the reflected light is completely plane-polarised. For light travelling from medium 1 into medium 2,
+
+$
+\boxed{\tan i_B=\frac{n_2}{n_1}}.
+$
+
+At this angle, the reflected and refracted rays are perpendicular:
+
+$
+i_B+r=90^\circ.
+$
+
+For air-to-glass with $n=1.5$,
+
+$
+i_B=\tan^{-1}(1.5)\approx56.3^\circ.
+$
+
+The reflected beam is completely polarised; the refracted beam is generally only partially polarised.
+
+### Polaroids and Malus’ law
+
+An ideal polariser transmits the component of the incident electric field along its transmission axis. For already plane-polarised light incident on an analyser at angle $\theta$,
+
+$
+\boxed{I=I_{\max}\cos^2\theta}.
+$
+
+For initially unpolarised light of intensity $I_0$, an ideal first polariser transmits $I_0/2$.
+
+### Quantitative single-slit diffraction
+
+For a slit of width $a$, the minima occur at
+
+$
+a\sin\theta=m\lambda,\qquad m=\pm1,\pm2,\ldots
+$
+
+For a distant screen and small angles, the central maximum has approximate linear width
+
+$
+\boxed{w_0=\frac{2\lambda D}{a}}.
+$
+
+This quantitative condition and its derivation are entrance-exam extensions, not the CHSE qualitative requirement.
+
+### YDSE intensity and fringe visibility
+
+For two coherent sources with intensities $I_1$ and $I_2$,
+
+$
+I_{\max}=(\sqrt{I_1}+\sqrt{I_2})^2,
+\qquad
+I_{\min}=(\sqrt{I_1}-\sqrt{I_2})^2.
+$
+
+The visibility is
+
+$
+\boxed{\mathcal V=\frac{I_{\max}-I_{\min}}{I_{\max}+I_{\min}}
+=\frac{2\sqrt{I_1I_2}}{I_1+I_2}}.
+$
+
+Equal intensities produce the greatest visibility and ideally completely dark minima.
