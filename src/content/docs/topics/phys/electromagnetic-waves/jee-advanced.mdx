@@ -9,6 +9,8 @@ sidebar:
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import waveSnapshotGraph from './assets/em-wave-snapshot-graph.svg?raw';
 
 # Electromagnetic Waves — JEE Advanced
 
@@ -214,18 +216,32 @@ $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level source-intensity problem.
 </Quiz>\n\n<Quiz id="phys-emw-adv-12" autoNumber={true} autoSubmit={true}>
-**Original practice — not a PYQ · Multiple correct**
+**Original practice — not a PYQ · Numerical · Graph interpretation**
 
-For a plane electromagnetic wave in vacuum, which of the following statements are always correct?
+The electric-field component of a plane wave in a uniform medium is shown as a spatial snapshot at one instant. Its angular frequency is $\omega=1.2\times10^9\,\mathrm{rad\,s^{-1}}$. Use the separation of adjacent zero crossings to find the phase speed.
 
-- [x] (A) The electric and magnetic fields are in phase.
-- [x] (B) The electric and magnetic fields are mutually perpendicular.
-- [x] (C) The Poynting vector gives the direction of energy flow.
-- [ ] (D) The wave transports energy but no momentum.
+<ThemeSvg svg={waveSnapshotGraph} />
 
-**Working:** Both fields have the same phase factor in a vacuum plane wave. $\vec S=(1/\mu_0)(\vec E\times\vec B)$ gives energy-flow direction. Radiation carries momentum as well as energy, so (D) is false.
+Enter the phase speed in units of $10^7\,\mathrm{m\,s^{-1}}$, to three significant figures: [[5.73]]
 
-**Original practice — not a PYQ.** Independently authored Advanced-level conceptual problem.
+**Working:** Adjacent zero crossings of a sinusoidal spatial wave are separated by $\lambda/2$. The graph shows a separation of $0.15\,\mathrm m$, so
+$
+\lambda=2(0.15)=0.30\,\mathrm m.
+$
+The wave number is
+$
+k=\frac{2\pi}{\lambda}
+=\frac{2\pi}{0.30}
+\approx20.94\,\mathrm{rad\,m^{-1}}.
+$
+Therefore
+$
+v=\frac{\omega}{k}
+=\frac{1.2\times10^9}{20.94}
+\approx5.73\times10^7\,\mathrm{m\,s^{-1}}.
+$
+
+**Original practice — not a PYQ.** Independently authored Advanced-level spatial-graph interpretation problem.
 </Quiz>\n\n<Quiz id="phys-emw-adv-13" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
