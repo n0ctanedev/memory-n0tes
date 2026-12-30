@@ -1,0 +1,157 @@
+---
+title: "Electromagnetic Waves — Formula Sheet"
+description: "Displacement current, Maxwell's correction, wave speed, field ratios, wave parameters, intensity and radiation pressure."
+topic: phys
+sidebar:
+  label: "Formula Sheet"
+  order: 3
+tags:
+  - Physics
+  - Electromagnetic Waves
+  - Displacement Current
+  - Maxwell's Correction
+  - Electric Flux
+  - Electromagnetic Spectrum
+  - Wave Speed
+  - Speed of Light
+  - Electric Field
+  - Magnetic Field
+  - Wave Number
+  - Angular Frequency
+  - Intensity
+  - Radiation Pressure
+  - JEE Main
+  - JEE Advanced
+  - NEET
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Electromagnetic Waves — Formula Sheet
+
+Use SI units. The CHSE Board treatment of this chapter is qualitative; the entrance-level relations are marked separately below.
+
+## Displacement current
+
+For electric flux $\Phi_E$ changing through a vacuum surface:
+
+{/* formula-result */}
+$
+\boxed{I_d=\varepsilon_0\frac{d\Phi_E}{dt}}
+$
+
+Ampere–Maxwell law in vacuum:
+
+{/* formula-result */}
+$
+\boxed{\oint\vec B\cdot d\vec l=\mu_0(I_c+I_d)}
+$
+
+For an ideal vacuum-gap parallel-plate capacitor during charging:
+
+{/* formula-result */}
+$
+\boxed{I_d=I_c=\frac{dQ}{dt}}
+$
+
+## Wave speed and parameters
+
+In vacuum:
+
+{/* formula-result */}
+$
+\boxed{c=\frac1{\sqrt{\mu_0\varepsilon_0}}\approx3.0\times10^8\,\mathrm{m\,s^{-1}}}
+$
+
+For a linear, homogeneous, isotropic medium:
+
+{/* formula-result */}
+$
+\boxed{v=\frac1{\sqrt{\mu\varepsilon}}
+=\frac{c}{\sqrt{\mu_r\varepsilon_r}}}
+$
+
+Wave relation:
+
+{/* formula-result */}
+$
+\boxed{v=\nu\lambda}
+$
+
+Angular frequency and wave number:
+
+{/* formula-result */}
+$
+\boxed{\omega=2\pi\nu,\qquad k=\frac{2\pi}{\lambda}}
+$
+
+## Electric and magnetic fields
+
+For a plane wave in vacuum, with both amplitudes measured in the same medium:
+
+{/* formula-result */}
+$
+\boxed{\frac{E_0}{B_0}=c}
+$
+
+In a uniform linear medium:
+
+{/* formula-result */}
+$
+\boxed{\frac{E_0}{B_0}=v}
+$
+
+A wave travelling in $+x$ with electric field along $+y$ and magnetic field along $+z$ may be represented as
+
+$
+\vec E=E_0\sin(kx-\omega t)\,\hat y,\qquad
+\vec B=B_0\sin(kx-\omega t)\,\hat z
+$
+
+The fields are mutually perpendicular, perpendicular to propagation, and in phase. The direction is given by $\vec E\times\vec B$.
+
+## Photon energy and spectrum
+
+{/* formula-result */}
+$
+\boxed{E_\gamma=h\nu=\frac{hc}{\lambda}}
+$
+
+Increasing frequency (decreasing wavelength):
+
+$
+\text{Radio}\rightarrow\text{Microwave}\rightarrow\text{Infrared}\rightarrow
+\text{Visible}\rightarrow\text{Ultraviolet}\rightarrow\text{X-ray}\rightarrow\text{Gamma}
+$
+
+## Entrance extension — intensity and radiation pressure
+
+For a sinusoidal plane wave in vacuum:
+
+{/* formula-result */}
+$
+\boxed{I=\frac12\varepsilon_0cE_0^2
+=\frac{cB_0^2}{2\mu_0}}
+$
+
+The time-averaged electric and magnetic energy densities are equal, and total average energy density is:
+
+{/* formula-result */}
+$
+\boxed{\langle u\rangle=\frac12\varepsilon_0E_0^2
+=\frac{B_0^2}{2\mu_0}}
+$
+
+For normal incidence on ideal surfaces:
+
+{/* formula-result */}
+$
+\boxed{p_{\mathrm{rad}}=\frac Ic\ \text{(perfect absorption)},\qquad
+p_{\mathrm{rad}}=\frac{2I}{c}\ \text{(perfect reflection)}}
+$
+
+<Callout tone="warning" title="Scope boundary">
+  Intensity, field-energy density and radiation-pressure calculations are useful JEE/NEET extensions. CHSE P8 lists the qualitative characteristics of electromagnetic waves and the spectrum; do not treat every formula on this optional sheet as a separate Board derivation requirement.
+</Callout>
+
+[Full chapter notes](/topics/phys/electromagnetic-waves/) · [Full derivations](/topics/phys/electromagnetic-waves/derivations/)
