@@ -129,6 +129,7 @@ const chemistry = [
   ["solutions","Solutions"],
   ["chemical-kinetics","Chemical Kinetics"],
   ["electrochemistry","Electrochemistry"],
+  ["d-and-f-block-elements","d- and f-Block Elements"],
   ["coordination-compounds","Coordination Compounds"],
   ["haloalkanes-and-haloarenes","Haloalkanes and Haloarenes"],
   ["alcohols-phenols-and-ethers","Alcohols, Phenols and Ethers"],
