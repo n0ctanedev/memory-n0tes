@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="hre-title hre-desc">
 <title id="hre-title">Huygens construction for refraction of a plane wave</title>
 <desc id="hre-desc">An incident wavefront AB reaches a horizontal boundary at A first. During time t, B reaches C in medium one and a secondary wavelet from A travels to E in the slower medium two. The tangent CE is the refracted wavefront. The refracted ray AE bends towards the normal.</desc>
-<defs><marker id="hre-ray" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="none" stroke="var(--n0ct-accent, #269db8)" stroke-width="1.7"/></marker></defs>
-<rect x="35" y="35" width="850" height="215" fill="var(--n0ct-surface-subtle, transparent)" opacity=".22"/>
-<rect x="35" y="250" width="850" height="250" fill="var(--n0ct-surface-raised, transparent)" opacity=".18"/>
-<path d="M35 250 H885" stroke="var(--n0ct-text-primary, currentColor)" stroke-width="3.5"/>
-<path d="M250 55 V485" stroke="var(--n0ct-text-muted, currentColor)" stroke-width="1.5" stroke-dasharray="7 6"/>
-<path d="M250 250 L450 50" stroke="var(--n0ct-accent, #269db8)" stroke-width="4" fill="none"/>
-<path d="M450 50 L650 250" stroke="var(--n0ct-text-muted, currentColor)" stroke-width="2.2" stroke-dasharray="7 6" fill="none"/>
-<path d="M250 250 A189 189 0 0 1 339 417" stroke="var(--n0ct-accent, #269db8)" stroke-width="2.4" stroke-dasharray="7 6" fill="none"/>
-<path d="M650 250 L339 417" stroke="var(--n0ct-accent, #269db8)" stroke-width="4" fill="none"/>
-<path d="M250 250 L339 417" stroke="var(--n0ct-accent, #269db8)" stroke-width="3" marker-end="url(#hre-ray)"/>
-<path d="M450 50 L650 250" stroke="var(--n0ct-accent, #269db8)" stroke-width="2.8" marker-end="url(#hre-ray)"/>
-<path d="M250 250 V75" stroke="var(--n0ct-text-muted, currentColor)" stroke-width="1.5" stroke-dasharray="6 5"/>
-<g fill="var(--n0ct-text-primary, currentColor)" font-family="inherit" font-size="19" font-weight="650">
-  <text x="230" y="275">A</text><text x="452" y="40">B</text><text x="658" y="275">C</text><text x="325" y="440">E</text>
-  <text x="52" y="75">Medium 1: n₁, v₁</text><text x="52" y="295">Medium 2: n₂, v₂</text>
+<defs><marker id="hre-ray" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="1.7"/></marker></defs>
+<rect x="35" y="35" width="850" height="215" fill="var(--n0ct-surface)" opacity=".22"/>
+<rect x="35" y="250" width="850" height="250" fill="var(--n0ct-surface)" opacity=".18"/>
+<path d="M35 250 H885" stroke="var(--n0ct-text-primary)" stroke-width="3.5"/>
+<path d="M250 55 V485" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="7 6"/>
+<path d="M250 250 L450 50" stroke="var(--n0ct-accent-500)" stroke-width="4" fill="none"/>
+<path d="M450 50 L650 250" stroke="var(--n0ct-text-muted)" stroke-width="2.2" stroke-dasharray="7 6" fill="none"/>
+<path d="M250 250 A189 189 0 0 1 339 417" stroke="var(--n0ct-accent-500)" stroke-width="2.4" stroke-dasharray="7 6" fill="none"/>
+<path d="M650 250 L339 417" stroke="var(--n0ct-accent-500)" stroke-width="4" fill="none"/>
+<path d="M250 250 L339 417" stroke="var(--n0ct-accent-500)" stroke-width="3" marker-end="url(#hre-ray)"/>
+<path d="M450 50 L650 250" stroke="var(--n0ct-accent-500)" stroke-width="2.8" marker-end="url(#hre-ray)"/>
+<path d="M250 250 V75" stroke="var(--n0ct-text-muted)" stroke-width="1.5" stroke-dasharray="6 5"/>
+<g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="19" font-weight="650">
+  <text x="230" y="275" fill="var(--n0ct-text-primary)">A</text><text x="452" y="40" fill="var(--n0ct-text-primary)">B</text><text x="658" y="275" fill="var(--n0ct-text-primary)">C</text><text x="325" y="440" fill="var(--n0ct-text-primary)">E</text>
+  <text x="52" y="75" fill="var(--n0ct-text-primary)">Medium 1: n₁, v₁</text><text x="52" y="295" fill="var(--n0ct-text-primary)">Medium 2: n₂, v₂</text>
 </g>
-<g fill="var(--n0ct-text-muted, currentColor)" font-family="inherit" font-size="16">
-  <text x="445" y="285">Interface</text><text x="470" y="135">BC = v₁t</text>
-  <text x="265" y="365">AE = v₂t</text><text x="500" y="385">CE: refracted wavefront</text>
-  <text x="55" y="510">Illustrated for v₂ &lt; v₁: the refracted ray bends towards the normal.</text>
+<g fill="var(--n0ct-text-muted)" font-family="inherit" font-size="16">
+  <text x="445" y="285" fill="var(--n0ct-text-primary)">Interface</text><text x="470" y="135" fill="var(--n0ct-text-primary)">BC = v₁t</text>
+  <text x="265" y="365" fill="var(--n0ct-text-primary)">AE = v₂t</text><text x="500" y="385" fill="var(--n0ct-text-primary)">CE: refracted wavefront</text>
+  <text x="55" y="510" fill="var(--n0ct-text-primary)">Illustrated for v₂ &lt; v₁: the refracted ray bends towards the normal.</text>
 </g>
 </svg>
