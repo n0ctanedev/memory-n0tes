@@ -96,16 +96,20 @@ $
 Fringe width:
 
 $
-\beta=\frac{\lambda D}{d}
-=\frac{5.0\times10^{-7}\times1}{1.0\times10^{-3}}
-=5.0\times10^{-4}\,\mathrm m
+\begin{aligned}
+\beta&=\frac{\lambda D}{d}\\
+&=\frac{5.0\times10^{-7}\times1}{1.0\times10^{-3}}\\
+&=5.0\times10^{-4}\,\mathrm m
+\end{aligned}
 $
 
 The third dark fringe is at $y=\frac52\beta$:
 
 $
-y=\frac52(5.0\times10^{-4})
-=\boxed{1.25\times10^{-3}\,\mathrm m}
+\begin{aligned}
+y&=\frac52(5.0\times10^{-4})\\
+&=\boxed{1.25\times10^{-3}\,\mathrm m}
+\end{aligned}
 $
 
 *Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q1.*
@@ -119,12 +123,13 @@ In YDSE, the second dark fringe is $1.0\,\mathrm{mm}$ from the central bright fr
 The second dark fringe is at $y=3\beta/2$.
 
 $
-1.0=\frac{3\beta}{2}
-\quad\Rightarrow\quad
-\boxed{\beta=\frac23\,\mathrm{mm}}
+\begin{aligned}
+1.0&=\frac{3\beta}{2}\\
+\beta&=\frac23\,\mathrm{mm}
+\end{aligned}
 $
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section C, Q2 (coherence and sustained-interference prompt; answer condensed).*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q2.*
 
 ### 7 - Effect of changing the slit separation
 
@@ -153,11 +158,11 @@ Two coherent waves have amplitude ratio $2:1$. Find the ratio of maximum to mini
 For amplitudes $a_1:a_2=2:1$,
 
 $
-I_{\max}:I_{\min}=(a_1+a_2)^2:(a_1-a_2)^2
-$
-
-$
-=(2+1)^2:(2-1)^2=\boxed{9:1}
+\begin{aligned}
+I_{\max}:I_{\min}&=(a_1+a_2)^2:(a_1-a_2)^2\\
+&=(2+1)^2:(2-1)^2\\
+&=\boxed{9:1}
+\end{aligned}
 $
 
 *Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section A, Q12.*
@@ -249,8 +254,10 @@ $
 $
 
 $
-=\frac{500\times10^{-9}\times2.0}{0.80\times10^{-3}}
-=1.25\times10^{-3}\,\mathrm m
+\begin{aligned}
+\beta&=\frac{500\times10^{-9}\times2.0}{0.80\times10^{-3}}\\
+&=1.25\times10^{-3}\,\mathrm m
+\end{aligned}
 $
 
 $
@@ -288,8 +295,10 @@ The entire YDSE arrangement is immersed in a liquid of refractive index $4/3$. I
 The frequency is unchanged, while the wavelength in the liquid is reduced by the factor $\mu$. Thus,
 
 $
-\beta_{\mathrm{liq}}=\frac{\beta_{\mathrm{air}}}{\mu}
-=\frac{0.24}{4/3}
+\begin{aligned}
+\beta_{\mathrm{liq}}&=\frac{\beta_{\mathrm{air}}}{\mu}\\
+&=\frac{0.24}{4/3}
+\end{aligned}
 $
 
 $
@@ -509,8 +518,10 @@ $
 $
 
 $
-=\frac{(3.0\times10^{-3})(0.28\times10^{-3})}{1.4}
-=6.0\times10^{-7}\,\mathrm m
+\begin{aligned}
+\lambda&=\frac{(3.0\times10^{-3})(0.28\times10^{-3})}{1.4}\\
+&=6.0\times10^{-7}\,\mathrm m
+\end{aligned}
 $
 
 $
@@ -538,9 +549,10 @@ $
 $
 
 $
-7=5+4\cos\phi
-\quad\Rightarrow\quad
-\cos\phi=\frac12
+\begin{aligned}
+7&=5+4\cos\phi\\
+\cos\phi&=\frac12
+\end{aligned}
 $
 
 The principal phase difference is
@@ -560,9 +572,11 @@ Two coherent waves of wavelength $600\,\mathrm{nm}$ meet at a point with a path 
 **Solution:**
 
 $
-\phi=\frac{2\pi\Delta}{\lambda}
-=\frac{2\pi(150)}{600}
-=\boxed{\frac{\pi}{2}}
+\begin{aligned}
+\phi&=\frac{2\pi\Delta}{\lambda}\\
+&=\frac{2\pi(150)}{600}\\
+&=\boxed{\frac{\pi}{2}}
+\end{aligned}
 $
 
 A phase difference of $\pi/2$ is neither the constructive condition $2n\pi$ nor the destructive condition $(2n+1)\pi$. The point is neither a bright maximum nor a dark minimum; it lies between them.
