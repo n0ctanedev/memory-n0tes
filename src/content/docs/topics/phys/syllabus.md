@@ -20,7 +20,7 @@ sidebar:
 | [Magnetism and Matter](/topics/phys/magnetism-and-matter/) | Included; same 17-mark combined group | Included — Unit 13 | Included — Unit 13 |
 | [Electromagnetic Induction](/topics/phys/electromagnetic-induction/) | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | [Alternating Current](/topics/phys/alternating-current/) | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
-| Electromagnetic Waves | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
+| [Electromagnetic Waves](/topics/phys/electromagnetic-waves/) | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
 | [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) | Included; same 18-mark combined group | Included — Unit 16, Optics | Included — Unit 16, Optics |
 | Wave Optics | Included; same 18-mark combined group | Included — Unit 16 | Included — Unit 16 |
 | Dual Nature of Radiation and Matter | Included; combined group VII+VIII = 12 marks shared with Chapters 12–13 | Included — Unit 17, Dual Nature | Included — Unit 17, Dual Nature |
@@ -170,6 +170,8 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 ### P8. Electromagnetic Waves
 
+**Chapter notes:** [Electromagnetic Waves](/topics/phys/electromagnetic-waves/), [Formula Sheet](/topics/phys/electromagnetic-waves/formula-sheet/), [Boards Questions](/topics/phys/electromagnetic-waves/boards-questions/), [JEE Main](/topics/phys/electromagnetic-waves/jee-mains/), [JEE Advanced](/topics/phys/electromagnetic-waves/jee-advanced/) and [NEET](/topics/phys/electromagnetic-waves/neet/).
+
 **CHSE Odisha**
 - Displacement current: basic idea.
 - Electromagnetic-wave characteristics and transverse nature: qualitative.
@@ -182,6 +184,10 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 **NEET UG 2026**
 - Unit 15: displacement current, electromagnetic-wave characteristics, transverse nature, spectrum and uses.
 - Included.
+
+**JEE Advanced 2026 (latest published reference)**
+- Electromagnetic waves and their characteristics; electromagnetic spectrum (radio, microwave, infrared, visible, ultraviolet, X-rays and gamma rays), including elementary facts about their uses.
+- The official JEE Advanced 2027 syllabus page had not published a replacement syllabus at the 30 December 2026 audit. Use the 2026 syllabus only as the latest published reference, not as confirmed 2027 scope.
 
 ### P9. Ray Optics and Optical Instruments
 
