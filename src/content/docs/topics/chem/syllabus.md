@@ -16,7 +16,7 @@ sidebar:
 | [Solutions](/topics/chem/solutions/) | 7 | Included — Unit 5 | Included — Unit 5 |
 | [Electrochemistry](/topics/chem/electrochemistry/) | 9 | Included — Unit 7, Redox Reactions and Electrochemistry | Included — Unit 7 |
 | [Chemical Kinetics](/topics/chem/chemical-kinetics/) | 7 | Included — Unit 8 | Included — Unit 8 |
-| d- and f-Block Elements | 7 | Included — Unit 11 | Included — Unit 11 |
+| [d- and f-Block Elements](/topics/chem/d-and-f-block-elements/) | 7 | Included — Unit 11 | Included — Unit 11 |
 | [Coordination Compounds](/topics/chem/coordination-compounds/) | 7 | Included — Unit 12 | Included — Unit 12 |
 | [Haloalkanes and Haloarenes](/topics/chem/haloalkanes-and-haloarenes/) | 6 | Included — Unit 16, Organic Compounds Containing Halogens | Included — Unit 16 |
 | [Alcohols, Phenols and Ethers](/topics/chem/alcohols-phenols-and-ethers/) | 6 | Included — Unit 17, Organic Compounds Containing Oxygen | Included — Unit 17 |
@@ -113,6 +113,12 @@ This is not a separate CHSE Class XII chapter, carries no Class XII marks, and i
 **NEET UG 2026**
 - Unit 11: periodicity and p/d/f blocks; first-row transition-element trends; K₂Cr₂O₇ and KMnO₄; lanthanoid/actinoid configuration and oxidation states.
 - **NEET-only/expanded topics:** periodicity and p-block coverage in NEET Unit 11, and complex-formation detail not separately named in the CHSE d/f-block chapter. The named compounds and lanthanoid/actinoid details are also CHSE-prescribed.
+
+**JEE Advanced 2026 (latest detailed syllabus checked)**
+- Transition-element oxidation-state stability, standard electrode potentials, interstitial compounds/alloys and catalytic properties.
+- Preparation, structures and reactions of chromium and manganese oxoanions.
+- Lanthanoid and actinoid contraction, oxidation states and general characteristics.
+- The 2026 syllabus is the reference used for this chapter's Advanced bank; verify the next official syllabus when it is published.
 
 ### C5. Coordination Compounds
 
