@@ -126,11 +126,15 @@ Two official Next Toppers - 12th Science candidates were discovered:
 
 **Embedding decision:** neither candidate is embedded at this time. The public descriptions identify the channel and educator but do not establish the spoken language; YouTube pages could not be inspected for audio/caption language during this audit. The project requires spoken Hindi to be verified rather than inferred from the channel or title. Both slots therefore remain unfilled pending a publicly checkable Hindi-language recording. No candidate is described as private or deleted.
 
-## 11. Visual-asset audit
+## 11. Visual-asset and entrance-bank diagram audit
 
-- em-wave-fields.svg — an original transparent, theme-token direction sketch: propagation along +x, electric field +y and magnetic field +z. It is a coordinate-direction diagram, not a literal field-line plot.
+- em-wave-fields.svg — an original transparent, theme-token direction sketch for the chapter overview: propagation +x, electric field +y and magnetic field +z. It is a coordinate-direction diagram, not a literal field-line plot.
 - em-spectrum.svg — a schematic seven-band spectrum strip. Band widths are explicitly not to scale and boundaries are shown as conceptual/overlapping.
-- Both SVGs include accessible titles/descriptions and theme-aware text/stroke/fill tokens. They preserve responsive proportions and contain no opaque canvas rectangle.
+- em-wave-vector-question.svg — a transparent, accessible field-direction problem diagram. It shows +x/+y/+z axes, B along +x and E out of the page along +z; the propagation arrow is deliberately omitted so the student must use the right-hand cross product. Used in the original JEE Main practice question.
+- em-wave-snapshot-graph.svg — a transparent, accessible spatial snapshot graph of a sinusoidal electric-field component. Adjacent zero crossings are labelled 0.15 m apart; the graph is a fixed-time spatial snapshot, not a time plot. Used in the original JEE Advanced graph-interpretation question.
+- JEE Main question-source visual review: the selected third-party paper record and NCERT Exemplar samples are text/concept/numerical questions and did not require a source-specific diagram. The original direction item uses the newly created field-vector SVG.
+- JEE Advanced question-source visual review: the official 2025 photon-density question and the third-party 2026 vector-field record are reproduced as equations/field expressions without a separate source figure. Publisher samples are text/numerical. The original spatial-wave problem uses the graph SVG above. No official diagram was omitted or redrawn.
+- All four SVGs include accessible titles/descriptions and theme-aware N0ctane tokens. They have no opaque canvas rectangle and preserve responsive proportions.
 
 ## 12. Completion checklist
 
