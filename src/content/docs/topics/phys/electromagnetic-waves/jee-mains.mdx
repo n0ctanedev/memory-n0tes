@@ -8,6 +8,8 @@ sidebar:
 ---
 
 import { Quiz, QuizResults } from 'starlight-quiz/components';
+import ThemeSvg from '../../../../../components/ThemeSvg.astro';
+import waveVectorQuestion from './assets/em-wave-vector-question.svg?raw';
 
 # Electromagnetic Waves — JEE Main
 
@@ -233,14 +235,16 @@ Enter the wavelength in nm: [[250]]
 <Quiz id="phys-emw-main-15" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Single correct**
 
-A plane wave travels in the $+y$ direction. Its electric field is along $+z$. The magnetic-field direction must be:
+In the coordinate sketch, the magnetic field points along $+x$ and the electric field points out of the page along $+z$. What is the direction of propagation?
 
-- [x] $+x$
-- [ ] $-x$
-- [ ] $+z$
+<ThemeSvg svg={waveVectorQuestion} />
+
+- [x] $+y$
 - [ ] $-y$
+- [ ] $+z$
+- [ ] $-x$
 
-**Working:** Propagation is along $\vec E\times\vec B$. Since $\hat z\times\hat x=\hat y$, the magnetic field is along $+x$.
+**Working:** The energy-flow / propagation direction is $\vec E\times\vec B$. Since $\hat z\times\hat x=\hat y$, the wave travels along $+y$.
 
 **Original practice — not a PYQ.** Independently authored JEE Main-style vector question.
 </Quiz>
