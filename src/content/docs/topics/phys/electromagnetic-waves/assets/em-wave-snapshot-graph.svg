@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="snapshot-title snapshot-desc">
+  <title id="snapshot-title">Spatial snapshot of a sinusoidal electric-field component</title>
+  <desc id="snapshot-desc">A sinusoidal electric field component plotted against position x at one fixed instant. Consecutive zero crossings are marked at x equals zero and x equals 0.15 metres, so the separation between adjacent nodes is 0.15 metres. No time evolution or direction of travel is implied by this single snapshot.</desc>
+  <defs>
+    <marker id="graph-axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 175 H720" stroke="var(--n0ct-text-muted)" stroke-width="2.2" marker-end="url(#graph-axis-arrow)"/>
+    <path d="M110 290 V35" stroke="var(--n0ct-text-muted)" stroke-width="2.2" marker-end="url(#graph-axis-arrow)"/>
+    <path d="M110 175 H690" stroke="var(--n0ct-border)" stroke-width="1.2" stroke-dasharray="5 6"/>
+    <path d="M110 175 C160 175 185 72 260 72 S360 175 410 175 S560 278 610 278 S660 175 710 175" stroke="var(--n0ct-accent)" stroke-width="4"/>
+    <path d="M110 175 V190 M410 175 V190 M710 175 V190" stroke="var(--n0ct-primary)" stroke-width="2"/>
+    <path d="M110 302 H410" stroke="var(--n0ct-secondary)" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M110 295 V309 M410 295 V309" stroke="var(--n0ct-secondary)" stroke-width="2"/>
+    <circle cx="110" cy="175" r="5" fill="var(--n0ct-primary)" stroke="none"/>
+    <circle cx="410" cy="175" r="5" fill="var(--n0ct-primary)" stroke="none"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" font-size="17">
+    <text x="727" y="181">x (m)</text>
+    <text x="125" y="35">Eᵧ</text>
+    <text x="94" y="199">0</text>
+    <text x="410" y="199" text-anchor="middle">0.15</text>
+    <text x="710" y="199" text-anchor="middle">0.30</text>
+    <text x="260" y="55" text-anchor="middle">+E₀</text>
+    <text x="610" y="308" text-anchor="middle">−E₀</text>
+    <text x="260" y="330" text-anchor="middle" fill="var(--n0ct-secondary)">Adjacent zero crossings separated by 0.15 m</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="14">
+    <text x="375" y="22" text-anchor="middle">Spatial snapshot at one instant — not a time graph</text>
+  </g>
+</svg>
