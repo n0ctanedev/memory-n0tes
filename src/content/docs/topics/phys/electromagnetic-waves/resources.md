@@ -95,25 +95,44 @@ The exact 20-question bank is split into four transparent tiers:
 
 | Source tier | Count | Treatment |
 |---|---:|---|
-| Official-paper-verified PYQ | 1 | JEE (Advanced) 2025 Paper 1 Q9; original question and official solution checked. [Official paper](https://www.jeeadv.ac.in/documents/p1_english.pdf#page=16) · [official solution](https://www.jeeadv.ac.in/documents/p1_solutions.pdf#page=16). |
+| Official-paper-verified PYQ | 2 | JEE (Advanced) 2023 Paper 2 Q7 (original official paper checked; answer independently recomputed) and 2025 Paper 1 Q9 (official paper and final solutions checked). [2023 official paper, Q7](https://www.jeeadv.ac.in/past_qps/2023_2_English.pdf#page=14) · [2025 official paper](https://www.jeeadv.ac.in/documents/p1_english.pdf#page=16) · [2025 official final solutions](https://www.jeeadv.ac.in/documents/p1_solutions.pdf#page=16). |
 | Third-party paper record — not official-paper-verified | 1 | JEE (Advanced) 2026 Paper 1 Q8, based on a secondary transcription; not promoted to official status. |
 | Published sample / publisher practice | 6 | Damodar Quanta's published JEE Advanced-pattern examples; these are not treated as actual past-paper questions. |
-| Original practice — not a PYQ | 12 | Independently authored Advanced-level problems. |
+| Original practice — not a PYQ | 11 | Independently authored Advanced-level problems. |
 | **Total** | **20** | All keys and numerical working checked independently. |
 
-No claim is made that the publisher's adapted questions are original exam paper scans. The official 2025 item is the only question in this set promoted to official-paper-verified status.
+**Important 2023 solution audit:** the original 2023 Paper 2 Q7 was matched to the official paper. A published [Resonance solution page](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2023/solutions/cbt/paper-2/physics-v2.pdf#page=8) records options A and D, but its intermediate magnetic-field amplitudes divide by the vacuum speed even though the problem specifies a dielectric. The field calculation in this bank was therefore recomputed using the phase speed $v=1.5\times10^8\,\mathrm{m\,s^{-1}}$: $B_x=-2\times10^{-7}\,\mathrm T$ and $B_y=+4\times10^{-7}\,\mathrm T$. The answer remains A and D; the secondary working is not treated as an official key.
+
+No claim is made that publisher samples are original exam-paper scans. The 2023 item is official-paper verified with an independently recomputed answer; only the 2025 item is described as checked against an official final-solution document.
 
 ## 9. NEET source audit
 
-The NEET UG 2026 Unit 15 official syllabus is included in the applicable exam scope; it is not represented as a NEET 2027 syllabus. The exact 20-question set contains:
+The NEET UG 2026 Unit 15 official syllabus is included in the applicable exam scope; it is not represented as a NEET 2027 syllabus. The chapter-wise secondary archive identifies 18 Electromagnetic Waves questions across the ten paper years 2017–2026. All eighteen were selected, and two original items complete the exact 20-question bank.
 
 | Source tier | Count | Treatment |
 |---|---:|---|
-| Third-party paper record — not official-paper-verified | 11 | Secondary archive question records from NEET 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and the 2026 re-examination. Some years contain more than one selected item. |
-| Original practice — not a PYQ | 9 | Independently authored NEET-style practice items. |
-| **Total** | **20** | Paper records are not presented as NTA-verified without the official original scan. |
+| Third-party paper record — not official-paper-verified | 18 | Secondary archive locators from every year 2017–2026; includes the 2026 re-examination. Each stem carries its exact year and printed question number. |
+| Original practice — not a PYQ | 2 | Independently authored NEET-style practice items. |
+| **Total** | **20** | Historical items are not claimed as NTA/CBSE-paper verified in this repository. |
 
-The paper archive reports an answer-key attribution for several items, but every selected historical question remains labelled as a third-party paper record because its original NTA / CBSE question paper was not independently inspected in this repository audit. Numerical answers are recomputed and the question-specific source status stays visible in each Quiz stem.
+**Selected question locators in the secondary archive:**
+
+| Paper year | Selected questions |
+|---|---|
+| NEET UG 2026 re-examination | [Q38](https://lumineet.com/past-papers/neet/2026/q/38), [Q43](https://lumineet.com/past-papers/neet/2026/q/43) |
+| NEET UG 2025 | [Q9](https://lumineet.com/past-papers/neet/2025/q/9), [Q26](https://lumineet.com/past-papers/neet/2025/q/26) |
+| NEET UG 2024 | [Q43](https://lumineet.com/past-papers/neet/2024/q/43), [Q46](https://lumineet.com/past-papers/neet/2024/q/46) |
+| NEET UG 2023 | [Q6](https://lumineet.com/past-papers/neet/2023/q/6), [Q35](https://lumineet.com/past-papers/neet/2023/q/35) |
+| NEET UG 2022 | [Q11](https://lumineet.com/past-papers/neet/2022/q/11), [Q32](https://lumineet.com/past-papers/neet/2022/q/32) |
+| NEET UG 2021 | [Q9](https://lumineet.com/past-papers/neet/2021/q/9), [Q12](https://lumineet.com/past-papers/neet/2021/q/12) |
+| NEET UG 2020 | [Q137](https://lumineet.com/past-papers/neet/2020/q/137), [Q150](https://lumineet.com/past-papers/neet/2020/q/150) |
+| NEET UG 2019 | [Q8](https://lumineet.com/past-papers/neet/2019/q/8), [Q43](https://lumineet.com/past-papers/neet/2019/q/43) |
+| NEET UG 2018 | [Q18](https://lumineet.com/past-papers/neet/2018/q/18) |
+| NEET UG 2017 | [Q31](https://lumineet.com/past-papers/neet/2017/q/31) |
+
+The archive attributes reported keys to NTA for the 2019–2026 papers and to CBSE for the 2018/2017 papers. Its own page-level metadata says the original question/key source is the corresponding paper; nonetheless, because the original NTA/CBSE paper PDFs and keys were not individually matched in this repository audit, every item remains **Third-party paper record — not official-paper-verified**. The source's record for NEET 2020 Q150 identifies paper code E1 and reports final-key option 3; the calculation gives $24\times10^3\,\mathrm J$. NEET 2023 Q6 is identified as paper code G6 and reports option 4.
+
+The cancelled 3 May 2026 sitting is not used. The 2026 item in this bank is specifically from the subsequent NEET UG 2026 re-examination. Numerical answers are recomputed; exact source paper identity and key claims remain conservatively classified.
 
 ## 10. Revision-video record
 
@@ -133,7 +152,8 @@ Two official Next Toppers - 12th Science candidates were discovered:
 - em-wave-vector-question.svg — a transparent, accessible field-direction problem diagram. It shows +x/+y/+z axes, B along +x and E out of the page along +z; the propagation arrow is deliberately omitted so the student must use the right-hand cross product. Used in the original JEE Main practice question.
 - em-wave-snapshot-graph.svg — a transparent, accessible spatial snapshot graph of a sinusoidal electric-field component. Adjacent zero crossings are labelled 0.15 m apart; the graph is a fixed-time spatial snapshot, not a time plot. Used in the original JEE Advanced graph-interpretation question.
 - JEE Main question-source visual review: the selected third-party paper record and NCERT Exemplar samples are text/concept/numerical questions and did not require a source-specific diagram. The original direction item uses the newly created field-vector SVG.
-- JEE Advanced question-source visual review: the official 2025 photon-density question and the third-party 2026 vector-field record are reproduced as equations/field expressions without a separate source figure. Publisher samples are text/numerical. The original spatial-wave problem uses the graph SVG above. No official diagram was omitted or redrawn.
+- JEE Advanced question-source visual review: the official 2023 dielectric-vector question, official 2025 photon-density question and third-party 2026 vector-field record are reproduced as equations/field expressions without separate source figures. Publisher samples are text/numerical. The original spatial-wave problem uses the graph SVG above. No official diagram was omitted or redrawn.
+- NEET source visual review: selected source items are verbal/numerical or use matching tables; the 2026 spectrum/application table is retained directly in the Quiz stem. No source graph or circuit figure in the selected NEET set was omitted.
 - All four SVGs include accessible titles/descriptions and theme-aware N0ctane tokens. They have no opaque canvas rectangle and preserve responsive proportions.
 
 ## 12. Completion checklist
@@ -145,7 +165,7 @@ Two official Next Toppers - 12th Science candidates were discovered:
 - [x] General MCQ: 25 native Quiz blocks, source tiers and independent key checks.
 - [x] Boards Questions: 30 numbered written responses with worked solutions and mark-style sections.
 - [x] JEE Main: exactly 20 — 1 third-party paper record, 10 NCERT Exemplar items, 9 original practice.
-- [x] JEE Advanced: exactly 20 — 1 official-paper-verified PYQ, 1 third-party paper record, 6 publisher samples, 12 original practice.
-- [x] NEET: exactly 20 — 11 third-party paper records, 9 original practice; no unsupported NTA-paper authentication claims.
+- [x] JEE Advanced: exactly 20 — 2 official-paper-verified PYQs, 1 third-party paper record, 6 publisher samples, 11 original practice.
+- [x] NEET: exactly 20 — 18 third-party paper records spanning 2017–2026, 2 original practice; no unsupported NTA/CBSE-paper authentication claims.
 - [x] Revision-video candidates searched; no unverified spoken-language claims embedded.
 - [x] No blog announcement or PWA Chapter Update was created.
