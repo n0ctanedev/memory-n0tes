@@ -116,8 +116,10 @@ The charge on a capacitor varies as $q=q_0\cos(2\pi\nu t)$. Find the maximum dis
 **Answer:** The displacement current equals the rate of change of charge for an ideal charging capacitor:
 
 $
-I_d=\left|\frac{dq}{dt}\right|
-=2\pi\nu q_0\,|\sin(2\pi\nu t)|.
+\begin{aligned}
+I_d&=\left|\frac{dq}{dt}\right| \\
+&=2\pi\nu q_0\,|\sin(2\pi\nu t)|.
+\end{aligned}
 $
 
 Therefore,
@@ -137,8 +139,10 @@ A transparent, non-magnetic medium has relative permittivity $\varepsilon_r=2.25
 **Answer:**
 
 $
-v=\frac{c}{\sqrt{\mu_r\varepsilon_r}}
-=\frac{3.0\times10^8}{\sqrt{1\times2.25}}
+\begin{aligned}
+v&=\frac{c}{\sqrt{\mu_r\varepsilon_r}} \\
+&=\frac{3.0\times10^8}{\sqrt{1\times2.25}}
+\end{aligned}
 $
 
 $
@@ -154,8 +158,10 @@ A pulse of electromagnetic radiation carries total energy $U=6.0\times10^5\,\mat
 **Answer:** For complete absorption, the transferred momentum is
 
 $
-p=\frac{U}{c}
-=\frac{6.0\times10^5}{3.0\times10^8}
+\begin{aligned}
+p&=\frac{U}{c} \\
+&=\frac{6.0\times10^5}{3.0\times10^8}
+\end{aligned}
 $
 
 $
@@ -187,9 +193,11 @@ A plane electromagnetic wave travels in the $+x$ direction. Its electric field i
 **Answer:** The wave travels in the direction of $\vec E\times\vec B$. Since $\hat y\times\hat z=\hat x$, the magnetic field must point along $+z$:
 
 $
-\boxed{\vec E\parallel+\hat y,\qquad
-\vec B\parallel+\hat z,\qquad
-\text{propagation}\parallel+\hat x.}
+\boxed{\begin{gathered}
+\vec E\parallel+\hat y,\qquad \\
+\vec B\parallel+\hat z,\qquad \\
+\text{propagation}\parallel+\hat x.
+\end{gathered}}
 $
 
 All three directions are mutually perpendicular.
@@ -266,8 +274,10 @@ For $q=q_0\cos(2\pi\nu t)$, write the instantaneous displacement current and sta
 **Answer:** Differentiating charge gives
 
 $
-i_d=\frac{dq}{dt}
-=-2\pi\nu q_0\sin(2\pi\nu t).
+\begin{aligned}
+i_d&=\frac{dq}{dt} \\
+&=-2\pi\nu q_0\sin(2\pi\nu t).
+\end{aligned}
 $
 
 Its amplitude is $2\pi\nu q_0$. The current is a quarter-cycle out of phase with charge: when the magnitude of charge is maximum, the instantaneous current is zero; when charge passes through zero, the current magnitude is maximum.
@@ -295,8 +305,10 @@ A plane electromagnetic wave in vacuum has electric-field amplitude $E_0=150\,\m
 **Answer:** In vacuum $E_0/B_0=c$.
 
 $
-B_0=\frac{E_0}{c}
-=\frac{150}{3.0\times10^8}
+\begin{aligned}
+B_0&=\frac{E_0}{c} \\
+&=\frac{150}{3.0\times10^8}
+\end{aligned}
 $
 
 $
@@ -320,9 +332,11 @@ $
 The electric flux through a surface spanning the gap is
 
 $
-\Phi_E=EA
-=\frac{Q}{\varepsilon_0A}A
-=\frac{Q}{\varepsilon_0}.
+\begin{aligned}
+\Phi_E&=EA \\
+&=\frac{Q}{\varepsilon_0A}A \\
+&=\frac{Q}{\varepsilon_0}.
+\end{aligned}
 $
 
 The displacement current is
@@ -369,8 +383,7 @@ $
 For the ideal capacitor, $I_d=I_c$. The corrected vacuum law is
 
 $
-\boxed{\oint\vec B\cdot d\vec l
-=\mu_0(I_c+I_d)}.
+\boxed{\oint\vec B\cdot d\vec l=\mu_0(I_c+I_d)}.
 $
 
 Both surfaces now give the same total current contribution.
@@ -398,8 +411,10 @@ $
 Thus pressure (force/area) is
 
 $
-p=\frac{\Delta p}{A\Delta t}
-=\boxed{\frac Ic}.
+\begin{aligned}
+p&=\frac{\Delta p}{A\Delta t} \\
+&=\boxed{\frac Ic}.
+\end{aligned}
 $
 
 **(ii) Perfect reflection:** the normal momentum reverses direction, so the change in momentum is twice the incident momentum:
@@ -411,8 +426,10 @@ $
 Therefore,
 
 $
-p=\frac{2\Delta U}{A\Delta t}
-=\boxed{\frac{2I}{c}}.
+\begin{aligned}
+p&=\frac{2\Delta U}{A\Delta t} \\
+&=\boxed{\frac{2I}{c}}.
+\end{aligned}
 $
 
 For a partially absorbing/reflecting surface, the value lies between the ideal limits and depends on its optical properties.
@@ -426,9 +443,7 @@ Describe the transverse nature of an electromagnetic wave and list its important
 **Answer:** Electromagnetic waves consist of mutually coupled, time-varying electric and magnetic fields. In a plane wave travelling in the $+x$ direction, one possible arrangement is
 
 $
-\vec E=E_0\sin(kx-\omega t)\,\hat y,
-\qquad
-\vec B=B_0\sin(kx-\omega t)\,\hat z.
+\vec E=E_0\sin(kx-\omega t)\,\hat y,\qquad \vec B=B_0\sin(kx-\omega t)\,\hat z.
 $
 
 Thus both fields are perpendicular to each other and to the direction of travel. Their common phase factor means they oscillate in phase. Their energy-flow direction is given by $\vec E\times\vec B$, which points along $+x$ for these choices.
@@ -491,17 +506,21 @@ $
 **(ii) Momentum transferred on complete absorption:**
 
 $
-p=\frac Uc
-=\frac{400}{3.0\times10^8}
-=1.33\times10^{-6}\,\mathrm{kg\,m\,s^{-1}}.
+\begin{aligned}
+p&=\frac Uc \\
+&=\frac{400}{3.0\times10^8} \\
+&=1.33\times10^{-6}\,\mathrm{kg\,m\,s^{-1}}.
+\end{aligned}
 $
 
 **(iii) Radiation force:**
 
 $
-F=\frac{p}{t}
-=\frac{1.33\times10^{-6}}{4.0}
-=3.33\times10^{-7}\,\mathrm N.
+\begin{aligned}
+F&=\frac{p}{t} \\
+&=\frac{1.33\times10^{-6}}{4.0} \\
+&=3.33\times10^{-7}\,\mathrm N.
+\end{aligned}
 $
 
 Equivalently, $F=IA/c$. The results assume normal incidence and complete absorption.
@@ -517,9 +536,11 @@ A sinusoidal plane electromagnetic wave in vacuum has electric-field amplitude $
 **(i) Magnetic-field amplitude:**
 
 $
-B_0=\frac{E_0}{c}
-=\frac{300}{3.0\times10^8}
-=1.0\times10^{-6}\,\mathrm T.
+\begin{aligned}
+B_0&=\frac{E_0}{c} \\
+&=\frac{300}{3.0\times10^8} \\
+&=1.0\times10^{-6}\,\mathrm T.
+\end{aligned}
 $
 
 **(ii) Average intensity:**
@@ -535,9 +556,11 @@ $
 **(iii) Average total energy density:**
 
 $
-\langle u\rangle=\frac Ic
-=\frac{119.5}{3.0\times10^8}
-\approx3.98\times10^{-7}\,\mathrm{J\,m^{-3}}.
+\begin{aligned}
+\langle u\rangle&=\frac Ic \\
+&=\frac{119.5}{3.0\times10^8} \\
+&\approx3.98\times10^{-7}\,\mathrm{J\,m^{-3}}.
+\end{aligned}
 $
 
 ### 9 - Wave speed and wavelength in a dielectric
@@ -549,22 +572,28 @@ A wave of frequency $5.0\times10^{14}\,\mathrm{Hz}$ enters a non-magnetic dielec
 **Answer:** Since $\mu_r=1$,
 
 $
-v=\frac{c}{\sqrt{\mu_r\varepsilon_r}}
-=\frac{3.0\times10^8}{2}
-=1.5\times10^8\,\mathrm{m\,s^{-1}}.
+\begin{aligned}
+v&=\frac{c}{\sqrt{\mu_r\varepsilon_r}} \\
+&=\frac{3.0\times10^8}{2} \\
+&=1.5\times10^8\,\mathrm{m\,s^{-1}}.
+\end{aligned}
 $
 
 Frequency does not change at the boundary, so
 
 $
-\lambda=\frac{v}{\nu}
-=\frac{1.5\times10^8}{5.0\times10^{14}}
-=3.0\times10^{-7}\,\mathrm m.
+\begin{aligned}
+\lambda&=\frac{v}{\nu} \\
+&=\frac{1.5\times10^8}{5.0\times10^{14}} \\
+&=3.0\times10^{-7}\,\mathrm m.
+\end{aligned}
 $
 
 $
-\boxed{v=1.5\times10^8\,\mathrm{m\,s^{-1}},\quad
-\lambda=300\,\mathrm{nm}.}
+\boxed{\begin{gathered}
+v=1.5\times10^8\,\mathrm{m\,s^{-1}},\quad \\
+\lambda=300\,\mathrm{nm}.
+\end{gathered}}
 $
 
 ### 10 - Direction of propagation from field components

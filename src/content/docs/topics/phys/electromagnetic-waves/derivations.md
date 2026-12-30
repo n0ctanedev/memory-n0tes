@@ -67,16 +67,13 @@ $
 For a plane electromagnetic wave in vacuum, Maxwell's equations lead to the wave equation for either field component. In one spatial dimension, the electric-field component obeys
 
 $
-\frac{\partial^2 E_y}{\partial x^2}
-=\mu_0\varepsilon_0
-\frac{\partial^2 E_y}{\partial t^2}
+\frac{\partial^2 E_y}{\partial x^2} =\mu_0\varepsilon_0\frac{\partial^2 E_y}{\partial t^2}
 $
 
 Compare with the standard one-dimensional wave equation
 
 $
-\frac{\partial^2 \psi}{\partial x^2}
-=\frac{1}{v^2}\frac{\partial^2\psi}{\partial t^2}
+\frac{\partial^2 \psi}{\partial x^2}=\frac{1}{v^2}\frac{\partial^2\psi}{\partial t^2}
 $
 
 Therefore,
@@ -114,16 +111,16 @@ $
 The $z$ component of the curl on the left is
 
 $
-(\nabla\times\vec E)_z
-=\frac{\partial E_y}{\partial x}
-=kE_0\cos(kx-\omega t)
+\begin{aligned}
+(\nabla\times\vec E)_z&=\frac{\partial E_y}{\partial x} \\
+&=kE_0\cos(kx-\omega t)
+\end{aligned}
 $
 
 The right side is
 
 $
--\frac{\partial B_z}{\partial t}
-=\omega B_0\cos(kx-\omega t)
+-\frac{\partial B_z}{\partial t}=\omega B_0\cos(kx-\omega t)
 $
 
 Equating the corresponding components gives
@@ -161,8 +158,10 @@ For a non-magnetic dielectric, $\mu_r\approx1$, so $v\approx c/\sqrt{\varepsilon
 For a plane electromagnetic wave in vacuum, the instantaneous electric and magnetic energy densities are
 
 $
-u_E=\frac12\varepsilon_0E^2,\qquad
+\begin{gathered}
+u_E=\frac12\varepsilon_0E^2,\qquad \\
 u_B=\frac{B^2}{2\mu_0}
+\end{gathered}
 $
 
 Because $E=cB$ and $c^2=1/(\mu_0\varepsilon_0)$,
@@ -185,8 +184,10 @@ $
 For a sinusoidal wave, the cycle-averaged intensity (average energy crossing unit area per unit time) is
 
 $
-\boxed{I=\frac12\varepsilon_0cE_0^2
-=\frac{cB_0^2}{2\mu_0}}
+\boxed{\begin{aligned}
+I&=\frac12\varepsilon_0cE_0^2 \\
+&=\frac{cB_0^2}{2\mu_0}
+\end{aligned}}
 $
 
 This result is supplied for entrance-exam practice; it is beyond the CHSE chapter's explicitly stated qualitative outcomes.
@@ -215,17 +216,21 @@ These are ideal limits. Real surfaces may absorb, reflect and transmit different
 **Check A — field ratio.** A plane wave in vacuum has $E_0=90\,\mathrm{V\,m^{-1}}$.
 
 $
-B_0=\frac{E_0}{c}
-=\frac{90}{3.0\times10^8}
-=3.0\times10^{-7}\,\mathrm T
+\begin{aligned}
+B_0&=\frac{E_0}{c} \\
+&=\frac{90}{3.0\times10^8} \\
+&=3.0\times10^{-7}\,\mathrm T
+\end{aligned}
 $
 
 **Check B — displacement current.** The electric flux through a vacuum capacitor gap changes at $2.0\times10^8\,\mathrm{V\,m\,s^{-1}}$.
 
 $
-I_d=\varepsilon_0\frac{d\Phi_E}{dt}
-=(8.85\times10^{-12})(2.0\times10^8)
-=1.77\times10^{-3}\,\mathrm A
+\begin{aligned}
+I_d&=\varepsilon_0\frac{d\Phi_E}{dt} \\
+&=(8.85\times10^{-12})(2.0\times10^8) \\
+&=1.77\times10^{-3}\,\mathrm A
+\end{aligned}
 $
 
 **Check C — wave speed in a non-magnetic dielectric.** If $\varepsilon_r=9$ and $\mu_r=1$,
