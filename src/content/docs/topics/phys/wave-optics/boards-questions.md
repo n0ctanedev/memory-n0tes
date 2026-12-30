@@ -13,7 +13,11 @@ topic: phys
 
 These are CHSE-aligned written-response practice questions, not a claim that every prompt appeared in an annual CHSE examination. The question depth is suggested guidance; only a paper that is individually identified and verified can establish an official mark allocation. The source/provenance is stated below each item. The main bank follows CHSE P10 only; polarisation and Brewster's law are excluded.
 
-[2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
+## Sections
+
+- [2 Marks](#2-marks)
+- [3 Marks](#3-marks)
+- [5 Marks](#5-marks)
 
 ## 2 Marks
 
