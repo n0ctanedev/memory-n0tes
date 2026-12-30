@@ -61,7 +61,7 @@ Exactly 25 native Quiz blocks are published.
 
 The original NTA papers were not individually inspected for every item in this bank. The paper identity is therefore classified as third-party paper record even where the archive lists a year, date and shift. The answer explanations are independently checked; that does not change the paper-verification status.
 
-Primary chapter-wise archive: [Parth Goyal — JEE Main d/f-block PYQs (2025–2026)](https://jee.parthgoyal.in/jee-main-pyq/chemistry/d-and-f-block-elements/). Cross-check/index: [Wegenz — chapter-wise JEE Main papers](https://weu.edu.in/) and [PadhaiKarlo — d/f-block PYQs](https://www.padhaikarlo.com/jee-main-pyq/chemistry/d-and-f-block-elements/).
+Primary chapter-wise archive: [Parth Goyal — JEE Main d/f-block PYQs (2025–2026)](https://jee.parthgoyal.in/jee-main-pyq/chemistry/d-and-f-block-elements/). Secondary cross-check: [PadhaiKarlo — d/f-block PYQs](https://www.padhaikarlo.com/jee-main-pyq/chemistry/d-and-f-block-elements/).
 
 The 20 selected records prioritise first-row trends, redox, oxoanions, interstitial properties, lanthanoid/actinoid behaviour and magnetic configurations. Coordination-only CFSE/VBT material, unrelated p-block or metallurgy questions and duplicate variants are excluded.
 
