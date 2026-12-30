@@ -14,13 +14,13 @@ import waveSnapshotGraph from './assets/em-wave-snapshot-graph.svg?raw';
 
 # Electromagnetic Waves — JEE Advanced
 
-**20 questions exactly · 1 official-paper-verified PYQ + 1 third-party paper record + 6 published Advanced-pattern samples + 12 original practice questions.**
+**20 questions exactly · 2 official-paper-verified PYQs + 1 third-party paper record + 6 published Advanced-pattern samples + 11 original practice questions.**
 
 <Callout tone="warning" title="Syllabus status">
   The latest published JEE Advanced syllabus checked for this chapter is 2026. The official 2027 syllabus page had not yet published a replacement syllabus at the audit date (30 December 2026). This set does not claim that the 2026 mapping is a confirmed 2027 syllabus.
 </Callout>
 
-The 2025 Paper 1 question is linked to the official paper and official final solutions. The 2026 vector-wave item is a third-party transcription and is not labelled official-paper-verified here. Six additional questions are publisher-created Advanced-pattern sample items; the publisher calls them adapted PYQ-style material, but the page does not provide independently inspectable original paper locators. The remaining twelve are original practice, not PYQs.
+The 2025 Paper 1 item is linked to its official paper and final solutions. The 2023 Paper 2 Q7 item is matched to the original official paper; its answer is independently recomputed, with the secondary solution used only as a cross-check. The 2026 vector-wave item remains a third-party transcription. Six items are publisher-created Advanced-pattern samples; eleven are original practice, not PYQs.
 
 ## Official JEE (Advanced) paper
 
@@ -45,6 +45,49 @@ $
 Therefore $\alpha\approx23$.
 
 **Official-paper-verified PYQ. Source:** [JEE (Advanced) 2025 Paper 1, Physics Q9 — official paper](https://www.jeeadv.ac.in/documents/p1_english.pdf#page=16) · [official final solutions](https://www.jeeadv.ac.in/documents/p1_solutions.pdf#page=16). Original question and official answer source checked.
+</Quiz>
+
+<Quiz id="phys-emw-adv-20" autoNumber={true} autoSubmit={true}>
+**JEE (Advanced) 2023 · Paper 2 · Physics · Q7 · Multiple correct**
+
+The electric field associated with an electromagnetic wave propagating in a dielectric medium is
+$
+\vec E=30(2\hat x+\hat y)\sin\left[2\pi\left(5\times10^{14}t-\frac{10^7}{3}z\right)\right]\ \mathrm{V\,m^{-1}}.
+$
+Given $c=3\times10^8\,\mathrm{m\,s^{-1}}$, which option(s) are correct?
+
+- [x] (A) $B_x=-2\times10^{-7}\sin\left[2\pi\left(5\times10^{14}t-\frac{10^7}{3}z\right)\right]\ \mathrm T$.
+- [ ] (B) $B_y=2\times10^{-7}\sin\left[2\pi\left(5\times10^{14}t-\frac{10^7}{3}z\right)\right]\ \mathrm T$.
+- [ ] (C) The wave is polarised in the $xy$-plane at $30^\circ$ to the $x$-axis.
+- [x] (D) The refractive index of the medium is $2$.
+
+**Working:** Compare the phase with $\omega t-kz$. Thus
+$
+\omega=2\pi(5\times10^{14}),\qquad
+k=2\pi\left(\frac{10^7}{3}\right),
+$
+so the wave travels in $+z$ with phase speed
+$
+v=\frac{\omega}{k}
+=\frac{5\times10^{14}}{10^7/3}
+=1.5\times10^8\,\mathrm{m\,s^{-1}}.
+$
+Therefore $n=c/v=2$, so (D) is correct.
+
+For a plane wave, $\vec B=(1/v)\hat z\times\vec E$. The field amplitudes are $E_x=60\,\mathrm{V\,m^{-1}}$ and $E_y=30\,\mathrm{V\,m^{-1}}$, giving
+$
+\vec B_0=\frac{1}{1.5\times10^8}
+\left(-30\hat x+60\hat y\right)
+=(-2\hat x+4\hat y)\times10^{-7}\,\mathrm T.
+$
+Hence (A) is correct and (B) is false. The polarisation angle is
+$
+\theta=\tan^{-1}\left(\frac{30}{60}\right)
+=\tan^{-1}\left(\frac12\right)\approx26.6^\circ,
+$
+not $30^\circ$; (C) is false. Correct options: **A and D**.
+
+**Verified PYQ — original official paper checked; answer independently recomputed. Source:** [JEE (Advanced) 2023 Paper 2, Physics Q7 — official paper, PDF page 14](https://www.jeeadv.ac.in/past_qps/2023_2_English.pdf#page=14). A [published Resonance solution, page 8](https://www.resonance.ac.in/answer-key-solutions/JEE-Advanced/2023/solutions/cbt/paper-2/physics-v2.pdf#page=8) also records A and D, but its intermediate field-amplitude calculation uses the vacuum speed in a dielectric; the working above is recomputed using the wave speed in the stated medium.
 </Quiz>
 
 ## Third-party historical paper record — not official-paper-verified
@@ -83,7 +126,9 @@ Which statements about a plane electromagnetic wave in vacuum are correct?
 **Working:** An EM wave is transverse; its energy flow is along $\vec E\times\vec B$. In vacuum, $E_0/B_0=c$. It transports energy and momentum and propagates through vacuum.
 
 **Published sample / publisher practice. Source:** [Damodar Quanta, Electromagnetic Waves, Section 2 Q10](https://www.damodarquanta.com/jee-physics/22-electromagnetic-waves/). The publisher describes the item as an adapted JEE Advanced-pattern question; it is counted as published practice, not as a verified past-paper question.
-</Quiz>\n\n<Quiz id="phys-emw-adv-04" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-04" autoNumber={true} autoSubmit={true}>
 **Damodar Quanta · Electromagnetic Waves · Published JEE Advanced-pattern sample Q11 · Multiple correct**
 
 Which statements about displacement current are correct?
@@ -96,7 +141,9 @@ Which statements about displacement current are correct?
 **Working:** $I_d=\varepsilon_0\,d\Phi_E/dt$. For an ideal charging capacitor this equals $dQ/dt=I_c$. It appears in Ampere–Maxwell law as a source term for $\vec B$. No charge conduction through an ideal vacuum gap means this term itself does not produce Joule heating.
 
 **Published sample / publisher practice. Source:** [Damodar Quanta, Electromagnetic Waves, Section 2 Q11](https://www.damodarquanta.com/jee-physics/22-electromagnetic-waves/). Published Advanced-pattern practice, not an independently verified historical PYQ.
-</Quiz>\n\n<Quiz id="phys-emw-adv-05" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-05" autoNumber={true} autoSubmit={true}>
 **Damodar Quanta · Electromagnetic Waves · Published JEE Advanced-pattern sample Q12 · Numerical**
 
 A plane electromagnetic wave in vacuum has peak electric field $100\,\mathrm{V\,m^{-1}}$. Find its average intensity in $\mathrm{W\,m^{-2}}$, to one decimal place. Use $\varepsilon_0=8.85\times10^{-12}\,\mathrm{F\,m^{-1}}$ and $c=3\times10^8\,\mathrm{m\,s^{-1}}$.
@@ -111,7 +158,9 @@ I=\frac12\varepsilon_0cE_0^2
 $
 
 **Published sample / publisher practice. Source:** [Damodar Quanta, Electromagnetic Waves, Section 2 Q12](https://www.damodarquanta.com/jee-physics/22-electromagnetic-waves/). Published Advanced-pattern practice, not an independently verified historical PYQ.
-</Quiz>\n\n<Quiz id="phys-emw-adv-06" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-06" autoNumber={true} autoSubmit={true}>
 **Damodar Quanta · Electromagnetic Waves · Published JEE Advanced-pattern sample Q13 · Numerical**
 
 A beam of intensity $1500\,\mathrm{W\,m^{-2}}$ falls normally on a perfectly reflecting surface of area $4\,\mathrm{m^2}$. Find the radiation force in $\mu\mathrm N$.
@@ -126,7 +175,9 @@ F=\frac{2(1500)(4)}{3\times10^8}
 $
 
 **Published sample / publisher practice. Source:** [Damodar Quanta, Electromagnetic Waves, Section 2 Q13](https://www.damodarquanta.com/jee-physics/22-electromagnetic-waves/). Published Advanced-pattern practice, not an independently verified historical PYQ.
-</Quiz>\n\n<Quiz id="phys-emw-adv-07" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-07" autoNumber={true} autoSubmit={true}>
 **Damodar Quanta · Electromagnetic Waves · Published JEE Advanced-pattern sample Q14 · Numerical**
 
 An isotropic source radiates $200\,\mathrm W$. Find the peak electric-field amplitude at $4\,\mathrm m$ from it. Use $\varepsilon_0=8.85\times10^{-12}\,\mathrm{F\,m^{-1}}$ and $c=3\times10^8\,\mathrm{m\,s^{-1}}$.
@@ -146,7 +197,9 @@ E_0=\sqrt{\frac{2I}{\varepsilon_0c}}
 $
 
 **Published sample / publisher practice. Source:** [Damodar Quanta, Electromagnetic Waves, Section 2 Q14](https://www.damodarquanta.com/jee-physics/22-electromagnetic-waves/). Published Advanced-pattern practice, not an independently verified historical PYQ.
-</Quiz>\n\n<Quiz id="phys-emw-adv-08" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-08" autoNumber={true} autoSubmit={true}>
 **Damodar Quanta · Electromagnetic Waves · Published JEE Advanced-pattern sample Q15 · Numerical**
 
 A $5\,\mu\mathrm F$ capacitor is connected to a source whose voltage changes at $40\,\mathrm{V\,s^{-1}}$. Find the displacement current between its plates in $\mu\mathrm A$.
@@ -181,7 +234,9 @@ Which statements are correct?
 **Working:** The phase $\vec k\cdot\vec r-\omega t$ gives $\vec k=4\hat i+3\hat j$, with magnitude $5\,\mathrm{m^{-1}}$. The propagation is along $\vec k$ and $\omega=ck=1.5\times10^9\,\mathrm{rad\,s^{-1}}$. In vacuum $B_0=E_0/c$.
 
 **Original practice — not a PYQ.** Independently authored Advanced-level vector-wave problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-10" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-10" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 A sinusoidal plane electromagnetic wave in vacuum has peak electric field $E_0=500\,\mathrm{V\,m^{-1}}$. Calculate the average intensity. Use $\varepsilon_0=8.85\times10^{-12}\,\mathrm{F\,m^{-1}}$ and $c=3.0\times10^8\,\mathrm{m\,s^{-1}}$.
@@ -196,7 +251,9 @@ I=\frac12\varepsilon_0cE_0^2
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level numerical.
-</Quiz>\n\n<Quiz id="phys-emw-adv-11" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-11" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 An isotropic source radiates $400\,\mathrm W$ uniformly. Find the peak electric-field amplitude at $r=2\,\mathrm m$. Use $\varepsilon_0=8.85\times10^{-12}\,\mathrm{F\,m^{-1}}$ and $c=3.0\times10^8\,\mathrm{m\,s^{-1}}$.
@@ -215,7 +272,9 @@ E_0=\sqrt{\frac{2I}{\varepsilon_0c}}
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level source-intensity problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-12" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-12" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical · Graph interpretation**
 
 The electric-field component of a plane wave in a uniform medium is shown as a spatial snapshot at one instant. Its angular frequency is $\omega=1.2\times10^9\,\mathrm{rad\,s^{-1}}$. Use the separation of adjacent zero crossings to find the phase speed.
@@ -242,7 +301,9 @@ v=\frac{\omega}{k}
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level spatial-graph interpretation problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-13" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-13" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 A plane wave in vacuum has peak magnetic field $B_0=4.0\times10^{-6}\,\mathrm T$. Find its cycle-averaged total energy density. Use $\mu_0=4\pi\times10^{-7}\,\mathrm{H\,m^{-1}}$.
@@ -256,7 +317,9 @@ u_{\mathrm{avg}}=\frac{(4.0\times10^{-6})^2}{2(4\pi\times10^{-7})}
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level energy-density problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-14" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-14" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 A normally incident beam of intensity $2.0\times10^3\,\mathrm{W\,m^{-2}}$ falls on a perfectly reflecting mirror of area $0.15\,\mathrm{m^2}$. Find the force on the mirror.
@@ -272,7 +335,9 @@ F=\frac{2IA}{c}
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level radiation-pressure problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-15" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-15" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 A $3.0\,\mu\mathrm F$ capacitor is connected to a source $V(t)=200\sin(2\pi\times10^3t)$ V. Find the amplitude of the displacement current.
@@ -286,7 +351,9 @@ I_{d,0}=(2\pi\times10^3)(3.0\times10^{-6})(200)
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level AC displacement-current problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-16" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-16" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 A circular parallel-plate capacitor has plate radius $R=4.0\,\mathrm{cm}$ and displacement current $I_d=8.0\,\mathrm{mA}$. Neglect edge effects. Find the magnetic field at radius $r=2.0\,\mathrm{cm}$ between the plates.
@@ -306,7 +373,9 @@ B=\frac{\mu_0I_dr}{2\pi R^2}
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level displacement-current field problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-17" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-17" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Numerical**
 
 A plane wave of frequency $6.0\times10^{14}\,\mathrm{Hz}$ enters a non-magnetic dielectric of refractive index $n=1.5$. Find its wavelength in the medium.
@@ -322,7 +391,9 @@ $
 $
 
 **Original practice — not a PYQ.** Independently authored Advanced-level medium-propagation problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-18" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-18" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Multiple correct**
 
 A plane wave has electric field $\vec E=E_0\sin(kx-\omega t)\hat j$ and propagates in vacuum. Which statements follow?
@@ -335,7 +406,9 @@ A plane wave has electric field $\vec E=E_0\sin(kx-\omega t)\hat j$ and propagat
 **Working:** The propagation is +x and $\hat y\times\hat z=\hat x$, so $\vec B$ points +z. Plane-wave fields are in phase, not in quadrature. The vacuum dispersion relation is $\omega=ck$.
 
 **Original practice — not a PYQ.** Independently authored Advanced-level wave relation.
-</Quiz>\n\n<Quiz id="phys-emw-adv-19" autoNumber={true} autoSubmit={true}>
+</Quiz>
+
+<Quiz id="phys-emw-adv-19" autoNumber={true} autoSubmit={true}>
 **Original practice — not a PYQ · Multiple correct**
 
 A plane wave has electric field
@@ -352,21 +425,8 @@ Which statements are consistent with a wave travelling in the $+z$ direction?
 **Working:** To give $\vec E\times\vec B$ along +z, with $\vec E$ along +x, $\vec B$ must point +y. The shared phase factor makes both fields maximum simultaneously. Neither field can be parallel to the propagation axis.
 
 **Original practice — not a PYQ.** Independently authored Advanced-level field-direction problem.
-</Quiz>\n\n<Quiz id="phys-emw-adv-20" autoNumber={true} autoSubmit={true}>
-**Original practice — not a PYQ · Numerical**
-
-A sinusoidal plane wave in vacuum has average intensity $I=80\,\mathrm{W\,m^{-2}}$. Find its average total electromagnetic energy density.
-
-Enter in $\mathrm{J\,m^{-3}}$ to three significant figures: [[2.67e-7]]
-
-**Working:** For a plane wave, average energy density and intensity obey $I=cu_{\mathrm{avg}}$. Therefore
-$
-u_{\mathrm{avg}}=\frac Ic
-=\frac{80}{3.0\times10^8}
-=2.67\times10^{-7}\,\mathrm{J\,m^{-3}}.
-$
-
-**Original practice — not a PYQ.** Independently authored Advanced-level intensity-energy problem.
 </Quiz>
+
+
 
 <QuizResults />
