@@ -15,7 +15,7 @@
     <path d="M170 240 L90 286" stroke="var(--n0ct-secondary)" stroke-width="3"/>
     <path d="M156 240 H184 M170 226 V254" stroke="var(--n0ct-text-muted)" stroke-width="1.2"/>
     <circle cx="170" cy="240" r="13" stroke="var(--n0ct-secondary)" stroke-width="2"/>
-    <circle cx="170" cy="240" r="4" fill="var(--n0ct-secondary)" stroke="none"/>
+    <circle cx="170" cy="240" r="4" fill="var(--n0ct-text-muted)" stroke="none"/>
     <path d="M340 240 V105" stroke="var(--n0ct-primary)" stroke-width="5" marker-end="url(#em-y-arrow)"/>
     <path d="M340 240 H470" stroke="var(--n0ct-accent)" stroke-width="2" stroke-dasharray="6 6"/>
     <circle cx="340" cy="240" r="23" stroke="var(--n0ct-secondary)" stroke-width="4"/>
@@ -24,17 +24,17 @@
     <path d="M525 228 L538 240 L525 252" stroke="var(--n0ct-accent)" stroke-width="2"/>
   </g>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" font-size="18">
-    <text x="684" y="247">+x</text>
-    <text x="185" y="42">+y</text>
-    <text x="60" y="302">+z (out of page)</text>
-    <text x="190" y="264" font-size="16">origin</text>
-    <text x="370" y="112" font-size="19" font-weight="650">E</text>
-    <text x="382" y="268" font-size="17">B: ⊙ +z</text>
-    <text x="520" y="214" font-size="17">wave travels +x</text>
+    <text fill="var(--n0ct-text-primary)" x="684" y="247">+x</text>
+    <text fill="var(--n0ct-text-primary)" x="185" y="42">+y</text>
+    <text fill="var(--n0ct-text-primary)" x="60" y="302">+z (out of page)</text>
+    <text fill="var(--n0ct-text-primary)" x="190" y="264" font-size="16">origin</text>
+    <text fill="var(--n0ct-text-primary)" x="370" y="112" font-size="19" font-weight="650">E</text>
+    <text fill="var(--n0ct-text-primary)" x="382" y="268" font-size="17">B: ⊙ +z</text>
+    <text fill="var(--n0ct-text-primary)" x="520" y="214" font-size="17">wave travels +x</text>
     <text x="522" y="285" font-size="15" fill="var(--n0ct-text-muted)">E × B points along +x</text>
   </g>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="14">
-    <text x="35" y="22">Coordinate directions (one instant)</text>
-    <text x="34" y="52">E ⟂ B ⟂ propagation</text>
+    <text fill="var(--n0ct-text-muted)" x="35" y="22">Coordinate directions (one instant)</text>
+    <text fill="var(--n0ct-text-muted)" x="34" y="52">E ⟂ B ⟂ propagation</text>
   </g>
 </svg>
