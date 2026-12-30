@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="vector-title vector-desc">
+  <title id="vector-title">Electric and magnetic field directions for a propagation-direction question</title>
+  <desc id="vector-desc">A right-handed coordinate triad shows positive x to the right, positive y upward and positive z out of the page. A magnetic-field arrow points along positive x. The electric field is represented by a dot in a circle, pointing out of the page along positive z. No propagation arrow is shown.</desc>
+  <defs>
+    <marker id="vec-axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="1.2"/>
+    </marker>
+    <marker id="vec-field-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6" fill="none" stroke="var(--n0ct-accent)" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95 220 H535" stroke="var(--n0ct-text-muted)" stroke-width="2.5" marker-end="url(#vec-axis-arrow)"/>
+    <path d="M95 220 V45" stroke="var(--n0ct-text-muted)" stroke-width="2.5" marker-end="url(#vec-axis-arrow)"/>
+    <path d="M95 220 L38 263" stroke="var(--n0ct-text-muted)" stroke-width="2.5"/>
+    <path d="M95 220 H420" stroke="var(--n0ct-accent)" stroke-width="6" marker-end="url(#vec-field-arrow)"/>
+    <circle cx="95" cy="220" r="32" stroke="var(--n0ct-primary)" stroke-width="4"/>
+    <circle cx="95" cy="220" r="8" fill="var(--n0ct-primary)" stroke="none"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" font-size="21">
+    <text x="546" y="227">+x</text>
+    <text x="111" y="45">+y</text>
+    <text x="20" y="286">+z (out of page)</text>
+    <text x="450" y="198" font-size="25" font-weight="650">B</text>
+    <text x="140" y="245" font-size="25" font-weight="650">E</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="15">
+    <text x="95" y="24" text-anchor="middle">Right-handed coordinate directions</text>
+    <text x="360" y="272" text-anchor="middle">The propagation direction is not drawn.</text>
+  </g>
+</svg>
