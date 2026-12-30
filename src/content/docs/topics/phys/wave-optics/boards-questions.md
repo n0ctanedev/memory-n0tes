@@ -53,7 +53,7 @@ $
 \phi=\frac{2\pi}{\lambda}\times\frac{\lambda}{4}=\boxed{\frac{\pi}{2}}
 $
 
-*Source: Adapted from the phase/path-difference short-response items in the Odisha Government SCSTRTI CHSE Workbook, Chapter 10, Section A-II.*
+*Source: Adapted from the phase/path-difference short-response item in the Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section A-III, Q1.*
 
 ### 4 - Conditions for bright and dark fringes
 
@@ -120,7 +120,7 @@ $
 \boxed{\beta=\frac23\,\mathrm{mm}}
 $
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q2.*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section C, Q2 (coherence and sustained-interference prompt; answer condensed).*
 
 ### 7 - Effect of changing the slit separation
 
@@ -170,7 +170,7 @@ $
 \boxed{I=\frac{I_0}{4}}
 $
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section A-II, Q10.*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section A-III, Q10.*
 
 ### 10 - Meaning of diffraction
 
@@ -232,7 +232,7 @@ A monochromatic source illuminates two narrow, closely spaced slits $S_1$ and $S
 
 Using one common source is important: two independent light sources would not ordinarily maintain a fixed phase difference and would not give a stable fringe system.
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q3; wording reorganised.*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section C, Q2; wording reorganised from the long-response prompt.*
 
 ### 5 - Calculate the fringe width
 
@@ -334,7 +334,7 @@ $
 
 where $a$ is slit width. Thus the central maximum becomes wider when $\lambda$ increases and narrower when $a$ increases. It is the broadest and brightest maximum in the pattern.
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q4; qualitative Board treatment, relation used for explanation.*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section C, Q4; qualitative Board treatment, relation used for explanation.*
 
 ## 5 Marks
 
@@ -424,7 +424,7 @@ For a sustained, clearly observable pattern:
 
 The resulting intensity alternates between constructive and destructive regions. A random phase difference would cause the pattern to average out.
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q2; answer expanded from the source prompt.*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section C, Q2; answer expanded from the source prompt.*
 
 ### 4 - Explain single-slit diffraction
 
@@ -444,7 +444,7 @@ $
 
 Therefore, it increases with wavelength and screen distance and decreases when the slit is made wider. For the CHSE course, the pattern and qualitative dependence are the focus; a detailed intensity derivation is not required.
 
-*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section B, Q4; treatment aligned with the qualitative CHSE scope.*
+*Source: Odisha Government SCSTRTI CHSE Workbook (2022), Chapter 10, Section C, Q4; treatment aligned with the qualitative CHSE scope.*
 
 ### 5 - Constructive and destructive interference
 

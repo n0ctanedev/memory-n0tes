@@ -28,7 +28,7 @@ topic: phys
 
 - [NCERT Class XII Physics, Part II — Chapter 10: Wave Optics](https://ncert.nic.in/textbook/pdf/leph210.pdf). Conceptual reference for wavefronts, Huygens' principle, interference, YDSE and diffraction.
 - [NCERT textbook portal](https://ncert.nic.in/textbook.php).
-- [Odisha Government / SCSTRTI — Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf), Chapter 10, printed pp. 98–105. It is a CHSE-pattern workbook, not an authenticated annual-paper archive.
+- [Odisha Government / SCSTRTI — Class XII Physics CHSE Workbook-cum-Question Bank (2022)](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf), Chapter 10, printed pp. 98–106. It is a CHSE-pattern workbook, not an authenticated annual-paper archive.
 
 ## Board Questions
 
