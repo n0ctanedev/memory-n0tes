@@ -76,19 +76,44 @@ The annual-paper search did not yield an annual CHSE Electromagnetic Waves quest
 
 ## 7. JEE Main source audit
 
-The current official JEE Main 2027 Unit 15 scope was checked first. Chapter-wise discovery indexes include secondary transcriptions for recent sessions; they were screened as discovery leads, not treated as original official paper authentication. Where the source paper and figure could not be inspected with sufficient confidence, the question was not promoted as an official-paper-verified PYQ.
+The current official JEE Main 2027 Unit 15 scope was checked first. The exact 20-question bank is divided as follows:
 
-The bank records third-party-origin items and independently authored practice separately. It does not invent an official final-key verification record. All numericals are recomputed; multiple-choice options are checked for a single correct answer.
+| Source tier | Count | Treatment |
+|---|---:|---|
+| Third-party paper record | 1 | JEE Main 2025, 29 January Shift 1, Q27; transcribed from a chapter-wise secondary PDF. Not official-paper-verified here. |
+| NCERT Exemplar / published textbook practice | 10 | Class XII Physics, Chapter 8: MCQ I Q1, Q3–Q7 and MCQ II Q3–Q6. These are published textbook practice, not JEE Main PYQs. |
+| Original JEE Main-style practice | 9 | Independently authored; each item is labelled Original practice — not a PYQ. |
+| **Total** | **20** | Keys and numerical working independently checked. |
+
+No item is represented as an official NTA paper scan or official final-key verified unless the original NTA source has been matched. The one JEE Main paper record remains third-party-origin; NCERT Exemplar items and original practice are not counted as JEE Main past questions.
 
 ## 8. JEE Advanced source audit
 
 The latest published official syllabus is the 2026 brochure. It includes electromagnetic-wave characteristics and the seven listed spectrum regions with elementary uses; the 2027 official syllabus page had not yet published a replacement syllabus at this audit date.
 
-The official 2025 Paper 1 Q9 source on photon density / field amplitude was inspected at [the original official paper, page 7](https://www.jeeadv.ac.in/documents/p1_english.pdf#page=16) and the [official 2025 solutions, page 7](https://www.jeeadv.ac.in/documents/p1_solutions.pdf#page=16). A 2026 plane-wave vector-field item and 2023/2018/2015 historical records were also found in chapter-wise secondary indexes; they remain third-party paper records unless their official originals are inspected and matched. Published practice and independent problem-solving exercises are labelled separately.
+The exact 20-question bank is split into four transparent tiers:
+
+| Source tier | Count | Treatment |
+|---|---:|---|
+| Official-paper-verified PYQ | 1 | JEE (Advanced) 2025 Paper 1 Q9; original question and official solution checked. [Official paper](https://www.jeeadv.ac.in/documents/p1_english.pdf#page=16) · [official solution](https://www.jeeadv.ac.in/documents/p1_solutions.pdf#page=16). |
+| Third-party paper record — not official-paper-verified | 1 | JEE (Advanced) 2026 Paper 1 Q8, based on a secondary transcription; not promoted to official status. |
+| Published sample / publisher practice | 6 | Damodar Quanta's published JEE Advanced-pattern examples; these are not treated as actual past-paper questions. |
+| Original practice — not a PYQ | 12 | Independently authored Advanced-level problems. |
+| **Total** | **20** | All keys and numerical working checked independently. |
+
+No claim is made that the publisher's adapted questions are original exam paper scans. The official 2025 item is the only question in this set promoted to official-paper-verified status.
 
 ## 9. NEET source audit
 
-The NEET UG 2026 Unit 15 official syllabus is included in the applicable exam scope. Search of chapter-wise secondary archives found reported records from NEET 2017–2026. The bank does not label these records as NTA-verified without the official original paper. Cancelled or superseded sitting records are not included. Numerical answers are independently recomputed; question-specific source status stays visible in each Quiz stem.
+The NEET UG 2026 Unit 15 official syllabus is included in the applicable exam scope; it is not represented as a NEET 2027 syllabus. The exact 20-question set contains:
+
+| Source tier | Count | Treatment |
+|---|---:|---|
+| Third-party paper record — not official-paper-verified | 11 | Secondary archive question records from NEET 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and the 2026 re-examination. Some years contain more than one selected item. |
+| Original practice — not a PYQ | 9 | Independently authored NEET-style practice items. |
+| **Total** | **20** | Paper records are not presented as NTA-verified without the official original scan. |
+
+The paper archive reports an answer-key attribution for several items, but every selected historical question remains labelled as a third-party paper record because its original NTA / CBSE question paper was not independently inspected in this repository audit. Numerical answers are recomputed and the question-specific source status stays visible in each Quiz stem.
 
 ## 10. Revision-video record
 
@@ -115,8 +140,8 @@ Two official Next Toppers - 12th Science candidates were discovered:
 - [x] Wave direction, transverse field geometry and spectrum illustrated with two theme-aware SVGs.
 - [x] General MCQ: 25 native Quiz blocks, source tiers and independent key checks.
 - [x] Boards Questions: 30 numbered written responses with worked solutions and mark-style sections.
-- [x] JEE Main: 20 questions with source status visible per item and no unsupported official-authentication claims.
-- [x] JEE Advanced: 20 questions; official and secondary provenance distinguished from published/original practice.
-- [x] NEET: 20 questions with secondary paper records and original practice distinguished.
+- [x] JEE Main: exactly 20 — 1 third-party paper record, 10 NCERT Exemplar items, 9 original practice.
+- [x] JEE Advanced: exactly 20 — 1 official-paper-verified PYQ, 1 third-party paper record, 6 publisher samples, 12 original practice.
+- [x] NEET: exactly 20 — 11 third-party paper records, 9 original practice; no unsupported NTA-paper authentication claims.
 - [x] Revision-video candidates searched; no unverified spoken-language claims embedded.
 - [x] No blog announcement or PWA Chapter Update was created.
