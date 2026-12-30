@@ -93,7 +93,7 @@ State two uses of X-rays.
 
 ### 8 - Orientation of a portable radio
 
-**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q1.** [NCERT Exemplar Chapter 8 reproduction and question text](https://schools.aglasem.com/ncert-exemplar-class-12-physics-chapter-8/) — textbook practice, not an annual-paper PYQ.
+**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q1.** [NCERT Exemplar Chapter 8 reproduction and question text](https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep108.pdf) — textbook practice, not an annual-paper PYQ.
 
 Why can the orientation of a portable radio with respect to the broadcasting station affect reception?
 
@@ -101,7 +101,7 @@ Why can the orientation of a portable radio with respect to the broadcasting sta
 
 ### 9 - Microwave heating of food
 
-**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q2.** [NCERT Exemplar Chapter 8 reproduction and question text](https://schools.aglasem.com/ncert-exemplar-class-12-physics-chapter-8/) — textbook practice, not an annual-paper PYQ.
+**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q2.** [NCERT Exemplar Chapter 8 reproduction and question text](https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep108.pdf) — textbook practice, not an annual-paper PYQ.
 
 Why can a microwave oven heat food containing water molecules effectively?
 
@@ -109,7 +109,7 @@ Why can a microwave oven heat food containing water molecules effectively?
 
 ### 10 - Displacement current for a sinusoidally charged capacitor
 
-**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q3.** [NCERT Exemplar Chapter 8 reproduction and question text](https://schools.aglasem.com/ncert-exemplar-class-12-physics-chapter-8/) — textbook practice, not an annual-paper PYQ.
+**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q3.** [NCERT Exemplar Chapter 8 reproduction and question text](https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep108.pdf) — textbook practice, not an annual-paper PYQ.
 
 The charge on a capacitor varies as $q=q_0\cos(2\pi\nu t)$. Find the maximum displacement current.
 
@@ -259,7 +259,7 @@ $
 
 ### 8 - Displacement current for a sinusoidal charge
 
-**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q3 (worked extension).** [NCERT Exemplar Chapter 8 reproduction and question text](https://schools.aglasem.com/ncert-exemplar-class-12-physics-chapter-8/) — adapted to calculate the instantaneous current as well as its amplitude; not an annual-paper PYQ.
+**Published sample / publisher practice — NCERT Exemplar, Class XII Physics, Chapter 8, Very Short Answer Q3 (worked extension).** [NCERT Exemplar Chapter 8 reproduction and question text](https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep108.pdf) — adapted to calculate the instantaneous current as well as its amplitude; not an annual-paper PYQ.
 
 For $q=q_0\cos(2\pi\nu t)$, write the instantaneous displacement current and state its phase relative to the charge.
 
