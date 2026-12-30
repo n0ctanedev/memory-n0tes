@@ -32,8 +32,8 @@ The CHSE syllabus is the controlling Board scope. JEE Main/NEET extension detail
 
 | Slot | Video | Channel | Language / metadata |
 |---|---|---|---|
-| Quick Revision | [d and f Block Elements Class 12 — Rapid Revision](https://www.youtube.com/watch?v=fv0gRU99c04) | Next Toppers - 12th Science | Hindi teaching candidate; listed 5 February 2025; educator/runtime not listed |
-| Chapter One-Shot | [D and F Block Elements Class 12 in One Shot](https://www.youtube.com/watch?v=KG5t1LDP63U) | Next Toppers - 12th Science | Hindi teaching candidate; listed 3 August 2025; educator not listed; approximately 1 h 42 min based on the public chapter timestamp range |
+| Quick Revision | [The d and f Block Elements in 65 Minutes — Full Chapter Revision](https://www.youtube.com/watch?v=PY6B7igTSiw) | NEET Wallah (Physics Wallah) | Hindi lesson; Mohit Dadheech Sir; 65 minutes; publication date not shown in the source listing |
+| Chapter One-Shot | [D and F Block Elements Class 12 in One Shot](https://www.youtube.com/watch?v=KG5t1LDP63U) | Next Toppers - 12th Science | Hindi lesson; educator not listed in the official channel post; listed 3 August 2025; approximately 1 h 42 min based on the public chapter timestamp range |
 
 The chapter embeds use the video IDs above. Runtime is not asserted for the rapid-revision video. The one-shot timestamp range ends at approximately 1:41:27; this is descriptive metadata, not a playback guarantee.
 
