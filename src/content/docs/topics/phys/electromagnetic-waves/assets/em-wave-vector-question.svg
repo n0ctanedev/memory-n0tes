@@ -18,14 +18,14 @@
     <circle cx="95" cy="220" r="8" fill="var(--n0ct-primary)" stroke="none"/>
   </g>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-primary)" font-size="21">
-    <text x="546" y="227">+x</text>
-    <text x="111" y="45">+y</text>
-    <text x="20" y="286">+z (out of page)</text>
-    <text x="450" y="198" font-size="25" font-weight="650">B</text>
-    <text x="140" y="245" font-size="25" font-weight="650">E</text>
+    <text fill="var(--n0ct-text-primary)" x="546" y="227">+x</text>
+    <text fill="var(--n0ct-text-primary)" x="111" y="45">+y</text>
+    <text fill="var(--n0ct-text-primary)" x="20" y="286">+z (out of page)</text>
+    <text fill="var(--n0ct-text-primary)" x="450" y="198" font-size="25" font-weight="650">B</text>
+    <text fill="var(--n0ct-text-primary)" x="140" y="245" font-size="25" font-weight="650">E</text>
   </g>
   <g font-family="system-ui, sans-serif" fill="var(--n0ct-text-muted)" font-size="15">
-    <text x="95" y="24" text-anchor="middle">Right-handed coordinate directions</text>
-    <text x="360" y="272" text-anchor="middle">The propagation direction is not drawn.</text>
+    <text fill="var(--n0ct-text-muted)" x="95" y="24" text-anchor="middle">Right-handed coordinate directions</text>
+    <text fill="var(--n0ct-text-muted)" x="360" y="272" text-anchor="middle">The propagation direction is not drawn.</text>
   </g>
 </svg>
