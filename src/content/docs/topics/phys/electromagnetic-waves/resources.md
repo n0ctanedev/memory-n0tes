@@ -1,0 +1,122 @@
+---
+title: "Electromagnetic Waves — Resources and Source Audit"
+description: "Official syllabus references, NCERT concepts, CHSE question-bank/workbook locators, entrance source review and visual/video audit."
+topic: phys
+sidebar:
+  label: "Resources"
+  order: 9
+---
+
+# Electromagnetic Waves — Resources and Source Audit
+
+This page records the syllabus and academic source decisions behind [Electromagnetic Waves](/topics/phys/electromagnetic-waves/). A linked source is not an endorsement; its exact use and verification level are stated.
+
+## 1. Syllabus and examination boundary
+
+| Examination | Official source | Scope used |
+|---|---|---|
+| CHSE Odisha Class XII Physics | [CHSE Physics syllabus](https://chseodisha.nic.in/wp-content/uploads/2024/11/Physics-CHSE-2023.pdf) | P8: basic idea of displacement current; qualitative electromagnetic-wave characteristics and transverse nature; spectrum and uses. |
+| JEE Main 2027 | [NTA syllabus 2027](https://jeemain.nta.nic.in/document/syllabus-2027/) and [official documents](https://jeemain.nta.nic.in/documents/) | Unit 15: displacement current, electromagnetic-wave characteristics, transverse nature, electromagnetic spectrum and applications. |
+| NEET UG 2026 | [NTA syllabus page](https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/) | Unit 15 contains displacement current; characteristics; transverse nature; spectrum and uses. This is the latest official NEET syllabus identified for this audit; do not label it as NEET 2027 scope. |
+| JEE Advanced 2026 | [Official JEE Advanced 2026 Information Brochure, Physics syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf#page=77) | Electromagnetic waves and their characteristics; spectrum (radio, microwave, infrared, visible, ultraviolet, X-rays and gamma rays), including elementary facts about uses. |
+| JEE Advanced 2027 | [Official syllabus page](https://jeeadv.ac.in/syllabus.html) | The page still says “Coming soon” as checked on 30 December 2026. The 2026 reference is not represented as a confirmed 2027 syllabus. |
+
+**CHSE weightage:** the Council assigns 18 marks to the combined Units V–VI group, shared by Electromagnetic Waves and Optics (Ray Optics and Wave Optics). There is no official chapter-level mark allocation for Electromagnetic Waves. No chapter prediction is made here.
+
+## 2. Core textbook / concept source
+
+1. **NCERT Physics, Class XII, Part I, Chapter 8 — Electromagnetic Waves.** [Official NCERT textbook portal](https://ncert.nic.in/textbook.php). The chapter is the PCB notes baseline. Topics used: Maxwell's displacement-current idea, accelerated charges as sources of radiation, transverse field orientation, speed and field-amplitude relations, field energy/momentum, spectrum and elementary applications.
+2. **NCERT Exemplar Problems, Class XII Physics, Chapter 8.** [Official NCERT Exemplar PDF](https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep108.pdf). Used as an additional practice reference and as a discovery source for conceptual and numerical forms; no item is described as a CHSE annual-paper PYQ.
+3. **CHSE syllabus and root session register.** The subject map is checked against the Physics Class XII 2023–24 PDF; the session/examination mapping is also held in the repository syllabus register.
+
+## 3. Official CHSE Physics Question Bank — 2023
+
+[Official CHSE Physics Question Bank PDF](https://chseodisha.nic.in/sites/default/files/2023-10/PHYSICS%20Qn%20Bank.pdf). Chapter 16 is titled “Electromagnetic Wave” in the question bank. Its questions are official CHSE question-bank practice, **not annual Board-paper PYQs**.
+
+Selected source locators inspected:
+
+- Chapter 16 Q1–Q12, printed pages 29–30 / PDF pages 29–30: Maxwell's correction to Ampere's law; accelerated charges; vacuum wave speed; wavelength from frequency; light transit time; radio wavelength; E0/B0; perpendicular fields; Hertz; gamma penetration; spectrum wavelength order and spectrum frequency order.
+- Chapter 16 short-response / true-false / fill-in items, printed pages 45–47 of the PDF section: field characteristics, GHz/microwave classification, radiation pressure, vacuum propagation, displacement current, wave speed in a medium, and momentum transfer by radiation.
+
+The question-bank source has been distinguished from actual annual examination papers throughout the Board and General MCQ pages.
+
+## 4. Government of Odisha Class XII Physics workbook — 2022
+
+**Government of Odisha, SCSTRTI, Workbook-cum-Question Bank with Answers: Physics, Class XII (CHSE), 2022**, Chapter Eight, “Electromagnetic Waves”, printed pages 78–82 (PDF pages approximately 83–87). [Official Government workbook PDF, Chapter Eight](https://stsc.odisha.gov.in/sites/default/files/2022-03/1_Class_XII_Physics_CHSE_Workbook.pdf#page=83).
+
+The selected workbook material supplies multiple-choice questions and short/long practice on: transverse nature; the speed of light; perpendicular electric/magnetic fields; ionospheric reflection; UV sterilisation; infrared detection; source/spectrum matching; field-amplitude calculations; propagation direction; wavelength/frequency ordering; X-ray astronomy and atmospheric absorption. Workbook questions are labelled published practice, not annual Board PYQs.
+
+Some workbook questions and answer-key lines are ambiguous or contain non-standard simplifications. Only the items whose stem and answer could be checked against the relevant physical relation were selected; ambiguous or duplicate items were excluded and are not represented as verified.
+
+## 5. General MCQ bank
+
+**25 questions exactly · 12 official CHSE Physics Question Bank practice items + 13 Government of Odisha workbook practice items.**
+
+| Source tier | Count | Treatment |
+|---|---:|---|
+| Official CHSE Physics Question Bank (2023) | 12 | Chapter 16 Q1–Q12; retained as source-labelled question-bank practice, not annual-paper PYQs. |
+| Government of Odisha SCSTRTI Physics workbook (2022) | 13 | Chapter Eight; selected conceptual, spectrum, propagation and field-amplitude questions. |
+| Original practice | 0 | The exact quota was met using the two published source tiers. |
+| **Total** | **25** | Every key was independently checked. |
+
+## 6. Boards Questions provenance
+
+**30 distinct written-response questions · 10 in each 2-, 3- and 5-mark-style section.**
+
+The annual-paper search did not yield an annual CHSE Electromagnetic Waves question whose original official paper could be independently inspected and matched to a printed question locator. Therefore, no annual CHSE PYQ is claimed in this bank.
+
+| Source tier | Count | Treatment |
+|---|---:|---|
+| Annual CHSE paper, official-paper-verified | 0 | No annual-paper question is claimed. |
+| Official CHSE Physics Question Bank (2023) | 9 | Conceptual and short/long-response prompts; labelled CHSE question-bank practice. |
+| Government of Odisha Physics workbook (2022) | 12 | Chapter Eight short and long response items; labelled government-workbook practice. |
+| NCERT Exemplar / NCERT-based practice | 4 | Source-linked practice, not Board-paper PYQs. |
+| Original CHSE-pattern practice | 5 | Added only for response-depth and coverage gaps after the published materials; labelled original practice. |
+| **Total** | **30** | Full worked solutions are provided; mark groupings are suggested answer-depth guides, not official chapter-specific marks. |
+
+## 7. JEE Main source audit
+
+The current official JEE Main 2027 Unit 15 scope was checked first. Chapter-wise discovery indexes include secondary transcriptions for recent sessions; they were screened as discovery leads, not treated as original official paper authentication. Where the source paper and figure could not be inspected with sufficient confidence, the question was not promoted as an official-paper-verified PYQ.
+
+The bank records third-party-origin items and independently authored practice separately. It does not invent an official final-key verification record. All numericals are recomputed; multiple-choice options are checked for a single correct answer.
+
+## 8. JEE Advanced source audit
+
+The latest published official syllabus is the 2026 brochure. It includes electromagnetic-wave characteristics and the seven listed spectrum regions with elementary uses; the 2027 official syllabus page had not yet published a replacement syllabus at this audit date.
+
+The official 2025 Paper 1 Q9 source on photon density / field amplitude was inspected at [the original official paper, page 7](https://www.jeeadv.ac.in/documents/p1_english.pdf#page=16) and the [official 2025 solutions, page 7](https://www.jeeadv.ac.in/documents/p1_solutions.pdf#page=16). A 2026 plane-wave vector-field item and 2023/2018/2015 historical records were also found in chapter-wise secondary indexes; they remain third-party paper records unless their official originals are inspected and matched. Published practice and independent problem-solving exercises are labelled separately.
+
+## 9. NEET source audit
+
+The NEET UG 2026 Unit 15 official syllabus is included in the applicable exam scope. Search of chapter-wise secondary archives found reported records from NEET 2017–2026. The bank does not label these records as NTA-verified without the official original paper. Cancelled or superseded sitting records are not included. Numerical answers are independently recomputed; question-specific source status stays visible in each Quiz stem.
+
+## 10. Revision-video record
+
+Two official Next Toppers - 12th Science candidates were discovered:
+
+| Slot | Candidate | Public metadata |
+|---|---|---|
+| Quick Revision candidate | [Electromagnetic Waves Class 12 RAPID REVISION](https://youtu.be/0usnal1wDew) | Next Toppers - 12th Science · Ravi Sir · Published 31 January 2026 · 20:31. |
+| Chapter One-Shot candidate | [Electromagnetic (EM) Waves Class 12 One Shot](https://youtu.be/rrX9umGgPpM) | Next Toppers - 12th Science · Ravi Sir · Published 2 October 2025. |
+
+**Embedding decision:** neither candidate is embedded at this time. The public descriptions identify the channel and educator but do not establish the spoken language; YouTube pages could not be inspected for audio/caption language during this audit. The project requires spoken Hindi to be verified rather than inferred from the channel or title. Both slots therefore remain unfilled pending a publicly checkable Hindi-language recording. No candidate is described as private or deleted.
+
+## 11. Visual-asset audit
+
+- em-wave-fields.svg — an original transparent, theme-token direction sketch: propagation along +x, electric field +y and magnetic field +z. It is a coordinate-direction diagram, not a literal field-line plot.
+- em-spectrum.svg — a schematic seven-band spectrum strip. Band widths are explicitly not to scale and boundaries are shown as conceptual/overlapping.
+- Both SVGs include accessible titles/descriptions and theme-aware text/stroke/fill tokens. They preserve responsive proportions and contain no opaque canvas rectangle.
+
+## 12. Completion checklist
+
+- [x] CHSE P8 scope checked; the Board learning sequence remains qualitative.
+- [x] JEE Main 2027, NEET UG 2026 and JEE Advanced 2026 boundaries recorded separately.
+- [x] Displacement current and Maxwell's capacitor argument explained with a reproducible derivation.
+- [x] Wave direction, transverse field geometry and spectrum illustrated with two theme-aware SVGs.
+- [x] General MCQ: 25 native Quiz blocks, source tiers and independent key checks.
+- [x] Boards Questions: 30 numbered written responses with worked solutions and mark-style sections.
+- [x] JEE Main: 20 questions with source status visible per item and no unsupported official-authentication claims.
+- [x] JEE Advanced: 20 questions; official and secondary provenance distinguished from published/original practice.
+- [x] NEET: 20 questions with secondary paper records and original practice distinguished.
+- [x] Revision-video candidates searched; no unverified spoken-language claims embedded.
+- [x] No blog announcement or PWA Chapter Update was created.
