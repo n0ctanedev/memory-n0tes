@@ -1,0 +1,206 @@
+---
+title: "Wave Optics — Formula Sheet"
+description: "Compact CHSE Class XII Wave Optics formulas, with a clearly separated polarisation extension for entrance exams."
+sidebar:
+  label: "Formula Sheet"
+  order: 3
+tags:
+  - "Wave optics formulas"
+  - "Wavefront"
+  - "Wave speed"
+  - "Huygens principle"
+  - "Snell law"
+  - "Phase difference"
+  - "Interference intensity"
+  - "Bright fringes"
+  - "Dark fringes"
+  - "Young double slit experiment"
+  - "Fringe width"
+  - "Single slit diffraction"
+  - "Central maximum"
+  - "Polarisation"
+  - "Brewster law"
+topic: phys
+---
+
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Wave Optics — Formula Sheet
+
+Use SI units unless stated otherwise. Let $\lambda$ be the wavelength in the medium where interference occurs. In YDSE, $d$ is slit separation and $D$ is slit-to-screen distance.
+
+## CHSE Odisha core
+
+### Wave relation and refractive index
+
+Wave speed:
+ 
+{/* formula-result */}
+$
+\boxed{v=f\lambda}
+$
+
+Refractive index:
+
+{/* formula-result */}
+$
+\boxed{n=\frac{c}{v}}
+$
+
+Wavelength change at a stationary interface (frequency remains constant):
+
+{/* formula-result */}
+$
+\boxed{\frac{\lambda_1}{\lambda_2}=\frac{v_1}{v_2}=\frac{n_2}{n_1}}
+$
+
+### Huygens' principle and refraction
+
+Reflection:
+
+{/* formula-result */}
+$
+\boxed{i=r}
+$
+
+Snell's law:
+
+{/* formula-result */}
+$
+\boxed{n_1\sin i=n_2\sin r}
+$
+
+### Interference
+
+Phase/path difference:
+
+{/* formula-result */}
+$
+\boxed{\phi=\frac{2\pi}{\lambda}\Delta}
+$
+
+Resultant intensity:
+
+{/* formula-result */}
+$
+\boxed{I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi}
+$
+
+Maximum intensity:
+
+{/* formula-result */}
+$
+\boxed{I_{\max}=(\sqrt{I_1}+\sqrt{I_2})^2}
+$
+
+Minimum intensity:
+
+{/* formula-result */}
+$
+\boxed{I_{\min}=(\sqrt{I_1}-\sqrt{I_2})^2}
+$
+
+Bright-fringe condition:
+
+{/* formula-result */}
+$
+\boxed{\Delta=n\lambda\qquad(\phi=2n\pi)}
+$
+
+Dark-fringe condition:
+
+{/* formula-result */}
+$
+\boxed{\Delta=\left(n+\frac12\right)\lambda\qquad(\phi=(2n+1)\pi)}
+$
+
+For equal individual intensities $I_0$:
+
+{/* formula-result */}
+$
+\boxed{I_{\max}=4I_0,\qquad I_{\min}=0}
+$
+
+### Young's double-slit experiment
+
+Path difference at transverse coordinate $y$ for $D\gg d$:
+
+{/* formula-result */}
+$
+\boxed{\Delta\approx\frac{dy}{D}}
+$
+
+Fringe width (the prescribed CHSE result; no derivation required):
+
+{/* formula-result */}
+$
+\boxed{\beta=\frac{\lambda D}{d}}
+$
+
+Position of the $n$th bright fringe:
+
+{/* formula-result */}
+$
+\boxed{y_n^{(B)}=n\beta=n\frac{\lambda D}{d}}
+$
+
+Position of the $n$th dark fringe, counting the first dark fringe as $n=0$:
+
+{/* formula-result */}
+$
+\boxed{y_n^{(D)}=\left(n+\frac12\right)\beta}
+$
+
+Equal-intensity fringe distribution:
+
+{/* formula-result */}
+$
+\boxed{I(y)=4I_0\cos^2\left(\frac{\pi y}{\beta}\right)}
+$
+
+In a medium of refractive index $\mu$, with the whole arrangement immersed:
+
+{/* formula-result */}
+$
+\boxed{\beta_{\mathrm{medium}}=\frac{\beta_{\mathrm{air}}}{\mu}}
+$
+
+### Single-slit diffraction — qualitative CHSE treatment
+
+First minima (useful quantitative relation; the chapter's prescribed treatment remains qualitative):
+
+{/* formula-result */}
+$
+\boxed{a\sin\theta=m\lambda,\qquad m=\pm1,\pm2,\ldots}
+$
+
+Small-angle central-maximum width on a screen at distance $D$:
+
+{/* formula-result */}
+$
+\boxed{w\approx\frac{2D\lambda}{a}}
+$
+
+The central maximum is the brightest and approximately twice as wide as each adjacent secondary maximum.
+
+<Callout tone="warning" title="Entrance-only extension — not separately listed in CHSE P10">
+  The following formula is for JEE Main 2027, the latest published JEE Advanced 2026 syllabus reference and NEET UG 2026. Do not add it to a CHSE-only Board answer as a prescribed P10 formula.
+</Callout>
+
+### Polarisation and Brewster's law
+
+Brewster angle for light going from medium 1 to medium 2:
+
+{/* formula-result */}
+$
+\boxed{\tan i_B=\frac{n_2}{n_1}}
+$
+
+At the Brewster angle:
+
+{/* formula-result */}
+$
+\boxed{i_B+r_B=90^\circ}
+$
+
+The reflected beam is completely plane-polarised. A Polaroid transmits the electric-field component parallel to its transmission axis.

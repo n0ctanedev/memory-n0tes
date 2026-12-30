@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="wf-title wf-desc">
+<title id="wf-title">Plane, spherical and cylindrical wavefronts</title>
+<desc id="wf-desc">Three panels show a plane source with parallel plane wavefronts, a point source with concentric spherical wavefront cross-sections, and a long source with concentric cylindrical wavefront cross-sections. Rays are perpendicular to wavefronts.</desc>
+<defs>
+  <marker id="wf-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="var(--n0ct-accent, #3aa8c5)" stroke-width="1.4"/></marker>
+</defs>
+<g fill="none" stroke="var(--n0ct-border, currentColor)" stroke-width="1.4">
+  <rect x="12" y="18" width="296" height="286" rx="12"/>
+  <rect x="332" y="18" width="296" height="286" rx="12"/>
+  <rect x="652" y="18" width="296" height="286" rx="12"/>
+</g>
+<g font-family="inherit" font-size="19" font-weight="650" fill="var(--n0ct-text-primary, currentColor)" text-anchor="middle">
+  <text x="160" y="52">Plane wavefront</text><text x="480" y="52">Spherical wavefront</text><text x="800" y="52">Cylindrical wavefront</text>
+</g>
+<g fill="none" stroke="var(--n0ct-accent, #3aa8c5)" stroke-width="3">
+  <path d="M78 84 V248 M126 84 V248 M174 84 V248 M222 84 V248 M270 84 V248"/>
+  <circle cx="480" cy="170" r="38"/><circle cx="480" cy="170" r="78"/><circle cx="480" cy="170" r="118"/>
+  <circle cx="800" cy="170" r="38"/><circle cx="800" cy="170" r="78"/><circle cx="800" cy="170" r="118"/>
+</g>
+<g fill="none" stroke="var(--n0ct-text-muted, currentColor)" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#wf-arrow)">
+  <path d="M160 170 H286"/>
+  <path d="M480 170 H605"/>
+  <path d="M800 170 H925"/>
+</g>
+<g fill="var(--n0ct-text-primary, currentColor)" font-family="inherit" font-size="14" text-anchor="middle">
+  <text x="160" y="278">Parallel fronts</text>
+  <text x="480" y="278">Point source at centre</text>
+  <text x="800" y="278">Long line source axis</text>
+</g>
+<g fill="var(--n0ct-text-muted, currentColor)" font-family="inherit" font-size="13">
+  <text x="24" y="326">Cross-section; rays are normal to the fronts.</text>
+</g>
+</svg>

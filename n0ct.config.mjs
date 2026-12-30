@@ -120,6 +120,7 @@ const physics = [
   ["electromagnetic-induction","Electromagnetic Induction"],
   ["alternating-current","Alternating Current"],
   ["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],
+  ["wave-optics","Wave Optics"],
   ["atoms-and-nuclei","Atoms and Nuclei"],
   ["semiconductor-electronics","Semiconductor Electronics"]
 ];

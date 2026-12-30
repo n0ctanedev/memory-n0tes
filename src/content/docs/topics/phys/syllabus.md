@@ -204,6 +204,8 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 ### P10. Wave Optics
 
+**Chapter notes:** [Wave Optics](/topics/phys/wave-optics/).
+
 **CHSE Odisha**
 - Wavefront and Huygens' principle.
 - Reflection and refraction of plane waves; proof of the laws of reflection/refraction using wavefronts.

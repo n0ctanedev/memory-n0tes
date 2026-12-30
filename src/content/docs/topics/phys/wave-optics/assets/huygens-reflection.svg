@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="hr-title hr-desc">
+<title id="hr-title">Huygens construction for reflection of a plane wave</title>
+<desc id="hr-desc">A plane incident wavefront AB reaches a horizontal reflecting surface at A first. During the same time, B travels to C and the secondary wavelet from A reaches D, with BC equal to AD. The tangent CD is the reflected wavefront. Incident and reflected rays are perpendicular to their respective wavefronts.</desc>
+<defs>
+  <marker id="hr-ray" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="none" stroke="var(--n0ct-accent, #269db8)" stroke-width="1.7"/></marker>
+</defs>
+<path d="M55 420 H865" stroke="var(--n0ct-text-primary, currentColor)" stroke-width="4"/>
+<g stroke="var(--n0ct-text-muted, currentColor)" stroke-width="1.4">
+  <path d="M80 428 l12 12 M105 428 l12 12 M130 428 l12 12 M155 428 l12 12 M180 428 l12 12 M205 428 l12 12 M230 428 l12 12 M255 428 l12 12 M280 428 l12 12 M305 428 l12 12 M330 428 l12 12 M355 428 l12 12 M380 428 l12 12 M405 428 l12 12 M430 428 l12 12 M455 428 l12 12 M480 428 l12 12 M505 428 l12 12 M530 428 l12 12 M555 428 l12 12 M580 428 l12 12 M605 428 l12 12 M630 428 l12 12 M655 428 l12 12 M680 428 l12 12 M705 428 l12 12 M730 428 l12 12 M755 428 l12 12 M780 428 l12 12 M805 428 l12 12"/>
+</g>
+<path d="M260 420 L480 140" stroke="var(--n0ct-accent, #269db8)" stroke-width="4" fill="none"/>
+<path d="M480 140 L836 420" stroke="var(--n0ct-text-muted, currentColor)" stroke-width="2.3" stroke-dasharray="7 6" fill="none"/>
+<path d="M260 420 L616 142" stroke="var(--n0ct-accent, #269db8)" stroke-width="4" fill="none"/>
+<path d="M260 420 A453 453 0 0 1 480 140" stroke="var(--n0ct-accent, #269db8)" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M836 420 L616 142" stroke="var(--n0ct-accent, #269db8)" stroke-width="4" fill="none"/>
+<path d="M260 420 V92" stroke="var(--n0ct-text-muted, currentColor)" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M480 140 L735 340" stroke="var(--n0ct-accent, #269db8)" stroke-width="2.5" marker-end="url(#hr-ray)"/>
+<path d="M260 420 L430 288" stroke="var(--n0ct-accent, #269db8)" stroke-width="2.5" marker-end="url(#hr-ray)"/>
+<g fill="var(--n0ct-text-primary, currentColor)" font-family="inherit" font-size="19" font-weight="650">
+  <text x="238" y="445">A</text><text x="465" y="126">B</text><text x="846" y="445">C</text><text x="624" y="132">D</text>
+  <text x="52" y="454">Reflecting surface</text><text x="660" y="315">Incident ray</text><text x="390" y="270">Reflected ray</text>
+</g>
+<g fill="var(--n0ct-text-muted, currentColor)" font-family="inherit" font-size="16">
+  <text x="345" y="300">Incident wavefront AB</text><text x="700" y="190">Reflected wavefront CD</text>
+  <text x="575" y="455">BC = AD = vt</text><text x="280" y="90">Normal</text>
+  <text x="55" y="510">The ray directions are perpendicular to their wavefronts; the sketch is schematic.</text>
+</g>
+</svg>
