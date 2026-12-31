@@ -34,7 +34,8 @@ topic: phys
 7. **JEE Advanced 2026.** [Official information brochure and syllabus](https://jeeadv.ac.in/documents/IBEnglish_2026.pdf). Latest published syllabus reference used for the Advanced extension. [Official 2027 syllabus page](https://jeeadv.ac.in/syllabus.html) had not published a replacement at the audit date.
 8. **JEE Advanced 2022 Paper 2.** [Official English question paper](https://jeeadv.ac.in/past_qps/2022_2_English.pdf). Physics Q16 is retained as an official-paper-checked question; its numerical answer was independently recomputed. The final answer key was not separately cross-checked for this item.
 9. **JEE Advanced 2023 Paper 1.** [Official English question paper](https://jeeadv.ac.in/past_qps/2023_1_English.pdf). Physics Q8 combines hydrogen-like transition energy with a photoelectric threshold. Its answer was independently recomputed; the final answer key was not separately cross-checked.
-10. **Physics Wallah, Lakshya JEE AIR 2025.** [Publisher workbook PDF](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/3850af8f-d679-4791-823a-fd373f753133.pdf). Selected only for the JEE Advanced published-practice tier; these are adapted publisher exercises, not PYQs.
+10. **NTA JEE Main 2026 Session 2 — question paper and final key.** [Official 6 April Shift 2 question paper](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409725707538.pdf#page=20) · [Official final answer key](https://cdnbbs.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf#page=8). Physics Q47 / ID 6911211247: de Broglie wavelength increases by 50%; official numeric key = 4.
+11. **Physics Wallah, Lakshya JEE AIR 2025.** [Publisher workbook PDF](https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/3850af8f-d679-4791-823a-fd373f753133.pdf). Selected only for the JEE Advanced published-practice tier; these are adapted publisher exercises, not PYQs.
 
 ## Question-bank source ledger
 
@@ -42,14 +43,15 @@ topic: phys
 |---|---:|---:|---|
 | Boards Questions | **30** | **30** | 2 third-party CHSE paper records (not official-paper-verified); 2 official CHSE question-bank prompts; 6 Odisha Government workbook prompts; 20 original CHSE-style practice questions |
 | General MCQ | **25** | **25** | 1 official CHSE question-bank item; 4 Odisha Government workbook items; 20 original practice MCQs |
-| JEE Main | **20** | **20** | 4 third-party paper records (not official-paper-verified); 16 original JEE Main-style practice questions |
+| JEE Main | **20** | **20** | 1 official-paper-verified numeric PYQ; 3 third-party paper records (not official-paper-verified); 16 original JEE Main-style practice questions |
 | JEE Advanced | **20** | **20** | 2 official-paper-checked questions with independently recomputed answers; 3 adapted publisher-practice questions; 15 original Advanced-level practice questions |
 | NEET | **20** | **20** | 5 third-party paper records (not official-paper-verified); 15 original NEET-style practice questions |
 
 ### Classification and source limits
 
 - **Official-paper-checked JEE Advanced records:** 2023 Paper 1 Physics Q8 and 2022 Paper 2 Physics Q16. The original official PDFs were inspected and the answers independently recomputed. The official final keys were not separately rechecked; therefore the pages do not claim “final key checked”.
-- **Third-party JEE Main records:** the AcceleratePhysics chapter-wise 2021–2026 compilation was used for the four dated source locators. Its transcriptions were not matched independently to original NTA papers or final keys. These remain third-party records.
+- **Official-paper-verified JEE Main record:** the 6 April 2026 Shift 2 Physics Q47 numerical problem was checked against the [official NTA question paper](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409725707538.pdf#page=20) and the [official final answer key](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf#page=8). The key maps Physics Question ID 6911211247 to the numeric answer 4.
+- **Third-party JEE Main records:** the AcceleratePhysics chapter-wise 2021–2026 compilation supplies three remaining dated locators: 24 January 2026 Shift 2 Q45, 21 January 2026 Shift 1 Q36 and 1 February 2024 Shift 1 Q12. Their source papers and final keys were not independently inspected, so they remain third-party records.
 - **Third-party NEET records:** PrepWiser's chapter-wise archive (2016–2026) supplied five dated locators. The original NTA papers and keys were not independently inspected for these entries. PrepWiser's answer-key notes are not treated as official-key verification.
 - **Third-party CHSE records:** OpenSchoolPhysics lists two CHSE question claims. The original annual Board papers were not inspected; these entries are expressly marked as unverified third-party records.
 - **Publisher material:** the three JEE Advanced publisher questions are adapted exercises from the PW Lakshya JEE AIR 2025 chapter. They are not represented as official examination questions.

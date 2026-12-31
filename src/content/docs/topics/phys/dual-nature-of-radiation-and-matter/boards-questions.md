@@ -9,7 +9,11 @@ topic: phys
 
 # Dual Nature of Radiation and Matter — Boards Questions
 
+## Quick navigation
+
 [2 Marks](#2-marks) · [3 Marks](#3-marks) · [5 Marks](#5-marks)
+
+*Mark labels are suggested answer-depth guidance unless a provenance line identifies an actual CHSE Board mark allocation.*
 
 ## 2 Marks
 
