@@ -76,8 +76,8 @@ topic: phys
 
 | Slot | Video / direct link | Channel | Educator / publication | Language and eligibility |
 |---|---|---|---|---|
-| Quick Revision | [Dual Nature of Radiation and Matter Revision in 30 Mins](https://youtu.be/GwQ8FNV2Umw) · ID GwQ8FNV2Umw | Next Toppers - 12th Science | Ravi Sir · 2 February 2025 · approximately 30 minutes | Spoken Hindi verified from the public lesson context; eligible preferred channel for Quick Revision |
-| Chapter One-Shot | [Dual Nature of Radiation and Matter Class 12 One Shot](https://youtu.be/0SQewJX84l0) · ID 0SQewJX84l0 | Next Toppers - 12th Science | Educator and runtime not listed · 13 December 2025 | Spoken Hindi verified from the public lesson context; eligible preferred channel for a full-chapter lesson |
+| Quick Revision | [Dual Nature of Radiation and Matter Revision in 30 Mins](https://youtu.be/GwQ8FNV2Umw) · ID GwQ8FNV2Umw | Next Toppers - 12th Science | Ravi Sir · 2 February 2025 · approximately 30 minutes | Language not independently transcript-verified; eligible preferred channel for Quick Revision |
+| Chapter One-Shot | [Dual Nature of Radiation and Matter Class 12 RAPID REVISION / One Shot](https://youtu.be/0CiFQP2dNJk) · ID 0CiFQP2dNJk | Next Toppers - 12th Science | Ravi Sir · runtime not listed · 7 February 2026 | Language not independently transcript-verified; eligible preferred channel for a full-chapter lesson |
 
 ## Visual audit
 
