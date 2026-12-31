@@ -77,8 +77,8 @@ The CHSE Class XII Physics subject-specific table assigns marks to combined unit
 |---|---|---:|
 | I + II | Electrostatics (Chapters 1–2) + Current Electricity (Chapter 3) | 16 |
 | III + IV | [Moving Charges and Magnetism](/topics/phys/moving-charges-and-magnetism/), [Magnetism and Matter](/topics/phys/magnetism-and-matter/), [Electromagnetic Induction](/topics/phys/electromagnetic-induction/) and [Alternating Current](/topics/phys/alternating-current/) (Chapters 4–7) | 17 |
-| V + VI | Electromagnetic Waves (Chapter 8) + Optics (Chapters 9–10) | 18 |
-| VII + VIII | Dual Nature (Chapter 11) + Atoms and Nuclei (Chapters 12–13) | 12 |
+| V + VI | [Electromagnetic Waves](/topics/phys/electromagnetic-waves/) + [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) + [Wave Optics](/topics/phys/wave-optics/) | 18 |
+| VII + VIII | [Dual Nature of Radiation and Matter](/topics/phys/dual-nature-of-radiation-and-matter/) + [Atoms and Nuclei](/topics/phys/atoms-and-nuclei/) | 12 |
 | IX | Electronic Devices (Chapter 14) | 7 |
 | **Total** | | **70** |
 
@@ -204,8 +204,8 @@ The CHSE Class XII Physics subject-specific table assigns marks to combined unit
 |---|---|---:|
 | I + II | Electrostatics (Chapters 1–2) + Current Electricity (Chapter 3) | 16 |
 | III + IV | Magnetic Effects of Current and Magnetism (Chapters 4–5) + EMI and Alternating Current (Chapters 6–7) | 17 |
-| V + VI | Electromagnetic Waves (Chapter 8) + Optics (Chapters 9–10) | 18 |
-| VII + VIII | Dual Nature (Chapter 11) + Atoms and Nuclei (Chapters 12–13) | 12 |
+| V + VI | [Electromagnetic Waves](/topics/phys/electromagnetic-waves/) + [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) + [Wave Optics](/topics/phys/wave-optics/) | 18 |
+| VII + VIII | [Dual Nature of Radiation and Matter](/topics/phys/dual-nature-of-radiation-and-matter/) + [Atoms and Nuclei](/topics/phys/atoms-and-nuclei/) | 12 |
 | IX | Electronic Devices (Chapter 14) | 7 |
 | **Total** | | **70** |
 

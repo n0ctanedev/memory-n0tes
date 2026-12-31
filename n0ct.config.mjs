@@ -122,6 +122,7 @@ const physics = [
   ["electromagnetic-waves","Electromagnetic Waves"],
   ["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],
   ["wave-optics","Wave Optics"],
+  ["dual-nature-of-radiation-and-matter","Dual Nature of Radiation and Matter"],
   ["atoms-and-nuclei","Atoms and Nuclei"],
   ["semiconductor-electronics","Semiconductor Electronics"]
 ];
