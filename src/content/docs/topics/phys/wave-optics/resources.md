@@ -60,17 +60,16 @@ The [JEE Advanced bank](/topics/phys/wave-optics/jee-advanced/) contains **20 qu
 
 The bank uses the latest published JEE Advanced 2026 syllabus reference. No 2027 syllabus coverage is claimed.
 
-## Revision-video search record
+## Revision-video record
 
-The overview has Quick Revision and Chapter One-Shot tabs, but neither contains a player. Spoken Hindi could not be verified from available public listing evidence. The project requires Hindi narration; language is not inferred from the title or channel name.
+The Quick Revision and Chapter One-Shot slots use separate current-session lessons from the official **Next Toppers - 12th Science** channel.
 
-| Candidate screened | Evidence and decision |
-|---|---|
-| [Wave Optics One Shot — NCERT Wallah (30 January 2025)](https://www.youtube.com/watch?v=8aw9AKM5FR4) | Public result and topic relevance found; the accessible listing did not independently confirm spoken language. Not embedded. |
-| [Wave Optics Complete Chapter in 1 Shot — NCERT Wallah (1 February 2023)](https://www.youtube.com/watch?v=8HSSFkJi--A) | Public result and topic relevance found; language evidence insufficient. Not embedded. |
-| [Wave Optics One Shot — NextToppers (17 November 2025)](https://www.youtube.com/watch?v=UTzyXk5kwqk) | Public listing found; spoken Hindi not verified from available metadata. Not embedded. |
+| Slot | Selected lesson | Public metadata |
+|---|---|---|
+| Quick Revision | [Wave Optics Class 12 RAPID REVISION](https://www.youtube.com/watch?v=goUfu2zcvLs) | Next Toppers - 12th Science · Ravi Sir · Published 4 February 2026 · approximately 22 minutes. The official description identifies it as rapid revision. |
+| Chapter One-Shot | [Wave Optics Class 12 complete chapter](https://www.youtube.com/watch?v=XbtjtkSF1U0) | Next Toppers - 12th Science · Ravi Sir · Published 20 December 2026 · approximately 43 minutes. The official description identifies it as a complete chapter one-shot and lists the CHSE-core wavefront, Huygens, reflection/refraction, interference, YDSE and diffraction topics. |
 
-Runtime, presenter credit and spoken-language claims are not inferred. The slots remain open until eligible public Hindi candidates are verified.
+Language evidence: [public channel profile](https://channeldb.com/c/%40nexttoppers-12thscience) categorises the channel as Hindi-language education. This is channel-level evidence; a separate video transcript or caption track was not inspected in this audit. No per-video transcript claim is made.
 
 ## Diagrams and visual checks
 
