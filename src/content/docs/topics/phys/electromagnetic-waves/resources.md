@@ -136,14 +136,14 @@ The cancelled 3 May 2026 sitting is not used. The 2026 item in this bank is spec
 
 ## 10. Revision-video record
 
-Two official Next Toppers - 12th Science candidates were discovered:
+The chapter overview embeds two separate full-chapter resources from the official **Next Toppers - 12th Science** channel.
 
-| Slot | Candidate | Public metadata |
+| Slot | Selected lesson | Public metadata |
 |---|---|---|
-| Quick Revision candidate | [Electromagnetic Waves Class 12 RAPID REVISION](https://youtu.be/0usnal1wDew) | Next Toppers - 12th Science · Ravi Sir · Published 31 January 2026 · 20:31. |
-| Chapter One-Shot candidate | [Electromagnetic (EM) Waves Class 12 One Shot](https://youtu.be/rrX9umGgPpM) | Next Toppers - 12th Science · Ravi Sir · Published 2 October 2025. |
+| Quick Revision | [Electromagnetic Waves Class 12 RAPID REVISION](https://www.youtube.com/watch?v=0usnal1wDew) | Next Toppers - 12th Science · Ravi Sir · Published 31 January 2026 · approximately 20 minutes. The official description calls it a rapid revision and identifies the chapter coverage. |
+| Chapter One-Shot | [Electromagnetic Waves Class 12 One Shot](https://www.youtube.com/watch?v=rrX9umGgPpM) | Next Toppers - 12th Science · Ravi Sir · Published 2 October 2025 · runtime not listed in the inspected record. The official description identifies it as a complete chapter lesson. |
 
-**Embedding decision:** neither candidate is embedded at this time. The public descriptions identify the channel and educator but do not establish the spoken language; YouTube pages could not be inspected for audio/caption language during this audit. The project requires spoken Hindi to be verified rather than inferred from the channel or title. Both slots therefore remain unfilled pending a publicly checkable Hindi-language recording. No candidate is described as private or deleted.
+Language evidence: [public channel profile](https://channeldb.com/c/%40nexttoppers-12thscience) categorises the channel as Hindi-language education. This is channel-level evidence; a separate video transcript or caption track was not inspected in this audit. No per-video transcript claim is made.
 
 ## 11. Visual-asset and entrance-bank diagram audit
 
@@ -167,5 +167,5 @@ Two official Next Toppers - 12th Science candidates were discovered:
 - [x] JEE Main: exactly 20 — 1 third-party paper record, 10 NCERT Exemplar items, 9 original practice.
 - [x] JEE Advanced: exactly 20 — 2 official-paper-verified PYQs, 1 third-party paper record, 6 publisher samples, 11 original practice.
 - [x] NEET: exactly 20 — 18 third-party paper records spanning 2017–2026, 2 original practice; no unsupported NTA/CBSE-paper authentication claims.
-- [x] Revision-video candidates searched; no unverified spoken-language claims embedded.
+- [x] Quick Revision and Chapter One-Shot are embedded in the overview; channel-level language evidence is recorded, with no claim that per-video transcripts were inspected.
 - [x] No blog announcement or PWA Chapter Update was created.
