@@ -7,15 +7,15 @@
 <path d="M180 430 V450 M300 430 V450" stroke="var(--n0ct-text-muted)" stroke-width="1.5"/>
 <path d="M180 430 H300" stroke="var(--n0ct-text-muted)" stroke-width="1.2" stroke-dasharray="5 5"/>
 <g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="18">
-<text x="48" y="62">Photocurrent</text>
-<text x="660" y="490">Anode potential V</text>
-<text x="148" y="470">−Vₛ</text><text x="292" y="470">0</text>
-<text x="540" y="132">Higher intensity</text>
-<text x="540" y="257">Lower intensity</text>
+<text fill="var(--n0ct-text-primary)" x="48" y="62">Photocurrent</text>
+<text fill="var(--n0ct-text-primary)" x="660" y="490">Anode potential V</text>
+<text fill="var(--n0ct-text-primary)" x="148" y="470">−Vₛ</text><text fill="var(--n0ct-text-primary)" x="292" y="470">0</text>
+<text fill="var(--n0ct-text-primary)" x="540" y="132">Higher intensity</text>
+<text fill="var(--n0ct-text-primary)" x="540" y="257">Lower intensity</text>
 </g>
 <g fill="var(--n0ct-text-muted)" font-family="inherit" font-size="15">
-<text x="370" y="390">Same stopping potential</text>
-<text x="560" y="315">Same frequency</text>
+<text fill="var(--n0ct-text-primary)" x="370" y="390">Same stopping potential</text>
+<text fill="var(--n0ct-text-primary)" x="560" y="315">Same frequency</text>
 </g>
 <path d="M465 150 H790 M465 275 H790" stroke="var(--n0ct-text-muted)" stroke-width="1.1" stroke-dasharray="5 5" fill="none"/>
 </svg>

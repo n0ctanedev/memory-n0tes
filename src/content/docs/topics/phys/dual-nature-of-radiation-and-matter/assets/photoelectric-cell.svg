@@ -13,10 +13,10 @@
 <path d="M350 246 Q465 275 600 240"/>
 </g>
 <g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="18" font-weight="650">
-<text x="63" y="136">Monochromatic light</text>
-<text x="280" y="365">Photosensitive cathode (C)</text>
-<text x="548" y="365">Collector anode (A)</text>
-<text x="455" y="194">e⁻</text><text x="455" y="232">e⁻</text>
+<text fill="var(--n0ct-text-primary)" x="63" y="136">Monochromatic light</text>
+<text fill="var(--n0ct-text-primary)" x="280" y="365">Photosensitive cathode (C)</text>
+<text fill="var(--n0ct-text-primary)" x="548" y="365">Collector anode (A)</text>
+<text fill="var(--n0ct-text-primary)" x="455" y="194">e⁻</text><text fill="var(--n0ct-text-primary)" x="455" y="232">e⁻</text>
 </g>
 <text x="420" y="47" fill="var(--n0ct-text-muted)" font-family="inherit" font-size="16">Evacuated photocell</text>
 <path d="M325 294 V405 H440 M540 405 H700 M740 405 H800 V340 H625 V292" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="2.2"/>
