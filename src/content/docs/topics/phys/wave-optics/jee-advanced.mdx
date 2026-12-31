@@ -1,0 +1,504 @@
+---
+title: "Wave Optics — JEE Advanced"
+description: "20 JEE Advanced Wave Optics questions: 10 year-labelled third-party paper records and 10 separately identified ETOOS publisher exercises."
+sidebar:
+  label: "JEE Advanced"
+  order: 8
+topic: phys
+---
+
+import { Quiz, QuizResults } from 'starlight-quiz/components';
+import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
+
+# Wave Optics — JEE Advanced
+
+**20 questions exactly · 10 third-party paper records + 10 publisher-workbook exercises.**
+
+The paper-record section is indexed by a specialist third-party archive. Its year, paper and question labels are preserved, but the original JEE Advanced paper PDFs were not independently checked item by item in this audit. These are therefore not labelled as official-paper-verified PYQs. The publisher section comes from ETOOS India's *Wave Optics (Advanced)* workbook and is not a past-year section.
+
+## Third-party paper records — JEE Advanced
+
+<Callout tone="note" title="Provenance">
+  MolSynapse's year-labelled JEE Advanced archive supplies the question text and answer explanations. The archive identifies the years and papers; original official-paper verification is not claimed here. The calculations and conceptual checks below are independently worked.
+</Callout>
+
+<Quiz id="wave-jeea-01" title="JEE Advanced 2026 · Paper 2 · Single-slit diffraction · Numerical">
+In a single-slit diffraction experiment, the slit width is $(0.016\pm0.002)\,\mathrm{mm}$. The angular distance between the central maximum and first minimum is $(2^\circ\pm40')$. Given $\sin2^\circ=0.035$, calculate the fractional error in the measured wavelength.
+
+[[0.46]]
+
+---
+
+For the first minimum, $\lambda=a\sin\theta$. The maximum fractional error is
+
+$
+\begin{aligned}
+\frac{\Delta\lambda}{\lambda}
+&=\frac{\Delta a}{a}+\cot\theta\,\Delta\theta
+\end{aligned}
+$
+
+The slit-width contribution is $0.002/0.016=0.125$. For the angular contribution, $\Delta\theta=40'$. In the small-angle limit, $\cot\theta\approx1/\theta$ when the angles are expressed in radians; the ratio is unchanged when both are expressed in arcminutes, so $\cot\theta\,\Delta\theta\approx\Delta\theta/\theta=40'/120'=1/3$. Thus the total is approximately $0.125+0.333=0.458\approx\boxed{0.46}$.
+
+**Source:** Third-party paper record · JEE Advanced 2026 Paper 2; MolSynapse, *Diffraction and polarization*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-02" title="JEE Advanced 2026 · Paper 1 · Matching physical effects">
+Match the optical effects in List-I with the physical phenomena in List-II.
+
+**List-I**
+
+(P) Colourful sky in the north polar region (Aurora Borealis)
+
+(Q) Partially polarised sunlight
+
+(R) Rainbow
+
+(S) Dark and bright fringes
+
+**List-II**
+
+(1) Dispersion and reflection
+
+(2) Total internal reflection
+
+(3) Diffraction
+
+(4) Scattering of light by molecules in the atmosphere
+
+(5) Emission of radiation from oxygen and nitrogen atoms excited by charged particles
+
+- [x] A: P→5, Q→4, R→1, S→3
+- [ ] B: P→4, Q→2, R→1, S→3
+- [ ] C: P→4, Q→1, R→2, S→3
+- [ ] D: P→5, Q→4, R→1, S→2
+
+---
+
+Aurora light is emitted by excited atmospheric atoms; scattered skylight is partially polarised; a rainbow involves dispersion and internal reflection/refraction in droplets; and the archive identifies diffraction for the fringe pattern. The exact mapping is option A.
+
+**Source:** Third-party paper record · JEE Advanced 2026 Paper 1; MolSynapse, *Diffraction and polarization*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-03" title="JEE Advanced 2025 · Paper 1 · Single-slit error · Numerical">
+A single-slit experiment is used to determine slit width $b$ from
+
+$
+Db=md\lambda
+$
+
+where $D$ is slit-to-screen distance, $d$ is the distance of the $m$th diffraction maximum from the central maximum, and $\lambda$ is the wavelength. The measured values are $D=1\,\mathrm m$ and $d=5\,\mathrm{mm}$, with scale least counts $1\,\mathrm{cm}$ and $1\,\mathrm{mm}$ respectively. Given $\lambda=600\,\mathrm{nm}$ and $m=3$, find the absolute error in $b$ in $\mu\mathrm m$ using maximum fractional error propagation.
+
+[[75.6]]
+
+---
+
+The slit width is
+
+$
+\begin{aligned}
+b&=\frac{md\lambda}{D}\\
+&=\frac{3(5\times10^{-3})(600\times10^{-9})}{1}\\
+&=360\,\mu\mathrm m
+\end{aligned}
+$
+
+The maximum relative error is
+
+$
+\begin{aligned}
+\frac{\Delta b}{b}
+&=\frac{\Delta d}{d}+\frac{\Delta D}{D}\\
+&=\frac{1}{5}+\frac{1}{100}=0.21
+\end{aligned}
+$
+
+Hence $\Delta b=0.21(360)=\boxed{75.6\,\mu\mathrm m}$. The source archive records an accepted range of approximately $75$–$79\,\mu\mathrm m$ for this method.
+
+**Source:** Third-party paper record · JEE Advanced 2025 Paper 1; MolSynapse, *Diffraction and polarization*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-04" title="JEE Advanced 2024 · Paper 1 · Two Polaroids · Numerical">
+A point source $S$ emits unpolarised light uniformly in all directions. At points $A$ and $B$, the intensity ratio is $r=I_A/I_B=2$. Two Polaroids whose transmission axes are at $45^\circ$ to each other are placed just before $B$. Find the new value of $r$.
+
+[[8]]
+
+---
+
+The first Polaroid transmits half the unpolarised intensity. The second transmits a further factor $\cos^245^\circ=1/2$. Thus the intensity at $B$ becomes $I'_B=I_B/4$, while $I_A$ is unchanged:
+
+$
+r'=\frac{I_A}{I'_B}=4\frac{I_A}{I_B}=4(2)=\boxed8
+$
+
+**Source:** Third-party paper record · JEE Advanced 2024 Paper 1; MolSynapse, *Diffraction and polarization*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-05" title="JEE Advanced 2024 · Paper 2 · Oscillating slits · Numerical">
+In YDSE, the slit separation varies as
+
+$
+\begin{aligned}
+d(t)&=(0.8+0.04\sin\omega t)\,\mathrm{mm},\\
+\omega&=0.08\,\mathrm{rad\,s^{-1}}
+\end{aligned}
+$
+
+The screen distance is $1\,\mathrm m$ and the wavelength is $6000\,\mathring{\mathrm A}$. The central bright fringe remains fixed. Find the maximum speed, in $\mu\mathrm m\,\mathrm s^{-1}$, of the eighth bright fringe.
+
+[[24]]
+
+---
+
+The eighth bright-fringe position is $y_8=8\lambda D/d$. Therefore
+
+$
+\begin{aligned}
+\left|\frac{dy_8}{dt}\right|
+&=\frac{8\lambda D}{d^2}\left|\frac{dd}{dt}\right|
+\end{aligned}
+$
+
+and $dd/dt=0.04\times10^{-3}\omega\cos\omega t$. The maximum occurs when $\cos\omega t=1$, so $d=0.8\times10^{-3}\,\mathrm m$:
+
+$v_{\max}=\frac{8(600\times10^{-9})(1)(0.04\times10^{-3})(0.08)}{(0.8\times10^{-3})^2}=\boxed{24\,\mu\mathrm m\,s^{-1}}$
+
+**Source:** Third-party paper record · JEE Advanced 2024 Paper 2; MolSynapse, *Young's double slit and interference*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-06" title="JEE Advanced 2024 · Paper 2 · Oscillating slits · Numerical">
+For the same oscillating-slit YDSE setup,
+
+$
+\begin{aligned}
+d(t)&=(0.8+0.04\sin\omega t)\,\mathrm{mm},\\
+\omega&=0.08\,\mathrm{rad\,s^{-1}},\\
+D&=1\,\mathrm m,\qquad \lambda=6000\,\mathring{\mathrm A}
+\end{aligned}
+$
+
+the eighth bright fringe oscillates between two extreme positions. Find the separation between these positions in $\mu\mathrm m$.
+
+[[601.5]]
+
+---
+
+The slit separation varies from $0.76\,\mathrm{mm}$ to $0.84\,\mathrm{mm}$. Since $y_8=8\lambda D/d$,
+
+$
+\begin{aligned}
+\Delta y_8
+&=8\lambda D\left(\frac1{0.76\times10^{-3}}-\frac1{0.84\times10^{-3}}\right)
+\end{aligned}
+$
+
+$
+\boxed{\Delta y_8\approx601.5\,\mu\mathrm m}
+$
+
+**Source:** Third-party paper record · JEE Advanced 2024 Paper 2; MolSynapse, *Young's double slit and interference*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-07" title="JEE Advanced 2022 · Paper 2 · Double slit across an interface · Multiple correct">
+A double-slit arrangement has one slit in medium 2 of refractive index $n_2$ and the other at the interface between medium 2 and medium 1 of refractive index $n_1\ne n_2$. The line joining the slits is perpendicular to the interface. A monochromatic parallel beam is incident from medium 1. A distant detector in medium 2 is placed at angle $\theta$ to the line joining the slits, where $\theta$ is the refraction angle of the incident beam.
+
+Which statements are correct?
+
+- [x] A. The phase difference between the two rays is independent of slit separation $d$.
+- [x] B. The two rays interfere constructively at the detector.
+- [ ] C. The phase difference depends on $n_1$ but is independent of $n_2$.
+- [ ] D. The phase difference vanishes only for certain values of $d$ and angle of incidence.
+
+---
+
+Using Snell's law, the refracted direction and the optical path contribution from the two media compensate the geometrical path difference associated with the slit offset. The resulting phase difference is independent of $d$ and the two contributions arrive constructively. Thus A and B are correct.
+
+**Source:** Third-party paper record · JEE Advanced 2022 Paper 2; MolSynapse, *Young's double slit and interference*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-08" title="JEE Advanced 2019 · Paper 2 · Oblique incidence · Single correct">
+In YDSE, $d=0.3\,\mathrm{mm}$ and $D=1\,\mathrm m$. Light of wavelength $600\,\mathrm{nm}$ is incident as a parallel beam at an angle $\alpha$. Point $O$ is equidistant from the slits and point $P$ is $11.0\,\mathrm{mm}$ above $O$. Which statement is correct?
+
+- [ ] A. For $\alpha=0.36^\circ/\pi$, there is destructive interference at $O$.
+- [ ] B. Fringe spacing depends on $\alpha$.
+- [x] C. For $\alpha=0.36^\circ/\pi$, there is destructive interference at $P$.
+- [ ] D. For $\alpha=0$, there is constructive interference at $P$.
+
+---
+
+For $\alpha=0.36^\circ/\pi\approx0.002\,\mathrm{rad}$, the incidence path contribution is $d\sin\alpha\approx0.3\,\mathrm{mm}(0.002)=600\,\mathrm{nm}=\lambda$. The position contribution at $P$ is $dy/D=0.3\,\mathrm{mm}\times11\,\mathrm{mm}/1000\,\mathrm{mm}=5.5\lambda$. Hence the total path difference at $P$ is $6.5\lambda$, giving a dark fringe. At $O$ the path difference is $\lambda$ and the fringe is bright. Fringe spacing is independent of the incidence angle.
+
+**Source:** Third-party paper record · JEE Advanced 2019 Paper 2; MolSynapse, *Young's double slit and interference*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-09" title="JEE Advanced 2015 · Paper 1 · YDSE across water surface · Numerical">
+A YDSE arrangement has one slit in air at height $d$ above a water surface and the other in water at depth $d$. The refractive index of water is $4/3$. The maxima on the water surface are described by
+
+$
+x^2=p^2m^2\lambda^2-d^2
+$
+
+where $\lambda$ is the wavelength in air, $2d$ is the slit separation and $m$ is an integer. Find $p$.
+
+[[3]]
+
+---
+
+For a point on the surface, both geometrical distances are $\sqrt{x^2+d^2}$. The optical path difference is
+
+$
+\left(\frac43-1\right)\sqrt{x^2+d^2}=m\lambda
+$
+
+so $\sqrt{x^2+d^2}=3m\lambda$, and
+
+$
+x^2=9m^2\lambda^2-d^2
+$
+
+Therefore $\boxed{p=3}$.
+
+**Source:** Third-party paper record · JEE Advanced 2015 Paper 1; MolSynapse, *Young's double slit and interference*; original paper not independently verified here.
+</Quiz>
+
+<Quiz id="wave-jeea-10" title="JEE Advanced 2013 · Paper 1 · Half-peak intensity">
+In YDSE with monochromatic wavelength $\lambda$, the path difference at a point having half the peak intensity is:
+
+- [ ] A. $(2n+1)\lambda/2$
+- [x] B. $(2n+1)\lambda/4$
+- [ ] C. $(2n+1)\lambda/8$
+- [ ] D. $(2n+1)\lambda/16$
+
+---
+
+For equal-amplitude waves, $I=I_{\max}\cos^2(\phi/2)$. At half peak, $\cos^2(\phi/2)=1/2$, so $\phi=(2n+1)\pi/2$. Since $\phi=2\pi\Delta/\lambda$, the path difference is $\boxed{\Delta=(2n+1)\lambda/4}$.
+
+**Source:** Third-party paper record · JEE Advanced 2013 Paper 1; MolSynapse, *Young's double slit and interference*; original paper not independently verified here.
+</Quiz>
+
+## Published publisher-workbook exercises — ETOOS India
+
+<Callout tone="warning" title="Publisher practice — not past-year questions">
+  The final ten questions are from ETOOS India's *Wave Optics (Advanced)* workbook, Exercise 1. They are publisher-authored practice questions, not JEE Advanced PYQs. Original option sets are retained; solutions are checked separately.
+</Callout>
+
+<Quiz id="wave-jeea-11" title="ETOOS India · Exercise 1 · A5">
+Two monochromatic waves of amplitudes $A$ and $2A$ interfere at a point with phase difference $60^\circ$. The intensity at that point is proportional to:
+
+- [ ] $3A^2$
+- [ ] $5A^2$
+- [x] $7A^2$
+- [ ] $9A^2$
+
+---
+
+The resultant amplitude squared is
+
+$
+\begin{aligned}
+A^2+(2A)^2+2(A)(2A)\cos60^\circ
+&=A^2+4A^2+2A^2\\
+&=\boxed{7A^2}
+\end{aligned}
+$
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, A5; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-12" title="ETOOS India · Exercise 1 · A8">
+Two coherent monochromatic beams of intensities $I$ and $4I$ are superposed. The maximum and minimum possible intensities are:
+
+- [ ] $5I$ and $I$
+- [ ] $5I$ and $3I$
+- [x] $9I$ and $I$
+- [ ] $9I$ and $3I$
+
+---
+
+The field amplitudes are proportional to $\sqrt I$ and $2\sqrt I$. Hence
+
+$
+I_{\max}=(\sqrt I+2\sqrt I)^2=9I
+$
+
+$
+I_{\min}=(2\sqrt I-\sqrt I)^2=I
+$
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, A8; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-13" title="ETOOS India · Exercise 1 · A11">
+Two waves, each of amplitude $a_0$, interfere and produce a resultant amplitude equal to $a_0$. Their phase difference is:
+
+- [ ] $0$
+- [ ] $\pi/2$
+- [x] $2\pi/3$
+- [ ] $\pi$
+
+---
+
+For equal amplitudes,
+
+$
+a_R=2a_0\cos(\phi/2)
+$
+
+Setting $a_R=a_0$ gives $\cos(\phi/2)=1/2$, so the principal phase difference is $\boxed{2\pi/3}$.
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, A11; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-14" title="ETOOS India · Exercise 1 · B7">
+In YDSE, the angular width of a fringe on a distant screen is $1^\circ$. The wavelength is $6000\,\mathring{\mathrm A}$. The slit separation is approximately:
+
+- [ ] $1\,\mathrm{mm}$
+- [ ] $0.054\,\mathrm{mm}$
+- [x] $0.034\,\mathrm{mm}$
+- [ ] $0.014\,\mathrm{mm}$
+
+---
+
+The angular fringe width is $\theta\approx\lambda/d$. Thus
+
+$
+\begin{aligned}
+d&=\frac{\lambda}{\theta}\\
+&=\frac{6000\times10^{-10}}{\pi/180}\\
+&\approx3.44\times10^{-5}\,\mathrm m\\
+&=\boxed{0.034\,\mathrm{mm}}
+\end{aligned}
+$
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, B7; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-15" title="ETOOS India · Exercise 1 · B8">
+In YDSE, $\lambda=5000\,\mathring{\mathrm A}$, slit separation is $0.2\,\mathrm{mm}$ and the screen is $200\,\mathrm{cm}$ from the slits. The third bright maximum is at:
+
+- [ ] $1.67\,\mathrm{cm}$
+- [x] $1.5\,\mathrm{cm}$
+- [ ] $0.5\,\mathrm{cm}$
+- [ ] $5.0\,\mathrm{cm}$
+
+---
+
+The fringe width is
+
+$
+\begin{aligned}
+\beta&=\frac{\lambda D}{d}\\
+&=\frac{5\times10^{-7}\times2}{2\times10^{-4}}\\
+&=5\times10^{-3}\,\mathrm m=0.5\,\mathrm{cm}
+\end{aligned}
+$
+
+The third bright fringe is at $y_3=3\beta=\boxed{1.5\,\mathrm{cm}}$.
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, B8; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-16" title="ETOOS India · Exercise 1 · B9">
+In YDSE, two coherent sources are $0.90\,\mathrm{mm}$ apart and the screen is $1\,\mathrm m$ away. The second dark fringe is at $1\,\mathrm{mm}$ from the central fringe. The wavelength is:
+
+- [ ] $60\times10^{-4}\,\mathrm{cm}$
+- [ ] $10\times10^{-4}\,\mathrm{cm}$
+- [ ] $10\times10^{-5}\,\mathrm{cm}$
+- [x] $6\times10^{-5}\,\mathrm{cm}$
+
+---
+
+The second dark fringe lies at $y=3\beta/2$, so $\beta=2y/3=0.6667\,\mathrm{mm}$. Therefore
+
+$
+\begin{aligned}
+\lambda&=\frac{\beta d}{D}\\
+&=\frac{(0.6667\times10^{-3})(0.90\times10^{-3})}{1}\\
+&=6.0\times10^{-7}\,\mathrm m\\
+&=\boxed{6\times10^{-5}\,\mathrm{cm}}
+\end{aligned}
+$
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, B9; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-17" title="ETOOS India · Exercise 1 · B10">
+Two slits separated by $1\,\mathrm{mm}$ are illuminated by red light of wavelength $6.5\times10^{-7}\,\mathrm m$. The screen is $1\,\mathrm m$ away. The distance between the third dark fringe and fifth bright fringe is:
+
+- [ ] $0.65\,\mathrm{mm}$
+- [x] $1.625\,\mathrm{mm}$
+- [ ] $3.25\,\mathrm{mm}$
+- [ ] $4.88\,\mathrm{mm}$
+
+---
+
+The fringe width is $\beta=\lambda D/d=0.65\,\mathrm{mm}$. The third dark fringe is at $5\beta/2$, while the fifth bright fringe is at $5\beta$. Their separation is
+
+$
+\begin{aligned}
+5\beta-\frac52\beta&=\frac52(0.65)\\
+&=\boxed{1.625\,\mathrm{mm}}
+\end{aligned}
+$
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, B10; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-18" title="ETOOS India · Exercise 1 · B12">
+The fringe width in YDSE is $4\,\mathrm{mm}$. The complete apparatus is immersed in water of refractive index $4/3$ without changing the geometry. The new fringe width is:
+
+- [x] $3\,\mathrm{mm}$
+- [ ] $4\,\mathrm{mm}$
+- [ ] $1.33\,\mathrm{mm}$
+- [ ] $5\,\mathrm{mm}$
+
+---
+
+The wavelength in water is $\lambda/n$, so the fringe width also decreases by $n$:
+
+$
+\beta'=\frac{4}{4/3}=\boxed{3\,\mathrm{mm}}
+$
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, B12; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-19" title="ETOOS India · Exercise 1 · C2">
+In YDSE, red light has wavelength $7800\,\mathring{\mathrm A}$ and blue light has wavelength $5200\,\mathring{\mathrm A}$. The value of $n$ for which the $n$th bright band of red light coincides with the $(n+1)$th bright band of blue light is:
+
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $4$
+
+---
+
+At coincidence,
+
+$
+n(7800)=(n+1)(5200)
+$
+
+so $3n=2n+2$ and $\boxed{n=2}$.
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, C2; publisher practice.
+</Quiz>
+
+<Quiz id="wave-jeea-20" title="ETOOS India · Exercise 1 · B5">
+In a YDSE arrangement using monochromatic light, the slit separation is increased. The interference fringes become:
+
+- [ ] Circular in shape
+- [ ] Wider
+- [ ] Unchanged in width
+- [x] Narrower
+
+---
+
+Fringe width $\beta=\lambda D/d$ is inversely proportional to slit separation. Increasing $d$ therefore decreases $\beta$.
+
+**Source:** ETOOS India, *Wave Optics (Advanced)*, Exercise 1, B5; publisher practice.
+</Quiz>
+
+<QuizResults />
+
+**Source archives:** [MolSynapse — JEE Advanced Wave Optics PYQs](https://www.molsynapse.com/physics/jee-advanced/wave-optics/); [ETOOS India — Wave Optics (Advanced) workbook PDF](https://annaiacademyonlineschool.com/wp-content/uploads/2025/03/Wave-Optics-2.pdf#page=3). The source type and its limitations are identified separately on each item.

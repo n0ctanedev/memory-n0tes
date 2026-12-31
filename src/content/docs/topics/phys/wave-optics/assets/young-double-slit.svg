@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" role="img" aria-labelledby="yd-title yd-desc">
+<title id="yd-title">Young's double-slit interference experiment</title>
+<desc id="yd-desc">A monochromatic source illuminates two separate narrow slits S1 and S2, separated by d. Their coherent waves meet at point P on a screen at distance D; P is displaced by y from the central point O. For a distant screen the path difference is approximately dy over D.</desc>
+<defs><marker id="yd-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="1.6"/></marker></defs>
+<circle cx="70" cy="225" r="22" fill="var(--n0ct-accent-500)" opacity=".2" stroke="var(--n0ct-accent-500)" stroke-width="2.5"/>
+<text x="70" y="231" fill="var(--n0ct-text-primary)" font-size="16" text-anchor="middle">S</text>
+<path d="M95 225 H210" stroke="var(--n0ct-accent-500)" stroke-width="2.5" marker-end="url(#yd-arrow)"/>
+<rect x="236" y="70" width="14" height="120" rx="2" fill="var(--n0ct-text-primary)" opacity=".78"/>
+<rect x="236" y="210" width="14" height="30" rx="2" fill="var(--n0ct-text-primary)" opacity=".78"/>
+<rect x="236" y="260" width="14" height="180" rx="2" fill="var(--n0ct-text-primary)" opacity=".78"/>
+<circle cx="243" cy="200" r="5" fill="var(--n0ct-accent-500)"/>
+<circle cx="243" cy="250" r="5" fill="var(--n0ct-accent-500)"/>
+<path d="M243 200 L825 160 M243 250 L825 160" stroke="var(--n0ct-accent-500)" stroke-width="2.7" fill="none"/>
+<path d="M243 200 L825 225 M243 250 L825 225" stroke="var(--n0ct-text-muted)" stroke-width="1.8" stroke-dasharray="6 6" fill="none"/>
+<path d="M825 65 V440" stroke="var(--n0ct-text-primary)" stroke-width="7"/>
+<path d="M825 65 V440" stroke="var(--n0ct-text-muted)" stroke-width="1.2"/>
+<circle cx="825" cy="160" r="5.5" fill="var(--n0ct-accent-500)"/>
+<circle cx="825" cy="225" r="5" fill="var(--n0ct-text-primary)"/>
+<path d="M270 200 V250 M264 200 H276 M264 250 H276" stroke="var(--n0ct-text-primary)" stroke-width="1.4"/>
+<path d="M243 475 H825 M243 468 V482 M825 468 V482" stroke="var(--n0ct-text-muted)" stroke-width="1.5"/>
+<path d="M864 160 V225 M858 160 H870 M858 225 H870" stroke="var(--n0ct-text-muted)" stroke-width="1.4"/>
+<g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="18" font-weight="650">
+  <text x="268" y="195" fill="var(--n0ct-text-primary)">S₁</text><text x="268" y="256" fill="var(--n0ct-text-primary)">S₂</text><text x="867" y="155" fill="var(--n0ct-text-primary)">P</text><text x="867" y="231" fill="var(--n0ct-text-primary)">O</text>
+  <text x="520" y="500" fill="var(--n0ct-text-primary)">D</text><text x="278" y="230" fill="var(--n0ct-text-primary)">d</text><text x="878" y="199" fill="var(--n0ct-text-primary)">y</text>
+</g>
+<g fill="var(--n0ct-text-muted)" font-family="inherit" font-size="15">
+  <text x="34" y="300" fill="var(--n0ct-text-primary)">Monochromatic</text><text x="34" y="320" fill="var(--n0ct-text-primary)">source</text><text x="420" y="110" fill="var(--n0ct-text-primary)">Δ ≈ dy / D</text>
+  <text x="420" y="135" fill="var(--n0ct-text-primary)">D ≫ d (small-angle approximation)</text>
+</g>
+</svg>

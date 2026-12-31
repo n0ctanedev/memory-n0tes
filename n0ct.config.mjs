@@ -121,6 +121,7 @@ const physics = [
   ["alternating-current","Alternating Current"],
   ["electromagnetic-waves","Electromagnetic Waves"],
   ["ray-optics-and-optical-instruments","Ray Optics and Optical Instruments"],
+  ["wave-optics","Wave Optics"],
   ["atoms-and-nuclei","Atoms and Nuclei"],
   ["semiconductor-electronics","Semiconductor Electronics"]
 ];
