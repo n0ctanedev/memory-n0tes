@@ -3,8 +3,8 @@
 <desc id="disaccharide-desc">Maltose shows glucose alpha C1 linked through oxygen to C4 of glucose. Lactose shows galactose beta C1 linked through oxygen to C4 of glucose. Sucrose shows glucose alpha C1 linked through oxygen to fructose beta C2. Glucose and galactose are shown as six-membered pyranose rings, and fructose as a five-membered furanose ring. Reducing status is labelled.</desc>
 <style>
 .card{fill:var(--n0ct-surface);fill-opacity:.38;stroke:var(--n0ct-border);stroke-width:2}
-.pyranose{fill:var(--n0ct-surface-2);fill-opacity:.48;stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linejoin:round}
-.furanose{fill:var(--n0ct-surface-2);fill-opacity:.48;stroke:var(--n0ct-secondary);stroke-width:3;stroke-linejoin:round}
+.pyranose{fill:var(--n0ct-surface);fill-opacity:.48;stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linejoin:round}
+.furanose{fill:var(--n0ct-surface);fill-opacity:.48;stroke:var(--n0ct-secondary);stroke-width:3;stroke-linejoin:round}
 .bridge{fill:none;stroke:var(--n0ct-accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 .label{font:700 22px var(--sl-font,sans-serif);fill:var(--n0ct-text-primary)}
 .sub{font:16px var(--sl-font,sans-serif);fill:var(--n0ct-text-muted)}
