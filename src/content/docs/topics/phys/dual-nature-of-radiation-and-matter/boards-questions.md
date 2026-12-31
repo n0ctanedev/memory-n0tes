@@ -70,9 +70,11 @@ A metal has work function $3.3\ \mathrm{eV}$. Calculate its threshold frequency.
 **Answer:**
 
 $
-\nu_0=\frac{\phi}{h}
-=\frac{3.3}{4.14\times10^{-15}}
-=7.97\times10^{14}\ \mathrm{Hz}
+\begin{aligned}
+\nu_0&=\frac{\phi}{h}
+&=\frac{3.3}{4.14\times10^{-15}}
+&=7.97\times10^{14}\ \mathrm{Hz}
+\end{aligned}
 $
 
 ### 7 - Threshold wavelength
@@ -84,10 +86,12 @@ A metal has work function $5.26\times10^{-19}\ \mathrm J$. Find its threshold wa
 **Answer:**
 
 $
-\lambda_0=\frac{hc}{\phi}
-=\frac{(6.626\times10^{-34})(3.0\times10^8)}
+\begin{aligned}
+\lambda_0&=\frac{hc}{\phi}
+&=\frac{(6.626\times10^{-34})(3.0\times10^8)}
 {5.26\times10^{-19}}
-=3.78\times10^{-7}\ \mathrm m
+&=3.78\times10^{-7}\ \mathrm m
+\end{aligned}
 $
 
 ### 8 - Intensity and photocurrent
@@ -188,9 +192,11 @@ Find the non-relativistic de Broglie wavelength of an electron accelerated from 
 **Answer:**
 
 $
-\lambda(\text{\AA})=\frac{12.27}{\sqrt{1000}}
-=0.388\ \text{\AA}
-=3.88\times10^{-11}\ \mathrm m
+\begin{aligned}
+\lambda(\text{\AA})&=\frac{12.27}{\sqrt{1000}}
+&=0.388\ \text{\AA}
+&=3.88\times10^{-11}\ \mathrm m
+\end{aligned}
 $
 
 ### 5 - Energy and momentum of a photon
@@ -202,16 +208,20 @@ A photon has wavelength $500\ \mathrm{nm}$. Calculate its energy and momentum.
 **Answer:**
 
 $
-E=\frac{hc}{\lambda}
-=\frac{(6.626\times10^{-34})(3.0\times10^8)}
+\begin{aligned}
+E&=\frac{hc}{\lambda}
+&=\frac{(6.626\times10^{-34})(3.0\times10^8)}
 {500\times10^{-9}}
-=3.98\times10^{-19}\ \mathrm J
+&=3.98\times10^{-19}\ \mathrm J
+\end{aligned}
 $
 
 $
-p=\frac h\lambda
-=\frac{6.626\times10^{-34}}{500\times10^{-9}}
-=1.33\times10^{-27}\ \mathrm{kg\,m\,s^{-1}}
+\begin{aligned}
+p&=\frac h\lambda
+&=\frac{6.626\times10^{-34}}{500\times10^{-9}}
+&=1.33\times10^{-27}\ \mathrm{kg\,m\,s^{-1}}
+\end{aligned}
 $
 
 ### 6 - Effect of frequency on photoemission
@@ -247,14 +257,18 @@ Incident photons have energy $5.0\ \mathrm{eV}$ and the metal work function is $
 **Answer:**
 
 $
-K_{\max}=5.0-2.2=2.8\ \mathrm{eV}
-=4.486\times10^{-19}\ \mathrm J
+\begin{aligned}
+K_{\max}&=5.0-2.2=2.8\ \mathrm{eV}
+&=4.486\times10^{-19}\ \mathrm J
+\end{aligned}
 $
 
 $
-v_{\max}=\sqrt{\frac{2K_{\max}}{m_e}}
-=\sqrt{\frac{2(4.486\times10^{-19})}{9.11\times10^{-31}}}
-=9.92\times10^5\ \mathrm{m\,s^{-1}}
+\begin{aligned}
+v_{\max}&=\sqrt{\frac{2K_{\max}}{m_e}}
+&=\sqrt{\frac{2(4.486\times10^{-19})}{9.11\times10^{-31}}}
+&=9.92\times10^5\ \mathrm{m\,s^{-1}}
+\end{aligned}
 $
 
 ### 10 - Same kinetic energy de Broglie comparison
@@ -338,9 +352,11 @@ A metal has work function $2.5\ \mathrm{eV}$. Calculate its threshold frequency 
 **Answer:**
 
 $
-\nu_0=\frac{\phi}{h}
-=\frac{2.5}{4.136\times10^{-15}}
-=6.04\times10^{14}\ \mathrm{Hz}
+\begin{aligned}
+\nu_0&=\frac{\phi}{h}
+&=\frac{2.5}{4.136\times10^{-15}}
+&=6.04\times10^{14}\ \mathrm{Hz}
+\end{aligned}
 $
 
 $
