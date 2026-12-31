@@ -30,12 +30,7 @@ tags:
 
 import Callout from '@n0ctanedev/starlight-n0ct/components/docs/Callout.astro';
 import ThemeSvg from '../../../../../components/ThemeSvg.astro';
-import enSvg from './assets/ligand-en.svg?raw';
-import oxalatoSvg from './assets/ligand-oxalato.svg?raw';
-import dienSvg from './assets/ligand-dien.svg?raw';
-import trienSvg from './assets/ligand-trien.svg?raw';
-import glycinatoSvg from './assets/ligand-glycinato.svg?raw';
-import edtaSvg from './assets/ligand-edta.svg?raw';
+import ligandStructuresSvg from './assets/ligand-structures.svg?raw';
 import ambidentateSvg from './assets/ligand-ambidentate.svg?raw';
 
 # Ligand Reference Sheet
@@ -204,68 +199,19 @@ $\boxed{\mathrm{CN}=\sum_i n_i d_i}$
 
 Here $d_i$ is the denticity **actually realised in that complex**. For ambidentate, bridging or incompletely bound ligands, count the atoms directly attached to the metal centre being considered.
 
-## 9. Chemical structures — donor atoms marked
+## 9. Selected chelating ligand structures
 
-**How to read this table:** every **bold atom** is a donor atom in the linkage shown. In the metal-containing examples, $\mathrm{M}$ represents the metal centre and the bond/arrow points to the atom that donates the pair. For ambidentate ligands, the two rows show alternative linkages—only one donor site is used at a time.
+The master table above stays compact: it compares ligand charge, denticity and donor-atom identity without repeating structural formulae. The six most useful chelating examples are grouped into one diagram so their donor sets can be compared at the same scale.
 
-| Ligand | Simplified structure / linkage | Donor atom(s) | What to look for |
-|---|---|---|---|
-| Ammine, $\ce{NH3}$ | **N**H₃ | N | The nitrogen atom has the lone pair. |
-| Aqua, $\ce{H2O}$ | H₂**O** | O | Oxygen is directly bonded to the metal. |
-| Carbonyl, $\ce{CO}$ | **C**≡O | C | CO coordinates through carbon, not oxygen. |
-| Hydroxido, $\ce{OH^-}$ | H–**O**⁻ | O | The oxygen atom is the donor. |
-| Halides, $\ce{X^-}$ | **X**⁻ (X = F, Cl, Br, I) | F / Cl / Br / I | The halogen atom itself is attached to M. |
-| Cyanido, $\ce{CN^-}$ | M←**C**≡N | C | In the cyanido linkage, M is bonded to carbon. |
-| Pyridine, py | C₅H₅**N** (ring N) | N | Find the N atom inside the aromatic ring. |
-| Triphenylphosphane, $\ce{PPh3}$ | (C₆H₅)₃**P** | P | Phosphorus donates its lone pair. |
-| Ethane-1,2-diamine, en | H₂**N**–CH₂–CH₂–**N**H₂ | N, N | Both terminal amine nitrogen atoms bind. |
-| Oxalato, $\ce{C2O4^{2-}}$ | ⁻**O**–C(=O)–C(=O)–**O**⁻ | O, O | One O from each carboxylate group binds; carboxylate O atoms are resonance-equivalent. |
-| Glycinato, gly | H₂**N**–CH₂–C(=O)–**O**⁻ | N, O | The amine N and one carboxylate O bind. |
-| Acetylacetonato, acac | CH₃–C(**O⁻**)=CH–C(=**O**)–CH₃ (one resonance form) | O, O | The two oxygen donors form an O,O chelate; the charge is delocalised. |
-| 2,2′-Bipyridine, bipy | two pyridine rings joined at C2–C2′; ring **N**, ring **N** | N, N | One ring N from each joined ring binds. |
-| Diethylenetriamine, dien | H₂**N**–CH₂–CH₂–**NH**–CH₂–CH₂–**NH₂** | N, N, N | All three nitrogen atoms can bind the same metal. |
-| Triethylenetetramine, trien | H₂**N**–CH₂–CH₂–**NH**–CH₂–CH₂–**NH**–CH₂–CH₂–**NH₂** | N, N, N, N | Four nitrogen donors occur along the chain. |
-| EDTA, $\ce{EDTA^{4-}}$ | (⁻**O**OC–CH₂)₂**N**–CH₂–CH₂–**N**(CH₂–CO**O**⁻)₂ | 2 N, 4 O | Two central amine N atoms plus one O from each of four carboxylate groups. |
-| Nitrite: N-bound | M←**N**(=O)–O⁻ | N | The metal–ligand bond ends at nitrogen. |
-| Nitrite: O-bound | M←**O**–N=O | O | The metal–ligand bond ends at oxygen. |
-| Thiocyanate: S-bound | M←**S**–C≡N | S | The metal–ligand bond ends at sulfur. |
-| Thiocyanate: N-bound | M←**N**=C=S | N | The metal–ligand bond ends at nitrogen. |
+<ThemeSvg svg={ligandStructuresSvg} label="Six-panel ligand structure plate showing ethane-1,2-diamine, oxalato, glycinato, diethylenetriamine, triethylenetetramine and EDTA with donor atoms circled." />
 
-<Callout tone="tip" title="Fast donor-atom check">
-  Trace the bond from the metal into the ligand. The **first ligand atom directly attached to M is the donor atom**. For a chelator, repeat this check for every metal–donor bond. For an ambidentate ligand, read the written linkage carefully: M–N and M–O (or M–S and M–N) are different modes.
-</Callout>
+The accent circles identify the donor atoms. The drawings show connectivity before coordination, not the three-dimensional geometry of a metal complex. EDTA is shown in condensed structural form: two amine nitrogen donors and one oxygen donor from each of its four carboxylate groups (N₂O₄). For multidentate ligands, count the atoms that actually bond to the same metal centre in the complex being considered.
 
-### Drawn chain structures
+### Ambidentate ligands — alternative donor linkages
 
-The accent circles mark the donor atoms. These drawings show the ligand connectivity before coordination; the donor sites are the atoms that can attach to the metal.
+An ambidentate ligand has two possible donor atoms but normally coordinates through only one at a time. The two linkages below are alternatives, not a bidentate attachment.
 
-#### Ethane-1,2-diamine (en) — N,N bidentate
-
-<ThemeSvg svg={enSvg} label="Ethane-1,2-diamine chain with both nitrogen donor atoms circled." />
-
-#### Oxalato — O,O bidentate
-
-<ThemeSvg svg={oxalatoSvg} label="Oxalato connectivity with the two coordinating oxygen donor atoms circled." />
-
-#### Glycinato — N,O bidentate
-
-<ThemeSvg svg={glycinatoSvg} label="Glycinato connectivity with its nitrogen and carboxylate oxygen donor atoms circled." />
-
-#### Diethylenetriamine (dien) — N₃ tridentate
-
-<ThemeSvg svg={dienSvg} label="Diethylenetriamine chain with all three nitrogen donor atoms circled." />
-
-#### Triethylenetetramine (trien) — N₄ tetradentate
-
-<ThemeSvg svg={trienSvg} label="Triethylenetetramine chain with all four nitrogen donor atoms circled." />
-
-#### EDTA — N₂O₄ hexadentate
-
-<ThemeSvg svg={edtaSvg} label="EDTA connectivity with two nitrogen and four carboxylate oxygen donor sites circled." />
-
-#### Ambidentate linkages
-
-<ThemeSvg svg={ambidentateSvg} label="Alternative N/O binding modes of nitrite and S/N binding modes of thiocyanate." />
+<ThemeSvg svg={ambidentateSvg} label="Alternative N-bound and O-bound nitrite linkages, and S-bound and N-bound thiocyanate linkages." />
 
 ## Scope boundary
 

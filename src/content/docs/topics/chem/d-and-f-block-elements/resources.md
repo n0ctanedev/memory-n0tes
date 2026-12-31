@@ -100,3 +100,4 @@ The selected items cover electronic configurations, first-row trends, oxidation-
 - Secondary archives were not silently promoted to official status. “Third-party paper record” means the archive's paper identity has not been independently matched against the official original.
 - Question banks were curated to exact counts, with duplicate and out-of-scope stems removed.
 - Chemical equations and numerical answers were independently balanced/recomputed before inclusion.
+- A theme-aware classification flowchart now distinguishes d-block membership from transition-element status and separates the 4f lanthanoid and 5f actinoid series.

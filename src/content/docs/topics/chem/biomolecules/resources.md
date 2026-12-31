@@ -98,7 +98,7 @@ Six original theme-aware SVGs have been added to `biomolecules/assets/`. Each is
 |---|---|---|
 | D-glucose and D-fructose Fischer projections | C-1 aldehyde vs C-2 ketone; D-series stereocentre configurations | NCERT 2026–27 reprint, Chapter 3, Fig. 3.1; CHSE Unit X |
 | α/β-D-glucopyranose | Six-membered pyranose; C-1 anomeric OH down/up relative to $\ce{CH2OH}$ | NCERT 2026–27 reprint, Chapter 3, Fig. 3.4 |
-| Maltose, lactose and sucrose | $\alpha(1\rightarrow4)$, $\beta(1\rightarrow4)$ and $\alpha(1\rightarrow2)\beta$ linkages | NCERT 2026–27 reprint, Chapter 3, Figs. 3.6–3.7 |
+| Maltose, lactose and sucrose | Glucose α-C1 to C4 glucose; galactose β-C1 to C4 glucose; glucose α-C1 to fructose β-C2. Fructose is shown in its five-membered furanose ring. | NCERT 2026–27 reprint, Chapter 3, Figs. 3.6–3.7 |
 | Polysaccharide architecture | α(1→4) chains, α(1→6) branch points and β(1→4) cellulose chain | NCERT 2026–27 reprint, Chapter 3, Figs. 3.8–3.9 and Table 3.2 |
 | Amino acid and peptide linkage | Zwitterionic α-amino acid; $\ce{-CO-NH-}$ peptide linkage | NCERT protein section; CHSE Unit X |
 | Nucleotide and DNA base pairing | Base–sugar–phosphate; antiparallel strands; A–T (2) and G–C (3) H-bonds | NCERT Nucleic Acids section; CHSE Unit X |

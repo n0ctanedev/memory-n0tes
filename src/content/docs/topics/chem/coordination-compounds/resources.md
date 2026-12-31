@@ -99,5 +99,5 @@ The archive's final-key references are secondary claims only. Original NTA quest
 
 - **IUPAC Brief Guide to Inorganic Nomenclature, section 2 — Complexes:** [IUPAC guide](https://iupac.qmul.ac.uk/BriefGuide/inorganic.html). Used to cross-check retained ligand names, additive nomenclature and donor-atom conventions.
 - **Department of Education, Delhi — Class XII Chemistry Support Material 2026–27:** [official support-material PDF](https://edustud.nic.in/edu/SupportMaterial202627/12/Class12_2026_2027_Chemistry.pdf). Supplementary cross-check for ligand examples and the structures of en, dien and EDTA; it is not a CHSE syllabus authority.
-- The new ligand illustrations are original, transparent-canvas ThemeSvg drawings of condensed chain structures. Donor atoms are highlighted; drawings show connectivity and donor sets, not metal–ligand bond geometry.
+- The ligand illustrations are consolidated into one compact six-panel ThemeSvg plate (en, oxalato, glycinato, dien, trien and EDTA). Donor atoms are circled; the sketches show ligand connectivity, not metal–ligand complex geometry. Ambidentate alternatives remain in a separate figure.
 - The reference page separates charge, denticity, donor atom, chelation, ambidentate linkage and bridging. Denticity/chelation details beyond the CHSE C5 wording are marked as entrance extensions.
