@@ -22,8 +22,8 @@ sidebar:
 | [Alternating Current](/topics/phys/alternating-current/) | Included; same 17-mark combined group | Included — Unit 14 | Included — Unit 14 |
 | [Electromagnetic Waves](/topics/phys/electromagnetic-waves/) | Included; combined group V+VI = 18 marks shared with Optics | Included — Unit 15 | Included — Unit 15 |
 | [Ray Optics and Optical Instruments](/topics/phys/ray-optics-and-optical-instruments/) | Included; same 18-mark combined group | Included — Unit 16, Optics | Included — Unit 16, Optics |
-| Wave Optics | Included; same 18-mark combined group | Included — Unit 16 | Included — Unit 16 |
-| Dual Nature of Radiation and Matter | Included; combined group VII+VIII = 12 marks shared with Chapters 12–13 | Included — Unit 17, Dual Nature | Included — Unit 17, Dual Nature |
+| [Wave Optics](/topics/phys/wave-optics/) | Included; same 18-mark combined group | Included — Unit 16 | Included — Unit 16 |
+| [Dual Nature of Radiation and Matter](/topics/phys/dual-nature-of-radiation-and-matter/) | Included; combined group VII+VIII = 12 marks shared with Chapters 12–13 | Included — Unit 17, Dual Nature | Included — Unit 17, Dual Nature |
 | [Atoms](/topics/phys/atoms-and-nuclei/) | Included; same 12-mark combined group | Included — Unit 18, Atoms and Nuclei | Included — Unit 18, Atoms and Nuclei |
 | [Nuclei](/topics/phys/atoms-and-nuclei/) | Included; same 12-mark combined group | Included — Unit 18 | Included — Unit 18 |
 | [Semiconductor Electronics: Materials, Devices and Simple Circuits](/topics/phys/semiconductor-electronics/) | Included; Unit IX = 7 marks | Included — Unit 19, Electronic Devices | Included — Unit 19, Electronic Devices |
@@ -228,6 +228,8 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 
 ### P11. Dual Nature of Radiation and Matter
 
+**Chapter notes:** [Dual Nature of Radiation and Matter](/topics/phys/dual-nature-of-radiation-and-matter/).
+
 **CHSE Odisha**
 - Dual nature of radiation; photoelectric effect; Hertz and Lenard observations.
 - Einstein's photoelectric equation; particle nature of light; experimental study of the photoelectric effect.
@@ -236,6 +238,10 @@ No Physics chapter-wise marks are published by CHSE. The five grouped allocation
 **JEE Main 2027 — Unit 17** and **NEET UG 2026 — Unit 17**
 - Both include the same photoelectric-effect, Einstein-equation, particle-nature and de Broglie topics.
 - These are CHSE Board topics as well as entrance topics; do not classify them as entrance-only.
+
+**JEE Advanced 2026 — latest published syllabus reference only**
+- Photoelectric effect; de Broglie hypothesis and matter waves.
+- The official JEE Advanced 2027 syllabus had not been published at the audit date; do not treat this 2026 mapping as confirmed 2027 coverage.
 
 ### P12. Atoms
 

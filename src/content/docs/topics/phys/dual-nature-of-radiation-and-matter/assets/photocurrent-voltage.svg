@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="iv-title iv-desc">
+<title id="iv-title">Photocurrent versus anode potential at two intensities</title>
+<desc id="iv-desc">At the same frequency, the higher-intensity beam reaches a larger saturation current. Both curves have the same stopping potential on the negative-potential side.</desc>
+<path d="M115 430 H830 M300 465 V65" fill="none" stroke="var(--n0ct-text-primary)" stroke-width="2.5"/>
+<path d="M180 430 C220 430 245 345 275 245 C300 175 365 150 465 150 H790" fill="none" stroke="var(--n0ct-accent-500)" stroke-width="4"/>
+<path d="M180 430 C225 430 250 390 282 335 C315 290 370 275 465 275 H790" fill="none" stroke="var(--n0ct-text-muted)" stroke-width="4"/>
+<path d="M180 430 V450 M300 430 V450" stroke="var(--n0ct-text-muted)" stroke-width="1.5"/>
+<path d="M180 430 H300" stroke="var(--n0ct-text-muted)" stroke-width="1.2" stroke-dasharray="5 5"/>
+<g fill="var(--n0ct-text-primary)" font-family="inherit" font-size="18">
+<text x="48" y="62">Photocurrent</text>
+<text x="660" y="490">Anode potential V</text>
+<text x="148" y="470">−Vₛ</text><text x="292" y="470">0</text>
+<text x="540" y="132">Higher intensity</text>
+<text x="540" y="257">Lower intensity</text>
+</g>
+<g fill="var(--n0ct-text-muted)" font-family="inherit" font-size="15">
+<text x="370" y="390">Same stopping potential</text>
+<text x="560" y="315">Same frequency</text>
+</g>
+<path d="M465 150 H790 M465 275 H790" stroke="var(--n0ct-text-muted)" stroke-width="1.1" stroke-dasharray="5 5" fill="none"/>
+</svg>
