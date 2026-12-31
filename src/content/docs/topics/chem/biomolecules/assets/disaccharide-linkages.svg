@@ -1,6 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" role="img" aria-labelledby="disaccharides-title disaccharides-desc"><title id="disaccharides-title">Disaccharide glycosidic linkages</title><desc id="disaccharides-desc">Schematic monosaccharide pairs show maltose, lactose and sucrose with glycosidic linkage positions and reducing status.</desc><g font-family="inherit" fill="var(--n0ct-text-muted)" font-size="25" font-weight="700"><text x="25" y="53" fill="var(--n0ct-text-primary)">Maltose</text><text x="25" y="242" fill="var(--n0ct-text-primary)">Lactose</text><text x="25" y="431" fill="var(--n0ct-text-primary)">Sucrose</text></g>
- <g fill="none" stroke="var(--n0ct-border)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M245 95 L290 67 L345 95 L345 155 L290 183 L235 155 Z M605 95 L650 67 L705 95 L705 155 L650 183 L595 155 Z M245 284 L290 256 L345 284 L345 344 L290 372 L235 344 Z M605 284 L650 256 L705 284 L705 344 L650 372 L595 344 Z M245 473 L290 445 L345 473 L345 533 L290 561 L235 533 Z M605 473 L650 445 L705 473 L705 533 L650 561 L595 533 Z"/></g>
- <g font-family="inherit" fill="var(--n0ct-text-primary)" font-size="22" text-anchor="middle"><text x="290" y="132" fill="var(--n0ct-text-primary)">Glc</text><text x="650" y="132" fill="var(--n0ct-text-primary)">Glc</text><text x="290" y="321" fill="var(--n0ct-text-primary)">Gal</text><text x="650" y="321" fill="var(--n0ct-text-primary)">Glc</text><text x="290" y="510" fill="var(--n0ct-text-primary)">Glc</text><text x="650" y="510" fill="var(--n0ct-text-primary)">Fru</text></g>
- <g fill="none" stroke="var(--n0ct-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M350 125 H595 M350 314 H595 M350 503 H595"/></g><g font-family="inherit" fill="var(--n0ct-text-primary)" font-size="27" text-anchor="middle"><text x="472" y="111" fill="var(--n0ct-text-primary)">O</text><text x="472" y="300" fill="var(--n0ct-text-primary)">O</text><text x="472" y="490" fill="var(--n0ct-text-primary)">O</text></g>
- <g font-family="inherit" fill="var(--n0ct-text-muted)" font-size="22"><text x="760" y="115" fill="var(--n0ct-text-primary)">α(1→4)</text><text x="760" y="146" fill="var(--n0ct-text-primary)">reducing</text><text x="760" y="304" fill="var(--n0ct-text-primary)">β(1→4)</text><text x="760" y="335" fill="var(--n0ct-text-primary)">reducing</text><text x="760" y="493" fill="var(--n0ct-text-primary)">α(1→2)β</text><text x="760" y="524" fill="var(--n0ct-text-primary)">non-reducing</text></g>
- <g font-family="inherit" fill="var(--n0ct-text-muted)" font-size="18"><text x="25" y="567" fill="var(--n0ct-text-primary)">Glc = glucose · Gal = galactose · Fru = fructose. Connectivity schematic, not to scale.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="disaccharide-title disaccharide-desc">
+<title id="disaccharide-title">Maltose, lactose and sucrose glycosidic linkages</title>
+<desc id="disaccharide-desc">Maltose shows glucose alpha C1 linked through oxygen to C4 of glucose. Lactose shows galactose beta C1 linked through oxygen to C4 of glucose. Sucrose shows glucose alpha C1 linked through oxygen to fructose beta C2. Glucose and galactose are shown as six-membered pyranose rings, and fructose as a five-membered furanose ring. Reducing status is labelled.</desc>
+<style>
+.card{fill:var(--n0ct-surface);fill-opacity:.38;stroke:var(--n0ct-border);stroke-width:2}
+.pyranose{fill:var(--n0ct-surface);fill-opacity:.48;stroke:var(--n0ct-text-primary);stroke-width:3;stroke-linejoin:round}
+.furanose{fill:var(--n0ct-surface);fill-opacity:.48;stroke:var(--n0ct-secondary);stroke-width:3;stroke-linejoin:round}
+.bridge{fill:none;stroke:var(--n0ct-accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.label{font:700 22px var(--sl-font,sans-serif);fill:var(--n0ct-text-primary)}
+.sub{font:16px var(--sl-font,sans-serif);fill:var(--n0ct-text-muted)}
+.ringtext{font:700 18px var(--sl-font,sans-serif);fill:var(--n0ct-text-primary);text-anchor:middle}
+.oxygen{font:700 18px var(--sl-font,sans-serif);fill:var(--n0ct-text-primary);text-anchor:middle}
+.site{font:15px var(--sl-font,sans-serif);fill:var(--n0ct-text-muted);text-anchor:middle}
+.status{font:700 17px var(--sl-font,sans-serif);fill:var(--n0ct-text-primary)}
+</style>
+<rect class="card" x="18" y="18" width="964" height="205" rx="16"/>
+<text class="label" x="38" y="56" fill="var(--n0ct-text-primary)">Maltose</text>
+<text class="sub" x="38" y="82" fill="var(--n0ct-text-muted)">alpha-D-glucose + D-glucose</text>
+<path class="pyranose" d="M235 132 L260 89 L310 89 L335 132 L310 175 L260 175 Z"/>
+<path class="pyranose" d="M455 132 L480 89 L530 89 L555 132 L530 175 L480 175 Z"/>
+<text class="oxygen" x="310" y="94" fill="var(--n0ct-text-primary)">O</text>
+<text class="oxygen" x="530" y="94" fill="var(--n0ct-text-primary)">O</text>
+<text class="ringtext" x="285" y="139" fill="var(--n0ct-text-primary)">Glc</text>
+<text class="ringtext" x="505" y="139" fill="var(--n0ct-text-primary)">Glc</text>
+<path class="bridge" d="M335 132 L382 132 M406 132 L455 132"/>
+<text class="oxygen" x="394" y="139" fill="var(--n0ct-text-primary)">O</text>
+<text class="site" x="335" y="166" fill="var(--n0ct-text-muted)">C1</text>
+<text class="site" x="455" y="166" fill="var(--n0ct-text-muted)">C4</text>
+<text class="sub" x="38" y="202" fill="var(--n0ct-text-muted)">alpha(1-4) linkage; the second glucose keeps a free anomeric C1.</text>
+<text class="status" x="735" y="126" fill="var(--n0ct-text-primary)">Reducing sugar</text>
+<text class="sub" x="735" y="151" fill="var(--n0ct-text-muted)">Free anomeric carbon</text>
+<rect class="card" x="18" y="247" width="964" height="205" rx="16"/>
+<text class="label" x="38" y="285" fill="var(--n0ct-text-primary)">Lactose</text>
+<text class="sub" x="38" y="311" fill="var(--n0ct-text-muted)">beta-D-galactose + D-glucose</text>
+<path class="pyranose" d="M235 361 L260 318 L310 318 L335 361 L310 404 L260 404 Z"/>
+<path class="pyranose" d="M455 361 L480 318 L530 318 L555 361 L530 404 L480 404 Z"/>
+<text class="oxygen" x="310" y="323" fill="var(--n0ct-text-primary)">O</text>
+<text class="oxygen" x="530" y="323" fill="var(--n0ct-text-primary)">O</text>
+<text class="ringtext" x="285" y="368" fill="var(--n0ct-text-primary)">Gal</text>
+<text class="ringtext" x="505" y="368" fill="var(--n0ct-text-primary)">Glc</text>
+<path class="bridge" d="M335 361 L382 361 M406 361 L455 361"/>
+<text class="oxygen" x="394" y="368" fill="var(--n0ct-text-primary)">O</text>
+<text class="site" x="335" y="395" fill="var(--n0ct-text-muted)">C1</text>
+<text class="site" x="455" y="395" fill="var(--n0ct-text-muted)">C4</text>
+<text class="sub" x="38" y="430" fill="var(--n0ct-text-muted)">beta(1-4) linkage; the glucose residue keeps a free anomeric C1.</text>
+<text class="status" x="735" y="355" fill="var(--n0ct-text-primary)">Reducing sugar</text>
+<text class="sub" x="735" y="380" fill="var(--n0ct-text-muted)">Free anomeric carbon</text>
+<rect class="card" x="18" y="476" width="964" height="205" rx="16"/>
+<text class="label" x="38" y="514" fill="var(--n0ct-text-primary)">Sucrose</text>
+<text class="sub" x="38" y="540" fill="var(--n0ct-text-muted)">alpha-D-glucose + beta-D-fructose</text>
+<path class="pyranose" d="M235 590 L260 547 L310 547 L335 590 L310 633 L260 633 Z"/>
+<path class="furanose" d="M455 590 L480 547 L530 563 L520 616 L475 633 Z"/>
+<text class="oxygen" x="310" y="552" fill="var(--n0ct-text-primary)">O</text>
+<text class="oxygen" x="480" y="552" fill="var(--n0ct-text-primary)">O</text>
+<text class="ringtext" x="285" y="597" fill="var(--n0ct-text-primary)">Glc</text>
+<text class="ringtext" x="490" y="595" fill="var(--n0ct-text-primary)">Fru</text>
+<path class="bridge" d="M335 590 L382 590 M406 590 L455 590"/>
+<text class="oxygen" x="394" y="597" fill="var(--n0ct-text-primary)">O</text>
+<text class="site" x="335" y="624" fill="var(--n0ct-text-muted)">C1</text>
+<text class="site" x="455" y="624" fill="var(--n0ct-text-muted)">C2</text>
+<text class="sub" x="38" y="658" fill="var(--n0ct-text-muted)">Glc C1 linked to Fru C2; glucose is pyranose, fructose is furanose.</text>
+<text class="status" x="735" y="584" fill="var(--n0ct-text-primary)">Non-reducing</text>
+<text class="sub" x="735" y="609" fill="var(--n0ct-text-muted)">Both anomeric carbons linked</text>
+</svg>
